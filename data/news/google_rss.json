@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-11-29T02:52:26.854702+00:00",
+  "fetched_at": "2026-11-29T11:37:36.634887+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
+    {
+      "id": "8c6692f75264",
+      "title": "Fresenius-Chef Michael Sen fordert einen Neustart in der Gesundheitspolitik - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLUp0SUpkWmpRS1NQRWx5RDJqSy1EVTdEcFB6Y182OW9LNW9ERTYzXzlxeFNmTlBVdEJVbUxRN2hTekltZC1oZVBOZXZLMHVLTGV3bElqOG5qMWtzNDhXSkdmbjVzRkpoTUN1RFR5YUQyTFd4UkZzTmdpU202WG1SdWRMZVlGY2ZaUlhWWW1aTlo0dE1oVC10TXU1WWFMRzI2Y25Dc0kxY0pyMm1xbmZDd25FWHpOdXRaeDlmZ2FrZnY3YTNwa0hMX3lmVVlDZ3ZLTGowRkNZOHg2R1B2OW93?oc=5",
+      "published": "2026-11-29T09:55:19+00:00",
+      "source": {
+        "name": "FAZ",
+        "url": "https://www.faz.net"
+      }
+    },
     {
       "id": "5808f8e3b4f3",
       "title": "Bayer nimmt wichtiges Medikament in Deutschland vom Markt – wegen Krankenkassen-Streit - Fuldaer Zeitung",
@@ -11,16 +21,6 @@
       "source": {
         "name": "Fuldaer Zeitung",
         "url": "https://www.fuldaerzeitung.de"
-      }
-    },
-    {
-      "id": "a08e5bca6e2a",
-      "title": "EU-Parlament beschließt neue Arzneimittelregeln: mehr Versorgungssicherheit und Innovationsanreize - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEtGRFMwTUlWVDhiZU5iR3ZxaUdacU9lUGJTMHltNUtEWF9Cbm9OaGNzaWlWMTFKX2FjZnlzektUVW9JRDluTldEU2p2Z1B4NlJpS2pDYWQ1eUNaM1Z4LW44bmFIOXhDZjEwUGNCVmwxT1NUbXBiMFpPUFk3Rk51U3Z4Sm9SVHNmWV9PZnJWcmU4TjBxckxkRXFfZ3hELUJxWnFuNld2M0J2VC1qNi15UF9qX3I0WVJhbmw3dnBjTmV5RnM?oc=5",
-      "published": "2026-11-25T16:46:16+00:00",
-      "source": {
-        "name": "Euronews.com",
-        "url": "https://de.euronews.com"
       }
     },
     {
@@ -64,16 +64,6 @@
       }
     },
     {
-      "id": "2255c75d4889",
-      "title": "Traphaco bekräftigt seine Stärken in der traditionellen Medizin und expandiert in neue Arzneimittelmärkte. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaW9meWlqemZDd0FrTEtxbk4tN3g4aHZxd0gzek43andrWU4tMHVCOThpSGh3UFUyRWtSOUpzT3dUSHk5WF9sdGRMNmp0RDduTTRkQVRkdW1IbFJCeVRDXzMza0V1UWs2R0Y1dHJRalpYdmJlVkR1VU5ibUxaWTBfLWYzUDBfdTJLaEdsTjZLZ19DbzNjZjIwbw?oc=5",
-      "published": "2026-11-29T01:44:48+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
       "id": "98f7226e9e93",
       "title": "Arzneimittel - EU lässt neues Medikament gegen Bauchspeicheldrüsenkrebs zu - Gesundheit - SZ.de - SZ.de",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRmp1WkNSQ0ZIMUpvb2xKcGVIS2VJRHRNTklKVHU3VmpXZEh1RFZrZFYzYkF5Q1pIMDN4NmI0ZEdFRm4zVFl4Q1ctYmc1aTBhaFBLeFZfRDF5c3Q3aU8wYmdodkVlaGgyZlVxMlRPSktXVjVJQjdVRW9kc0dNakYwbFZSQjhkQUlwYlpqcHJfYXh1b0VWZmNaSVBsWXdyVUxENDlNNHJsSU1XX2ZMMTNwR3Q0Z3hwYXEyazk3RWl5V0RwRTN6YlVWYm9sV0hjbkRja0Q1VlJURTJFMDFMVFZpU21PVTVrOWJmaV9Xal9sSVYxQUE?oc=5",
@@ -81,6 +71,16 @@
       "source": {
         "name": "SZ.de",
         "url": "https://www.sueddeutsche.de"
+      }
+    },
+    {
+      "id": "c17eefd70dd9",
+      "title": "German Health Report 2026: Deutsche sehen sichere Arzneimittelversorgung als zentrale Zukunftsaufgabe - Sandoz",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW5Zc3F2X2VVd2t1U0xjWFdZOVY3X1d0YXI1cVN3VzV1dGxmVVZ4am9xenZyZjlqX2x0WE1MWUR6OWUweGNjQTlCMFFfNnNZZTJTSmpUcGpZaVNmR0Q5N2FoVnA2OEpaX2hOU3ktcW5lcXRRdUpDQUJXdEZMWk1ac1VWeU9UbmktZ3NTOHpiWHJWc19aaW1JT2s4WE9SM0UxZExBWmR0SFhmNG1KcHc3Q0J6b3o?oc=5",
+      "published": "2026-10-08T07:00:00+00:00",
+      "source": {
+        "name": "Sandoz",
+        "url": "https://www.sandoz.com"
       }
     },
     {
@@ -104,33 +104,13 @@
       }
     },
     {
-      "id": "c17eefd70dd9",
-      "title": "German Health Report 2026: Deutsche sehen sichere Arzneimittelversorgung als zentrale Zukunftsaufgabe - Sandoz",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW5Zc3F2X2VVd2t1U0xjWFdZOVY3X1d0YXI1cVN3VzV1dGxmVVZ4am9xenZyZjlqX2x0WE1MWUR6OWUweGNjQTlCMFFfNnNZZTJTSmpUcGpZaVNmR0Q5N2FoVnA2OEpaX2hOU3ktcW5lcXRRdUpDQUJXdEZMWk1ac1VWeU9UbmktZ3NTOHpiWHJWc19aaW1JT2s4WE9SM0UxZExBWmR0SFhmNG1KcHc3Q0J6b3o?oc=5",
-      "published": "2026-10-08T07:00:00+00:00",
+      "id": "2255c75d4889",
+      "title": "Traphaco bekräftigt seine Stärken in der traditionellen Medizin und expandiert in neue Arzneimittelmärkte. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaW9meWlqemZDd0FrTEtxbk4tN3g4aHZxd0gzek43andrWU4tMHVCOThpSGh3UFUyRWtSOUpzT3dUSHk5WF9sdGRMNmp0RDduTTRkQVRkdW1IbFJCeVRDXzMza0V1UWs2R0Y1dHJRalpYdmJlVkR1VU5ibUxaWTBfLWYzUDBfdTJLaEdsTjZLZ19DbzNjZjIwbw?oc=5",
+      "published": "2026-11-29T01:44:48+00:00",
       "source": {
-        "name": "Sandoz",
-        "url": "https://www.sandoz.com"
-      }
-    },
-    {
-      "id": "6f27fa6514d4",
-      "title": "Kaum Wirkung für Deutschland zu erwarten - gesundheit adhoc",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvMGhuRWg4WFRVZk4tZnppZi1ydGtKSHVTTWhYS082R1ZUOGhsM1dhMnhxNkw0anFZUzMwNi12TW1ZZHlublJxNDFCdExBVmsxOE01V1dXUnphbEVpTUQtSkhwSHlUeUVqb0JrcWFTdGRkeGpVZnB5aXdST255Vkk?oc=5",
-      "published": "2026-11-25T11:58:15+00:00",
-      "source": {
-        "name": "gesundheit adhoc",
-        "url": "https://www.gesundheit-adhoc.de"
-      }
-    },
-    {
-      "id": "075a40db361f",
-      "title": "Medikamente auf Reisen: Das darf ins Handgepäck - ADAC",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmdDVl81RGdjdDZRNXNXSlRFTVhOSVpSQUlwUTlUelB6bnNFcVFRV09lQ2czNTdja0RsNHJVck00Y2hFVHZUM3kyaTRWOVZXWHQ0M182TVJrcGNGcUxtS1pFaU8wczRRRFRycTVmZnFmWE1lQ2g1eVVNekNQd3pSWWFHMnc1anVBY3plbTNB?oc=5",
-      "published": "2026-10-09T07:00:00+00:00",
-      "source": {
-        "name": "ADAC",
-        "url": "https://www.adac.de"
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -144,13 +124,23 @@
       }
     },
     {
-      "id": "dbd0b1e66753",
-      "title": "ADHS-Medikamente in der Schwangerschaft: Studie sieht kein erhöhtes Entwicklungsrisiko - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnQ4bENOTVpaSHB6QThyc0VGdXpBQmtuRzNoa0Q2RG50aWduNWFCRHVYMnB2WjlOOHlZRERQVU5fZ09Yc3AxeVdyR3I4a0RMdUpXVmxDMjdsZVluUkkzLVc3ZU40UkpXOUZXVGxpMFN2YmF0OW1DQ0llX1lNd3RMLUtCaWhFdV9KU2EtNXgwY2xETzRDY1JDVzNDTnFReDBuRnluS0dLUFlHSXRGa2FmQ3Npb0gzLVBrWUtNeA?oc=5",
-      "published": "2026-11-26T06:00:27+00:00",
+      "id": "6f27fa6514d4",
+      "title": "Kaum Wirkung für Deutschland zu erwarten - gesundheit adhoc",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvMGhuRWg4WFRVZk4tZnppZi1ydGtKSHVTTWhYS082R1ZUOGhsM1dhMnhxNkw0anFZUzMwNi12TW1ZZHlublJxNDFCdExBVmsxOE01V1dXUnphbEVpTUQtSkhwSHlUeUVqb0JrcWFTdGRkeGpVZnB5aXdST255Vkk?oc=5",
+      "published": "2026-11-25T11:58:15+00:00",
       "source": {
-        "name": "Euronews.com",
-        "url": "https://de.euronews.com"
+        "name": "gesundheit adhoc",
+        "url": "https://www.gesundheit-adhoc.de"
+      }
+    },
+    {
+      "id": "9f7c377ed6d2",
+      "title": "MFN-Modell USA: Wie US-Arzneimittelpolitik Innovationen in Europa ausbremst - vfa. Die forschenden Pharma-Unternehmen",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkw5ZTd1QUxfTlBDNjVEc0paTWpvTFpfTE9lOFM3YnhiWnBBREVhRzlMQnRmWDdkREJzVlg3UnZCN2RsTC1aTkhtN19oX2dEYmVLdXk4MXFBUnVGakk3YzVfbjZVQ0E0MUtPN2JZZ08wQ05yaTFLNER1dVYzZEo5UldOVldfQ0lCbGNRWEJZbUg0R3JBaGp6Mm1DTGd2eTYzWE9GV1hvenRGWHhOZXBxMHJMY09GUQ?oc=5",
+      "published": "2026-04-16T07:55:26+00:00",
+      "source": {
+        "name": "vfa. Die forschenden Pharma-Unternehmen",
+        "url": "https://www.vfa.de"
       }
     },
     {
@@ -164,13 +154,13 @@
       }
     },
     {
-      "id": "9f7c377ed6d2",
-      "title": "MFN-Modell USA: Wie US-Arzneimittelpolitik Innovationen in Europa ausbremst - vfa. Die forschenden Pharma-Unternehmen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkw5ZTd1QUxfTlBDNjVEc0paTWpvTFpfTE9lOFM3YnhiWnBBREVhRzlMQnRmWDdkREJzVlg3UnZCN2RsTC1aTkhtN19oX2dEYmVLdXk4MXFBUnVGakk3YzVfbjZVQ0E0MUtPN2JZZ08wQ05yaTFLNER1dVYzZEo5UldOVldfQ0lCbGNRWEJZbUg0R3JBaGp6Mm1DTGd2eTYzWE9GV1hvenRGWHhOZXBxMHJMY09GUQ?oc=5",
-      "published": "2026-04-16T07:55:26+00:00",
+      "id": "aa6ba7bc2e7c",
+      "title": "BMG-Abteilungsleiter Müller: Weitere Einsparungen bei Arzneimitteln möglich - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmNQaURqS2pETWxhb2dpRHRQMFBXRGE4b3dNOTRoVUktSGFHNVlvSnU2eXRkdVpqNzFLalN2amdQYk1MM1dZaS1NcGFqaGNCeHdldFZWRXdScVppN3NlZXoyZjZwdmZ2MTZxOTNjY0hROVZMNDdEcUNkdlQwb2tvMWMwdWkxNksxLTZPU1JDUTlCM19ZN0pENVNB?oc=5",
+      "published": "2026-11-05T08:00:00+00:00",
       "source": {
-        "name": "vfa. Die forschenden Pharma-Unternehmen",
-        "url": "https://www.vfa.de"
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -194,16 +184,6 @@
       }
     },
     {
-      "id": "7ab83620f961",
-      "title": "Brustkrebs: Neuer Wirkstoff könnte Rückfälle verhindern - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FscER0aVV6WmJNSU9FdHNRZHRMR2twREFVaTUwSUNPR1FvZklTNnhZUTZhanpvd1BLa09GVjM4MUpKUkRNYkVxRmpGYUYwSTY4b3VpTWVVUXZubnp6ZVI5alRscjZOcHMzaDV6QlBCLWRXakktX3N4MFpUOFdMT3BmWFZmc29wR3VOTTdpX2c2c0hhVjM1bw?oc=5",
-      "published": "2026-11-26T14:32:42+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "647f3daa3d4a",
       "title": "»Wir müs­sen Voll­dampf ma­chen bei dem Thema Prä­ven­ti­on« - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam45LUNnenBtQ0JRZVB3OXczdml3RklCYmliQkVQWWRNV2t3Z0R0LWFLZzdLbEJCUWpmcllxbkNHYW40d3paU2VPQk1SVGxjSUNCVGpCbDl3Ylc1YnhLNExaS2dUVGVmbFNlNENWclM5TnhSblpvTW5TU094OFdVNWtBZnY0UWZBRW9PemNfRXVPak5iVnUzS29UdVdaanZDNER3?oc=5",
@@ -211,6 +191,16 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
+      }
+    },
+    {
+      "id": "7ab83620f961",
+      "title": "Brustkrebs: Neuer Wirkstoff könnte Rückfälle verhindern - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FscER0aVV6WmJNSU9FdHNRZHRMR2twREFVaTUwSUNPR1FvZklTNnhZUTZhanpvd1BLa09GVjM4MUpKUkRNYkVxRmpGYUYwSTY4b3VpTWVVUXZubnp6ZVI5alRscjZOcHMzaDV6QlBCLWRXakktX3N4MFpUOFdMT3BmWFZmc29wR3VOTTdpX2c2c0hhVjM1bw?oc=5",
+      "published": "2026-11-26T14:32:42+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -224,26 +214,6 @@
       }
     },
     {
-      "id": "aa6ba7bc2e7c",
-      "title": "BMG-Abteilungsleiter Müller: Weitere Einsparungen bei Arzneimitteln möglich - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmNQaURqS2pETWxhb2dpRHRQMFBXRGE4b3dNOTRoVUktSGFHNVlvSnU2eXRkdVpqNzFLalN2amdQYk1MM1dZaS1NcGFqaGNCeHdldFZWRXdScVppN3NlZXoyZjZwdmZ2MTZxOTNjY0hROVZMNDdEcUNkdlQwb2tvMWMwdWkxNksxLTZPU1JDUTlCM19ZN0pENVNB?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
-      "id": "cc48cf7b6a24",
-      "title": "EFPIA schlägt Zugang zu Arzneimitteln unmittelbar nach der Zulassung vor – zu von den Herstellern festgelegten Einführungspreisen und mit vorübergehender Erstattung - Informat.ro",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOQ0R5UmdaSVFjaFNzQWdLTkhDdkVmVkxiZFZVSjJ2dkhhalF1WmNuT29YR2dYam9pMXZ5Qk55d0drcXVBdzNYZ3dCZHlMYTF5ZWRzUnE3ZGVtSV8wa2t2T1E3MEs3cG13YnpsSVFqVnNyVGg1MC15NG1ybFBlMkdmelVnSFZ2S2pSTlpGazBKUU9uX2JqU0IxNndNZTVwQUpJaVowWnVXRVlDa2NuTUJWNDNRWENJWWxYNnMzYzJxdzdtSTdzMDh0YVdhWjZrT2RHV1JFazhVUTNEajFDbW9aOFVVZUdKSzlCNFRramk1cHpZdTFMY2tXUTlkdVFxcTRRRmg1cTJVQTJwZ3phRFZIbFVjd2poUUoxS0tvTjBBSm8?oc=5",
-      "published": "2026-11-28T07:40:25+00:00",
-      "source": {
-        "name": "Informat.ro",
-        "url": "https://informat.ro"
-      }
-    },
-    {
       "id": "d3c8e33fb113",
       "title": "SPD-Veranstaltung: ABDA kritisiert Missstände bei Arzneimittelzuzahlungen - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3plenZqam5qS1R0MUM0cGtNclY0ZFhGRTFwV2lVNmluLXRqOWp6V1pyVHE0TmRPNHJfbXBiTUh0VEN4Mm9lcG5rOW8zYUFSZHluaHNfZjk5andvSDU0ZUtyNXdQSXNkc2lHVDMtYnhSYTMyRlNZQm5YekR0cklwSHc5N3VrLUxiMlVXejlhVUk5OWpPOUt2ZVdjM3BBb0VCQWZiYQ?oc=5",
@@ -251,16 +221,6 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
-      "id": "c1f5975f61ef",
-      "title": "Medikamente am Steuer: Diese Risiken sollten Sie kennen - ADAC",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmpja0wzXzlUT1pGUElueXYxaHZfZ0RPOGpYTmFRN003aUVadXJFaEVxNGcyQXBVMFl5V0QxeDBPLTlvNXF6WHVBdmZxWU5qaWU5c1FlMVdKcnJ3eGFXWHdET3VzV0FVXzBUeV83dG9TTnIyVldUN2FfMExpMWdqek5jSG5VUTl0QmdTaw?oc=5",
-      "published": "2026-07-03T07:00:00+00:00",
-      "source": {
-        "name": "ADAC",
-        "url": "https://www.adac.de"
       }
     },
     {
@@ -274,16 +234,6 @@
       }
     },
     {
-      "id": "f31f3f02b988",
-      "title": "Traphaco unterhält 14 Anbaugebiete für Heilkräuter, die den WHO-Standards entsprechen. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02cV8yLVVUcUhJRWg2R2hKNGIyLUNnVFJtMUFiTDZEZlphWnAzUmJVTTczeWc2RHk5d2g2aXFFM1NfUUZwQm9JWFpyRGplVHpvWjFVWGZ0NXc4NEt3cnoxX2FqVnQxOWFaWm9DNEI2MFBXS3VVRy1RQWJVVk5DMlU?oc=5",
-      "published": "2026-11-28T10:39:13+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
       "id": "888d7d553972",
       "title": "Gesundheit: Tabletten aus dem 3D-Drucker - Wie funktioniert das? - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUU0aE82REdQd1J5MTdaX2xoUVRCYllLMVRaWFY4YXVQR1FMdWp0YVBSUW1BSlFxN1pnb29TeEQyNUdKZWtCdWFoZEgtNTZEREh6QklCd1lrZHFKVXRyR0tEV3BTWWExOW1lMEFqUlBXaDVwS0FKYmFhOHZfdWg3R0EwZzdnTlVQY2x3Mlp3?oc=5",
@@ -294,16 +244,6 @@
       }
     },
     {
-      "id": "531193a30857",
-      "title": "Die Vietnamesen nutzen KI, um Krankheiten zu erforschen und Medikamente zu kaufen, machen sich aber weiterhin Sorgen über gefälschte Produkte und hohe Preise. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFc4d2NZbFdna0twMmEtRUNMeVp0TjRpOGlxTi1jWDdyWnpVVWJJbmZxTnBNamdCX3B1cTRPM2lFa3NyUHNWSFBrang1Tll1WFNUcDIySlVKYk1USkpjY29fYTNXV3NtMVBhclRRaWc1V0c3QTNOb2U1RDhvQzNSRW10UmczdGRHYXJFbVQwMXVVZVdtNkFF?oc=5",
-      "published": "2026-11-27T09:30:29+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
       "id": "18e43bd86c69",
       "title": "Wahlen Mecklenburg-Vorpommern: Linke will Versandhandel von Medikamenten unterbinden - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmVfS05qQ0xQeGNrajNHX2RLQWtVZlVqVlFPdG9NMmp0U2pyWE1PWTdnLXBDV2loMDJKR2MwZzdEWlY4bnlCMHQxeXp4SlFTN0hiMDhxR0dqYU1ZcDBOZ2Nrczd0ZVVXanBKcmlfRmZxOVpMalRJWlJ1SG5RODU0dFlmYm1vdkJoakVpRU0wcVg1Mk1OYWdleV9Sc1U5VW53a1E?oc=5",
@@ -311,6 +251,16 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
+      }
+    },
+    {
+      "id": "531193a30857",
+      "title": "Die Vietnamesen nutzen KI, um Krankheiten zu erforschen und Medikamente zu kaufen, machen sich aber weiterhin Sorgen über gefälschte Produkte und hohe Preise. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFc4d2NZbFdna0twMmEtRUNMeVp0TjRpOGlxTi1jWDdyWnpVVWJJbmZxTnBNamdCX3B1cTRPM2lFa3NyUHNWSFBrang1Tll1WFNUcDIySlVKYk1USkpjY29fYTNXV3NtMVBhclRRaWc1V0c3QTNOb2U1RDhvQzNSRW10UmczdGRHYXJFbVQwMXVVZVdtNkFF?oc=5",
+      "published": "2026-11-27T09:30:29+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -334,26 +284,6 @@
       }
     },
     {
-      "id": "14409853b86a",
-      "title": "Darmflora nach Antibiotika: Zwei Experten erklären, was jetzt hilft - oekotest.de",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFJMTG9QUkN5bHZBc0tSUmg1eTZZS2hHMWdLY0V0OXQ4a0xvOFZmUjBRb0RXSnh0SFhnODlaYVhGLTBsbnZpdF8yd1c4SVN2NnRoMloyRHF2SEoydWU4ZGZTY2tPYV9yanF3YldmMzRFcC0yZzJZTnpoN2R6Vnh6VThGUGluMDlLWWNPM01PZ05SaENOcUdDdk1pU3VRNDAwWlpVYTdVUEVXck9OV3BobnJpYVhycE5GWUdWanVnLXJleVRLSUE?oc=5",
-      "published": "2026-11-26T15:42:52+00:00",
-      "source": {
-        "name": "oekotest.de",
-        "url": "https://www.oekotest.de"
-      }
-    },
-    {
-      "id": "c2953a18a056",
-      "title": "Selbstmedikation mit Magnesium anstelle von Blutdruckmedikamenten: Dieser Fehler kann für Patienten ein Schlaganfallrisiko darstellen. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1pULWoxd1FfdVhFWl9MS2lKQlZNSk5CdDMxRTNZd0VPU19OaFo3RldjaXNlUkdTMm4xRUVhZUZiaE16MFhkZG5CazQzanBHeFBHellUa3duQzlmaHVDa1FiQTN5TkNPVGFEUEpBYkNCbnVuWm9GV1h1d3JLXzFBblNmQVBlb1FveWNFeV9FRHlQVlN4YzVHOUI1Tzh3cnpFOGJ3OXpxTFMyWjM2VnZ1TA?oc=5",
-      "published": "2026-11-28T06:12:19+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
       "id": "0d1c92b92378",
       "title": "Apotheken legen Fünf-Punkte-Plan für eine sichere Arzneimittelversorgung vor - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORnlkOGZudXJ0Ri10MmJYREtUMWsyTl92MGlzT050VU52cjVjZEkyMkdzRVUwMENMalRpaXVSQTlFWTNWY1pZVnR3Tk0tS2pNWm1YeFNBYkdzZWlIUE1rQWZRRFVRanpwdkJPdFlzNGkxcmlJQ0NYTi1jOEFpa2IxUjJ3MXZlWWhvQ2J3X2RMRHBaTnNYNl9BVW5FcXR0QVQtd0tLUFpoRmNHaFI3ZXZIWV9VWEY?oc=5",
@@ -371,16 +301,6 @@
       "source": {
         "name": "SZ.de",
         "url": "https://www.sueddeutsche.de"
-      }
-    },
-    {
-      "id": "c9e4ee8dd956",
-      "title": "17 von 17 fallen durch: Nahrungsergänzungsmittel schockiert bei Öko-Test - Utopia.de",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVJtZllDRHNoZVUteTRRS3BhaUNPWGFQRU5BWFRCS013aVZIYUdxTF82TllGcVZDQmlCVUI3X2dxS0IzYnkwdjBhb0tIVEhUaWtKdW4zRGVzYnQyaXpjXy1lbkhmZXFGRVRrUmlORWFoSTRzQXNLQnl4ZTdNenF0ZzIxQlBlR1EyMEVsdDBNVVExVmR3SUtBSzNPb0lfOW9PVVZlYnkzT0FnVktuOUE?oc=5",
-      "published": "2026-11-23T12:47:32+00:00",
-      "source": {
-        "name": "Utopia.de",
-        "url": "https://utopia.de"
       }
     },
     {
@@ -484,6 +404,16 @@
       }
     },
     {
+      "id": "f31f3f02b988",
+      "title": "Traphaco unterhält 14 Anbaugebiete für Heilkräuter, die den WHO-Standards entsprechen. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02cV8yLVVUcUhJRWg2R2hKNGIyLUNnVFJtMUFiTDZEZlphWnAzUmJVTTczeWc2RHk5d2g2aXFFM1NfUUZwQm9JWFpyRGplVHpvWjFVWGZ0NXc4NEt3cnoxX2FqVnQxOWFaWm9DNEI2MFBXS3VVRy1RQWJVVk5DMlU?oc=5",
+      "published": "2026-11-28T10:39:13+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
       "id": "bab8b3b3adf3",
       "title": "Medikamente mögen keine Hitze - Ihre Vorsorge",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORjNQbHBlSERZOEZTSDAxdGVWUndXLVFTRmtPQ1J0djlReV9xQkdqUGFjdklRSjlsc2dxSnBBSnpzTEl6ZW53LXFGOWlXSVAxWnZ4NWk3UGw2OTRiNjlMSGN2VFg3XzlsczhsdEdDX0dfSjY1aDlvSXE5cXQ3Q3hDOF9zRW9xWEEweXc?oc=5",
@@ -494,13 +424,13 @@
       }
     },
     {
-      "id": "e2d92db64135",
-      "title": "Blutdrucksenker im Alter: Studie wägt Nutzen gegen Sturzrisiko ab - T-Online",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHkwNUpVeDhDUkRmUHJ5bk1KM3JMRWNCczBFNXJYcXo3VzlLbEUwU1ByUFg5RTl6bUNEbThvWkJ1WHdVMERzdGJGRVo0WFNWeTNqV3hhVVcwdEdVZWdRYkNWMGU4UHczdkJpbjZib3RfRUtwSFpmNVZVXzZDWExGNmN6d09LeVBUblpDX2xTM2Jpd1pvYVAxN3YwRl81WWVyeEF0bUNmcE9LZlFjMkhwWXlBb3Atal93azZJeldGRHhXSURMZGk0eDMydw?oc=5",
-      "published": "2026-11-24T17:22:17+00:00",
+      "id": "3ebb0c2080d6",
+      "title": "Betriebsfähigkeit: Lageso mahnt Apotheken zu Temperaturkontrollen - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEM4X295eTdhRHlSR0k5S0MwMm1pSnZhamI1OWFaMGJnaURSLU5fdnB4aVJBNHRVd1RmMzdkM3ZUTk84ekFWUDhtT1pURUVMeFlnV3pRNTFfb0N2eFd6MHpPX1pQa0x4RnRneURZenNEQ0k0NDQxVWdEcW9XdkcwVTdFX3dvcU1zWEZCaFVsbjQ0V2cwVjRUbg?oc=5",
+      "published": "2026-07-02T07:00:00+00:00",
       "source": {
-        "name": "T-Online",
-        "url": "https://www.t-online.de"
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -514,13 +444,13 @@
       }
     },
     {
-      "id": "3ebb0c2080d6",
-      "title": "Betriebsfähigkeit: Lageso mahnt Apotheken zu Temperaturkontrollen - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEM4X295eTdhRHlSR0k5S0MwMm1pSnZhamI1OWFaMGJnaURSLU5fdnB4aVJBNHRVd1RmMzdkM3ZUTk84ekFWUDhtT1pURUVMeFlnV3pRNTFfb0N2eFd6MHpPX1pQa0x4RnRneURZenNEQ0k0NDQxVWdEcW9XdkcwVTdFX3dvcU1zWEZCaFVsbjQ0V2cwVjRUbg?oc=5",
-      "published": "2026-07-02T07:00:00+00:00",
+      "id": "c2953a18a056",
+      "title": "Selbstmedikation mit Magnesium anstelle von Blutdruckmedikamenten: Dieser Fehler kann für Patienten ein Schlaganfallrisiko darstellen. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1pULWoxd1FfdVhFWl9MS2lKQlZNSk5CdDMxRTNZd0VPU19OaFo3RldjaXNlUkdTMm4xRUVhZUZiaE16MFhkZG5CazQzanBHeFBHellUa3duQzlmaHVDa1FiQTN5TkNPVGFEUEpBYkNCbnVuWm9GV1h1d3JLXzFBblNmQVBlb1FveWNFeV9FRHlQVlN4YzVHOUI1Tzh3cnpFOGJ3OXpxTFMyWjM2VnZ1TA?oc=5",
+      "published": "2026-11-28T06:12:19+00:00",
       "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -541,6 +471,16 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "e2d92db64135",
+      "title": "Blutdrucksenker im Alter: Studie wägt Nutzen gegen Sturzrisiko ab - T-Online",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHkwNUpVeDhDUkRmUHJ5bk1KM3JMRWNCczBFNXJYcXo3VzlLbEUwU1ByUFg5RTl6bUNEbThvWkJ1WHdVMERzdGJGRVo0WFNWeTNqV3hhVVcwdEdVZWdRYkNWMGU4UHczdkJpbjZib3RfRUtwSFpmNVZVXzZDWExGNmN6d09LeVBUblpDX2xTM2Jpd1pvYVAxN3YwRl81WWVyeEF0bUNmcE9LZlFjMkhwWXlBb3Atal93azZJeldGRHhXSURMZGk0eDMydw?oc=5",
+      "published": "2026-11-24T17:22:17+00:00",
+      "source": {
+        "name": "T-Online",
+        "url": "https://www.t-online.de"
       }
     },
     {
@@ -594,16 +534,6 @@
       }
     },
     {
-      "id": "5fd73dc2932c",
-      "title": "Menschen und Arzneimittel: Hitze gefährdet alle - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOVJuZkZFZTdsNFlWTmNONVQxN2ZFbnh0M045WmxqeGV6cHZ4Z1c4Z2xnYjkwUXNUcTJvWkptS0NHUUxocGIwZm04ejc3TFM2ZU5hNmtlZUtjQ2VTMWwtcEtRX0YxSXdCcE5UY252Z2dHWURtVGxn?oc=5",
-      "published": "2026-05-27T07:00:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "01a67b85e33b",
       "title": "EU-Gesundheitskommissar prüft Folgen von Trumps Preisdruck auf Medikamente - Euronews.com",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcFliSVZSNlg1cVdjU1p0WVFhUkM4b0FGR1ZaNTJINFFpRUNRV2pkTWVVQXBrUUt0QTNqQmpXTFNhRDB4eEE5dXpaaXR6MmMzZm52RjhlVW1rc200dGMyWjBnVnFkcUVfV042VmFmdHRyNXItOUItWDlWZHJFR3hGd0NQZC1HdE1NOC1IT0d4eEhqY3F4czVGRVRscElSb01pakMzLWZfQXdrOHVLZkE?oc=5",
@@ -611,6 +541,16 @@
       "source": {
         "name": "Euronews.com",
         "url": "https://de.euronews.com"
+      }
+    },
+    {
+      "id": "5fd73dc2932c",
+      "title": "Menschen und Arzneimittel: Hitze gefährdet alle - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOVJuZkZFZTdsNFlWTmNONVQxN2ZFbnh0M045WmxqeGV6cHZ4Z1c4Z2xnYjkwUXNUcTJvWkptS0NHUUxocGIwZm04ejc3TFM2ZU5hNmtlZUtjQ2VTMWwtcEtRX0YxSXdCcE5UY252Z2dHWURtVGxn?oc=5",
+      "published": "2026-05-27T07:00:00+00:00",
+      "source": {
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -661,16 +601,6 @@
       "source": {
         "name": "NDR.de",
         "url": "https://www.ndr.de"
-      }
-    },
-    {
-      "id": "1b4cab1f2b2f",
-      "title": "Abnehmspritzen Ozempic, Wegovy und Mounjaro auf Kassenkosten? Eine... - DiePresse.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWVFZnVpdnpYVHBGRUI1TGdMYTdCcVlsRDJwRUpmbHBfbHUwZmVCZjJwMGNFbldXTWU2ZHNDdVR3QkxvTm1xQzB6eERWelBiZnZ6dkgwTVdsV3JNeDA4VFRZOFpKV1Q5SVJ5SEdRWlNucmQtdjIxVW83am55SWxzNUJwTk4wa1lkZFY4NHZVRGo2cFJraURDQkxvM3U4d2RndjJSTEdn?oc=5",
-      "published": "2026-11-24T15:00:58+00:00",
-      "source": {
-        "name": "DiePresse.com",
-        "url": "https://www.diepresse.com"
       }
     },
     {
@@ -874,6 +804,16 @@
       }
     },
     {
+      "id": "e386e3262c52",
+      "title": "Wenn Medikamente die Haut lichtempfindlich machen - Lippische Landes-Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnlXNnVCQ1FNUEN0Skd0SUtmdWxENEUyT2FEdVRjVGdUTEI0bDBPUWdtUnF0bGJFZnVWSVQyY0dGSFJBNE9ZS3FKVmdJS2RjaVRzMkdBbWx6YmJKZ0lVTThSU3phMU1DQU5veThrZDl0dmZQdW5fRy1CZDBGdV8zXzlwMFFrWmMxX1hDeE1HV09JdlZoUXhkczhDdi1yLVdaSzNv?oc=5",
+      "published": "2026-08-17T07:00:00+00:00",
+      "source": {
+        "name": "Lippische Landes-Zeitung",
+        "url": "https://www.lz.de"
+      }
+    },
+    {
       "id": "238d627fd5b2",
       "title": "Mounjaro zum Abnehmen: Expertin warnt vor Risiken für Gesundheit, Haut und Haare - Frankfurter Rundschau",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekhkdTRkanJIdWVpUWJha2UtdnE1SzFSMGVVeXR2YXBzcVNRMEFVWkdWQm1rWVVNSXZLQVZ3c3VYMjhJdmV4bGtDUklPZlZ1Rno4X1hhbXhUdDFWdHVTcUw0bUxtZTl4UzFKM1FUdGFpNGZVYjBfZklpU2xZTFluUXRXZXhLVU43cXRxUkdTaHJUcFJKVXFwTXdRYW4zWE1KaUMwUU82dkFtODJuLTBnZVJIWGJSZXZtbWwxTS1B?oc=5",
@@ -954,6 +894,16 @@
       }
     },
     {
+      "id": "94dbd56bb433",
+      "title": "Medikamente, Zähne, Krankenhaus: Diese Mehrkosten könnten bald auf Patienten zukommen - CHIP",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcy1jSnhpbTFGMzQwRnV3X0c3cEw3OHl4MUpBd1poVXNwYllrTF9lRnJLVGkyS1F0TExBMzM0aG1tS2tCaGVRa2hYR05HV0R4cXJ6QmVPZ3hvX0ZvVVdLWGQzQWVLZ1pFRTdOZDY5TEY2Q3VtM0xoTjl5akRkVW5vQ1BXODVvbG1XaXF3WFRwSGRvejJzZXotSnNtLUZfaWhEbkRSTENaTk5id1JtUGlicXRWMW1raGJJX0lkbjRxYlNLZFpXTXIxZFJ4YjB4d2hLUzVhSl9jY09PLW1JZXZURnBJN0NEU0xqM3o0R2h0dGNjUU5QVFdEMmVDZEdPTXc?oc=5",
+      "published": "2026-04-01T07:00:00+00:00",
+      "source": {
+        "name": "CHIP",
+        "url": "https://www.chip.de"
+      }
+    },
+    {
       "id": "b9ca65e5a941",
       "title": "Marktbericht: dm steigt in den Gesundheitsmarkt ein - tagesschau.de",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0RWVjQ1MFJ3RDJCdFRnZ3Z1RUU4YThkS1F2bnowNnZBQWk1QlIxdWNtMFN6a19KWWlhTnFyVUNRSGNLanRyR01ZM0lxSG1HRFBqQ3l3QXBMR1F6UU43X29oLTZEODQ1TktKWmhOVVR4YW10YWY1Qm5JZlZoLU8tMlhDYw?oc=5",
@@ -1001,6 +951,56 @@
       "source": {
         "name": "Springer Nature Link",
         "url": "https://link.springer.com"
+      }
+    },
+    {
+      "id": "d6702eea68c6",
+      "title": "Intimgesundheit der Frau: Arzneimittel der Selbstmedikation richtig anwenden - Presseportal",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYWlNEMVdKV0JFOGp6aTR3NHotVFlWc1pUajJ6WVc0SVVLNmo5c2otX0tmbnF3QmhvNFlQS2FJNkwzejFfeXU2a1U1d2ZPSzgwMHdVSThrbw?oc=5",
+      "published": "2026-03-06T08:00:00+00:00",
+      "source": {
+        "name": "Presseportal",
+        "url": "https://www.presseportal.de"
+      }
+    },
+    {
+      "id": "8d1fc40266cd",
+      "title": "2025: Höchster Stand von Aufnahmen neuer Medikamente in die Spezialitätenliste - Bundesamt für Gesundheit BAG",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HMEFNZWpPYzRReWJNTkhGRk11RnNpblJQVjNEdE1ISllXWlNUWk4yZFpWclRTOUl0M3ZJTXhSNmpMdEtuVkVWVnV3aEJXdWxld0l3dUVkdGszYnVuNEFxbldsSXNJamc?oc=5",
+      "published": "2026-01-30T08:00:00+00:00",
+      "source": {
+        "name": "Bundesamt für Gesundheit BAG",
+        "url": "https://www.bag.admin.ch"
+      }
+    },
+    {
+      "id": "e7fc237accfb",
+      "title": "Medikamente im DM-Drogeriemarkt – Apotheken laufen Sturm - STERN.de",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMG5SMnM4aXU5czJ1S2dnUzdMeFBmb3IxQVBKWGVvcVB0eUJQUjkxRU00RHEtQlRjVU1EM0Z2WF95SG85WDJPSjVNcjRTWFM1OHVXNm5pdVAxZGtDcHJTSXFpSDAtdUstM0JISWRKcEI5OXRXZ2hXSzQ3cFJqb0g5N0ZRajJtY21JUmRNNmZweXg1bEpuOXc0Rk9CNENaMHNOYTc4OGtjZw?oc=5",
+      "published": "2025-12-16T08:00:00+00:00",
+      "source": {
+        "name": "STERN.de",
+        "url": "https://www.stern.de"
+      }
+    },
+    {
+      "id": "054c2beef78c",
+      "title": "Marktgröße, Marktanteil für natürliche Gesundheitsmedikamente | Prognose [2034] - Fortune Business Insights",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9jWnMyZy1ubkhPQXFmQ1dzUmtCU0V4X0dTMlEzZnpVeEVnVmxNU0VweEJsR2hNakhlN0JxRk9kMVVhVFZFNWhpXzhtR2g3cTdRQVM5d1lON25zT1FXV3hJNlJ1dDY5R2JUUld0UGRadUs4aFM5elJ6Z0RqX3BFS1ZEcERJUUh0MldhbVRybzN6anhOZnRHMw?oc=5",
+      "published": "2026-10-26T07:00:00+00:00",
+      "source": {
+        "name": "Fortune Business Insights",
+        "url": "https://www.fortunebusinessinsights.com"
+      }
+    },
+    {
+      "id": "08d257ba8207",
+      "title": "Hessisches Landesamt für Gesundheit u. Pflege / Zoll FFM - 1000 Pillen Zopiclon aus Indien - Freispruch statt Geldstrafe - Anwalt.de",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZDlsbHlFWmE2ZHVlRGlObHE5ek82dWFyd2IxWDlObUdVTTlUZ0dVYWQwYjNpVzNlRHEwbTNxeHZlMUMzelpUWkRWQWhPaGhvSUNzRk82dkxHeG9FLS01a09DNFJHZW1oMXB4dnJvbjFhWkl0dzRvaGFtdkJUYk1XQS1wYnFLcnBEVWxlRUpXR1ZISGM5c1NkWGZ3Vk5jSUcxM255SjI5bllnMDFfeV8zNlZMeVJjZmw5eG4tRVJsOXVENktFelJtVnFsdFFGUjJ4eVF6clZtZC1jVHk1X1EwNWdhLXA0VmdyenNEcm9VUGtuZw?oc=5",
+      "published": "2026-01-12T08:00:00+00:00",
+      "source": {
+        "name": "Anwalt.de",
+        "url": "https://www.anwalt.de"
       }
     }
   ]
