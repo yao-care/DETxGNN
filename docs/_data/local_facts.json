@@ -21,11 +21,11 @@
   "items_current": 961
  },
  "reviews": {
-  "records": 786,
+  "records": 788,
   "pages": 438,
   "public_pages_with_records": 433,
   "by_action": {
-   "correct": 381,
+   "correct": 383,
    "mechanism": 405
   }
  },
@@ -231,6 +231,18 @@
  },
  "recent_reviews": [
   {
+   "t": "Sodium Oxybate",
+   "u": "/drugs/sodium-oxybate/",
+   "s": "Begründung: „gültige Zulassung, im Handel“ → zentrale EU-Zulassung zurückgezogen",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "Pertuzumab",
+   "u": "/drugs/pertuzumab/",
+   "s": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo, Pebrilzo",
+   "d": "2026-11-30"
+  },
+  {
    "t": "Ruxolitinib",
    "u": "/drugs/ruxolitinib/",
    "s": "„Beide Zulassungen sind gültig“ → nicht alle gültig (Ruxolitinib Krka: nur CHMP-Gutachten)",
@@ -246,12 +258,6 @@
    "t": "Filgrastim",
    "u": "/drugs/filgrastim/",
    "s": "„Alle sieben Zulassungen sind gültig (7 von 7)“ → nicht alle gültig (Neuzafy: nur CHMP-Gutachten)",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Pertuzumab",
-   "u": "/drugs/pertuzumab/",
-   "s": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo; Pebrilzo nur CHMP-Gutachten",
    "d": "2026-11-25"
   },
   {
@@ -367,15 +373,21 @@
    "u": "/drugs/carprofen/",
    "s": "„nur veterinärmedizinisch zugelassen war“ → „nur veterinärmedizinisch zugelassen ist“",
    "d": "2026-11-24"
-  },
-  {
-   "t": "Bupropion",
-   "u": "/drugs/bupropion/",
-   "s": "„Bupropion war in Deutschland bzw. der EU als Bestandteil des Kombinationspräpara“ → „Bupropion ist in der EU…",
-   "d": "2026-11-24"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Sodium Oxybate",
+   "u": "/drugs/sodium-oxybate/",
+   "s": "Begründung: „gültige Zulassung, im Handel“ → zentrale EU-Zulassung zurückgezogen",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "Pertuzumab",
+   "u": "/drugs/pertuzumab/",
+   "s": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo, Pebrilzo",
+   "d": "2026-11-30"
+  },
   {
    "t": "Ruxolitinib",
    "u": "/drugs/ruxolitinib/",
@@ -395,12 +407,6 @@
    "d": "2026-11-25"
   },
   {
-   "t": "Pertuzumab",
-   "u": "/drugs/pertuzumab/",
-   "s": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo; Pebrilzo nur CHMP-Gutachten",
-   "d": "2026-11-25"
-  },
-  {
    "t": "Tolfenamic Acid",
    "u": "/drugs/tolfenamic-acid/",
    "s": "Entfernt: „, da das Präparat in Deutschland nicht mehr zugelassen ist“",
@@ -416,12 +422,6 @@
    "t": "Serine",
    "u": "/drugs/serine/",
    "s": "„die unter dem Handelsnamen Maapliv für die Behandlung der Ahornsirupkrankheit (M“ → „die als Bestandteil der…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Phenylephrine",
-   "u": "/drugs/phenylephrine/",
-   "s": "„die Schmerzbehandlung nach der Operation zugelassen war.“ → „die Schmerzbehandlung nach der Operation…",
    "d": "2026-11-24"
   }
  ],

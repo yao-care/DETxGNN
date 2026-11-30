@@ -14595,19 +14595,19 @@
    "file": "pertuzumab.md",
    "action": "correct",
    "claim": "Zwei von drei Zulassungen sind gültig.",
-   "replacement": "Gültig sind die Zulassungen Perjeta, Poherdy und Phesgo; für Pebrilzo (EMEA/H/C/006844) liegt bisher nur ein positives CHMP-Gutachten vor. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.",
-   "summary": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo; Pebrilzo nur CHMP-Gutachten",
-   "note": "Laut den EMA-Daten (Stand 2026-11-25) sind Perjeta, Poherdy und Phesgo gültig („Authorised“); für Pebrilzo (EMEA/H/C/006844) liegt nur ein positives CHMP-Gutachten („Opinion“) vor, noch keine Zulassung.",
-   "finding": "證據包 Perjeta、Poherdy、Phesgo Authorised；2026-11-25 補收 Pebrilzo EMEA/H/C/006844（Opinion，事實層算非有效）",
+   "replacement": "Gültig sind die Zulassungen Perjeta, Poherdy, Phesgo und Pebrilzo (EMEA/H/C/006844, zugelassen am 13.11.2026). Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.",
+   "summary": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo, Pebrilzo",
+   "note": "Laut den EMA-Daten (Stand 2026-11-30) sind Perjeta, Poherdy, Phesgo und Pebrilzo (EMEA/H/C/006844, Zulassung am 13.11.2026) gültig („Authorised“).",
+   "finding": "EMA 2026-11-30 版 Pebrilzo 由 Opinion 轉 Authorised（2026-11-13）；證據包 4 張全部有效",
    "sources": [
     {
      "title": "EMA – Medicines output (European public assessment reports)",
      "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-     "accessed": "2026-11-25"
+     "accessed": "2026-11-30"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第五輪人工查核（依原收集規則補收 EMA 現行清單的新集中許可之後，正文張數與狀態對證據包與快照事實層）",
+   "checked": "2026-11-30",
+   "method": "2026-11-30 每週許可證排程擋頁後人工查核（EMA Medicines output 2026-11-30 版：Xyrem EMEA/H/C/000593 Withdrawn，撤回日 2026-09-21；Pebrilzo EMEA/H/C/006844 Authorised，核准日 2026-11-13）",
    "history": [
     {
      "id": "de-lic-20261112-pertuzumab-1",
@@ -14652,6 +14652,28 @@
      "method": "2026-11-12 人工查核（正文張數與狀態對事實層與證據包原始狀態）",
      "retired": "2026-11-25",
      "reason": "依原收集規則補收 EMA 新集中許可後（Pebrilzo EMEA/H/C/006844，Opinion）前版「alle Zulassungen gültig」不再成立，2026-11-25 用戶決定（第五輪）"
+    },
+    {
+     "id": "de-lic-20261112-pertuzumab-1",
+     "drug": "pertuzumab",
+     "file": "pertuzumab.md",
+     "action": "correct",
+     "claim": "Zwei von drei Zulassungen sind gültig.",
+     "replacement": "Gültig sind die Zulassungen Perjeta, Poherdy und Phesgo; für Pebrilzo (EMEA/H/C/006844) liegt bisher nur ein positives CHMP-Gutachten vor. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.",
+     "summary": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo; Pebrilzo nur CHMP-Gutachten",
+     "note": "Laut den EMA-Daten (Stand 2026-11-25) sind Perjeta, Poherdy und Phesgo gültig („Authorised“); für Pebrilzo (EMEA/H/C/006844) liegt nur ein positives CHMP-Gutachten („Opinion“) vor, noch keine Zulassung.",
+     "finding": "證據包 Perjeta、Poherdy、Phesgo Authorised；2026-11-25 補收 Pebrilzo EMEA/H/C/006844（Opinion，事實層算非有效）",
+     "sources": [
+      {
+       "title": "EMA – Medicines output (European public assessment reports)",
+       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第五輪人工查核（依原收集規則補收 EMA 現行清單的新集中許可之後，正文張數與狀態對證據包與快照事實層）",
+     "retired": "2026-11-30",
+     "reason": "EMA 2026-11-30 版 Pebrilzo EMEA/H/C/006844 已核准（Authorised，2026-11-13），前版「Pebrilzo 只有 CHMP 意見」不再成立；2026-11-30 每週排程擋頁後人工查核"
     }
    ]
   },
@@ -26958,6 +26980,56 @@
    ],
    "checked": "2026-11-25",
    "method": "2026-11-25 第五輪人工查核（依原收集規則補收 EMA 現行清單的新集中許可 scripts/add_current_ema_products.py 之後，正文張數與狀態對證據包與快照事實層）"
+  },
+  {
+   "id": "de-lic-20261130-sodium_oxybate-1",
+   "drug": "sodium_oxybate",
+   "file": "sodium_oxybate.md",
+   "action": "correct",
+   "claim": "Diese einzige Zulassung ist gültig. Das Arzneimittel ist in Deutschland im Handel.",
+   "replacement": "Die einzige zentrale EU-Zulassung (Xyrem, EMEA/H/C/000593) ist laut EMA zurückgezogen (seit 21.09.2026). Ob Natriumoxybat in Deutschland über nationale Zulassungen (BfArM) erhältlich ist, geht aus diesen Daten nicht hervor.",
+   "summary": "„Diese einzige Zulassung ist gültig … im Handel“ → zentrale EU-Zulassung Xyrem zurückgezogen (21.09.2026)",
+   "note": "Laut den EMA-Daten (Stand 2026-11-30) ist die zentrale Zulassung von Xyrem (EMEA/H/C/000593) zurückgezogen („Withdrawn“, Datum 21.09.2026). Nationale Zulassungen (BfArM) sind in diesen Daten nicht enthalten; über die Verfügbarkeit in Deutschland wird daher keine Aussage gemacht.",
+   "finding": "EMA 2026-11-30 版 Xyrem Withdrawn（2026-09-21）；證據包本藥唯一一張人用集中許可，事實層 valid 0",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-11-30"
+    },
+    {
+     "title": "EMA – Xyrem (EPAR)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem",
+     "accessed": "2026-11-30"
+    }
+   ],
+   "checked": "2026-11-30",
+   "method": "2026-11-30 每週許可證排程擋頁後人工查核（EMA Medicines output 2026-11-30 版：Xyrem EMEA/H/C/000593 Withdrawn，撤回日 2026-09-21；Pebrilzo EMEA/H/C/006844 Authorised，核准日 2026-11-13）"
+  },
+  {
+   "id": "de-lic-20261130-sodium_oxybate-2",
+   "drug": "sodium_oxybate",
+   "file": "sodium_oxybate.md",
+   "action": "correct",
+   "claim": "In Deutschland besteht eine gültige Zulassung, und das Arzneimittel ist im Handel.",
+   "replacement": "Die zentrale EU-Zulassung (Xyrem) ist laut EMA seit 21.09.2026 zurückgezogen; nationale Zulassungen sind in diesen Daten nicht enthalten.",
+   "summary": "Begründung: „gültige Zulassung, im Handel“ → zentrale EU-Zulassung zurückgezogen",
+   "note": "Nur die Zulassungsaussage in der Begründung wurde korrigiert; die Entscheidung (Hold) und die übrige Begründung bleiben unverändert. Laut den EMA-Daten (Stand 2026-11-30) ist Xyrem (EMEA/H/C/000593) zurückgezogen („Withdrawn“, 21.09.2026).",
+   "finding": "決策理由的許可前提跟新事實相反；決策不動，只改前提",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-11-30"
+    },
+    {
+     "title": "EMA – Xyrem (EPAR)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem",
+     "accessed": "2026-11-30"
+    }
+   ],
+   "checked": "2026-11-30",
+   "method": "2026-11-30 每週許可證排程擋頁後人工查核（EMA Medicines output 2026-11-30 版：Xyrem EMEA/H/C/000593 Withdrawn，撤回日 2026-09-21；Pebrilzo EMEA/H/C/006844 Authorised，核准日 2026-11-13）"
   }
  ]
 }

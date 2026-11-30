@@ -108,11 +108,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Gültig sind die Zulassungen Perjeta, Poherdy und Phesgo; für Pebrilzo (EMEA/H/C/006844) liegt bisher nur ein positives CHMP-Gutachten vor. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+Gültig sind die Zulassungen Perjeta, Poherdy, Phesgo und Pebrilzo (EMEA/H/C/006844, zugelassen am 13.11.2026). Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
 
 <!-- review:begin de-lic-20261112-pertuzumab-1 -->
 
-> **Prüfkorrektur (2026-11-25)**: Ursprünglich stand hier: „Zwei von drei Zulassungen sind gültig.“ Laut den EMA-Daten (Stand 2026-11-25) sind Perjeta, Poherdy und Phesgo gültig („Authorised“); für Pebrilzo (EMEA/H/C/006844) liegt nur ein positives CHMP-Gutachten („Opinion“) vor, noch keine Zulassung. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-11-30)**: Ursprünglich stand hier: „Zwei von drei Zulassungen sind gültig.“ Laut den EMA-Daten (Stand 2026-11-30) sind Perjeta, Poherdy, Phesgo und Pebrilzo (EMEA/H/C/006844, Zulassung am 13.11.2026) gültig („Authorised“). Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261112-pertuzumab-1 -->
 
@@ -169,7 +169,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „und die deutschen Zulassungen sind sämtlich erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-25 | Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo; Pebrilzo nur CHMP-Gutachten | Korrigiert (überarbeitet am 2026-11-25; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-11-30 | Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo, Pebrilzo | Korrigiert (überarbeitet am 2026-11-30; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
 
 <!-- review:end log -->

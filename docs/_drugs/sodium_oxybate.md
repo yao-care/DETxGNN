@@ -105,7 +105,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Diese einzige Zulassung ist gültig. Das Arzneimittel ist in Deutschland im Handel.
+Die einzige zentrale EU-Zulassung (Xyrem, EMEA/H/C/000593) ist laut EMA zurückgezogen (seit 21.09.2026). Ob Natriumoxybat in Deutschland über nationale Zulassungen (BfArM) erhältlich ist, geht aus diesen Daten nicht hervor.
+
+<!-- review:begin de-lic-20261130-sodium_oxybate-1 -->
+
+> **Prüfkorrektur (2026-11-30)**: Ursprünglich stand hier: „Diese einzige Zulassung ist gültig. Das Arzneimittel ist in Deutschland im Handel.“ Laut den EMA-Daten (Stand 2026-11-30) ist die zentrale Zulassung von Xyrem (EMEA/H/C/000593) zurückgezogen („Withdrawn“, Datum 21.09.2026). Nationale Zulassungen (BfArM) sind in diesen Daten nicht enthalten; über die Verfügbarkeit in Deutschland wird daher keine Aussage gemacht. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem).
+
+<!-- review:end de-lic-20261130-sodium_oxybate-1 -->
 
 ---
 
@@ -131,7 +137,13 @@ Zu Warnhinweisen und Gegenanzeigen aus der Fachinformation liegen keine Daten vo
 **Entscheidung: Hold**
 
 **Begründung:**
-Der Vorhersagewert ist sehr hoch, und die Wirkung auf den Tiefschlaf ist biologisch plausibel. Die direkte Evidenz beschränkt sich jedoch auf eine kleine Phase-2-Studie (n=48) ohne vorliegende Ergebnisse. Hinzu kommen erhebliche Sicherheitsbedenken (Missbrauchspotenzial, Atemdepression, zahlreiche Wechselwirkungen). In Deutschland besteht eine gültige Zulassung, und das Arzneimittel ist im Handel. Der Fall ist derzeit eher eine Forschungsfrage als ein Kandidat für die Umsetzung.
+Der Vorhersagewert ist sehr hoch, und die Wirkung auf den Tiefschlaf ist biologisch plausibel. Die direkte Evidenz beschränkt sich jedoch auf eine kleine Phase-2-Studie (n=48) ohne vorliegende Ergebnisse. Hinzu kommen erhebliche Sicherheitsbedenken (Missbrauchspotenzial, Atemdepression, zahlreiche Wechselwirkungen). Die zentrale EU-Zulassung (Xyrem) ist laut EMA seit 21.09.2026 zurückgezogen; nationale Zulassungen sind in diesen Daten nicht enthalten. Der Fall ist derzeit eher eine Forschungsfrage als ein Kandidat für die Umsetzung.
+
+<!-- review:begin de-lic-20261130-sodium_oxybate-2 -->
+
+> **Prüfkorrektur (2026-11-30)**: Ursprünglich stand hier: „In Deutschland besteht eine gültige Zulassung, und das Arzneimittel ist im Handel.“ Nur die Zulassungsaussage in der Begründung wurde korrigiert; die Entscheidung (Hold) und die übrige Begründung bleiben unverändert. Laut den EMA-Daten (Stand 2026-11-30) ist Xyrem (EMEA/H/C/000593) zurückgezogen („Withdrawn“, 21.09.2026). Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem).
+
+<!-- review:end de-lic-20261130-sodium_oxybate-2 -->
 
 **Für das weitere Vorgehen sind folgende Schritte nötig:**
 - Ergebnisse der Studie NCT00383643 (Natriumoxybat vs. Zolpidem vs. Placebo) beschaffen und bewerten
@@ -144,11 +156,13 @@ Der Vorhersagewert ist sehr hoch, und die Wirkung auf den Tiefschlaf ist biologi
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Xyrem (sodium oxybate) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca) |
+| 2026-11-30 | „Diese einzige Zulassung ist gültig … im Handel“ → zentrale EU-Zulassung Xyrem zurückgezogen (21.09.2026) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem) |
+| 2026-11-30 | Begründung: „gültige Zulassung, im Handel“ → zentrale EU-Zulassung zurückgezogen | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem) |
 
 <!-- review:end log -->
 
