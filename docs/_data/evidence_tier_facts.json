@@ -6,8 +6,8 @@
    "L1": 10,
    "L2": 19
   },
-  "with_current": 27,
-  "none_current": 0,
+  "with_current": 26,
+  "none_current": 1,
   "without_data": 2,
   "with_reviews": 28,
   "rows": [
@@ -292,7 +292,7 @@
     "l": "L2",
     "i": "insomnia (disease)",
     "lt": 1,
-    "lv": 1,
+    "lv": 0,
     "r": 3,
     "rs": "Begründung: „gültige Zulassung, im Handel“ → zentrale EU-Zulassung zurückgezogen",
     "x": 0
@@ -331,7 +331,12 @@
     "x": 0
    }
   ],
-  "none_current_list": [],
+  "none_current_list": [
+   {
+    "t": "Sodium Oxybate",
+    "u": "/drugs/sodium-oxybate/"
+   }
+  ],
   "cross": {
    "median_share": 5.5,
    "unique_drugs": 0
@@ -1083,17 +1088,6 @@
     "x": 0
    },
    {
-    "t": "Entacapone",
-    "u": "/drugs/entacapone/",
-    "l": "L5",
-    "i": "PLA2G6-assoziierte Neurodegeneration",
-    "lt": 7,
-    "lv": 7,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": 0
-   },
-   {
     "t": "Filgrastim",
     "u": "/drugs/filgrastim/",
     "l": "L5",
@@ -1270,6 +1264,17 @@
     "x": 0
    },
    {
+    "t": "Entacapone",
+    "u": "/drugs/entacapone/",
+    "l": "L5",
+    "i": "PLA2G6-assoziierte Neurodegeneration",
+    "lt": 7,
+    "lv": 5,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": 0
+   },
+   {
     "t": "Etanercept",
     "u": "/drugs/etanercept/",
     "l": "L5",
@@ -1421,6 +1426,17 @@
     "lv": 4,
     "r": 1,
     "rs": "Entfernt: „Alle vier erfassten Zulassungen sind zentrale europäische Zulassungen (EMA-Nummern) und haben den…",
+    "x": 0
+   },
+   {
+    "t": "Pertuzumab",
+    "u": "/drugs/pertuzumab/",
+    "l": "L5",
+    "i": "ectomesenchymoma",
+    "lt": 4,
+    "lv": 4,
+    "r": 3,
+    "rs": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo, Pebrilzo",
     "x": 0
    },
    {
@@ -1619,17 +1635,6 @@
     "lv": 3,
     "r": 2,
     "rs": "Entfernt: „alle vier Zulassungen sind derzeit gültig“",
-    "x": 0
-   },
-   {
-    "t": "Pertuzumab",
-    "u": "/drugs/pertuzumab/",
-    "l": "L5",
-    "i": "ectomesenchymoma",
-    "lt": 4,
-    "lv": 3,
-    "r": 3,
-    "rs": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo, Pebrilzo",
     "x": 0
    },
    {

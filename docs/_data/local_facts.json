@@ -13,12 +13,12 @@
  "licence_snapshot": "de_licenses.json.gz",
  "licence": {
   "drugs_with_data": 446,
-  "drugs_with_current": 440,
-  "drugs_none_current": 6,
+  "drugs_with_current": 439,
+  "drugs_none_current": 7,
   "drugs_without_data": 23,
   "drugs_partial": 0,
   "items_total": 992,
-  "items_current": 961
+  "items_current": 959
  },
  "reviews": {
   "records": 788,
@@ -161,6 +161,15 @@
    "lv": 0,
    "r": 1,
    "i": "congenital coronary artery anomaly"
+  },
+  {
+   "t": "Sodium Oxybate",
+   "u": "/drugs/sodium-oxybate/",
+   "l": "L2",
+   "lt": 1,
+   "lv": 0,
+   "r": 3,
+   "i": "insomnia (disease)"
   }
  ],
  "no_current_more": 0,
@@ -436,7 +445,7 @@
   },
   "L2": {
    "n": 19,
-   "current": 18
+   "current": 17
   },
   "L3": {
    "n": 18,

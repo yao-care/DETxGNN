@@ -5,7 +5,7 @@ parent: Hohe Evidenz (L1-L2)
 nav_order: 432
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Sodium Oxybate: vorhergesagte neue Indikation Insomnie (Evidenzstufe L2). Ursprüngliche Indikation: Kataplexie"
 monitor_inn: "SODIUM OXYBATE"
 predicted_indications: ["insomnia (disease)", "obsolete neurogenic bladder (disease)", "sleep disorder, initiating and maintaining sleep", "cauda equina syndrome", "Wernicke-Korsakoff syndrome", "restless legs syndrome"]
@@ -50,8 +50,8 @@ Natriumoxybat (Xyrem) wurde ursprünglich zur Behandlung von Kataplexie und Nark
 | Vorhergesagte neue Indikation | Insomnie |
 | TxGNN-Vorhersagewert | 1,0000 |
 | Evidenzgrad | L2 |
-| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
-| Anzahl der Zulassungen | 1 (gültig: 1) |
+| Marktstatus in Deutschland | Zentrale EU-Zulassung (EMA) erloschen (1 von 1) – nationale Zulassungen (BfArM) sind in den hier ausgewerteten Daten nicht enthalten |
+| Anzahl der Zulassungen | 1 (gültig: 0) |
 | Empfohlene Entscheidung | Hold |
 
 ---
@@ -99,7 +99,7 @@ Die Auswahl bezieht sich auf die Arbeiten mit dem engsten Bezug zu Natriumoxybat
 
 | Zulassungsnummer | Produktname | Wirkstoff(e) | Therapeutisches Gebiet (EMA, englisch) | Status |
 |------|------|------|------|------|
-| EMEA/H/C/000593 | Xyrem | sodium oxybate | Cataplexy; Narcolepsy | Gültig |
+| EMEA/H/C/000593 | Xyrem | sodium oxybate | Cataplexy; Narcolepsy | Zurückgezogen |
 
 Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produktname, Wirkstoffe und therapeutisches Gebiet im englischen Original. Nationale Zulassungen (BfArM) und Tierarzneimittel sind in diesen Daten nicht enthalten.
 

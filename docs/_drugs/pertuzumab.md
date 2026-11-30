@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 355
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-25
+last_modified_at: 2026-11-30
 monitor_inn: "PERTUZUMAB"
 predicted_indications: ["ectomesenchymoma", "malignant cutaneous granular cell skin tumor", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma"]
 description: "Pertuzumab: vorhergesagte neue Indikation Ectomesenchymoma (Evidenzstufe L5). Ursprüngliche Indikation: Breast Neoplasms"
@@ -52,8 +52,8 @@ Dafür liegen derzeit **1 klinische Studie** und **20 Publikationen** vor, darun
 | Vorhergesagte neue Indikation | Ectomesenchymoma |
 | TxGNN-Vorhersagewert | 0.9971 |
 | Evidenzstufe | L5 |
-| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 3 von 4) |
-| Anzahl der Zulassungen | 4 (gültig: 3) |
+| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 4 von 4) |
+| Anzahl der Zulassungen | 4 (gültig: 4) |
 | Empfohlene Entscheidung | Proceed with Guardrails |
 
 ---
@@ -102,7 +102,7 @@ Wichtig: Die Studienlage bezieht sich überwiegend auf HER2-positive Kohorten in
 | EMEA/H/C/002547 | Perjeta | pertuzumab | Breast Neoplasms | Gültig |
 | EMEA/H/C/005386 | Phesgo | pertuzumab; trastuzumab | Breast Neoplasms | Gültig |
 | EMEA/H/C/006583 | Poherdy | pertuzumab | Breast Neoplasms | Gültig |
-| EMEA/H/C/006844 | Pebrilzo | pertuzumab | Breast Neoplasms | Noch nicht zugelassen (positives CHMP-Gutachten) |
+| EMEA/H/C/006844 | Pebrilzo | pertuzumab | Breast Neoplasms | Gültig |
 
 Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produktname, Wirkstoffe und therapeutisches Gebiet im englischen Original. Nationale Zulassungen (BfArM) und Tierarzneimittel sind in diesen Daten nicht enthalten.
 
