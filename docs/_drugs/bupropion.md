@@ -154,8 +154,14 @@ Es gibt eine abgeschlossene, placebokontrollierte Phase-3-Studie sowie weitere S
 - Detaillierte Mechanismusdaten (z. B. aus DrugBank)
 - Prüfung weiterer Phase-3-Studien zur Absicherung des Evidenzgrads
 - Sicherheitsplan für Risikogruppen (Krampfanfälle, Hypertonie, Substanzgebrauch, Essstörungen)
-- Klärung des regulatorischen Weges, da in Deutschland aktuell eine gültige Zulassung besteht (1 von 1)
+- Klärung des regulatorischen Weges
 - Überprüfung der Bupropion-Arme in NCT00061087 sowie der Formulierung in NCT00048360
+
+<!-- review:begin de-lic-20261201s-bupropion-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung des regulatorischen Weges, da in Deutschland aktuell eine gültige Zulassung besteht (1 von 1)“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-bupropion-1 -->
 
 <!-- review:begin log -->
 
@@ -167,6 +173,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „und die deutsche Zulassung ist erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-24 | „Bupropion war in Deutschland bzw. der EU als Bestandteil des Kombinationspräpara“ → „Bupropion ist in der EU als Bestandteil des Kombinationspräparats Mysimba zur Be“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Klärung …, da gültige Zulassung (1 von 1)“ → ohne Begründung | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

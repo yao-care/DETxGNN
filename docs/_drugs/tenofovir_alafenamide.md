@@ -89,13 +89,19 @@ Alle Publikationen sind präklinisch (Tiermodelle).
 
 ## Marktinformationen Deutschland
 
-Alle 8 Zulassungen (zentrale EU-Zulassungen) sind gültig; das Arzneimittel ist im Handel.
+Es handelt sich um zentrale EU-Zulassungen; Anzahl und Status der Zulassungen zeigt die Tabelle unten.
 
 <!-- review:begin de-lic-20261106-tenofovir_alafenamide-1 -->
 
 > **Prüfkorrektur (2026-11-06)**: Ursprünglich stand hier: „Weitere erloschene Zulassungen: Symtuza sowie zwei Viatris-Generika-Kombinationen (Emtricitabin/TAF; Emtricitabin/Rilpivirin/TAF).“ Entfernt: Die Aussage, die Zulassungen seien erloschen, widerrufen oder ungültig, stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261106-tenofovir_alafenamide-1 -->
+
+<!-- review:begin de-lic-20261201s-tenofovir_alafenamide-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle 8 Zulassungen (zentrale EU-Zulassungen) sind gültig; das Arzneimittel ist im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-tenofovir_alafenamide-1 -->
 
 <!-- licenses:begin -->
 
@@ -144,8 +150,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
-| 2026-11-06 | Entfernt: „Weitere erloschene Zulassungen: Symtuza sowie zwei Viatris-Generika-Kombinationen (Emtricitabin/TAF; Emtricitabin/Rilpivirin/TAF)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-11-06 | Entfernt: „Weitere erloschene Zulassungen: Symtuza sowie zwei Viatris-Generika-Kombinationen (Emtricitabin/TAF; Emtricitabin/Rilpivirin/TAF)“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
+| 2026-12-01 | „Alle 8 (zentrale EU-Zulassungen) gültig; im Handel“ → zentrale EU-Zulassungen; Status in der Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

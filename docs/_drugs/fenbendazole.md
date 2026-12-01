@@ -111,7 +111,13 @@ Zu Warnhinweisen und Gegenanzeigen liegen keine Daten vor, und es wurden keine W
 **Entscheidung: Hold (Zurückstellen)**
 
 **Begründung:**
-Für das vorhergesagte Harnblasenkarzinom besteht lediglich eine Modellvorhersage (L5). Für das verwandte Harnblasenneoplasma gibt es nur präklinische Hinweise (L4) ohne Humandaten. Zudem ist keine aktive Zulassung in Deutschland vorhanden, und die Sicherheitsdaten fehlen. Das Thema eignet sich als präklinische Forschungsfrage, vor allem zur intravesikalen Anwendung.
+Für das vorhergesagte Harnblasenkarzinom besteht lediglich eine Modellvorhersage (L5). Für das verwandte Harnblasenneoplasma gibt es nur präklinische Hinweise (L4) ohne Humandaten. Zudem ist in den EMA-Daten keine zentrale Zulassung als Humanarzneimittel erfasst, und die Sicherheitsdaten fehlen. Das Thema eignet sich als präklinische Forschungsfrage, vor allem zur intravesikalen Anwendung.
+
+<!-- review:begin de-lic-20261201s-fenbendazole-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist keine aktive Zulassung in Deutschland vorhanden, und die Sicherheitsdaten fehlen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-fenbendazole-1 -->
 
 **Für ein Weiterkommen sind erforderlich:**
 - Sicherheitsdaten aus der Fachinformation (Warnhinweise, Gegenanzeigen) zur Sicherheitsprüfung
@@ -129,6 +135,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-12 | Status der Zulassung (Panacur AquaSol): „erloschen“ → „gültig“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „keine aktive Zulassung in Deutschland“ → keine zentrale Humanarzneimittel-Zulassung in den EMA-Daten | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

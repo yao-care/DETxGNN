@@ -104,7 +104,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Beide Zulassungen (2 von 2) sind gültig; das Arzneimittel ist im Handel.
+<!-- review:begin de-lic-20261201s-tobramycin-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Beide Zulassungen (2 von 2) sind gültig; das Arzneimittel ist im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-tobramycin-1 -->
 
 ---
 
@@ -125,7 +129,13 @@ Für die Packungsbeilage liegen in den zusammengestellten Daten keine Warn- und 
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich nur auf indirekte Evidenz (Fallberichte, In-vitro-Daten) ohne klinische Studien (Evidenzniveau L4). Hinzu kommt ein Sicherheitssignal zur Hornhautepithel-Toxizität. Das Arzneimittel ist im Handel; beide Zulassungen (2 von 2) sind gültig.
+Die Vorhersage stützt sich nur auf indirekte Evidenz (Fallberichte, In-vitro-Daten) ohne klinische Studien (Evidenzniveau L4). Hinzu kommt ein Sicherheitssignal zur Hornhautepithel-Toxizität. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-tobramycin-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist im Handel; beide Zulassungen (2 von 2) sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-tobramycin-2 -->
 
 **Für ein Weiterkommen sind folgende Punkte erforderlich:**
 - Fachinformation mit Warnhinweisen und Kontraindikationen auswerten (derzeit blockierende Datenlücke für das Sicherheitsscreening)
@@ -140,11 +150,13 @@ Die Vorhersage stützt sich nur auf indirekte Evidenz (Fallberichte, In-vitro-Da
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

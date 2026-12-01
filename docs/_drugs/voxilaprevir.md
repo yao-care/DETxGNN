@@ -123,7 +123,13 @@ Für Warnhinweise und Gegenanzeigen siehe die Fachinformation.
 **Entscheidung: Hold**
 
 **Begründung:**
-Für die Hepatitis-B-Indikation gibt es keine klinischen Studien, keinen plausiblen Zielstruktur-Zusammenhang und keine Literatur mit anti-HBV-Aktivität. Der hohe Vorhersagewert stammt vom TxGNN-Modell (Deep Learning) und spiegelt möglicherweise Ähnlichkeiten wider, die das Modell zwischen verwandten Erkrankungen gelernt hat, nicht biologische Evidenz. Zudem besteht in Deutschland eine gültige Zulassung (1 von 1), und für HBV stehen bereits etablierte Nukleos(t)id-Analoga zur Verfügung.
+Für die Hepatitis-B-Indikation gibt es keine klinischen Studien, keinen plausiblen Zielstruktur-Zusammenhang und keine Literatur mit anti-HBV-Aktivität. Der hohe Vorhersagewert stammt vom TxGNN-Modell (Deep Learning) und spiegelt möglicherweise Ähnlichkeiten wider, die das Modell zwischen verwandten Erkrankungen gelernt hat, nicht biologische Evidenz. Zudem stehen für HBV bereits etablierte Nukleos(t)id-Analoga zur Verfügung.
+
+<!-- review:begin de-lic-20261201s-voxilaprevir-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem besteht in Deutschland eine gültige Zulassung (1 von 1), und für HBV stehen bereits etablierte Nukleos(t)id-Analoga zur Verfügung.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-voxilaprevir-1 -->
 
 **Für ein Weiterverfolgen wären erforderlich:**
 - Präklinische In-vitro-Daten zur anti-HBV-Aktivität von Voxilaprevir
@@ -134,11 +140,12 @@ Für die Hepatitis-B-Indikation gibt es keine klinischen Studien, keinen plausib
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL3707372 (voxilaprevir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707372) |
+| 2026-12-01 | „gültige Zulassung (1 von 1), und HBV-Analoga verfügbar“ → nur letzteres | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -80,7 +80,13 @@ Derzeit ist keine zugehörige Literatur verfügbar.
 
 ## Marktinformationen Deutschland
 
-Es sind 2 gültige Zulassungen von 2 vorhanden. Das Arzneimittel ist im Handel. Die Zulassungsnummern sind EU-zentrale Zulassungen.
+Die Zulassungsnummern sind EU-zentrale Zulassungen; Anzahl und Status zeigt die Tabelle unten.
+
+<!-- review:begin de-lic-20261201s-plerixafor-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es sind 2 gültige Zulassungen von 2 vorhanden. Das Arzneimittel ist im Handel. Die Zulassungsnummern sind EU-zentrale Zulassungen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-plerixafor-1 -->
 
 <!-- licenses:begin -->
 
@@ -172,6 +178,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Zudem sind beide deutschen Zulassungen erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | "Detaillierte Mechanismusdaten aus DrugBank liegen derzeit nicht vor. Die Beschreibung stützt sich daher auf die Zielstruktur-Daten und die mechanistische Einordnung" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Mozobil (plerixafor) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ed08d2b-5051-46b2-aa37-1d6275bf9003) |
+| 2026-12-01 | „2 gültige von 2; im Handel“ → entfernt; EU-zentrale Zulassungen bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

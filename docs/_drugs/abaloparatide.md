@@ -125,7 +125,13 @@ Für Warnhinweise und Gegenanzeigen bitte die Packungsbeilage beachten; die Date
 **Entscheidung: Hold**
 
 **Begründung:**
-Es gibt weder klinische Studien noch Publikationen; die Vorhersage (Evidenzgrad L5) beruht allein auf dem Score des TxGNN-Modells (Deep Learning), der Ähnlichkeiten widerspiegeln kann, die das Modell zwischen verwandten Erkrankungen gelernt hat, und nicht auf biologischer Evidenz. Ein biologisch plausibler Zusammenhang mit Ösophagusfehlbildungen fehlt. Es besteht 1 gültige Zulassung von 1, das Arzneimittel ist in diesem Land im Handel.
+Es gibt weder klinische Studien noch Publikationen; die Vorhersage (Evidenzgrad L5) beruht allein auf dem Score des TxGNN-Modells (Deep Learning), der Ähnlichkeiten widerspiegeln kann, die das Modell zwischen verwandten Erkrankungen gelernt hat, und nicht auf biologischer Evidenz. Ein biologisch plausibler Zusammenhang mit Ösophagusfehlbildungen fehlt. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-abaloparatide-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es besteht 1 gültige Zulassung von 1, das Arzneimittel ist in diesem Land im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-abaloparatide-1 -->
 
 **Für ein Weiterkommen ist Folgendes erforderlich:**
 - Detaillierte Mechanismusdaten (MOA), z. B. über DrugBank
@@ -145,6 +151,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Die einzige Zulassung ist erloschen (Status: cancelled)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tymlos (abaloparatide) prescribing information, Radius Health, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -113,7 +113,13 @@ Für weitere Sicherheitsinformationen (Warnhinweise, Gegenanzeigen) ist die Fach
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Evidenz für rheumatoide Arthritis stammt aus älteren Studien (1980–1988) und zeigt lediglich eine symptomatische Wirkung im Rahmen des NSAR-Klasseneffekts. Es gibt keine registrierten Studien, die Zulassung in Deutschland ist aufgehoben, und für RA stehen etablierte Therapien zur Verfügung. Der Neuheitswert der Umnutzung ist begrenzt.
+Die Evidenz für rheumatoide Arthritis stammt aus älteren Studien (1980–1988) und zeigt lediglich eine symptomatische Wirkung im Rahmen des NSAR-Klasseneffekts. Es gibt keine registrierten Studien, in den EMA-Daten ist keine zentrale Zulassung als Humanarzneimittel erfasst, und für RA stehen etablierte Therapien zur Verfügung. Der Neuheitswert der Umnutzung ist begrenzt.
+
+<!-- review:begin de-lic-20261201s-carprofen-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es gibt keine registrierten Studien, die Zulassung in Deutschland ist aufgehoben, und für RA stehen etablierte Therapien zur Verfügung.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-carprofen-1 -->
 
 **Für das weitere Vorgehen sind erforderlich:**
 - Sicherheitsdaten aus der Fachinformation (Warnhinweise und Gegenanzeigen) als Voraussetzung für die Sicherheitsprüfung
@@ -141,6 +147,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL1316 (carprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1316) |
 | 2026-11-24 | „nur veterinärmedizinisch zugelassen war“ → „nur veterinärmedizinisch zugelassen ist“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „die Zulassung in Deutschland ist aufgehoben“ → keine zentrale Humanarzneimittel-Zulassung in den EMA-Daten | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

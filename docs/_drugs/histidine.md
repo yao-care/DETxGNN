@@ -90,7 +90,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Diese Zulassung ist gültig; das Arzneimittel ist in Deutschland im Verkehr (1 gültige Zulassung von 1).
+<!-- review:begin de-lic-20261201s-histidine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diese Zulassung ist gültig; das Arzneimittel ist in Deutschland im Verkehr (1 gültige Zulassung von 1).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-histidine-1 -->
 
 ---
 
@@ -108,7 +112,13 @@ Für weitere Sicherheitsinformationen ist die Packungsbeilage heranzuziehen.
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich ausschließlich auf einen hohen Modellwert. Es gibt keine klinischen Studien und keine Literatur zu Histidin bei Gastroparese; in Deutschland besteht 1 gültige Zulassung (von 1) und das Arzneimittel ist im Verkehr.
+Die Vorhersage stützt sich ausschließlich auf einen hohen Modellwert. Es gibt keine klinischen Studien und keine Literatur zu Histidin bei Gastroparese.
+
+<!-- review:begin de-lic-20261201s-histidine-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es gibt keine klinischen Studien und keine Literatur zu Histidin bei Gastroparese; in Deutschland besteht 1 gültige Zulassung (von 1) und das Arzneimittel ist im Verkehr.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-histidine-2 -->
 
 **Für ein Weiterkommen sind folgende Schritte nötig:**
 - Wirkmechanismus-Daten (MOA) ergänzen, z. B. über DrugBank
@@ -121,6 +131,20 @@ Die Vorhersage stützt sich ausschließlich auf einen hohen Modellwert. Es gibt 
 ## Hinweis zur zweiten Vorhersage: Sklerosierende Cholangitis
 
 Die zweite Vorhersage (Wert 0,9927, Evidenzstufe L4, Entscheidung Hold) stützt sich auf präklinische Studien. Mastzell-Histamin fördert in PSC-Mausmodellen die Gallengangsproliferation und Fibrose, und HDC-Knockout-Mäuse zeigen weniger Schäden (u. a. PMID 27351144, 32054995, 29601088). Da Histidin Substrat der Histamin-Synthese ist, könnte eine Histidin-Gabe die Erkrankung eher **verschlechtern**. Die Evidenz spricht für eine Blockade des Histaminwegs (H1/H2-Antagonisten), nicht für eine Histidin-Supplementierung.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „…; 1 gültige Zulassung, im Verkehr“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

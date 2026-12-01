@@ -38,7 +38,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ## Zusammenfassung in drei Sätzen
 
-Aripiprazol ist ein atypisches Antipsychotikum, das in Deutschland im Handel ist. Das TxGNN-Modell sagt voraus, dass es bei **familiärer horizontaler Blickparese mit progressiver Skoliose (gaze palsy, familial horizontal, with progressive scoliosis)** wirksam sein könnte (Score 0,9960). Dafür liegen in den zusammengestellten Daten **keine klinischen Studien und keine Publikationen** vor. Die Vorhersage beruht allein auf dem Modell.
+Aripiprazol ist ein atypisches Antipsychotikum. Das TxGNN-Modell sagt voraus, dass es bei **familiärer horizontaler Blickparese mit progressiver Skoliose (gaze palsy, familial horizontal, with progressive scoliosis)** wirksam sein könnte (Score 0,9960). Dafür liegen in den zusammengestellten Daten **keine klinischen Studien und keine Publikationen** vor. Die Vorhersage beruht allein auf dem Modell.
+
+<!-- review:begin de-lic-20261201s-aripiprazole-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Aripiprazol ist ein atypisches Antipsychotikum, das in Deutschland im Handel ist.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-aripiprazole-2 -->
 
 ## Kurzüberblick
 
@@ -68,7 +74,13 @@ Derzeit liegt keine zugehörige Literatur vor.
 
 ## Marktinformationen Deutschland
 
-Der Wirkstoff ist im Handel. Laut den lokalen Daten sind alle erfassten Zulassungen gültig.
+Anzahl und Status der Zulassungen zeigt die Tabelle unten.
+
+<!-- review:begin de-lic-20261201s-aripiprazole-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Der Wirkstoff ist im Handel. Laut den lokalen Daten sind alle erfassten Zulassungen gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-aripiprazole-1 -->
 
 <!-- licenses:begin -->
 
@@ -113,11 +125,13 @@ Die Vorhersage stützt sich ausschließlich auf das Modell (Evidenzstufe L5). Es
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
+| 2026-12-01 | „im Handel; alle erfassten Zulassungen gültig“ → Verweis auf Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „…, das in Deutschland im Handel ist“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

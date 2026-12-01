@@ -95,7 +95,7 @@ Für den Kandidaten auf Rang 6 (Pankreasagenesie, Evidenzlevel L4) wurden indire
 
 ## Marktinformationen Deutschland
 
-Laut EMA-Daten (Stand 2026-11-09) waren alle Zulassungen gültig; den aktuellen Status zeigt die Tabelle bei den Marktinformationen. Es handelt sich um zentrale EU-Zulassungen (EMA-Nummern):
+Den aktuellen Status der Zulassungen zeigt die Tabelle bei den Marktinformationen. Es handelt sich um zentrale EU-Zulassungen (EMA-Nummern):
 
 <!-- review:begin de-lic-20261106-insulin_glargine-2 -->
 
@@ -105,7 +105,7 @@ Laut EMA-Daten (Stand 2026-11-09) waren alle Zulassungen gültig; den aktuellen 
 
 <!-- review:begin de-lic-20261112-insulin_glargine-1 -->
 
-> **Prüfkorrektur (2026-11-12)**: Ursprünglich stand hier: „Fünf der sechs Zulassungen sind gültig.“ Laut den EMA-Daten (Stand 2026-11-09) waren alle erfassten Zulassungen gültig („Authorised“), auch Suliqua (EMEA/H/C/004243); Zahl und aktueller Status stehen in der Schnellübersicht und in der Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Fünf der sechs Zulassungen sind gültig.“ Laut den EMA-Daten (Stand 2026-11-09) waren alle erfassten Zulassungen gültig („Authorised“), auch Suliqua (EMEA/H/C/004243); Zahl und aktueller Status stehen in der Schnellübersicht und in der Tabelle. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261112-insulin_glargine-1 -->
 
@@ -145,11 +145,11 @@ Weitere Sicherheitsinformationen (Warnhinweise, Gegenanzeigen) entnehmen Sie bit
 **Entscheidung: Hold**
 
 **Begründung:**
-Für die Vorhersage autoimmune Oophoritis gibt es keine klinischen Studien, keine Literatur und keinen plausiblen mechanistischen Zusammenhang (Evidenzlevel L5). Der Score stammt vom TxGNN-Modell (Deep Learning) und kann vom Modell gelernte Ähnlichkeiten zwischen verwandten Erkrankungen (gemeinsame Autoimmun- und Diabetes-Komorbidität) widerspiegeln, keine biologische Evidenz. Das Arzneimittel ist in Deutschland/EU im Handel.
+Für die Vorhersage autoimmune Oophoritis gibt es keine klinischen Studien, keine Literatur und keinen plausiblen mechanistischen Zusammenhang (Evidenzlevel L5). Der Score stammt vom TxGNN-Modell (Deep Learning) und kann vom Modell gelernte Ähnlichkeiten zwischen verwandten Erkrankungen (gemeinsame Autoimmun- und Diabetes-Komorbidität) widerspiegeln, keine biologische Evidenz. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
 
 <!-- review:begin de-lic-20261106-insulin_glargine-3 -->
 
-> **Prüfkorrektur (2026-11-06)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland/EU im Handel, 5 von 6 Zulassungen sind gültig.“ Entfernt: Die angegebene Zahl oder der Status der Zulassungen stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland/EU im Handel, 5 von 6 Zulassungen sind gültig.“ Entfernt: Die angegebene Zahl oder der Status der Zulassungen stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261106-insulin_glargine-3 -->
 
@@ -175,8 +175,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „Klärung des Zulassungs- und Marktstatus in Deutschland (aktuell nur erloschene Zulassungen)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „Eine sechste Zulassung (Suliqua, EMEA/H/C/004243, Diabetes mellitus Typ 2) ist ebenfalls erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-06 | Entfernt: „5 von 6 Zulassungen sind gültig“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-12 | Zahl der gültigen Zulassungen: 5 von 6 → alle 6 | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Entfernt: „5 von 6 Zulassungen sind gültig“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Zahl der gültigen Zulassungen: 5 von 6 → alle 6 | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
 
 <!-- review:end log -->

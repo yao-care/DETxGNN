@@ -101,7 +101,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Das Arzneimittel ist im Handel; beide Zulassungen (2 von 2) sind gültig.
+<!-- review:begin de-lic-20261201s-sunitinib-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist im Handel; beide Zulassungen (2 von 2) sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-sunitinib-1 -->
 
 ---
 
@@ -131,7 +135,13 @@ Zusätzlich sollten die Warnhinweise und Kontraindikationen der Fachinformation 
 **Entscheidung: Hold**
 
 **Begründung:**
-Die zwei abgeschlossenen Phase-2-Studien und die publizierte Phase-2-Studie liefern nur direkte, aber bescheidene Evidenz. Die Wirksamkeit beim Liposarkom erscheint begrenzt und histologieabhängig. Zudem ist das Arzneimittel in Deutschland im Handel (2 von 2 Zulassungen gültig), doch die Daten der Fachinformation fehlen noch, sodass eine Sicherheitsprüfung nicht abgeschlossen werden kann.
+Die zwei abgeschlossenen Phase-2-Studien und die publizierte Phase-2-Studie liefern nur direkte, aber bescheidene Evidenz. Die Wirksamkeit beim Liposarkom erscheint begrenzt und histologieabhängig. Zudem fehlen die Daten der Fachinformation noch, sodass eine Sicherheitsprüfung nicht abgeschlossen werden kann.
+
+<!-- review:begin de-lic-20261201s-sunitinib-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist das Arzneimittel in Deutschland im Handel (2 von 2 Zulassungen gültig), doch die Daten der Fachinformation fehlen noch, sodass eine Sicherheitsprüfung nicht abgeschlossen werden kann.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-sunitinib-2 -->
 
 **Für das weitere Vorgehen ist Folgendes erforderlich:**
 - Fachinformation (Warnhinweise und Kontraindikationen) des BfArM bzw. der EMA beschaffen und auswerten, da dies die Sicherheitsprüfung derzeit blockiert
@@ -144,11 +154,13 @@ Die zwei abgeschlossenen Phase-2-Studien und die publizierte Phase-2-Studie lief
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel (2 von 2), doch Fachinformation fehlt“ → nur Fachinformation | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

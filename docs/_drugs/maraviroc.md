@@ -101,7 +101,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Die einzige Zulassung (ViiV Healthcare B.V.) ist gültig; das Arzneimittel ist derzeit im Verkehr.
+Zulassungsinhaber laut EMA-Daten: ViiV Healthcare B.V..
+
+<!-- review:begin de-lic-20261201s-maraviroc-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die einzige Zulassung (ViiV Healthcare B.V.) ist gültig; das Arzneimittel ist derzeit im Verkehr.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-maraviroc-1 -->
 
 ## Sicherheitsaspekte
 
@@ -115,7 +121,13 @@ Angaben aus der Fachinformation zu Warnhinweisen und Gegenanzeigen liegen nicht 
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage für die multiple endokrine Neoplasie beruht ausschließlich auf einem Modellwert (Evidenzniveau L5), ohne Studien, Literatur oder erkennbaren Mechanismus. Zwar ist das Arzneimittel in Deutschland mit einer gültigen Zulassung (1 von 1) im Verkehr, die Sicherheitsdaten der Fachinformation fehlen jedoch. Das HER2-positive Mammakarzinom könnte als Forschungsfrage weiterverfolgt werden (präklinische Hinweise, L4).
+Die Vorhersage für die multiple endokrine Neoplasie beruht ausschließlich auf einem Modellwert (Evidenzniveau L5), ohne Studien, Literatur oder erkennbaren Mechanismus. Zudem fehlen die Sicherheitsdaten der Fachinformation. Das HER2-positive Mammakarzinom könnte als Forschungsfrage weiterverfolgt werden (präklinische Hinweise, L4).
+
+<!-- review:begin de-lic-20261201s-maraviroc-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zwar ist das Arzneimittel in Deutschland mit einer gültigen Zulassung (1 von 1) im Verkehr, die Sicherheitsdaten der Fachinformation fehlen jedoch.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-maraviroc-2 -->
 
 **Für ein Weiterkommen sind folgende Schritte nötig:**
 - Fachinformation (Warnhinweise, Gegenanzeigen) beschaffen und auswerten, da die Sicherheitsprüfung sonst nicht fortgesetzt werden kann
@@ -140,6 +152,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „da die deutsche Zulassung erloschen ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Selzentry (maraviroc) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c52dddd-0457-41cd-99e0-d30d4fd00ec5) |
+| 2026-12-01 | „Die einzige Zulassung (ViiV) gültig; im Verkehr“ → Inhaber ViiV Healthcare B.V. | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „zwar mit gültiger Zulassung im Verkehr, Sicherheitsdaten fehlen“ → nur Sicherheitsdaten | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

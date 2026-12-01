@@ -124,7 +124,13 @@ Für Warnhinweise und Gegenanzeigen der Fachinformation liegen keine Daten vor; 
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Evidenz besteht fast ausschließlich aus Fallberichten, Fallserien und kleinen Kohortenstudien (Stufe L3); es gibt keine registrierten klinischen Studien. Die pharmakokinetische Eignung bei Harnwegsinfektionen ist umstritten. In Deutschland ist das Arzneimittel im Handel, und die eine vorhandene Zulassung ist gültig (1 von 1). Zudem fehlen die Sicherheitsdaten aus der Fachinformation, sodass die Sicherheitsprüfung nicht abgeschlossen werden kann.
+Die Evidenz besteht fast ausschließlich aus Fallberichten, Fallserien und kleinen Kohortenstudien (Stufe L3); es gibt keine registrierten klinischen Studien. Die pharmakokinetische Eignung bei Harnwegsinfektionen ist umstritten. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Zudem fehlen die Sicherheitsdaten aus der Fachinformation, sodass die Sicherheitsprüfung nicht abgeschlossen werden kann.
+
+<!-- review:begin de-lic-20261201s-micafungin-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In Deutschland ist das Arzneimittel im Handel, und die eine vorhandene Zulassung ist gültig (1 von 1).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-micafungin-1 -->
 
 **Für das weitere Vorgehen sind erforderlich:**
 - Warnhinweise und Gegenanzeigen aus der Fachinformation (BfArM bzw. EMA) beschaffen und auswerten
@@ -149,6 +155,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „Klärung des Zulassungsstatus in Deutschland (aktuell nur erloschene Zulassung)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

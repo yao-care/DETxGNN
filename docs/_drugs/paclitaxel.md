@@ -166,13 +166,25 @@ Insgesamt sind 100 Wechselwirkungen erfasst. Davon wurden 20 für diesen Bericht
 **Entscheidung: Proceed with Guardrails**
 
 **Begründung:**
-Paclitaxel ist beim Mammakarzinom ein etabliertes Zytostatikum. Es gibt mehrere abgeschlossene Phase-3-Studien, in denen Paclitaxel Bestandteil der Therapie ist. Die Studien sind jedoch überwiegend Kombinations- oder Vergleichsstudien, die Evidenz für Paclitaxel als Einzelsubstanz ist teilweise indirekt. Da es sich um eine Zulassung bzw. zulassungsnahe Anwendung handelt, besteht kein klassischer Repurposing-Bedarf. Zudem sind in Deutschland derzeit alle 4 erfassten Zulassungen gültig, und es liegen keine Daten aus der Fachinformation vor.
+Paclitaxel ist beim Mammakarzinom ein etabliertes Zytostatikum. Es gibt mehrere abgeschlossene Phase-3-Studien, in denen Paclitaxel Bestandteil der Therapie ist. Die Studien sind jedoch überwiegend Kombinations- oder Vergleichsstudien, die Evidenz für Paclitaxel als Einzelsubstanz ist teilweise indirekt. Da es sich um eine Zulassung bzw. zulassungsnahe Anwendung handelt, besteht kein klassischer Repurposing-Bedarf. Zudem liegen keine Daten aus der Fachinformation vor.
+
+<!-- review:begin de-lic-20261201s-paclitaxel-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem sind in Deutschland derzeit alle 4 erfassten Zulassungen gültig, und es liegen keine Daten aus der Fachinformation vor.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-paclitaxel-1 -->
 
 **Für das weitere Vorgehen sind folgende Punkte nötig:**
 - Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen) über die BfArM-Website
 - Ergänzung der Mechanismusdaten (MOA) aus DrugBank
-- Klärung, welche paclitaxelhaltigen Präparate in Deutschland aktuell verfügbar sind; alle 4 erfassten Zulassungen sind gültig
+- Klärung, welche paclitaxelhaltigen Präparate in Deutschland aktuell verfügbar sind
 - Sicherheitsüberwachungsplan (Blutbild, Neuropathie, Überempfindlichkeit, Wechselwirkungen mit CYP-Inhibitoren und -Induktoren)
+
+<!-- review:begin de-lic-20261201s-paclitaxel-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung, welche paclitaxelhaltigen Präparate in Deutschland aktuell verfügbar sind; alle 4 erfassten Zulassungen sind gültig“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-paclitaxel-2 -->
 
 <!-- review:begin log -->
 
@@ -183,6 +195,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Alle vier erfassten Zulassungen sind zentrale europäische Zulassungen (EMA-Nummern) und haben den Status „erloschen/gelöscht"“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „derzeit alle 4 Zulassungen gültig, keine Fachinformationsdaten“ → nur „keine Fachinformationsdaten“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Klärung …; alle 4 gültig“ → ohne Status | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

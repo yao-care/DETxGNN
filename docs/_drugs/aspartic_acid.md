@@ -97,7 +97,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Das Arzneimittel ist in Deutschland im Handel; 1 von 1 Zulassung ist gültig (Inhaber: Recordati Rare Diseases).
+Zulassungsinhaber laut EMA-Daten: Recordati Rare Diseases.
+
+<!-- review:begin de-lic-20261201s-aspartic_acid-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel; 1 von 1 Zulassung ist gültig (Inhaber: Recordati Rare Diseases).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-aspartic_acid-1 -->
 
 ---
 
@@ -114,7 +120,13 @@ Bemerkenswert ist, dass „Nierenerkrankung“ als Kontraindikation geführt wir
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage hat zwar einen sehr hohen Modellwert, wird aber weder durch klinische Studien noch durch Literatur zur Behandlung gestützt (Evidenzgrad L5). Die Standardtherapie (Alkalitherapie) ist etabliert, und die in der Wissensbasis hinterlegte Kontraindikation „Nierenerkrankung“ spricht zusätzlich für Zurückhaltung. Das Arzneimittel ist in Deutschland im Handel; 1 von 1 Zulassung ist gültig.
+Die Vorhersage hat zwar einen sehr hohen Modellwert, wird aber weder durch klinische Studien noch durch Literatur zur Behandlung gestützt (Evidenzgrad L5). Die Standardtherapie (Alkalitherapie) ist etabliert, und die in der Wissensbasis hinterlegte Kontraindikation „Nierenerkrankung“ spricht zusätzlich für Zurückhaltung. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-aspartic_acid-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel; 1 von 1 Zulassung ist gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-aspartic_acid-2 -->
 
 **Für ein Weiterkommen erforderlich:**
 - Daten zum Wirkmechanismus (MOA), z. B. über DrugBank
@@ -122,6 +134,20 @@ Die Vorhersage hat zwar einen sehr hohen Modellwert, wird aber weder durch klini
 - Präklinische Studien oder mechanistische Untersuchungen zu Asparaginsäure und renaler Ammoniakbildung/Säureausscheidung bei renaler tubulärer Azidose
 - Klärung der Routenkompatibilität und des Vorteils gegenüber der Alkalitherapie
 - Prüfung der Sicherheit bei eingeschränkter Nierenfunktion
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel; 1 von 1 gültig (Recordati)“ → Inhaber Recordati Rare Diseases | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

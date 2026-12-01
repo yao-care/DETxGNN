@@ -141,8 +141,14 @@ Die Vorhersage stützt sich ausschließlich auf einen hohen TxGNN-Wert (Evidenzn
 - Ergänzung der Mechanismusdaten (MOA), z. B. über DrugBank
 - Präklinische Belege (z. B. Zelllinien- oder Modellstudien bei DFSP), die eine Wirkung von Lapatinib jenseits von PDGFR-Signalwegen plausibel machen
 - Systematische Literatur- und Studienrecherche für Lapatinib bei DFSP bzw. Weichteilsarkomen
-- Klärung der Zulassungs- und Verfügbarkeitssituation in Deutschland (das Arzneimittel ist im Handel, 1 von 1 Zulassung ist gültig)
+- Klärung der Zulassungs- und Verfügbarkeitssituation in Deutschland
 - Prüfung der Routenkompatibilität und der Ähnlichkeit zur ursprünglichen Indikation (derzeit ausstehend)
+
+<!-- review:begin de-lic-20261201s-lapatinib-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung der Zulassungs- und Verfügbarkeitssituation in Deutschland (das Arzneimittel ist im Handel, 1 von 1 Zulassung ist gültig)“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-lapatinib-1 -->
 
 <!-- review:begin log -->
 
@@ -154,6 +160,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Zudem ist die einzige deutsche bzw. europäische Zulassung erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
+| 2026-12-01 | „Klärung … (im Handel, 1 von 1 gültig)“ → ohne Klammer | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

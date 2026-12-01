@@ -106,7 +106,13 @@ Für Warnhinweise und Gegenanzeigen laut Fachinformation liegen keine Daten vor;
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage beruht ausschließlich auf einem Modellwert (Evidenzlevel L5) ohne klinische Studien oder Publikationen. Der Wirkmechanismus passt nur bedingt zur Pathophysiologie der okulären Rosazea, und in Deutschland ist das Arzneimittel mit einer gültigen Zulassung (1 von 1) im Handel.
+Die Vorhersage beruht ausschließlich auf einem Modellwert (Evidenzlevel L5) ohne klinische Studien oder Publikationen. Der Wirkmechanismus passt nur bedingt zur Pathophysiologie der okulären Rosazea.
+
+<!-- review:begin de-lic-20261201s-olopatadine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Der Wirkmechanismus passt nur bedingt zur Pathophysiologie der okulären Rosazea, und in Deutschland ist das Arzneimittel mit einer gültigen Zulassung (1 von 1) im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-olopatadine-1 -->
 
 **Für ein Weiterkommen sind folgende Schritte nötig:**
 - Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen) über das BfArM, da die Sicherheitsprüfung ohne diese Daten nicht fortgeführt werden kann
@@ -119,11 +125,12 @@ Die Vorhersage beruht ausschließlich auf einem Modellwert (Evidenzlevel L5) ohn
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
+| 2026-12-01 | „Mechanismus passt nur bedingt …, und mit gültiger Zulassung (1 von 1) im Handel“ → ohne Status | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

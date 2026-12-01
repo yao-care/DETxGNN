@@ -101,7 +101,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Diese Zulassung ist gültig. Es gibt derzeit 1 gültige Zulassung (von 1).
+<!-- review:begin de-lic-20261201s-temsirolimus-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diese Zulassung ist gültig. Es gibt derzeit 1 gültige Zulassung (von 1).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-temsirolimus-2 -->
 
 ---
 
@@ -141,7 +145,13 @@ Die Fachinformation (Warnhinweise, Gegenanzeigen) konnte nicht ausgewertet werde
 **Entscheidung: Hold**
 
 **Begründung:**
-Der mTOR-Signalweg ist in Liposarkomen biologisch plausibel, und der TxGNN-Wert ist hoch. Die klinische Evidenz ist jedoch indirekt (nicht liposarkomspezifische Kombinationsstudien mit kleinen Fallzahlen), die Sicherheitsdaten der Fachinformation fehlen (blockierende Datenlücke), und in Deutschland ist das Arzneimittel im Handel (1 gültige Zulassung von 1).
+Der mTOR-Signalweg ist in Liposarkomen biologisch plausibel, und der TxGNN-Wert ist hoch. Die klinische Evidenz ist jedoch indirekt (nicht liposarkomspezifische Kombinationsstudien mit kleinen Fallzahlen), und die Sicherheitsdaten der Fachinformation fehlen (blockierende Datenlücke).
+
+<!-- review:begin de-lic-20261201s-temsirolimus-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die klinische Evidenz ist jedoch indirekt (nicht liposarkomspezifische Kombinationsstudien mit kleinen Fallzahlen), die Sicherheitsdaten der Fachinformation fehlen (blockierende Datenlücke), und in Deutschland ist das Arzneimittel im Handel (1 gültige Zulassung von 1).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-temsirolimus-1 -->
 
 **Für ein Weiterkommen sind folgende Schritte nötig:**
 - Fachinformation (Warnhinweise, Gegenanzeigen) vom BfArM beschaffen und auswerten, um das Sicherheits-Screening abzuschließen
@@ -166,6 +176,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Klären, wie mit der erloschenen Zulassung und der Verfügbarkeit des Präparats in Deutschland umzugehen ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: temsirolimus prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1c207bed-10e3-46f0-ad2c-69d5e5c97736) |
+| 2026-12-01 | „Evidenz indirekt, Sicherheitsdaten fehlen, und im Handel (1 von 1)“ → ohne Status | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

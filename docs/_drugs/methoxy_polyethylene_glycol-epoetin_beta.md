@@ -103,7 +103,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Die einzige Zulassung (Roche Registration GmbH) ist gültig; das Arzneimittel ist in Deutschland im Handel.
+Zulassungsinhaber laut EMA-Daten: Roche Registration GmbH.
+
+<!-- review:begin de-lic-20261201s-methoxy_polyethylene_glycol-epoetin_beta-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die einzige Zulassung (Roche Registration GmbH) ist gültig; das Arzneimittel ist in Deutschland im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-methoxy_polyethylene_glycol-epoetin_beta-1 -->
 
 ---
 
@@ -120,7 +126,13 @@ Aus den mechanistischen Einschätzungen ergibt sich ergänzend: ESAs tragen ein 
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage beruht ausschließlich auf dem Modell (Evidenzstufe L5), ohne klinische Studien oder Publikationen. Ein plausibler Wirkmechanismus fehlt, das bekannte thromboembolische Risiko spricht eher dagegen, und in Deutschland ist das Arzneimittel mit einer gültigen Zulassung im Handel.
+Die Vorhersage beruht ausschließlich auf dem Modell (Evidenzstufe L5), ohne klinische Studien oder Publikationen. Ein plausibler Wirkmechanismus fehlt, und das bekannte thromboembolische Risiko spricht eher dagegen.
+
+<!-- review:begin de-lic-20261201s-methoxy_polyethylene_glycol-epoetin_beta-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ein plausibler Wirkmechanismus fehlt, das bekannte thromboembolische Risiko spricht eher dagegen, und in Deutschland ist das Arzneimittel mit einer gültigen Zulassung im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-methoxy_polyethylene_glycol-epoetin_beta-2 -->
 
 **Für ein Weiterkommen sind folgende Schritte nötig:**
 - Beschaffung und Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen) zur Sicherheitsprüfung
@@ -133,11 +145,13 @@ Die Vorhersage beruht ausschließlich auf dem Modell (Evidenzstufe L5), ohne kli
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Mircera (methoxy polyethylene glycol-epoetin beta) prescribing information, Vifor (International) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=22c56f2a-f73c-60e7-e054-00144ff88e88) |
+| 2026-12-01 | „Die einzige Zulassung (Roche) gültig; im Handel“ → Inhaber Roche Registration GmbH | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „…, Risiko spricht dagegen, und mit gültiger Zulassung im Handel“ → ohne Status | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -109,7 +109,13 @@ Für weitere Sicherheitsinformationen, insbesondere Warnhinweise und Kontraindik
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage für Strongyloidiasis beruht ausschließlich auf einem Modellwert ohne klinische oder publizierte Belege (L5). Mechanistisch ist eher ein Schaden durch die IL-17-Blockade zu erwarten. Das Arzneimittel ist in Deutschland im Handel; 1 von 1 Zulassung ist gültig.
+Die Vorhersage für Strongyloidiasis beruht ausschließlich auf einem Modellwert ohne klinische oder publizierte Belege (L5). Mechanistisch ist eher ein Schaden durch die IL-17-Blockade zu erwarten. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-brodalumab-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel; 1 von 1 Zulassung ist gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-brodalumab-1 -->
 
 **Für ein Weiterkommen sind erforderlich:**
 - Fachinformation (Warnhinweise und Kontraindikationen) der Europäischen Arzneimittel-Agentur bzw. des BfArM auswerten
@@ -134,6 +140,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „(erloschene Zulassung)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Siliq (brodalumab) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a550c33-456a-4833-814e-8591aea7c688) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

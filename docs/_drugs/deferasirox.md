@@ -97,7 +97,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Alle drei Zulassungen sind gültig.
+<!-- review:begin de-lic-20261201s-deferasirox-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle drei Zulassungen sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-deferasirox-1 -->
 
 ---
 
@@ -120,7 +124,13 @@ Angaben zu Warnhinweisen und Kontraindikationen aus der Fachinformation liegen n
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich auf einen hohen Modellwert und eine einzelne indirekte präklinische Arbeit. Es gibt keine klinischen Studien, und die Wirkrichtung der Eisenchelierung bei HIV ist unklar. Das Präparat ist in Deutschland im Handel (3 von 3 Zulassungen gültig), die Fachinformation zur Sicherheit fehlt.
+Die Vorhersage stützt sich auf einen hohen Modellwert und eine einzelne indirekte präklinische Arbeit. Es gibt keine klinischen Studien, und die Wirkrichtung der Eisenchelierung bei HIV ist unklar. Die Fachinformation zur Sicherheit fehlt.
+
+<!-- review:begin de-lic-20261201s-deferasirox-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Präparat ist in Deutschland im Handel (3 von 3 Zulassungen gültig), die Fachinformation zur Sicherheit fehlt.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-deferasirox-2 -->
 
 **Für das weitere Vorgehen wird Folgendes benötigt:**
 - Detaillierte Wirkmechanismus-Daten (MOA)
@@ -133,11 +143,13 @@ Die Vorhersage stützt sich auf einen hohen Modellwert und eine einzelne indirek
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
+| 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel (3 von 3), Fachinformation fehlt“ → nur Fachinformation | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

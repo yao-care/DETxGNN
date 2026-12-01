@@ -95,11 +95,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Laut EMA-Daten (Stand 2026-11-16) waren alle Zulassungen gültig; den aktuellen Status zeigt die Tabelle oben.
+Den aktuellen Status der Zulassungen zeigt die Tabelle oben.
 
 <!-- review:begin de-lic-20261124-pioglitazone-1 -->
 
-> **Prüfkorrektur (2026-11-24)**: Ursprünglich stand hier: „Alle sechs Zulassungen sind gültig; eine sechste (Competact, EMEA/H/C/000655) ist hier nicht aufgeführt.“ Korrigiert: Die programmatisch erzeugte Tabelle oben enthält alle erfassten Zulassungen, auch Competact (EMEA/H/C/000655). Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle sechs Zulassungen sind gültig; eine sechste (Competact, EMEA/H/C/000655) ist hier nicht aufgeführt.“ Korrigiert: Die programmatisch erzeugte Tabelle oben enthält alle erfassten Zulassungen, auch Competact (EMEA/H/C/000655). Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261124-pioglitazone-1 -->
 
@@ -119,7 +119,13 @@ Warnhinweise und Kontraindikationen aus der Fachinformation sind nicht verfügba
 **Entscheidung: Hold**
 
 **Begründung:**
-Für die Opsismodysplasie gibt es weder klinische Studien noch Literatur; der Vorhersagewert ist rein rechnerisch (Evidenzlevel L5). Zudem ist das Arzneimittel in Deutschland aktuell im Handel (6 von 6 Zulassungen gültig), und die Sicherheitsdaten aus der Fachinformation fehlen.
+Für die Opsismodysplasie gibt es weder klinische Studien noch Literatur; der Vorhersagewert ist rein rechnerisch (Evidenzlevel L5). Zudem fehlen die Sicherheitsdaten aus der Fachinformation.
+
+<!-- review:begin de-lic-20261201s-pioglitazone-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist das Arzneimittel in Deutschland aktuell im Handel (6 von 6 Zulassungen gültig), und die Sicherheitsdaten aus der Fachinformation fehlen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-pioglitazone-1 -->
 
 **Für ein Weiterkommen sind folgende Punkte erforderlich:**
 - Daten zum Wirkmechanismus (MOA) aus DrugBank
@@ -136,7 +142,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
-| 2026-11-24 | „eine sechste (Competact, EMEA/H/C/000655) ist hier nicht aufgeführt“ entfernt | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „eine sechste (Competact, EMEA/H/C/000655) ist hier nicht aufgeführt“ entfernt | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel (6 von 6), Sicherheitsdaten fehlen“ → nur Sicherheitsdaten | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

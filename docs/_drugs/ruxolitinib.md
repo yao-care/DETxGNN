@@ -92,13 +92,25 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Gültig sind alle erfassten Zulassungen außer Ruxolitinib Krka (EMEA/H/C/006793), für das bisher nur ein positives CHMP-Gutachten vorliegt. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Arzneimittel ist in Deutschland im Handel.
+<!-- review:begin de-lic-20261201s-ruxolitinib-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ruxolitinib-1 -->
+
+Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
 
 <!-- review:begin de-lic-20261125-ruxolitinib-1 -->
 
-> **Prüfkorrektur (2026-11-25)**: Ursprünglich stand hier: „Beide Zulassungen sind gültig.“ Korrigiert: In den EMA-Daten (Stand 2026-11-25) ist zusätzlich Ruxolitinib Krka (EMEA/H/C/006793) mit dem Status „Opinion“ (positives CHMP-Gutachten, noch keine Zulassung) erfasst. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Beide Zulassungen sind gültig.“ Korrigiert: In den EMA-Daten (Stand 2026-11-25) ist zusätzlich Ruxolitinib Krka (EMEA/H/C/006793) mit dem Status „Opinion“ (positives CHMP-Gutachten, noch keine Zulassung) erfasst. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261125-ruxolitinib-1 -->
+
+<!-- review:begin de-lic-20261201s-ruxolitinib-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel (2 von 3 Zulassungen gültig).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ruxolitinib-2 -->
 
 ---
 
@@ -113,7 +125,7 @@ Sicherheitsinformationen sind der Fachinformation zu entnehmen.
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage beruht ausschließlich auf dem Modellwert (Evidenzlevel L5). Es gibt weder Studien noch Publikationen, und der mTOR-getriebene Charakter des PEComa spricht nicht für eine JAK-Hemmung. Das Arzneimittel ist in Deutschland im Handel (2 von 3 Zulassungen gültig).
+Die Vorhersage beruht ausschließlich auf dem Modellwert (Evidenzlevel L5). Es gibt weder Studien noch Publikationen, und der mTOR-getriebene Charakter des PEComa spricht nicht für eine JAK-Hemmung. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
 
 **Für ein Weiterverfolgen ist Folgendes nötig:**
 - Eine mechanistische Begründung für JAK/STAT-Hemmung beim PEComa, etwa durch präklinische Daten
@@ -131,7 +143,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
-| 2026-11-25 | „Beide Zulassungen sind gültig“ → nicht alle gültig (Ruxolitinib Krka: nur CHMP-Gutachten) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Beide Zulassungen sind gültig“ → nicht alle gültig (Ruxolitinib Krka: nur CHMP-Gutachten) | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

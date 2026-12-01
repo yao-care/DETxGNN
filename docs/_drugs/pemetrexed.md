@@ -101,7 +101,13 @@ Wichtig: Die Datenlage speziell für das Peritoneum stammt überwiegend aus Phas
 
 ## Informationen zum deutschen Markt
 
-Alle vier Zulassungen sind zentrale EU-Zulassungen (EMA) und derzeit gültig.
+Die erfassten Zulassungen sind zentrale EU-Zulassungen (EMA); Anzahl und Status der Zulassungen zeigt die Tabelle unten.
+
+<!-- review:begin de-lic-20261201s-pemetrexed-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle vier Zulassungen sind zentrale EU-Zulassungen (EMA) und derzeit gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-pemetrexed-1 -->
 
 <!-- licenses:begin -->
 
@@ -178,6 +184,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „alle vier Zulassungen sind derzeit gültig“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
+| 2026-12-01 | „Alle vier … derzeit gültig“ (falsch: 1 von 4 nicht gültig) → zentrale EU-Zulassungen; Status in der Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

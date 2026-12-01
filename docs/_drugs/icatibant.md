@@ -50,8 +50,14 @@ Icatibant ist ein Peptid-Antagonist des Bradykinin-B2-Rezeptors. Das TxGNN-Model
 | Vorhergesagte neue Indikation | Serpinopathie mit toxischer Serpin-Polymerisation (serpinopathy with toxic serpin polymerization) |
 | TxGNN-Vorhersagescore | 0.9999 |
 | Evidenzniveau | L5 |
-| Status in Deutschland | Im Handel |
+| Status in Deutschland | siehe Marktstatus oben |
 | Empfohlene Entscheidung | Hold |
+
+<!-- review:begin de-lic-20261201s-icatibant-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Status in Deutschland / Im Handel“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-icatibant-1 -->
 
 ## Warum ist diese Vorhersage plausibel?
 
@@ -69,7 +75,13 @@ Derzeit ist keine zugehörige Literatur verfügbar.
 
 ## Informationen zum Markt in Deutschland
 
-Laut den lokalen Zulassungsdaten sind 2 Zulassungen vorhanden, beide gültig.
+Anzahl und Status der Zulassungen zeigt die Tabelle unten.
+
+<!-- review:begin de-lic-20261201s-icatibant-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Laut den lokalen Zulassungsdaten sind 2 Zulassungen vorhanden, beide gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-icatibant-2 -->
 
 <!-- licenses:begin -->
 
@@ -111,6 +123,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „Für den erworbenen C1-INH-Mangel ist die Evidenz begrenzt, und in Deutschland bestehen derzeit nur erloschene Zulassungen“ | Nach Neuerstellung des Berichts nicht mehr vorhanden (2026-11-12: der Bericht wurde im November 2026 neu erstellt und enthält diese Aussage nicht mehr; vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
+| 2026-12-01 | „Status in Deutschland: Im Handel“ → „siehe Marktstatus oben“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „2 Zulassungen, beide gültig“ → Verweis auf Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

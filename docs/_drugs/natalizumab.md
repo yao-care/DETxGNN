@@ -137,8 +137,14 @@ Die Vorhersagen beruhen auf hohen Modellwerten, aber ohne klinische Studien. Fü
 **Für ein Weiterkommen erforderlich:**
 - Fachinformation (Warnhinweise, Gegenanzeigen) vom BfArM beschaffen, da die Sicherheitsprüfung sonst blockiert ist
 - Daten zum Wirkmechanismus (MOA) aus DrugBank ergänzen
-- Klärung des Marktstatus: Das Arzneimittel ist im Handel, 2 von 2 Zulassungen sind gültig
+- Klärung des Marktstatus in Deutschland
 - Für Psoriasis: systematische Auswertung kontrollierter oder registerbasierter Daten, um den Nutzen gegen das Risiko paradoxer Auslösung abzuwägen
+
+<!-- review:begin de-lic-20261201s-natalizumab-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung des Marktstatus: Das Arzneimittel ist im Handel, 2 von 2 Zulassungen sind gültig“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-natalizumab-1 -->
 
 <!-- review:begin log -->
 
@@ -150,6 +156,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Beide Zulassungen haben den Status „erloschen/zurückgezogen"“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tysabri (natalizumab) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5fdde91-1989-4dd2-9129-4f3323ea2962) |
+| 2026-12-01 | „Klärung des Marktstatus: im Handel, 2 von 2“ → nur Klärung | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

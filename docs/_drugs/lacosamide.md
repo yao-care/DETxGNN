@@ -94,7 +94,13 @@ Wichtig: Die Phase-3-Studien sind Vergleiche mit Wirkstoffen (Propranolol, Topir
 
 ## Marktinformationen Deutschland
 
-Nach den zusammengestellten Daten ist Lacosamid in Deutschland im Handel; alle 4 erfassten Zulassungen sind gültig.
+Anzahl und Status der Zulassungen zeigt die Tabelle unten.
+
+<!-- review:begin de-lic-20261201s-lacosamide-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Nach den zusammengestellten Daten ist Lacosamid in Deutschland im Handel; alle 4 erfassten Zulassungen sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-lacosamide-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,7 +132,13 @@ Für weitere Sicherheitsinformationen siehe die Fachinformation.
 **Entscheidung: Proceed with Guardrails (Fortfahren mit Schutzmaßnahmen)**
 
 **Begründung:**
-Für Migräne liegen mehrere abgeschlossene Phase-3-Studien und eine publizierte doppelblinde RCT vor, was formal Evidenzstufe L1 entspricht. Die Studien sind jedoch Vergleichsstudien mit Wirkstoffen, stammen offenbar aus einer Forschungsgruppe, und die Ergebnisse sind in den Daten nicht im Detail verfügbar. Zudem ist Lacosamid in Deutschland aktuell im Handel, mit 4 gültigen Zulassungen von 4 erfassten.
+Für Migräne liegen mehrere abgeschlossene Phase-3-Studien und eine publizierte doppelblinde RCT vor, was formal Evidenzstufe L1 entspricht. Die Studien sind jedoch Vergleichsstudien mit Wirkstoffen, stammen offenbar aus einer Forschungsgruppe, und die Ergebnisse sind in den Daten nicht im Detail verfügbar. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-lacosamide-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist Lacosamid in Deutschland aktuell im Handel, mit 4 gültigen Zulassungen von 4 erfassten.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-lacosamide-2 -->
 
 **Für das Fortfahren sind folgende Schritte nötig:**
 - Prüfung der Volltexte und Ergebnisse von NCT05851781 und PMID 41863672 (Effektgrößen, Nichtunterlegenheitsmargen, Studienpopulation, Verblindung)
@@ -134,8 +146,14 @@ Für Migräne liegen mehrere abgeschlossene Phase-3-Studien und eine publizierte
 - Klärung des Zielkrankheitsbildes von NCT00440518 (Titel in den Daten abgeschnitten) und des Status von NCT06243692
 - Beschaffung der aktuellen Fachinformation (Warnhinweise, Kontraindikationen) – diese Daten fehlen derzeit und blockieren die Sicherheitsprüfung
 - Detaillierte Wirkmechanismus-Daten aus der Arzneimitteldatenbank
-- Klärung des regulatorischen Weges (aktuell 4 gültige Zulassungen in Deutschland)
+- Klärung des regulatorischen Weges
 - Sicherheitsüberwachungsplan, insbesondere kardiale Überleitung (EKG), Blutbild und Wechselwirkungen
+
+<!-- review:begin de-lic-20261201s-lacosamide-3 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung des regulatorischen Weges (aktuell 4 gültige Zulassungen in Deutschland)“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-lacosamide-3 -->
 
 ---
 
@@ -147,11 +165,14 @@ Die übrigen Vorhersagen haben deutlich schwächere Evidenz. Manische bipolare S
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Lacosamide Oral Solution (lacosamide) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b10986e-0809-b6d1-e063-6394a90a5738) |
+| 2026-12-01 | „Lacosamid im Handel; alle 4 erfassten gültig“ → Verweis auf Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „(aktuell 4 gültige Zulassungen)“ entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

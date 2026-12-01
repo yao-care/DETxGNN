@@ -78,13 +78,19 @@ Derzeit ist keine zugehörige Literatur verfügbar.
 
 ## Marktinformationen Deutschland
 
-Sieben von sieben Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA/H/C), das Arzneimittel ist in Deutschland im Handel.
+Es handelt sich um zentrale EU-Zulassungen (EMEA/H/C); Anzahl und Status zeigt die Tabelle unten.
 
 <!-- review:begin de-lic-20261106-vildagliptin-1 -->
 
 > **Prüfkorrektur (2026-11-06)**: Ursprünglich stand hier: „Weitere erloschene Zulassungen: Vildagliptin / Metformin hydrochloride Accord (EMEA/H/C/005738) und Icandra (EMEA/H/C/001050).“ Entfernt: Die Aussage, die Zulassungen seien erloschen, widerrufen oder ungültig, stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261106-vildagliptin-1 -->
+
+<!-- review:begin de-lic-20261201s-vildagliptin-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Sieben von sieben Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA/H/C), das Arzneimittel ist in Deutschland im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-vildagliptin-1 -->
 
 <!-- licenses:begin -->
 
@@ -117,7 +123,13 @@ Aus der Literatur ist ein Sicherheitssignal bekannt: Ein Fallbericht aus dem Jah
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage zum fokalen Stiff-Limb-Syndrom beruht allein auf dem Modellwert des TxGNN-Modells (Deep Learning), ohne Studien, Literatur oder plausiblen Mechanismus (Evidenzlevel L5). Vildagliptin ist in Deutschland derzeit im Handel, mit 7 gültigen von 7 Zulassungen.
+Die Vorhersage zum fokalen Stiff-Limb-Syndrom beruht allein auf dem Modellwert des TxGNN-Modells (Deep Learning), ohne Studien, Literatur oder plausiblen Mechanismus (Evidenzlevel L5). Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-vildagliptin-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Vildagliptin ist in Deutschland derzeit im Handel, mit 7 gültigen von 7 Zulassungen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-vildagliptin-2 -->
 
 **Für ein Weiterverfolgen wären nötig:**
 - Eine nachvollziehbare mechanistische Hypothese zwischen DPP-4-Hemmung und dem Krankheitsbild
@@ -135,8 +147,10 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
-| 2026-11-06 | Entfernt: „Weitere erloschene Zulassungen: Vildagliptin / Metformin hydrochloride Accord (EMEA/H/C/005738) und Icandra (EMEA/H/C/001050)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-11-06 | Entfernt: „Weitere erloschene Zulassungen: Vildagliptin / Metformin hydrochloride Accord (EMEA/H/C/005738) und Icandra (EMEA/H/C/001050)“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
+| 2026-12-01 | „Sieben von sieben gültig; im Handel“ → entfernt; zentrale EU-Zulassungen bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

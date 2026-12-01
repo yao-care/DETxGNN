@@ -118,7 +118,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Hinweis: Diese Zulassung (Novartis Europharm Limited) ist gültig. Das Arzneimittel ist in Verkehr; 1 von 1 Zulassung ist gültig.
+Hinweis: Zulassungsinhaber laut EMA-Daten: Novartis Europharm Limited.
+
+<!-- review:begin de-lic-20261201s-nepafenac-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Hinweis: Diese Zulassung (Novartis Europharm Limited) ist gültig. Das Arzneimittel ist in Verkehr; 1 von 1 Zulassung ist gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-nepafenac-1 -->
 
 ---
 
@@ -169,6 +175,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-10-31 | Entfernt: „Klärung des Zulassungs- und Vermarktungsstatus (derzeit nur erloschene Zulassung) sowie Prüfung, ob aktuelle Nepafenac-Präparate (z“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „zudem ist die deutsche bzw europäische Zulassung erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
+| 2026-12-01 | „Zulassung (Novartis) gültig; in Verkehr; 1 von 1“ → Inhaber Novartis Europharm Limited | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

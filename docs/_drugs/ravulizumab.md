@@ -114,7 +114,13 @@ Für weitere Sicherheitsinformationen (Warnhinweise, Gegenanzeigen) ist die Pack
 **Entscheidung: Hold**
 
 **Begründung:**
-Für die vorhergesagte Indikation gibt es weder klinische Studien noch Literatur, und ein mechanistischer Zusammenhang mit der Komplement-C5-Hemmung ist nicht erkennbar. Die Vorhersage stützt sich allein auf den Modellwert (Evidenzgrad L5). Zudem ist das Arzneimittel in Deutschland im Handel, und die einzige Zulassung (1 von 1) ist gültig.
+Für die vorhergesagte Indikation gibt es weder klinische Studien noch Literatur, und ein mechanistischer Zusammenhang mit der Komplement-C5-Hemmung ist nicht erkennbar. Die Vorhersage stützt sich allein auf den Modellwert (Evidenzgrad L5). Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-ravulizumab-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist das Arzneimittel in Deutschland im Handel, und die einzige Zulassung (1 von 1) ist gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ravulizumab-1 -->
 
 **Für ein Fortschreiten sind folgende Schritte erforderlich:**
 - Daten zum Wirkmechanismus (MOA) ergänzen
@@ -133,6 +139,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Der Status dieser Zulassung ist „erloschen/aufgehoben“. Eine gültige Zulassung ist in den Daten nicht verzeichnet“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
+| 2026-12-01 | „im Handel, die einzige Zulassung (1 von 1) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

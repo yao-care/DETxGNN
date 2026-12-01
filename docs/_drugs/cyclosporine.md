@@ -114,7 +114,13 @@ Die Packungsbeilage mit Warnhinweisen und Gegenanzeigen lag für diesen Bericht 
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage beruht praktisch nur auf dem Modell. Es gibt keine klinischen Studien, die einzige Publikation betrifft Stammzelltransplantation und nicht Ciclosporin, und ein plausibler Mechanismus fehlt. In Deutschland ist das Arzneimittel aktuell im Handel, alle 3 Zulassungen (3 von 3) sind gültig.
+Die Vorhersage beruht praktisch nur auf dem Modell. Es gibt keine klinischen Studien, die einzige Publikation betrifft Stammzelltransplantation und nicht Ciclosporin, und ein plausibler Mechanismus fehlt. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-cyclosporine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In Deutschland ist das Arzneimittel aktuell im Handel, alle 3 Zulassungen (3 von 3) sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-cyclosporine-1 -->
 
 **Für ein Weiterverfolgen wären nötig:**
 - Daten zum Wirkmechanismus (MOA) und eine mechanistische Begründung für CGD
@@ -134,6 +140,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
 | 2026-11-24 | „Keratoconjunctivitis sicca zugelassen war.“ → „Keratoconjunctivitis sicca zugelassen ist.“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

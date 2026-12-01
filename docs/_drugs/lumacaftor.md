@@ -90,7 +90,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Hinweis: Das Arzneimittel ist im Handel; 1 von 1 Zulassung ist gültig.
+<!-- review:begin de-lic-20261201s-lumacaftor-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Hinweis: Das Arzneimittel ist im Handel; 1 von 1 Zulassung ist gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-lumacaftor-1 -->
 
 ---
 
@@ -114,7 +118,13 @@ Für Warnhinweise und Gegenanzeigen liegen keine Daten vor. Bitte beachten Sie h
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage für Lepra beruht ausschließlich auf einem Modellwert (Evidenzstufe L5). Es gibt weder klinische Studien noch Publikationen, einen plausiblen mechanistischen Zusammenhang und eine gültige Zulassung in Deutschland. Zudem gibt es zahlreiche Wechselwirkungen, darunter vier als schwerwiegend eingestufte.
+Die Vorhersage für Lepra beruht ausschließlich auf einem Modellwert (Evidenzstufe L5). Es gibt weder klinische Studien noch Publikationen noch einen plausiblen mechanistischen Zusammenhang. Zudem gibt es zahlreiche Wechselwirkungen, darunter vier als schwerwiegend eingestufte.
+
+<!-- review:begin de-lic-20261201s-lumacaftor-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es gibt weder klinische Studien noch Publikationen, einen plausiblen mechanistischen Zusammenhang und eine gültige Zulassung in Deutschland.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-lumacaftor-2 -->
 
 **Für ein Weiterkommen sind folgende Schritte erforderlich:**
 - Ergänzung der Daten zum Wirkmechanismus (MOA), z. B. über DrugBank
@@ -139,6 +149,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „da die einzige Zulassung erloschen ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Orkambi (lumacaftor and ivacaftor) prescribing information, Vertex Pharmaceuticals Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3fc1c40e-cfac-47a1-9e1a-61ead3570600) |
+| 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „…, einen plausiblen Zusammenhang und eine gültige Zulassung“ → „noch einen plausiblen mechanistischen Zusammenhang“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

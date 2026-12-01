@@ -112,7 +112,13 @@ Weitere Sicherheitsinformationen entnehmen Sie bitte der Fachinformation.
 **Entscheidung: Hold**
 
 **Begründung:**
-Für HIV-Infektion existieren keine klinischen Studien; die präklinischen Daten sind alt und widersprüchlich (antivirale Signale beim Natriumcholat, aber verstärkte Replikation bei Derivaten). Der hohe TxGNN-Wert ist durch Evidenz nicht gedeckt. Zudem ist das Arzneimittel in Deutschland im Handel; 1 von 1 Zulassung ist gültig.
+Für HIV-Infektion existieren keine klinischen Studien; die präklinischen Daten sind alt und widersprüchlich (antivirale Signale beim Natriumcholat, aber verstärkte Replikation bei Derivaten). Der hohe TxGNN-Wert ist durch Evidenz nicht gedeckt. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-cholic_acid-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist das Arzneimittel in Deutschland im Handel; 1 von 1 Zulassung ist gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-cholic_acid-1 -->
 
 **Für ein Weiterkommen ist erforderlich:**
 - Detaillierte Wirkmechanismus-Daten (MOA)
@@ -121,6 +127,19 @@ Für HIV-Infektion existieren keine klinischen Studien; die präklinischen Daten
 - Prüfung des Zulassungs- bzw. Vermarktungsstatus in Deutschland
 
 **Hinweis zu anderen Vorhersagen:** Unter den weiteren TxGNN-Vorhersagen ist „Vitamin-Mangelerkrankung" mit Evidenzstufe L3 (Fallberichte, Fallserien, retrospektive Kohorten) am besten belegt. Der Nutzen ergibt sich dort jedoch sekundär aus der Behandlung der zugrunde liegenden Gallensäuresynthesestörung und stellt keine eigenständige neue Indikation dar. Es ist als Forschungsfrage zu betrachten.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

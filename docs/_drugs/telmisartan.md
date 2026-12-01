@@ -104,11 +104,11 @@ Die Literatur zur zerebralen Arterienokklusion besteht überwiegend aus Tierdate
 
 ## Marktinformationen Deutschland
 
-Das Arzneimittel ist im Handel. Es handelt sich um zentrale EU-Zulassungen (EMEA).
+Anzahl und Status der Zulassungen zeigt die Tabelle unten. Es handelt sich um zentrale EU-Zulassungen (EMEA).
 
 <!-- review:begin de-lic-20261106-telmisartan-1 -->
 
-> **Prüfkorrektur (2026-11-06)**: Ursprünglich stand hier: „Alle 13 Zulassungen sind gültig (13 von 13); das Arzneimittel ist im Handel.“ Entfernt: Die angegebene Zahl oder der Status der Zulassungen stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle 13 Zulassungen sind gültig (13 von 13); das Arzneimittel ist im Handel.“ Entfernt: Die angegebene Zahl oder der Status der Zulassungen stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261106-telmisartan-1 -->
 
@@ -156,12 +156,12 @@ Bitte die Packungsbeilage für vollständige Warnhinweise und Kontraindikationen
 **Entscheidung: Hold (Zurückstellen)**
 
 **Begründung:**
-- Für Prinzmetal-Angina existiert ausschließlich eine Modellvorhersage ohne Studien oder Publikationen (L5). Das Arzneimittel ist in Deutschland im Handel.
+- Für Prinzmetal-Angina existiert ausschließlich eine Modellvorhersage ohne Studien oder Publikationen (L5). Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
 - Die aussichtsreicheren Kandidaten sind zerebrale Arterienokklusion (L4, überwiegend präklinisch) und intrazerebrale Blutung (TRIDENT-Phase-3-Studie, aber Kombinationstherapie, Beitrag von Telmisartan nicht isolierbar).
 
 <!-- review:begin de-lic-20261106-telmisartan-2 -->
 
-> **Prüfkorrektur (2026-11-06)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel (13 von 13 Zulassungen gültig).“ Entfernt: Die angegebene Zahl oder der Status der Zulassungen stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel (13 von 13 Zulassungen gültig).“ Entfernt: Die angegebene Zahl oder der Status der Zulassungen stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261106-telmisartan-2 -->
 
@@ -170,7 +170,13 @@ Bitte die Packungsbeilage für vollständige Warnhinweise und Kontraindikationen
 - Warnhinweise und Kontraindikationen aus der BfArM-Packungsbeilage (derzeit blockierende Datenlücke für das Sicherheits-Screening)
 - Für Prinzmetal-Angina: Literaturrecherche und ggf. präklinische oder kleine klinische Studien zu Koronarspasmen
 - Für intrazerebrale Blutung: Auswertung der TRIDENT-Ergebnisse hinsichtlich des Telmisartan-Beitrags
-- Klärung des Zulassungsstatus (erloschene Zulassungen) und der Darreichungsformen
+- Klärung des Zulassungsstatus und der Darreichungsformen
+
+<!-- review:begin de-lic-20261201s-telmisartan-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung des Zulassungsstatus (erloschene Zulassungen) und der Darreichungsformen“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-telmisartan-1 -->
 
 <!-- review:begin log -->
 
@@ -180,10 +186,11 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
-| 2026-11-06 | Entfernt: „Alle 13 Zulassungen sind gültig (13 von 13); d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-06 | Entfernt: „(13 von 13 Zulassungen gültig)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Entfernt: „Alle 13 Zulassungen sind gültig (13 von 13); d“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Entfernt: „(13 von 13 Zulassungen gültig)“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
 | 2026-11-24 | Entfernt: „Auswahl:“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Klammer „(erloschene Zulassungen)“ entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

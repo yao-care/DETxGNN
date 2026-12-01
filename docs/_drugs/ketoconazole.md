@@ -131,7 +131,13 @@ Aus den kompilierten Daten liegen keine Warnhinweise oder Gegenanzeigen aus der 
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage ist mechanistisch nachvollziehbar (Malassezia, *C. acnes*, Androgensynthese), klinisch aber kaum belegt: Es gibt nur eine kleine, laufende Studie ohne Ergebnisse (Evidenzniveau L4). Hinzu kommt, dass das Arzneimittel in Deutschland vermarktet wird (1 von 1 Zulassungen gültig), die systemische Anwendung jedoch erhebliche Sicherheitsrisiken birgt.
+Die Vorhersage ist mechanistisch nachvollziehbar (Malassezia, *C. acnes*, Androgensynthese), klinisch aber kaum belegt: Es gibt nur eine kleine, laufende Studie ohne Ergebnisse (Evidenzniveau L4). Hinzu kommt, dass die systemische Anwendung erhebliche Sicherheitsrisiken birgt.
+
+<!-- review:begin de-lic-20261201s-ketoconazole-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Hinzu kommt, dass das Arzneimittel in Deutschland vermarktet wird (1 von 1 Zulassungen gültig), die systemische Anwendung jedoch erhebliche Sicherheitsrisiken birgt.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ketoconazole-1 -->
 
 **Für ein Weiterkommen wird Folgendes benötigt:**
 - Ergebnisse der Studie NCT07237763 sowie weitere randomisierte, kontrollierte Studien (idealerweise placebokontrolliert) zu topischem Ketoconazol bei Akne
@@ -150,6 +156,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Diese Zulassung (zentrale EU-Zulassung) ist als erloschen/zurückgezogen geführt. Gültige Zulassungen gibt es derzeit nicht“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
+| 2026-12-01 | „vermarktet (1 von 1 gültig), systemische Anwendung riskant“ → nur Sicherheitsrisiken | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

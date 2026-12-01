@@ -92,7 +92,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Hinweis: Die Zulassung liegt als zentrale europäische Zulassung (EMA) vor und ist gültig. Das Arzneimittel ist im Handel, in den zusammengestellten Daten ist 1 von 1 Zulassung gültig.
+Hinweis: Die Zulassung liegt als zentrale europäische Zulassung (EMA) vor.
+
+<!-- review:begin de-lic-20261201s-gilteritinib-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Hinweis: Die Zulassung liegt als zentrale europäische Zulassung (EMA) vor und ist gültig. Das Arzneimittel ist im Handel, in den zusammengestellten Daten ist 1 von 1 Zulassung gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-gilteritinib-1 -->
 
 ---
 
@@ -123,7 +129,13 @@ Aus der vorgeschlagenen Indikation ergibt sich ein zusätzliches Bedenken: Gilte
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stammt ausschließlich vom TxGNN-Modell (Deep Learning, Evidenzstufe L5) und stützt sich auf keine Studien oder Publikationen. Der Score kann Ähnlichkeiten widerspiegeln, die das Modell zwischen verwandten Erkrankungen gelernt hat, und ist kein biologischer Beleg. Ein plausibler Mechanismus fehlt, das Poliovirus nutzt CD155 statt AXL, die Sicherheitsbedenken bei einem immunsuppressiven Onkologikum sind erheblich, und die Erkrankung ist durch Impfung weitgehend verhindert. Das Arzneimittel ist derzeit mit 1 gültigen Zulassung von 1 im Handel.
+Die Vorhersage stammt ausschließlich vom TxGNN-Modell (Deep Learning, Evidenzstufe L5) und stützt sich auf keine Studien oder Publikationen. Der Score kann Ähnlichkeiten widerspiegeln, die das Modell zwischen verwandten Erkrankungen gelernt hat, und ist kein biologischer Beleg. Ein plausibler Mechanismus fehlt, das Poliovirus nutzt CD155 statt AXL, die Sicherheitsbedenken bei einem immunsuppressiven Onkologikum sind erheblich, und die Erkrankung ist durch Impfung weitgehend verhindert. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-gilteritinib-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist derzeit mit 1 gültigen Zulassung von 1 im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-gilteritinib-2 -->
 
 **Für ein Weiterverfolgen wären erforderlich:**
 - Daten zum Wirkmechanismus (MOA) des Wirkstoffs
@@ -136,11 +148,13 @@ Die Vorhersage stammt ausschließlich vom TxGNN-Modell (Deep Learning, Evidenzst
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Xospata (gilteritinib) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383) |
+| 2026-12-01 | „zentrale Zulassung, gültig; im Handel; 1 von 1“ → nur „zentrale europäische Zulassung (EMA)“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

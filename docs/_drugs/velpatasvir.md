@@ -112,7 +112,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Das Arzneimittel ist in Deutschland im Handel; beide Zulassungen (2 von 2) sind gültig.
+<!-- review:begin de-lic-20261201s-velpatasvir-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel; beide Zulassungen (2 von 2) sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-velpatasvir-2 -->
 
 ---
 
@@ -130,7 +134,13 @@ Für weitere Sicherheitsangaben (Warnhinweise, Gegenanzeigen) siehe die Packungs
 **Entscheidung: Hold**
 
 **Begründung:**
-Für Velpatasvir ist weder ein plausibler antiviraler Mechanismus gegen HBV noch eine klinische Wirksamkeit belegt. Die vorhandenen Studien sind HCV-Studien, und ein etwaiger HBV-Nutzen in Koinfektionsstudien wäre TAF zuzuschreiben. Das Arzneimittel ist in Deutschland im Handel; beide Zulassungen (2 von 2) sind gültig. Die übrigen vorhergesagten Indikationen (u. a. Hepatitis E, Hepatitis A, HIV, Omsk-hämorrhagisches Fieber) haben ebenfalls keine belastbare Evidenz und liegen auf Evidenzstufe L5, L4 bzw. L3 (HIV nur als Koinfektionsdaten).
+Für Velpatasvir ist weder ein plausibler antiviraler Mechanismus gegen HBV noch eine klinische Wirksamkeit belegt. Die vorhandenen Studien sind HCV-Studien, und ein etwaiger HBV-Nutzen in Koinfektionsstudien wäre TAF zuzuschreiben. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die übrigen vorhergesagten Indikationen (u. a. Hepatitis E, Hepatitis A, HIV, Omsk-hämorrhagisches Fieber) haben ebenfalls keine belastbare Evidenz und liegen auf Evidenzstufe L5, L4 bzw. L3 (HIV nur als Koinfektionsdaten).
+
+<!-- review:begin de-lic-20261201s-velpatasvir-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „ein etwaiger HBV-Nutzen in Koinfektionsstudien wäre TAF zuzuschreiben. Das Arzneimittel ist in Deutschland im Handel; beide Zulassungen (2 von 2) sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-velpatasvir-1 -->
 
 **Für ein Weiterverfolgen wären nötig:**
 - Daten zum Wirkmechanismus (MOA) von Velpatasvir
@@ -143,11 +153,13 @@ Für Velpatasvir ist weder ein plausibler antiviraler Mechanismus gegen HBV noch
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL3545062 (velpatasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545062) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

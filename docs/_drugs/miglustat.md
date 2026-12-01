@@ -68,7 +68,13 @@ Derzeit ist keine zugehörige Literatur verfügbar.
 
 ## Marktinformationen Deutschland
 
-Alle fünf Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA). Angaben zur Darreichungsform liegen nicht vor.
+Es handelt sich um zentrale EU-Zulassungen (EMEA); Anzahl und Status der Zulassungen zeigt die Tabelle unten. Angaben zur Darreichungsform liegen nicht vor.
+
+<!-- review:begin de-lic-20261201s-miglustat-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle fünf Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA). Angaben zur Darreichungsform liegen nicht vor.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-miglustat-1 -->
 
 <!-- licenses:begin -->
 
@@ -96,7 +102,13 @@ Für die verbindlichen Warnhinweise und Gegenanzeigen ist die Fachinformation he
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich allein auf den hohen Modellwert (Evidenzgrad L5). Es gibt weder klinische Studien noch Publikationen, und der mechanistische Zusammenhang ist spekulativ. In Deutschland ist das Arzneimittel zudem im Handel (5 gültige Zulassungen von 5).
+Die Vorhersage stützt sich allein auf den hohen Modellwert (Evidenzgrad L5). Es gibt weder klinische Studien noch Publikationen, und der mechanistische Zusammenhang ist spekulativ. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-miglustat-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In Deutschland ist das Arzneimittel zudem im Handel (5 gültige Zulassungen von 5).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-miglustat-2 -->
 
 **Für ein Weiterkommen ist Folgendes erforderlich:**
 - Präklinische Untersuchungen zur Rolle der Glucosylceramid-Synthase-Hemmung bei dieser Ichthyose-Form (Mechanismus-Validierung)
@@ -110,11 +122,13 @@ Die Vorhersage stützt sich allein auf den hohen Modellwert (Evidenzgrad L5). Es
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Yargesa (miglustat) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b371dfe-e2b0-47fe-b677-a7bde7149f87) |
+| 2026-12-01 | „Alle fünf gültig“ → entfernt; zentrale EU-Zulassungen bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

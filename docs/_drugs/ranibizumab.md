@@ -115,11 +115,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Gültig sind alle erfassten Zulassungen außer Fovlussea (EMEA/H/C/006940), für das bisher nur ein positives CHMP-Gutachten vorliegt. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
 
 <!-- review:begin de-lic-20261125-ranibizumab-1 -->
 
-> **Prüfkorrektur (2026-11-25)**: Ursprünglich stand hier: „Alle 7 Zulassungen haben den Status „gültig“; derzeit sind 7 von 7 Zulassungen gültig.“ Korrigiert: In den EMA-Daten (Stand 2026-11-25) sind zusätzlich Susvimo (EMEA/H/C/006527), Rexatilux (EMEA/H/C/006634) und Vislyfa (EMEA/H/C/006926) als gültig sowie Fovlussea (EMEA/H/C/006940) mit dem Status „Opinion“ (positives CHMP-Gutachten, noch keine Zulassung) erfasst. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle 7 Zulassungen haben den Status „gültig“; derzeit sind 7 von 7 Zulassungen gültig.“ Korrigiert: In den EMA-Daten (Stand 2026-11-25) sind zusätzlich Susvimo (EMEA/H/C/006527), Rexatilux (EMEA/H/C/006634) und Vislyfa (EMEA/H/C/006926) als gültig sowie Fovlussea (EMEA/H/C/006940) mit dem Status „Opinion“ (positives CHMP-Gutachten, noch keine Zulassung) erfasst. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261125-ranibizumab-1 -->
 
@@ -152,13 +152,19 @@ Für alle genannten Indikationen lautet die Empfehlung **Hold**.
 **Entscheidung: Proceed with Guardrails**
 
 **Begründung:**
-Die Indikation liegt eng an den bereits zugelassenen Anwendungen, und die Literatur enthält eine randomisierte Studie (Pavilion) sowie Post-hoc-Analysen von Phase-3-Studien. Allerdings fehlen registrierte Studien in den Daten; das Arzneimittel ist in Deutschland im Verkehr (Anzahl der gültigen Zulassungen siehe Kurzübersicht).
+Die Indikation liegt eng an den bereits zugelassenen Anwendungen, und die Literatur enthält eine randomisierte Studie (Pavilion) sowie Post-hoc-Analysen von Phase-3-Studien. Allerdings fehlen registrierte Studien in den Daten. Anzahl und Status der Zulassungen zeigt die Kurzübersicht.
 
 <!-- review:begin de-lic-20261125-ranibizumab-2 -->
 
-> **Prüfkorrektur (2026-11-25)**: Ursprünglich stand hier: „im Verkehr, mit 7 gültigen Zulassungen von 7.“ Korrigiert: Die Zahl der Zulassungen hat sich mit den neuen EMA-Daten (Stand 2026-11-25) geändert; die aktuelle Zahl steht in der Kurzübersicht. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „im Verkehr, mit 7 gültigen Zulassungen von 7.“ Korrigiert: Die Zahl der Zulassungen hat sich mit den neuen EMA-Daten (Stand 2026-11-25) geändert; die aktuelle Zahl steht in der Kurzübersicht. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261125-ranibizumab-2 -->
+
+<!-- review:begin de-lic-20261201s-ranibizumab-9 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Allerdings fehlen registrierte Studien in den Daten; das Arzneimittel ist in Deutschland“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ranibizumab-9 -->
 
 **Für das weitere Vorgehen ist Folgendes erforderlich:**
 - Prüfung der Studiendesigns hinter der L1-Einstufung (insbesondere Pavilion und RIDE/RISE)
@@ -182,8 +188,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „Port-Delivery-System), da nur erloschene Zulassungen verzeichnet sind“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-25 | „Alle 7 Zulassungen … gültig“ → nicht alle gültig (Fovlussea: nur CHMP-Gutachten) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-25 | „mit 7 gültigen Zulassungen von 7“ → Verweis auf die Kurzübersicht | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Alle 7 Zulassungen … gültig“ → nicht alle gültig (Fovlussea: nur CHMP-Gutachten) | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „mit 7 gültigen Zulassungen von 7“ → Verweis auf die Kurzübersicht | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „das Arzneimittel ist in Deutschland im Verkehr“ → Verweis auf die Kurzübersicht | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

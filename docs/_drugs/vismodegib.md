@@ -90,7 +90,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Diese Zulassung ist **gültig**. Derzeit ist in Deutschland eine gültige Zulassung für Vismodegib vorhanden (1 von 1).
+<!-- review:begin de-lic-20261201s-vismodegib-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diese Zulassung ist **gültig**. Derzeit ist in Deutschland eine gültige Zulassung für Vismodegib vorhanden (1 von 1).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-vismodegib-2 -->
 
 ---
 
@@ -121,7 +125,13 @@ Angaben zu Warnhinweisen und Gegenanzeigen aus der Packungsbeilage lagen für di
 **Entscheidung: Hold**
 
 **Begründung:**
-Für Medulloblastom mit ausgeprägter Nodularität gibt es weder klinische Studien noch Publikationen. Der mechanistische Bezug über den Hedgehog-Signalweg ist plausibel, aber unbestätigt. Hinzu kommt, dass die Sicherheitsangaben aus der Packungsbeilage fehlen. In Deutschland ist das Arzneimittel mit einer gültigen Zulassung (1 von 1) im Handel.
+Für Medulloblastom mit ausgeprägter Nodularität gibt es weder klinische Studien noch Publikationen. Der mechanistische Bezug über den Hedgehog-Signalweg ist plausibel, aber unbestätigt. Hinzu kommt, dass die Sicherheitsangaben aus der Packungsbeilage fehlen. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-vismodegib-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In Deutschland ist das Arzneimittel mit einer gültigen Zulassung (1 von 1) im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-vismodegib-1 -->
 
 **Für ein Weiterverfolgen sind folgende Schritte nötig:**
 - Auswertung von Daten zu SHH-Medulloblastom und Hedgehog-Inhibitoren, um die Hypothese durch präklinische oder klinische Evidenz zu stützen
@@ -135,11 +145,13 @@ Für Medulloblastom mit ausgeprägter Nodularität gibt es weder klinische Studi
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | "Detaillierte Mechanismusdaten aus einer Arzneimitteldatenbank lagen für diesen Bericht nicht vor. Die hier genannte Wirkweise beruht auf der mechanistischen Einordnung der Vorhersage" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Erivedge (vismodegib) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eb368bb6-80e3-4df9-8a85-91df0a2ada6a) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

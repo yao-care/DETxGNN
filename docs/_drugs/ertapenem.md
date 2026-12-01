@@ -149,8 +149,14 @@ Die Evidenz für bakterielle Arthritis beschränkt sich auf Fallberichte und kle
 - Auswertung der Fachinformation (Warnhinweise, Kontraindikationen), da die Sicherheitsprüfung sonst nicht abgeschlossen werden kann
 - Detaillierte Mechanismusdaten (MOA) aus einer Arzneimitteldatenbank
 - Systematische Literaturauswertung zu Ertapenem bei Knochen- und Gelenkinfektionen, mit Fokus auf Wirksamkeit gegenüber Standardtherapien
-- Klärung der Darreichungsform und Verfügbarkeit in Deutschland, da 2 von 2 Zulassungen gültig sind und das Arzneimittel im Handel ist
+- Klärung der Darreichungsform und Verfügbarkeit in Deutschland
 - Bei Bedarf prospektive klinische Studien
+
+<!-- review:begin de-lic-20261201s-ertapenem-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung der Darreichungsform und Verfügbarkeit in Deutschland, da 2 von 2 Zulassungen gültig sind und das Arzneimittel im Handel ist“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ertapenem-1 -->
 
 Ergebnisse liegen noch nicht vor. Diese Indikation wäre als eigene Forschungsfrage weiterzuverfolgen.
 
@@ -165,6 +171,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Beide Zulassungen sind zentrale EU-Zulassungen (EMEA-Nummern) und derzeit erloschen bzw. widerrufen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „Zudem sind die Zulassungen in eutschland erloschen, und d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | "Detaillierte Mechanismusdaten aus einer Arzneimitteldatenbank liegen für diesen Bericht nicht vor. Die Beschreibung stützt sich auf das bekannte Wirkprinzip der Carbapeneme" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Invanz (ertapenem sodium) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22) |
+| 2026-12-01 | „Klärung …, da 2 von 2 gültig und im Handel“ → nur „Klärung der Darreichungsform und Verfügbarkeit“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

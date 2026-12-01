@@ -120,13 +120,25 @@ Für Warnhinweise und Gegenanzeigen siehe die Fachinformation.
 **Entscheidung: Hold**
 
 **Begründung:**
-Für Migräne gibt es keine klinischen Studien. Die Literatur beschränkt sich auf genetische und beobachtende Zusammenhänge, die keinen therapeutischen Nutzen belegen. Zudem besteht ein theoretisches Sicherheitsbedenken, und die einzige deutsche Zulassung ist erloschen. Das Thema ist derzeit eher eine Forschungsfrage als ein Kandidat für die Weiterentwicklung.
+Für Migräne gibt es keine klinischen Studien. Die Literatur beschränkt sich auf genetische und beobachtende Zusammenhänge, die keinen therapeutischen Nutzen belegen. Zudem besteht ein theoretisches Sicherheitsbedenken, und die zentrale EU-Zulassung von Natpar wurde laut EMA zurückgezogen. Das Thema ist derzeit eher eine Forschungsfrage als ein Kandidat für die Weiterentwicklung.
+
+<!-- review:begin de-lic-20261201s-parathyroid_hormone-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem besteht ein theoretisches Sicherheitsbedenken, und die einzige deutsche Zulassung ist erloschen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-parathyroid_hormone-1 -->
 
 **Für ein Weiterkommen sind erforderlich:**
 - Daten zum Wirkmechanismus (MOA) sowie präklinische Untersuchungen zur Wirkrichtung von PTH/PTH1R-Agonismus bei Migräne
 - Beschaffung und Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen), da die Sicherheitsprüfung sonst blockiert ist
 - Bewertung des möglichen Migräne-Verschlechterungsrisikos (CGRP-/Vasodilatationsweg)
-- Klärung der Verfügbarkeit des Produkts in Deutschland, da die Zulassung erloschen ist
+- Klärung der Verfügbarkeit des Produkts in Deutschland
+
+<!-- review:begin de-lic-20261201s-parathyroid_hormone-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung der Verfügbarkeit des Produkts in Deutschland, da die Zulassung erloschen ist“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-parathyroid_hormone-2 -->
 
 **Hinweis zu weiteren Vorhersagen:** Die übrigen vorhergesagten Indikationen (u. a. Migräne mit Hirnstammaura, Amenorrhö, Raynaud-Krankheit, Speiseröhrenerkrankungen, erektile Dysfunktion) stützen sich auf noch schwächere Evidenz (L4–L5, ohne klinische Studien) und werden jeweils mit „Hold" bewertet.
 
@@ -140,6 +152,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-12 | Tabelle: Natpar (EMEA/H/C/003861) ist zurückgenommen, nicht gültig | Durch die programmatisch erzeugte Zulassungstabelle ersetzt (vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL2108078 (parathyroid hormone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108078) |
+| 2026-12-01 | „die einzige deutsche Zulassung ist erloschen“ → zentrale EU-Zulassung von Natpar laut EMA zurückgezogen | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „…, da die Zulassung erloschen ist“ → ohne Begründung | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

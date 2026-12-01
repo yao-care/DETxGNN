@@ -116,7 +116,13 @@ Der Fallbericht (PMID 19107053) beschreibt eine Nebenwirkung bei einer Gefäßfe
 
 ## Marktinformationen Deutschland
 
-Travoprost ist in Deutschland im Handel; 3 von 3 Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA) des Unternehmens Novartis Europharm Limited.
+Es handelt sich um zentrale EU-Zulassungen (EMEA) des Unternehmens Novartis Europharm Limited; Anzahl und Status zeigt die Tabelle unten.
+
+<!-- review:begin de-lic-20261201s-travoprost-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Travoprost ist in Deutschland im Handel; 3 von 3 Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA) des Unternehmens Novartis Europharm Limited.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-travoprost-2 -->
 
 <!-- licenses:begin -->
 
@@ -147,7 +153,13 @@ Für Warnhinweise und Gegenanzeigen aus der Fachinformation siehe bitte die Pack
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage zur viszeralen Kalziphylaxie beruht allein auf dem Modell (L5), ohne klinische Studien, Literatur oder einen plausiblen Wirkmechanismus. Die zugeordneten Studien und Publikationen betreffen ausschließlich das Glaukom; in Deutschland ist Travoprost derzeit im Handel, 3 von 3 Zulassungen sind gültig.
+Die Vorhersage zur viszeralen Kalziphylaxie beruht allein auf dem Modell (L5), ohne klinische Studien, Literatur oder einen plausiblen Wirkmechanismus. Die zugeordneten Studien und Publikationen betreffen ausschließlich das Glaukom.
+
+<!-- review:begin de-lic-20261201s-travoprost-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die zugeordneten Studien und Publikationen betreffen ausschließlich das Glaukom; in Deutschland ist Travoprost derzeit im Handel, 3 von 3 Zulassungen sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-travoprost-1 -->
 
 **Für ein Weiterkommen sind erforderlich:**
 - Daten zum Wirkmechanismus (MOA), z. B. über DrugBank
@@ -172,6 +184,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „angesichts der erloschenen Zulassungen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
+| 2026-12-01 | „Studien betreffen Glaukom; im Handel, 3 von 3 gültig“ → nur Glaukom-Hinweis | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel; 3 von 3 gültig“ → entfernt; Novartis bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

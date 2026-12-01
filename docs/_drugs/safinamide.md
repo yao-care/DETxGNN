@@ -111,7 +111,13 @@ Für Warnhinweise und Gegenanzeigen liegen keine Daten vor. Bitte die Fachinform
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich ausschließlich auf das Modell (Evidenzgrad L5); es gibt weder klinische Studien noch Publikationen. Zudem ist das Arzneimittel in Deutschland in Verkehr (1 von 1 Zulassungen gültig), und die Krankheitsursache der Rasmussen-Enzephalitis (Immunpathologie) wird durch den Wirkmechanismus von Safinamid nicht adressiert.
+Die Vorhersage stützt sich ausschließlich auf das Modell (Evidenzgrad L5); es gibt weder klinische Studien noch Publikationen. Zudem wird die Krankheitsursache der Rasmussen-Enzephalitis (Immunpathologie) durch den Wirkmechanismus von Safinamid nicht adressiert.
+
+<!-- review:begin de-lic-20261201s-safinamide-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist das Arzneimittel in Deutschland in Verkehr (1 von 1 Zulassungen gültig), und die Krankheitsursache der Rasmussen-Enzephalitis (Immunpathologie) wird durch den Wirkmechanismus von Safinamid nicht adressiert.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-safinamide-1 -->
 
 **Für ein Weiterkommen sind erforderlich:**
 - Fachinformation (Warnhinweise, Gegenanzeigen) zur Sicherheitsbewertung, derzeit ein blockierender Datenmangel
@@ -129,6 +135,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-12 | Tabelle: Xadago (EMEA/H/C/002396) ist gültig, nicht erloschen | Durch die programmatisch erzeugte Zulassungstabelle ersetzt (vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Xadago (safinamide mesylate) prescribing information, MDD US Operations LLC, a subsidiary of Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4d65f28-983f-42b4-bb23-023ae0fe81b2) |
+| 2026-12-01 | „in Verkehr (1 von 1 gültig), und Krankheitsursache nicht adressiert“ → nur Mechanismus | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -103,13 +103,19 @@ Die vorhergesagte Indikation liegt somit im Rahmen des bekannten Wirkprinzips. D
 
 ## Marktinformationen Deutschland
 
-Alle 11 erfassten Zulassungen sind gültig. Die Angaben zu Darreichungsformen fehlen in den Daten.
+Die Angaben zu Darreichungsformen fehlen in den Daten.
 
 <!-- review:begin de-lic-20261112-trastuzumab-1 -->
 
-> **Prüfkorrektur (2026-11-12)**: Ursprünglich stand hier: „Es besteht derzeit eine gültige Zulassung.“ Entfernt: Laut den EMA-Daten (Stand 2026-11-09) waren alle erfassten Zulassungen gültig, nicht nur eine; Zahl und aktueller Status stehen im folgenden Satz und in der Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es besteht derzeit eine gültige Zulassung.“ Entfernt: Laut den EMA-Daten (Stand 2026-11-09) waren alle erfassten Zulassungen gültig, nicht nur eine. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261112-trastuzumab-1 -->
+
+<!-- review:begin de-lic-20261201s-trastuzumab-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle 11 erfassten Zulassungen sind gültig. Die Angaben zu Darreichungsformen fehlen in den Daten.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-trastuzumab-1 -->
 
 <!-- licenses:begin -->
 
@@ -192,8 +198,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „da alle Zulassungen aufgehoben sind“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-12 | Entfernt: „Es besteht derzeit eine gültige Zulassung“ (es sind 11 gültige) | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Entfernt: „Es besteht derzeit eine gültige Zulassung“ (es sind 11 gültige) | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-01 | „Alle 11 erfassten gültig“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

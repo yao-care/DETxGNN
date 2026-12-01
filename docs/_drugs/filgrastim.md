@@ -80,13 +80,19 @@ Derzeit liegt keine zugehörige Literatur vor.
 
 ## Marktinformationen Deutschland
 
-Gültig sind alle erfassten Zulassungen außer Neuzafy (EMEA/H/C/007009), für das bisher nur ein positives CHMP-Gutachten vorliegt. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es handelt sich um zentrale europäische Zulassungen (EMA); für die Zulassung Accofil liegt kein Indikationstext vor.
+Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es handelt sich um zentrale europäische Zulassungen (EMA); für die Zulassung Accofil liegt kein Indikationstext vor.
 
 <!-- review:begin de-lic-20261125-filgrastim-1 -->
 
-> **Prüfkorrektur (2026-11-25)**: Ursprünglich stand hier: „Alle sieben Zulassungen sind gültig (7 von 7).“ Korrigiert: In den EMA-Daten (Stand 2026-11-25) ist zusätzlich Neuzafy (EMEA/H/C/007009, Filgrastim) mit dem Status „Opinion“ (positives CHMP-Gutachten, noch keine Zulassung) erfasst. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle sieben Zulassungen sind gültig (7 von 7).“ Korrigiert: In den EMA-Daten (Stand 2026-11-25) ist zusätzlich Neuzafy (EMEA/H/C/007009, Filgrastim) mit dem Status „Opinion“ (positives CHMP-Gutachten, noch keine Zulassung) erfasst. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261125-filgrastim-1 -->
+
+<!-- review:begin de-lic-20261201s-filgrastim-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland/Europa im Handel (7 von 8 Zulassungen gültig).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-filgrastim-1 -->
 
 <!-- licenses:begin -->
 
@@ -123,7 +129,7 @@ Für Warnhinweise und Gegenanzeigen bitte die Fachinformation heranziehen.
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich ausschließlich auf einen Modellwert des TxGNN-Modells (Deep Learning) (Evidenzstufe L5), ohne Studien, Literatur oder plausiblen Wirkmechanismus. Das Arzneimittel ist in Deutschland/Europa im Handel (7 von 8 Zulassungen gültig).
+Die Vorhersage stützt sich ausschließlich auf einen Modellwert des TxGNN-Modells (Deep Learning) (Evidenzstufe L5), ohne Studien, Literatur oder plausiblen Wirkmechanismus. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
 
 **Für ein Weiterkommen sind erforderlich:**
 - Daten zum Wirkmechanismus (MOA) und eine belastbare mechanistische Hypothese zu Thrombozytenfunktionsstörungen
@@ -141,7 +147,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
-| 2026-11-25 | „Alle sieben Zulassungen sind gültig (7 von 7)“ → nicht alle gültig (Neuzafy: nur CHMP-Gutachten) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Alle sieben Zulassungen sind gültig (7 von 7)“ → nicht alle gültig (Neuzafy: nur CHMP-Gutachten) | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

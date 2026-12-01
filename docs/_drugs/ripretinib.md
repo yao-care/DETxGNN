@@ -101,10 +101,28 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 | Element | Status |
 |---------|--------|
-| Marktstand | Nicht vermarktet – 0 genehmigte Autorisierungen gefunden |
-| Gesamtzahl der Autorisierungen | 0 |
+| Marktstand | siehe Kurzübersicht und Tabelle oben |
+| Gesamtzahl der Autorisierungen | siehe Kurzübersicht und Tabelle oben |
 
-> **Hinweis:** Ripretinib hat Marktzulassungen außerhalb des Umfangs dieses Datensatzes erhalten (FDA-Zulassung Mai 2020; EMA-Zulassung August 2021 unter dem Markennamen Qinlock). Das Fehlen einer lokalen Autorisierungsdatensatz sollte anhand aktueller behördlicher Datenbanken überprüft werden, bevor auf Nichtverfügbarkeit geschlossen wird.
+<!-- review:begin de-lic-20261201s-ripretinib-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Marktstand / Nicht vermarktet – 0 genehmigte Autorisierungen gefunden“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ripretinib-1 -->
+
+<!-- review:begin de-lic-20261201s-ripretinib-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Gesamtzahl der Autorisierungen / 0“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ripretinib-2 -->
+
+> **Hinweis:** Ripretinib hat Marktzulassungen außerhalb des Umfangs dieses Datensatzes erhalten (FDA-Zulassung Mai 2020; EMA-Zulassung August 2021 unter dem Markennamen Qinlock). Die zentrale EU-Zulassung (Qinlock) ist in der Tabelle oben aufgeführt; nationale Zulassungen (BfArM) sind in diesen Daten nicht enthalten.
+
+<!-- review:begin de-lic-20261201s-ripretinib-3 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Fehlen einer lokalen Autorisierungsdatensatz sollte anhand aktueller behördlicher Datenbanken überprüft werden, bevor auf Nichtverfügbarkeit geschlossen wird.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ripretinib-3 -->
 
 ---
 
@@ -166,6 +184,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „TFDA“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „TFDA“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „TFDA“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Nicht vermarktet – 0 Autorisierungen“ (falsch) → Verweis | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Gesamtzahl 0“ (falsch) → Verweis | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Fehlen eines lokalen Datensatzes prüfen“ (falsch) → Qinlock in der Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

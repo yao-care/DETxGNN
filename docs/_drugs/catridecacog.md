@@ -94,7 +94,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Diese Zulassung (Novo Nordisk A/S) ist gültig; das Arzneimittel ist in Deutschland im Handel (1 gültige Zulassung von 1).
+Zulassungsinhaber laut EMA-Daten: Novo Nordisk A/S.
+
+<!-- review:begin de-lic-20261201s-catridecacog-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diese Zulassung (Novo Nordisk A/S) ist gültig; das Arzneimittel ist in Deutschland im Handel (1 gültige Zulassung von 1).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-catridecacog-1 -->
 
 ---
 
@@ -109,7 +115,13 @@ Für Wechselwirkungen liegen keine Treffer vor. Bitte Sicherheitsinformationen d
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich ausschließlich auf das Modell (Evidenzgrad L5), ohne klinische Studien oder Publikationen. Der mechanistische Zusammenhang ist schwach, und das Produkt ist in Deutschland mit einer gültigen Zulassung im Handel.
+Die Vorhersage stützt sich ausschließlich auf das Modell (Evidenzgrad L5), ohne klinische Studien oder Publikationen. Der mechanistische Zusammenhang ist schwach.
+
+<!-- review:begin de-lic-20261201s-catridecacog-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Der mechanistische Zusammenhang ist schwach, und das Produkt ist in Deutschland mit einer gültigen Zulassung im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-catridecacog-2 -->
 
 **Für ein Weiterkommen sind folgende Schritte erforderlich:**
 - Fachinformation (Warnhinweise und Gegenanzeigen) von der BfArM-Website beschaffen und auswerten, da dies derzeit die Sicherheitsprüfung blockiert
@@ -134,6 +146,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „angesichts der erloschenen Zulassung“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL2108282 (catridecacog): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108282) |
+| 2026-12-01 | „Diese Zulassung (Novo Nordisk) gültig; im Handel (1 von 1)“ → Inhaber Novo Nordisk A/S | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Zusammenhang schwach, mit gültiger Zulassung im Handel“ → nur „Zusammenhang schwach“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -101,7 +101,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Diese Zulassung ist gültig (1 von 1 Zulassungen gültig); das Arzneimittel ist in Deutschland im Handel.
+<!-- review:begin de-lic-20261201s-albutrepenonacog_alfa-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diese Zulassung ist gültig (1 von 1 Zulassungen gültig); das Arzneimittel ist in Deutschland im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-albutrepenonacog_alfa-1 -->
 
 ---
 
@@ -116,7 +120,13 @@ Bitte die Fachinformation für Sicherheitsangaben heranziehen. In den zusammenge
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich ausschließlich auf das Modell (L5); es gibt weder Studien noch Publikationen, und die mechanistische Verbindung ist schwach, da Faktor IX den Plättchendefekt nicht korrigiert. Zudem ist das Arzneimittel in Deutschland im Handel (1 von 1 Zulassungen gültig), und die Sicherheitsdaten fehlen.
+Die Vorhersage stützt sich ausschließlich auf das Modell (L5); es gibt weder Studien noch Publikationen, und die mechanistische Verbindung ist schwach, da Faktor IX den Plättchendefekt nicht korrigiert. Zudem fehlen die Sicherheitsdaten.
+
+<!-- review:begin de-lic-20261201s-albutrepenonacog_alfa-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist das Arzneimittel in Deutschland im Handel (1 von 1 Zulassungen gültig), und die Sicherheitsdaten fehlen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-albutrepenonacog_alfa-2 -->
 
 **Für einen Fortschritt sind folgende Punkte erforderlich:**
 - Fachinformation (Warnhinweise und Gegenanzeigen) aus der BfArM-Quelle beschaffen, da dies die Sicherheitsprüfung blockiert
@@ -124,6 +134,20 @@ Die Vorhersage stützt sich ausschließlich auf das Modell (L5); es gibt weder S
 - Präklinische oder mechanistische Belege prüfen, ob Faktor IX bei plättchenbedingten Blutungsstörungen eine Rolle spielen kann
 - Klärung des Zulassungsstatus und der Verfügbarkeit in Deutschland
 - Abgleich mit bestehenden Standardtherapien (z. B. Plättchentransfusion, rFVIIa, Antifibrinolytika)
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel (1 von 1 gültig), Sicherheitsdaten fehlen“ → nur „Sicherheitsdaten fehlen“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

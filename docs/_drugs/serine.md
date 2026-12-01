@@ -98,7 +98,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Diese Zulassung (Inhaber: Recordati Rare Diseases) ist gültig. Das Arzneimittel ist in diesem Land im Handel; 1 von 1 Zulassung ist gültig.
+Zulassungsinhaber laut EMA-Daten: Recordati Rare Diseases.
+
+<!-- review:begin de-lic-20261201s-serine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diese Zulassung (Inhaber: Recordati Rare Diseases) ist gültig. Das Arzneimittel ist in diesem Land im Handel; 1 von 1 Zulassung ist gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-serine-1 -->
 
 ---
 
@@ -146,6 +152,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „und die einzige Zulassung ist erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-24 | „die unter dem Handelsnamen Maapliv für die Behandlung der Ahornsirupkrankheit (M“ → „die als Bestandteil der Aminosäuremischung Maapliv für die Behandlung der Ahorns“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Zulassung (Recordati) gültig; im Handel; 1 von 1“ → Inhaber Recordati Rare Diseases | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

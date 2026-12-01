@@ -105,7 +105,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Die einzige erfasste Zulassung (Eisai GmbH) ist gültig; das Arzneimittel ist in Deutschland im Handel.
+Zulassungsinhaber laut EMA-Daten: Eisai GmbH.
+
+<!-- review:begin de-lic-20261201s-perampanel-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die einzige erfasste Zulassung (Eisai GmbH) ist gültig; das Arzneimittel ist in Deutschland im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-perampanel-1 -->
 
 ---
 
@@ -123,7 +129,13 @@ Für Warnhinweise und Gegenanzeigen bitte die Fachinformation heranziehen.
 **Entscheidung: Hold**
 
 **Begründung:**
-Für Beta-Ketothiolase-Mangel gibt es weder klinische Studien noch spezifische Literatur; die Vorhersage stützt sich auf den hohen Modellwert und einen plausiblen Mechanismus (Evidenzgrad L4). In Deutschland besteht derzeit eine gültige Zulassung.
+Für Beta-Ketothiolase-Mangel gibt es weder klinische Studien noch spezifische Literatur; die Vorhersage stützt sich auf den hohen Modellwert und einen plausiblen Mechanismus (Evidenzgrad L4). Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-perampanel-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In Deutschland besteht derzeit eine gültige Zulassung.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-perampanel-2 -->
 
 **Für ein Fortschreiten sind folgende Schritte nötig:**
 - Indikationsspezifische Daten (präklinische Photosensitivitätsmodelle, Fallserien, kontrollierte Studien bei photosensitiver Epilepsie)
@@ -142,6 +154,20 @@ Die folgende Tabelle ordnet weitere Vorhersagen ein.
 | 9 | Beta-Ketothiolase-Mangel | 0,9979 | L5 | Hold |
 
 **Status epilepticus:** Vier Studien sind registriert (NCT05756621: retrospektive Kohorte mit 84 Patienten, abgeschlossen; NCT04309721 und NCT05684978: beendet vorzeitig mit je 1 Teilnehmer, ohne verwertbare Daten; NCT06401707: Phase 2 zur Prophylaxe nach Herzstillstand, 52 Patienten, rekrutierend). Systematische Reviews und Fallserien berichten über ein Sistieren von Anfällen bei refraktärem Status epilepticus, beruhen aber auf retrospektiven, unkontrollierten Daten. Prospektive kontrollierte Evidenz fehlt.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „Die einzige erfasste Zulassung (Eisai) gültig; im Handel“ → Inhaber Eisai GmbH | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

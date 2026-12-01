@@ -114,7 +114,13 @@ Weitere Hinweise zur Sicherheit entnehmen Sie bitte der Fachinformation.
 **Entscheidung: Hold**
 
 **Begründung:**
-Der TxGNN-Wert ist sehr hoch, es gibt jedoch weder klinische Studien noch Publikationen, und ein plausibler Wirkmechanismus für die vorhergesagte Indikation ist nicht erkennbar. In Deutschland ist das Arzneimittel derzeit im Verkehr, mit 1 gültigen Zulassung von 1. Die Evidenz beschränkt sich auf eine reine Modellvorhersage (L5).
+Der TxGNN-Wert ist sehr hoch, es gibt jedoch weder klinische Studien noch Publikationen, und ein plausibler Wirkmechanismus für die vorhergesagte Indikation ist nicht erkennbar. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Evidenz beschränkt sich auf eine reine Modellvorhersage (L5).
+
+<!-- review:begin de-lic-20261201s-fostamatinib-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In Deutschland ist das Arzneimittel derzeit im Verkehr, mit 1 gültigen Zulassung von 1.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-fostamatinib-1 -->
 
 **Für ein Weiterkommen sind folgende Schritte nötig:**
 - Daten zum Wirkmechanismus (MOA) ergänzen, z. B. über DrugBank
@@ -133,6 +139,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Diese Zulassung ist erloschen (Hersteller: Instituto Grifols S.A.)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tavalisse (fostamatinib) prescribing information, Rigel Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c) |
+| 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -105,11 +105,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Die einzige zentrale EU-Zulassung (Xyrem, EMEA/H/C/000593) ist laut EMA zurückgezogen (seit 21.09.2026). Ob Natriumoxybat in Deutschland über nationale Zulassungen (BfArM) erhältlich ist, geht aus diesen Daten nicht hervor.
+Die zentrale EU-Zulassung von Xyrem (EMEA/H/C/000593) wurde laut EMA am 21.09.2026 zurückgezogen. Ob Natriumoxybat in Deutschland über nationale Zulassungen (BfArM) erhältlich ist, geht aus diesen Daten nicht hervor.
 
 <!-- review:begin de-lic-20261130-sodium_oxybate-1 -->
 
-> **Prüfkorrektur (2026-11-30)**: Ursprünglich stand hier: „Diese einzige Zulassung ist gültig. Das Arzneimittel ist in Deutschland im Handel.“ Laut den EMA-Daten (Stand 2026-11-30) ist die zentrale Zulassung von Xyrem (EMEA/H/C/000593) zurückgezogen („Withdrawn“, Datum 21.09.2026). Nationale Zulassungen (BfArM) sind in diesen Daten nicht enthalten; über die Verfügbarkeit in Deutschland wird daher keine Aussage gemacht. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diese einzige Zulassung ist gültig. Das Arzneimittel ist in Deutschland im Handel.“ Laut den EMA-Daten (Stand 2026-11-30) ist die zentrale Zulassung von Xyrem (EMEA/H/C/000593) zurückgezogen („Withdrawn“, Datum 21.09.2026). Nationale Zulassungen (BfArM) sind in diesen Daten nicht enthalten; über die Verfügbarkeit in Deutschland wird daher keine Aussage gemacht. Aktualisiert am 2026-12-01: feste Angaben zu Zahl oder Status der Zulassungen entfernt; den aktuellen Stand zeigen die Kurzübersicht und die Tabelle. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem).
 
 <!-- review:end de-lic-20261130-sodium_oxybate-1 -->
 
@@ -161,7 +161,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Xyrem (sodium oxybate) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca) |
-| 2026-11-30 | „Diese einzige Zulassung ist gültig … im Handel“ → zentrale EU-Zulassung Xyrem zurückgezogen (21.09.2026) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem) |
+| 2026-12-01 | „Diese einzige Zulassung ist gültig … im Handel“ → zentrale EU-Zulassung Xyrem zurückgezogen (21.09.2026) | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem) |
 | 2026-11-30 | Begründung: „gültige Zulassung, im Handel“ → zentrale EU-Zulassung zurückgezogen | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [EMA – Xyrem (EPAR)](https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem) |
 
 <!-- review:end log -->

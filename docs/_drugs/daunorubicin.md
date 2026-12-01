@@ -134,7 +134,13 @@ Für Warnhinweise und Gegenanzeigen der Fachinformation bitte die Packungsbeilag
 **Entscheidung: Hold**
 
 **Begründung:**
-Die vorliegenden Studien sind Mehrstoff-Chemotherapien, in denen der Beitrag von Daunorubicin nicht isoliert werden kann, oder betreffen das Non-Hodgkin-Lymphom. Beim Hodgkin-Lymphom ist Doxorubicin (ABVD) etabliert. Das Arzneimittel ist in Deutschland im Handel (1 von 1 Zulassungen gültig). Die Datenlage trägt derzeit keine Weiterentwicklung als belastbare Forschungsfrage mit Priorität.
+Die vorliegenden Studien sind Mehrstoff-Chemotherapien, in denen der Beitrag von Daunorubicin nicht isoliert werden kann, oder betreffen das Non-Hodgkin-Lymphom. Beim Hodgkin-Lymphom ist Doxorubicin (ABVD) etabliert. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Datenlage trägt derzeit keine Weiterentwicklung als belastbare Forschungsfrage mit Priorität.
+
+<!-- review:begin de-lic-20261201s-daunorubicin-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel (1 von 1 Zulassungen gültig).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-daunorubicin-1 -->
 
 **Für ein Weiterkommen sind erforderlich:**
 - Daten zur Fachinformation (Warnhinweise, Gegenanzeigen) als Voraussetzung für die Sicherheitsprüfung
@@ -159,6 +165,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „da die Zulassung in Deutschland erloschen ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: daunorubicin hydrochloride prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff6b9bd4-8a9f-400f-a0b9-70e25fa8a28f) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

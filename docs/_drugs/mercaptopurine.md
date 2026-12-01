@@ -50,8 +50,14 @@ Mercaptopurin ist ein Purin-Antimetabolit, der in Deutschland als Xaluprine zuge
 | Vorhergesagte neue Indikation | Myeloische Leukämie (myeloid leukemia) |
 | TxGNN-Vorhersagewert | 0.9994 |
 | Evidenzgrad | L3 |
-| Status in Deutschland | Im Handel |
+| Status in Deutschland | siehe Marktstatus oben |
 | Empfohlene Entscheidung | Proceed with Guardrails |
+
+<!-- review:begin de-lic-20261201s-mercaptopurine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Status in Deutschland / Im Handel“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-mercaptopurine-1 -->
 
 ## Warum ist diese Vorhersage plausibel?
 
@@ -143,6 +149,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „Klärung des Zulassungs- und Versorgungsstatus in Deutschland, da nur eine erloschene Zulassung vorliegt“ | Nach Neuerstellung des Berichts nicht mehr vorhanden (2026-11-12: der Bericht wurde im November 2026 neu erstellt und enthält diese Aussage nicht mehr; vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
+| 2026-12-01 | „Status in Deutschland: Im Handel“ → „siehe Marktstatus oben“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

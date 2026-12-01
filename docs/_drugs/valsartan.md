@@ -115,7 +115,13 @@ Der Großteil der Literatur betrifft Sacubitril/Valsartan oder andere Organe und
 
 ## Marktinformationen Deutschland
 
-Alle 9 Zulassungen sind gültig.
+Anzahl und Status der Zulassungen zeigt die Tabelle unten.
+
+<!-- review:begin de-lic-20261201s-valsartan-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle 9 Zulassungen sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-valsartan-1 -->
 
 <!-- licenses:begin -->
 
@@ -161,7 +167,13 @@ Für weitere Sicherheitsinformationen siehe die Packungsbeilage.
 **Entscheidung: Hold**
 
 **Begründung:**
-Für die vorhergesagte Indikation gibt es keine klinischen Studien, und die einzige Publikation untersucht einen anderen Wirkstoff im Tiermodell (Evidenzstufe L4). Zudem überschneidet sich die Indikation weitgehend mit der bereits zugelassenen Hypertonie, und in Deutschland sind derzeit alle 9 Zulassungen gültig.
+Für die vorhergesagte Indikation gibt es keine klinischen Studien, und die einzige Publikation untersucht einen anderen Wirkstoff im Tiermodell (Evidenzstufe L4). Zudem überschneidet sich die Indikation weitgehend mit der bereits zugelassenen Hypertonie.
+
+<!-- review:begin de-lic-20261201s-valsartan-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem überschneidet sich die Indikation weitgehend mit der bereits zugelassenen Hypertonie, und in Deutschland sind derzeit alle 9 Zulassungen gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-valsartan-2 -->
 
 **Für ein Weiterkommen ist erforderlich:**
 - Packungsbeilagen-Informationen (Warnhinweise, Kontraindikationen) von der BfArM-Website, da diese Lücke die Sicherheitsprüfung blockiert
@@ -174,11 +186,13 @@ Für die vorhergesagte Indikation gibt es keine klinischen Studien, und die einz
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213) |
+| 2026-12-01 | „Alle 9 gültig“ → Verweis auf Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „überschneidet sich mit Hypertonie, und derzeit alle 9 gültig“ → nur Überschneidung | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

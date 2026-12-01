@@ -105,7 +105,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Beide Zulassungen (Inhaber: Viatris Healthcare Limited) sind gültig; das Arzneimittel ist im Handel.
+Zulassungsinhaber der erfassten Zulassungen laut EMA-Daten: Viatris Healthcare Limited.
+
+<!-- review:begin de-lic-20261201s-imiquimod-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Beide Zulassungen (Inhaber: Viatris Healthcare Limited) sind gültig; das Arzneimittel ist im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-imiquimod-1 -->
 
 ---
 
@@ -124,7 +130,13 @@ Für Warnhinweise und Kontraindikationen siehe die Fachinformation.
 **Entscheidung: Proceed with Guardrails**
 
 **Begründung:**
-Der Wirkmechanismus passt gut zu prämalignen Epithelläsionen, und es gibt Cochrane-Reviews sowie Fallberichte zu intraepithelialen Neoplasien. Die Studienlage ist jedoch dünn (eine kleine einarmige Studie, eine abgebrochene RCT mit 9 Teilnehmern); in Deutschland ist das Arzneimittel im Handel (2 von 2 Zulassungen gültig).
+Der Wirkmechanismus passt gut zu prämalignen Epithelläsionen, und es gibt Cochrane-Reviews sowie Fallberichte zu intraepithelialen Neoplasien. Die Studienlage ist jedoch dünn (eine kleine einarmige Studie, eine abgebrochene RCT mit 9 Teilnehmern).
+
+<!-- review:begin de-lic-20261201s-imiquimod-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die Studienlage ist jedoch dünn (eine kleine einarmige Studie, eine abgebrochene RCT mit 9 Teilnehmern); in Deutschland ist das Arzneimittel im Handel (2 von 2 Zulassungen gültig).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-imiquimod-2 -->
 
 **Für das weitere Vorgehen erforderlich:**
 - Auswertung der Fachinformation (Warnhinweise, Kontraindikationen), da diese Daten fehlen und die Sicherheitsprüfung bislang blockieren
@@ -140,11 +152,13 @@ Der Wirkmechanismus passt gut zu prämalignen Epithelläsionen, und es gibt Coch
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | „Beide Zulassungen (Viatris) gültig; im Handel“ → Inhaber Viatris Healthcare Limited | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Studienlage dünn …; im Handel (2 von 2 gültig)“ → nur Studienlage | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -105,7 +105,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Die einzige Zulassung (Inhaber: Sanofi Winthrop Industrie) ist gültig; das Arzneimittel ist in Deutschland im Handel.
+Zulassungsinhaber laut EMA-Daten: Sanofi Winthrop Industrie.
+
+<!-- review:begin de-lic-20261201s-rasburicase-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die einzige Zulassung (Inhaber: Sanofi Winthrop Industrie) ist gültig; das Arzneimittel ist in Deutschland im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-rasburicase-1 -->
 
 ---
 
@@ -126,7 +132,13 @@ Für Warnhinweise und Gegenanzeigen aus der Fachinformation siehe die Packungsbe
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage beruht ausschließlich auf dem Modell (L5), ohne Studien oder Publikationen. Zudem spricht der Mechanismus gegen den Einsatz bei renaler Hypourikämie, da der Harnsäurespiegel dort bereits zu niedrig ist. Auch bei den übrigen neun Vorhersagen fehlen Evidenz und plausible Mechanismen. Das Arzneimittel ist in Deutschland mit einer gültigen Zulassung im Handel.
+Die Vorhersage beruht ausschließlich auf dem Modell (L5), ohne Studien oder Publikationen. Zudem spricht der Mechanismus gegen den Einsatz bei renaler Hypourikämie, da der Harnsäurespiegel dort bereits zu niedrig ist. Auch bei den übrigen neun Vorhersagen fehlen Evidenz und plausible Mechanismen. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-rasburicase-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland mit einer gültigen Zulassung im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-rasburicase-2 -->
 
 **Für ein Weiterverfolgen wären erforderlich:**
 - Auswertung der Fachinformation (Warnhinweise und Gegenanzeigen) als Voraussetzung für eine Sicherheitsprüfung
@@ -150,6 +162,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „(erloschene Zulassung)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Elitek (rasburicase) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ae10bc4-6b65-402f-9db5-2d7753054922) |
+| 2026-12-01 | „Die einzige Zulassung (Sanofi) gültig; im Handel“ → Inhaber Sanofi Winthrop Industrie | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

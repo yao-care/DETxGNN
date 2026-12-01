@@ -135,7 +135,13 @@ Angaben zu Warnhinweisen und Kontraindikationen aus der Fachinformation liegen n
 **Entscheidung: Hold**
 
 **Begründung:**
-Die mechanistische Verbindung über die PDGFR-Hemmung ist plausibel, die Evidenz beschränkt sich jedoch auf eine Vorhersage des Modells und einen Übersichtsartikel (L4). Zudem ist das Arzneimittel in Deutschland im Verkehr (2 von 2 Zulassungen gültig), doch die Sicherheitsdaten aus der Fachinformation fehlen, sodass die Sicherheitsprüfung nicht fortgesetzt werden kann.
+Die mechanistische Verbindung über die PDGFR-Hemmung ist plausibel, die Evidenz beschränkt sich jedoch auf eine Vorhersage des Modells und einen Übersichtsartikel (L4). Zudem fehlen die Sicherheitsdaten aus der Fachinformation, sodass die Sicherheitsprüfung nicht fortgesetzt werden kann.
+
+<!-- review:begin de-lic-20261201s-nilotinib-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist das Arzneimittel in Deutschland im Verkehr (2 von 2 Zulassungen gültig), doch die Sicherheitsdaten aus der Fachinformation fehlen, sodass die Sicherheitsprüfung nicht fortgesetzt werden kann.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-nilotinib-1 -->
 
 **Für das weitere Vorgehen sind erforderlich:**
 - Fachinformation (Warnhinweise und Kontraindikationen) beim BfArM beschaffen und auswerten
@@ -154,6 +160,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Beide Zulassungen haben den Status „erloschen/gelöscht"“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
+| 2026-12-01 | „im Verkehr (2 von 2), doch Sicherheitsdaten fehlen“ → nur Sicherheitsdaten | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

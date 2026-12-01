@@ -113,7 +113,13 @@ Bitte die Packungsbeilage für Sicherheitsinformationen heranziehen.
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich ausschließlich auf einen hohen TxGNN-Wert (Evidenzgrad L5), ohne klinische Studien oder Publikationen. In Deutschland ist das Arzneimittel zudem im Handel und hat eine gültige Zulassung (1 von 1 Zulassungen gültig), die Sicherheitsdaten sind jedoch unvollständig.
+Die Vorhersage stützt sich ausschließlich auf einen hohen TxGNN-Wert (Evidenzgrad L5), ohne klinische Studien oder Publikationen. Die Sicherheitsdaten sind jedoch unvollständig.
+
+<!-- review:begin de-lic-20261201s-icosapent_ethyl-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In Deutschland ist das Arzneimittel zudem im Handel und hat eine gültige Zulassung (1 von 1 Zulassungen gültig), die Sicherheitsdaten sind jedoch unvollständig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-icosapent_ethyl-1 -->
 
 **Für ein Weiterkommen sind folgende Schritte erforderlich:**
 - Systematische Literaturrecherche zu EPA/Icosapent-Ethyl bei Hämoglobinopathien (z. B. Sichelzellkrankheit)
@@ -132,6 +138,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Hinweis: Diese Zulassung ist aufgehoben (Status: cancelled)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Icosapent (icosapent ethyl) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc28828d-beab-45cc-a3b6-151c5fee3924) |
+| 2026-12-01 | „im Handel, gültige Zulassung (1 von 1), Sicherheitsdaten unvollständig“ → nur „Sicherheitsdaten unvollständig“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

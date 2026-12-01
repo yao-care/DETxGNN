@@ -138,7 +138,13 @@ Für HIV liegen nur präklinische Mechanismusdaten und keine klinischen Studien 
 - Ergänzung von Warnhinweisen und Kontraindikationen aus der Fachinformation (BfArM)
 - Ergänzung detaillierter Wirkmechanismusdaten (z. B. aus DrugBank)
 - Weitere präklinische Studien zu ER-Signalweg und HIV-Latenz mit Fulvestrant
-- Klärung des regulatorischen Status; das Arzneimittel ist in Deutschland im Handel, 2 von 2 Zulassungen sind gültig
+- Klärung des regulatorischen Status
+
+<!-- review:begin de-lic-20261201s-fulvestrant-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung des regulatorischen Status; das Arzneimittel ist in Deutschland im Handel, 2 von 2 Zulassungen sind gültig“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-fulvestrant-1 -->
 
 <!-- review:begin log -->
 
@@ -150,6 +156,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „ie Zulassungen in Deutschland sind aufgehoben, und d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
+| 2026-12-01 | „Klärung …; im Handel, 2 von 2 gültig“ → nur Klärung | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

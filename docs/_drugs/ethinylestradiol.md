@@ -90,7 +90,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Hinweis: In Deutschland ist das Arzneimittel im Handel; 1 von 1 Zulassung ist gültig.
+<!-- review:begin de-lic-20261201s-ethinylestradiol-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Hinweis: In Deutschland ist das Arzneimittel im Handel; 1 von 1 Zulassung ist gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ethinylestradiol-1 -->
 
 ---
 
@@ -115,7 +119,13 @@ Für verbindliche Warnhinweise und Kontraindikationen ist die Fachinformation he
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich allein auf einen hohen Modellscore (Evidenzlevel L5), ohne Studien oder Publikationen. Die Wirkrichtung ist unklar, erhöhtes Plasmazink ist ein Laborbefund ohne etabliertes Therapieziel. In Deutschland ist das Arzneimittel im Handel (1 von 1 Zulassung gültig).
+Die Vorhersage stützt sich allein auf einen hohen Modellscore (Evidenzlevel L5), ohne Studien oder Publikationen. Die Wirkrichtung ist unklar, erhöhtes Plasmazink ist ein Laborbefund ohne etabliertes Therapieziel. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.
+
+<!-- review:begin de-lic-20261201s-ethinylestradiol-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In Deutschland ist das Arzneimittel im Handel (1 von 1 Zulassung gültig).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ethinylestradiol-2 -->
 
 **Für ein Weiterkommen sind folgende Punkte nötig:**
 - Prüfung der Fachinformation (Warnhinweise und Gegenanzeigen) für die Sicherheitsbewertung, da diese derzeit fehlt
@@ -123,6 +133,20 @@ Die Vorhersage stützt sich allein auf einen hohen Modellscore (Evidenzlevel L5)
 - Systematische Literaturrecherche zum Einfluss von Östrogenen auf den Plasmazinkspiegel, insbesondere zur Wirkrichtung
 - Klärung, ob erhöhtes Plasmazink als behandlungsbedürftiges klinisches Zielbild sinnvoll definierbar ist
 - Prüfung der Routenkompatibilität und der Ähnlichkeit zur ursprünglichen Indikation (bislang nicht bewertet)
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

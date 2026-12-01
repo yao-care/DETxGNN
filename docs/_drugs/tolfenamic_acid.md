@@ -118,7 +118,13 @@ Für weitere Sicherheitsinformationen (Warnhinweise, Gegenanzeigen) bitte die Fa
 **Entscheidung: Proceed with Guardrails**
 
 **Begründung:**
-Mehrere randomisierte, kontrollierte Studien belegen die Wirksamkeit bei akuter und prophylaktischer Migränebehandlung, und der Mechanismus (Prostaglandinhemmung) ist plausibel. Die Evidenz ist jedoch alt, es gibt keine registrierten Studien, und die deutsche Zulassung ist erloschen.
+Mehrere randomisierte, kontrollierte Studien belegen die Wirksamkeit bei akuter und prophylaktischer Migränebehandlung, und der Mechanismus (Prostaglandinhemmung) ist plausibel. Die Evidenz ist jedoch alt, es gibt keine registrierten Studien, und in den EMA-Daten ist keine zentrale Zulassung als Humanarzneimittel erfasst.
+
+<!-- review:begin de-lic-20261201s-tolfenamic_acid-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die Evidenz ist jedoch alt, es gibt keine registrierten Studien, und die deutsche Zulassung ist erloschen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-tolfenamic_acid-1 -->
 
 **Für das weitere Vorgehen wird Folgendes benötigt:**
 - Fachinformation mit Warnhinweisen und Gegenanzeigen (derzeit fehlend und für die Sicherheitsprüfung blockierend)
@@ -143,6 +149,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-24 | „die Evidenz alt ist und das Arzneimittel in Deutschland nicht mehr zugelassen is“ → „die Evidenz alt ist.“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-24 | Entfernt: „, da das Präparat in Deutschland nicht mehr zugelassen ist“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „die deutsche Zulassung ist erloschen“ → keine zentrale Humanarzneimittel-Zulassung in den EMA-Daten | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

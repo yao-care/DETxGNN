@@ -91,7 +91,13 @@ Die obige Mechanismusbeschreibung stützt sich auf die mechanistische Begründun
 
 ## Marktinformationen Deutschland
 
-Alle acht Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA).
+Es handelt sich um zentrale EU-Zulassungen (EMEA); Anzahl und Status der Zulassungen zeigt die Tabelle unten.
+
+<!-- review:begin de-lic-20261201s-desloratadine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle acht Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA).“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-desloratadine-1 -->
 
 <!-- licenses:begin -->
 
@@ -133,14 +139,26 @@ Für Warnhinweise und Kontraindikationen laut Produktinformation siehe bitte die
 **Entscheidung: Proceed with Guardrails**
 
 **Begründung:**
-Für Kälteurtikaria liegen mehrere randomisierte, kontrollierte Untersuchungen und zwei abgeschlossene Phase-4-Studien vor, die Desloratadin einschließlich Dosiserhöhung direkt untersuchen. Die Studien sind jedoch klein (n = 30–33). Das Arzneimittel ist vermarktet, und alle 8 Zulassungen sind gültig. Da die Anwendung bei Urtikaria bereits zugelassen war, ist der Schritt mechanistisch klein.
+Für Kälteurtikaria liegen mehrere randomisierte, kontrollierte Untersuchungen und zwei abgeschlossene Phase-4-Studien vor, die Desloratadin einschließlich Dosiserhöhung direkt untersuchen. Die Studien sind jedoch klein (n = 30–33). Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Da die Anwendung bei Urtikaria bereits zugelassen war, ist der Schritt mechanistisch klein.
+
+<!-- review:begin de-lic-20261201s-desloratadine-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist vermarktet, und alle 8 Zulassungen sind gültig.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-desloratadine-2 -->
 
 **Für das weitere Vorgehen ist erforderlich:**
 - Fachinformation (Warnhinweise, Kontraindikationen) beschaffen und auswerten, da dies für die Sicherheitsprüfung derzeit eine blockierende Datenlücke ist
 - Detaillierte Mechanismusdaten aus der Arzneimitteldatenbank ergänzen
-- Klärung des Zulassungs- und Vertriebsstatus (8 von 8 Zulassungen gültig) sowie ggf. Prüfung der Off-Label-Anwendung bei Dosiserhöhung
+- Klärung des Zulassungs- und Vertriebsstatus sowie ggf. Prüfung der Off-Label-Anwendung bei Dosiserhöhung
 - Sicherheitsbewertung höherer Dosen (bis 20 mg) und Abgleich der Wissensgraph-Kontraindikationen mit der Fachinformation
 - Größere Studien zur Bestätigung von Wirksamkeit und Dosis
+
+<!-- review:begin de-lic-20261201s-desloratadine-3 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung des Zulassungs- und Vertriebsstatus (8 von 8 Zulassungen gültig) sowie ggf. Prüfung der Off-Label-Anwendung bei Dosiserhöhung“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-desloratadine-3 -->
 
 **Weitere vorhergesagte Indikationen (nur Modellvorhersage, jeweils Hold):** Nasenhöhlenerkrankung (die Evidenz beschränkt sich auf Tiermodelle; die Vorhersage spiegelt weitgehend die bestehende Indikation allergische Rhinitis wider), akute Laryngopharyngitis, therapieresistente atopische Dermatitis, atopische IgE-Reaktivität und Rosazea-Konjunktivitis. Für diese liegen keine klinischen Studien vor, und die mechanistische Begründung ist schwach bis spekulativ.
 
@@ -148,11 +166,14 @@ Für Kälteurtikaria liegen mehrere randomisierte, kontrollierte Untersuchungen 
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | "Hinweis: Für diesen Bericht liegen keine detaillierten Daten zum Wirkmechanismus aus der Arzneimitteldatenbank vor. Die obige Mechanismusbeschreibung stützt sich auf die mechanistische Begründung der Vorhersage" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Desloratadine Oral Solution (desloratadine) prescribing information, INA Pharmaceutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41d5e0d4-6188-847b-e063-6294a90a2e2f) |
+| 2026-12-01 | „Alle acht Zulassungen gültig“ → entfernt; zentrale EU-Zulassungen bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „vermarktet, alle 8 Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „(8 von 8 gültig)“ entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

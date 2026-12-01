@@ -93,7 +93,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Beide Zulassungen (Inhaber: SERB SA) sind gültig; das Arzneimittel ist derzeit im Handel.
+Zulassungsinhaber der erfassten Zulassungen laut EMA-Daten: SERB SA.
+
+<!-- review:begin de-lic-20261201s-amifampridine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Beide Zulassungen (Inhaber: SERB SA) sind gültig; das Arzneimittel ist derzeit im Handel.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-amifampridine-1 -->
 
 ---
 
@@ -113,7 +119,13 @@ Für Warnhinweise und Gegenanzeigen bitte die Fachinformation heranziehen.
 **Entscheidung: Hold**
 
 **Begründung:**
-Für beide vorhergesagten Indikationen (Glaukom und akute intermittierende Porphyrie) existieren weder klinische Studien noch Publikationen; die Evidenz beschränkt sich auf die Modellvorhersage (L5). Zudem sind in Deutschland 2 von 2 Zulassungen gültig und das Arzneimittel ist im Handel, während Daten zu Warnhinweisen und Gegenanzeigen fehlen.
+Für beide vorhergesagten Indikationen (Glaukom und akute intermittierende Porphyrie) existieren weder klinische Studien noch Publikationen; die Evidenz beschränkt sich auf die Modellvorhersage (L5). Zudem fehlen Daten zu Warnhinweisen und Gegenanzeigen.
+
+<!-- review:begin de-lic-20261201s-amifampridine-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem sind in Deutschland 2 von 2 Zulassungen gültig und das Arzneimittel ist im Handel, während Daten zu Warnhinweisen und Gegenanzeigen fehlen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-amifampridine-2 -->
 
 **Für ein Fortschreiten sind folgende Schritte erforderlich:**
 - Beschaffung und Auswertung der Fachinformation (Warnhinweise und Gegenanzeigen) als Voraussetzung für die Sicherheitsprüfung
@@ -133,6 +145,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-12 | Tabelle: Amifampridine SERB (EMEA/H/C/005839) ist gültig, nicht erloschen | Durch die programmatisch erzeugte Zulassungstabelle ersetzt (vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Tabelle: Firdapse (EMEA/H/C/001032) ist gültig, nicht erloschen | Durch die programmatisch erzeugte Zulassungstabelle ersetzt (vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Firdapse (amifampridine phosphate) prescribing information, Catalyst Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f015fe60-3128-4a43-8c31-19fc6b5def3f) |
+| 2026-12-01 | „Beide Zulassungen (SERB SA) gültig; im Handel“ → Inhaber SERB SA | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „2 von 2 gültig, im Handel, während Daten fehlen“ → nur „Daten fehlen“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

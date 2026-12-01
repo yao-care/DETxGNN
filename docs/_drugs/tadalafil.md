@@ -88,13 +88,19 @@ Zur Orientierung: Für die Vorhersage auf Rang 8 (Migräne mit Hirnstammaura) ex
 
 ## Informationen zum deutschen Markt
 
-Alle sechs erfassten Zulassungen sind gültig (zentrale EU-Zulassungen der EMA):
+Die erfassten Zulassungen sind zentrale EU-Zulassungen der EMA; Anzahl und Status zeigt die Tabelle unten.
 
 <!-- review:begin de-lic-20261106-tadalafil-1 -->
 
 > **Prüfkorrektur (2026-11-06)**: Ursprünglich stand hier: „Eine weitere erloschene Zulassung (Yuvanci, EMEA/H/C/005001, pulmonale arterielle Hypertonie) ist in der Gesamtzahl von 6 enthalten.“ Entfernt: Die Aussage, die Zulassungen seien erloschen, widerrufen oder ungültig, stimmte nicht mit den Zulassungsdaten überein (EMA-Daten zu zentral zugelassenen Arzneimitteln, Stand 2026-11-06). Die aktuelle Zahl und der Status der Zulassungen stehen in der Schnellübersicht und in der Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end de-lic-20261106-tadalafil-1 -->
+
+<!-- review:begin de-lic-20261201s-tadalafil-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle sechs erfassten Zulassungen sind gültig (zentrale EU-Zulassungen der EMA):“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-tadalafil-1 -->
 
 <!-- licenses:begin -->
 
@@ -150,9 +156,10 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
-| 2026-11-06 | Entfernt: „Eine weitere erloschene Zulassung (Yuvanci, EMEA/H/C/005001, pulmonale arterielle Hypertonie) ist in der Gesamtzahl von 6 enthalten“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-11-06 | Entfernt: „Eine weitere erloschene Zulassung (Yuvanci, EMEA/H/C/005001, pulmonale arterielle Hypertonie) ist in der Gesamtzahl von 6 enthalten“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „Zudem ist derzeit keine Zulassung in Deutschland aktiv“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Cialis (tadalafil) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) |
+| 2026-12-01 | „Alle sechs gültig (zentrale EU-Zulassungen):“ → zentrale EU-Zulassungen; Status in der Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -121,14 +121,26 @@ Warnhinweise und Kontraindikationen aus der Packungsbeilage liegen nicht vor; bi
 **Entscheidung: Hold (Forschungsfrage)**
 
 **Begründung:**
-Der Mechanismus (IMPDH-Hemmung, Verstärkung von Nukleosidanaloga) ist plausibel, und es gibt kleine Studien, darunter einen RCT mit unklarem Ergebnis. Es fehlt jedoch ein belegter dauerhafter klinischer Nutzen, und die direkt relevante Studie wurde ohne Daten zurückgezogen. Das Arzneimittel ist in Deutschland im Handel (4 von 4 Zulassungen gültig), für die neue Indikation besteht aber keine Zulassung. Die Sicherheitsprüfung ist wegen fehlender Packungsbeilagendaten noch nicht möglich. Der Evidenzlevel L2 sollte daher vorsichtig interpretiert werden.
+Der Mechanismus (IMPDH-Hemmung, Verstärkung von Nukleosidanaloga) ist plausibel, und es gibt kleine Studien, darunter einen RCT mit unklarem Ergebnis. Es fehlt jedoch ein belegter dauerhafter klinischer Nutzen, und die direkt relevante Studie wurde ohne Daten zurückgezogen. Für die neue Indikation besteht keine Zulassung. Die Sicherheitsprüfung ist wegen fehlender Packungsbeilagendaten noch nicht möglich. Der Evidenzlevel L2 sollte daher vorsichtig interpretiert werden.
+
+<!-- review:begin de-lic-20261201s-mycophenolate_mofetil-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Das Arzneimittel ist in Deutschland im Handel (4 von 4 Zulassungen gültig), für die neue Indikation besteht aber keine Zulassung.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-mycophenolate_mofetil-1 -->
 
 **Zur Weiterverfolgung sind folgende Schritte nötig:**
 - Auswertung der Packungsbeilage (Warnhinweise, Kontraindikationen) vom BfArM bzw. der EMA, da dies die Sicherheitsprüfung derzeit blockiert
 - Daten zum Wirkmechanismus aus DrugBank ergänzen
 - Detaillierte Auswertung der Ergebnisse des RCT (PMID 15353978) sowie der Fallserien
-- Klärung des regulatorischen Wegs für die neue Indikation (das Arzneimittel ist im Handel, 4 von 4 Zulassungen gültig)
+- Klärung des regulatorischen Wegs für die neue Indikation
 - Risiko-Nutzen-Bewertung der Immunsuppression bei HIV-Patienten (Infektionsrisiko, Knochenmarksuppression)
+
+<!-- review:begin de-lic-20261201s-mycophenolate_mofetil-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung des regulatorischen Wegs für die neue Indikation (das Arzneimittel ist im Handel, 4 von 4 Zulassungen gültig)“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-mycophenolate_mofetil-2 -->
 
 **Weitere vorhergesagte Indikationen (zur Einordnung):**
 - **Multiple Sklerose** (Score 0,9954, L2): mehrere kleine Phase-1/2-Studien (u. a. mit Interferon beta-1a) und Cochrane-Übersichten, aber keine Phase-3-Wirksamkeitsevidenz und laut Cochrane unzureichende Evidenz. Als Forschungsfrage weiterverfolgbar.
@@ -139,11 +151,13 @@ Der Mechanismus (IMPDH-Hemmung, Verstärkung von Nukleosidanaloga) ist plausibel
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-01 | „im Handel (4 von 4), aber keine Zulassung für die neue Indikation“ → nur letzteres | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Klammer „(im Handel, 4 von 4 gültig)“ entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

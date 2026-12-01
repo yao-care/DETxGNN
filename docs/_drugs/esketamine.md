@@ -82,7 +82,13 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Diese Zulassung (Janssen-Cilag International NV) ist gültig. Das Arzneimittel ist im Markt.
+Zulassungsinhaber laut EMA-Daten: Janssen-Cilag International NV.
+
+<!-- review:begin de-lic-20261201s-esketamine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diese Zulassung (Janssen-Cilag International NV) ist gültig. Das Arzneimittel ist im Markt.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-esketamine-1 -->
 
 ## Sicherheitsaspekte
 
@@ -114,7 +120,13 @@ Weitere Sicherheitsinformationen, insbesondere Warnhinweise und Gegenanzeigen, s
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage stützt sich ausschließlich auf einen hohen Modellwert (Evidenzgrad L5). Es gibt weder klinische Studien noch Literatur, und in Deutschland besteht eine gültige Zulassung. Zudem sind mehrere schwerwiegende Wechselwirkungen und Kontraindikationen aus dem Wissensgraphen zu beachten.
+Die Vorhersage stützt sich ausschließlich auf einen hohen Modellwert (Evidenzgrad L5). Es gibt weder klinische Studien noch Literatur. Zudem sind mehrere schwerwiegende Wechselwirkungen und Kontraindikationen aus dem Wissensgraphen zu beachten.
+
+<!-- review:begin de-lic-20261201s-esketamine-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es gibt weder klinische Studien noch Literatur, und in Deutschland besteht eine gültige Zulassung.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-esketamine-2 -->
 
 **Für das weitere Vorgehen sind erforderlich:**
 - Systematische Literaturrecherche und Prüfung von Studienregistern zu Esketamin bei Agoraphobie bzw. Angststörungen
@@ -131,11 +143,13 @@ Die zweite Vorhersage, **gutartiger paroxysmaler Torticollis des Säuglingsalter
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Spravato (esketamine hydrochloride) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed) |
+| 2026-12-01 | „Zulassung (Janssen-Cilag) gültig; im Markt“ → Inhaber Janssen-Cilag International NV | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „…, und eine gültige Zulassung“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -21,11 +21,11 @@
   "items_current": 959
  },
  "reviews": {
-  "records": 788,
-  "pages": 438,
-  "public_pages_with_records": 433,
+  "records": 1062,
+  "pages": 450,
+  "public_pages_with_records": 445,
   "by_action": {
-   "correct": 383,
+   "correct": 657,
    "mechanism": 405
   }
  },
@@ -58,7 +58,7 @@
    "l": "L5",
    "lt": 16,
    "lv": 16,
-   "r": 1,
+   "r": 4,
    "i": "migraine with brainstem aura"
   },
   {
@@ -67,7 +67,7 @@
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 2,
+   "r": 4,
    "i": "esotropia"
   },
   {
@@ -76,7 +76,7 @@
    "l": "L4",
    "lt": 14,
    "lv": 14,
-   "r": 2,
+   "r": 3,
    "i": "simian immunodeficiency virus infection"
   },
   {
@@ -85,7 +85,7 @@
    "l": "L5",
    "lt": 13,
    "lv": 13,
-   "r": 2,
+   "r": 3,
    "i": "Schwere nichtproliferative diabetische Retinopathie"
   },
   {
@@ -103,7 +103,7 @@
    "l": "L5",
    "lt": 11,
    "lv": 11,
-   "r": 1,
+   "r": 2,
    "i": "Hypermobilität des Steißbeins"
   }
  ],
@@ -150,7 +150,7 @@
    "l": "L4",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 4,
    "i": "Migränestörung"
   },
   {
@@ -175,6 +175,33 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Ketorolac",
+   "u": "/drugs/ketorolac/",
+   "l": "L1",
+   "lt": 1,
+   "lv": 1,
+   "r": 6,
+   "i": "headache disorder"
+  },
+  {
+   "t": "Amifampridine",
+   "u": "/drugs/amifampridine/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 5,
+   "i": "glaucoma"
+  },
+  {
+   "t": "Insulin Degludec",
+   "u": "/drugs/insulin-degludec/",
+   "l": "L5",
+   "lt": 3,
+   "lv": 3,
+   "r": 5,
+   "i": "autoimmune oophoritis"
+  },
+  {
    "t": "Insulin Glargine",
    "u": "/drugs/insulin-glargine/",
    "l": "L5",
@@ -184,13 +211,13 @@
    "i": "autoimmune oophoritis"
   },
   {
-   "t": "Ketorolac",
-   "u": "/drugs/ketorolac/",
-   "l": "L1",
+   "t": "Insulin Glulisine",
+   "u": "/drugs/insulin-glulisine/",
+   "l": "L5",
    "lt": 1,
    "lv": 1,
    "r": 5,
-   "i": "headache disorder"
+   "i": "thiamine-responsive dysfunction syndrome"
   },
   {
    "t": "Phenylephrine",
@@ -200,33 +227,6 @@
    "lv": 1,
    "r": 5,
    "i": "Erkrankung der Nasenhöhle"
-  },
-  {
-   "t": "Epinephrine",
-   "u": "/drugs/epinephrine/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 4,
-   "i": "obstructive lung disease"
-  },
-  {
-   "t": "Insulin Aspart",
-   "u": "/drugs/insulin-aspart/",
-   "l": "L5",
-   "lt": 10,
-   "lv": 7,
-   "r": 4,
-   "i": "autoimmune oophoritis"
-  },
-  {
-   "t": "Insulin Degludec",
-   "u": "/drugs/insulin-degludec/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 3,
-   "r": 4,
-   "i": "autoimmune oophoritis"
   }
  ],
  "example": {
@@ -235,203 +235,203 @@
   "l": "L1",
   "lt": 5,
   "lv": 5,
-  "r": 1,
+  "r": 3,
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
   {
-   "t": "Sodium Oxybate",
-   "u": "/drugs/sodium-oxybate/",
-   "s": "Begründung: „gültige Zulassung, im Handel“ → zentrale EU-Zulassung zurückgezogen",
-   "d": "2026-11-30"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Pertuzumab",
-   "u": "/drugs/pertuzumab/",
-   "s": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo, Pebrilzo",
-   "d": "2026-11-30"
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ruxolitinib",
-   "u": "/drugs/ruxolitinib/",
-   "s": "„Beide Zulassungen sind gültig“ → nicht alle gültig (Ruxolitinib Krka: nur CHMP-Gutachten)",
-   "d": "2026-11-25"
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ranibizumab",
-   "u": "/drugs/ranibizumab/",
-   "s": "„mit 7 gültigen Zulassungen von 7“ → Verweis auf die Kurzübersicht",
-   "d": "2026-11-25"
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "„gültige Zulassung (1 von 1), und HBV-Analoga verfügbar“ → nur letzteres",
+   "d": "2026-12-01"
   },
   {
-   "t": "Filgrastim",
-   "u": "/drugs/filgrastim/",
-   "s": "„Alle sieben Zulassungen sind gültig (7 von 7)“ → nicht alle gültig (Neuzafy: nur CHMP-Gutachten)",
-   "d": "2026-11-25"
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "„…, und mit gültiger Zulassung im Verkehr“ → entfernt",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Velpatasvir",
+   "u": "/drugs/velpatasvir/",
+   "s": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "„überschneidet sich mit Hypertonie, und derzeit alle 9 gültig“ → nur Überschneidung",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Turoctocog Alfa Pegol",
+   "u": "/drugs/turoctocog-alfa-pegol/",
+   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Turoctocog Alfa",
+   "u": "/drugs/turoctocog-alfa/",
+   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Treosulfan",
+   "u": "/drugs/treosulfan/",
+   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "„im Handel; 3 von 3 gültig“ → entfernt; Novartis bleibt",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trastuzumab",
+   "u": "/drugs/trastuzumab/",
+   "s": "„Alle 11 erfassten gültig“ → entfernt",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Toremifene",
+   "u": "/drugs/toremifene/",
+   "s": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Topotecan",
+   "u": "/drugs/topotecan/",
+   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
    "t": "Tolfenamic Acid",
    "u": "/drugs/tolfenamic-acid/",
-   "s": "Entfernt: „, da das Präparat in Deutschland nicht mehr zugelassen ist“",
-   "d": "2026-11-24"
+   "s": "„die deutsche Zulassung ist erloschen“ → keine zentrale Humanarzneimittel-Zulassung in den EMA-Daten",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tildipirosin",
-   "u": "/drugs/tildipirosin/",
-   "s": "„und die Zulassung aufgehoben, sodass“ → „, sodass“",
-   "d": "2026-11-24"
+   "t": "Tolcapone",
+   "u": "/drugs/tolcapone/",
+   "s": "„mit gültiger Zulassung im Handel, Lebertoxizität erhöht Anforderungen“ → nur Lebertoxizität",
+   "d": "2026-12-01"
   },
   {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "„die unter dem Handelsnamen Maapliv für die Behandlung der Ahornsirupkrankheit (M“ → „die als Bestandteil der…",
-   "d": "2026-11-24"
+   "t": "Tocofersolan",
+   "u": "/drugs/tocofersolan/",
+   "s": "„im Handel (1 gültige von 1), Sicherheitsdaten unvollständig“ → nur Sicherheitsdaten",
+   "d": "2026-12-01"
   },
   {
-   "t": "Phenylephrine",
-   "u": "/drugs/phenylephrine/",
-   "s": "„die Schmerzbehandlung nach der Operation zugelassen war.“ → „die Schmerzbehandlung nach der Operation…",
-   "d": "2026-11-24"
+   "t": "Tobramycin",
+   "u": "/drugs/tobramycin/",
+   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Orbifloxacin",
-   "u": "/drugs/orbifloxacin/",
-   "s": "Entfernt: „Die einzige Zulassung in Deutschland ist erloschen.“",
-   "d": "2026-11-24"
+   "t": "Tildrakizumab",
+   "u": "/drugs/tildrakizumab/",
+   "s": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Omeprazole",
-   "u": "/drugs/omeprazole/",
-   "s": "Entfernt: „Zudem ist die einzige erfasste Zulassung in Deutschland aufgehoben.“",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Midazolam",
-   "u": "/drugs/midazolam/",
-   "s": "„zur Behandlung von Epilepsie zugelassen war.“ → „zur Behandlung von Epilepsie zugelassen ist.“",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Miconazole",
-   "u": "/drugs/miconazole/",
-   "s": "„ist erloschen bzw. nicht mehr gültig.“ → „betrifft ein Tierarzneimittel (Easotic, EMEA/V/C/000140) und ist…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "„Die Liste enthält 1 gültige Zulassung eines Einzelwirkstoffs (Hersteller: Record“ → „Die Zulassung in der…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ketorolac",
-   "u": "/drugs/ketorolac/",
-   "s": "„das in Deutschland als Omidria zugelassen war,“ → „das in der EU als Bestandteil von Omidria…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Imidacloprid",
-   "u": "/drugs/imidacloprid/",
-   "s": "„Hinzu kommen der Status „nur erloschene Zulassungen\", die Einstufung“ → „Hinzu kommen die Einstufung“",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Iloperidone",
-   "u": "/drugs/iloperidone/",
-   "s": "„Die einzige erfasste Zulassung hat den Status „gelöscht“.“ → „Der erfasste Zulassungsantrag…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ibuprofen",
-   "u": "/drugs/ibuprofen/",
-   "s": "„des persistierenden Ductus arteriosus (PDA) zugelassen war.“ → „des persistierenden Ductus arteriosus (PDA)…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Glutamic Acid",
-   "u": "/drugs/glutamic-acid/",
-   "s": "„Glutaminsäure (Handelsname Maapliv) war in der EU für die Behandlung“ → „Glutaminsäure ist als Bestandteil…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Gimeracil",
-   "u": "/drugs/gimeracil/",
-   "s": "Entfernt: „und wird in Deutschland als Einzelsubstanz-Zulassung geführt“",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Estriol",
-   "u": "/drugs/estriol/",
-   "s": "Entfernt: „(die einzige Zulassung ist aufgehoben)“",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Cyclosporine",
-   "u": "/drugs/cyclosporine/",
-   "s": "„Keratoconjunctivitis sicca zugelassen war.“ → „Keratoconjunctivitis sicca zugelassen ist.“",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Clomipramine",
-   "u": "/drugs/clomipramine/",
-   "s": "„da derzeit keine gültige Zulassung verzeichnet ist“ → „da in den EMA-Daten keine zentrale EU-Zulassung eines…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Carprofen",
-   "u": "/drugs/carprofen/",
-   "s": "„nur veterinärmedizinisch zugelassen war“ → „nur veterinärmedizinisch zugelassen ist“",
-   "d": "2026-11-24"
+   "t": "Ticagrelor",
+   "u": "/drugs/ticagrelor/",
+   "s": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Sodium Oxybate",
-   "u": "/drugs/sodium-oxybate/",
-   "s": "Begründung: „gültige Zulassung, im Handel“ → zentrale EU-Zulassung zurückgezogen",
-   "d": "2026-11-30"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Pertuzumab",
-   "u": "/drugs/pertuzumab/",
-   "s": "Zahl der gültigen Zulassungen → gültig: Perjeta, Poherdy, Phesgo, Pebrilzo",
-   "d": "2026-11-30"
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ruxolitinib",
-   "u": "/drugs/ruxolitinib/",
-   "s": "„Beide Zulassungen sind gültig“ → nicht alle gültig (Ruxolitinib Krka: nur CHMP-Gutachten)",
-   "d": "2026-11-25"
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ranibizumab",
-   "u": "/drugs/ranibizumab/",
-   "s": "„mit 7 gültigen Zulassungen von 7“ → Verweis auf die Kurzübersicht",
-   "d": "2026-11-25"
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "„gültige Zulassung (1 von 1), und HBV-Analoga verfügbar“ → nur letzteres",
+   "d": "2026-12-01"
   },
   {
-   "t": "Filgrastim",
-   "u": "/drugs/filgrastim/",
-   "s": "„Alle sieben Zulassungen sind gültig (7 von 7)“ → nicht alle gültig (Neuzafy: nur CHMP-Gutachten)",
-   "d": "2026-11-25"
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tolfenamic Acid",
-   "u": "/drugs/tolfenamic-acid/",
-   "s": "Entfernt: „, da das Präparat in Deutschland nicht mehr zugelassen ist“",
-   "d": "2026-11-24"
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tildipirosin",
-   "u": "/drugs/tildipirosin/",
-   "s": "„und die Zulassung aufgehoben, sodass“ → „, sodass“",
-   "d": "2026-11-24"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "„…, und mit gültiger Zulassung im Verkehr“ → entfernt",
+   "d": "2026-12-01"
   },
   {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "„die unter dem Handelsnamen Maapliv für die Behandlung der Ahornsirupkrankheit (M“ → „die als Bestandteil der…",
-   "d": "2026-11-24"
+   "t": "Velpatasvir",
+   "u": "/drugs/velpatasvir/",
+   "s": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
+   "d": "2026-12-01"
   }
  ],
  "files": {

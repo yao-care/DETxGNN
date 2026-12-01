@@ -147,9 +147,15 @@ Weitere Informationen zu Warnhinweisen und Gegenanzeigen sind der Packungsbeilag
 **Für das weitere Vorgehen sind erforderlich:**
 - Prüfung der Packungsbeilage und Fachinformation (Warnhinweise, Gegenanzeigen), da diese Daten fehlen
 - Mechanistische Detaildaten zum Wirkmechanismus (Abfrage z. B. über DrugBank)
-- Klärung des Zulassungsstatus in Deutschland (Präparat im Handel, 2 von 2 Zulassungen gültig)
+- Klärung des Zulassungsstatus in Deutschland
 - Überwachungs- und Schwangerschaftsverhütungskonzept (Teratogenität, Leberwerte, Anämie, Flüssigkeitsretention)
 - Bestätigung der Wirksamkeit bei CTD-PAH durch größere kontrollierte Studien
+
+<!-- review:begin de-lic-20261201s-ambrisentan-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung des Zulassungsstatus in Deutschland (Präparat im Handel, 2 von 2 Zulassungen gültig)“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-ambrisentan-1 -->
 
 <!-- review:begin log -->
 
@@ -161,6 +167,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Die Zulassungen in Deutschland sind aufgehoben“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Letairis (ambrisentan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725d4e73-6c83-477a-adc6-0ae4a133a844) |
+| 2026-12-01 | „Klärung … (im Handel, 2 von 2 gültig)“ → ohne Klammer | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

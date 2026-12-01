@@ -120,7 +120,11 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Der Status dieser Zulassung ist „gültig“. Es liegt damit eine gültige Zulassung im Datensatz vor.
+<!-- review:begin de-lic-20261201s-venetoclax-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Der Status dieser Zulassung ist „gültig“. Es liegt damit eine gültige Zulassung im Datensatz vor.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-venetoclax-1 -->
 
 ---
 
@@ -160,7 +164,13 @@ Für Warnhinweise und Gegenanzeigen liegen keine Daten vor. Bitte die Fachinform
 **Entscheidung: Proceed with Guardrails**
 
 **Begründung:**
-Für Venetoclax-basierte Regime bei AML liegen zahlreiche Phase-2-Studien und mehrere laufende Phase-3-Studien vor, dazu eine solide Literaturbasis und ein plausibler Mechanismus (BCL-2-Abhängigkeit). Die Evidenz bezieht sich jedoch überwiegend auf Kombinationstherapien, die Phase-3-Studien sind noch nicht abgeschlossen, und in Deutschland ist das Arzneimittel laut Datenlage mit einer gültigen Zulassung im Verkehr.
+Für Venetoclax-basierte Regime bei AML liegen zahlreiche Phase-2-Studien und mehrere laufende Phase-3-Studien vor, dazu eine solide Literaturbasis und ein plausibler Mechanismus (BCL-2-Abhängigkeit). Die Evidenz bezieht sich jedoch überwiegend auf Kombinationstherapien, und die Phase-3-Studien sind noch nicht abgeschlossen.
+
+<!-- review:begin de-lic-20261201s-venetoclax-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die Evidenz bezieht sich jedoch überwiegend auf Kombinationstherapien, die Phase-3-Studien sind noch nicht abgeschlossen, und in Deutschland ist das Arzneimittel laut Datenlage mit einer gültigen Zulassung im Verkehr.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-venetoclax-2 -->
 
 **Für das weitere Vorgehen wird benötigt:**
 - Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen), da diese Daten fehlen und als blockierende Lücke gelten
@@ -188,11 +198,13 @@ Für Venetoclax-basierte Regime bei AML liegen zahlreiche Phase-2-Studien und me
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-01 | „Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „…, und mit gültiger Zulassung im Verkehr“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

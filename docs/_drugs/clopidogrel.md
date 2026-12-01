@@ -103,7 +103,13 @@ Hinweis: Mehrere Arbeiten betreffen verwandte Wirkstoffe (Ticagrelor, Ticlopidin
 
 ## Marktinformationen Deutschland
 
-Alle 16 Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA). Die Angaben zur Darreichungsform liegen nicht vor.
+Es handelt sich um zentrale EU-Zulassungen (EMEA); Anzahl und Status der Zulassungen zeigt die Tabelle unten. Die Angaben zur Darreichungsform liegen nicht vor.
+
+<!-- review:begin de-lic-20261201s-clopidogrel-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Alle 16 Zulassungen sind gültig. Es handelt sich um zentrale EU-Zulassungen (EMEA). Die Angaben zur Darreichungsform liegen nicht vor.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-clopidogrel-1 -->
 
 <!-- licenses:begin -->
 
@@ -150,25 +156,40 @@ Die Angaben zu Warnhinweisen und Gegenanzeigen aus der Packungsbeilage konnten n
 **Entscheidung: Hold**
 
 **Begründung:**
-Für Migräne mit Hirnstammaura selbst gibt es weder Studien noch gezielte Evidenz. Für Migräne allgemein (insbesondere bei PFO/ASD) existieren zwar randomisierte Studien, die Ergebnisse sind jedoch gemischt, die Population ist eng, und es gibt keine Phase-3-Studie mit Clopidogrel als geprüfter Intervention. Zudem sind alle 16 deutschen Zulassungen gültig, aber die Sicherheitsdaten aus der Packungsbeilage fehlen.
+Für Migräne mit Hirnstammaura selbst gibt es weder Studien noch gezielte Evidenz. Für Migräne allgemein (insbesondere bei PFO/ASD) existieren zwar randomisierte Studien, die Ergebnisse sind jedoch gemischt, die Population ist eng, und es gibt keine Phase-3-Studie mit Clopidogrel als geprüfter Intervention. Zudem fehlen die Sicherheitsdaten aus der Packungsbeilage.
+
+<!-- review:begin de-lic-20261201s-clopidogrel-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem sind alle 16 deutschen Zulassungen gültig, aber die Sicherheitsdaten aus der Packungsbeilage fehlen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-clopidogrel-2 -->
 
 **Für ein Weiterkommen wird benötigt:**
 - Fachinformation (Warnhinweise und Gegenanzeigen) zur Sicherheitsbewertung
 - Detaillierte Angaben zum Wirkmechanismus
 - Auswertung der Ergebnisse von COMPETE (NCT05546320) und der BMJ-Studie von 2026 (PMID 42526943)
 - Klärung, ob eine Evidenzbasis speziell für Migräne mit Hirnstammaura oder für PFO-assoziierte Migräne als engere Zielpopulation aufgebaut werden kann
-- Klärung der Marktverfügbarkeit in Deutschland (aktuell 16 von 16 Zulassungen gültig)
+- Klärung der Marktverfügbarkeit in Deutschland
 - Nutzen-Risiko-Abwägung zum Blutungsrisiko in der Migräneprophylaxe
+
+<!-- review:begin de-lic-20261201s-clopidogrel-3 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung der Marktverfügbarkeit in Deutschland (aktuell 16 von 16 Zulassungen gültig)“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-clopidogrel-3 -->
 
 <!-- review:begin log -->
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-01 | „Alle 16 Zulassungen gültig“ → entfernt; zentrale EU-Zulassungen bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „alle 16 deutschen Zulassungen gültig, aber Sicherheitsdaten fehlen“ → nur „Sicherheitsdaten fehlen“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „Klärung … (16 von 16 gültig)“ → ohne Klammer | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

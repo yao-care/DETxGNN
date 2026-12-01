@@ -102,7 +102,13 @@ Für Sicherheitsinformationen beachten Sie bitte die Packungsbeilage. Zu Wechsel
 **Entscheidung: Hold**
 
 **Begründung:**
-Die Vorhersage zur Kaliummangelerkrankung beruht ausschließlich auf einem Modellwert (L5) ohne Studien, Literatur oder erkennbaren mechanistischen Zusammenhang. Zudem ist das Arzneimittel in Deutschland laut den Daten im Handel (1 gültige Zulassung von 1), und die Sicherheitsdaten der Packungsbeilage fehlen.
+Die Vorhersage zur Kaliummangelerkrankung beruht ausschließlich auf einem Modellwert (L5) ohne Studien, Literatur oder erkennbaren mechanistischen Zusammenhang. Zudem fehlen die Sicherheitsdaten der Packungsbeilage.
+
+<!-- review:begin de-lic-20261201s-inclisiran-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist das Arzneimittel in Deutschland laut den Daten im Handel (1 gültige Zulassung von 1), und die Sicherheitsdaten der Packungsbeilage fehlen.“ Feste Angaben zu Zahl oder Status der Zulassungen entfernt (Prüfung 2026-12-01), da sich diese Angaben mit den wöchentlich aktualisierten EMA-Daten ändern. Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201s-inclisiran-1 -->
 
 **Für ein Weiterkommen sind folgende Punkte erforderlich:**
 - Sicherheitsdaten (Warnhinweise, Gegenanzeigen) aus der Packungsbeilage des BfArM
@@ -121,6 +127,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Die einzige Zulassung (Novartis Europharm Limited) ist als aufgehoben geführt“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
+| 2026-12-01 | „im Handel (1 gültige von 1), Sicherheitsdaten fehlen“ → nur „Sicherheitsdaten fehlen“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 
