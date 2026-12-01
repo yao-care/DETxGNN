@@ -127,7 +127,7 @@ gate（`src/detxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 ## 正文寫死的許可證狀態改成不寫死（2026-12-01 試點）
 
 用戶 2026-12-01 決定（先試做 DE、ES，再決定其他站）：每週 EMA 資料一改某張許可的狀態，正文寫死狀態的句子（「Alle drei Zulassungen sind gültig」「Die einzige Zulassung ist gültig … im Handel」「1 von 1 Zulassung gültig」）就跟新事實矛盾，checker 擋頁、排程失敗（例 2026-11-30 sodium_oxybate）。程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
-- 找法：模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（母目錄工作區 scratchpad 的 sim2.py，未進 repo）；另寫獨立寬掃（alle／beide／die einzige＋Zulassung＋gültig／erloschen、im Handel、N von M…）逐句讀過。
+- 找法：模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（母目錄 `.claude/status_claim_sim.py <站> <輸出.json>`）；另寫獨立寬掃（alle／beide／die einzige＋Zulassung＋gültig／erloschen、im Handel、N von M…）逐句讀過。
 - 2026-12-01 處理：模擬 182 句、寬掃另 125 句（其中 11 句判定不改：永久撤回、附日期的歷史說法、獸用許可說法）；新紀錄 `de-lic-20261201s-*` 275 筆、既有紀錄同 id 重發 22 筆（前版存 history）、改錨 5 筆。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。順帶更正現在就不成立的句子：pemetrexed「Alle vier … gültig」（3／4）、carprofen、tolfenamic_acid、fenbendazole（有獸用許可、沒有人用集中許可）、ripretinib 模型寫的表（Qinlock 有效）、5 頁重複的「Status in Deutschland | Im Handel」列。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0；full_check.sh DETxGNN 通過。
-- 之後新寫或重產的報告若又出現這類句子，會在下一次狀態變動時被擋；重跑模擬即可找出。
+- 之後新寫或重產的報告若又出現這類句子，會在下一次狀態變動時被擋；重跑 `python3 .claude/status_claim_sim.py <站> <輸出.json>`（母目錄）即可找出。
