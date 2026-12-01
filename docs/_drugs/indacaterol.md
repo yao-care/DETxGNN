@@ -54,7 +54,7 @@ Indacaterol ist ein langwirksamer Beta-2-Agonist zur Inhalation. Das TxGNN-Model
 
 ## Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus von Indacaterol liegen in den zusammengestellten Daten keine detaillierten Angaben vor. Bekannt ist, dass Indacaterol ein ultra-langwirksamer Beta-2-Adrenozeptor-Agonist ist, der über eine cAMP-vermittelte Relaxation der glatten Atemwegsmuskulatur wirkt.
+Laut ChEMBL (EMBL-EBI) ist für Indacaterol folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Beta-2-Adrenozeptor-Agonist“. Englischer Originalwortlaut: "Beta-2 adrenergic receptor agonist" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist, dass Indacaterol ein ultra-langwirksamer Beta-2-Adrenozeptor-Agonist ist, der über eine cAMP-vermittelte Relaxation der glatten Atemwegsmuskulatur wirkt.
 
 Ein möglicher, rein spekulativer Zusammenhang mit der vorhergesagten Erkrankung betrifft die Beta-2-adrenerge Signalübertragung, die cAMP- und Vasopressin-V2-Rezeptor-Signalwege in der Niere beeinflussen könnte. Dieser Zusammenhang ist durch keine Daten gestützt. Die hohe Modellbewertung ist eine reine graphbasierte Vorhersage und kein Beleg für Wirksamkeit.
 
@@ -105,6 +105,19 @@ Für die vorhergesagte Indikation gibt es weder klinische Studien noch Publikati
 - Detaillierte Wirkmechanismus-Daten (MOA) zu Indacaterol
 - Auswertung der Fachinformation zu Warnhinweisen und Gegenanzeigen
 - Prüfung der Sicherheit bei Begleiterkrankungen, bei denen Beta-Agonisten problematisch sein können (z. B. Herzrhythmusstörungen, Bluthochdruck, Diabetes)
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

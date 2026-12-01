@@ -58,7 +58,7 @@ Avibactam ist ein Beta-Laktamase-Hemmer, der in Kombination mit Antibiotika zur 
 
 ## Warum ist diese Vorhersage nachvollziehbar?
 
-Für den Wirkstoff liegen in den für diesen Bericht zusammengestellten Daten derzeit keine detaillierten Angaben zum Wirkmechanismus vor. Bekannt ist: Avibactam ist ein Beta-Laktamase-Hemmer (Diazabicyclooctan-Typ ohne eigene antibakterielle Wirkung) und wird nur in Kombination mit einem Beta-Laktam-Antibiotikum (Ceftazidim bzw. in Emblaveo in der jeweiligen Kombination) eingesetzt.
+Laut ChEMBL (EMBL-EBI) ist für Avibactam folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor der bakteriellen Beta-Lactamase TEM“. Englischer Originalwortlaut: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist: Avibactam ist ein Beta-Laktamase-Hemmer (Diazabicyclooctan-Typ ohne eigene antibakterielle Wirkung) und wird nur in Kombination mit einem Beta-Laktam-Antibiotikum (Ceftazidim bzw. in Emblaveo in der jeweiligen Kombination) eingesetzt.
 
 Ein biochemisch plausibler Ansatz besteht darin, dass *Mycobacterium tuberculosis* eine chromosomal kodierte Klasse-A-Beta-Laktamase (BlaC) bildet, die Avibactam in vitro hemmen kann. In Kombination mit einem Beta-Laktam wäre daher eine Aktivität gegen Tuberkulose denkbar.
 
@@ -124,6 +124,19 @@ Für Ureter-Tuberkulose gibt es weder Studien noch Publikationen, sodass nur ein
 - Präklinische bzw. In-vitro-Daten zu Beta-Laktam/Avibactam-Kombinationen gegen *M. tuberculosis*
 - Literaturrecherche zu urogenitaler Tuberkulose und Beta-Laktamase-Hemmern
 - Prüfung der Verabreichungswege und Eignung für die urogenitale Tuberkulose
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

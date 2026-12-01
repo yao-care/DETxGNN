@@ -56,7 +56,7 @@ Dafür liegen jedoch **keine klinischen Studien** und **keine Publikationen mit 
 
 ## Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus liegen in den für diesen Bericht zusammengestellten Daten keine detaillierten Angaben vor. Bekannt ist, dass Vernakalant ein atrial-selektiver Antiarrhythmikum-Wirkstoff ist, der zur Konversion von neu aufgetretenem Vorhofflimmern in den Sinusrhythmus entwickelt wurde. Seine Wirksamkeit bei Vorhofflimmern gilt als belegt.
+Laut ChEMBL (EMBL-EBI) ist für Vernakalant folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Kir3.1/Kir3.4-Blocker; Blocker der spannungsgesteuerten Kaliumkanal-Untereinheit Kv1.5; HERG-Blocker; Blocker der spannungsgesteuerten Kaliumkanal-Untereinheit Kv4.3“. Englischer Originalwortlaut: "Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker" ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist, dass Vernakalant ein atrial-selektiver Antiarrhythmikum-Wirkstoff ist, der zur Konversion von neu aufgetretenem Vorhofflimmern in den Sinusrhythmus entwickelt wurde. Seine Wirksamkeit bei Vorhofflimmern gilt als belegt.
 
 Der einzige plausible Zusammenhang zum Schlaganfall ist indirekt: Vorhofflimmern ist eine wichtige Ursache kardioembolischer Schlaganfälle. Ein möglicher Nutzen würde sich also aus der Rhythmuskontrolle ergeben und nicht aus einem direkten neuroprotektiven Effekt.
 
@@ -121,11 +121,12 @@ Der TxGNN-Wert ist sehr hoch, aber es gibt weder Studien noch Publikationen, die
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Zudem ist die Zulassung in Deutschland erloschen, was die praktische Umsetzbarkeit einschränkt“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
 
 <!-- review:end log -->
 

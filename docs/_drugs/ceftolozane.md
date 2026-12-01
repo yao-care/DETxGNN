@@ -56,7 +56,7 @@ Dafür liegen derzeit **keine klinischen Studien** und **keine Publikationen** v
 
 ## Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus liegen in den für diesen Bericht zusammengestellten Daten keine detaillierten Angaben vor. Bekannt ist: Ceftolozan ist ein Cephalosporin und gehört damit zu den Beta-Laktamen, die die bakterielle Zellwandsynthese hemmen. Seine Aktivität liegt vor allem gegenüber *Pseudomonas aeruginosa* und Enterobacterales.
+Laut ChEMBL (EMBL-EBI) ist für Ceftolozane folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor bakterieller Penicillin-bindender Proteine“. Englischer Originalwortlaut: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist: Ceftolozan ist ein Cephalosporin und gehört damit zu den Beta-Laktamen, die die bakterielle Zellwandsynthese hemmen. Seine Aktivität liegt vor allem gegenüber *Pseudomonas aeruginosa* und Enterobacterales.
 
 Aus mechanistischer Sicht ist die Vorhersage **nicht gut gestützt**: Ureaplasmen besitzen keine Zellwand, sodass Beta-Laktame gegen sie nicht wirksam sein sollten. Der hohe Vorhersagewert spiegelt wahrscheinlich nur die allgemeine Assoziation mit „bakterieller Infektion“ wider und ist kein Hinweis auf eine tatsächliche Wirksamkeit. Es handelt sich um eine reine Modellvorhersage.
 
@@ -101,6 +101,19 @@ Für Ureaplasma-Urethritis liegen weder klinische Studien noch Literatur vor, un
 - Detaillierte Daten zum Wirkmechanismus
 - Auswertung der Warnhinweise und Gegenanzeigen aus der Fachinformation (BfArM)
 - Bei positiven In-vitro-Daten: Planung erster klinischer Studien
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

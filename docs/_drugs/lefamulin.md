@@ -60,7 +60,7 @@ Dafür liegen bislang **keine klinischen Studien** und **keine Publikationen** v
 
 ## Warum ist diese Vorhersage plausibel?
 
-Zu Lefamulin liegen in den für diesen Bericht zusammengestellten Daten keine detaillierten Angaben zum Wirkmechanismus vor. Bekannt ist, dass Lefamulin ein Pleuromutilin-Antibiotikum ist. Es hemmt die bakterielle Proteinsynthese, indem es an das Peptidyltransferase-Zentrum der 50S-Ribosomenuntereinheit bindet. Seine Wirksamkeit bei bakterieller Pneumonie ist belegt.
+Laut ChEMBL (EMBL-EBI) ist für Lefamulin folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor des bakteriellen 70S-Ribosoms“. Englischer Originalwortlaut: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist, dass Lefamulin ein Pleuromutilin-Antibiotikum ist. Es hemmt die bakterielle Proteinsynthese, indem es an das Peptidyltransferase-Zentrum der 50S-Ribosomenuntereinheit bindet. Seine Wirksamkeit bei bakterieller Pneumonie ist belegt.
 
 Leishmanien sind eukaryotische Protozoen, daher ist das bakterielle ribosomale Zielmolekül nicht direkt anwendbar. Eine rein spekulative Verbindung wäre die Hemmung der mitochondrialen (Kinetoplast-)Ribosomen des Parasiten, die bakterienähnliche Merkmale aufweisen. Hierfür gibt es jedoch keine Daten. Der hohe TxGNN-Wert ist eine rechnerische Vorhersage ohne klinische oder literarische Stützung.
 
@@ -141,12 +141,13 @@ Die Vorhersage beruht allein auf dem Modellwert (Evidenzstufe L5). Es gibt weder
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „…, spekulativ, und mit gültiger Zulassung im Handel“ → ohne Status | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
 
 <!-- review:end log -->
 

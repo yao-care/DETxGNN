@@ -60,7 +60,7 @@ Panobinostat ist ein Histon-Deacetylase-Inhibitor (HDAC-Inhibitor), der ursprün
 
 ## Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus liegen in den für diesen Bericht zusammengestellten Daten keine detaillierten Angaben aus der Arzneimitteldatenbank vor. Aus der Literatur ist jedoch gut bekannt, dass Panobinostat ein Pan-HDAC-Inhibitor ist. Er greift in die epigenetische Regulation ein und erhöht die Histon-Acetylierung.
+Laut ChEMBL (EMBL-EBI) ist für Panobinostat folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Histon-Deacetylase-Inhibitor“. Englischer Originalwortlaut: "Histone deacetylase inhibitor" ([ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368), CC BY-SA 3.0; abgerufen am 2026-12-01). Aus der Literatur ist jedoch gut bekannt, dass Panobinostat ein Pan-HDAC-Inhibitor ist. Er greift in die epigenetische Regulation ein und erhöht die Histon-Acetylierung.
 
 Bei myeloischer Leukämie tragen epigenetisches Gen-Silencing und die Rekrutierung von HDACs durch onkogene Fusionsproteine zur Differenzierungsblockade bei. Eine HDAC-Hemmung kann stillgelegte Tumorsuppressorgene reaktivieren sowie Differenzierung und Apoptose auslösen. Präklinische Daten zeigen zudem Synergien mit hypomethylierenden Substanzen (z. B. Azacitidin), Anthracyclinen, Cytarabin und Tyrosinkinase-Inhibitoren (z. B. Imatinib). Weitere Hinweise gibt es auf Aktivität in Bortezomib-resistenten Modellen und über eine IFNAR-abhängige Aktivierung plasmazytoider dendritischer Zellen.
 
@@ -180,13 +180,14 @@ Es gibt eine plausible epigenetische Begründung und mehrere Phase-1/2-Studien b
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Zudem ist die Zulassung in Deutschland erloschen und die Sicherheitsdaten aus der Fachinformation fehlen, sodass eine Sicherheitsprüfung der“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „da die bisherige Zulassung erloschen ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
 
 <!-- review:end log -->
 

@@ -238,7 +238,7 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
     "x": 0
    },
@@ -843,7 +843,7 @@
   "with_current": 367,
   "none_current": 5,
   "without_data": 15,
-  "with_reviews": 374,
+  "with_reviews": 377,
   "rows": [
    {
     "t": "Denosumab",
@@ -1039,8 +1039,8 @@
     "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
     "lt": 10,
     "lv": 8,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
    },
    {
@@ -1798,8 +1798,8 @@
     "i": "ureter tuberculosis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
    },
    {
@@ -2711,8 +2711,8 @@
     "i": "Ureaplasma-Urethritis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
    },
    {
@@ -3492,7 +3492,7 @@
     "i": "leishmaniasis, diffuse cutaneous",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
     "x": 0
    },
@@ -4086,7 +4086,7 @@
     "i": "Erkrankung der Nasenhöhle",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Entfernt: „Zudem ist die einzige Zulassung erloschen, und d“",
     "x": 0
    },
@@ -4790,7 +4790,7 @@
     "i": "Schlaganfall-Erkrankung",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Entfernt: „Zudem ist die Zulassung in Deutschland erloschen, was die praktische Umsetzbarkeit einschränkt“",
     "x": 0
    },

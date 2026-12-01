@@ -58,7 +58,7 @@ Pseudoephedrin wurde ursprünglich zur Behandlung der saisonalen allergischen Rh
 
 ## Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus liegen in den für diesen Bericht zusammengestellten Daten keine detaillierten Angaben vor. Bekannt ist, dass Pseudoephedrin ein indirekt wirkendes Sympathomimetikum mit alpha-adrenerger Aktivität ist. Es verengt die Gefäße der Nasenschleimhaut und verringert so die Schleimhautschwellung. Darauf beruht der abschwellende Effekt.
+Laut ChEMBL (EMBL-EBI) ist für Pseudoephedrine folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Freisetzender Wirkstoff am Noradrenalintransporter“. Englischer Originalwortlaut: "Norepinephrine transporter releasing agent" ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist, dass Pseudoephedrin ein indirekt wirkendes Sympathomimetikum mit alpha-adrenerger Aktivität ist. Es verengt die Gefäße der Nasenschleimhaut und verringert so die Schleimhautschwellung. Darauf beruht der abschwellende Effekt.
 
 Die ursprüngliche Indikation (saisonale allergische Rhinitis) und die vorhergesagte Indikation (Erkrankungen der Nasenhöhle, etwa nicht-allergische Rhinitis) teilen das zentrale Symptom der Nasenverstopfung. Mechanistisch ist eine Anwendbarkeit daher nachvollziehbar.
 
@@ -142,12 +142,13 @@ Der hohe TxGNN-Wert beruht im Wesentlichen auf der bereits bekannten Anwendung b
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Diese Zulassung (Inhaber: Organon N.V.) ist erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „Zudem ist die einzige Zulassung erloschen, und d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
 
 <!-- review:end log -->
 
