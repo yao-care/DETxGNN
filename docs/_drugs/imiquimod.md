@@ -62,7 +62,7 @@ Dafür liegen derzeit **2 klinische Studien** (beide klein bzw. vorzeitig beende
 
 ## Warum ist diese Vorhersage plausibel?
 
-Imiquimod ist ein Agonist des Toll-like-Rezeptors 7 (TLR7). Er löst lokal eine angeborene und adaptive Immunantwort gegen Tumorzellen aus (u. a. Interferon-alpha, TNF-alpha, IL-12). Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Imiquimod (inoffizielle Übersetzung): „Der Wirkmechanismus von ZYCLARA bei der Behandlung von AK und EGW ist unbekannt.“ Englischer Originalwortlaut: "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown." ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), Fassung vom 2025-05-23; abgerufen am 2026-11-20).
+Imiquimod ist ein Agonist des Toll-like-Rezeptors 7 (TLR7). Er löst lokal eine angeborene und adaptive Immunantwort gegen Tumorzellen aus (u. a. Interferon-alpha, TNF-alpha, IL-12). Laut ChEMBL (EMBL-EBI) ist für Imiquimod folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Toll-like-Rezeptor-7-Agonist“. Englischer Originalwortlaut: "Toll-like receptor 7 agonist" ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; abgerufen am 2026-12-01).
 
 Die aktinische Keratose, eine der ursprünglichen Indikationen, ist selbst eine prämaligne Hautläsion. Es ist daher naheliegend, dass dieselbe immunvermittelte Abräumung auch bei intraepithelialen Neoplasien von Zervix, Vulva, Anus und Penis wirkt. Diese sind häufig HPV-assoziiert, und Imiquimod ist bereits bei HPV-bedingten Läsionen (Feigwarzen) etabliert.
 
@@ -152,11 +152,11 @@ Der Wirkmechanismus passt gut zu prämalignen Epithelläsionen, und es gibt Coch
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
-| 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 | 2026-12-01 | „Beide Zulassungen (Viatris) gültig; im Handel“ → Inhaber Viatris Healthcare Limited | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Studienlage dünn …; im Handel (2 von 2 gültig)“ → nur Studienlage | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 

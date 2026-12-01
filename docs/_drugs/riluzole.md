@@ -54,7 +54,7 @@ Riluzol ist ein Wirkstoff, der bereits in Deutschland zugelassen ist. Das TxGNN-
 
 ## Warum ist diese Vorhersage plausibel?
 
-Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Riluzole (inoffizielle Übersetzung): „Der Mechanismus, über den Riluzol seine therapeutischen Wirkungen bei Patienten mit ALS entfaltet, ist unbekannt.“ Englischer Originalwortlaut: "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown." ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), Fassung vom 2026-07-27; abgerufen am 2026-11-19). Bekannt ist, dass Riluzol glutamatmodulierend wirkt. Spekulativ ließe sich daraus ein Bezug zur Übererregbarkeit der Hirnrinde bei kortikalen Malformationen ableiten.
+Laut ChEMBL (EMBL-EBI) ist für Riluzole folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Blocker der Alpha-Untereinheit des Natriumkanals“. Englischer Originalwortlaut: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist, dass Riluzol glutamatmodulierend wirkt. Spekulativ ließe sich daraus ein Bezug zur Übererregbarkeit der Hirnrinde bei kortikalen Malformationen ableiten.
 
 Die Daten stützen diesen Zusammenhang jedoch nicht. Es gibt weder Studien noch Literatur, die Riluzol bei dieser Fehlbildung der Hirnrinde untersuchen. Der sehr hohe Modellwert von 0,9999 ist eine rein rechnerische Vorhersage und kein Wirksamkeitsnachweis. Die Plausibilität ist daher als gering belegt einzustufen.
 
@@ -111,11 +111,11 @@ Die Vorhersage beruht allein auf dem Modellwert (Evidenzstufe L5). Es gibt weder
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
-| 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
 | 2026-12-01 | „Beide Zulassungen (…) gültig“ → „Zu den erfassten Zulassungen gehören …“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
