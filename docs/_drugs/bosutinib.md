@@ -5,7 +5,7 @@ layout: default
 title: Bosutinib
 parent: Nur bekannte Anwendungen (keine neuen Vorhersagen)
 nav_order: 70
-last_modified_at: 2026-11-07
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -43,7 +43,7 @@ Evidenzniveau: **N/A** | Vorhergesagte Indikationen: **0**
 | Ursprüngliche Indikation | Leukemia, Myeloid |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
 | Anzahl der Zulassungen | 1 (gültig: 1) |
-| Anzahl der Genehmigungen | 0 |
+| Anzahl der Genehmigungen | 1 (gültig: 1) |
 
 ---
 

@@ -7,7 +7,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 403
 evidence_level: L5
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 predicted_indications: []
 ---
 
@@ -60,7 +60,7 @@ Keine neue Indikation kann in diesem Stadium formal bewertet oder empfohlen werd
 | Evidenzstufe | N/A |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
 | Anzahl der Zulassungen | 1 (gültig: 1) |
-| Anzahl der Autorisierungen | 0 |
+| Anzahl der Autorisierungen | 1 (gültig: 1) |
 | Empfohlene Entscheidung | Halten |
 
 ---

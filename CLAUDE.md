@@ -131,3 +131,10 @@ gate（`src/detxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 - 2026-12-01 處理：模擬 182 句、寬掃另 125 句（其中 11 句判定不改：永久撤回、附日期的歷史說法、獸用許可說法）；新紀錄 `de-lic-20261201s-*` 275 筆、既有紀錄同 id 重發 22 筆（前版存 history）、改錨 5 筆。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。順帶更正現在就不成立的句子：pemetrexed「Alle vier … gültig」（3／4）、carprofen、tolfenamic_acid、fenbendazole（有獸用許可、沒有人用集中許可）、ripretinib 模型寫的表（Qinlock 有效）、5 頁重複的「Status in Deutschland | Im Handel」列。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0；full_check.sh DETxGNN 通過。
 - 之後新寫或重產的報告若又出現這類句子，會在下一次狀態變動時被擋；重跑 `python3 .claude/status_claim_sim.py <站> <輸出.json>`（母目錄）即可找出。
+
+## 概覽表同義列由程式同步（2026-12-01）
+
+用戶 2026-12-01 決定（30 站量測，有不一致的照 FRTxGNN／ThTxGNN 做法改程式同步）：報告（AI）在概覽表另寫了跟程式狀態列「Marktstatus in Deutschland」、張數列「Anzahl der Zulassungen」同義的列，每週排程的 sync_market_rows 不認，一直停在舊值。
+- `scripts/sync_known_rows.py`：「Status in Deutschland」（狀態）、「Anzahl der Genehmigungen」（張數）、「Anzahl der Autorisierungen」（張數），照同頁程式列的值同步（狀態類照狀態列、張數類照張數列）；寫「見上列」的指向寫法、頁上沒有程式列的頁、轉址頁、查核紀錄 claim／replacement／anchor 用到的列不動。`apply_drug_reviews.py`（非 --check）結尾每次跑（sync_notes_to_docs.py、每週排程 4b 都經過）；`check_seo_docs.py` 第 23 項擋兩列不一致。
+- 2026-12-01 套用：4 頁（noindex 4 頁）同步，last_modified_at 改 2026-12-01；受查核紀錄保護而沒同步的 0 列；正文沒有因此矛盾的句子，沒有新查核紀錄。「Status in Deutschland」5 列已是指向上列的寫法（2026-12-01 查核紀錄改的），不動。
+- 驗證：apply --check 0、gate exit 0、full_check.sh 通過。

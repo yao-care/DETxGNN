@@ -5,7 +5,7 @@ layout: default
 title: Canagliflozin
 parent: Nur bekannte Anwendungen (keine neuen Vorhersagen)
 nav_order: 93
-last_modified_at: 2026-11-07
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -43,7 +43,7 @@ Evidenzniveau: **N/A** | Vorhergesagte Indikationen: **0**
 | Ursprüngliche Indikation | Diabetes Mellitus, Type 2 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 2 von 2) |
 | Anzahl der Zulassungen | 2 (gültig: 2) |
-| Anzahl der Genehmigungen | 0 |
+| Anzahl der Genehmigungen | 2 (gültig: 2) |
 
 ---
 
