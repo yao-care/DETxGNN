@@ -5,8 +5,8 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 487
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Tyrosine: vorhergesagte neue Indikation Cauda-equina-Syndrom (Evidenzstufe L5). Ursprüngliche Indikation: Ahornsirupkrankheit (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Tyrosine: vorhergesagte neue Indikation Cauda-equina-Syndrom (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)"
 monitor_inn: "tyrosine"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "angle-closure glaucoma", "hyperthyroidism", "postural orthostatic tachycardia syndrome", "hyperthyroxinemia", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "traumatic glaucoma", "aqueous misdirection", "neovascular glaucoma"]
 ---
@@ -40,19 +40,31 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 Tyrosin ist eine Aminosäure, die in Europa als Maapliv für die Behandlung der Ahornsirupkrankheit (Maple Syrup Urine Disease) zugelassen wurde. Das TxGNN-Modell (Deep Learning) sagt für den ranghöchsten Kandidaten, das **Cauda-equina-Syndrom**, eine mögliche Wirksamkeit voraus. Dafür liegen **keine klinischen Studien** und **keine Publikationen** vor; der Score stammt vom TxGNN-Modell (Deep Learning) und kann Ähnlichkeiten widerspiegeln, die das Modell zwischen verwandten Erkrankungen gelernt hat, nicht biologische Evidenz.
 
+<!-- review:begin de-lic-20261201y-tyrosine-3 -->
+
+> **Prüfhinweis (2026-12-01)**: Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Maapliv), in dem Tyrosine nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht). Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201y-tyrosine-3 -->
+
 ---
 
 ## Schnellübersicht
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Ahornsirupkrankheit (Maple Syrup Urine Disease) |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Cauda-equina-Syndrom |
 | TxGNN-Vorhersagewert | 0,9977 |
 | Evidenzniveau | L5 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
 | Anzahl der Zulassungen | 1 (gültig: 1) |
 | Empfohlene Entscheidung | Hold |
+
+<!-- review:begin de-lic-20261201y-tyrosine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Ahornsirupkrankheit (Maple Syrup Urine Disease)“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Maapliv), in dem Tyrosine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201y-tyrosine-1 -->
 
 ---
 
@@ -161,6 +173,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Diese Zulassung (Inhaber: Recordati Rare Diseases) ist erloschen; eine gültige Zulassung besteht derzeit nicht“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „Klärung des erloschenen Zulassungsstatus in Deutschland“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Ursprüngliche Indikation: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Tyrosin ist eine Aminosäure, die in Euro | Hinweis ergänzt | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

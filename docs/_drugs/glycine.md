@@ -5,8 +5,8 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 216
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Glycine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). Ursprüngliche Indikation: Ahornsirupkrankheit (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Glycine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)"
 monitor_inn: "glycine"
 predicted_indications: ["nasal cavity disease"]
 ---
@@ -42,17 +42,29 @@ Glycin (Handelsname Maapliv) wurde ursprünglich zur Behandlung der Ahornsirupkr
 Das TxGNN-Modell sagt voraus, dass es bei **Erkrankungen der Nasenhöhle** wirksam sein könnte.
 Die Evidenz ist jedoch sehr schwach: Es liegt **1 klinische Studie** (ohne therapeutische Relevanz) und **2 Publikationen** (Grundlagenforschung ohne Bezug zu Glycin) vor.
 
+<!-- review:begin de-lic-20261201y-glycine-3 -->
+
+> **Prüfhinweis (2026-12-01)**: Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Maapliv), in dem Glycine nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht). Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201y-glycine-3 -->
+
 ## Kurzübersicht
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Ahornsirupkrankheit (Maple Syrup Urine Disease) |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Erkrankung der Nasenhöhle (nasal cavity disease) |
 | TxGNN-Vorhersagewert | 0,9985 |
 | Evidenzgrad | L5 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
 | Anzahl der Zulassungen | 1 (gültig: 1) |
 | Empfohlene Entscheidung | Hold |
+
+<!-- review:begin de-lic-20261201y-glycine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Ahornsirupkrankheit (Maple Syrup Urine Disease)“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Maapliv), in dem Glycine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201y-glycine-1 -->
 
 ## Warum ist diese Vorhersage plausibel?
 
@@ -128,6 +140,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „und die deutsche Zulassung ist erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Tabelle: Maapliv (EMEA/H/C/005557) ist gültig, nicht erloschen | Durch die programmatisch erzeugte Zulassungstabelle ersetzt (vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Ursprüngliche Indikation: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Glycin (Handelsname Maapliv) wurde urspr | Hinweis ergänzt | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

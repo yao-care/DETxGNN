@@ -5,8 +5,8 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 484
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-24
-description: "Tryptophan: vorhergesagte neue Indikation Restless-Legs-Syndrom (Evidenzstufe L3). Ursprüngliche Indikation: Ahornsirupkrankheit (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Tryptophan: vorhergesagte neue Indikation Restless-Legs-Syndrom (Evidenzstufe L3). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)"
 monitor_inn: "tryptophan"
 predicted_indications: ["restless legs syndrome", "primary hereditary glaucoma", "open-angle glaucoma", "insomnia (disease)", "methemoglobinemia", "methemoglobinemia, alpha type", "methemoglobin reductase deficiency", "congenital prothrombin deficiency"]
 ---
@@ -40,19 +40,31 @@ Evidenzniveau: **L3** | Vorhergesagte Indikationen: **8**
 
 Tryptophan (Handelsname Maapliv) wurde ursprünglich für die Behandlung der Ahornsirupkrankheit (Maple Syrup Urine Disease) zugelassen. Das TxGNN-Modell sagt voraus, dass es beim **Restless-Legs-Syndrom** wirksam sein könnte. Die Evidenz dafür beschränkt sich auf **6 Publikationen**, darunter zwei kleine, ältere klinische Studien aus den 1980er-Jahren; **klinische Studien sind nicht registriert**.
 
+<!-- review:begin de-lic-20261201y-tryptophan-3 -->
+
+> **Prüfhinweis (2026-12-01)**: Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Maapliv), in dem Tryptophan nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht). Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201y-tryptophan-3 -->
+
 ---
 
 ## Kurzüberblick
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Ahornsirupkrankheit (Maple Syrup Urine Disease) |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Restless-Legs-Syndrom |
 | TxGNN-Vorhersagewert | 0,9972 |
 | Evidenzgrad | L3 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
 | Anzahl der Zulassungen | 1 (gültig: 1) |
 | Empfohlene Entscheidung | Hold |
+
+<!-- review:begin de-lic-20261201y-tryptophan-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Ahornsirupkrankheit (Maple Syrup Urine Disease)“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Maapliv), in dem Tryptophan nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201y-tryptophan-1 -->
 
 ---
 
@@ -151,6 +163,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Die Zulassung ist erloschen (Inhaber: Recordati Rare Diseases)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „und die erloschene Zulassung in Deutschland“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „da die einzige Zulassung erloschen ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Ursprüngliche Indikation: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Tryptophan (Handelsname Maapliv) wurde u | Hinweis ergänzt | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

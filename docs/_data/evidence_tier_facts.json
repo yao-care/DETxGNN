@@ -529,8 +529,8 @@
     "i": "restless legs syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Entfernt: „da die einzige Zulassung erloschen ist“",
+    "r": 6,
+    "rs": "note: Tryptophan (Handelsname Maapliv) wurde u",
     "x": 0
    },
    {
@@ -672,8 +672,8 @@
     "i": "postmenopausal osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„Glutaminsäure (Handelsname Maapliv) war in der EU für die Behandlung“ → „Glutaminsäure ist als Bestandteil…",
+    "r": 5,
+    "rs": "note: Glutaminsäure ist als Bestandteil der Am",
     "x": 0
    },
    {
@@ -727,8 +727,8 @@
     "i": "sclerosing cholangitis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Entfernt: „ie einzige deutsche Zulassung ist erloschen, und d“",
+    "r": 5,
+    "rs": "note: Phenylalanin (Handelsname Maapliv) war u",
     "x": 0
    },
    {
@@ -2315,8 +2315,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Entfernt: „da die Zulassung erloschen ist“",
+    "r": 6,
+    "rs": "note: Alanin (Handelsname Maapliv) wurde urspr",
     "x": 0
    },
    {
@@ -2447,8 +2447,8 @@
     "i": "renal tubular acidosis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+    "r": 5,
+    "rs": "note: Asparaginsäure (Handelsname Maapliv) wur",
     "x": 0
    },
    {
@@ -3283,8 +3283,8 @@
     "i": "Erkrankung der Nasenhöhle",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Entfernt: „und die deutsche Zulassung ist erloschen“",
+    "r": 5,
+    "rs": "note: Glycin (Handelsname Maapliv) wurde urspr",
     "x": 0
    },
    {
@@ -3305,8 +3305,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„…; 1 gültige Zulassung, im Verkehr“ → entfernt",
+    "r": 5,
+    "rs": "note: der EU unter dem Namen Maapliv für die B",
     "x": 0
    },
    {
@@ -3712,8 +3712,8 @@
     "i": "acne (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "„Die Liste enthält 1 gültige Zulassung eines Einzelwirkstoffs (Hersteller: Record“ → „Die Zulassung in der…",
+    "r": 4,
+    "rs": "note: Methionin ist in Deutschland für die Beh",
     "x": 0
    },
    {
@@ -4383,8 +4383,8 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "„Zulassung (Recordati) gültig; im Handel; 1 von 1“ → Inhaber Recordati Rare Diseases",
+    "r": 5,
+    "rs": "description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -4570,8 +4570,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
+    "r": 5,
+    "rs": "note: Threonin ist eine essenzielle Aminosäure",
     "x": 0
    },
    {
@@ -4746,8 +4746,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Entfernt: „Klärung des erloschenen Zulassungsstatus in Deutschland“",
+    "r": 5,
+    "rs": "note: Tyrosin ist eine Aminosäure, die in Euro",
     "x": 0
    },
    {

@@ -5,8 +5,8 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 215
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
-description: "Glutamic Acid: vorhergesagte neue Indikation Postmenopausale Osteoporose (Evidenzstufe L4). Ursprüngliche Indikation: Ahornsirupkrankheit (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Glutamic Acid: vorhergesagte neue Indikation Postmenopausale Osteoporose (Evidenzstufe L4). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)"
 monitor_inn: "glutamic acid"
 predicted_indications: ["postmenopausal osteoporosis", "pregnancy associated osteoporosis", "primary hereditary glaucoma", "gastroparesis (disease)"]
 ---
@@ -46,17 +46,29 @@ Glutaminsäure ist als Bestandteil der Aminosäuremischung Maapliv in der EU fü
 
 <!-- review:end de-lic-20261124b-glutamic_acid-1 -->
 
+<!-- review:begin de-lic-20261201y-glutamic_acid-3 -->
+
+> **Prüfhinweis (2026-12-01)**: Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Maapliv), in dem Glutamic Acid nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht). Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201y-glutamic_acid-3 -->
+
 ## Kurzüberblick
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Ahornsirupkrankheit (Maple Syrup Urine Disease) |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Postmenopausale Osteoporose |
 | TxGNN-Vorhersagewert | 0,9934 |
 | Evidenzgrad | L4 (nur präklinische bzw. indirekte Hinweise) |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
 | Anzahl der Zulassungen | 1 (gültig: 1) |
 | Empfohlene Entscheidung | Hold (Forschungsfrage, derzeit nicht weiterverfolgen) |
+
+<!-- review:begin de-lic-20261201y-glutamic_acid-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Ahornsirupkrankheit (Maple Syrup Urine Disease)“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Maapliv), in dem Glutamic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end de-lic-20261201y-glutamic_acid-1 -->
 
 ## Warum ist diese Vorhersage nachvollziehbar?
 
@@ -143,6 +155,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Zudem ist die einzige Zulassung erloschen, und m“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-24 | „Glutaminsäure (Handelsname Maapliv) war in der EU für die Behandlung“ → „Glutaminsäure ist als Bestandteil der Aminosäuremischung Maapliv in der EU für d“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Ursprüngliche Indikation: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Glutaminsäure ist als Bestandteil der Am | Hinweis ergänzt | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

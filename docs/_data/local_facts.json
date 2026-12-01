@@ -21,11 +21,12 @@
   "items_current": 959
  },
  "reviews": {
-  "records": 1063,
+  "records": 1095,
   "pages": 450,
   "public_pages_with_records": 445,
   "by_action": {
-   "correct": 657,
+   "annotate": 10,
+   "correct": 679,
    "mechanism": 406
   }
  },
@@ -175,6 +176,15 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Alanine",
+   "u": "/drugs/alanine/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 6,
+   "i": "gastroparesis (disease)"
+  },
+  {
    "t": "Ketorolac",
    "u": "/drugs/ketorolac/",
    "l": "L1",
@@ -182,6 +192,15 @@
    "lv": 1,
    "r": 6,
    "i": "headache disorder"
+  },
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "l": "L3",
+   "lt": 1,
+   "lv": 1,
+   "r": 6,
+   "i": "restless legs syndrome"
   },
   {
    "t": "Amifampridine",
@@ -193,40 +212,22 @@
    "i": "glaucoma"
   },
   {
-   "t": "Insulin Degludec",
-   "u": "/drugs/insulin-degludec/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 3,
-   "r": 5,
-   "i": "autoimmune oophoritis"
-  },
-  {
-   "t": "Insulin Glargine",
-   "u": "/drugs/insulin-glargine/",
-   "l": "L5",
-   "lt": 6,
-   "lv": 6,
-   "r": 5,
-   "i": "autoimmune oophoritis"
-  },
-  {
-   "t": "Insulin Glulisine",
-   "u": "/drugs/insulin-glulisine/",
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
    "l": "L5",
    "lt": 1,
    "lv": 1,
    "r": 5,
-   "i": "thiamine-responsive dysfunction syndrome"
+   "i": "renal tubular acidosis"
   },
   {
-   "t": "Phenylephrine",
-   "u": "/drugs/phenylephrine/",
-   "l": "L3",
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "l": "L4",
    "lt": 1,
    "lv": 1,
    "r": 5,
-   "i": "Erkrankung der Nasenhöhle"
+   "i": "postmenopausal osteoporosis"
   }
  ],
  "example": {
@@ -239,6 +240,72 @@
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
+  {
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "note: Tyrosin ist eine Aminosäure, die in Euro",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "note: Tryptophan (Handelsname Maapliv) wurde u",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "note: Threonin ist eine essenzielle Aminosäure",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "note: Phenylalanin (Handelsname Maapliv) war u",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "s": "note: Methionin ist in Deutschland für die Beh",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "note: der EU unter dem Namen Maapliv für die B",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "note: Glycin (Handelsname Maapliv) wurde urspr",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "s": "note: Glutaminsäure ist als Bestandteil der Am",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "s": "note: Asparaginsäure (Handelsname Maapliv) wur",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Alanine",
+   "u": "/drugs/alanine/",
+   "s": "note: Alanin (Handelsname Maapliv) wurde urspr",
+   "d": "2026-12-01"
+  },
   {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
@@ -316,121 +383,55 @@
    "u": "/drugs/treosulfan/",
    "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
-   "s": "„im Handel; 3 von 3 gültig“ → entfernt; Novartis bleibt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trastuzumab Deruxtecan",
-   "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trastuzumab",
-   "u": "/drugs/trastuzumab/",
-   "s": "„Alle 11 erfassten gültig“ → entfernt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Toremifene",
-   "u": "/drugs/toremifene/",
-   "s": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Topotecan",
-   "u": "/drugs/topotecan/",
-   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tolfenamic Acid",
-   "u": "/drugs/tolfenamic-acid/",
-   "s": "„die deutsche Zulassung ist erloschen“ → keine zentrale Humanarzneimittel-Zulassung in den EMA-Daten",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tolcapone",
-   "u": "/drugs/tolcapone/",
-   "s": "„mit gültiger Zulassung im Handel, Lebertoxizität erhöht Anforderungen“ → nur Lebertoxizität",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tocofersolan",
-   "u": "/drugs/tocofersolan/",
-   "s": "„im Handel (1 gültige von 1), Sicherheitsdaten unvollständig“ → nur Sicherheitsdaten",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tobramycin",
-   "u": "/drugs/tobramycin/",
-   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tildrakizumab",
-   "u": "/drugs/tildrakizumab/",
-   "s": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ticagrelor",
-   "u": "/drugs/ticagrelor/",
-   "s": "„Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle)",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "note: Tyrosin ist eine Aminosäure, die in Euro",
    "d": "2026-12-01"
   },
   {
-   "t": "Zanubrutinib",
-   "u": "/drugs/zanubrutinib/",
-   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "note: Tryptophan (Handelsname Maapliv) wurde u",
    "d": "2026-12-01"
   },
   {
-   "t": "Zanamivir",
-   "u": "/drugs/zanamivir/",
-   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "note: Threonin ist eine essenzielle Aminosäure",
    "d": "2026-12-01"
   },
   {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "„gültige Zulassung (1 von 1), und HBV-Analoga verfügbar“ → nur letzteres",
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst»",
    "d": "2026-12-01"
   },
   {
-   "t": "Vismodegib",
-   "u": "/drugs/vismodegib/",
-   "s": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "note: Phenylalanin (Handelsname Maapliv) war u",
    "d": "2026-12-01"
   },
   {
-   "t": "Vildagliptin",
-   "u": "/drugs/vildagliptin/",
-   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "s": "note: Methionin ist in Deutschland für die Beh",
    "d": "2026-12-01"
   },
   {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "„…, und mit gültiger Zulassung im Verkehr“ → entfernt",
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "note: der EU unter dem Namen Maapliv für die B",
    "d": "2026-12-01"
   },
   {
-   "t": "Velpatasvir",
-   "u": "/drugs/velpatasvir/",
-   "s": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "note: Glycin (Handelsname Maapliv) wurde urspr",
    "d": "2026-12-01"
   }
  ],
