@@ -1,1 +1,410 @@
-{}
+{
+  "/drugs/brodalumab/": [
+    {
+      "url": "/news/brodalumab/",
+      "title": "Nachrichten zu Brodalumab",
+      "count": 2
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Nachrichten zu Augenerkrankung (eye disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Nachrichten zu Bupropion",
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 5
+    }
+  ],
+  "/drugs/canakinumab/": [
+    {
+      "url": "/news/canakinumab/",
+      "title": "Nachrichten zu Canakinumab",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Nachrichten zu Turner-Syndrom (monosomy x)",
+      "count": 1
+    }
+  ],
+  "/drugs/carfilzomib/": [
+    {
+      "url": "/news/carfilzomib/",
+      "title": "Nachrichten zu Carfilzomib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/clofarabine/": [
+    {
+      "url": "/news/clofarabine/",
+      "title": "Nachrichten zu Clofarabine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/clomipramine/": [
+    {
+      "url": "/news/clomipramine/",
+      "title": "Nachrichten zu Clomipramine",
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 5
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Nachrichten zu Cytarabine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/dasatinib/": [
+    {
+      "url": "/news/dasatinib/",
+      "title": "Nachrichten zu Dasatinib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/daunorubicin/": [
+    {
+      "url": "/news/daunorubicin/",
+      "title": "Nachrichten zu Daunorubicin",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/docetaxel/": [
+    {
+      "url": "/news/docetaxel/",
+      "title": "Nachrichten zu Docetaxel",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Nachrichten zu Doxorubicin",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/dronedarone/": [
+    {
+      "url": "/news/dronedarone/",
+      "title": "Nachrichten zu Dronedarone",
+      "count": 1
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Nachrichten zu Schlaganfall (stroke)",
+      "count": 1
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Nachrichten zu Everolimus",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/fenbendazole/": [
+    {
+      "url": "/news/fenbendazole/",
+      "title": "Nachrichten zu Fenbendazole",
+      "count": 4
+    },
+    {
+      "url": "/news/urinary-bladder-carcinoma/",
+      "title": "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)",
+      "count": 4
+    }
+  ],
+  "/drugs/idelalisib/": [
+    {
+      "url": "/news/idelalisib/",
+      "title": "Nachrichten zu Idelalisib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/lenalidomide/": [
+    {
+      "url": "/news/lenalidomide/",
+      "title": "Nachrichten zu Lenalidomide",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/lenvatinib/": [
+    {
+      "url": "/news/lenvatinib/",
+      "title": "Nachrichten zu Lenvatinib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/maraviroc/": [
+    {
+      "url": "/news/maraviroc/",
+      "title": "Nachrichten zu Maraviroc",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/mecasermin/": [
+    {
+      "url": "/news/mecasermin/",
+      "title": "Nachrichten zu Mecasermin",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Nachrichten zu Turner-Syndrom (monosomy x)",
+      "count": 1
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Nachrichten zu Mercaptopurine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/meropenem/": [
+    {
+      "url": "/news/meropenem/",
+      "title": "Nachrichten zu Meropenem",
+      "count": 5
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "Nachrichten zu Borreliose (lyme disease)",
+      "count": 5
+    }
+  ],
+  "/drugs/nepafenac/": [
+    {
+      "url": "/news/nepafenac/",
+      "title": "Nachrichten zu Nepafenac",
+      "count": 2
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Nachrichten zu Augenerkrankung (eye disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/ofatumumab/": [
+    {
+      "url": "/news/ofatumumab/",
+      "title": "Nachrichten zu Ofatumumab",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/panobinostat/": [
+    {
+      "url": "/news/panobinostat/",
+      "title": "Nachrichten zu Panobinostat",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/pazopanib/": [
+    {
+      "url": "/news/pazopanib/",
+      "title": "Nachrichten zu Pazopanib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/pitolisant/": [
+    {
+      "url": "/news/pitolisant/",
+      "title": "Nachrichten zu Pitolisant",
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 5
+    }
+  ],
+  "/drugs/regorafenib/": [
+    {
+      "url": "/news/regorafenib/",
+      "title": "Nachrichten zu Regorafenib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Nachrichten zu Ropinirole",
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 5
+    }
+  ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Nachrichten zu Rotigotine",
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 5
+    }
+  ],
+  "/drugs/solriamfetol/": [
+    {
+      "url": "/news/solriamfetol/",
+      "title": "Nachrichten zu Solriamfetol",
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 5
+    }
+  ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "Nachrichten zu Sunitinib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/teprotumumab/": [
+    {
+      "url": "/news/teprotumumab/",
+      "title": "Nachrichten zu Teprotumumab",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Nachrichten zu Turner-Syndrom (monosomy x)",
+      "count": 1
+    }
+  ],
+  "/drugs/vandetanib/": [
+    {
+      "url": "/news/vandetanib/",
+      "title": "Nachrichten zu Vandetanib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/venetoclax/": [
+    {
+      "url": "/news/venetoclax/",
+      "title": "Nachrichten zu Venetoclax",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 2
+    }
+  ]
+}

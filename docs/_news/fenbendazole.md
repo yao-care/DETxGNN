@@ -1,0 +1,131 @@
+---
+layout: default
+title: "Nachrichten zu Fenbendazole"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Fenbendazole. 10 vorhergesagte Indikationen."
+permalink: /news/fenbendazole/
+last_modified_at: 2026-12-02
+---
+
+# Nachrichten zu Fenbendazole
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Fenbendazole?">
+<strong>Fenbendazole</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Fenbendazole mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
+<li>Harnblasenkarzinom (urinary bladder carcinoma)</li>
+<li>urinary bladder neoplasm</li>
+<li>infiltrating bladder urothelial carcinoma</li>
+<li>non-invasive bladder urothelial carcinoma</li>
+<li>bladder urachal urothelial carcinoma</li>
+<li>bladder squamous papilloma</li>
+<li>bladder signet ring cell adenocarcinoma</li>
+<li>bladder colonic type adenocarcinoma</li>
+<li>bladder mixed adenocarcinoma</li>
+<li>bladder colloid adenocarcinoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/fenbendazole/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (4)
+
+### [UroGen Pharma Ltd. meldet eine zwölfmonatige Ansprechdauer in der Phase-3-UTOPIA-Studie mit UGN-103 bei rezidivierendem nicht-muskelinvasivem Blasenkrebs mit niedriggradigem, intermediärem Risiko - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYXZaeVJjS0QyOXVJMWhiTmhXY2diUVhfYzlNZWFWOWw4dUVuX1BlS1laWjBEckRoX29hOW9wZWtsVERlaklFR3JEQXd3eGkxaWU3YjRnRG1DRVBPWDFOX2kzdWd6Q003RTRuV0w2NWJCTHVRWWFSZzQ3eFZybTY1TXYxYTk1WElmSXdLcHdRMkd4VTJhN2NpUzVDOElIUVRLWW15VS1KWVZfNXZlTUFSOC16MElwaWo0QnVKbWx5R1BDYjlKekR1dDI2cTlMVnJmb3FRV3BydmE1bUVlMXpfcXB3Um9HRWotanRWR1lyWUNPcmRoRVEtcw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Blasenkrebs</span>
+
+<span class="news-basis">Bezug: “Blasenkrebs” → vorhergesagte Indikation „Harnblasenkarzinom (urinary bladder carcinoma)“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYXZaeVJjS0QyOXVJMWhiTmhXY2diUVhfYzlNZWFWOWw4dUVuX1BlS1laWjBEckRoX29hOW9wZWtsVERlaklFR3JEQXd3eGkxaWU3YjRnRG1DRVBPWDFOX2kzdWd6Q003RTRuV0w2NWJCTHVRWWFSZzQ3eFZybTY1TXYxYTk1WElmSXdLcHdRMkd4VTJhN2NpUzVDOElIUVRLWW15VS1KWVZfNXZlTUFSOC16MElwaWo0QnVKbWx5R1BDYjlKekR1dDI2cTlMVnJmb3FRV3BydmE1bUVlMXpfcXB3Um9HRWotanRWR1lyWUNPcmRoRVEtcw?oc=5)
+
+---
+
+### [Relmada Therapeutics forciert Blasenkrebs-Pipeline – Finanzierung bis 2029 gesichert - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUNRVEhlLVEzMXpWZHNfMFkxVy1ReHYxaU9obm4tcHk1a1duR25hZzdfSVVjNDRMSUI2RVd6ekN0S0xIMFdXUWZMbzZ5bUdjZFg4T0lFY0ZvRnd5QUkzeE5IOGdhZGtlUjdER1h1VGRPSlowY1J2RjNwWHRJeERWNUhhOUZVdHdQd0xWRlRLOHJVdHhweTRDNGVLcFRaWExQazNEMTdTZDNTR1lrdkN3ZVZrZFRzMDhhb3FXM3htZ2FiYWxGd0d0VHdWOHVOZHBJNnhz?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Blasenkrebs</span>
+
+<span class="news-basis">Bezug: “Blasenkrebs” → vorhergesagte Indikation „Harnblasenkarzinom (urinary bladder carcinoma)“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUNRVEhlLVEzMXpWZHNfMFkxVy1ReHYxaU9obm4tcHk1a1duR25hZzdfSVVjNDRMSUI2RVd6ekN0S0xIMFdXUWZMbzZ5bUdjZFg4T0lFY0ZvRnd5QUkzeE5IOGdhZGtlUjdER1h1VGRPSlowY1J2RjNwWHRJeERWNUhhOUZVdHdQd0xWRlRLOHJVdHhweTRDNGVLcFRaWExQazNEMTdTZDNTR1lrdkN3ZVZrZFRzMDhhb3FXM3htZ2FiYWxGd0d0VHdWOHVOZHBJNnhz?oc=5)
+
+---
+
+### [CG Oncology stellt Phase-3-Daten der PIVOT-006-Studie zu Blasenkrebs vor - Investing.com Deutsch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZrNC1fSGRMWVhOaDNQSV9vSFlPaUxpLWROU1Q2anNQcFhkVWQ3emQtaWl2Nzc2dkMtQmgzZWowWDFzdzAwTUlSVUlSUGMtelVfS3U0dzBSdDBVZjUzank4MlRVc0FfdFRtTncwbTBLYnhGcTJqSVBMbnk4cE5ZS2Z0dkZaUFlGUnUxZG00R2lLTVFsZ0xGYktEWDc5QjUwb2VkRGwwX0xIc3NSVVlHYl9HazhMMmI2cHB6M1c2aUhHZw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Blasenkrebs</span>
+
+<span class="news-basis">Bezug: “Blasenkrebs” → vorhergesagte Indikation „Harnblasenkarzinom (urinary bladder carcinoma)“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZrNC1fSGRMWVhOaDNQSV9vSFlPaUxpLWROU1Q2anNQcFhkVWQ3emQtaWl2Nzc2dkMtQmgzZWowWDFzdzAwTUlSVUlSUGMtelVfS3U0dzBSdDBVZjUzank4MlRVc0FfdFRtTncwbTBLYnhGcTJqSVBMbnk4cE5ZS2Z0dkZaUFlGUnUxZG00R2lLTVFsZ0xGYktEWDc5QjUwb2VkRGwwX0xIc3NSVVlHYl9HazhMMmI2cHB6M1c2aUhHZw?oc=5)
+
+---
+
+### [Tyra Biosciences präsentiert Phase-2-Daten zu Blasenkrebs auf SUO-Jahrestagung - Investing.com Deutsch](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbTN0cjdEWXlyOHFSczdpYVRETDRjakZVMVI4U1RwT0JyMDNEbDZZNlpQX0liTHZwai1qbEVtamgtR2xOLWE0WVJnUmpzNk56WVlTZGNpa0tzQ2ZwNDBsdGFBd3VDdkQzaG5USVk5Skpvc1NsMl82T3Z6eHJZRkNpMWZ5SnJ1S2xUUzlfTjljN0hva0FBb01aS2RkbDZiUHF5QzY2d2FjS1FJUkVNMEs1amk2aFgtM2VLY3JOeF85a2dTX29KZklYdmdzRQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Blasenkrebs</span>
+
+<span class="news-basis">Bezug: “Blasenkrebs” → vorhergesagte Indikation „Harnblasenkarzinom (urinary bladder carcinoma)“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbTN0cjdEWXlyOHFSczdpYVRETDRjakZVMVI4U1RwT0JyMDNEbDZZNlpQX0liTHZwai1qbEVtamgtR2xOLWE0WVJnUmpzNk56WVlTZGNpa0tzQ2ZwNDBsdGFBd3VDdkQzaG5USVk5Skpvc1NsMl82T3Z6eHJZRkNpMWZ5SnJ1S2xUUzlfTjljN0hva0FBb01aS2RkbDZiUHF5QzY2d2FjS1FJUkVNMEs1amk2aFgtM2VLY3JOeF85a2dTX29KZklYdmdzRQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

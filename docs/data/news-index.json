@@ -1,5 +1,845 @@
 {
-  "generated": "2026-12-01T23:31:27.644383+00:00",
-  "count": 0,
-  "news": []
+  "generated": "2026-12-02T20:34:43.894594+00:00",
+  "count": 20,
+  "news": [
+    {
+      "id": "a080f190b9aa",
+      "title": "MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu - Investing.com Deutsch",
+      "published": "2026-12-02T13:10:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVJ0bkxfR0NDS0tZY0Q0Qy1Pdy1FbGtySFBVVUtsamo4S29rOEgwOWl3WHJodUhiYUdfTS1HNVVZczNhVC1lTDlxODdwdEhRM09Jei1KeEp2WFVKRDJ0VzlZY3hGeFZGLXVaRUQzQURrX2g3eVBFamV5b2xqTW1tWE5iUGh0TC02LUdUQ1BRVDVrZnZHZjlad0RCeE9nYjJFYkIxWVhENlhVS0EtbDZLMTM4d0hlWFBQb1RkbzBKbVUtMjNsd29PNHczTjFiUVFNX19NcVp3?oc=5"
+        },
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY3hfQ0RwSkVwbFRES3ZnWldJWk5vdU92X0laZF9oaWs3QTc4V0YtWlNodDhIdW1jdE1veUM0TmZPT0Z0d0d4ZE9iUjBSTGFvNTE1MGNMcEttZ1lFWVVuVjU3TTFfMlZlckNKTm1lUHN1S3BaTlo2RGRFYmd6Tlk1eG9JbUkwYjhaTk5qNU5PMEh6cWdXdTAyWmVCNk5zVWdrU1BhV2xxTW95bXh1MUhhdWlmcktUaUVBV0tnMnNjRi1ibUxFbjAyQ3VySGUtdmJPZEJIWDQ0NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Augenerkrankung",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae6720a522b5",
+      "title": "Valneva Aktie: Die Entscheidung über den Borreliose-Impfstoff rückt näher",
+      "published": "2026-12-02T12:06:10+00:00",
+      "sources": [
+        {
+          "name": "4investors.de",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OQmE4NEFyalpxa3BMcS1obWxiZzEtT1huQzNHUGoxWXhpWnlTN2pjb0gtTzF0SUhMUVlYemplWmRVckVSNVNQNEZxOUZHRjN6Q3Q5ZHp4eDBfb3FWamZwUk9oc0dOeGFVTkRpTG9KRkltVzNObDdNekMwSVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "693f49812097",
+      "title": "Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.",
+      "published": "2026-12-02T09:56:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2634156b935a",
+      "title": "UroGen Pharma Ltd. meldet eine zwölfmonatige Ansprechdauer in der Phase-3-UTOPIA-Studie mit UGN-103 bei rezidivierendem nicht-muskelinvasivem Blasenkrebs mit niedriggradigem, intermediärem Risiko - MarketScreener Deutschland",
+      "published": "2026-12-01T15:50:53+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYXZaeVJjS0QyOXVJMWhiTmhXY2diUVhfYzlNZWFWOWw4dUVuX1BlS1laWjBEckRoX29hOW9wZWtsVERlaklFR3JEQXd3eGkxaWU3YjRnRG1DRVBPWDFOX2kzdWd6Q003RTRuV0w2NWJCTHVRWWFSZzQ3eFZybTY1TXYxYTk1WElmSXdLcHdRMkd4VTJhN2NpUzVDOElIUVRLWW15VS1KWVZfNXZlTUFSOC16MElwaWo0QnVKbWx5R1BDYjlKekR1dDI2cTlMVnJmb3FRV3BydmE1bUVlMXpfcXB3Um9HRWotanRWR1lyWUNPcmRoRVEtcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e11091fb895d",
+      "title": "Relmada Therapeutics forciert Blasenkrebs-Pipeline – Finanzierung bis 2029 gesichert - Investing.com Deutsch",
+      "published": "2026-12-01T14:11:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUNRVEhlLVEzMXpWZHNfMFkxVy1ReHYxaU9obm4tcHk1a1duR25hZzdfSVVjNDRMSUI2RVd6ekN0S0xIMFdXUWZMbzZ5bUdjZFg4T0lFY0ZvRnd5QUkzeE5IOGdhZGtlUjdER1h1VGRPSlowY1J2RjNwWHRJeERWNUhhOUZVdHdQd0xWRlRLOHJVdHhweTRDNGVLcFRaWExQazNEMTdTZDNTR1lrdkN3ZVZrZFRzMDhhb3FXM3htZ2FiYWxGd0d0VHdWOHVOZHBJNnhz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec21c9dd86c6",
+      "title": "CG Oncology stellt Phase-3-Daten der PIVOT-006-Studie zu Blasenkrebs vor - Investing.com Deutsch",
+      "published": "2026-12-01T13:14:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZrNC1fSGRMWVhOaDNQSV9vSFlPaUxpLWROU1Q2anNQcFhkVWQ3emQtaWl2Nzc2dkMtQmgzZWowWDFzdzAwTUlSVUlSUGMtelVfS3U0dzBSdDBVZjUzank4MlRVc0FfdFRtTncwbTBLYnhGcTJqSVBMbnk4cE5ZS2Z0dkZaUFlGUnUxZG00R2lLTVFsZ0xGYktEWDc5QjUwb2VkRGwwX0xIc3NSVVlHYl9HazhMMmI2cHB6M1c2aUhHZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8844dc1380a",
+      "title": "Augenkrankheit Trachom in ganz Südostasien zurückgedrängt - Good News Magazin",
+      "published": "2026-12-01T11:13:51+00:00",
+      "sources": [
+        {
+          "name": "Good News Magazin",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IalBJd0d0WXpkSUhiT0JjcGotX3U5N1FuWGVOSmZycmEyTnc4d2JDdzlvaFJyVWg5VGgxekJwUXlZaGU2TGFTa0dxaTB3VzZERWFGYkt0RU1YYlgzNzB2YUNleW1McUxmOHh1TGktTks5SzZXdkFkQWtzVHpndw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Augenkrankheit",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5086f2f5d1fe",
+      "title": "\"Schlaganfall im Auge\" – sind Abnehmspritzen dafür verantwortlich? – Expertise",
+      "published": "2026-12-01T05:33:00+00:00",
+      "sources": [
+        {
+          "name": "NewsFlix",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDBJYzFtaFpfaEJ1b0h5a2JlTkhTNjh6b0JTOWszbnUzWXU4VC1LalRLemlROUxXbU5nTEx4dktrYkllTmY5VGcxS19vakVkNDdVWjZvZW4zVS01S2dUbnBKaWVxSmJ4c2g0Ny1fakVUc2luMEpFcmpFZllJMXdMaG5VaE9xUWhtUHNodmlCbTdGVm1NNDdXUUVKVDFKeEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a64e5299ef72",
+      "title": "Tyra Biosciences präsentiert Phase-2-Daten zu Blasenkrebs auf SUO-Jahrestagung - Investing.com Deutsch",
+      "published": "2026-11-30T21:16:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbTN0cjdEWXlyOHFSczdpYVRETDRjakZVMVI4U1RwT0JyMDNEbDZZNlpQX0liTHZwai1qbEVtamgtR2xOLWE0WVJnUmpzNk56WVlTZGNpa0tzQ2ZwNDBsdGFBd3VDdkQzaG5USVk5Skpvc1NsMl82T3Z6eHJZRkNpMWZ5SnJ1S2xUUzlfTjljN0hva0FBb01aS2RkbDZiUHF5QzY2d2FjS1FJUkVNMEs1amk2aFgtM2VLY3JOeF85a2dTX29KZklYdmdzRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e76216075638",
+      "title": "Infotag in Höhr-Grenzhausen: ADHS verstehen und Kinder stärken",
+      "published": "2026-11-30T11:55:21+00:00",
+      "sources": [
+        {
+          "name": "WW-Kurier",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXRhWXIxRmlLQ0tueFVnU3ZMWnVvS0lkYmpQMGVtNU9naGV0T1lwdGx6bzVEQ052clk5WE9oSVlYeVJzMkpsYVM1UERwakZxU3Q2UXhqOUlrQ3lyb0Vkc3BXd1VVNEQxcWRfdlBOSmRvTjRseXVzenh3UEFDdmFaZndadzRHME1FaU5SdFY0M1U1QmtqVVF4ZUZ1NWl2UnluMm82U282MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3de6fbaf275b",
+      "title": "Valneva Aktie: Borreliose-Impfstoff wird in Europa geprüft - Börse Express",
+      "published": "2026-11-30T05:16:08+00:00",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkFBeVFudlJDOVAxblFxM2NTbmJ3YjFhdHR2MEVQbVhBN3BWOXdEMWF3TVFWUnlpV0F3QkY2RTNYRkxuZElQNUxYQ1NnTnlhWUctcGNFR1dJM2toZl9SSmtHRlp6OGpwMWh6YzhaZTBBLVlBbDZTU3I3SzBRUVJpOWZaT3N5Vm5WSXF5UWg4dEM4SWdTM3dFdE9yVVphd0tjWGxiVkhycTFYeUMweHd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94a911d027f8",
+      "title": "Extrazeit und Pausen bringen ADHS-Betroffenen nichts",
+      "published": "2026-11-29T06:12:34+00:00",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSko5Nm45QUl0X01WWDVicnBSblAwT1plQzYzazR2VjN4cElBMHp0aHA2QkNlbFVyUmppMzh1NW9nei1mX0RTYWV2Szh4TFNXbmNXaHc3eFRnTnlnU1JwdmF6NDA0eFpCRktNT1NaUVlCR3JkLVYtVzBTWmtHY2t3bVdRWE5EMnlCQWZxSmpZcnBzX3lxQWZHd2tVcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a354a62acbc9",
+      "title": "Valneva Aktie: EU-Behörde prüft den Borreliose-Impfstoff - Börse Global",
+      "published": "2026-11-28T08:33:21+00:00",
+      "sources": [
+        {
+          "name": "Börse Global",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbklxQktHcHU5NGxFZVBOb1JtT3NCNV9UeVVwalJTS2ZmUWx0UUpzS21vU0ViUk9YSXhVUEhTdG5rLUNWTmRNN2tSenJMbVliRENWVlQ5VGRGdlhwaVZRdzAtQlhyNkRCcW5BRGRFYXk5bVA3QWlBZEVFZWw5YUtXUHpfaTZRUjlTUEM3bWFqSkw4Mi1NaWt6Uw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e8085b95789",
+      "title": "Ein Mädchen, viele Träume, ADHS: Wie die 12-jährige Mia aus Hagen ihren Weg meistert - WP | Westfalenpost",
+      "published": "2026-11-28T07:33:35+00:00",
+      "sources": [
+        {
+          "name": "WP | Westfalenpost",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRjcxNUg3QVFJckJraUdVMzhBUnRaMXR2N2FmbFBlOTZ4Y0ttYUxnaVEyT1RELW9SOUt1ZmNmWE5DcmtsMmJEMVNteExzR0ZzS0xPakFtUGd4ZDd5MENuS3FjdlZpMlNRMEtWVTRscVNvanZOcnJnd05RTkd0NnJ5ZkkxMEI5MmJiUWFrRUEzbF9TNTVEazFzNmtwNmJnYW5QSWk1eG5IWC14ZXRfc3JOQUQ3dF9iYlZiLW0wUTRfenlpYndmVWtVMVJROUhnckE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7ee6331a830",
+      "title": "Bundesrat will bessere ADHS-Versorgung – reichen die Vorschläge?",
+      "published": "2026-11-27T14:34:29+00:00",
+      "sources": [
+        {
+          "name": "SRF",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHdzbFhlcGtnTFJsMWtiS09mUVZPYVZCSTB5a3ZXaF9aVklSUkRPbXB2ZGxMTFRkWGVlYUxkTWR5Z0hTOTdKbUF0b2VjaXBDb29KNzNtdkZMcGVTM2tyY3lXQ2QwdExUYXhVNEdTay16aW1mM0R5ZlRwVWdfUzFQTFd3eGF3MFN5cXB2OGppbVBoNDI1eXpvbTJVdzVZMFJxSEUxcU44Sl9mTVdBVDVwQmh5aUpfWmxjRHpreVBn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f50c38582636",
+      "title": "Fortschritte in der urologischen Onkologie: Kongress am San Raffaele - Il Mattino",
+      "published": "2026-11-26T22:03:21+00:00",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0t4Zll0OEp5RnlOVTRUY1VxZEZiNUdnTDhqb2lMaXdZeGpaUzJGNmVydF9HNjJrcWVrVkxLcWVlV1FzWGVZTHFUX3NESGJDb3lHZ0xieVBid1h1clk3V3JjYjd6S3VsV0ZEUGpwSkxMeEsxc3JkeGF1OFlBcS00anNDQkpTeVFMWEJrczFFcDRQS3g4cFBSV1AwTjlrY1pVYlJnRnZpSzNQNWs50gGyAUFVX3lxTE9LeUFzRFR0NmpaTWVPTlFaTzd1d0w1WUtPZ2wxZzZwMUJST2h3UFJFZkF5WS13aFdyaXRwRHI4Mm9TeDRBUmVoaHM0RUZSU1ZxbG84Y1RhbmlaLWlFS2tyTzg0Q291SzZQM182UHE4RTI2RzFQRG93N1VHcWZfcjAxcDl2OWtUa19ZS2NCUFhGVFNscE4wYmROX1VDSHVXOWJGb2FsamN3ZG9Zb19ZUmRyZ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ca2e876c85d",
+      "title": "Novo Nordisk Aktie: FDA winkt Sogroya bei Turner-Syndrom durch",
+      "published": "2026-11-26T20:37:14+00:00",
+      "sources": [
+        {
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHlhTFJoVFhVZmM5Slo4SGtQU2Z2XzU5eVdyek1nZS03TFRUNnJlSkdVeFQydDI0Ry1KMjRLckNwd3VLLUJqWTBIdkJkU3hTRHoyNFBPZTJGRkVWY2hlQUhrbk9aR3pDS1FXa1pka2h5WHY3aHJBMzdTSWpDc0Q4MUxUa3ZWbTRGZjdxOFVQSEIwSlgwUThpUnBkSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "monosomy x",
+          "keyword": "Turner-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "canakinumab",
+              "name": "Canakinumab",
+              "url": "/drugs/canakinumab/"
+            },
+            {
+              "slug": "mecasermin",
+              "name": "Mecasermin",
+              "url": "/drugs/mecasermin/"
+            },
+            {
+              "slug": "teprotumumab",
+              "name": "Teprotumumab",
+              "url": "/drugs/teprotumumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee9b0dc31b8b",
+      "title": "Valneva Aktie: FDA bleibt für den Borreliose-Impfstoff am Tisch - Börse Express",
+      "published": "2026-11-26T15:57:09+00:00",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnFsclZjb3Exd3RfbXJjeUFpai1vUk10SFpHYS16TVdHM2pFQ3lCS29KOC1WWkRJeVBvb0hxaklWQlFobGkxY1daTS1qcmxNQmlDckF3RkFQTnhpYjd2SWlQVzY3X2hFci1fOElmcVQ3TS1Bckt3TU9nVTNadWVySDhXX1FyTTNyNXJwdlVDXzRJS0FONzVxRFdYQk9tOGtfR3JDRHRTcFdEMWQxam01RHd0T3Vfdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c3b80d32628",
+      "title": "„Ein lebhaftes Kind hat nicht automatisch ADHS“ - RP Online",
+      "published": "2026-11-26T09:48:00+00:00",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm5kOHVhTFhaeTN4WjZLdnhEbHc4QldaUUZCOHhONjloTzZ4U1B0NTZsVFk2QUFjRDVVd1ZmRkxnWUN5QlkyREwycVdMUnd1QnV2SHY4NVVBa1FxR2NNWm1ES21lUjdrWXg3Wm1CU1ZkZ1FhR291U2dmNXpObTVNUzNacUVNSS1IRjlPc1B5WEx5aVhONUFuZHotYnpiMXpHR1M2WjlVb1JaSjdKOTJSZnJvdktDUVFycTY0LWFibGVLSjJWZmFXMFNSTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d910d0cb70ed",
+      "title": "Valneva Aktie: EMA prüft den Borreliose-Impfstoff - Börse Global",
+      "published": "2026-11-26T03:27:20+00:00",
+      "sources": [
+        {
+          "name": "Börse Global",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVllRYW1lQm5YRmVRMWRKZTlKQW54UGhCNGp0MmN4Y3kzTkVHRHZIck5GWWh1eTJjVmlHRjk0cXc5M01OUWs5Qm9rQmQxbW81cWItcFJHU1FQbklmRVdSd3RQdTVPUDF0RzAyeXpMNWF1eGNEQmIxNFUyaC1hNUxvQmdrdWZEemRLLWZ6WUtn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

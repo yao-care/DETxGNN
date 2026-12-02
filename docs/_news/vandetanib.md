@@ -1,0 +1,111 @@
+---
+layout: default
+title: "Nachrichten zu Vandetanib"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Vandetanib. 10 vorhergesagte Indikationen."
+permalink: /news/vandetanib/
+last_modified_at: 2026-12-02
+---
+
+# Nachrichten zu Vandetanib
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Vandetanib?">
+<strong>Vandetanib</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanib mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L3</li>
+<li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
+<li>Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))</li>
+<li>renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions</li>
+<li>renal cell carcinoma associated with neuroblastoma</li>
+<li>unclassified renal cell carcinoma</li>
+<li>renal pelvis carcinoma</li>
+<li>clear cell renal carcinoma</li>
+<li>childhood kidney cell carcinoma</li>
+<li>renal carcinoma</li>
+<li>angiolipoma</li>
+<li>familial spontaneous pneumothorax</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (2)
+
+### [Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
+
+---
+
+### [Fortschritte in der urologischen Onkologie: Kongress am San Raffaele - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0t4Zll0OEp5RnlOVTRUY1VxZEZiNUdnTDhqb2lMaXdZeGpaUzJGNmVydF9HNjJrcWVrVkxLcWVlV1FzWGVZTHFUX3NESGJDb3lHZ0xieVBid1h1clk3V3JjYjd6S3VsV0ZEUGpwSkxMeEsxc3JkeGF1OFlBcS00anNDQkpTeVFMWEJrczFFcDRQS3g4cFBSV1AwTjlrY1pVYlJnRnZpSzNQNWs50gGyAUFVX3lxTE9LeUFzRFR0NmpaTWVPTlFaTzd1d0w1WUtPZ2wxZzZwMUJST2h3UFJFZkF5WS13aFdyaXRwRHI4Mm9TeDRBUmVoaHM0RUZSU1ZxbG84Y1RhbmlaLWlFS2tyTzg0Q291SzZQM182UHE4RTI2RzFQRG93N1VHcWZfcjAxcDl2OWtUa19ZS2NCUFhGVFNscE4wYmROX1VDSHVXOWJGb2FsamN3ZG9Zb19ZUmRyZ1E?oc=5)
+
+2026-11-26 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0t4Zll0OEp5RnlOVTRUY1VxZEZiNUdnTDhqb2lMaXdZeGpaUzJGNmVydF9HNjJrcWVrVkxLcWVlV1FzWGVZTHFUX3NESGJDb3lHZ0xieVBid1h1clk3V3JjYjd6S3VsV0ZEUGpwSkxMeEsxc3JkeGF1OFlBcS00anNDQkpTeVFMWEJrczFFcDRQS3g4cFBSV1AwTjlrY1pVYlJnRnZpSzNQNWs50gGyAUFVX3lxTE9LeUFzRFR0NmpaTWVPTlFaTzd1d0w1WUtPZ2wxZzZwMUJST2h3UFJFZkF5WS13aFdyaXRwRHI4Mm9TeDRBUmVoaHM0RUZSU1ZxbG84Y1RhbmlaLWlFS2tyTzg0Q291SzZQM182UHE4RTI2RzFQRG93N1VHcWZfcjAxcDl2OWtUa19ZS2NCUFhGVFNscE4wYmROX1VDSHVXOWJGb2FsamN3ZG9Zb19ZUmRyZ1E?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
