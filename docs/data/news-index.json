@@ -1,7 +1,136 @@
 {
-  "generated": "2026-12-02T20:34:43.894594+00:00",
-  "count": 20,
+  "generated": "2026-12-03T20:54:38.574387+00:00",
+  "count": 24,
   "news": [
+    {
+      "id": "caed3ba0334e",
+      "title": "Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf",
+      "published": "2026-12-03T10:22:00+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a318d58b9fce",
+      "title": "ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-02T01:00:00+00:00",
+      "sources": [
+        {
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2eb9972ca6d",
+      "title": "Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine",
+      "published": "2026-11-28T04:46:01+00:00",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3ZRT0NURlJPcGhnZ1JYaG1sNUQ0eVpua1J4NFBrd0l0ZjRkVjV1Ylhfc0tnTFZDeXNXMGQ4dDF5NTVXQWpIUXF1TUpiLUw0SU1qXzdtVkwxSDNhazd2dkZzd3BIcV9XWkRza0pQTW0xb19LN0c2M0E1OTlXWEVFM1FFNDFVVlEyWnVGbXFvOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "Vitaminmangel",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "iron",
+              "name": "Iron",
+              "url": "/drugs/iron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00bf1072e88e",
+      "title": "Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen - Augsburger Allgemeine",
+      "published": "2026-11-28T04:04:59+00:00",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDZSYnhKbFRIaDJZZWNSeExoc2k3dFZJT3o4ODFmM1NtbEhyZ2ZGREl4VS13cVR5Q1IydWhrajRNMHljY3g3V1puTmFDbTBHdkg2dWhtNm9OUVp1R3pIdFd1RGxIbkl6blA2LUtQSndIdGZ6SW1XclR0dkJ4QV9nenQwSk53SlpieTVYRldiTHBkdjQtd0tPZEdyWl83dVJIT2NfeGJza1FBZVNwTnpxQjZteTNsTzB5QWJnTm9hTGcwenprNkxWVUUwMkU4M3BnZ08xS3Rn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "Vitaminmangel",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "iron",
+              "name": "Iron",
+              "url": "/drugs/iron/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a080f190b9aa",
       "title": "MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu - Investing.com Deutsch",

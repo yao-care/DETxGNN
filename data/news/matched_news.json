@@ -1,8 +1,461 @@
 {
-  "last_updated": "2026-12-02T20:34:43.848549+00:00",
-  "total_count": 41,
-  "matched_count": 20,
+  "last_updated": "2026-12-03T20:54:38.548024+00:00",
+  "total_count": 53,
+  "matched_count": 24,
   "news": [
+    {
+      "id": "4c0b808af4d7",
+      "title": "Hoffnung auf einen Durchbruch in der HIV-Prävention in Afrika",
+      "published": "2026-12-03T15:18:12+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "SRF",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGFyM0Zsa1NEcm8yZ0lVZXc0dkczM1R6MFhtRzdiTGJwRzRfa1l5SHlQWjdMU2QxYVVna25rbnV1TnpiUnlLMUxqT1ExbndMX0p4TnQtR2xkMHMxeE05Q28zWGc4UWVhaU1xTW5WY3BYaFMtUEQxOFAwNVJXM1BhLWpfOVRlaUhON1BrdHlLcHZnUXIzMG1pMGdQdTVCbHhJc1JQd3Z1ZWdMLUJlaXJtaW5yNks4YnNKemV5d3Nudw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b8d818935e73",
+      "title": "Pascale-Institut in Neapel für patientenorientierte Versorgung ausgezeichnet - Il Mattino",
+      "published": "2026-12-03T14:06:03+00:00",
+      "summary": "Pascale-Institut in Neapel für patientenorientierte Versorgung ausgezeichnet&nbsp;&nbsp;Il Mattino",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXJXc2EtRTZUejJzOWw5T3hQdzlNVm81bzN6Q0VKVTlEbkdud2tpSVVWSmtpa09PT1A2VmZ0dy1mcVU0ODBPUnVXWDJJWmRKeU9tbzZoYmhtMVp0Yi01RVEycnRFTERzV1dBa2h0UmFnZVYwT2c0Uk56cjJVaG84UW1ub0lIekxZVnZLRnhoRkpTVGhoRVpneGh2SnltSUpJc1dRekwtcG9YbUFZdF9LMEFrTFpDNDBi0gG-AUFVX3lxTFBYOXJMaTRYOVFnbEdVSnVVVTUyTURTdTNOS0NNSVVlMmF0MXpGRFlkeExlUkg1LUNHdDFtRktna2pIR0xEaGYwNklHa09mMHF5SUFGY0E5Z2hFa3pQU2ROUzJTTjdtYzdZb2d6dFZtZXJxY0tZLXlGOWZTUjdzSGVRd2RNWHJhQ21CUndEOGdOeG5wR2NSMW5JVWxiZWx3ZW5qUFNJc1JUa0E5UWlkd2hwNktmZkFqSjhEM1RORWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3eeecf89eae6",
+      "title": "Artensterben: ein oft übersehenes Gesundheitsrisiko – wie die Menschen in Österreich darüber denken",
+      "published": "2026-12-03T14:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "medianet.at",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNFZlOFVVM2ExcnFOTUNUWjJZSUZ4Ulhla3FPMFJqdWxPRWdSaEgyZEc5aGNYSUcyNkt5cGpRcnV1UUREa1FmM2tEYUZDSXdSdnctdm9BdTQ0RHBtVlV3RmRJY3E1V08xMWNLY2x6bF9FZUt4eC16MHhxdUtCN2ZZRnVLM2kwZkF3MVNFNnQ4WmVqQmpLQk84SXJUOVRuMlFFclIwZVNaZmxZVGdjNk5mVHZsbHZENHRsWUc3QjVFU2Nnd05yQklJRFpMNEp0b2Q3YlE2d0M2dU9qUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "54b3f4b34bdc",
+      "title": "Loïc Meillard kämpft mit CMV – Millionen Menschen in der Schweiz haben es auch - 20 Minuten",
+      "published": "2026-12-03T13:29:16+00:00",
+      "summary": "Loïc Meillard kämpft mit CMV – Millionen Menschen in der Schweiz haben es auch&nbsp;&nbsp;20 Minuten",
+      "sources": [
+        {
+          "name": "20 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWhVeXN0MmI3Z0JxenEzLW5ybzBDcmw5TXk5UGk5SVBnSFdfb1A4WXQ4YkgxWjQtbU44OUY1aS1OOWlVVk43WnFuWk5sR0Vobms3VlJzaTcwS0MybDRVOS1QSUo5SzlqN2tRUUVUdHhHTm41Yl9Rb2lLRjlZS3pIeGZxdVdkSGM2SzdfX1NiRXY2RURRUzUxM1gtNVVsdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0ab7934490e7",
+      "title": "Lungenkrebs: Rund jeder achte Erkrankte hatte nie geraucht",
+      "published": "2026-12-03T12:39:52+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVNTdDFMNmd1RXg2djM3OVdjSUxXMmdpbGJEeDE0U2xoWjM0UWc2UGpjZU1SZUtsVTNVa2ExdnpwRUdDZW5ibk1ZUTRLdU5qdk83QTZkdVdNVnV5QW1UUTVZRTFJWEV3UDZLUWdOX3NZRlFrOXVMSm1aSTI1N3Rpb04xTkFJcGVwY1l3NUhpVkFOczZpMG11RA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "24a4c848e39b",
+      "title": "Cuu Long Pharmaceutical errichtet in Vietnam eine Fabrik für Krebsmedikamente nach EU-GMP-Standard.",
+      "published": "2026-12-03T10:48:04+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX09BUjRCZktIazlKWW9XQ3ZQOG1UVU1IWVJSdi1iSmZjQ1hRVDRPQTZWRnBEa1lfenZEWjh2Z0plX194Q0JrVkRsdENqUHpXNjZod01oSjFYU3JsWHRaZ0ZLOVZERkhoanBaZXJfcXJ5RG5kODl4SlBLYnFwYzUzZ3h1V1VkUFlQNXhvX3FKeGRBXzAxZUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9ea805aba0b3",
+      "title": "Helsana-Report: Semaglutid ist Spitzenreiter",
+      "published": "2026-12-03T10:40:30+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "SRF",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVBXa2EwYWdEMzcxeHhZaC1xU2wyQWhoT0IyQnNtbmJ0SlRyOVo3ZURDUzZydzlJdGY5eDdoOUtZZnRGMTVyX2lDNjhfQV9VWllhQUM5bEE5WFlGNFNlUXJJOF8zNlJDY214bmRTRndyRmozalNaOVVIYnVQRF9OQjZKakVXeHV6eFQzS2RMbDZYdU55dWRGS1VTbHRSdnp4cWhhMUE3cm9XOC1qeWZKZUwzUnQyQVBULVJBdUs5M2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "caed3ba0334e",
+      "title": "Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf",
+      "published": "2026-12-03T10:22:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer"
+        }
+      ]
+    },
+    {
+      "id": "2f277f551e82",
+      "title": "Die Hälfte setzt Abnehmspritzen im ersten Jahr wieder ab. Werden die Falschen behandelt?",
+      "published": "2026-12-03T10:10:22+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGpYM1JDU0xFQ1Z3R1AtTDd1QmU1aFAtNjJ6TnQweW1RaEdJSHhpeE1YY01vUlJoTzdmSHRtUnB6cGk4aGRvdTFfT05MZ21sOW5lMlcwWnItY3Z5aWE0LVBrRUk2MlFjVkVHM1FPUjZHejVjNzhXSXdUQUZRV3Q0eklGb1FUOGNTRlRXWW5qTDRsdk8ybjlCaDBFYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "53ecd46b74a7",
+      "title": "Sanofi: Zwei Milliarden gegen den Pharmablues",
+      "published": "2026-12-03T08:35:48+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Merkur",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2VoMjc2azZuMk52VW9kV2FkYUtlb20wTFlBQW1SZVVHLUk5ZG9rVmhoME9sSk4ydU5TbjZUZXhZdUlxU2JlM0dFX25mVEtRd2xrUVN6STJhQjhZSFVrV3pUcHFiMjJOOFlDQllfQnlPYjNNVGo0SU9QdHlkeUdIUnkwS0hLWDFJWXRqUmgtVWlqa1A0OWhQd19B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4e58c9f80e13",
+      "title": "Medizinische Grundversorgung sichern statt kaputtsparen",
+      "published": "2026-12-03T07:00:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Presseportal.ch",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BY0JZaHRIaG8wSEFOVUJLT1lPR1RDQVQ4TjBOMUplbnpPR0R4Y3hfSVFXQVNrcUdULW1ZTmN3bXVNOW5iZWhEbU42YXJnWUxHYWNuMFY0eTQxc2N0TXFYUnIzcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "11c40f277a57",
+      "title": "Vorhofflimmern: Mit Sport seltener aus dem Takt",
+      "published": "2026-12-02T14:17:39+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaWMzWlRuTzJMaV9ycE9fdEZFaFNEdkt2blBvb3hveGk3OGN1OTZBUWxGeHMzNWJQZVpsTVFwajUzeVltVl9JaFZya1NMcXhqX3dpTEJkaTJZbEJWRzRTM1gyRFQyZG5SUnVIYlhHd0k5OTJ0UXdsbHpvWGtOOGtLWER1MUl6THRsT0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8a393783cab6",
+      "title": "Omega 3 & Vitamin D: Autorin macht Mikronährstoffanalyse – Ergebnis überrascht - Braunschweiger Zeitung",
+      "published": "2026-12-02T14:08:00+00:00",
+      "summary": "Omega 3 & Vitamin D: Autorin macht Mikronährstoffanalyse – Ergebnis überrascht&nbsp;&nbsp;Braunschweiger Zeitung",
+      "sources": [
+        {
+          "name": "Braunschweiger Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX2pGdFNwejZVZHBTaGhfUk1kdDc0NFNTSXRhMW9hZjJMVk5fUERCN2IyVld6OFJzaFlYcnlaNDVVbVV5bFAzZkpvSGpBN2FSU2J4UGdVbHU4cTFjMlFyaTd0Y0tpcFU2RXFnV0NSeVlDMW42VmhVWTlsQzhWLWdjeUdGVDg4Y0dZQzZJdlhKTGFSdnZNd1JkcGF4bHVCemN4NUlrWTFNeDZhRVNHU3FoZGVfZjI2cDBWMGZ0ZGF6QWZwNFM1Ri1wY2E3bTEtUno3MF9SaGx3WHdSNG5rdl9iU2hldDFmZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4220f18033e3",
+      "title": "Neue Wege in der Kindertherapie im TV Programm: 02.12. - 19:40 - Arte",
+      "published": "2026-12-02T12:18:37+00:00",
+      "summary": "Neue Wege in der Kindertherapie im TV Programm: 02.12. - 19:40 - Arte&nbsp;&nbsp;HÖRZU",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUZBbFhFaVA3bk5aaHdld0tQbXdvTVJnSnFJTEtnRmhrRnAtVTR4M0JiUVExcnp4WHVDbWJfXy1hekw5TkxZUG9VMzRWTzNobHFaUFNVVHFoV1htNGFVTEw3T0lFTmZfSXZNaGozMW5iTUNtNVhpN3k1YkxKY00wYy1FcHlUWW8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f956d71cda28",
+      "title": "Zähneknirschen: Was die neuen Leitlinien zu Zahnschienen und Botox sagen",
+      "published": "2026-12-02T08:21:07+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0pWLUhtXzZlaEttdW9nRHZsNUJTODg5aWlPemx0dTlWVTBSbDBxSlgxcThiUGY3NlladUZlc1J0NGhrc2UyeG1mQ09ZM3Vtd3dWQ2hVTk1nMkthQ3dGR1JsU1NIUm1fZ3N1V1oydm9yTUFxdHVma0oyRFlqU0lfdndPNFBKNDJsbm81WTBsLWZSRTR1eVpYUXdzVWhjYzIzdWoxNDJzb0R0cXB4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a318d58b9fce",
+      "title": "ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-02T01:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "705dfb43dd25",
+      "title": "Bürokratieabbau: ABDA erklärt CSU die Probleme der Apotheken - Pharmazeutische Zeitung",
+      "published": "2026-12-01T15:15:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSE80bWxrLU02SjQ3bHQ5STRYaE1ZYUxkY3RLQVNfa3UtVDI5b05RbThCeXljeWUwRWVJMFRFa3A0cEJEcXJrQk51cUtyVk1LUmhXazdVcTJCckFubTRrNWZlTl91eHVLMlRLT0N6Z1VpY2JBRlFaTmtzeHNSb2txbWF1Z2FxU3VnSU56MGZpSmt2cjdtbHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1668368730e3",
+      "title": "Studienteilnehmer gesucht: Mit einer App die Kontaminationsangst überwinden",
+      "published": "2026-12-01T15:00:35+00:00",
+      "summary": "Studienteilnehmer gesucht: Mit einer App die Kontaminationsangst überwinden&nbsp;&nbsp;MeinBezirk.at",
+      "sources": [
+        {
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObVE2ckNaTmVPYVJ2QmE0S2ZFVzJnR2RBODBSQ3Nudmp6NVZucEVSNjd1S051NHF3WWdrelRFUjVsNUxQY3pUTzNEdXU1VmdUTF9pcTJMZTlqYVN1YWFIR2lHVTkxc2lMczVkQnVXeEV5b0hBakZtRHl2OXp3MDBMTVhRVXJEUXgzWjVwU1gtQzZBdUsteFdRaE10VHJ2dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "858786c29a47",
+      "title": "Medikamente beeinflussen die Darmflora – teils noch Jahre nach Absetzen",
+      "published": "2026-12-01T14:12:25+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTJyeDFFZy10cmFhLVl5b2hBZDlobmRDRFFXLUdTRUJ1VG9taWhUUVF4ZjJaQnduMGdHSlIyZmZ1ZG5PcFRJZ010UHJnN3MwLWVwSV9KUlhnOXdRdVVmVEk1TzdzOFlQdHFlQ09CVnRNV3pGcDV3cl91LW1GT1FBRy1scDRzNFNnYW44V1NLbU5oR29sQ2xQWmxrVXM0MFA0NDFMVHFmMlM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "303744464daf",
+      "title": "Krankenkasse 2027: Medikamente, Klinik und Zahnersatz werden teurer - Apotheken Umschau",
+      "published": "2026-12-01T11:30:59+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Apotheken Umschau",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaUZ3OVNtdGtTNDc1V1hGTHd1dTZCRVFwQzIyYktZNVBIcmQzYmFvNXVkZ1NLTm14Q3dkSjRwTWpJb011anZtSjZzTnIxaWphYUdvWE85bkdCbXNkMkNENURhS2V2ZnpIMzlBY0dwc19xNlhFYjNqaGJMeVl5SmpJcF9XbUx4UWFiUHN1S21yNzNfckxWdlM2dDJrQ1lXWnBDcU9YQnlPWlZoV3NzVDMxYmpjTkNGQVFlaXY5Y3F3VUFuMjR2WElMX05FQ0FUdktsWm5PUkw3azhZOHpaMmlPSzFCNmw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7dd558abfb24",
+      "title": "Michelle (14) nahm den Käse extra weg – trotzdem starb das Mädchen an einem Stück Pizza - Berliner Kurier",
+      "published": "2026-12-01T11:00:14+00:00",
+      "summary": "Michelle (14) nahm den Käse extra weg – trotzdem starb das Mädchen an einem Stück Pizza&nbsp;&nbsp;Berliner Kurier",
+      "sources": [
+        {
+          "name": "Berliner Kurier",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXBrMDlHUDJhUmVhLTRfRTNyakZmWWN4ZE9Nc1JvejBHM1ZuQnROWkd3Q2phYmo3S0N3RHlJblZ3RjgtSW4tSUJoOE56bUQtcGlFd3FsM2ZVVzNFV1FabUpUa19BajB1cmdWRFNuczJNYkgxdXV1OUkybXBET0VVbFAtbmd2OEpQRU50aTZpeWtzSm5XZmFzT2pNUkRvWVlEeV9qNWZtX05FYUR2Z3NVcTZXLVhta0JQMHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "828c06e3dfb4",
+      "title": "Warum bei E-Zigaretten nicht nur das Nikotin bedenklich ist",
+      "published": "2026-12-01T08:38:56+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUdEVkpJWEJpR0NYMkpQY3k0ZzV2V2lxa01yY0l4LW5ma25CTWtHd3c5cEZqaGF4Q3FKdTBsQ3NTVW5hdHNFZXQtVV9UZE1pVzJyX3EtUVRwNThtMklIWmFsblBLUG5vcmxjMXIyMXluTUlmZFlBR0Q3QldxTTFYRlh6UGs0dS1zYy1mMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "492c697bcaee",
+      "title": "Zenas BioPharma meldet erste Phase-1-Daten für oralen IL-17-Inhibitor ZB021 - Investing.com Deutsch",
+      "published": "2026-11-30T21:15:00+00:00",
+      "summary": "Zenas BioPharma meldet erste Phase-1-Daten für oralen IL-17-Inhibitor ZB021&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbnlRNURiNGxPM2FzYjNodGhTNDdkYWFqbXdQdlQ3VXBOQ1pUUWRNU2tHdEFqd3VqbHZpVlpKem10VDJWSl9lc2VsMWR3WmMzeUpxZUZ3VW5SSzlKWmlfWGdfaDlDRHZ4NUppQl8zR2Z0cGxXLVJtSXVYME1XTTBBZGptM0s5XzZOU0ZxengxVmZDcnRWRXBPMmFYb18yVlFNS2ltVnJWWTdTdXlBaDhpSWdaRm82YTl1eVIyQlJZMFJpd19FMGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e4f28e7c9de9",
+      "title": "Tödliche Allergien – Eiweiss und Nüsse können Schock auslösen",
+      "published": "2026-11-30T18:43:21+00:00",
+      "summary": "Tödliche Allergien – Eiweiss und Nüsse können Schock auslösen&nbsp;&nbsp;Blick",
+      "sources": [
+        {
+          "name": "Blick",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNUdzbFI0Ujktd2NaWlQwa3NqRjJNZm1TVjRIdDFSUnRQUXVYZk1sS3dlQ1E5YWZxbXRyOEJ1MGVaMWgxcHItbUNEUzdoV05Yc18tQ2VIdzJaSERiLXRleEF1NExidjRidlM4YmVZU1o3S2VvS3ZTQVAzdTRXRG9KWVJhUndmTzNnR1ZmaG9oaDljbW11Mm04aDhjZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d282b26354b3",
+      "title": "Bayer nimmt Bestseller-Medikament in Deutschland vom Markt – wegen Krankenkassen-Neuerung - Fuldaer Zeitung",
+      "published": "2026-11-30T15:25:40+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Fuldaer Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRS1qZ0g4aW85RVc3RkJCVjF6SnpqRlJCV3hYYmRFb2pGNExocHNkUlh0bG96REM0MFFoaWticXh1ZC0zYWQ5WDBlNHF3anRyUm1NWGEtck5qbFIwZFFLTXNSWHZoUFd0U0UzUkVfd0wyM1ZZbTltbFNaR05manhnSjgzd3BKb0VUcnBBcXZEa0VTQnlYVG5OdTZaNlRFRU1kOTZpY3RjYkk1WUotSWVNRDJTbl92WlR4bEE1b01aZlg4RGtBRTFaRjRB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2929b9084b6f",
+      "title": "Paris Fury: So erlebte sie Tysons psychische Krise",
+      "published": "2026-11-30T14:54:00+00:00",
+      "summary": "Paris Fury: So erlebte sie Tysons psychische Krise&nbsp;&nbsp;Promiflash",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR05pNDFtUzR5SXJJRVRSajhXcHBTQ0hfOFFlVEhrN3dUSmlTNzlWQnYyc3ZLLTZ4Yi1IbzFfOEhXSzZFMnJwTlI1MEdCSnBWcDBIMkd6dmpTMWQ0WXBRSFpmM3VLOWYtS1RPNks1YzJrbzdpcktqV25FWDViWXpPeWFCakcwZzBsSVZ2eGh3UGQyYTFZSXcyMFhjNzg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7154d0ca3421",
+      "title": "Frei verkäufliche Arzneimittel: OTC-Kunden setzen auf Prävention - Lebensmittel Zeitung",
+      "published": "2026-11-30T12:55:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Lebensmittel Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaGgtTXVKOTRFXzJLSGF0MlFvYmY1enRvT0pJZjhOTDRKckR0QmxSekVJcHNFam02cjdWeDVxWXBTUlRNU3I4YzRyblFPaFJCUEZscTYybWVFOUFpcGNWZ3Z2eTZvdVZUVTZTUnJoRk5Yb29QTEcxS3BiREZsaUdkQ25QV09ZQk9pcURkVHlqdnI2WGxBZGVRZGVwbjNsRElPUWJrdEhkcDl5MkFnQWpnNEpxZmNtTmhEcUVPMldkcDdtTjVLS3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "78883742ab9d",
+      "title": "Michelle (14) entfernt den Mozzarella von der Pizza – und stirbt kurz darauf - 20 Minuten",
+      "published": "2026-11-29T13:22:30+00:00",
+      "summary": "Michelle (14) entfernt den Mozzarella von der Pizza – und stirbt kurz darauf&nbsp;&nbsp;20 Minuten",
+      "sources": [
+        {
+          "name": "20 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWkZ5WlJ3M0pNNVZkTmNaX21UTUNsNWNWTGFmbE1NNENiWXVXaHgzWmZaQ2xwMzNqTE5nd3pIc2p1TXVoSHFFYjZwVWJFMmJvM190NHlfQ0dRNFJiQm1aNF9xbDNlVXpRQ3M4b0FGQmx0X1dkZDg5Z3dQMXRfdFBmWVkwNHk3M0FURkZ2RVdHUUJOMzhqMmRLMnJsRHlhanU1YlV3eUxYM1Y?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c2eb9972ca6d",
+      "title": "Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine",
+      "published": "2026-11-28T04:46:01+00:00",
+      "summary": "Ständig müde? Dieser Vitaminmangel kann dahinterstecken&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3ZRT0NURlJPcGhnZ1JYaG1sNUQ0eVpua1J4NFBrd0l0ZjRkVjV1Ylhfc0tnTFZDeXNXMGQ4dDF5NTVXQWpIUXF1TUpiLUw0SU1qXzdtVkwxSDNhazd2dkZzd3BIcV9XWkRza0pQTW0xb19LN0c2M0E1OTlXWEVFM1FFNDFVVlEyWnVGbXFvOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "Vitaminmangel"
+        }
+      ]
+    },
+    {
+      "id": "00bf1072e88e",
+      "title": "Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen - Augsburger Allgemeine",
+      "published": "2026-11-28T04:04:59+00:00",
+      "summary": "Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDZSYnhKbFRIaDJZZWNSeExoc2k3dFZJT3o4ODFmM1NtbEhyZ2ZGREl4VS13cVR5Q1IydWhrajRNMHljY3g3V1puTmFDbTBHdkg2dWhtNm9OUVp1R3pIdFd1RGxIbkl6blA2LUtQSndIdGZ6SW1XclR0dkJ4QV9nenQwSk53SlpieTVYRldiTHBkdjQtd0tPZEdyWl83dVJIT2NfeGJza1FBZVNwTnpxQjZteTNsTzB5QWJnTm9hTGcwenprNkxWVUUwMkU4M3BnZ08xS3Rn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "Vitaminmangel"
+        }
+      ]
+    },
+    {
+      "id": "cc1eb9c959dc",
+      "title": "Welches Vitamin fehlt bei Heißhunger auf Süßes? - Augsburger Allgemeine",
+      "published": "2026-11-28T04:00:58+00:00",
+      "summary": "Welches Vitamin fehlt bei Heißhunger auf Süßes?&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOGZzbTN5WXlocmZhQ2kwYWJuVHJfNTNVWVJEQlBpdFA0MUw3dTJnWXE4QnZ6TFBQU19TWlByNFU4ZHkwMG9lT1YtOEQ4ZjljeFNyLXQyeGNNTkhxRHhrRmQ2TE12TjdzdXF6Y3BsMmlKSm1VaUtfcGVYZzdnNmM1SzJkeHZFNGFVUFQ5RDdlV2ZSQXF4VkVydmpSRHNzUTV3d3RmY1hPOG8zeElIT0hR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b79e57ddf50c",
+      "title": "App gegen Angst vor Verschmutzung: Uni Bern sucht Studienteilnehmer - 20 Minuten",
+      "published": "2026-11-27T16:30:16+00:00",
+      "summary": "App gegen Angst vor Verschmutzung: Uni Bern sucht Studienteilnehmer&nbsp;&nbsp;20 Minuten",
+      "sources": [
+        {
+          "name": "20 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdEJLMV9MaEZNai12Mk1xS3VhbjV3djdkanppUTlRaFZsVVpOUHo4emx2YndVYmRzd1BqbHNFV0hmaTczSUxSWXItbjZQdlJBdDhIR09nNF9sQWlOLWtDWnVXNUN5SVYyQ0t5ZUJMUjB5Y1p6VHl3OUFCdU93TmhKaGtGVW5vcTJibkpTRFRVR2dWNXo4TVpVNmZTWHVOdERobFd5b0R3S0M5eG9aM1N0WHBLanZWbDExREE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "62359a83d4ac",
+      "title": "Arzneimittelmarkt in Deutschland: Analyse der Arzneimittelausgaben - vfa. Die forschenden Pharma",
+      "published": "2026-11-20T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "vfa. Die forschenden Pharma-Unternehmen",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQlhtenAxN1hGNE9LX3hMemlaSDRGcy1XN2xpVEt3cTlhcDl2akpxZWo4bjY1N0RNVGRlRG5pSnBFUVA0V1l4WWc3QmxNc2ExRVIxU3RZQldOcVZpbVJEak9tZFFQNFJQUUdJcmluYzY2YzV3M01qdjkxY3pvTVBGUWstMHJJVGtjR0JQcWhiTDNjejA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "a080f190b9aa",
       "title": "MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu - Investing.com Deutsch",
@@ -65,32 +518,6 @@
       ]
     },
     {
-      "id": "b1511d4b73ba",
-      "title": "Trauma Rescue Squad - HART im Einsatz",
-      "published": "2026-12-02T04:31:54+00:00",
-      "summary": "Trauma Rescue Squad - HART im Einsatz&nbsp;&nbsp;www.tele.at",
-      "sources": [
-        {
-          "name": "www.tele.at",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhlWjdxNmhTa281M05vV1NtMFNlOTdQZG14cFZWZmdXOXVNOWczZjA4U2JMUWhnTERCUWhKOGR3VGVydGNzNWo0NjM1X3lCSXVldzhUeDhLOUg4YjRxS05XRkhndnBFWW1MN0JwWDRVdk9BT2JodzJZRFBjWnBMRTR2NndkNlZKU2VrTjBVLWdnQTdOM0I5dUhPOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "798ae0eea4d5",
-      "title": "Erbliche Retinopathie: Klinische Studien bieten Zugang zu innovativen Therapien",
-      "published": "2026-12-02T03:28:00+00:00",
-      "summary": "Erbliche Retinopathie: Klinische Studien bieten Zugang zu innovativen Therapien&nbsp;&nbsp;AerzteZeitung.de",
-      "sources": [
-        {
-          "name": "AerzteZeitung.de",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORkZ4VGdxMFpOeXR3OUxyU2NldWlrMU0xWTdpQm54YU00VkQ2VlV0YmtKOEJFMnJmTjN6X3NoVnJNbnRTWks1V3BtenVTRFVuVnA4cE5ZRFUwSUFqclEwdXRtaTRSTlJUeFZCUGg5d3BhUDAwd3NDREJMWjlqWUo1VFJRLXktRE5GaXlUcEpHeE1jZXNiZXk2NzFEUTAzSFRLNkNNUXZPTnVkVWFlTWJYajViZmYtVHJzVHZ3WkN6elJGYlJDZ0E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "2634156b935a",
       "title": "UroGen Pharma Ltd. meldet eine zwölfmonatige Ansprechdauer in der Phase-3-UTOPIA-Studie mit UGN-103 bei rezidivierendem nicht-muskelinvasivem Blasenkrebs mit niedriggradigem, intermediärem Risiko - MarketScreener Deutschland",
       "published": "2026-12-01T15:50:53+00:00",
@@ -148,19 +575,6 @@
       ]
     },
     {
-      "id": "0bcc5ded8c17",
-      "title": "Valneva Aktie: HC Wainwright kappt Kursziel auf 13 Dollar",
-      "published": "2026-12-01T11:30:20+00:00",
-      "summary": "Valneva Aktie: HC Wainwright kappt Kursziel auf 13 Dollar&nbsp;&nbsp;Finanztrends",
-      "sources": [
-        {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3d5UUR1NXZ5UjF4NkxTQ1cwcU94eGM1TzVfRHV4Z3E3dmkwZFlaZFFyTVoyb0JaWXlXWlhhX19RN0xpNXVWV25VOTFOZXZCYnh4Mm45VjZfWHQtLUZicU1hdUZHdTFpX1VyMGFZUndvdW1CellNa1pvY3hnR2E3b3Y3dUhEYVlSNzJuSVA4WFZkUjRn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e8844dc1380a",
       "title": "Augenkrankheit Trachom in ganz Südostasien zurückgedrängt - Good News Magazin",
       "published": "2026-12-01T11:13:51+00:00",
@@ -199,45 +613,6 @@
       ]
     },
     {
-      "id": "6b15272d05c4",
-      "title": "Zoetis Aktie: Erster Lyme-Impfstoff für Pferde lizenziert - Börse Express",
-      "published": "2026-12-01T03:57:09+00:00",
-      "summary": "Zoetis Aktie: Erster Lyme-Impfstoff für Pferde lizenziert&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWt3TFNZY2RrMmZDVXJkRHNpblcyZ3Q2blB5ZllVOFhhbDBFUXdwYVZEYkVtdDdmSFNkai1oYlQ2Mjhnc3dncGV3N243VXZmd1R1Y0pzOGJ3SEdSclBRUDhsbVNmd0JYVHhiRE45b1dYQ1o2TzlDQm83cm9NUFR1NlQybFdKSkhEZHBRQlQySXJELU82ci1KWThWOHVXZmMwc3lNRTNXTzAxUEtIVWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e286e8b35306",
-      "title": "Altbauer macht Waldarbeiten für Landwirt: Gericht zwingt Sozialkasse zu zahlen",
-      "published": "2026-12-01T03:00:00+00:00",
-      "summary": "Altbauer macht Waldarbeiten für Landwirt: Gericht zwingt Sozialkasse zu zahlen&nbsp;&nbsp;agrarheute.com",
-      "sources": [
-        {
-          "name": "agrarheute.com",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzZkczdfS2JEbkhvaGptbjMxVGt4ZnVUWVcwZjljODZ4Y3FLcG13Mm82aUlCSE1mMy1ua1gtWnh1bDJOc1JyWUJHS3h2a1BsVlNsOTV2bVFlaUhCYV9uSjRzdWpUdWE3cnpnQ0lwZ3Q0MjYyR25VN0tZZEZPWW8xM2t5QTVvblZqc1ZtX1g5UV9FSWpJOFhUR1dRanBKZ3o5RTI3ZEtWZTNXeXB1NjBMb0huWGsxWmZmNldKYzlQbmEzRjk1?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e53516a68596",
-      "title": "ImmunityBio-Aktie: sBLA für ANKTIVA plus BCG bei FDA eingereicht",
-      "published": "2026-11-30T21:46:38+00:00",
-      "summary": "ImmunityBio-Aktie: sBLA für ANKTIVA plus BCG bei FDA eingereicht&nbsp;&nbsp;ad-hoc-news.de",
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHBLMFAwcmN6SEp4ZmtSclU2LWVjVEt4SHplTE00Qi10VUlpdUNsNXNhVkpMbHJ4S192aU81R0hoY1huUnFDYTB3V0Z2SFBNVldQdTlOS3BwM0x5Nk0ybXZYZTh1Z2ctSkx1TkUzMmJnUHlJci1RMXQxeWYzX3BLWHJUcThEQ0lTdzZ1SUd1cGRyS3laczR3T2FQYXFZZVV1bXJEZ1FqZUI0V0tZSE5pWDd1dG5aSmxIbl9mTkFZcUpwam9YTlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a64e5299ef72",
       "title": "Tyra Biosciences präsentiert Phase-2-Daten zu Blasenkrebs auf SUO-Jahrestagung - Investing.com Deutsch",
       "published": "2026-11-30T21:16:00+00:00",
@@ -255,45 +630,6 @@
           "keyword": "Blasenkrebs"
         }
       ]
-    },
-    {
-      "id": "fac2c0b1ede0",
-      "title": "Vom Zeckenstich zur Fleischallergie: Wissenschaftler erforschen den rätselhaften Zusammenhang - Frankfurter Rundschau",
-      "published": "2026-11-30T20:00:38+00:00",
-      "summary": "Vom Zeckenstich zur Fleischallergie: Wissenschaftler erforschen den rätselhaften Zusammenhang&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZVhqdFVwR0hHS29uOVpWcDI2QXZNNGpfWWpPbGhtWHFWMS13RWNsQjNES3JRWnMtaTBZWmNtY0xVemlFXzl0VWU3NkNfQUJiRTNMWWwxNkY0aC1oQ3BHaW4zM0hicE5naFV1Vm90MEsxUWp2S3hCMzVrMjdySlFiWWd4cXpmZy0za1h3azlyS292dmpjSFZKWEg2Sm1kOTd4TDNZSFc4NUR1SXRpZlFQWEVzZkNwczNqX2RMNkpJTmstM1AzTk1naHJMdXZLM2t5?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4f5a8fe9a4e0",
-      "title": "Protara steigert Aktie nach positiven TARA-002 Studiendaten",
-      "published": "2026-11-30T15:10:07+00:00",
-      "summary": "Protara steigert Aktie nach positiven TARA-002 Studiendaten&nbsp;&nbsp;SuaraGarut.ID",
-      "sources": [
-        {
-          "name": "SuaraGarut.ID",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSWhSZ053Skc3LXl6UVZYcGZ2M0YxMUQ2QmpmN29KN2Y4QzZybWpZcm5QTi1LQTJCSU9tc1duOFc5LWlzYzYwZ0VUcHZ1UTJuZW1ybW40M0NOdXI5dXZRemJMRmZhMzg3NlpVYQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "019f14cc0f00",
-      "title": "Protara Therapeutics Aktie: Chefwechsel mit Studiendaten",
-      "published": "2026-11-30T14:17:25+00:00",
-      "summary": "Protara Therapeutics Aktie: Chefwechsel mit Studiendaten&nbsp;&nbsp;ad-hoc-news.de",
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeE1vZmpVeVNLVDRDNExTU0hRS1p6c1VuOWdwekRRMUNuMHZ1cnpZc0RXdGNuTDJvYldDcF9pYUJwSS1HWi1tNnZRUjgtZ0tqSEV5aTZJWl9jRXV6QU9PTldjSUtXLVJ5aXdtQ0padzk3SVp5NnV0VHdxLXAzUzkwR0NCVmRFdGotWFluZTZCYkVDMEhocERIODBVbmJoajZXX3BXN3ZnOHFWeUhsSjlsbk8tX1RGSnd6Mk1raDhJV3lJdDBhdGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "e76216075638",
@@ -315,32 +651,6 @@
       ]
     },
     {
-      "id": "6a6089b3968f",
-      "title": "Erfolgreicher Infotag vom Kinderschutzbund in Höhr-Grenzhausen - Blick aktuell",
-      "published": "2026-11-30T11:22:00+00:00",
-      "summary": "Erfolgreicher Infotag vom Kinderschutzbund in Höhr-Grenzhausen&nbsp;&nbsp;Blick aktuell",
-      "sources": [
-        {
-          "name": "Blick aktuell",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFoyRE9tWjUxckl2UWJJWmlyVEw1UVU2YkVDUzVJLU5HTW9pM054RkEyOTJzaGE4Ymw2NlFnTWR2OEVGWVZuel9Da01FR0s5Q2dXb2UzSE5uNHhxQUNXUk5zS19yZFBhQzdLZ1dkYVlzZ3NvaktxNXN0RnFZN204cUJKRjFJaGl6MHdJaTdxSHNCMy1GUlZxWW1TZzJlQVp5OGgwN2NDQVVQWXlhOC0tclZPZUo?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "62906022df03",
-      "title": "Sigmaringer Chefarzt dreifach als Top-Mediziner gelistet - Wochenblatt News",
-      "published": "2026-11-30T09:27:21+00:00",
-      "summary": "Sigmaringer Chefarzt dreifach als Top-Mediziner gelistet&nbsp;&nbsp;Wochenblatt News",
-      "sources": [
-        {
-          "name": "Wochenblatt News",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUdrQXZvOFJrdmpvNDNaZzhOeHlEZTc2Sm9pQTFNbGVQdk8xakNpUHBEa1R1TzRYcjFzOHN3R1BaRjZ5c1J3RXpJcGdxMzA4RzdXMGV2MTJGaFdPMzhHRjhpV2xzei1tVnJadnQzR3dGSFM5NFAyZWhCN04waWNQb2s5aG5ydjBaMDZuM2JqNUwtaGcxUWlDOFJ2aGpsNnIwUmVHdmlzTFVaUUVIY3UzLVl2NVBXSDZkRXZkSg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "3de6fbaf275b",
       "title": "Valneva Aktie: Borreliose-Impfstoff wird in Europa geprüft - Börse Express",
       "published": "2026-11-30T05:16:08+00:00",
@@ -360,32 +670,6 @@
       ]
     },
     {
-      "id": "3c0c99aa2815",
-      "title": "James Middleton bringt Hundeleckerlis zu Ehren von Ella raus",
-      "published": "2026-11-29T17:06:00+00:00",
-      "summary": "James Middleton bringt Hundeleckerlis zu Ehren von Ella raus&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWFSWUJjX3VvY2tGSjJZSG1VTzU5cVdVaXBValE3ZVVDcERkR3pVRmhxUjdvaHhmTFJydmZSMGhVTFVQZjBkaWRNbTdRVzZyVndCRklTUVM0RjVJR2VxT0NZbXFZUmRDNlB4YzUzUkRhcFZDS0FYZjBCbG9USy16ZzM1OVd5UER0M2lFdjFlUnBfRzVSRGFsZVF0VWlNQ2hzQUIyUlEtQkdGU1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "da10caf0efa7",
-      "title": "Rechtzeitige Rettung eines Seemanns, der während seiner Arbeit auf See erkrankte.",
-      "published": "2026-11-29T12:50:02+00:00",
-      "summary": "Rechtzeitige Rettung eines Seemanns, der während seiner Arbeit auf See erkrankte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1ZjMUlYU2JBUTZCc0JZTkMtVHpCbXVyUWEtUWtSaTJLZkZSTDYtOVF4cVFzT3RHUTh5OGpkYUYzRm92NGNkQjZOZ2NkaTNYMVhCTDJ3Q3NRQVBMaFQwN0JWamN0Rk9WM29haXRNeGNDNzdzbWhxZzJzdDBZeXV4a21vellNeWlILW8teFBlUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "94a911d027f8",
       "title": "Extrazeit und Pausen bringen ADHS-Betroffenen nichts",
       "published": "2026-11-29T06:12:34+00:00",
@@ -403,32 +687,6 @@
           "keyword": "ADHS"
         }
       ]
-    },
-    {
-      "id": "9f222706084c",
-      "title": "Novo Nordisk Aktie: Eli Lilly und Novo basteln an Warnhinweisen - Börse Express",
-      "published": "2026-11-28T13:04:09+00:00",
-      "summary": "Novo Nordisk Aktie: Eli Lilly und Novo basteln an Warnhinweisen&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3hQY2ZHZ1JvYWpxN09BS1JVU1B0c0hJcEMyZHRBbkg5SXZzOHB5NldDQjBVaWctMjEtVXk4RlBVQ3VfcUh3OHNqSUlpNFBOTWc2bTY5QUVPYkRvbTVBWmx1WHpreTZPM1M5OGt3UGJwdV93dF9MbVUtR1laclNtRHFjbkZmTGFkV1hBem9KeXJ0VTdybExFOTRtdDNDYUNERDF3RDRSUUQzNkt2M1VJQzhYTjA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b7a5463a6d5f",
-      "title": "Blasentumoren in 3D, um die Chemotherapieresistenz zu verstehen",
-      "published": "2026-11-28T13:01:14+00:00",
-      "summary": "Blasentumoren in 3D, um die Chemotherapieresistenz zu verstehen&nbsp;&nbsp;Foro3D",
-      "sources": [
-        {
-          "name": "Foro3D",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdlNnUENhV3p4Qmx5bkNZVFYzdEVSdzE5Tm0tNXBCYUZFNEtkY2VlSnU5WWpDMURtRzdJQ0JsYzVtcGZCaTVQUU9pYVVZZ3A5THMwVUd0VlFxTmFURko5Vl9iLWdlY3ozTHVNUWwwV1dBUjNsdnc0RExXM2FWZV9JSTJmNHk0VTFkZWNDRGowY0VOZ2dPeXY5am1LTTRuTXVZSmhfOWJfTTU3ZURBd0twWjRR?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "a354a62acbc9",
@@ -469,19 +727,6 @@
       ]
     },
     {
-      "id": "476b5dfc14d9",
-      "title": "Kurz informiert",
-      "published": "2026-11-28T03:00:44+00:00",
-      "summary": "Kurz informiert&nbsp;&nbsp;Aerzteblatt.de",
-      "sources": [
-        {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2YydGlKZHRLMUxHMmU0Q2JTR2c2WmZBVDFnZi1ZTmNWellrbkwwcjZ0VVI0RmlFMnA0VmxNWDNhakg0TG1oSzVfX0U3MmU4WWQ1S0NVN2d5MmdHUGtSdWVRdnotbnhQa2libS1rdVg4eHpmT0dmay1zVVpvV0YzVXhZR1dwbEplcWd5eVVhRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "b7ee6331a830",
       "title": "Bundesrat will bessere ADHS-Versorgung – reichen die Vorschläge?",
       "published": "2026-11-27T14:34:29+00:00",
@@ -499,45 +744,6 @@
           "keyword": "ADHS"
         }
       ]
-    },
-    {
-      "id": "03f9da7e7d31",
-      "title": "«Mona mittendrin»: Leben mit Sehbeeinträchtigung – Wenn das Augenlicht schwindet - Medienportal",
-      "published": "2026-11-27T11:29:32+00:00",
-      "summary": "«Mona mittendrin»: Leben mit Sehbeeinträchtigung – Wenn das Augenlicht schwindet&nbsp;&nbsp;Medienportal - SRF",
-      "sources": [
-        {
-          "name": "Medienportal - SRF",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnFQUFFLdGloVXNHOFcwNVBhRksyNE9ZVDRzMGduOGR3MWVXVk1qcDJxM0RDMGU1U0otTlE0aV9kT3dKNVY4cGIyZW9oZW5TX05UXzFLZjFSUjk3YjNKcF93d1hFeENwdEd2MzBoZDg1bi1LQ1FINTBDLTduLU0yYXlLX0NzajNvNzdlc3YwREd3OTNmMDRLT0VUOHVNeGlWb2xaQUVGT2pwU3FLRUxOeFlZNkFaUGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d1cccbff2cb6",
-      "title": "Ex-GZSZ-Star Maike von Bremen: Nach schwerer Krankheit zurück auf der Bühne",
-      "published": "2026-11-27T06:00:00+00:00",
-      "summary": "Ex-GZSZ-Star Maike von Bremen: Nach schwerer Krankheit zurück auf der Bühne&nbsp;&nbsp;GALA.de",
-      "sources": [
-        {
-          "name": "GALA.de",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVJGRUJxa0xFaFRVMGRUV1RGUExQamRXS2FleWtINER0Z3ZTU0kwbE0zQmNXNGo0SU1Gck85cXZGR3ZMNG5PYUpqLWRSQkxJTG84VVNlem04aVI0ZXY2V18wT21fY2pGemFJRGpGY1dWT19fVEZEakpBeEVFd094aHhLVVR2aDlrMUk3Q3ZWaExGcDhYckZ0RU9pMFVYeGdfX1dWMDcxQllkRjJyalNv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2839d00c5f76",
-      "title": "Video: Urinuntersuchung: Das sagt die Urinprobe aus - RP Online",
-      "published": "2026-11-27T04:02:00+00:00",
-      "summary": "Video: Urinuntersuchung: Das sagt die Urinprobe aus&nbsp;&nbsp;RP Online",
-      "sources": [
-        {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWkyQWR3b3dPVHduNjlXTXg1dG1xWXdJQ2E5cjNNOXZUeU1jTW8zeGhJaWFaWlQxbmFIQWhHLUdGdFhpREt6eDdKUkhjM3BfS2pheDh1Zkpja3pFN0FiWjBIMEg3eWY2TmhVb0pOZms5ZFlzdTVkdFhmS1ZkNjhXZkdSVlhGc2ZQRW1IZGlfTXJObkdZYWJLakxzaw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "f50c38582636",
@@ -595,32 +801,6 @@
           "keyword": "Borreliose"
         }
       ]
-    },
-    {
-      "id": "53e0ccba2674",
-      "title": "Hotspots in der Oberpfalz: Zecken auch im Winter gefährlich",
-      "published": "2026-11-26T14:30:04+00:00",
-      "summary": "Hotspots in der Oberpfalz: Zecken auch im Winter gefährlich&nbsp;&nbsp;Onetz",
-      "sources": [
-        {
-          "name": "Onetz",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3BiUHAtMy0yd1NnX3FUVkR0VUg1Z1BMcU9oRVVxZ2Y0QTFMTDliMmNFOEsxRWNvUzNFdkc0TlQxdllQQ29VdXNWVklKZlZtMFFBeWc3N0lLX1JWdWd3cEhKMWVhTlFvZ2dZWi1QckFIOUNpOHBmdzhrMVdaLU9ROVlGVGJzeURjQ2d4S0tkSld0aTVCeDZFTjFDakg2ZGZQMU9R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "64460cb63706",
-      "title": "„Philanthropie ist der Mut, sich das Gute vorzustellen“: Elisa Bortoluzzi Dubachs neues Buch - Ticino Welcome",
-      "published": "2026-11-26T13:25:35+00:00",
-      "summary": "„Philanthropie ist der Mut, sich das Gute vorzustellen“: Elisa Bortoluzzi Dubachs neues Buch&nbsp;&nbsp;Ticino Welcome",
-      "sources": [
-        {
-          "name": "Ticino Welcome",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGlhYTl1QXV0UkhtNm9GbXYxc0xNRmZ3YnhxRlhJZXREd3A3T0RpSmpvQmw5WGQ5ZXpJSlFLOFBvYlM5LXRrY1VjUFNPVE1ycjRLbEUyYnNkRWpDM2pPSDRXcWh5N1pheGhoVFYzOVNEU0U5eVM5cGRkd0NUakJUSUhTT1QxSV9wLTNNV3Qzck1yUFlnRE4xTXpDZnNfeGg0M01oMDgwQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "1c3b80d32628",
