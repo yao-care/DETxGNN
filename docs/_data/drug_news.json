@@ -1,4 +1,28 @@
 {
+  "/drugs/atosiban/": [
+    {
+      "url": "/news/atosiban/",
+      "title": "Nachrichten zu Atosiban",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Alopezie (alopecia)",
+      "count": 1
+    }
+  ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "Nachrichten zu Bimatoprost",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Alopezie (alopecia)",
+      "count": 1
+    }
+  ],
   "/drugs/brodalumab/": [
     {
       "url": "/news/brodalumab/",
@@ -20,12 +44,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 15
     }
   ],
   "/drugs/canakinumab/": [
@@ -44,96 +68,108 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Nachrichten zu Carfilzomib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Nachrichten zu Clofarabine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/clomipramine/": [
     {
       "url": "/news/clomipramine/",
       "title": "Nachrichten zu Clomipramine",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 15
+    }
+  ],
+  "/drugs/cyclosporine/": [
+    {
+      "url": "/news/cyclosporine/",
+      "title": "Nachrichten zu Cyclosporine",
+      "count": 1
+    },
+    {
+      "url": "/news/brain-aneurysm/",
+      "title": "Nachrichten zu Hirnaneurysma (brain aneurysm)",
+      "count": 1
     }
   ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Nachrichten zu Cytarabine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Nachrichten zu Dasatinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nachrichten zu Daunorubicin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Nachrichten zu Docetaxel",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nachrichten zu Doxorubicin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/dronedarone/": [
@@ -148,16 +184,40 @@
       "count": 1
     }
   ],
+  "/drugs/epinephrine/": [
+    {
+      "url": "/news/epinephrine/",
+      "title": "Nachrichten zu Epinephrine",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 2
+    }
+  ],
+  "/drugs/esketamine/": [
+    {
+      "url": "/news/esketamine/",
+      "title": "Nachrichten zu Esketamine",
+      "count": 2
+    },
+    {
+      "url": "/news/depression/",
+      "title": "Nachrichten zu depression",
+      "count": 2
+    }
+  ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Nachrichten zu Everolimus",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/fenbendazole/": [
@@ -172,15 +232,39 @@
       "count": 4
     }
   ],
+  "/drugs/fulvestrant/": [
+    {
+      "url": "/news/fulvestrant/",
+      "title": "Nachrichten zu Fulvestrant",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 3
+    }
+  ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
       "title": "Nachrichten zu Idelalisib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Nachrichten zu Indacaterol",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
       "count": 2
     }
   ],
@@ -196,40 +280,57 @@
       "count": 2
     }
   ],
+  "/drugs/ketoconazole/": [
+    {
+      "url": "/news/ketoconazole/",
+      "title": "Nachrichten zu Ketoconazole",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 3
+    }
+  ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Nachrichten zu Lenalidomide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nachrichten zu Lenvatinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/maraviroc/": [
     {
       "url": "/news/maraviroc/",
       "title": "Nachrichten zu Maraviroc",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/mecasermin/": [
@@ -248,24 +349,24 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
       "title": "Nachrichten zu Mercaptopurine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/meropenem/": [
@@ -278,6 +379,30 @@
       "url": "/news/lyme-disease/",
       "title": "Nachrichten zu Borreliose (lyme disease)",
       "count": 5
+    }
+  ],
+  "/drugs/methionine/": [
+    {
+      "url": "/news/methionine/",
+      "title": "Nachrichten zu Methionine",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Nachrichten zu Miconazole",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/nepafenac/": [
@@ -296,120 +421,156 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nachrichten zu Ofatumumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/panobinostat/": [
     {
       "url": "/news/panobinostat/",
       "title": "Nachrichten zu Panobinostat",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nachrichten zu Pazopanib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/pitolisant/": [
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 15
+    }
+  ],
+  "/drugs/prucalopride/": [
+    {
+      "url": "/news/prucalopride/",
+      "title": "Nachrichten zu Prucalopride",
+      "count": 1
+    },
+    {
+      "url": "/news/primary-amyloidosis/",
+      "title": "Nachrichten zu AL-Amyloidose (primary amyloidosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/regadenoson/": [
+    {
+      "url": "/news/regadenoson/",
+      "title": "Nachrichten zu Regadenoson",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 2
     }
   ],
   "/drugs/regorafenib/": [
     {
       "url": "/news/regorafenib/",
       "title": "Nachrichten zu Regorafenib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
+    }
+  ],
+  "/drugs/risdiplam/": [
+    {
+      "url": "/news/risdiplam/",
+      "title": "Nachrichten zu Risdiplam",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 3
     }
   ],
   "/drugs/rivastigmine/": [
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 15
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 15
     }
   ],
   "/drugs/solriamfetol/": [
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 6
+      "count": 15
     }
   ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
       "title": "Nachrichten zu Sunitinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/teprotumumab/": [
@@ -424,27 +585,63 @@
       "count": 1
     }
   ],
+  "/drugs/tocofersolan/": [
+    {
+      "url": "/news/tocofersolan/",
+      "title": "Nachrichten zu Tocofersolan",
+      "count": 3
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 3
+    }
+  ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Nachrichten zu Vandetanib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 2
+      "count": 3
+    }
+  ],
+  "/drugs/varenicline/": [
+    {
+      "url": "/news/varenicline/",
+      "title": "Nachrichten zu Varenicline",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Alopezie (alopecia)",
+      "count": 1
     }
   ],
   "/drugs/venetoclax/": [
     {
       "url": "/news/venetoclax/",
       "title": "Nachrichten zu Venetoclax",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/vortioxetine/": [
+    {
+      "url": "/news/vortioxetine/",
+      "title": "Nachrichten zu Vortioxetine",
+      "count": 2
+    },
+    {
+      "url": "/news/depression/",
+      "title": "Nachrichten zu depression",
       "count": 2
     }
   ]

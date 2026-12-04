@@ -1,0 +1,68 @@
+---
+layout: default
+title: "Nachrichten zu Akne (acne)"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Akne (acne). 3 Beiträge, 7 verwandte Arzneimittel."
+permalink: /news/acne/
+last_modified_at: 2026-12-04
+---
+
+# Nachrichten zu Akne (acne)
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Akne (acne)?">
+<strong>Akne (acne)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+</p>
+
+<div class="key-takeaway">
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Akne“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
+<p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
+<ul>
+<li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
+<li><a href="{{ '/drugs/ketoconazole/' | relative_url }}">Ketoconazole</a></li>
+<li><a href="{{ '/drugs/maraviroc/' | relative_url }}">Maraviroc</a></li>
+<li><a href="{{ '/drugs/methionine/' | relative_url }}">Methionine</a></li>
+<li><a href="{{ '/drugs/miconazole/' | relative_url }}">Miconazole</a></li>
+<li><a href="{{ '/drugs/risdiplam/' | relative_url }}">Risdiplam</a></li>
+<li><a href="{{ '/drugs/tocofersolan/' | relative_url }}">Tocofersolan</a></li>
+</ul>
+</div>
+
+## Verwandte Nachrichten (3)
+
+### [Akne: Mit Antiandrogenen gegen die Hautläsionen](https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5)
+
+2026-12-02
+
+Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5)
+
+---
+
+### [Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
+
+2026-12-01
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
+
+---
+
+### [Medizinrecht: Komplikationen anlässlich IAight-Therapie bei Akne inversa, Landgericht München I, Az. 9 O 10292/24](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0xsYy14U1BHQkxwZ1RUd1B1azREWmppNWpDYkI3RzY3bDZvRVhMdzgyM1YwMG1HNEE2Z3pQUmpRbGIzaXdDTGdpUURmMmlINFV4WDJ5QXUxUlAxSDJXd0NnVF9maDJjVmh2VG50THEyY2VnSjVPcVAwdWlEbmM1Z3N6LVp2eW9HQml4ZlBaVm5EMF8xRTk1bUZ0TjYyX0pxZm1HWTBtRjJacU50dEQ5c1ozRjUtZXVpQWxKRklvN3dJLVgzdHZBcWxfRXVSdmJHenVJZWhiam1JNi1VUWtZVFphWGVEODRnU3pGRHVB?oc=5)
+
+2026-11-29
+
+Quelle: [Anwalt.de](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0xsYy14U1BHQkxwZ1RUd1B1azREWmppNWpDYkI3RzY3bDZvRVhMdzgyM1YwMG1HNEE2Z3pQUmpRbGIzaXdDTGdpUURmMmlINFV4WDJ5QXUxUlAxSDJXd0NnVF9maDJjVmh2VG50THEyY2VnSjVPcVAwdWlEbmM1Z3N6LVp2eW9HQml4ZlBaVm5EMF8xRTk1bUZ0TjYyX0pxZm1HWTBtRjJacU50dEQ5c1ozRjUtZXVpQWxKRklvN3dJLVgzdHZBcWxfRXVSdmJHenVJZWhiam1JNi1VUWtZVFphWGVEODRnU3pGRHVB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>

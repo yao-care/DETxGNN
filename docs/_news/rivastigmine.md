@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigmine. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nachrichten zu Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigmine?">
-<strong>Rivastigmine</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigmine</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
 
 ### [Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
 
@@ -42,6 +42,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
+
+---
+
+### [Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [Medinside](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5)
 
 ---
 

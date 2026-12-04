@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Tumor (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Tumor (cancer). 2 Beiträge, 21 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Tumor (cancer). 3 Beiträge, 21 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # Nachrichten zu Tumor (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tumor (cancer)?">
-<strong>Tumor (cancer)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
+<strong>Tumor (cancer)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Tumor“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
+
+2026-12-02
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
+
+---
 
 ### [Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
 

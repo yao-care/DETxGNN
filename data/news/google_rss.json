@@ -1,8 +1,28 @@
 {
-  "fetched_at": "2026-12-03T20:53:47.888746+00:00",
+  "fetched_at": "2026-12-04T13:44:25.195624+00:00",
   "source": "Google News Health RSS",
-  "count": 30,
+  "count": 36,
   "articles": [
+    {
+      "id": "8e87ed6701ec",
+      "title": "Medikamente über Weihnachten: Was für Patienten dieses Jahr neu ist - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2RqX1FyMHdWZ0VpXzR6WnRYb0xHcFdjQm5xUzBYVm5jSVAyUXlUdXJ4YnBCWU9ZLXE4UGlXbmxGUTRWSmprb1JKNjhFcXlGY0lzRkppVnB2aU8xWkkwcFJVYWJIWEhaLUlTVFVjbnYxMHB2VkV6MThqVDlEWUhrcWJzSkdFY1JTdHh1UVBlSDl4bGlsR1ZPdGt0REJUY21TNlRWcUxyTQ?oc=5",
+      "published": "2026-12-04T11:21:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "177dc56706c9",
+      "title": "Mecklenburg-Vorpommern: Linken-Gesundheitsministerin will das Apothekensterben verhindern - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOanR3S2I3OUFjalNERFpMRUZRWXZ0Z3BxTnBqUzRYeHYwSkJNbTZ1cncySzAwbUd5TGtGVzMwVElEU3pyY0dDZXU2SFlrakhqTml6SHNvcHN5NjNoTXRzVFp0QW1vRk5MX0xHem9SbnFGODQ2bG9KeEhfbTV5VnpvLWx3RTVQVU53U3gtMFB6LWd6eEZrZ0h3b1JjaG9EdDVNY1lNRkxzcHB4MUVyLVMzdmZ3?oc=5",
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": {
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
+      }
+    },
     {
       "id": "62359a83d4ac",
       "title": "Arzneimittelmarkt in Deutschland: Analyse der Arzneimittelausgaben - vfa. Die forschenden Pharma-Unternehmen",
@@ -11,36 +31,6 @@
       "source": {
         "name": "vfa. Die forschenden Pharma-Unternehmen",
         "url": "https://www.vfa.de"
-      }
-    },
-    {
-      "id": "858786c29a47",
-      "title": "Medikamente beeinflussen die Darmflora – teils noch Jahre nach Absetzen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTJyeDFFZy10cmFhLVl5b2hBZDlobmRDRFFXLUdTRUJ1VG9taWhUUVF4ZjJaQnduMGdHSlIyZmZ1ZG5PcFRJZ010UHJnN3MwLWVwSV9KUlhnOXdRdVVmVEk1TzdzOFlQdHFlQ09CVnRNV3pGcDV3cl91LW1GT1FBRy1scDRzNFNnYW44V1NLbU5oR29sQ2xQWmxrVXM0MFA0NDFMVHFmMlM?oc=5",
-      "published": "2026-12-01T14:12:25+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "53ecd46b74a7",
-      "title": "Sanofi: Zwei Milliarden gegen den Pharmablues - Merkur",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2VoMjc2azZuMk52VW9kV2FkYUtlb20wTFlBQW1SZVVHLUk5ZG9rVmhoME9sSk4ydU5TbjZUZXhZdUlxU2JlM0dFX25mVEtRd2xrUVN6STJhQjhZSFVrV3pUcHFiMjJOOFlDQllfQnlPYjNNVGo0SU9QdHlkeUdIUnkwS0hLWDFJWXRqUmgtVWlqa1A0OWhQd19B?oc=5",
-      "published": "2026-12-03T08:35:48+00:00",
-      "source": {
-        "name": "Merkur",
-        "url": "https://www.merkur.de"
-      }
-    },
-    {
-      "id": "705dfb43dd25",
-      "title": "Bürokratieabbau: ABDA erklärt CSU die Probleme der Apotheken - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSE80bWxrLU02SjQ3bHQ5STRYaE1ZYUxkY3RLQVNfa3UtVDI5b05RbThCeXljeWUwRWVJMFRFa3A0cEJEcXJrQk51cUtyVk1LUmhXazdVcTJCckFubTRrNWZlTl91eHVLMlRLT0N6Z1VpY2JBRlFaTmtzeHNSb2txbWF1Z2FxU3VnSU56MGZpSmt2cjdtbHc?oc=5",
-      "published": "2026-12-01T15:15:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -64,13 +54,23 @@
       }
     },
     {
-      "id": "4c0b808af4d7",
-      "title": "Hoffnung auf einen Durchbruch in der HIV-Prävention in Afrika - SRF",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGFyM0Zsa1NEcm8yZ0lVZXc0dkczM1R6MFhtRzdiTGJwRzRfa1l5SHlQWjdMU2QxYVVna25rbnV1TnpiUnlLMUxqT1ExbndMX0p4TnQtR2xkMHMxeE05Q28zWGc4UWVhaU1xTW5WY3BYaFMtUEQxOFAwNVJXM1BhLWpfOVRlaUhON1BrdHlLcHZnUXIzMG1pMGdQdTVCbHhJc1JQd3Z1ZWdMLUJlaXJtaW5yNks4YnNKemV5d3Nudw?oc=5",
-      "published": "2026-12-03T15:18:12+00:00",
+      "id": "71ece9b07ed0",
+      "title": "Holunder bei Erkältung: Wie gut das alte Hausmittel wirkt - Frankfurter Rundschau",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5",
+      "published": "2026-12-04T08:56:00+00:00",
       "source": {
-        "name": "SRF",
-        "url": "https://www.srf.ch"
+        "name": "Frankfurter Rundschau",
+        "url": "https://www.fr.de"
+      }
+    },
+    {
+      "id": "365c7f7ac2ce",
+      "title": "Schon ein Energy-Drink kann bei Kindern den Blutdruck erhöhen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1RxMGU3dHhrRDhyY2VYNVlucnpfRHpiQVIzMjRnWWQ5RThTcTE5YnVKa0dXSHNPSmZfYzlvUnlucmRHVU5UcVNiZ3l0ckZTMFlPV0tWQ1BFMnlocEdTOTFXZ1BGLTY4RkdocXlyZjVWeG9HVGxQS1BRNTNVcVZLSFh3dW1QLUtSZmVtM0M0UDJIVTRxVWZ3U1RzNWkxeVk?oc=5",
+      "published": "2026-12-04T11:01:38+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -94,43 +94,23 @@
       }
     },
     {
-      "id": "4e58c9f80e13",
-      "title": "Medizinische Grundversorgung sichern statt kaputtsparen - Presseportal.ch",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BY0JZaHRIaG8wSEFOVUJLT1lPR1RDQVQ4TjBOMUplbnpPR0R4Y3hfSVFXQVNrcUdULW1ZTmN3bXVNOW5iZWhEbU42YXJnWUxHYWNuMFY0eTQxc2N0TXFYUnIzcw?oc=5",
-      "published": "2026-12-03T07:00:03+00:00",
+      "id": "4c0b808af4d7",
+      "title": "Hoffnung auf einen Durchbruch in der HIV-Prävention in Afrika - SRF",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGFyM0Zsa1NEcm8yZ0lVZXc0dkczM1R6MFhtRzdiTGJwRzRfa1l5SHlQWjdMU2QxYVVna25rbnV1TnpiUnlLMUxqT1ExbndMX0p4TnQtR2xkMHMxeE05Q28zWGc4UWVhaU1xTW5WY3BYaFMtUEQxOFAwNVJXM1BhLWpfOVRlaUhON1BrdHlLcHZnUXIzMG1pMGdQdTVCbHhJc1JQd3Z1ZWdMLUJlaXJtaW5yNks4YnNKemV5d3Nudw?oc=5",
+      "published": "2026-12-03T15:18:12+00:00",
       "source": {
-        "name": "Presseportal.ch",
-        "url": "https://www.presseportal.ch"
+        "name": "SRF",
+        "url": "https://www.srf.ch"
       }
     },
     {
-      "id": "0ab7934490e7",
-      "title": "Lungenkrebs: Rund jeder achte Erkrankte hatte nie geraucht - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVNTdDFMNmd1RXg2djM3OVdjSUxXMmdpbGJEeDE0U2xoWjM0UWc2UGpjZU1SZUtsVTNVa2ExdnpwRUdDZW5ibk1ZUTRLdU5qdk83QTZkdVdNVnV5QW1UUTVZRTFJWEV3UDZLUWdOX3NZRlFrOXVMSm1aSTI1N3Rpb04xTkFJcGVwY1l3NUhpVkFOczZpMG11RA?oc=5",
-      "published": "2026-12-03T12:39:52+00:00",
+      "id": "e4796848de2d",
+      "title": "L-Tyrosin: Kann die Aminosäure das Leben verkürzen? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWlZZ1VHZDJTNGZ1YVA2WmxOY19DN2hGV2hsWGEzVWlmWHQ4Z0pOVEVvN2lONE1taGJwYXdjMnZwSlRLTVZNa0JScWoyMDJaRHUwYWdjWXEwNVVmX3gwOEJ3VkhJN1JTdVR6UnR3eTdqWUc1ZFkwaGxNUm1WSS1ubzltYjJYNXc2a1pOV1MwdFE?oc=5",
+      "published": "2026-12-04T10:45:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "4e6d48112005",
-      "title": "Warken: Apotheken feste Säule für Gesundheitsversorgung in unserem Land - Bundesministerium für Gesundheit (BMG)",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT3NRWE1tbWNRMllaUC1GUGtRV3YxaWhZZ21nQThUT3NGbS1DbkFfRzdSd3RvUUVsTkVJdUpYRFp0ekFHV1JtTEJZZ0I5dWJvajgzZzdZZDk5S3FROHRoeVJzS3VBRTBuTldDWW52dG5kLWxpUTlMZmpLdUZZekxaOEJQYTlUbTdLRTBsR1k4TlE1ajIxYTFiZ041eFppZktLWjJZYVQyRlNOVEd1RGdIVmpBRDMteG1xdHdyUmVn?oc=5",
-      "published": "2026-05-22T07:00:00+00:00",
-      "source": {
-        "name": "Bundesministerium für Gesundheit (BMG)",
-        "url": "https://www.bundesgesundheitsministerium.de"
-      }
-    },
-    {
-      "id": "2f277f551e82",
-      "title": "Die Hälfte setzt Abnehmspritzen im ersten Jahr wieder ab. Werden die Falschen behandelt? - Tages-Anzeiger",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGpYM1JDU0xFQ1Z3R1AtTDd1QmU1aFAtNjJ6TnQweW1RaEdJSHhpeE1YY01vUlJoTzdmSHRtUnB6cGk4aGRvdTFfT05MZ21sOW5lMlcwWnItY3Z5aWE0LVBrRUk2MlFjVkVHM1FPUjZHejVjNzhXSXdUQUZRV3Q0eklGb1FUOGNTRlRXWW5qTDRsdk8ybjlCaDBFYw?oc=5",
-      "published": "2026-12-03T10:10:22+00:00",
-      "source": {
-        "name": "Tages-Anzeiger",
-        "url": "https://www.tagesanzeiger.ch"
       }
     },
     {
@@ -144,10 +124,10 @@
       }
     },
     {
-      "id": "caed3ba0334e",
-      "title": "Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5",
-      "published": "2026-12-03T10:22:00+00:00",
+      "id": "46e0a5cd402d",
+      "title": "Selbstzahlerleistungen beim Arzt: Viele Patienten fühlen sich unter Druck gesetzt - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNS13UzBYUmUyemhGTGI0RHdRRXdCa2RJTXZqVF8yVjZLSjJLZVJpNUFnU0t3M01BdWd0aVhaVldKaHdDTjZ3bmFvN0kxT0x1d2hUblZKVzJiRU92TUxPNmtzcS1JNzkzdTBKbXNTSDlhN2ljNW5nY0YyX1V5UF9qUDdKUUtHdmN0R2ZSdVFxd0lUYlFvZ204eHRRcFBDNExab25YMTlDLTNHOWV0Rno5MFg3dHFHR2xI?oc=5",
+      "published": "2026-12-04T08:52:30+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -164,13 +144,23 @@
       }
     },
     {
-      "id": "cbd26157313c",
-      "title": "Haushaltspläne: Mehr Geld für Produktion kritischer Arzneimittel, keine Mittel für Gesundheit und Pflege - Aerzteblatt.de",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNa19XTmtzLWdGTUNhcTkyNVVMZnhDVnlNVkxETGwwVDZ1X3dFVExwZEpDZU0wREhkUk91WEgwV0lJSXEwNTJydG1TbjVRV0FVRy1rUDhwYWtBeVdkYVJuSXo2SmhPUHJ1cWRZYWc3YW5pN21mc18wZUp4Y2FSZG53QnJQZk1RZ2FFeXBxN2VkUDRFYy16ZjgxQkNSc3ppZ1ZPWGdNdG9SanVveHNHc2ZUQU5qV2JDQXpINnVVd2x5eXplUnBDZjJCdGJLRk9QemRtaEpvYlNrTjM0anBWaDRDbHBYY1d2NUtZY1N2Zmx1SWU?oc=5",
-      "published": "2025-11-11T08:00:00+00:00",
+      "id": "858786c29a47",
+      "title": "Medikamente beeinflussen die Darmflora – teils noch Jahre nach Absetzen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTJyeDFFZy10cmFhLVl5b2hBZDlobmRDRFFXLUdTRUJ1VG9taWhUUVF4ZjJaQnduMGdHSlIyZmZ1ZG5PcFRJZ010UHJnN3MwLWVwSV9KUlhnOXdRdVVmVEk1TzdzOFlQdHFlQ09CVnRNV3pGcDV3cl91LW1GT1FBRy1scDRzNFNnYW44V1NLbU5oR29sQ2xQWmxrVXM0MFA0NDFMVHFmMlM?oc=5",
+      "published": "2026-12-01T14:12:25+00:00",
       "source": {
-        "name": "Aerzteblatt.de",
-        "url": "https://www.aerzteblatt.de"
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "0ab7934490e7",
+      "title": "Lungenkrebs: Rund jeder achte Erkrankte hatte nie geraucht - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVNTdDFMNmd1RXg2djM3OVdjSUxXMmdpbGJEeDE0U2xoWjM0UWc2UGpjZU1SZUtsVTNVa2ExdnpwRUdDZW5ibk1ZUTRLdU5qdk83QTZkdVdNVnV5QW1UUTVZRTFJWEV3UDZLUWdOX3NZRlFrOXVMSm1aSTI1N3Rpb04xTkFJcGVwY1l3NUhpVkFOczZpMG11RA?oc=5",
+      "published": "2026-12-03T12:39:52+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -194,6 +184,16 @@
       }
     },
     {
+      "id": "904eeb83c470",
+      "title": "Wie viele Schritte am Tag lohnen sich im Alter? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDc0bW5FbzRPckZCNGZPQ2tYZUhlNHd6SUpSQnRHanoxc054OE5DTkpGNTNKOHJwS1dRVHE5ZktqekJmaUhkMF9KWFpFSk9xTHpaUFg2RkkzRTdMTU9MTkRDT0drdFk3QWEwX1Z3bm9qZDRwNDhLMzN3LU5UMXVhOXdxeThCbWw1eWc?oc=5",
+      "published": "2026-12-01T07:46:15+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
       "id": "828c06e3dfb4",
       "title": "Warum bei E-Zigaretten nicht nur das Nikotin bedenklich ist - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUdEVkpJWEJpR0NYMkpQY3k0ZzV2V2lxa01yY0l4LW5ma25CTWtHd3c5cEZqaGF4Q3FKdTBsQ3NTVW5hdHNFZXQtVV9UZE1pVzJyX3EtUVRwNThtMklIWmFsblBLUG5vcmxjMXIyMXluTUlmZFlBR0Q3QldxTTFYRlh6UGs0dS1zYy1mMA?oc=5",
@@ -204,6 +204,46 @@
       }
     },
     {
+      "id": "4e6d48112005",
+      "title": "Warken: Apotheken feste Säule für Gesundheitsversorgung in unserem Land - Bundesministerium für Gesundheit (BMG)",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT3NRWE1tbWNRMllaUC1GUGtRV3YxaWhZZ21nQThUT3NGbS1DbkFfRzdSd3RvUUVsTkVJdUpYRFp0ekFHV1JtTEJZZ0I5dWJvajgzZzdZZDk5S3FROHRoeVJzS3VBRTBuTldDWW52dG5kLWxpUTlMZmpLdUZZekxaOEJQYTlUbTdLRTBsR1k4TlE1ajIxYTFiZ041eFppZktLWjJZYVQyRlNOVEd1RGdIVmpBRDMteG1xdHdyUmVn?oc=5",
+      "published": "2026-05-22T07:00:00+00:00",
+      "source": {
+        "name": "Bundesministerium für Gesundheit (BMG)",
+        "url": "https://www.bundesgesundheitsministerium.de"
+      }
+    },
+    {
+      "id": "98d10899ce9f",
+      "title": "Lithium: Das vergessene Medikament, das als Hype zurückkommt - NZZ",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2JTblRSTWRxWFRTX1JPaUpCVTBXT196NG1icUp4OFp3c0ZtMUczc1lkQ0JrYnNXdlFsZWgzNFZweTdGOEo2ZV8yQUNxcElCLUVJa0VqVFI0X2NFUE4wRE9VZHdIeXlGYzVpeG8xTlZPSmRFcEVaQkJKYUM3SjhKOGt1WXBFbnNnS3g5b0RKSzVMZEFWTmlJcC05dTk1b2R3WHFPQ0tOQnJlVUxqVGNzOGkyUC1CWkFjN2pXUk5WQ2dnSmd4ZlpCaWZtSjUzLWFkWFdv?oc=5",
+      "published": "2026-12-03T04:25:00+00:00",
+      "source": {
+        "name": "NZZ",
+        "url": "https://www.nzz.ch"
+      }
+    },
+    {
+      "id": "4e58c9f80e13",
+      "title": "Medizinische Grundversorgung sichern statt kaputtsparen - Presseportal.ch",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BY0JZaHRIaG8wSEFOVUJLT1lPR1RDQVQ4TjBOMUplbnpPR0R4Y3hfSVFXQVNrcUdULW1ZTmN3bXVNOW5iZWhEbU42YXJnWUxHYWNuMFY0eTQxc2N0TXFYUnIzcw?oc=5",
+      "published": "2026-12-03T07:00:03+00:00",
+      "source": {
+        "name": "Presseportal.ch",
+        "url": "https://www.presseportal.ch"
+      }
+    },
+    {
+      "id": "cbd26157313c",
+      "title": "Haushaltspläne: Mehr Geld für Produktion kritischer Arzneimittel, keine Mittel für Gesundheit und Pflege - Aerzteblatt.de",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNa19XTmtzLWdGTUNhcTkyNVVMZnhDVnlNVkxETGwwVDZ1X3dFVExwZEpDZU0wREhkUk91WEgwV0lJSXEwNTJydG1TbjVRV0FVRy1rUDhwYWtBeVdkYVJuSXo2SmhPUHJ1cWRZYWc3YW5pN21mc18wZUp4Y2FSZG53QnJQZk1RZ2FFeXBxN2VkUDRFYy16ZjgxQkNSc3ppZ1ZPWGdNdG9SanVveHNHc2ZUQU5qV2JDQXpINnVVd2x5eXplUnBDZjJCdGJLRk9QemRtaEpvYlNrTjM0anBWaDRDbHBYY1d2NUtZY1N2Zmx1SWU?oc=5",
+      "published": "2025-11-11T08:00:00+00:00",
+      "source": {
+        "name": "Aerzteblatt.de",
+        "url": "https://www.aerzteblatt.de"
+      }
+    },
+    {
       "id": "a8b4476cf65c",
       "title": "#nis2know : Gesundheitswesen - BSI - Bundesamt für Sicherheit in der Informationstechnik",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSm81X1pvMk5LUFB0UFpiUGlXaGhUWEZWa2xhTVZXMHVBS2lOUE55MFFZYm90U0g2Vm4xZlhjeVE2U1VzVDlOSjVsRU9Ha3dBOUduUFNuZ2l4M3JNT1NIYXQxaURYR2U5Q2FZY2EzcjlwODRYUUlqamp5QkJJWG1vTkJpR2w1aFpPSHdOLUtCbnltWTdwLWtDNkJ6Q1ZaNngtdmdET1Q5ZENORWNBMjBvR0d3TXlOazQ0dUFEbGNoZ1NLN2pRdV9BeDlrRlhZMjVBejA4VlJLUDRnZ2k4MXc?oc=5",
@@ -211,6 +251,16 @@
       "source": {
         "name": "BSI - Bundesamt für Sicherheit in der Informationstechnik",
         "url": "https://www.bsi.bund.de"
+      }
+    },
+    {
+      "id": "436f8c12f301",
+      "title": "DAK-Gesundheit fordert einnahmenorientierte Ausgabenpolitik in der Arzneimittelversorgung - DAK-Gesundheit",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQUZJUmwxT2lJc19RQ1V2Q2poNVlnWUkxQk9NZlJPNl9HcU1MeG53OUFhNkpnU2xQS3BFZ0pITGhvSG9tZ3F1TmxCLXBzbnRieG9uTEVNQzJKNTU4SEc0NlRGS0JxUlN4cVhZZlkyM1J3Z0N4X0hFbV9iaDk4Ml9wYVllb2lDY1Bsa2s3OEVjS08yWk85NnVSaE8wUnlkamhkWmo2MHc2V2I2RnhsT0h3eE5TOGRURlg3cWhVMW5XSEhaWTVQaVJ4cHZlWW15S2lHMWd1bm9LWHA3YXBKOXFJbkdNUzEtd3M?oc=5",
+      "published": "2025-05-13T07:00:00+00:00",
+      "source": {
+        "name": "DAK-Gesundheit",
+        "url": "https://www.dak.de"
       }
     },
     {
@@ -234,16 +284,6 @@
       }
     },
     {
-      "id": "e4f7e8c57817",
-      "title": "Wie läuft die Zulassung von Arzneimitteln ab? - Stiftung Gesundheitswissen",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0lKcG51SV96LVpuemVlZ3p2LU1Ubjg1Q2M0VjJMa3pfRGNWM3VKemVDZG9mWm1uY0NlbkZmVDc4QWVad0VIYVAzOGxrY3ZvX1ZnSHB5QXZFYU4tNTAxa0g3N1BxbTljY3hTSVZQZE1GUFNsVF9LNUNfdk5aZGFucjBPWnZ5TGtZazdZQ3NQeEZFMXpBem9Tenh2NUtrWGlp?oc=5",
-      "published": "2025-03-24T13:27:32+00:00",
-      "source": {
-        "name": "Stiftung Gesundheitswissen",
-        "url": "https://www.stiftung-gesundheitswissen.de"
-      }
-    },
-    {
       "id": "d46f6ce1c2b9",
       "title": "Ibuprofen, Aspirin und Co.: Schmerzmittel der Gruppe NSAR können Nebenwirkungen haben - NDR.de",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmwyTW8wT3dfaXgyZ1VyaXFYUG1lWXY5VUZXZkkwWjd4STI2dWVSY1d3bVhub1NxRE9sNGt2bW83blh3T2hPRzlWcnVvUElQSmw4WE9KOHhscFdsSEE4TmF2cnhXaTktUWRfc3NQMnpoWmZDUXF5WWt6czNsbWdLQTRtVVJ3Mzdtb250RGVhbldmNUpVOTNDOTFhOWpldzV0MUlpVFdMRmpfOGM3WW5HbmRYaVJFT1ZzYUxn?oc=5",
@@ -251,6 +291,16 @@
       "source": {
         "name": "NDR.de",
         "url": "https://www.ndr.de"
+      }
+    },
+    {
+      "id": "e4f7e8c57817",
+      "title": "Wie läuft die Zulassung von Arzneimitteln ab? - Stiftung Gesundheitswissen",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0lKcG51SV96LVpuemVlZ3p2LU1Ubjg1Q2M0VjJMa3pfRGNWM3VKemVDZG9mWm1uY0NlbkZmVDc4QWVad0VIYVAzOGxrY3ZvX1ZnSHB5QXZFYU4tNTAxa0g3N1BxbTljY3hTSVZQZE1GUFNsVF9LNUNfdk5aZGFucjBPWnZ5TGtZazdZQ3NQeEZFMXpBem9Tenh2NUtrWGlp?oc=5",
+      "published": "2025-03-24T13:27:32+00:00",
+      "source": {
+        "name": "Stiftung Gesundheitswissen",
+        "url": "https://www.stiftung-gesundheitswissen.de"
       }
     },
     {
@@ -264,6 +314,26 @@
       }
     },
     {
+      "id": "14fac83d56f7",
+      "title": "Krebsmedikamente werden per Fax bestellt, ein Dresdner Start-up will das ändern - ingenieur.de",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYlV2TGwxT0UtcHYzVjBYSDMyeVpKOEl2M19mUHVieDFxZURXYUVYUG9GZHN3cjZtMXdJcjZvcjg5d3VTYVVFeHBpcU5fek9sUDNHMy10XzJJT0lLeGtPMVdYazdLWmdqMFJkaFZjRDJGYklFUmhCTVBtc2MxSmtDVFNUWXhKdEJVQXdoWTZTX3VESUQwWUwzSkNUNWlyblJOYVJuSm1idDRHVzRJTFR0VnZGd1Zkd1UxSFZGUzJmdXJTUjh5a3BPQ21Ea3R4RVdDU1BRUjBuWmI?oc=5",
+      "published": "2026-12-04T12:00:18+00:00",
+      "source": {
+        "name": "ingenieur.de",
+        "url": "https://www.ingenieur.de"
+      }
+    },
+    {
+      "id": "0e318c6b9450",
+      "title": "Spanien - Deutscher Beamter im Rennen um EMA-Spitze - UNTERNEHMEN-HEUTE.de",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QajVaYnRLbW1QS1ZfN202YXBfRm9Xb3pRcHlMamxBV3l0bDdYNERxRW1HdHlsLTZndmJmbl9FVTZ1dlVtVWFyV2FIbWx4LWpsTjh6cjd6RzkybFNsSzhnX25R?oc=5",
+      "published": "2026-12-04T06:00:00+00:00",
+      "source": {
+        "name": "UNTERNEHMEN-HEUTE.de",
+        "url": "https://unternehmen-heute.de"
+      }
+    },
+    {
       "id": "9ea805aba0b3",
       "title": "Helsana-Report: Semaglutid ist Spitzenreiter - SRF",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVBXa2EwYWdEMzcxeHhZaC1xU2wyQWhoT0IyQnNtbmJ0SlRyOVo3ZURDUzZydzlJdGY5eDdoOUtZZnRGMTVyX2lDNjhfQV9VWllhQUM5bEE5WFlGNFNlUXJJOF8zNlJDY214bmRTRndyRmozalNaOVVIYnVQRF9OQjZKakVXeHV6eFQzS2RMbDZYdU55dWRGS1VTbHRSdnp4cWhhMUE3cm9XOC1qeWZKZUwzUnQyQVBULVJBdUs5M2c?oc=5",
@@ -274,23 +344,13 @@
       }
     },
     {
-      "id": "3eeecf89eae6",
-      "title": "Artensterben: ein oft übersehenes Gesundheitsrisiko – wie die Menschen in Österreich darüber denken - medianet.at",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNFZlOFVVM2ExcnFOTUNUWjJZSUZ4Ulhla3FPMFJqdWxPRWdSaEgyZEc5aGNYSUcyNkt5cGpRcnV1UUREa1FmM2tEYUZDSXdSdnctdm9BdTQ0RHBtVlV3RmRJY3E1V08xMWNLY2x6bF9FZUt4eC16MHhxdUtCN2ZZRnVLM2kwZkF3MVNFNnQ4WmVqQmpLQk84SXJUOVRuMlFFclIwZVNaZmxZVGdjNk5mVHZsbHZENHRsWUc3QjVFU2Nnd05yQklJRFpMNEp0b2Q3YlE2d0M2dU9qUQ?oc=5",
-      "published": "2026-12-03T14:00:00+00:00",
+      "id": "736608199609",
+      "title": "Kantonsspitäler Aarau und Baden müssen mehr Medikamente lagern - Aargauer Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVpNRXotUHJuMHRfOVV2cFVKbVhlb3FIa1MyMnlhbWprZVhEakhzUWFqYVZIc0tHSFNoYm9Wb2hqTnVEUmwwTG0wZzhWM0REXzlwdThLQWI0M0tvdGFyZ2xJT283SXR0UGIyZmlENUpqakpwZlF1Vkc2UFBaQ3ozdDZXdWl3LVdhZDA3alFTeXZFUkhqQmdLS0VORWR2QS1jSlZ0aDFsSHZUM3hvc0p1bmVyc2J0VFJjczBnT0t4QVAwaHFCUlE?oc=5",
+      "published": "2026-12-04T12:30:02+00:00",
       "source": {
-        "name": "medianet.at",
-        "url": "https://medianet.at"
-      }
-    },
-    {
-      "id": "24a4c848e39b",
-      "title": "Cuu Long Pharmaceutical errichtet in Vietnam eine Fabrik für Krebsmedikamente nach EU-GMP-Standard. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX09BUjRCZktIazlKWW9XQ3ZQOG1UVU1IWVJSdi1iSmZjQ1hRVDRPQTZWRnBEa1lfenZEWjh2Z0plX194Q0JrVkRsdENqUHpXNjZod01oSjFYU3JsWHRaZ0ZLOVZERkhoanBaZXJfcXJ5RG5kODl4SlBLYnFwYzUzZ3h1V1VkUFlQNXhvX3FKeGRBXzAxZUE?oc=5",
-      "published": "2026-12-03T10:48:04+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
+        "name": "Aargauer Zeitung",
+        "url": "https://www.aargauerzeitung.ch"
       }
     },
     {

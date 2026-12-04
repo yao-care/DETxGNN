@@ -1,16 +1,103 @@
 ---
-layout: id_redirect
-permalink: /news/esketamine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Esketamine"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Esketamine. 2 vorhergesagte Indikationen."
+permalink: /news/esketamine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/esketamine/">
-<meta http-equiv="refresh" content="0; url=/drugs/esketamine/">
-<script>location="/drugs/esketamine/"</script>
-<a href="/drugs/esketamine/">/drugs/esketamine/</a>
-</html>
+
+# Nachrichten zu Esketamine
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Esketamine?">
+<strong>Esketamine</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Esketamine mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (2)</strong>:<ul>
+<li>Agoraphobie (agoraphobia)</li>
+<li>Benigne paroxysmale Tortikollis des Säuglingsalters (benign paroxysmal torticollis of infancy)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/esketamine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (2)
+
+### [Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5)
+
+2026-12-04 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Bezug: “depression” → ursprüngliche Indikation</span>
+
+Quelle: [Forschung und Wissen](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5)
+
+---
+
+### [Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “depression” → ursprüngliche Indikation</span>
+
+Quelle: [Medinside](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
