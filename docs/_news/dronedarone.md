@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dronedarone. 9 vorhergesagte Indikationen."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # Nachrichten zu Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dronedarone?">
-<strong>Dronedarone</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dronedarone</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dronedarone mit de
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (8)
+
+### [Mario Larcher erlitt am Berg einen Schlaganfall – Im Klinikum Traunstein fühlte er sich gut aufgehoben - Traunsteiner Tagblatt](https://news.google.com/rss/articles/CBMingJBVV95cUxPZGVJT0t1UzM5NVVJbXgzT1cxNVFDdWVSSWJ4N0VXVmgzZFlsUGpVWGF5WldEZGM2aUxpWHV1ZmdZT1lXclJoRTdnUEd1aDdVTmZ1Zmg2Rk1lMFNDbmVUdVJURHlTWTdhSnZjRGhCSlhyVWFXUml3YTJGeEZvcDJIeTlHbnh4bi04bHZ2RlJSb3JQR0hpejZ0bXhFWTZKdEJlbHBPVDJLemtYLUxHbzkwNTNKOFhLNzhIaWo2TGdsM0x5OW9TUXpSM0syLW5JV1FhalVhUkh4UVl4U1c0ODNaTmotV0pVSVVreXFLT3dtMUNoTUI2WWZWMU9mcmE0VWFNUEYyOWV2WV9jdGt5WFh5Z3R5UjlOUmVWalpOcTFB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Traunsteiner Tagblatt](https://news.google.com/rss/articles/CBMingJBVV95cUxPZGVJT0t1UzM5NVVJbXgzT1cxNVFDdWVSSWJ4N0VXVmgzZFlsUGpVWGF5WldEZGM2aUxpWHV1ZmdZT1lXclJoRTdnUEd1aDdVTmZ1Zmg2Rk1lMFNDbmVUdVJURHlTWTdhSnZjRGhCSlhyVWFXUml3YTJGeEZvcDJIeTlHbnh4bi04bHZ2RlJSb3JQR0hpejZ0bXhFWTZKdEJlbHBPVDJLemtYLUxHbzkwNTNKOFhLNzhIaWo2TGdsM0x5OW9TUXpSM0syLW5JV1FhalVhUkh4UVl4U1c0ODNaTmotV0pVSVVreXFLT3dtMUNoTUI2WWZWMU9mcmE0VWFNUEYyOWV2WV9jdGt5WFh5Z3R5UjlOUmVWalpOcTFB?oc=5)
+
+---
+
+### [Nach Schlaganfall und Geldsorgen: Gaby Köster dreht über Trude Herr – „Kleinvieh macht auch Mist“](https://news.google.com/rss/articles/CBMingFBVV95cUxQMmRjakV6WXFUQWpoUS16V0Q2TnpKTXljZE5aeUJiZjctYlA0aXFhbTlVcURVNEVwN2lkdTktNFBZRWduTHJKc080RkFwbklZOTR0OGZuZkZpVHhUM1pBN3RtcWFVVk1ibmM1QW1pR2g1UVQ2V3dXaDVkeW90MlFSRFdEU0dKMnp5a0F3SkFOV3hYT2FZeTF4RWZkbzVBUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [TZ](https://news.google.com/rss/articles/CBMingFBVV95cUxQMmRjakV6WXFUQWpoUS16V0Q2TnpKTXljZE5aeUJiZjctYlA0aXFhbTlVcURVNEVwN2lkdTktNFBZRWduTHJKc080RkFwbklZOTR0OGZuZkZpVHhUM1pBN3RtcWFVVk1ibmM1QW1pR2g1UVQ2V3dXaDVkeW90MlFSRFdEU0dKMnp5a0F3SkFOV3hYT2FZeTF4RWZkbzVBUQ?oc=5)
+
+---
+
+### [Mit 34 auf einem Auge blind – wie ein Dresdner den Schlaganfall überlebte - DNN - Dresdner Neueste Nachrichten](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQajJseEZvbURYazJRN2VEVnloOFdvNWFjRl83TjVuMHpNU1ZXMWJ1NkliZF9sSjVWc2tLeWJiQ0M0NXNoSEp3eFhfcnJ3RWoxamJPdUlBbTNLelE3bExiMkdaNzFkeEFPdC1Qc3VCOUpmNkZ2a3JGS0FwOEZWek5vM0ZSWTllZ2hGb3RNLTI4VXZFYnUtMlIxWHhYVmpYMmxGMUxsOV9NYk9ydl9XSkM5UExPb0xCOFpHS0lUMFpOb1BtTXBrdUhPNnhDMmpyVHNSeHVsaGtn0gHyAUFVX3lxTFBKV3NQdVBFVlVOX0ZiWVFyUVZXMV9CWFg2OFZfUnRqQTYwSmw5b2owLXI5RC04SjRsMVBtcjMzdmdMYkpGN2VoTk1vTVJDZHh2N2l4ekJCVHhpUEJyUlZsc2RlM0pmOVFFb3lYakFhOVpIMGdPQjFTTFlaYjg3U3VLVXQ3TWhWWTRmeUJ3dWdCaFFXVk96bWNfNm82dGVzX3R3cnQtQ1ZmY24zUm9SeU1BcmJRNTUxc3dZZEJULUlNRnBZWG1udzhHYUZFd1BlYkdqcWxLVEJITWl5M3ZkUnRxb3hsRUpKUUJ2OWdHWUtBZzNR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [DNN - Dresdner Neueste Nachrichten](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQajJseEZvbURYazJRN2VEVnloOFdvNWFjRl83TjVuMHpNU1ZXMWJ1NkliZF9sSjVWc2tLeWJiQ0M0NXNoSEp3eFhfcnJ3RWoxamJPdUlBbTNLelE3bExiMkdaNzFkeEFPdC1Qc3VCOUpmNkZ2a3JGS0FwOEZWek5vM0ZSWTllZ2hGb3RNLTI4VXZFYnUtMlIxWHhYVmpYMmxGMUxsOV9NYk9ydl9XSkM5UExPb0xCOFpHS0lUMFpOb1BtTXBrdUhPNnhDMmpyVHNSeHVsaGtn0gHyAUFVX3lxTFBKV3NQdVBFVlVOX0ZiWVFyUVZXMV9CWFg2OFZfUnRqQTYwSmw5b2owLXI5RC04SjRsMVBtcjMzdmdMYkpGN2VoTk1vTVJDZHh2N2l4ekJCVHhpUEJyUlZsc2RlM0pmOVFFb3lYakFhOVpIMGdPQjFTTFlaYjg3U3VLVXQ3TWhWWTRmeUJ3dWdCaFFXVk96bWNfNm82dGVzX3R3cnQtQ1ZmY24zUm9SeU1BcmJRNTUxc3dZZEJULUlNRnBZWG1udzhHYUZFd1BlYkdqcWxLVEJITWl5M3ZkUnRxb3hsRUpKUUJ2OWdHWUtBZzNR?oc=5)
+
+---
+
+### [Ryan McCombs: Der Sänger, der nach einem Schlaganfall alles auf SOiL setzt - Martin Cid Magazine](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTlVanMtN242MS01SFFwdkdTUEN5MWtlNGRRaHhwbURodXZEcEpJX1dVVE81Q2tWUk9sOFlZeHZSaGREYkdVQnBNXzJ6Mm5YYWp3M2ViVUZNYlpFUkV3QVVRb2s3N0syYy1pRHlVY3pLRkpzNzNyeHp3Z0RXUF9abUtUYWhfeFB0TGxPX19FWDRJM3Z5b043aVdiVTFnQ19ZT3dMemw4VzE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTlVanMtN242MS01SFFwdkdTUEN5MWtlNGRRaHhwbURodXZEcEpJX1dVVE81Q2tWUk9sOFlZeHZSaGREYkdVQnBNXzJ6Mm5YYWp3M2ViVUZNYlpFUkV3QVVRb2s3N0syYy1pRHlVY3pLRkpzNzNyeHp3Z0RXUF9abUtUYWhfeFB0TGxPX19FWDRJM3Z5b043aVdiVTFnQ19ZT3dMemw4VzE?oc=5)
+
+---
+
+### [Nach Schlaganfall: Zwei Männer sind jetzt beste Freunde](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnl6TkJwandsSG9GemcwUEJVaEJwQnV1UWVrZ29YYmhOUW14WXhZbXlvSFZUVnZmcnByVnJDTzNOVDNWanE2SS13TmJ1QnEzcDByekxOaEV6UlZqN0FqOFNDaHB1YXRaMm5HME1rTWRjd1VmaDlQQXZJdzJnekJuVnVZTXZ5dmxvNnVKR2hHLVVOaVNfdjBYbDRrS2JqbkFMcmNqcUN4cEtZYnU30gGrAUFVX3lxTE1sbEtrSEhQSlJsdHJHbDlzWHNjMHNicXdlQkRkMWE5WG9Bb3FoRUxBdHczRHNVQjVEY0lYQVNrd3E1ZmxLQ0NqU0VPUHZpQkdmMFk2ZUc1MjFZc1JQTGJ4cE1VZWFseXBucjFwVnZLT3U1Z0pQTnl2UXV6NTBhX2NYQXk2cVlNX3JiMFk4eExEaW41bEJnNDRtR2ZoaEtyWERwb1hIWi15MTZlYw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [WDR](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnl6TkJwandsSG9GemcwUEJVaEJwQnV1UWVrZ29YYmhOUW14WXhZbXlvSFZUVnZmcnByVnJDTzNOVDNWanE2SS13TmJ1QnEzcDByekxOaEV6UlZqN0FqOFNDaHB1YXRaMm5HME1rTWRjd1VmaDlQQXZJdzJnekJuVnVZTXZ5dmxvNnVKR2hHLVVOaVNfdjBYbDRrS2JqbkFMcmNqcUN4cEtZYnU30gGrAUFVX3lxTE1sbEtrSEhQSlJsdHJHbDlzWHNjMHNicXdlQkRkMWE5WG9Bb3FoRUxBdHczRHNVQjVEY0lYQVNrd3E1ZmxLQ0NqU0VPUHZpQkdmMFk2ZUc1MjFZc1JQTGJ4cE1VZWFseXBucjFwVnZLT3U1Z0pQTnl2UXV6NTBhX2NYQXk2cVlNX3JiMFk4eExEaW41bEJnNDRtR2ZoaEtyWERwb1hIWi15MTZlYw?oc=5) · [WDR](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM3VyWWo4VUFnT1ljOTNNeVA0RElvem9OekE5ejhZTWF4alNKbWR4Szd6TjI3cDFYRTR4TnNHVENKSEVUaXViTEM5ZHRmWm5SVTkyaXp5NVJHZTZEZERWRmhBOWZVQ3VRZ0NveUsxakFfZjhkbC1tV0hZMjFJRklGSVZReDYyVUNYYjg1QmMzcjlKQ18yUVVTR9IBlwFBVV95cUxOWXFsSFY5RjNYdlhFQ1dld2NGeURKNnd2Xy1yYjRTcE5ZXzZWOG5Yd0dRVm9vZThfZzJfQmRLOWpzSC1aMWRqaFdRU2pxcC1FLTRmUkdsd0ZfTjFsMm5xV3drOXVVVDA5Vkh6elQwMkJNWDI5M0hUM3RabXloNDY0S21SMGJGaktGakdPMDZ4VFJ5bTVmUEc4?oc=5)
+
+---
+
+### [Ein Schlaganfall mit Folgen: Versöhnung im Advent – läuft! - Schwarzwälder Bote](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmtrT1BHRTdOZXJlSGJRei03UHpGcm5ZUlFWSmZHQW1aZU1UdTQwMXZvTjM3blQyUDk4eVp2RGFHX1hJNDh1OHNmSDQ4OUVDbHFYQlZwd0dVVUdJZWNRWjAyS1NZeC11MDlCaWx2SzQtem01VkVJTjVNak1iTFVtekJpSGtFeldZTjVBT2RCNGZTMkpqR3lqeTd2STVrRzFSZFIyM2VTR1cyVmhIQUpsVUpZTHNGbzBXcFVKell0MkE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Schwarzwälder Bote](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmtrT1BHRTdOZXJlSGJRei03UHpGcm5ZUlFWSmZHQW1aZU1UdTQwMXZvTjM3blQyUDk4eVp2RGFHX1hJNDh1OHNmSDQ4OUVDbHFYQlZwd0dVVUdJZWNRWjAyS1NZeC11MDlCaWx2SzQtem01VkVJTjVNak1iTFVtekJpSGtFeldZTjVBT2RCNGZTMkpqR3lqeTd2STVrRzFSZFIyM2VTR1cyVmhIQUpsVUpZTHNGbzBXcFVKell0MkE?oc=5)
+
+---
+
+### [Zwei Gesichter der Versorgung: Schlaganfall-Notlage und kardiovaskuläre Exzellenz in Caserta - Il Mattino](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZV91OWVtMF9DZzE3TERKaXZJOGUtS1dLbHUtOC1Cb0tELU1LWmNoeFppYXh4RzJzcjl5YXVXbExPTkZNbnpWRkIyWjNueEtQcWFYaEdNZlQtcGItajJHbFQ4UnRVZmNPTDU4ancxS1BjZUVPZjVOTkxoY2dYUC02V2J2MTdJaVlMTGZ0WGlCcUhOVS01d0dIeWhfclNjckFPZ0ozNjJWX3I0ZGtaZWRNanBtU0FQUXVVVnAzWnQzWFZSbHZZeHZyS2pON3PSAdIBQVVfeXFMTnIzcGtITUstMFN0dFlXbDR1Vm9OSXlkbzlrMEFVNUVFQl9VVzUyTkg3b01OMnFOa25RbVB1Y3l5TWlpeUVvWkVLWjVKNUxDbU5kZjIydElpTUlKYnlnWFJjX1JqZzFfcTlZaXZyNV9LQ2R3NzVjbXh4T2FSNFFEZUZzbUZWTjQ3Q0tvTDR4aEtjLTZTVHB2bDBWU19oa2xmWWM5WkY0VG9DNTN1eDJ2NU1aUUxPV2pkMW13UGZRc0lzYlN0MXg4NndNMmZZUXBqYXJB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Il Mattino](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZV91OWVtMF9DZzE3TERKaXZJOGUtS1dLbHUtOC1Cb0tELU1LWmNoeFppYXh4RzJzcjl5YXVXbExPTkZNbnpWRkIyWjNueEtQcWFYaEdNZlQtcGItajJHbFQ4UnRVZmNPTDU4ancxS1BjZUVPZjVOTkxoY2dYUC02V2J2MTdJaVlMTGZ0WGlCcUhOVS01d0dIeWhfclNjckFPZ0ozNjJWX3I0ZGtaZWRNanBtU0FQUXVVVnAzWnQzWFZSbHZZeHZyS2pON3PSAdIBQVVfeXFMTnIzcGtITUstMFN0dFlXbDR1Vm9OSXlkbzlrMEFVNUVFQl9VVzUyTkg3b01OMnFOa25RbVB1Y3l5TWlpeUVvWkVLWjVKNUxDbU5kZjIydElpTUlKYnlnWFJjX1JqZzFfcTlZaXZyNV9LQ2R3NzVjbXh4T2FSNFFEZUZzbUZWTjQ3Q0tvTDR4aEtjLTZTVHB2bDBWU19oa2xmWWM5WkY0VG9DNTN1eDJ2NU1aUUxPV2pkMW13UGZRc0lzYlN0MXg4NndNMmZZUXBqYXJB?oc=5)
+
+---
 
 ### ["Schlaganfall im Auge" – sind Abnehmspritzen dafür verantwortlich? – Expertise](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDBJYzFtaFpfaEJ1b0h5a2JlTkhTNjh6b0JTOWszbnUzWXU4VC1LalRLemlROUxXbU5nTEx4dktrYkllTmY5VGcxS19vakVkNDdVWjZvZW4zVS01S2dUbnBKaWVxSmJ4c2g0Ny1fakVUc2luMEpFcmpFZllJMXdMaG5VaE9xUWhtUHNodmlCbTdGVm1NNDdXUUVKVDFKeEU?oc=5)
 

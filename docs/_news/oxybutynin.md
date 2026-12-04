@@ -1,16 +1,104 @@
 ---
-layout: id_redirect
-permalink: /news/oxybutynin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Oxybutynin"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Oxybutynin. 3 vorhergesagte Indikationen."
+permalink: /news/oxybutynin/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/oxybutynin/">
-<meta http-equiv="refresh" content="0; url=/drugs/oxybutynin/">
-<script>location="/drugs/oxybutynin/"</script>
-<a href="/drugs/oxybutynin/">/drugs/oxybutynin/</a>
-</html>
+
+# Nachrichten zu Oxybutynin
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Oxybutynin?">
+<strong>Oxybutynin</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Oxybutynin mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (3)</strong>:<ul>
+<li>Restless-Legs-Syndrom (restless legs syndrome)</li>
+<li>gastroduodenitis</li>
+<li>peptic ulcer disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (2)
+
+### [Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „Restless-Legs-Syndrom (restless legs syndrome)“ (L5)</span>
+
+Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
+
+---
+
+### [Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Restless Legs</span>
+
+<span class="news-basis">Bezug: “Restless Legs” → vorhergesagte Indikation „Restless-Legs-Syndrom (restless legs syndrome)“ (L5)</span>
+
+Quelle: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

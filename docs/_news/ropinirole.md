@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ropinirole?">
-<strong>Ropinirole</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Ropinirole</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ropinirole mit den
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (17)
 
 ### [Reizüberflutung: So erging es Marco mit ADHS im "Forsthaus"](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
 
@@ -134,6 +134,16 @@ Quelle: [Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlV
 
 ---
 
+### [Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → ursprüngliche Indikation</span>
+
+Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
+
+---
+
 ### [ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">ADHS</span>
@@ -141,6 +151,16 @@ Quelle: [Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlV
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L3)</span>
 
 Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
+
+---
+
+### [Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Restless Legs</span>
+
+<span class="news-basis">Bezug: “Restless Legs” → ursprüngliche Indikation</span>
+
+Quelle: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
 
 ---
 

@@ -1,7 +1,476 @@
 {
-  "generated": "2026-12-04T13:45:18.855867+00:00",
-  "count": 44,
+  "generated": "2026-12-04T22:11:02.939264+00:00",
+  "count": 59,
   "news": [
+    {
+      "id": "042ffb47f814",
+      "title": "Nach Schlaganfall: Zwei Männer sind jetzt beste Freunde",
+      "published": "2026-12-04T04:05:01+00:00",
+      "sources": [
+        {
+          "name": "WDR",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnl6TkJwandsSG9GemcwUEJVaEJwQnV1UWVrZ29YYmhOUW14WXhZbXlvSFZUVnZmcnByVnJDTzNOVDNWanE2SS13TmJ1QnEzcDByekxOaEV6UlZqN0FqOFNDaHB1YXRaMm5HME1rTWRjd1VmaDlQQXZJdzJnekJuVnVZTXZ5dmxvNnVKR2hHLVVOaVNfdjBYbDRrS2JqbkFMcmNqcUN4cEtZYnU30gGrAUFVX3lxTE1sbEtrSEhQSlJsdHJHbDlzWHNjMHNicXdlQkRkMWE5WG9Bb3FoRUxBdHczRHNVQjVEY0lYQVNrd3E1ZmxLQ0NqU0VPUHZpQkdmMFk2ZUc1MjFZc1JQTGJ4cE1VZWFseXBucjFwVnZLT3U1Z0pQTnl2UXV6NTBhX2NYQXk2cVlNX3JiMFk4eExEaW41bEJnNDRtR2ZoaEtyWERwb1hIWi15MTZlYw?oc=5"
+        },
+        {
+          "name": "WDR",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM3VyWWo4VUFnT1ljOTNNeVA0RElvem9OekE5ejhZTWF4alNKbWR4Szd6TjI3cDFYRTR4TnNHVENKSEVUaXViTEM5ZHRmWm5SVTkyaXp5NVJHZTZEZERWRmhBOWZVQ3VRZ0NveUsxakFfZjhkbC1tV0hZMjFJRklGSVZReDYyVUNYYjg1QmMzcjlKQ18yUVVTR9IBlwFBVV95cUxOWXFsSFY5RjNYdlhFQ1dld2NGeURKNnd2Xy1yYjRTcE5ZXzZWOG5Yd0dRVm9vZThfZzJfQmRLOWpzSC1aMWRqaFdRU2pxcC1FLTRmUkdsd0ZfTjFsMm5xV3drOXVVVDA5Vkh6elQwMkJNWDI5M0hUM3RabXloNDY0S21SMGJGaktGakdPMDZ4VFJ5bTVmUEc4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b8a4e84d803",
+      "title": "Mario Larcher erlitt am Berg einen Schlaganfall – Im Klinikum Traunstein fühlte er sich gut aufgehoben - Traunsteiner Tagblatt",
+      "published": "2026-12-04T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "Traunsteiner Tagblatt",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZGVJT0t1UzM5NVVJbXgzT1cxNVFDdWVSSWJ4N0VXVmgzZFlsUGpVWGF5WldEZGM2aUxpWHV1ZmdZT1lXclJoRTdnUEd1aDdVTmZ1Zmg2Rk1lMFNDbmVUdVJURHlTWTdhSnZjRGhCSlhyVWFXUml3YTJGeEZvcDJIeTlHbnh4bi04bHZ2RlJSb3JQR0hpejZ0bXhFWTZKdEJlbHBPVDJLemtYLUxHbzkwNTNKOFhLNzhIaWo2TGdsM0x5OW9TUXpSM0syLW5JV1FhalVhUkh4UVl4U1c0ODNaTmotV0pVSVVreXFLT3dtMUNoTUI2WWZWMU9mcmE0VWFNUEYyOWV2WV9jdGt5WFh5Z3R5UjlOUmVWalpOcTFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "064a59f00c99",
+      "title": "Nach Schlaganfall und Geldsorgen: Gaby Köster dreht über Trude Herr – „Kleinvieh macht auch Mist“",
+      "published": "2026-12-04T15:34:00+00:00",
+      "sources": [
+        {
+          "name": "TZ",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmRjakV6WXFUQWpoUS16V0Q2TnpKTXljZE5aeUJiZjctYlA0aXFhbTlVcURVNEVwN2lkdTktNFBZRWduTHJKc080RkFwbklZOTR0OGZuZkZpVHhUM1pBN3RtcWFVVk1ibmM1QW1pR2g1UVQ2V3dXaDVkeW90MlFSRFdEU0dKMnp5a0F3SkFOV3hYT2FZeTF4RWZkbzVBUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c67078ce6b1f",
+      "title": "Nasolam© Nasenspray: Midazolam jetzt als nasales Fertigarzneimittel verfügbar",
+      "published": "2026-12-04T09:57:02+00:00",
+      "sources": [
+        {
+          "name": "PressNetwork",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFAzMi1oVFZPb204VjU1MFBxaTlwaDlfd3FFcllOVzg5TllqaG1zUng4dEV3d0ZjM3dJeUhFM1RnZWpNdFJ6ZzNnS1kzLU92U3FoeVlYS1VBWGVlbmxCZ2xEZnozeTlOZ3FLYlQxVmtGOUQ5MFl3YmdwQlFSSEJOYjAyMlFQQVktRE1qdEE5NFo4cHZvVjJJOVVkVW9iaGF0amMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "midazolam",
+          "name": "Midazolam",
+          "slug": "midazolam",
+          "url": "/drugs/midazolam/"
+        }
+      ]
+    },
+    {
+      "id": "bed363ad7738",
+      "title": "Mit 34 auf einem Auge blind – wie ein Dresdner den Schlaganfall überlebte - DNN - Dresdner Neueste Nachrichten",
+      "published": "2026-12-04T09:04:00+00:00",
+      "sources": [
+        {
+          "name": "DNN - Dresdner Neueste Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQajJseEZvbURYazJRN2VEVnloOFdvNWFjRl83TjVuMHpNU1ZXMWJ1NkliZF9sSjVWc2tLeWJiQ0M0NXNoSEp3eFhfcnJ3RWoxamJPdUlBbTNLelE3bExiMkdaNzFkeEFPdC1Qc3VCOUpmNkZ2a3JGS0FwOEZWek5vM0ZSWTllZ2hGb3RNLTI4VXZFYnUtMlIxWHhYVmpYMmxGMUxsOV9NYk9ydl9XSkM5UExPb0xCOFpHS0lUMFpOb1BtTXBrdUhPNnhDMmpyVHNSeHVsaGtn0gHyAUFVX3lxTFBKV3NQdVBFVlVOX0ZiWVFyUVZXMV9CWFg2OFZfUnRqQTYwSmw5b2owLXI5RC04SjRsMVBtcjMzdmdMYkpGN2VoTk1vTVJDZHh2N2l4ekJCVHhpUEJyUlZsc2RlM0pmOVFFb3lYakFhOVpIMGdPQjFTTFlaYjg3U3VLVXQ3TWhWWTRmeUJ3dWdCaFFXVk96bWNfNm82dGVzX3R3cnQtQ1ZmY24zUm9SeU1BcmJRNTUxc3dZZEJULUlNRnBZWG1udzhHYUZFd1BlYkdqcWxLVEJITWl5M3ZkUnRxb3hsRUpKUUJ2OWdHWUtBZzNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e8a81db3366",
+      "title": "Ryan McCombs: Der Sänger, der nach einem Schlaganfall alles auf SOiL setzt - Martin Cid Magazine",
+      "published": "2026-12-04T07:04:40+00:00",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTlVanMtN242MS01SFFwdkdTUEN5MWtlNGRRaHhwbURodXZEcEpJX1dVVE81Q2tWUk9sOFlZeHZSaGREYkdVQnBNXzJ6Mm5YYWp3M2ViVUZNYlpFUkV3QVVRb2s3N0syYy1pRHlVY3pLRkpzNzNyeHp3Z0RXUF9abUtUYWhfeFB0TGxPX19FWDRJM3Z5b043aVdiVTFnQ19ZT3dMemw4VzE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bcb928a49f9",
+      "title": "Ein Schlaganfall mit Folgen: Versöhnung im Advent – läuft! - Schwarzwälder Bote",
+      "published": "2026-12-04T04:01:00+00:00",
+      "sources": [
+        {
+          "name": "Schwarzwälder Bote",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmtrT1BHRTdOZXJlSGJRei03UHpGcm5ZUlFWSmZHQW1aZU1UdTQwMXZvTjM3blQyUDk4eVp2RGFHX1hJNDh1OHNmSDQ4OUVDbHFYQlZwd0dVVUdJZWNRWjAyS1NZeC11MDlCaWx2SzQtem01VkVJTjVNak1iTFVtekJpSGtFeldZTjVBT2RCNGZTMkpqR3lqeTd2STVrRzFSZFIyM2VTR1cyVmhIQUpsVUpZTHNGbzBXcFVKell0MkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5cf95f6c2373",
+      "title": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - St. Galler Tagblatt",
+      "published": "2026-12-04T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "St. Galler Tagblatt",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEloVTVUOXc4SGRuUVJIWURBU2M2UTh5WEtnRl9BbTlsRHhtTDJMckl1SnpjM2tIaHZ4QTIzdktWaXEtTnJXWWtFRU9YaERqOVh6OVNvWEptSm41YmdZWkxwaWZGbkdBZDROd2ZJTGJ0QXpxUldHWGM1T1E4UVUxWXN2MWZ0WkI4dWxtdEZjU2Y0d3R6ZkhjdzMxd2tld2ZRME5SVmpOeXhiYTMtWDZVUFltcm5EODE2VnQzbVdtTHhpa041?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myelitis",
+          "keyword": "Rückenmarksentzündung",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74ef77efef85",
+      "title": "Zwei Gesichter der Versorgung: Schlaganfall-Notlage und kardiovaskuläre Exzellenz in Caserta - Il Mattino",
+      "published": "2026-12-04T01:08:46+00:00",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZV91OWVtMF9DZzE3TERKaXZJOGUtS1dLbHUtOC1Cb0tELU1LWmNoeFppYXh4RzJzcjl5YXVXbExPTkZNbnpWRkIyWjNueEtQcWFYaEdNZlQtcGItajJHbFQ4UnRVZmNPTDU4ancxS1BjZUVPZjVOTkxoY2dYUC02V2J2MTdJaVlMTGZ0WGlCcUhOVS01d0dIeWhfclNjckFPZ0ozNjJWX3I0ZGtaZWRNanBtU0FQUXVVVnAzWnQzWFZSbHZZeHZyS2pON3PSAdIBQVVfeXFMTnIzcGtITUstMFN0dFlXbDR1Vm9OSXlkbzlrMEFVNUVFQl9VVzUyTkg3b01OMnFOa25RbVB1Y3l5TWlpeUVvWkVLWjVKNUxDbU5kZjIydElpTUlKYnlnWFJjX1JqZzFfcTlZaXZyNV9LQ2R3NzVjbXh4T2FSNFFEZUZzbUZWTjQ3Q0tvTDR4aEtjLTZTVHB2bDBWU19oa2xmWWM5WkY0VG9DNTN1eDJ2NU1aUUxPV2pkMW13UGZRc0lzYlN0MXg4NndNMmZZUXBqYXJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2681c8e867ff",
+      "title": "Gegen Husten und Schnupfen sind viele Kräuter gewachsen - Kleine Zeitung",
+      "published": "2026-12-03T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnNnVE1XLW0xRWxpWmk2Tzc4UktsWTRabmhPaDhJWHRkZDJIX3p2b2Z2YXVDX0JyTXZ3Y3o2OWkzejBOSHRwWFBYaW13V0tlWGp6Ym5aWWVrU0wyNnN1amh6Ql94SmlwMk0zbHdpcW9Bb0p4RF9QaDBGSzEwYkxFUlBrUnIzRHJDTjM2MDJWN3FBOFFjWVhXR2N6RUN5dFNKaS1NZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "Schnupfen",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee9db85aa047",
+      "title": "Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick",
+      "published": "2026-12-03T00:06:12+00:00",
+      "sources": [
+        {
+          "name": "Journalmed.de",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless-Legs-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8ea03987d66",
+      "title": "Talk: Richtige Nasenpflege bei Schnupfen - ORF ON",
+      "published": "2026-12-02T17:02:39+00:00",
+      "sources": [
+        {
+          "name": "ORF ON",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3lWOFdVRVMtZklReWNGNmtFZ3luZm5YZ3RJX2V1VlVtM3NObTBZZFJDOWV3ZW5DYjgtUzBwV3pYWFotUmpsU1U0TDNBa0UtWkRibG1vYkl1cGljeHpxM0VwT0hINDhDVGdZSlM3eDgwTHBoOVltTnJqQ2NfUWEwNXBTS2h4YVlsNlFiQXFHR09lTmR1cEZlUXpudkIySEFtYUFHSHVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "Schnupfen",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "495c52dc0f61",
+      "title": "Das Risiko der Antibiotikaresistenz aufgrund häufiger Gewohnheiten bei Sinusitis.",
+      "published": "2026-12-02T08:52:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVNnOERGYWt0RWRlajFVcDJkVE9qdzNoTjdZcXRoanEyU0NRTWlZLTFMc3dWNFJudTR1MzdZLXlfSERaUFh3eFpXaU9RaDB2ZFQwVzVxLUFrcmV3dmF4RWxzVHczd3dTOU4xeEM2UmhiOFl5ZEs2a2E0M1FfNFhYNFItckZVYzZTNk90empsTFk4cElD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a318d58b9fce",
+      "title": "ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-02T01:00:00+00:00",
+      "sources": [
+        {
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77c0e1d553fe",
+      "title": "Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-01T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless Legs",
+          "related_drugs": [
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bdd673b3a9b7",
+      "title": "Antibiotikaeinsatz in der Kindheit mit Reizdarmsyndrom in Verbindung gebracht",
+      "published": "2026-12-01T04:57:47+00:00",
+      "sources": [
+        {
+          "name": "Kinderaerzte-im-Netz",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarmsyndrom",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "imidacloprid",
+              "name": "Imidacloprid",
+              "url": "/drugs/imidacloprid/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5c39ac474020",
       "title": "Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen",
@@ -676,56 +1145,6 @@
               "slug": "tocofersolan",
               "name": "Tocofersolan",
               "url": "/drugs/tocofersolan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a318d58b9fce",
-      "title": "ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-02T01:00:00+00:00",
-      "sources": [
-        {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }

@@ -76,6 +76,18 @@
       "count": 3
     }
   ],
+  "/drugs/cilastatin/": [
+    {
+      "url": "/news/cilastatin/",
+      "title": "Nachrichten zu Cilastatin",
+      "count": 1
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Nachrichten zu sinusitis",
+      "count": 1
+    }
+  ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
@@ -148,6 +160,18 @@
       "count": 3
     }
   ],
+  "/drugs/desloratadine/": [
+    {
+      "url": "/news/desloratadine/",
+      "title": "Nachrichten zu Desloratadine",
+      "count": 2
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Nachrichten zu Schnupfen (rhinitis)",
+      "count": 2
+    }
+  ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
@@ -176,11 +200,23 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nachrichten zu Dronedarone",
-      "count": 1
+      "count": 8
     },
     {
       "url": "/news/stroke/",
       "title": "Nachrichten zu Schlaganfall (stroke)",
+      "count": 8
+    }
+  ],
+  "/drugs/entacapone/": [
+    {
+      "url": "/news/entacapone/",
+      "title": "Nachrichten zu Entacapone",
+      "count": 1
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 1
     }
   ],
@@ -244,6 +280,30 @@
       "count": 3
     }
   ],
+  "/drugs/glucagon/": [
+    {
+      "url": "/news/glucagon/",
+      "title": "Nachrichten zu Glucagon",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarmsyndrom (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/guanfacine/": [
+    {
+      "url": "/news/guanfacine/",
+      "title": "Nachrichten zu Guanfacine",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
@@ -254,6 +314,30 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
       "count": 3
+    }
+  ],
+  "/drugs/imidacloprid/": [
+    {
+      "url": "/news/imidacloprid/",
+      "title": "Nachrichten zu Imidacloprid",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarmsyndrom (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/imipenem/": [
+    {
+      "url": "/news/imipenem/",
+      "title": "Nachrichten zu Imipenem",
+      "count": 1
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Nachrichten zu sinusitis",
+      "count": 1
     }
   ],
   "/drugs/indacaterol/": [
@@ -314,6 +398,18 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
       "count": 3
+    }
+  ],
+  "/drugs/linaclotide/": [
+    {
+      "url": "/news/linaclotide/",
+      "title": "Nachrichten zu Linaclotide",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarmsyndrom (irritable bowel syndrome)",
+      "count": 1
     }
   ],
   "/drugs/maraviroc/": [
@@ -405,6 +501,13 @@
       "count": 3
     }
   ],
+  "/drugs/midazolam/": [
+    {
+      "url": "/news/midazolam/",
+      "title": "Nachrichten zu Midazolam",
+      "count": 1
+    }
+  ],
   "/drugs/nepafenac/": [
     {
       "url": "/news/nepafenac/",
@@ -427,6 +530,30 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
       "count": 3
+    }
+  ],
+  "/drugs/omalizumab/": [
+    {
+      "url": "/news/omalizumab/",
+      "title": "Nachrichten zu Omalizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Nachrichten zu Schnupfen (rhinitis)",
+      "count": 2
+    }
+  ],
+  "/drugs/oxybutynin/": [
+    {
+      "url": "/news/oxybutynin/",
+      "title": "Nachrichten zu Oxybutynin",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
+      "count": 2
     }
   ],
   "/drugs/panobinostat/": [
@@ -465,6 +592,18 @@
       "count": 15
     }
   ],
+  "/drugs/prilocaine/": [
+    {
+      "url": "/news/prilocaine/",
+      "title": "Nachrichten zu Prilocaine",
+      "count": 2
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Nachrichten zu Schnupfen (rhinitis)",
+      "count": 2
+    }
+  ],
   "/drugs/prucalopride/": [
     {
       "url": "/news/prucalopride/",
@@ -474,6 +613,30 @@
     {
       "url": "/news/primary-amyloidosis/",
       "title": "Nachrichten zu AL-Amyloidose (primary amyloidosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/pseudoephedrine/": [
+    {
+      "url": "/news/pseudoephedrine/",
+      "title": "Nachrichten zu Pseudoephedrine",
+      "count": 2
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Nachrichten zu Schnupfen (rhinitis)",
+      "count": 2
+    }
+  ],
+  "/drugs/rasagiline/": [
+    {
+      "url": "/news/rasagiline/",
+      "title": "Nachrichten zu Rasagiline",
+      "count": 1
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 1
     }
   ],
@@ -529,24 +692,46 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 15
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
+      "count": 2
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 15
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
+      "count": 2
+    }
+  ],
+  "/drugs/safinamide/": [
+    {
+      "url": "/news/safinamide/",
+      "title": "Nachrichten zu Safinamide",
+      "count": 1
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
+      "count": 1
     }
   ],
   "/drugs/solriamfetol/": [
@@ -595,6 +780,30 @@
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
       "count": 3
+    }
+  ],
+  "/drugs/tolcapone/": [
+    {
+      "url": "/news/tolcapone/",
+      "title": "Nachrichten zu Tolcapone",
+      "count": 1
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Nachrichten zu Tryptophan",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
+      "count": 2
     }
   ],
   "/drugs/vandetanib/": [
