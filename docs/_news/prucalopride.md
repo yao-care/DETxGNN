@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Prucalopride. 10 vorhergesagte Indikationen."
 permalink: /news/prucalopride/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nachrichten zu Prucalopride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Prucalopride?">
-<strong>Prucalopride</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Prucalopride</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prucalopride mit d
 <p><a href="{{ '/drugs/prucalopride/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
+
+2026-12-01 <span class="news-indication-tag">HIV-Infektion</span>
+
+<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV-Infektion (HIV infectious disease)“ (L5)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
+
+---
 
 ### [AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand](https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5)
 

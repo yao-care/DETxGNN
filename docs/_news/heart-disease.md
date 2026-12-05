@@ -1,0 +1,79 @@
+---
+layout: default
+title: "Nachrichten zu Herzschwäche (heart disease)"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Herzschwäche (heart disease). 5 Beiträge, 2 verwandte Arzneimittel."
+permalink: /news/heart-disease/
+last_modified_at: 2026-12-05
+---
+
+# Nachrichten zu Herzschwäche (heart disease)
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzschwäche (heart disease)?">
+<strong>Herzschwäche (heart disease)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+</p>
+
+<div class="key-takeaway">
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzschwäche“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
+<p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
+<ul>
+<li><a href="{{ '/drugs/orbifloxacin/' | relative_url }}">Orbifloxacin</a></li>
+<li><a href="{{ '/drugs/valsartan/' | relative_url }}">Valsartan</a></li>
+</ul>
+</div>
+
+## Verwandte Nachrichten (5)
+
+### [Für ältere Menschen mit Herzschwäche kann Kälte riskant sein – so schützen sie sich](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFI2RE5ORGNYOGtUZnpqZ3dCM2JHU0x4MVM1TUhFMFZ2WVJma2NZUWxkc1lCZFNpRTJ4UEtVbndHZ05ST0tDSFFYX3haWmdyazR4Z2lsVTVibzFsc1YxMDE4aFhhWW5jeVYwSThJOGZaNFJKZWlXMXNzTmhmVG5zcE9oTUhESlpDQW85RVA1Zm15VV9udmZmZTdNZzhOWlE3cnFCWFlJeUtidVROcnk5d3FLWjhucDhJWlpKLUlWSjczaVc0UzVQQVRLcHZtZDA?oc=5)
+
+2026-12-05
+
+Quelle: [T-Online](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFI2RE5ORGNYOGtUZnpqZ3dCM2JHU0x4MVM1TUhFMFZ2WVJma2NZUWxkc1lCZFNpRTJ4UEtVbndHZ05ST0tDSFFYX3haWmdyazR4Z2lsVTVibzFsc1YxMDE4aFhhWW5jeVYwSThJOGZaNFJKZWlXMXNzTmhmVG5zcE9oTUhESlpDQW85RVA1Zm15VV9udmZmZTdNZzhOWlE3cnFCWFlJeUtidVROcnk5d3FLWjhucDhJWlpKLUlWSjczaVc0UzVQQVRLcHZtZDA?oc=5)
+
+---
+
+### [Kälte erhöht Risiko für Krankenhausaufenthalte wegen Herzinsuffizienz](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1gxVjdmTThjNE8wOFc5b3FZeXR3dlQ1b3E0Unc2dkpXZUxwN3czRGxhaXJGSG5xT2tyalJPWUM5dlR4MjJOUHF5WmFBSmpPcG45NENONVBBd25hRVE0XzQyM3F6R1JNei1kWlY3S2NhbjJzdGNBbGdWWDhoUTZ3bHUyZUdlLUFLRkFsMkZkSHRSU2tUUGRUSlRBOEVDelJSZ1A5OWpGN2RKejhianM2V1VIOG80dGNmYmg5eVd5SGwza2Y0UzdjblpabE9FNm9UR29Odw?oc=5)
+
+2026-12-03
+
+Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1gxVjdmTThjNE8wOFc5b3FZeXR3dlQ1b3E0Unc2dkpXZUxwN3czRGxhaXJGSG5xT2tyalJPWUM5dlR4MjJOUHF5WmFBSmpPcG45NENONVBBd25hRVE0XzQyM3F6R1JNei1kWlY3S2NhbjJzdGNBbGdWWDhoUTZ3bHUyZUdlLUFLRkFsMkZkSHRSU2tUUGRUSlRBOEVDelJSZ1A5OWpGN2RKejhianM2V1VIOG80dGNmYmg5eVd5SGwza2Y0UzdjblpabE9FNm9UR29Odw?oc=5)
+
+---
+
+### [Ärzte des Herzinstituts in Ho-Chi-Minh-Stadt haben festgestellt, dass viele Menschen ein Risiko für die Entwicklung einer koronaren Herzkrankheit haben.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVzbnNoWnRFSWxRV2drUElVYlhJLUwxTW9DM2FjdG8ydElqYjJkaHgzRWNWNERtY1VOTGppNVZtLTB6dlNDeHI4ZjZGMTZ0ZUJaY2NVN2pyUHdYdktTaEs1REVKVTFGMmU5N1J5TlNkVkpOajZ3SnIyVTczbUVFdWF0c1BEX2xienVTd2daTlpxOTVDZlpVLS1FSEszMXVpc3c?oc=5)
+
+2026-12-02
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVzbnNoWnRFSWxRV2drUElVYlhJLUwxTW9DM2FjdG8ydElqYjJkaHgzRWNWNERtY1VOTGppNVZtLTB6dlNDeHI4ZjZGMTZ0ZUJaY2NVN2pyUHdYdktTaEs1REVKVTFGMmU5N1J5TlNkVkpOajZ3SnIyVTczbUVFdWF0c1BEX2xienVTd2daTlpxOTVDZlpVLS1FSEszMXVpc3c?oc=5)
+
+---
+
+### [Herzschwäche: Vericiguat wirkt nur bei 44 Prozent der Patienten](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWpUZGZFREhiS190RVVlOFZ6RUNSS1JfTjMzZW9xRXdKRjhKalBYTnlOUG9sOWZubF9QeEs3OVpnLWRaQ3JjMzBENkRYOGo5S3JzU2RhWWlkR3J1UWJVUUZMWmFEcnd6M3JCX1MxbG0yTW13MVg0cU10RG1icDlNQkwzVDlRNmlqNlEyRjA2RURMenB6Tzk2TjRYY0t4VGtMcWtaTXE2QnhyOW55SzJqZG53?oc=5)
+
+2026-12-01
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWpUZGZFREhiS190RVVlOFZ6RUNSS1JfTjMzZW9xRXdKRjhKalBYTnlOUG9sOWZubF9QeEs3OVpnLWRaQ3JjMzBENkRYOGo5S3JzU2RhWWlkR3J1UWJVUUZMWmFEcnd6M3JCX1MxbG0yTW13MVg0cU10RG1icDlNQkwzVDlRNmlqNlEyRjA2RURMenB6Tzk2TjRYY0t4VGtMcWtaTXE2QnhyOW55SzJqZG53?oc=5)
+
+---
+
+### [Vortrag "Koronare Herzkrankheit und Herzinfarkt" am 20.01.2027](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXIxS1lqVjRVemRvdXkyUWM0alJ6MndIQ3Rqc2VDMGZVWHQ1dGtaMnk5ajhkNVNWcjJFaGREUVJoRm5GYkpmSC1Zb2dNaGk5X1dXVDBKamRUaGZfdGtwQkx6ZGU0WkM3ZkktRmFuN1U3S3JOTVM2LTNKVUNpWHhUNFhreE1PX0Z1QTZlQ2I4RXhFR25iWXF4OWRlYmI2N1B2MlZfMUNqd3N4VEU?oc=5)
+
+2026-11-30
+
+Quelle: [NUSSBAUM.de](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXIxS1lqVjRVemRvdXkyUWM0alJ6MndIQ3Rqc2VDMGZVWHQ1dGtaMnk5ajhkNVNWcjJFaGREUVJoRm5GYkpmSC1Zb2dNaGk5X1dXVDBKamRUaGZfdGtwQkx6ZGU0WkM3ZkktRmFuN1U3S3JOTVM2LTNKVUNpWHhUNFhreE1PX0Z1QTZlQ2I4RXhFR25iWXF4OWRlYmI2N1B2MlZfMUNqd3N4VEU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>

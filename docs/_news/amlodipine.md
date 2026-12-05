@@ -1,16 +1,130 @@
 ---
-layout: id_redirect
-permalink: /news/amlodipine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Amlodipine"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Amlodipine. 9 vorhergesagte Indikationen."
+permalink: /news/amlodipine/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/amlodipine/">
-<meta http-equiv="refresh" content="0; url=/drugs/amlodipine/">
-<script>location="/drugs/amlodipine/"</script>
-<a href="/drugs/amlodipine/">/drugs/amlodipine/</a>
-</html>
+
+# Nachrichten zu Amlodipine
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Amlodipine?">
+<strong>Amlodipine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Amlodipine mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (9)</strong>:<ul>
+<li>Hirnstamminfarkt (brain stem infarction)</li>
+<li>Pulmonale Hypertonie infolge von Lungenerkrankung und/oder Hypoxie (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
+<li>pulmonary hypertension with unclear multifactorial mechanism</li>
+<li>Maligne hypertensive Nierenerkrankung (malignant hypertensive renal disease)</li>
+<li>cerebral artery occlusion</li>
+<li>Braddock syndrome</li>
+<li>MRI defined brain infarct</li>
+<li>ABri amyloidosis</li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 Hirnblutung</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/amlodipine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (4)
+
+### [Ski-Star Sarrazin – Hirnblutung, Koma – jetzt ging Comeback völlig daneben](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1AxTkNWTExWYlZ5VTR0QW5BeGJQUEV3UjNxSzBrZXhuYkZDdk5XYTFnNVpZNzFyd043SXliNU1kVm9EbEhLRDJVYlNZRUppcXBKLUQxOXdpX0d4QmlaRG5WTXVDVGZaVW1qWl9PM1J4cnZnc0hGNFhJc1VmTjZQM2REa0FMWDFPcFkxUV9R?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1AxTkNWTExWYlZ5VTR0QW5BeGJQUEV3UjNxSzBrZXhuYkZDdk5XYTFnNVpZNzFyd043SXliNU1kVm9EbEhLRDJVYlNZRUppcXBKLUQxOXdpX0d4QmlaRG5WTXVDVGZaVW1qWl9PM1J4cnZnc0hGNFhJc1VmTjZQM2REa0FMWDFPcFkxUV9R?oc=5)
+
+---
+
+### [Nach Koma und Hirnblutung: Sarrazin kämpft mit Tränen](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHlPVldtTG42aEpLeGg2RjBBUkZ2WkwyTk9tNnRESDN3b1FBZGdRQUMySDBMUFZVMmJRYk1CWEF1b0JTYkVtS0NwSVVodWNSUnJieDJaQndQWml1RWxFWS1IbXNqLTY4TVpmcE1uRk96RTdDWVVib1FFSF9nMHRLZy1aNXpWUWJWbkZhTFF1Ylo?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHlPVldtTG42aEpLeGg2RjBBUkZ2WkwyTk9tNnRESDN3b1FBZGdRQUMySDBMUFZVMmJRYk1CWEF1b0JTYkVtS0NwSVVodWNSUnJieDJaQndQWml1RWxFWS1IbXNqLTY4TVpmcE1uRk96RTdDWVVib1FFSF9nMHRLZy1aNXpWUWJWbkZhTFF1Ylo?oc=5)
+
+---
+
+### [Schwabacher hat Hirnblutung in Ägypten - und kämpft nun um finanzielle Rettung](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWo5WGpJSl9tbC1SaTF3b3VKN2xFeldCSDlJNkxsZDF4elMzdUs2bHJZM2tWbWdwN2syQ3JrVW9XdkoxV2Y5cjNwSzJmR0ZuanEtMHM3aVhiRHFnTndVWUhXN1VKVkhDRnNpd1ZoR0REMTdadnFVbjlGMG9MdjM5dl9Ld3RhY3lrVnNfR0FPSUIxSHNSdlhCNnhzaW93ZE1Wd21rX1E1Um05OWpxX0Y5T1Nob0hJXzd4T04zZERHeXhWb2VfbUxB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [NN.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWo5WGpJSl9tbC1SaTF3b3VKN2xFeldCSDlJNkxsZDF4elMzdUs2bHJZM2tWbWdwN2syQ3JrVW9XdkoxV2Y5cjNwSzJmR0ZuanEtMHM3aVhiRHFnTndVWUhXN1VKVkhDRnNpd1ZoR0REMTdadnFVbjlGMG9MdjM5dl9Ld3RhY3lrVnNfR0FPSUIxSHNSdlhCNnhzaW93ZE1Wd21rX1E1Um05OWpxX0Y5T1Nob0hJXzd4T04zZERHeXhWb2VfbUxB?oc=5)
+
+---
+
+### [Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - OZ online](https://news.google.com/rss/articles/CBMingFBVV95cUxNMGptMGVRdy1FbWN4R3pmclB1S1dZQVNPeVZzTTJhSHhHZXNqWC1OOHdiMmhiUG16cjJ6bXc2MmQ4dmxhWkpTblFuYUt0ci1kcll1bXd6c0t1M185YWtONDRuZkliT0tzWkJXcWxQYmFpTlJ1MGh1ZFIySUFkM29qSkRtTlhOdjBoaFBlZGQtRGU5LTFVMS1tTklYblg0QQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [OZ online](https://news.google.com/rss/articles/CBMingFBVV95cUxNMGptMGVRdy1FbWN4R3pmclB1S1dZQVNPeVZzTTJhSHhHZXNqWC1OOHdiMmhiUG16cjJ6bXc2MmQ4dmxhWkpTblFuYUt0ci1kcll1bXd6c0t1M185YWtONDRuZkliT0tzWkJXcWxQYmFpTlJ1MGh1ZFIySUFkM29qSkRtTlhOdjBoaFBlZGQtRGU5LTFVMS1tTklYblg0QQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

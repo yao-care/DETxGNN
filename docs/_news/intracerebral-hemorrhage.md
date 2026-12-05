@@ -1,0 +1,71 @@
+---
+layout: default
+title: "Nachrichten zu Hirnblutung (intracerebral hemorrhage)"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Hirnblutung (intracerebral hemorrhage). 4 Beiträge, 2 verwandte Arzneimittel."
+permalink: /news/intracerebral-hemorrhage/
+last_modified_at: 2026-12-05
+---
+
+# Nachrichten zu Hirnblutung (intracerebral hemorrhage)
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Hirnblutung (intracerebral hemorrhage)?">
+<strong>Hirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+</p>
+
+<div class="key-takeaway">
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hirnblutung“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
+<p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
+<ul>
+<li><a href="{{ '/drugs/amlodipine/' | relative_url }}">Amlodipine</a></li>
+<li><a href="{{ '/drugs/telmisartan/' | relative_url }}">Telmisartan</a></li>
+</ul>
+</div>
+
+## Verwandte Nachrichten (4)
+
+### [Ski-Star Sarrazin – Hirnblutung, Koma – jetzt ging Comeback völlig daneben](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1AxTkNWTExWYlZ5VTR0QW5BeGJQUEV3UjNxSzBrZXhuYkZDdk5XYTFnNVpZNzFyd043SXliNU1kVm9EbEhLRDJVYlNZRUppcXBKLUQxOXdpX0d4QmlaRG5WTXVDVGZaVW1qWl9PM1J4cnZnc0hGNFhJc1VmTjZQM2REa0FMWDFPcFkxUV9R?oc=5)
+
+2026-12-05
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1AxTkNWTExWYlZ5VTR0QW5BeGJQUEV3UjNxSzBrZXhuYkZDdk5XYTFnNVpZNzFyd043SXliNU1kVm9EbEhLRDJVYlNZRUppcXBKLUQxOXdpX0d4QmlaRG5WTXVDVGZaVW1qWl9PM1J4cnZnc0hGNFhJc1VmTjZQM2REa0FMWDFPcFkxUV9R?oc=5)
+
+---
+
+### [Nach Koma und Hirnblutung: Sarrazin kämpft mit Tränen](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHlPVldtTG42aEpLeGg2RjBBUkZ2WkwyTk9tNnRESDN3b1FBZGdRQUMySDBMUFZVMmJRYk1CWEF1b0JTYkVtS0NwSVVodWNSUnJieDJaQndQWml1RWxFWS1IbXNqLTY4TVpmcE1uRk96RTdDWVVib1FFSF9nMHRLZy1aNXpWUWJWbkZhTFF1Ylo?oc=5)
+
+2026-12-03
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHlPVldtTG42aEpLeGg2RjBBUkZ2WkwyTk9tNnRESDN3b1FBZGdRQUMySDBMUFZVMmJRYk1CWEF1b0JTYkVtS0NwSVVodWNSUnJieDJaQndQWml1RWxFWS1IbXNqLTY4TVpmcE1uRk96RTdDWVVib1FFSF9nMHRLZy1aNXpWUWJWbkZhTFF1Ylo?oc=5)
+
+---
+
+### [Schwabacher hat Hirnblutung in Ägypten - und kämpft nun um finanzielle Rettung](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWo5WGpJSl9tbC1SaTF3b3VKN2xFeldCSDlJNkxsZDF4elMzdUs2bHJZM2tWbWdwN2syQ3JrVW9XdkoxV2Y5cjNwSzJmR0ZuanEtMHM3aVhiRHFnTndVWUhXN1VKVkhDRnNpd1ZoR0REMTdadnFVbjlGMG9MdjM5dl9Ld3RhY3lrVnNfR0FPSUIxSHNSdlhCNnhzaW93ZE1Wd21rX1E1Um05OWpxX0Y5T1Nob0hJXzd4T04zZERHeXhWb2VfbUxB?oc=5)
+
+2026-12-03
+
+Quelle: [NN.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWo5WGpJSl9tbC1SaTF3b3VKN2xFeldCSDlJNkxsZDF4elMzdUs2bHJZM2tWbWdwN2syQ3JrVW9XdkoxV2Y5cjNwSzJmR0ZuanEtMHM3aVhiRHFnTndVWUhXN1VKVkhDRnNpd1ZoR0REMTdadnFVbjlGMG9MdjM5dl9Ld3RhY3lrVnNfR0FPSUIxSHNSdlhCNnhzaW93ZE1Wd21rX1E1Um05OWpxX0Y5T1Nob0hJXzd4T04zZERHeXhWb2VfbUxB?oc=5)
+
+---
+
+### [Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - OZ online](https://news.google.com/rss/articles/CBMingFBVV95cUxNMGptMGVRdy1FbWN4R3pmclB1S1dZQVNPeVZzTTJhSHhHZXNqWC1OOHdiMmhiUG16cjJ6bXc2MmQ4dmxhWkpTblFuYUt0ci1kcll1bXd6c0t1M185YWtONDRuZkliT0tzWkJXcWxQYmFpTlJ1MGh1ZFIySUFkM29qSkRtTlhOdjBoaFBlZGQtRGU5LTFVMS1tTklYblg0QQ?oc=5)
+
+2026-12-03
+
+Quelle: [OZ online](https://news.google.com/rss/articles/CBMingFBVV95cUxNMGptMGVRdy1FbWN4R3pmclB1S1dZQVNPeVZzTTJhSHhHZXNqWC1OOHdiMmhiUG16cjJ6bXc2MmQ4dmxhWkpTblFuYUt0ci1kcll1bXd6c0t1M185YWtONDRuZkliT0tzWkJXcWxQYmFpTlJ1MGh1ZFIySUFkM29qSkRtTlhOdjBoaFBlZGQtRGU5LTFVMS1tTklYblg0QQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>

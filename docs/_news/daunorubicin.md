@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Daunorubicin?">
-<strong>Daunorubicin</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Daunorubicin</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Daunorubicin mit d
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (14)
 
 ### [Jax Taylor erhält nach Tumor-OP positive Krebsnachricht](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Daunorubicin mit d
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
+
+---
+
+### [Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Hodgkin-Lymphom</span>
+
+<span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
 
 ---
 
@@ -94,6 +104,16 @@ Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxN
 
 ---
 
+### [Sarah Kuttners Tumor ist nach Chemotherapie geschrumpft](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
+
+---
+
 ### [Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cancer</span>
@@ -104,6 +124,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pd
 
 ---
 
+### [Gute Nachrichten von Sarah Kuttner: Ihr Tumor ist geschrumpft](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
+
+---
+
 ### [Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
 
 2026-12-02 <span class="news-indication-tag">Tumor</span>
@@ -111,6 +141,36 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pd
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
+
+---
+
+### [Krebs durch Infektionen auf Zypern: Diese sechs Erreger stehen damit in Verbindung](https://news.google.com/rss/articles/CBMifkFVX3lxTFAydjRsdUY4QUIwTXVfU1gxVE9qdnJoYkxvNDVmT19VSTNqMksxYzMtYUtKRXVpWmFkSXdxeG1JdG1zN2JGcFE3X2FZOEJkejM2eG5BZ0xXU1lpLWNVR0hxU1U2QW8wRG5Mc3lwaGZaekN3RllWOWFGUkJEM3ZwUQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [GRland](https://news.google.com/rss/articles/CBMifkFVX3lxTFAydjRsdUY4QUIwTXVfU1gxVE9qdnJoYkxvNDVmT19VSTNqMksxYzMtYUtKRXVpWmFkSXdxeG1JdG1zN2JGcFE3X2FZOEJkejM2eG5BZ0xXU1lpLWNVR0hxU1U2QW8wRG5Mc3lwaGZaekN3RllWOWFGUkJEM3ZwUQ?oc=5)
+
+---
+
+### [Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Hodgkin-Lymphom</span>
+
+<span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
+
+---
+
+### [Reaktion nach schwerer Krebs-Diagnose von Dieter Nuhr: ARD streicht den angesetzten Jahresrückblick](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
 
 ---
 

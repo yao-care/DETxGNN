@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Fulvestrant. 10 vorhergesagte Indikationen."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nachrichten zu Fulvestrant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fulvestrant?">
-<strong>Fulvestrant</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Fulvestrant</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fulvestrant mit de
 <p><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
 
 ### [Akne: Mit Antiandrogenen gegen die Hautläsionen](https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fulvestrant mit de
 <span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
 
 Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5)
+
+---
+
+### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
+
+2026-12-01 <span class="news-indication-tag">HIV-Infektion</span>
+
+<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV-Infektion (HIV infectious disease)“ (L4)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 
 ---
 
