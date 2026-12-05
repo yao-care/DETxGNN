@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Maraviroc. 10 vorhergesagte Indikationen."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nachrichten zu Maraviroc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Maraviroc?">
-<strong>Maraviroc</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Maraviroc</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Maraviroc mit den 
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (11)
+
+### [Jax Taylor erhält nach Tumor-OP positive Krebsnachricht](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
+
+---
+
+### [Der deutsche Bundeskanzler Friedrich Merz wurde an der linken Hand operiert, um einen gutartigen Tumor zu entfernen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5)
+
+---
+
+### [Blaulicht gegen Tumor-DNA: Photocure-Aktie nach US-Urologiekongress gefragt Neue Studiendaten](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
+
+---
+
+### [Kanzler Merz am Finger operiert – gutartiger Tumor entfernt - Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
+
+---
+
+### [Kanzler Merz operiert: Gutartiger Tumor am Finger entfernt - Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5) · [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BZWhwOHcxSGI1eC1zYXlhaFE2bVRJNkRxcFVLNVFFSkc4U2gxWkpzM3N6eGpBeW4wamlKcThqSlNfZw?oc=5)
+
+---
 
 ### [Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
 

@@ -1,746 +1,564 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-05T03:48:56.010170+00:00",
-  "count": 52,
+  "fetched_at": "2026-12-05T13:43:08.801359+00:00",
+  "count": 38,
   "queries": [
-    "vasospastische Angina",
-    "venöse Thromboembolie",
-    "vulvar melanoma",
-    "xanthogranulomatöse Pyelonephritis",
-    "xanthomatosis",
-    "zentronukleäre Myopathie",
-    "zerebrales Aneurysma",
-    "zerebrovaskuläre Erkrankung",
-    "zirrhotische Kardiomyopathie",
-    "zyklische Neutropenie",
-    "zystische Echinokokkose",
-    "Ösophagus-Candidose",
-    "Ösophaguserkrankung",
-    "Ösophagusulkus",
-    "Ösophagusvarizen mit Blutung",
-    "Ösophagusvarizenblutung",
-    "Übergangszellkarzinom",
-    "β-Ketothiolase-Mangel",
-    "16p11.2-Deletion",
-    "16p11.2-Mikrodeletionssyndrom",
-    "ADA-Mangel",
-    "ADA-SCID",
-    "ADHS",
-    "AL-Amyloidose",
-    "ALCAPA",
-    "Aarskog-Scott-Syndrom",
-    "Aarskog-Syndrom",
-    "Abdominalschwangerschaft",
-    "Acne keloidalis nuchae",
-    "Acne vulgaris",
-    "Adenokarzinom des Dickdarms",
-    "Adenoma malignum",
-    "Adenosarkom",
-    "Adulte Polyglucosan-Körper-Krankheit",
-    "Aggressive systemische Mastozytose",
-    "Agoraphobie",
-    "Akne",
-    "Aknekeloid",
-    "Akute intermittierende Porphyrie",
-    "Akute lymphatische Leukämie",
-    "Akute weibliche Beckenperitonitis",
-    "Akutes Cor pulmonale",
-    "Alkoholentzugsdelir",
-    "Allergische Urtikaria",
-    "Allergisches Asthma",
-    "Alopezie",
-    "Altersstar",
-    "Alterswarze",
-    "Alterswarzen",
-    "Ambras-Syndrom",
-    "Amenorrhoe",
-    "Amyotrophe Lateralsklerose",
-    "Analbuminämie",
-    "Anaphylaxie",
-    "Aneurysma im Gehirn",
-    "Angiodysplasie",
-    "Angiolipom",
-    "Angiosarkom der Leber",
-    "Angioödem",
-    "Angststörungen"
+    "Seborrhoische Dermatitis",
+    "Seborrhoische Keratose",
+    "Seborrhoisches Ekzem",
+    "Sehnenentzündung",
+    "Septische Arthritis",
+    "Serpinopathie mit toxischer Serpin-Polymerisation",
+    "Sicca-Syndrom",
+    "Sichelzell-Beta-Thalassämie",
+    "Simian-Immundefizienzvirus-Infektion",
+    "Sklerosierende Cholangitis",
+    "Soor",
+    "Soorösophagitis",
+    "Speiseröhrenerkrankung",
+    "Speiseröhrengeschwür",
+    "Spinaliom",
+    "Spinalkanalstenose der Lendenwirbelsäule",
+    "Spondylitis ankylosans",
+    "Staphylococcus-aureus-Infektion",
+    "Staphylokokken-Infektion",
+    "Staphylokokken-Pneumonie",
+    "Steißbeinhypermobilität",
+    "Steißbeinschmerzen",
+    "Stielwarze",
+    "Stiff-Man-Syndrom",
+    "Stiff-Person-Syndrom",
+    "Stimmbandpolyp",
+    "Stimmlippenpolyp",
+    "Stirnhöhlenpolyp",
+    "Storage-Pool-Defekt",
+    "Storage-Pool-Erkrankung",
+    "Strongyloidose",
+    "Syndrom der unruhigen Beine",
+    "Syringom",
+    "TFE3-Nierenzellkarzinom",
+    "TNF-Rezeptor-assoziiertes periodisches Syndrom",
+    "TRAPS",
+    "Tay-Sachs-Krankheit",
+    "Tay-Sachs-Syndrom",
+    "Tendinosis calcarea",
+    "Testotoxikose",
+    "Thrombopenie",
+    "Thrombophilie",
+    "Thrombozytopenie",
+    "Thrombozytopenie durch Immunzerstörung",
+    "Tourette",
+    "Tourette-Syndrom",
+    "Trachealstenose",
+    "Transaldolase-Mangel",
+    "Translokationsnierenzellkarzinom",
+    "Trichotillomanie",
+    "Trigeminusneurinom",
+    "Trigeminusschwannom",
+    "Trockenes Auge",
+    "Trockenes-Auge-Syndrom",
+    "Truncus-coeliacus-Kompressionssyndrom",
+    "Tränendrüsenprolaps",
+    "Tubargravidität",
+    "Tumor",
+    "Turner-Syndrom",
+    "Typhus"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "d1f7bb760c23",
-      "title": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen - Augsburger Allgemeine",
-      "published": "2026-12-02T17:00:12+00:00",
-      "summary": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen&nbsp;&nbsp;Augsburger Allgemeine",
+      "id": "9f8dac74ca65",
+      "title": "Hair Oiling: Was bringt der Haarpflege-Trend wirklich? - STERN.de",
+      "published": "2026-12-03T21:31:00+00:00",
+      "summary": "Hair Oiling: Was bringt der Haarpflege-Trend wirklich?&nbsp;&nbsp;STERN.de",
       "sources": [
         {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkNFQ1lpS3JkajE0TUY1eHJUNlFLZVhNaTZPSzJ3dC1yRDREM1lGZjRlZU1uT1YtOUg3eXVVMnZ1VlFLaHhtdjV2X3E3N1JFalAxd0ZibzZSWjFubkhPcFFLbXlkMXVuTm95dU9uUTRJNENHX0ZOYWw3TGZub0dEcFRzZU40dGRvVVpsdVN1aUxXLUZqWmlyekk2M3ZLdlA3WmRWNTFKQXZJcWF1WFdvQVhhZmhtencxd2lWY2FzcnVLaEljN213SUJSLWhmZDdfbXJn?oc=5"
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2Uxam02WmQzZkI0a21SN21NLVREVmFKWWxDVEt2TlpJcTdCR1dKUlpWQlZZNmx3NDZDckJhQmpZdUE5TGU2Tk5DSXNKMTd0OGNpcDdja0pmYUUtdnhXN25rZ080cTluU2RIdlIwTTBsa25saF9MNjFZeVFTVy13cUVUUkN1TlFxUjdBeGYtMGkzYjFQdC1VQVhtaDI?oc=5"
         }
       ],
-      "query": "venöse Thromboembolie"
+      "query": "Seborrhoische Dermatitis"
     },
     {
-      "id": "4a6bef21c2d2",
-      "title": "Singer-Songwriter Marlo Grosshardt: „Angst gibt es da draußen schon genug“ - RND.de",
-      "published": "2026-12-04T23:00:00+00:00",
-      "summary": "Singer-Songwriter Marlo Grosshardt: „Angst gibt es da draußen schon genug“&nbsp;&nbsp;RND.de",
-      "sources": [
-        {
-          "name": "RND.de",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTTF3OXJoVUl3M3FyVDVVcEFPTFVaX185bk9fcWNJZjdpYllXUVlrN0FFdFNUc1RlMVc3ZG5palhlQUJpck1ET1pleFphTkdGREw0aFNPVHJSNEw5MzM1YzhrS3VwaURrU2tyYjQzZW50bkJSYlB5VTFCeWdlTmhNYUxaRklIUWswVzZ5SW1HZnRlWFRBNHZncVpuOURYb0o5LW1KdGcyZzJKQ0M5cklPSkFkbmxUV3piTnVPTzlCSlBOdTdLaGZzUlFGTzRZZw?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "44dc01b1cb98",
-      "title": "Reizüberflutung: So erging es Marco mit ADHS im \"Forsthaus\" - Promiflash",
-      "published": "2026-12-04T12:30:00+00:00",
-      "summary": "Reizüberflutung: So erging es Marco mit ADHS im \"Forsthaus\"&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "99f8a0cbfdfd",
-      "title": "Persönlichkeitsrechte von Minderjährigen: Talkshow-Auftritt von Annika Lau löst Debatte aus - NDR.de",
-      "published": "2026-12-04T11:18:22+00:00",
-      "summary": "Persönlichkeitsrechte von Minderjährigen: Talkshow-Auftritt von Annika Lau löst Debatte aus&nbsp;&nbsp;NDR.de",
-      "sources": [
-        {
-          "name": "NDR.de",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMHV0M3JQNmFRblpRTDhoOF9SRExzLXJKcTExQkNiOXhPRjlidXhvYmR5MUEzRk02VlFCMGtMQldhTldsWDdZM0lsaU9VRDQtWHh1eWcwZjFOdHVBSzY5WVl1WTVXYkhCS18yMmxzaEFkOUh6amhLeFhQVmEwODZwU2NfcktQWDV1Q0RjSmxGejBJMlZZdTdocG51SXlKYVA5RW16bGVxaE52Zi01Mnc2SWlaTkxsdldtaHFxRmFmTXRkY0xPYk5Ea3lrMm1Nay1TMS1qUWU0T1g4dw?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "ce9b004e6ab3",
-      "title": "Studierende bringen jungen Menschen das Wissen über ADHS näher. - Vietnam.vn",
-      "published": "2026-12-04T10:15:23+00:00",
-      "summary": "Studierende bringen jungen Menschen das Wissen über ADHS näher.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4eb8de7e5aef",
+      "title": "Bei dem jungen Mann wurden im Alter von 28 Jahren gleichzeitig zwei Krankheiten diagnostiziert. - Vietnam.vn",
+      "published": "2026-12-02T23:47:01+00:00",
+      "summary": "Bei dem jungen Mann wurden im Alter von 28 Jahren gleichzeitig zwei Krankheiten diagnostiziert.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1ZwbVBacEw0bzJTR2pIUzRSajNEZk96WnZlTDdhQlJmWlNtLUhfWHhrdXVqUG1BbllIRjN6RnZRMnZBd1JhN0FCX1FkMHoyRldXeV9VRnhEb2Q2amE3aGZEeWNYamZUMjE3bEZ2YlJWcmpNcHB6Nl9wQS1jUg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1MVlnOHZLTjR1WGp2Z0VPWXVCZFh5NG03b1RGZ2VyX1A1emZkcFNOMWlwUlMyemExSkNLVk1TQkZnNGNBcF8zeERYUmtpUEFoLTcyMGwxelkwTUNvWmpOVWxUTklyYXdLZm1WNWItT0tFNklOM194THFoM2w?oc=5"
         }
       ],
-      "query": "ADHS"
+      "query": "Seborrhoische Dermatitis"
     },
     {
-      "id": "1985e0d91b3c",
-      "title": "Lehrerin mit ADHS: „Ich bin drei Hamster in einem Trenchcoat“ - WAZ",
-      "published": "2026-12-04T09:28:46+00:00",
-      "summary": "Lehrerin mit ADHS: „Ich bin drei Hamster in einem Trenchcoat“&nbsp;&nbsp;WAZ",
+      "id": "f7f6e5b8dd4d",
+      "title": "Memphis, Angileri und Lingard fehlen Corinthians gegen Remo - Tu Futbolero",
+      "published": "2026-12-01T21:38:42+00:00",
+      "summary": "Memphis, Angileri und Lingard fehlen Corinthians gegen Remo&nbsp;&nbsp;Tu Futbolero",
       "sources": [
         {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5"
+          "name": "Tu Futbolero",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOW5YZzdfaGVibmFkb0huNXZKbDNtM3J0NHo2UUZrcFRjZmZ6SExaeDRJSkRoT0Q4RExGOGZmUVRCbUpVSFZ3d3pQYkJHTzZMb0UybTBjeGZSb0l2dUNzN21CWTFTOWkwUF9LZFNudjdITTJQNEZBTFFIR2Y0Q3V1V01aTnlFS1FfZ0NNMXlLTzl5c2FqX195S0FONlo3eEtfTmJ4d3R1NUUyVFpD?oc=5"
         }
       ],
-      "query": "ADHS"
+      "query": "Sehnenentzündung"
     },
     {
-      "id": "98a390ab58e8",
-      "title": "zuviel Vermarktung, zu wenig echte Hilfe beim Thema ADHS - NDR.de",
-      "published": "2026-12-04T07:10:00+00:00",
-      "summary": "zuviel Vermarktung, zu wenig echte Hilfe beim Thema ADHS&nbsp;&nbsp;NDR.de",
+      "id": "0835f2e74702",
+      "title": "Erteilte Patente und Handänderungen in der Gemeinde - Toggenburg24",
+      "published": "2026-12-04T04:33:04+00:00",
+      "summary": "Erteilte Patente und Handänderungen in der Gemeinde&nbsp;&nbsp;Toggenburg24",
       "sources": [
         {
-          "name": "NDR.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5"
+          "name": "Toggenburg24",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMTAwMk1MUnA2dXN0cmVEdFJnMGNnWWhfdUtSZG8teGIxTGk2UDltWlkwd3FRNlFCc0R2cE5lOHBHS2VySzYxSWNLcFJfOE1xRWRsUkxCbGRZbFNVdlgyVjVKWFR2dzRKNlRHNWdZS3V1OWFBZXBvWnRiSm9zMzdiaVpNX1FVTUUxd2dpUHpOWHd0X00xZ2Zr?oc=5"
         }
       ],
-      "query": "ADHS"
+      "query": "Soor"
     },
     {
-      "id": "60b53e6fd31b",
-      "title": "„Immer wieder angeeckt“: Wir-sind-Helden-Frontfrau über ihre späte ADHS-Diagnose - Berliner Morgenpost",
-      "published": "2026-12-04T07:00:00+00:00",
-      "summary": "„Immer wieder angeeckt“: Wir-sind-Helden-Frontfrau über ihre späte ADHS-Diagnose&nbsp;&nbsp;Berliner Morgenpost",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdnpfX05ETS1CZjRNZF9SSVRueVpmR0lZUHpRaVlnMUswSFI5UVA2QzhnbzhNSHE4QWFkWXhWeGEyMVh6eHA2VEdYdy1ZSW9PRUtDTXkwZjE0TVFDRUoyRkx1UkZXZ0tqWjJOaTJXN25hSTZFdHFzSlZOUl9tem5md05wUDhSN0ZvTDg2d0pvWk9VQ2VaTC1oaGtNLUJNdU5FdThNdWd6MkYzdUNjci1uT1lpMVE1eWxOT2JJNkg2YlZ1N2kzbGUzYXFVSzNFV2M?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "875b560710db",
-      "title": "ADHS-Nachteilsausgleich bringt Kindern laut Studie nichts - Schweiz heute",
-      "published": "2026-12-04T04:00:00+00:00",
-      "summary": "ADHS-Nachteilsausgleich bringt Kindern laut Studie nichts&nbsp;&nbsp;Schweiz heute",
-      "sources": [
-        {
-          "name": "Schweiz heute",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "5a4d5f7bdef1",
-      "title": "ADHS: Ernährung, Zink und der Schulalltag - Einsiedler Anzeiger",
-      "published": "2026-12-04T00:39:49+00:00",
-      "summary": "ADHS: Ernährung, Zink und der Schulalltag&nbsp;&nbsp;Einsiedler Anzeiger",
-      "sources": [
-        {
-          "name": "Einsiedler Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFpNTms1ekg3cUNCYWF6VUwzUjZ2eDA5SnpVV1dVdmdGQXdxUXYzc3NsMHZQOVpmeE1KdlYwRHU1a25KT0J2UUdVT1B5eFNKZXlxOC1lVnlsazE3ZTNlaEpwYnFodExkdEctNldzSUhHNmNLMmdUNkgxNUtpSUlhbHJRSjQ3VXRGS0ZvRmV1bw?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "9e52f3b75c2e",
-      "title": "Christian Wolf spricht offen über seinen Alltag mit ADHS - Promiflash",
-      "published": "2026-12-03T22:10:00+00:00",
-      "summary": "Christian Wolf spricht offen über seinen Alltag mit ADHS&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlowRVJETDYteVB0Rk5BU29kNHltdjFLLWROczNRZlVTR19rU1FZUExFM3VIZmZBRUpmeGZuZE5CQUZWTjZsMEtVX3J4MUNCazVXTXJGNUNSbTA4ZzU1ZFVUTWpya0NQS25xODVLNzNBaE9iU0JGczNweU9YLVhISGR0QzFWcGhORjhzWTVFdmlCWGVRTHZaeldBaWFILUtobGgxUEZEQQ?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "1f90d66befbd",
-      "title": "AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand - healthcare-in-europe.com",
-      "published": "2026-12-01T13:08:38+00:00",
-      "summary": "AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand&nbsp;&nbsp;healthcare-in-europe.com",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5"
-        }
-      ],
-      "query": "AL-Amyloidose"
-    },
-    {
-      "id": "ce22fddd5d30",
-      "title": "Akne: Mit Antiandrogenen gegen die Hautläsionen - AerzteZeitung.de",
-      "published": "2026-12-02T03:29:00+00:00",
-      "summary": "Akne: Mit Antiandrogenen gegen die Hautläsionen&nbsp;&nbsp;AerzteZeitung.de",
-      "sources": [
-        {
-          "name": "AerzteZeitung.de",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5"
-        }
-      ],
-      "query": "Acne vulgaris"
-    },
-    {
-      "id": "cd68e9222d0d",
-      "title": "Apotheken schlagen Alarm: Diese Medikamente werden über Jahre knapp - Merkur",
-      "published": "2026-12-04T16:05:00+00:00",
-      "summary": "Apotheken schlagen Alarm: Diese Medikamente werden über Jahre knapp&nbsp;&nbsp;Merkur",
-      "sources": [
-        {
-          "name": "Merkur",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTF2ZEtBWGhsbUpXcUFsQ0RhWjJvcUZ5dE5zeURLSGcxbEZaVjBCaFl1bXp5Yk50NkJRQ1JZREljU1J4RXY3TXVKSnVWUjNNSGhuRENhb3M3ZzB1MmZMQzR1TEVkVEkwNE5ycUxJTl81TEhTSU1aVWc4UTFLak9mcWFmQ1dzLWxhX25EVm9pVmZtNEhRblNjdmNSTFBCT1B0bE5yV0JacDR3cjZ3?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "1e98f7f4e065",
-      "title": "Novartis Aktie: Eine Studie top, eine Studie Flop – wie gefährlich ist der Remibrutinib-Dämpfer für Basel SMI - AktienCheck.de",
-      "published": "2026-12-04T06:02:47+00:00",
-      "summary": "Novartis Aktie: Eine Studie top, eine Studie Flop – wie gefährlich ist der Remibrutinib-Dämpfer für Basel SMI&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTExMHRsbjZJendadlhBWndaU25xZXFUTE9fN0Vha2twSDJMcDZyeF9kOUZkU01ZY08wc3FlcEdRVVhBbWFYZjh4MmVhdDg1Qk9CQW95Zlg5TzNYcFJGbTFXNVR3SF9jMFBxOGxkLUFFZ0FrZGZmWmRJaTZIcEVFQ2dKVQ?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "3f27058ca5fa",
-      "title": "Jede 8. Frau betroffen! So zeigt sich die Hormonstörung PMOS - FITBOOK",
-      "published": "2026-12-03T09:14:00+00:00",
-      "summary": "Jede 8. Frau betroffen! So zeigt sich die Hormonstörung PMOS&nbsp;&nbsp;FITBOOK",
-      "sources": [
-        {
-          "name": "FITBOOK",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YcmpXTEs1YXpsZkdwVE44RnBGc0I3a1RaY1Y0c3l3SXRVYTRFRk9LZkhOOGp1b1d3WkcybmRyTGtzTW9jM0x3WUtQWGxHQzA?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "8142343d311a",
-      "title": "Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen. - Heute",
-      "published": "2026-12-01T11:36:26+00:00",
-      "summary": "Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.&nbsp;&nbsp;Heute",
-      "sources": [
-        {
-          "name": "Heute",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "d24444b6ce81",
-      "title": "Ärztin warnt vor TikTok-Trend – Junge Frauen schlucken Allergietabletten gegen Pickel - Heute",
-      "published": "2026-12-01T11:32:00+00:00",
-      "summary": "Ärztin warnt vor TikTok-Trend – Junge Frauen schlucken Allergietabletten gegen Pickel&nbsp;&nbsp;Heute",
-      "sources": [
-        {
-          "name": "Heute",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0NrbnpCVGpWNXhfQndHMnVKRGp3RS1Fa0hSRFg0MUVzX1g1VWtRYVBWZUpMRFltV2tkZ1o5bHppc0lZTmJva2p3N3pzN1l3ZHZ0RFFkX1JoTmZTVXh1WTR2UGF0b2JFaGxhS3BNMnF2dzFwYjE5bWpDYlhGTkFmOFJhQzlMeG9XWUNEZ3NCcw?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "9deacb672842",
-      "title": "Allergietabletten gegen Pickel? Warum eine Dermatologin vom Tiktok-Hack abrät - 20 Minuten",
-      "published": "2026-12-01T03:52:21+00:00",
-      "summary": "Allergietabletten gegen Pickel? Warum eine Dermatologin vom Tiktok-Hack abrät&nbsp;&nbsp;20 Minuten",
-      "sources": [
-        {
-          "name": "20 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFA0YW14QWZ4OEFTcE5tY19Fc0tmZzdlbG9SZTVfczNzSzAtNTl5SUQ0NUVpdGxtV3VQM2Z1ZFFIY1djaEl6VkdfWmZBMlBoeldmVEd6eUtRelhnaW1pLU1rcGpPUExMbGo4Zl9zZWcwOHlGeWRLaGtTQW9OWExsamE3UFVJeW54YmJyVzNyUng5MUo2VG9lc0htRThhdlVZTkp3MThCU2dyUDQ?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "30f58c45d4e9",
-      "title": "Novartis Aktie Prognose: RBC bleibt bei Sector Perform und 130 Franken - Wie gefährlich ist der Remibrutinib-Dämpfer? - AktienCheck.de",
-      "published": "2026-11-30T15:15:09+00:00",
-      "summary": "Novartis Aktie Prognose: RBC bleibt bei Sector Perform und 130 Franken - Wie gefährlich ist der Remibrutinib-Dämpfer?&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWlRaks4dFR0Tnd0cVJjUUVLMzBmNUNTREtnUzNVbHV6QnRTZW1WX3ZMUzVxeTh1STdXRHRyZHUyQTI3Y0FYN2dtejlZNVMwNlduNkJ2bmJ6NTgzbU5Yb0Rjd0lxUDFQRTl3LVBGY3ZIdlhMVThON2NWSnJ0LXZNUjduRFRhU3U5dlhjMXhFSHZoT1NQYlhzYUJ0Smp0RnhxaWNxRURlSQ?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "4e3dc97ccf78",
-      "title": "Medizinrecht: Komplikationen anlässlich IAight-Therapie bei Akne inversa, Landgericht München I, Az. 9 O 10292/24 - Anwalt.de",
-      "published": "2026-11-29T12:31:06+00:00",
-      "summary": "Medizinrecht: Komplikationen anlässlich IAight-Therapie bei Akne inversa, Landgericht München I, Az. 9 O 10292/24&nbsp;&nbsp;Anwalt.de",
-      "sources": [
-        {
-          "name": "Anwalt.de",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0xsYy14U1BHQkxwZ1RUd1B1azREWmppNWpDYkI3RzY3bDZvRVhMdzgyM1YwMG1HNEE2Z3pQUmpRbGIzaXdDTGdpUURmMmlINFV4WDJ5QXUxUlAxSDJXd0NnVF9maDJjVmh2VG50THEyY2VnSjVPcVAwdWlEbmM1Z3N6LVp2eW9HQml4ZlBaVm5EMF8xRTk1bUZ0TjYyX0pxZm1HWTBtRjJacU50dEQ5c1ozRjUtZXVpQWxKRklvN3dJLVgzdHZBcWxfRXVSdmJHenVJZWhiam1JNi1VUWtZVFphWGVEODRnU3pGRHVB?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "ccda22d81965",
-      "title": "Rückkehr aus Liebe: Eren Dinkçi und der Kampf gegen Blutkrebs - SWR",
-      "published": "2026-12-03T04:00:00+00:00",
-      "summary": "Rückkehr aus Liebe: Eren Dinkçi und der Kampf gegen Blutkrebs&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFJCUjFrSW5wYTBXdklhcjU3RS1WdThRNzlZcHEtZmZST0VORFJvaFN3Y1hEQmJtY2Q4aHZ0bGExa3RzR3pha25CMEdmdFNYNzdLMUYwTkhJUnBqcDZiNXhLRnZGVnR1RUpWS0NuX0tSWU1GQm12VTZuQ3V4NTgzMmlQYkRORG1PLVRNaVpoa2E0cFdGRHptdFdRSExKUQ?oc=5"
-        }
-      ],
-      "query": "Akute lymphatische Leukämie"
-    },
-    {
-      "id": "191bb48ef6c6",
-      "title": "Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters",
-      "published": "2026-12-02T18:01:17+00:00",
-      "summary": "Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5"
-        }
-      ],
-      "query": "Akute lymphatische Leukämie"
-    },
-    {
-      "id": "3842742a8600",
-      "title": "José Carreras wird 80: Wie Musik zur Lebensaufgabe wurde - Wochenblatt Reporter",
-      "published": "2026-12-01T16:11:57+00:00",
-      "summary": "José Carreras wird 80: Wie Musik zur Lebensaufgabe wurde&nbsp;&nbsp;Wochenblatt Reporter",
-      "sources": [
-        {
-          "name": "Wochenblatt Reporter",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDNMOU82TnNCSmtxaHA5WHphZFp1a00xazlxTWRHeXllcWNNTTNxc21BWVRMNGh0ZWo2SkxlYzhBMDE3aDk4dmNmUGQ2eTI2OExZQTBvOXNUZU5nLUgzOEZPWlVHLU5qX28xbHIzZFE0ZEIwNU1vVkhIRmlBZDZlZE9ZRHdOMHhscU1oTTYtZjZ1VWVPc2JpWTFKb216NVoxNmJZS1NlUVRFQWpQ?oc=5"
-        }
-      ],
-      "query": "Akute lymphatische Leukämie"
-    },
-    {
-      "id": "0fedbcbefa52",
-      "title": "Was passiert, wenn ein Hund an Bord ist und ein Fluggast eine Allergie hat? - travelbook",
-      "published": "2026-11-29T13:53:00+00:00",
-      "summary": "Was passiert, wenn ein Hund an Bord ist und ein Fluggast eine Allergie hat?&nbsp;&nbsp;travelbook",
-      "sources": [
-        {
-          "name": "travelbook",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lUjVxaGxEM19GdmcyUVdSVUR0SWZId29aRWw5akxjRkxrUEV1Vnlod0pUcmhVSjVwcXE3SzVwc3lhVVFtYkZRaFpjM21SMW8wSDNLWVVQSUtXWlRvVm1zcTVTbGNlS3VNY0xQdFBYNFhvdw?oc=5"
-        }
-      ],
-      "query": "Allergisches Asthma"
-    },
-    {
-      "id": "40a08c0a2a5e",
-      "title": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho - SciFiScene",
-      "published": "2026-12-04T06:05:52+00:00",
-      "summary": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho&nbsp;&nbsp;SciFiScene",
-      "sources": [
-        {
-          "name": "SciFiScene",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5"
-        }
-      ],
-      "query": "Alopezie"
-    },
-    {
-      "id": "9ad8205ef2cf",
-      "title": "Zwei gekühlte Helme zur Begrenzung des Haarausfalls während der Chemotherapie - L'Unione Sarda",
-      "published": "2026-12-01T10:29:55+00:00",
-      "summary": "Zwei gekühlte Helme zur Begrenzung des Haarausfalls während der Chemotherapie&nbsp;&nbsp;L'Unione Sarda",
-      "sources": [
-        {
-          "name": "L'Unione Sarda",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzNYbWJ6REJ5THZicE9XMmE3UUtUT0RQYzZ4V0RLNkRHdFBpQmZzLUNhUUxyWEE0RXdBVFFXZHBDVUZSN056SDM0MHZxYUctcWREZ2NIT0R3M1BrQnNMejZ5cXdNU3pyN1FZbmtfaWRsWHhOMk05cV94cmdjM09NV1dweWxwZXNSdWRDYXRzOW9NamV4TEhVOUxrcUpRaGxlZExiTG1iVmdsU05zZlYwOVhyZ9IBuwFBVV95cUxNN0xTMnVFaGtOUjlDaGVNWTRjZXBNWWRsYnppcWM3aXlJUW9vY09WQkZEQjRLYjlzUUVfOF9tNm40OFYzZk11NjYzOEF6eTJlU3YtWXJfLXg4UUVjNmJCS01ucWVMazF4SjhPQ2R1OHczaVNtbnJvWjgyMkwzSmZTNUZ3ZXNtV2tacUd5X2dDRnI1WWVwbWhlMFNWdFY3WmNLd0dlUTkyY1UtQWNkLTFMRDdrYll4cWNPNlVr?oc=5"
-        }
-      ],
-      "query": "Alopezie"
-    },
-    {
-      "id": "97071ca3adba",
-      "title": "Karibik erreicht – dann der Schock: Motorrad trifft Extremläufer in Kolumbien - T-Online",
-      "published": "2026-12-04T12:59:39+00:00",
-      "summary": "Karibik erreicht – dann der Schock: Motorrad trifft Extremläufer in Kolumbien&nbsp;&nbsp;T-Online",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ0hwZnQzRE9HR3ZpY29PVk5DeDZCNWpwNjVlUXZFcVpfcVozYnJITEQ5eHpfeDNVZklsR1ZGbGNzLU1OenIzNFVoRVlKblJsQlBoSGQzZ3dTRkRnNGU2b1dRS3Z4QjRoUFlUTWNfb1YyMllvUC1aMEo2UmtTSGJOOGlxTE40cG5lTDJFcFdsbzA2ODlTZXI0LWxtNG5RejJEWVdlWlRJcEFUQlR5ZzdzaS1HNWQ1WDczZEs0MklvTEhFRkhFWEhlTDk3R3YxbUFOd3RlUXlXZEVSZlNnOWFNbG9hQQ?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "84d333b3a6f6",
-      "title": "ALS-Stiftung setzt ihre Hilfe fort - Antenne Bad Kreuznach",
-      "published": "2026-12-03T05:50:54+00:00",
-      "summary": "ALS-Stiftung setzt ihre Hilfe fort&nbsp;&nbsp;Antenne Bad Kreuznach",
-      "sources": [
-        {
-          "name": "Antenne Bad Kreuznach",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzX2hibWxtWXVBTXFjdXE3Z3BKODNqME01SmJuTjhGcDlmTHh5alFTeExDR0NYdmN5dHhBUm9SdFVQUlM3YzNqTm44WlFTWkFWN1NrTXhJNVBTc21Lbk1zTDd2NHJBS1I3elBCbXBMZVFLZ2c?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "df6a8ae0c075",
-      "title": "Prinzessin Elena: Unheilbar krank! König Felipes Schwester zeigt sich wieder mit ihrem Ex - GALA.de",
-      "published": "2026-12-02T15:31:00+00:00",
-      "summary": "Prinzessin Elena: Unheilbar krank! König Felipes Schwester zeigt sich wieder mit ihrem Ex&nbsp;&nbsp;GALA.de",
-      "sources": [
-        {
-          "name": "GALA.de",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ19ST3pWeWpXZjFxb0hDTUk0Vno4MnhGVnVTMG9QYk1TakFUX3RRV2pVQVBCY25fVmVSYTJRdXdxU2EydDZuVlEtWVB3c2pBaFFNTGVFYmRkbXpRVUZDTkZWbnM0Z3VsZjFVRWNvMUJLc0hwRWU5NFdxVlZnaFVwYWRwaExfcVRmMmJMam1nQlltMnBSVTJONnMxbWVoaERMa0tTZ1dVTGxTMjBCRnc1YTBBYWZ5clU?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "7900dc681e44",
-      "title": "„Ich glaube nicht, dass das mein Ende ist.“ Mit Tränen in den Augen spricht der berühmte Schauspieler über seine Krankheit: „Ich wache jeden Tag auf und …“ - Bota Sot",
-      "published": "2026-12-01T12:26:28+00:00",
-      "summary": "„Ich glaube nicht, dass das mein Ende ist.“ Mit Tränen in den Augen spricht der berühmte Schauspieler über seine Krankheit: „Ich wache jeden Tag auf und …“&nbsp;&nbsp;Bota Sot",
-      "sources": [
-        {
-          "name": "Bota Sot",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOF9OLXJSckIyUU5pSTM4ZGkwRTZqeVA5a3NlVTN2NmFQdHZwTnE0OHc4cEd5ZHhaei1wVmt6dWdFNk1DVHdUcE9BRWdnQVducGh1UmFpNktsek1WaVBrWWpuWDFpSExvVTJmTDJva04tNXBRWHZxVGloaUUzeUViaE4zTEFja3Fmd2NMTmpjODhxMUhrSU9WcmFNcm05QktYcnEwY0NrMmc5VlFLYk1QTXlSaGhuWWlQX3VrekRyTWR3VjJ5aFFoVUxuQ3VYa0x3VkR4YjlsMVJ6Vy11d3RBUlZSVVd6NHdmNmZ0aUxJMTJrTHR4NWt6RkNpSS15MG8?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "b285203e941c",
-      "title": "Sieht aus wie eine ALS (ist aber behandelbar) - healthcare-in-europe.com",
-      "published": "2026-12-01T07:24:47+00:00",
-      "summary": "Sieht aus wie eine ALS (ist aber behandelbar)&nbsp;&nbsp;healthcare-in-europe.com",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnVydlRzbDdXYmptRUt0QmJvWnQtREExTHVjLUxSX0wzd2lnZVVjV2ZXN3ZZMG5DZ2luckdOMU9Za0ZSWEw1ZlVGWlotS0hzdVcyMEQwbmdtQjVnc08zZk9ua1ItaXczRERFOTlpSWlqYWZZRGluRVBNSEVrX0dhdnhiOTF3U00zY25wXzZJcEhHQQ?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "843934b621e6",
-      "title": "FDA genehmigt Neuralinks erste Pivotal-Studie für ALS-Patienten - Pasquale Pillitteri",
-      "published": "2026-11-30T19:04:09+00:00",
-      "summary": "FDA genehmigt Neuralinks erste Pivotal-Studie für ALS-Patienten&nbsp;&nbsp;Pasquale Pillitteri",
-      "sources": [
-        {
-          "name": "Pasquale Pillitteri",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT05ZUlM2UkprdjEwNmdOeU4zWmI2YjFRWDhCeTdDWXdTb3RKenA5RFVxNnYwV1BoRks2MVNYUVZPY2xiSGdvb2JQcktpSk5lUllnWEkwTFB3UGFNTnREQ19LN1pSMU44UF9TUldDSTlYR1ExOG9WMHZlV2hYbkI4N1RB?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "175ea05ca0b0",
-      "title": "Rodman & Renshaw startet Beobachtung von Coya Therapeutics mit „Buy“ – ALS-Studiendaten im Fokus - Investing.com Deutsch",
-      "published": "2026-11-30T11:42:00+00:00",
-      "summary": "Rodman & Renshaw startet Beobachtung von Coya Therapeutics mit „Buy“ – ALS-Studiendaten im Fokus&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "492c697bcaee",
+      "title": "Zenas BioPharma meldet erste Phase-1-Daten für oralen IL-17-Inhibitor ZB021 - Investing.com Deutsch",
+      "published": "2026-11-30T21:15:00+00:00",
+      "summary": "Zenas BioPharma meldet erste Phase-1-Daten für oralen IL-17-Inhibitor ZB021&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
           "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ3d6RGdkX3NrQTJNZ3ZuRFp5QTA5M2xuZWNPeFNQRDAxXzhKd3l5dTNralVUWjFJVGduS19QVl9CRzhYY0lXTzdwRVA1QWxJVzhOaDYzWlZyRGdtcTR6VTZDT1h1czFZaUdGMTVNekR1UWlRWGhyakdNNXZiZm56OEk5c0t3WmxqaUNVc0cwU2RLNWRjMlBNd1lHLWFzOUJJOW5vVUU0VUNfYU9oQlRrOXJrS3pMVEZoMFVBODNDVzk3OUdGMFhycjN4OGdkcm9RYjV2YTJwcWltRUQ2M2xhRUJRaEg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbnlRNURiNGxPM2FzYjNodGhTNDdkYWFqbXdQdlQ3VXBOQ1pUUWRNU2tHdEFqd3VqbHZpVlpKem10VDJWSl9lc2VsMWR3WmMzeUpxZUZ3VW5SSzlKWmlfWGdfaDlDRHZ4NUppQl8zR2Z0cGxXLVJtSXVYME1XTTBBZGptM0s5XzZOU0ZxengxVmZDcnRWRXBPMmFYb18yVlFNS2ltVnJWWTdTdXlBaDhpSWdaRm82YTl1eVIyQlJZMFJpd19FMGc?oc=5"
         }
       ],
-      "query": "Amyotrophe Lateralsklerose"
+      "query": "Spondylitis ankylosans"
     },
     {
-      "id": "f9bf1d37ce25",
-      "title": "Orexo AB startet zulassungsrelevante klinische Studie zu OX640 zur Behandlung der Anaphylaxie - MarketScreener Deutschland",
-      "published": "2026-11-30T17:09:13+00:00",
-      "summary": "Orexo AB startet zulassungsrelevante klinische Studie zu OX640 zur Behandlung der Anaphylaxie&nbsp;&nbsp;MarketScreener Deutschland",
+      "id": "ee18a6be11ad",
+      "title": "Artikel Details - DGN One",
+      "published": "2026-12-04T20:02:44+00:00",
+      "summary": "Artikel Details&nbsp;&nbsp;DGN One",
       "sources": [
         {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN0RDclNSajRGd2R2dnVLZjFJMDQ3ZDJTSEVOajJFMEdvM3ZwRU5ZRDlqZUdEamJUYUthRExKTkdoN291UHN4RFNpZ2R1V3pnNUhZeV9sQm5iWUNReklrMDNhckxoWURBbW13S0JlUVFtdFp6NzR0NmdwUXRCZVhHbUhTMXJVdmdlbGVZa0RnRzdfcndUTEdYQ09wUk12cGU4UzJHR2xJR2t3ZmpDNUZ3T0lQQWVzODVkQ0dTUzhTR18xNmRhWllTeWh0NUxLZkZPelk5YTZKSWV0WHBlajB3NGtwRVFpTHBJRDJTZU4yZWo?oc=5"
+          "name": "DGN One",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlN1ZlVaa0trRWJKQ290cWYtQVR0N3dDVm5IMmNhaEhXM0hEcHJTZTNVM093WHgxaDEzQlZzY2otblJUVGhjejBORXBLVTRQS0VRWl8zbUgzQnE2czBPN0xyNTYzMHUtQkVmWU4tbzgxX3FKeXcwV2hqQmRweUdQWUlhQ09nQjdwZEpuQWlZVWZOMWZvSXRzeEVDVXJlMnRra2taSGZPdkZJUjRLazNIMmZPMA?oc=5"
         }
       ],
-      "query": "Anaphylaxie"
+      "query": "Stiff-Person-Syndrom"
     },
     {
-      "id": "673f5ea3f917",
-      "title": "Orexo startet zulassungsrelevante Studie zu nasalem Anaphylaxie-Medikament - MarketScreener Schweiz",
-      "published": "2026-11-30T09:06:26+00:00",
-      "summary": "Orexo startet zulassungsrelevante Studie zu nasalem Anaphylaxie-Medikament&nbsp;&nbsp;MarketScreener Schweiz",
+      "id": "028030648270",
+      "title": "Céline Dion tritt 2027 zweimal beim BST Hyde Park auf - AD HOC NEWS",
+      "published": "2026-12-04T14:36:17+00:00",
+      "summary": "Céline Dion tritt 2027 zweimal beim BST Hyde Park auf&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "MarketScreener Schweiz",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVTF6RndrWGI1SWJIV1NkSHI2VGlUVGVGMWRQYXlBRERaQ1lUbGZkbGNiZFFEazhvcHM2NUowUnM0T0tBaDNmWjZkbUhrbGt4dzFPNkpFVXViUW80b0lSVXduYWJpN1dhNVU2dkwxaE5teWNfVERvZlB1Ynpva2d6MWdtbHZVcDRsSjN1aWZiWkRYYU8taFpvaGdrTzdaOTlFRFVWSzhzaUUtbWd0SmtwZ194VFFYRVNvN1pGOUpybm9jdzBGLTh3XzM4OVJwWWx4empheEpQdw?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2Z3QWs2WHVicmhMRDg3VTkxRFYtaHhnYkxPU1prZkQyRFlta3BKWmlicU9ZbDI3WGdxNTVrMzNvZ3BEWk5LOUx3c2NOeGhXTllzSS1JMjFzMHY2cmN0MWlreVF6UEFFOXlVWnJqbFo3RGdNSldfZmpYclN4UGVDdTZGLU10aXYwc2NxZEdtM3VCNklyOUVReWt6T1U3aVhDRTZfVENGaGZ0SUI1UVRULTVR?oc=5"
         }
       ],
-      "query": "Anaphylaxie"
+      "query": "Stiff-Person-Syndrom"
     },
     {
-      "id": "a50f079e52ce",
-      "title": "Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet - MarketScreener Deutschland",
-      "published": "2026-11-30T08:06:17+00:00",
-      "summary": "Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet&nbsp;&nbsp;MarketScreener Deutschland",
+      "id": "e7da4eb375af",
+      "title": "„Das schönste Geschenk“: Céline Dion tritt in London auf - Onetz",
+      "published": "2026-12-04T14:28:00+00:00",
+      "summary": "„Das schönste Geschenk“: Céline Dion tritt in London auf&nbsp;&nbsp;Onetz",
       "sources": [
         {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5"
+          "name": "Onetz",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPclFwM0NZV2JYeW5TbU5WcVFOZGdwcmdTN2ZpR21sMmdSbVZlaE8yWmpLWnpzQW8wN2JXejd1cVFSbjgtUE12akhORjFVeTltU0NjbjF0VEkwaldWSGZfdjlFN1R6MFFDTmc4ZGFoQml1QURwMzk4ZGpGU2xRY0RKVjFZcl91blpUX3J1Sy1GU01WOUl6dkF3S2VoNG0?oc=5"
         }
       ],
-      "query": "Anaphylaxie"
+      "query": "Stiff-Person-Syndrom"
     },
     {
-      "id": "e89bd7298e75",
-      "title": "Fürths Bürgermeister Markus Braun starb unerwartet mit 58: Todesursache ist nun bekannt - NN.de",
-      "published": "2026-12-02T09:31:57+00:00",
-      "summary": "Fürths Bürgermeister Markus Braun starb unerwartet mit 58: Todesursache ist nun bekannt&nbsp;&nbsp;NN.de",
+      "id": "bc2ac87bd989",
+      "title": "Webinar Healing Culture – Gesundheit als Gestaltungsraum - openPR.de",
+      "published": "2026-12-03T05:00:00+00:00",
+      "summary": "Webinar Healing Culture – Gesundheit als Gestaltungsraum&nbsp;&nbsp;openPR.de",
       "sources": [
         {
-          "name": "NN.de",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNUtQQ2h3NjBFMkYwZnJfeHVIUm5vZDJCblE3YWdEY3lZNEI0M2gtWUxOZ3pSUTIzRFdmWkEwTGl3MnhjNWxVVk9FNDc1OVpQTFFiY1ctSGxCWHB0dkZELXc1WHZXNXVJUmtpdVY0ZnlacWVTamVmM1JscHFNNzhhZmpYNWtsX3REeThGRTBZTmJPYmZLQzBfbHZYYzJ5eDNNWkJPUlFONGJnazJVN1NfeWRmYm9lUEJCVDJrRzBBSQ?oc=5"
+          "name": "openPR.de",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVDJBZm82ODdZcEJ3ZFQ4N3RRSjRMTTJ0cVFESnQ3cTBkTU94VTFJVHIxa1ZjNlhRVENTYjV4WEFiTmFWMGtnZ3F6MXJxWDNYd0VHSXhFUHg3UVlBc1JBLXRjQUw3TVJTc3k1SDd2cDVZQ2V5RUVOdHdnYWhFYWkwb1piUWc0cEhhNkJrNHp0SHh5SEhnZWZLMzNR?oc=5"
         }
       ],
-      "query": "Aneurysma im Gehirn"
+      "query": "Syndrom der unruhigen Beine"
     },
     {
-      "id": "8462e72cc69c",
-      "title": "\"Das war völlig surreal\": Penélope Cruz drehte trotz Verdacht auf Hirnaneurysma weiter - n-tv.de",
-      "published": "2026-12-01T21:03:05+00:00",
-      "summary": "\"Das war völlig surreal\": Penélope Cruz drehte trotz Verdacht auf Hirnaneurysma weiter&nbsp;&nbsp;n-tv.de",
+      "id": "77c0e1d553fe",
+      "title": "Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYi1xdzAxQlZRQ3lBczhKZ3lYRmRFSlRHRVFnNVZhY2M5REFISlJDZ0FkUlpNMFVQMWhWR3dncHNtMmhoR3VGZ0ZpeUxicHFybXZFTkJzYm15M1dHbkx4SWJZNUlxQXA5UFBFejkwYmpXWHljSHkwVFExVUo1QjI2QTFEcWRsamVaVjY2T1ZLeFR3eThQR0hOTWZSdC0zTzBtXzBJWg?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5"
         }
       ],
-      "query": "Aneurysma im Gehirn"
+      "query": "Syndrom der unruhigen Beine"
     },
     {
-      "id": "0b6ab99d219c",
-      "title": "Sandra Bullock, Sir Michael Caine, Penélope Cruz, Isaac Roosevelt: Hier sind die Promi News von Viply - Viply",
-      "published": "2026-12-01T21:00:31+00:00",
-      "summary": "Sandra Bullock, Sir Michael Caine, Penélope Cruz, Isaac Roosevelt: Hier sind die Promi News von Viply&nbsp;&nbsp;Viply",
+      "id": "d591cd71ca7e",
+      "title": "Windpocken bei Erwachsenen: Unterschätzen Sie nicht das Risiko schwerwiegender Komplikationen. - Vietnam.vn",
+      "published": "2026-12-03T15:43:06+00:00",
+      "summary": "Windpocken bei Erwachsenen: Unterschätzen Sie nicht das Risiko schwerwiegender Komplikationen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Viply",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZDlIVTZMMTU3TGhKOU1KOFBfeU1ib0Y1NU9XTDVMZ0dFZnY2QzZoaFU3UERTeTh4SjBwNWNhcERoTFVmZ3kycUNZa1dYaUpOazEzZ2cwQTkzcmkyYk1mVDZtWG8tUlpPaldYUTVYejIySVVUbGE2b1ZwRVhJSkZjUjhjWmJmMV9mWllVbzI5UVFzUVlENmJEdlJvMGFBXzEyREVoemFzX1c4a1FDM2FIWHJWSjhNbVJidEVpUV90T1FFRld1c3Q0?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMnVibW1FMnNJaWdzWGY1MGRyRWdISjBXTnl4V1dKdWtzby05eXhwMWcyaUd1YmI0em81UDJGNWpFREcweUNXbnoxUEhxeXFGdi04M3ZCTS1FNWJhU3ZkbDZISm9nWnNibW5NTG5JaWpYVjdrZmZpa1NCTEJic05lblh3bUpiQjFrenVOSmtzeG1OSTg?oc=5"
         }
       ],
-      "query": "Aneurysma im Gehirn"
+      "query": "Thrombozytopenie"
     },
     {
-      "id": "f61c0a0609da",
-      "title": "Hirn-Aneurysma - Penélope Cruz erhielt Schocknachricht am Set! - Kronen Zeitung",
-      "published": "2026-12-01T11:00:00+00:00",
-      "summary": "Hirn-Aneurysma - Penélope Cruz erhielt Schocknachricht am Set!&nbsp;&nbsp;Kronen Zeitung",
+      "id": "1c603ea68490",
+      "title": "Warnung vor Fällen schwerer Malaria nach der Rückkehr aus Afrika. - Vietnam.vn",
+      "published": "2026-12-03T09:48:04+00:00",
+      "summary": "Warnung vor Fällen schwerer Malaria nach der Rückkehr aus Afrika.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ReDdBVy04dzZNZTdMY2xLSkJwTWhyOWphTUktM2tqYXlBQmVnb2FHXy02dXdQZlllWmVUQWlkMll2UQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE1LY1V6TDczRlhWaVNSU1c2emd5Tk1JbGFQOS1JRFZmc2FrVlBWRTE0YTVoazh5dV9zanpTTUNOUFpsNG1rLXUwMXRvTHJFWE9oQWNuY2FWTWs0Z0RSZ0hxN0F4YkdGd2lZWTRiRVNqaVZIaHViSnlqQmcxVVJRUVBGbUZoUkVfbC1NcGhWS0ViMl93SkNaWnNybzVVTVA4SF9z?oc=5"
         }
       ],
-      "query": "Aneurysma im Gehirn"
+      "query": "Thrombozytopenie"
     },
     {
-      "id": "6d43bc6a8416",
-      "title": "Pharvaris-Aktie: Zulassung im Blick – Morgan-Stanley-Ziel liegt 80 Prozent über dem Kurs - AktienCheck.de",
-      "published": "2026-11-30T14:35:47+00:00",
-      "summary": "Pharvaris-Aktie: Zulassung im Blick – Morgan-Stanley-Ziel liegt 80 Prozent über dem Kurs&nbsp;&nbsp;AktienCheck.de",
+      "id": "b63670d705f1",
+      "title": "Warum verläuft Windpocken bei Erwachsenen häufiger schwer? - Vietnam.vn",
+      "published": "2026-11-30T17:17:56+00:00",
+      "summary": "Warum verläuft Windpocken bei Erwachsenen häufiger schwer?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42Q3d4QV9BNHh6RTVBR2ZaSGFNb2hMcjFzMi1Id3V3QVdxeXZ3Vk1xV1BSY1JFd2FLRmpfZFJMOXpmODdCamFoS2VfRzhkSFRiZDhsc3R0VUcyMFpDTG9laGRoTGVTOHhEaWpkUFd3TFdqaDB0TjB2RmJKYw?oc=5"
+        }
+      ],
+      "query": "Thrombozytopenie"
+    },
+    {
+      "id": "70143898d6c5",
+      "title": "Windpocken können bei Erwachsenen Lungenentzündung und Blutgerinnungsstörungen verursachen. - Vietnam.vn",
+      "published": "2026-11-30T11:10:34+00:00",
+      "summary": "Windpocken können bei Erwachsenen Lungenentzündung und Blutgerinnungsstörungen verursachen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRXVnOGtCOWlPeUZWMjFVc29ISXczNDAxYk5GNGF2OHZBc3RGTWgwb3J1WkhHM3o1N2VfWVZYc0lGYWhKMUJ3U0Z0aDc5VGdTenVrXzVpTTdSTjhCWmpJZFNZcUwzY0JJTEFtaWtfckhCQlhRTFpMYkFHNE9nclNKSFBkZ0c2LUNLUEQxNDdpZUk?oc=5"
+        }
+      ],
+      "query": "Thrombozytopenie"
+    },
+    {
+      "id": "2208d290a16f",
+      "title": "Zitat Müller-Vahl - Aerzteblatt.de",
+      "published": "2026-12-04T22:26:42+00:00",
+      "summary": "Zitat Müller-Vahl&nbsp;&nbsp;Aerzteblatt.de",
+      "sources": [
+        {
+          "name": "Aerzteblatt.de",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWmdxSk0zV0xrWnU4T1pBN1I1YzNHc2dTTjJkQ1JhYXdOanowamduN3RvY2xTd0NMWHVuZjBMWG9URDRuMWFRVHo3YTRkYzdoaFU1eFJ3MlZUZXZPNnFjT3p6eXo3RlB0bHRMT3kwWkptek80SXVzQXZkY0VkV1BLZHBLQy15MUx1QzBvUXN6bE1JMDg?oc=5"
+        }
+      ],
+      "query": "Tourette"
+    },
+    {
+      "id": "3c5f32a2fc0f",
+      "title": "Für nur 99 Cent bei Amazon Prime Video: Der größte Horror-Hype des Jahres, ein echter Action-Kracher und vieles mehr - Filmstarts",
+      "published": "2026-12-04T10:00:00+00:00",
+      "summary": "Für nur 99 Cent bei Amazon Prime Video: Der größte Horror-Hype des Jahres, ein echter Action-Kracher und vieles mehr&nbsp;&nbsp;Filmstarts",
+      "sources": [
+        {
+          "name": "Filmstarts",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CLVNXQjZ4SkVQZkdQNzNXdmQ4NTRUaUVycVc1VjlrNUVOSklyMXdxSU5aZHpxRlpRNk1pWVFVVmNGdlFwdlpOM29PeVZfa0k4OExDZG9yVzB3NnQzeU51TVVTcw?oc=5"
+        }
+      ],
+      "query": "Tourette"
+    },
+    {
+      "id": "134cb947b576",
+      "title": "Life of Baylen - Ich ticke anders! (S3/F7) im TV Programm: 07.12. - 20:15 - TLC - HÖRZU",
+      "published": "2026-12-03T08:24:51+00:00",
+      "summary": "Life of Baylen - Ich ticke anders! (S3/F7) im TV Programm: 07.12. - 20:15 - TLC&nbsp;&nbsp;HÖRZU",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS291eENqX0Q4ZzNfRWxFRktDMm83UllWZFRzZ2psNTFXYnRsVml5el9fZjhMaE1EMDVvSDNWdC16ZF91LWZ4SGpJOUxTZzNXSGVpaDFobnFLVksxZDZwNElZM1VnLXVLWTA5d3NILXRnY0ZIbndVMmJVSVhuWjhPQl8zWW5DV2MxZWVwVDBsSThDTkEzczlOUVlBS212Zw?oc=5"
+        }
+      ],
+      "query": "Tourette"
+    },
+    {
+      "id": "6df86f4cfa45",
+      "title": "South Park - www.tele.at",
+      "published": "2026-12-01T06:52:23+00:00",
+      "summary": "South Park&nbsp;&nbsp;www.tele.at",
+      "sources": [
+        {
+          "name": "www.tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmw3RVlaejI2UXZ0UmdUSm5jODFMUEVVSVdpSUlEbVZGWGlDMm4ybWtFVllvN2hxU1c4NTQ4eVlzMFE0WElreFYxd0RGbjFzRldzU2duc0E1Z1lYaGQ1bnJkM2ZYUzNNSmVvRzFnOUsxdVdUd3VuT3UzYWp1ODFiaURHcm9pSG5a?oc=5"
+        }
+      ],
+      "query": "Tourette"
+    },
+    {
+      "id": "bd5723f5f299",
+      "title": "Ben Schafmeister - Bielefeld.JETZT",
+      "published": "2026-12-04T09:01:39+00:00",
+      "summary": "Ben Schafmeister&nbsp;&nbsp;Bielefeld.JETZT",
+      "sources": [
+        {
+          "name": "Bielefeld.JETZT",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92VmNOdXV2Y3B0VzNZY1Q3blBhS0Qxc0xjNVhyQ201a2g1WDdQdWJtRG8zaG9PaDJpR2JoNnQtLTNINDlKSGk1UFFTOUo0SWtOcmc?oc=5"
+        }
+      ],
+      "query": "Tourette-Syndrom"
+    },
+    {
+      "id": "82f50d82372c",
+      "title": "Teva Pharmaceutical Industries-Aktie: Pipeline soll Wachstum treiben - ad-hoc-news.de",
+      "published": "2026-12-02T08:43:57+00:00",
+      "summary": "Teva Pharmaceutical Industries-Aktie: Pipeline soll Wachstum treiben&nbsp;&nbsp;ad-hoc-news.de",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRUNITzVPeURJZVhqeWotVGZBNEJkWGw3RTFzdXJ4M2tNSUsyOUxGREpxejREZDlVSTE3TkY5TWx3S0NDeFdRTlBabmFUeGZjRnJaZ3pFQkhWOWhCX2FjWmw3WEFLMjlPaDU5b2oxT1c5bHNuNEdKZmxCZVZhRzNFWWNXT181NzFUcW80RVpta3B6eExJeFNuQXlGZlVBVkhuUU1yeXJON1JqaE9tUDg5bG0zdjROWWRsdWhBajVOcTRpd0FCSHFmTEtR?oc=5"
+        }
+      ],
+      "query": "Tourette-Syndrom"
+    },
+    {
+      "id": "8c9acd575e3c",
+      "title": "Teva Pharm auf der Piper Sandler Healthcare Conference: Pipeline und Markteinführungen im Fokus - Investing.com Deutsch",
+      "published": "2026-12-01T14:10:00+00:00",
+      "summary": "Teva Pharm auf der Piper Sandler Healthcare Conference: Pipeline und Markteinführungen im Fokus&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcGt5eDNZS0Y2T2otcEphR0ZQT1I1UHNPc0lIQ282NENNRnZqcldrQldVOWlfQ0FqN0FTbHN2WE44ZThqWDlTWndZQUVRdml6aWRaTjFhODROZVYyU3hXU3g3aGF1STFBWEVxNTFIVXBTZG1xNzdrMXljMUlQb1FMS01MazBGVGFJV3lRbW1sbkVYZlFMTzdLQ0J2X2lkNXY2cndiT0VqZW5oQTBvUnlkM3I1ZmZnMF9Pd0lFTnZVVDZfekpKS3h6ak0tMWR0OWRpdkpQSDhKWno0eVBuZkNjdlZoMA?oc=5"
+        }
+      ],
+      "query": "Tourette-Syndrom"
+    },
+    {
+      "id": "d94757767322",
+      "title": "Cannabisclub scheitert vor Münchner Gericht: Mitglieder müssen selber anbauen - Abendzeitung München",
+      "published": "2026-11-30T10:00:00+00:00",
+      "summary": "Cannabisclub scheitert vor Münchner Gericht: Mitglieder müssen selber anbauen&nbsp;&nbsp;Abendzeitung München",
+      "sources": [
+        {
+          "name": "Abendzeitung München",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQajFfbmQ5bEowaThKdnpvUFU0N2UxQXpBLTZ1NXJoUjQ2S05CSHlnVUtMV2VlUmJmRDZxWUlpay00SDcyd2VyekNuXzFsV0loRmQ0TTBtNmZjd3BSWjZjSDhMMFMtVVhzXzRBbWtrV2x3UlZUU2xKXzBfRW94WEkzdXoyczhHUWc3bmJDZXh6dC1LMVZPWXBtVjI5ZmlRN19feWZWNmJ4U2pWRVNZd3hmUjRIVnFCaURXMkJSM2d1Qk9tMU9OQ05mZlJ3WHJwVGJjZGc?oc=5"
+        }
+      ],
+      "query": "Tourette-Syndrom"
+    },
+    {
+      "id": "9a0667d3f2da",
+      "title": "Sight Sciences auf der Piper Sandler Healthcare-Konferenz: Rückkehr auf den Wachstumspfad - Investing.com Deutsch",
+      "published": "2026-12-02T20:40:00+00:00",
+      "summary": "Sight Sciences auf der Piper Sandler Healthcare-Konferenz: Rückkehr auf den Wachstumspfad&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2tzODhuaGJTMDJrNnJPSWdjdFAzd0g1ZnhnN1ZFVmFKekNVRDhNeTI0ajlSVXF6WkxrVjVkYWs3Mk5VUU9Fb3dJWGppbnp0SWFVTXRXNkItOTcxUDZCbDBhenpPcFZEM2tZYVJJN2J3cV9DTGdYZzc1anhucGxUY1J1SENPSDNyU0NzZmNQYnFDTnVMSUU0WVdVRjFWVFp4cDFTU05BNzhyNG95azF4QUNzVTF5eWo3ZVBFTUEwRXBpVXc4UVNGWkw4bEoxUmlLV0lYUTZ2RkNNQQ?oc=5"
+        }
+      ],
+      "query": "Trockenes Auge"
+    },
+    {
+      "id": "193ca3436ae7",
+      "title": "Schweizer Entdeckung in der Krebsforschung: Forscher finden Schwachstelle aggressiver Tumoren - Frankfurter Rundschau",
+      "published": "2026-12-05T10:30:00+00:00",
+      "summary": "Schweizer Entdeckung in der Krebsforschung: Forscher finden Schwachstelle aggressiver Tumoren&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjNFQk10b3psWlNtdFBRMVNDWkhQOTB2UHRUc1ZtZ2F0RXlQRkh3OXNnTmE5OTVpY29ITWZNWUJjYWx0eGxJZWlIdkxkREhpNFJSVjNVNTkxakJ1NGdEdDVINHVuWUZ3dHJ2aFJiclEyVXRkOUVDNTFtbG16QzczZEFRbGxKajZWTzZLcnhIZG8tRDlQQnY2UTlVVjliZXRKRDRHbg?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "e39dc56a2182",
+      "title": "Schweizer Entdeckung in der Krebsforschung: Forscher finden Schwachstelle aggressiver Tumoren - Usinger Anzeiger",
+      "published": "2026-12-05T10:30:00+00:00",
+      "summary": "Schweizer Entdeckung in der Krebsforschung: Forscher finden Schwachstelle aggressiver Tumoren&nbsp;&nbsp;Usinger Anzeiger",
+      "sources": [
+        {
+          "name": "Usinger Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVhPWkFhQ3FvNzBzVlVZTnlYN0xfWjVsRVg1ZjFXU1hJSWtNNEltUkVCNmZiOTMyQnVVNXN0LVMtcXM4MWY2N1Q4bkp6VExKbXVMcER1ZE9vckc4WGpqZzlsSFBKdTB2VGVXYnJRRDV1Wkp3TGVSU1dMODZ5WTR3b0JlTnRwckY4X0wtckh3NERLbTNnd2hmRWJxbXNyS0RtUFJHOXdoS29hWWlORFRxaktLSV8?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "6c35adabbcd9",
+      "title": "Jax Taylor erhält nach Tumor-OP positive Krebsnachricht - Promiflash",
+      "published": "2026-12-05T06:36:00+00:00",
+      "summary": "Jax Taylor erhält nach Tumor-OP positive Krebsnachricht&nbsp;&nbsp;Promiflash",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "381367d764bf",
+      "title": "Krebsstatistik: Wo in Deutschland Nachholbedarf besteht - FAZ",
+      "published": "2026-12-04T17:03:46+00:00",
+      "summary": "Krebsstatistik: Wo in Deutschland Nachholbedarf besteht&nbsp;&nbsp;FAZ",
+      "sources": [
+        {
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjYwU1p3ZHBUTG55TDdydHpZUHZQMmhobDI4ck5jdDg4UURKWUZzLUl4OVNoZnpsaWoxcVdlZzV0eEJWTHZGdHlnMkgwcm9seUUxNUFrZFFnSUMyckhsQmtac1VSczNWa0VNUFEwYUpDYm16aGU4Q1h1N29WcjJfcC1NUV9ZMndIOUJhSHltRUxsNmlCeTlMRkZTeTd0LWlpakxiS2FlWXVZNi1HSWN5MGR4ckYzQQ?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "8b8b8230b159",
+      "title": "Der deutsche Bundeskanzler Friedrich Merz wurde an der linken Hand operiert, um einen gutartigen Tumor zu entfernen. - Informat.ro",
+      "published": "2026-12-04T16:56:54+00:00",
+      "summary": "Der deutsche Bundeskanzler Friedrich Merz wurde an der linken Hand operiert, um einen gutartigen Tumor zu entfernen.&nbsp;&nbsp;Informat.ro",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "855d1ef30bd5",
+      "title": "Kanzler Merz operiert: Gutartiger Tumor am Finger entfernt - Berliner Zeitung",
+      "published": "2026-12-04T16:24:18+00:00",
+      "summary": "Kanzler Merz operiert: Gutartiger Tumor am Finger entfernt&nbsp;&nbsp;Berliner Zeitung",
+      "sources": [
+        {
+          "name": "Berliner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "d362d30fdefc",
+      "title": "Blaulicht gegen Tumor-DNA: Photocure-Aktie nach US-Urologiekongress gefragt Neue Studiendaten - AktienCheck.de",
+      "published": "2026-12-04T16:23:43+00:00",
+      "summary": "Blaulicht gegen Tumor-DNA: Photocure-Aktie nach US-Urologiekongress gefragt Neue Studiendaten&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlg1dUVOZ1pFcDBxM3VEVVFuS01tTnl4X2VCa2tBZkdLbVRYd0QwMHV3ZmhSR2t6SnZ6YjlMOTlZamx5TVJmQ0lnMTBXNWJsRHU5dU4xRXB2TnZHbWZyUEp0Y3REOUtjTGNfZlIzaXJaMm1YSnZaeFlFS3NNZkg0VFVlMWRXQjk2eUZxVlNIekNzSG9UMWV4TkVmTmpTclhxVnRKOENLRl9KREtM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5"
         }
       ],
-      "query": "Angioödem"
+      "query": "Tumor"
     },
     {
-      "id": "f6fefd475286",
-      "title": "Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben – Du bist Halle - Du bist Halle",
-      "published": "2026-12-05T02:00:55+00:00",
-      "summary": "Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben – Du bist Halle&nbsp;&nbsp;Du bist Halle",
+      "id": "cecbda453e68",
+      "title": "Kanzler Merz am Finger operiert – gutartiger Tumor entfernt - Dosya Haber",
+      "published": "2026-12-04T15:46:00+00:00",
+      "summary": "Kanzler Merz am Finger operiert – gutartiger Tumor entfernt&nbsp;&nbsp;Dosya Haber",
       "sources": [
         {
-          "name": "Du bist Halle",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5"
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Tumor"
     },
     {
-      "id": "5c39ac474020",
-      "title": "Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen",
-      "published": "2026-12-04T12:57:32+00:00",
-      "summary": "Drei Tage Fasten löst Symptome wie bei einer Depression aus&nbsp;&nbsp;Forschung und Wissen",
+      "id": "216021e5a897",
+      "title": "Merz operiert: Was hinter dem Eingriff steckt - MOPO",
+      "published": "2026-12-04T14:57:26+00:00",
+      "summary": "Merz operiert: Was hinter dem Eingriff steckt&nbsp;&nbsp;MOPO",
       "sources": [
         {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5"
+          "name": "MOPO",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONktEbHVDVER6dlkxR09qSkp4eWtvS3ZEbFB5dkV5R29JUkVRd212d2l2cnJrMVpmVkpWZ3lhN1lVWWhUek9iQVgxblJmX01rSjc0R240OFNFZjE0cFJkREsxSG5HWXkxaHZEdHB4N21BWDlMMDBObjc2YmJubktUZkpUNU9SMnVhUVFFZ0hfNk1uYnczZmxUeFhCMnM0V0RnUVMxMEZ6ZnltSk1uNWJiMXZ0NzNiT3NJMWxzUGtqelp3T3FCUVE?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Tumor"
     },
     {
-      "id": "45c1042f1042",
-      "title": "Hüten Sie sich vor dem Teufelskreis aus Herz-Kreislauf-Erkrankungen und Angstzuständen. - Vietnam.vn",
-      "published": "2026-12-04T03:31:40+00:00",
-      "summary": "Hüten Sie sich vor dem Teufelskreis aus Herz-Kreislauf-Erkrankungen und Angstzuständen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "cbc1ff26b47d",
+      "title": "„OP gut überstanden“ - Merz operiert: Gutartiger Tumor am Finger entfernt - Kronen Zeitung",
+      "published": "2026-12-04T14:50:00+00:00",
+      "summary": "„OP gut überstanden“ - Merz operiert: Gutartiger Tumor am Finger entfernt&nbsp;&nbsp;Kronen Zeitung",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOTZGX2VrNXNzU1lBdjllVHdnLUZDcDVJSmlRRFJJV3ZCdGxxZnBjOXF0WGZKVVdhckJSTHhZZDhENk1iNnJuWHJMTkhLdzFQc2Q1VnQ0UEF6UTRVb3h2VUl4SnFDV3dwR3NoNzR1NFVSWWRUaWVQMGpfcU9MRWRGVw?oc=5"
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BZWhwOHcxSGI1eC1zYXlhaFE2bVRJNkRxcFVLNVFFSkc4U2gxWkpzM3N6eGpBeW4wamlKcThqSlNfZw?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Tumor"
     },
     {
-      "id": "5812639e06ae",
-      "title": "Das psychiatrische Krankenhaus von Ho-Chi-Minh-Stadt erweitert seine Einrichtungen mit einem Projekt zur Schaffung von 1.000 zusätzlichen Betten. - Vietnam.vn",
-      "published": "2026-12-03T09:00:04+00:00",
-      "summary": "Das psychiatrische Krankenhaus von Ho-Chi-Minh-Stadt erweitert seine Einrichtungen mit einem Projekt zur Schaffung von 1.000 zusätzlichen Betten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c8243de9a75c",
+      "title": "Novo Nordisk Aktie: Wegovy-Pille hat Starttermin in Schweden - Börse Express",
+      "published": "2026-12-02T04:49:07+00:00",
+      "summary": "Novo Nordisk Aktie: Wegovy-Pille hat Starttermin in Schweden&nbsp;&nbsp;Börse Express",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTd6VWRISjZhc2ZfNE5KdFdIM0pSVmx4cXdaeVc1aEtDMzM4dFFDZ2pHMjFyRFRtTzY4VUVYaElELWtRRm1mTmZIR29NZWpmajdJeER1UHRXRVN6VkVzY0hxemFXTFBpazgwcGVFUGZ2aDN4a1NkZFBlUll5cThFYTF0bzJYb1NhWWlJYzdWQi1ESEhXbXNwazBpRUY?oc=5"
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVklkNXJQalNuVE9rWkJmaHJ4dFByUExPSHNIOG1DdlRRUG1leHhVV3VJdTRMdzFqY25VVVVmdEhTa1NiU2NZZGt2b2Y1OWQ0RGJ0eUJxbnVtUDBFZTBPelBfX3poTjFINGd6V016U2Y3VVNwMUp1bDhmWGZyZE5TbVhWTDVRWVBEOVdQbFBlWURfcWlEOEs2aFF2bEFGc2t0QlJrNVk1cXpydWV3QWc3aw?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Turner-Syndrom"
     },
     {
-      "id": "88071f463166",
-      "title": "Angst erhöht das Schlaganfallrisiko um 71 %: Herzpatienten sollten nicht nachlässig werden. - Vietnam.vn",
-      "published": "2026-12-02T10:50:38+00:00",
-      "summary": "Angst erhöht das Schlaganfallrisiko um 71 %: Herzpatienten sollten nicht nachlässig werden.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2bdcd3826cd1",
+      "title": "Novo Nordisk Aktie: Scotiabank startet mit Sector Outperform - Börse Express",
+      "published": "2026-12-01T02:08:15+00:00",
+      "summary": "Novo Nordisk Aktie: Scotiabank startet mit Sector Outperform&nbsp;&nbsp;Börse Express",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalU1RmFEVDI5UjNHNzVhc3E3Q1NXTHVxZjllSnVKaWNSbVpuRENCZ3Z3ZUFWQVVZWElSdEJGeHZQQzBNaG9rS3VIVGR1ZGJGTzJqYnRocUxiZjlzYU9kX0hWNjVkWXZVWjBEQXoxdllmSm1OdWJxRTJjUTd0SmZjYUhMc3NsZDl3aVVfa1QxUTg?oc=5"
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2FidUhvTnJvV1c2dHZCR0NoWlVJS1JrU1ZHX1hUcEVIUTQ1YU1qNi1wbHlSVktSc2hHdkxoRHp4YUQ0VTh3LWFON0dGQlJ4MTJQUDdybU5xUTNZaHBnVWZOMnh4eV9EM1RQMWJXOWdXQWUtLUFWTWgyU3A0VUViempkUURydDFqUzJaYlVxU2g4SDlwZk9SdngwYTYzUHBvV0otUzYtWXlCU1Qwc3NPUw?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Turner-Syndrom"
     },
     {
-      "id": "235ba19989de",
-      "title": "Gegen Schmerzen und Angst: Dieses Medikament birgt ein Suchtrisiko - KOSMO | Eine starke Verbindung!",
-      "published": "2026-12-02T10:41:27+00:00",
-      "summary": "Gegen Schmerzen und Angst: Dieses Medikament birgt ein Suchtrisiko&nbsp;&nbsp;KOSMO | Eine starke Verbindung!",
+      "id": "5402c3fa49dd",
+      "title": "Novo Nordisk Aktie: FDA hat Sogroya grünes Licht gegeben - Börse Global",
+      "published": "2026-11-28T18:35:20+00:00",
+      "summary": "Novo Nordisk Aktie: FDA hat Sogroya grünes Licht gegeben&nbsp;&nbsp;Börse Global",
       "sources": [
         {
-          "name": "KOSMO | Eine starke Verbindung!",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkZRZG1VaEFjUnN4aXhpdmQzVjZrUGxCUko2UEFiNlp6cDRhZ09lYzhKNlUzQkxaNUZKc1I1SFBHRDQtck4zTFpKZFQ4VnBoYUhWc1NqTFdEcTJPd3NqcUQtVE9uN1BGQ0NJZHZTejFhVFlqS0ZIcEtOLTBZa3dqYzRfU0ZieVdEN2ktQ1VudVI?oc=5"
+          "name": "Börse Global",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM0NKbDJSZTU5VTlvVjE2LUhLeUhFa2tINWZMUkNEdkZxYy01T0liU1dzZ0xKbUF6d19YOWloZHpaZmU1Tk1lRDBoYjJMbjdQbTkxa29zb3RoYm90TGFIbzN0cWd2MEdndEpxaktuUFYxMHBGVHFRMl9Zd1J3dUJsSjhENkkzNnZ4S1BQOVR4SDBJT1pFRDJ3?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Turner-Syndrom"
     },
     {
-      "id": "69482e642926",
-      "title": "Jeder Zweite ohne bezahlbare Heizung leidet an einer psychischen Störung - Forschung und Wissen",
-      "published": "2026-12-01T11:58:00+00:00",
-      "summary": "Jeder Zweite ohne bezahlbare Heizung leidet an einer psychischen Störung&nbsp;&nbsp;Forschung und Wissen",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOblBCSHMzOV93RFo4cklER1FuYktpWkdzUEZuTGNPem54aFp0UTlGcTc4RjhTcTI0TW1HbWNHblNROHI0dkVPZV9DbjdaMExzV2hkZ3JnMEhPUi1IVkFpeTZSdE1RcF84ZWlTNjlQWHZMX1dmYTYxRk9RRnhhN0NhRV9IVjdKaTk5ZkFVN3pxdVVCWUI3bFdHMkd6c2tGQVlNWS0yV1VVRXpPX1pDZFVSZ084UWtrZGVvTDhrQ29WT0tHbjFFenVMVmtDX3liMVZKek91VWVKSQ?oc=5"
-        }
-      ],
-      "query": "Angststörungen"
-    },
-    {
-      "id": "20c5d328522d",
-      "title": "„Krankhafte Angst kann man prinzipiell vor allem entwickeln – sogar vor Vierecken“ - swp.de",
-      "published": "2026-12-01T04:00:00+00:00",
-      "summary": "„Krankhafte Angst kann man prinzipiell vor allem entwickeln – sogar vor Vierecken“&nbsp;&nbsp;swp.de",
-      "sources": [
-        {
-          "name": "swp.de",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1R4eXFXa1M5UmtJR1lxSXExamtPSlVsZ2JkTk1JQ0t4ZzBCb2FmZEczOGsyTEllMUNyWFZiY09SMDNZZzEzbGVpX1BGM3g1bzFuWmRrMXQxNmh1LUhZQjFfNHBrcGRXQ2loaGJYSXhab1hjZ0wwZk9yaGVnUDhiY0puMlg0WlZ4dnFYaG01bHFONmF1bEJ6cFZaMHFPNVJhWGh0Wm83R1lWek15aTVocVhMQkpWcmRxcjk0M3BUY2x6WVl4OGIyZmhNN0d2LTVfVWp4NDBjemtCeFB5MmVCSE5TN2tmZUtaTUtwMGhHeTUxdw?oc=5"
-        }
-      ],
-      "query": "Angststörungen"
-    },
-    {
-      "id": "dff8fe66edd2",
-      "title": "Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden - Medinside",
-      "published": "2026-11-30T20:00:00+00:00",
-      "summary": "Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden&nbsp;&nbsp;Medinside",
-      "sources": [
-        {
-          "name": "Medinside",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5"
-        }
-      ],
-      "query": "Angststörungen"
-    },
-    {
-      "id": "c18e746f9b06",
-      "title": "Perimenopause: Wie der BMI die Symptome beeinflusst - Pharmazeutische Zeitung",
-      "published": "2026-11-30T13:00:00+00:00",
-      "summary": "Perimenopause: Wie der BMI die Symptome beeinflusst&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "id": "a51d52b54244",
+      "title": "Reiseinfektionen: Das sind die häufigsten Mitbringsel - Pharmazeutische Zeitung",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Reiseinfektionen: Das sind die häufigsten Mitbringsel&nbsp;&nbsp;Pharmazeutische Zeitung",
       "sources": [
         {
           "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1JNNjRzQzNHM3FTdkU0Z0JRTnNsOUxWS09sT05hQWpQYnFubW1LcGZwSS1uZXJwWF9iaEZDc19IVklKQWRoZGN0cEI0Tk9pLXFwd3pXQ0w0NWRBQU9Rc0hXVDRPQUFSM0lDWG5uUHBla0pTU0xoU3B5dFJCVThobGZRTWlvaGN5elZJ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0dIVzdMM0M4WmVfLVdIZlFib19GeG9jY25WNFBQOVlzY19WNmZTRGVyLXIzSGVRZmRYWDdJM0ZoRDlaMGlEZm1rUWNCbm9EY2dOb0ZWRXota3hqSFBFeGYxM2xQQTBhNnhCb1BFbUFiSEtRZzUxYzJOVHUwUm00UGQ1eXVtLW1IXzNr?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Typhus"
+    },
+    {
+      "id": "2e0a39695d6e",
+      "title": "Der Alte Friedhof - Seuchengeschichte(n) - Vorsprung Online",
+      "published": "2026-11-30T21:24:31+00:00",
+      "summary": "Der Alte Friedhof - Seuchengeschichte(n)&nbsp;&nbsp;Vorsprung Online",
+      "sources": [
+        {
+          "name": "Vorsprung Online",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZHFfbC1VYmNpdzhKOFk3Vko4d3JKZWlsalBhTTRidnVvVG90VG16M0ZibXBDQ2hqdjdRRGZ6SURmOXUyMHlYRXYtVHlHMy1qM2U5eXFlcWtIdExfeTQxeFRWTVdweXNvYzRjbENfVV9jU1V3Qk9RT2ludzVlR1F2U1NWUQ?oc=5"
+        }
+      ],
+      "query": "Typhus"
     }
   ]
 }
