@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-04T22:09:54.033200+00:00",
+  "fetched_at": "2026-12-05T03:48:52.416633+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
     {
-      "id": "8e87ed6701ec",
-      "title": "Medikamente über Weihnachten: Was für Patienten dieses Jahr neu ist - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2RqX1FyMHdWZ0VpXzR6WnRYb0xHcFdjQm5xUzBYVm5jSVAyUXlUdXJ4YnBCWU9ZLXE4UGlXbmxGUTRWSmprb1JKNjhFcXlGY0lzRkppVnB2aU8xWkkwcFJVYWJIWEhaLUlTVFVjbnYxMHB2VkV6MThqVDlEWUhrcWJzSkdFY1JTdHh1UVBlSDl4bGlsR1ZPdGt0REJUY21TNlRWcUxyTQ?oc=5",
-      "published": "2026-12-04T11:21:00+00:00",
+      "id": "cde7bbcda4ed",
+      "title": "Süßstoff kann Darmbakterien beeinflussen: Ein Antidepressivum verstärkte den Effekt - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYUdKMXdYQm9oelNyc0xiVEZ0UERia1FIS1dzLTlqUDBKbndwSGFaVWpiYVo2TFVUbFNxX3NOUFlsZjdXZ2hjdVhXVnYycmR0eTNJeG85MF9iUTVXNFhrV2VyNDhVSDMyU0JHZmFLN01OWlN0aXJsdDFhb2xVRFpNT1hwZ3F6eXgwUkFmNlVXZklmS191Q0ZKMzFIOTdkS0RsUkttNHBiVlR5Q1FYNHJFY2QzSG9QMlpIRGxGODF3?oc=5",
+      "published": "2026-12-05T00:54:42+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -34,20 +34,10 @@
       }
     },
     {
-      "id": "7fb0ff553ec9",
-      "title": "Expertin empfiehlt diese Nahrungsergänzungsmittel – „Studienlage hervorragend“ - Berliner Morgenpost",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOU9hYWMybnIwWlRfWGhMNy1oNVdob2hKSlBSNGgwQWlUVFZmc1ZnTlRTMnlFYjRoQy1ZaFVqTVlZM1BmSnJhdnhCemdwU2VzX3hqVWhFcE12QWF0UHR6Wm0zVm5VMWJuU2pPemx6UWNVRFRmZXY3WFl1X29uUzFvTjE1LWtGU3dCVGt3eUhpQzB4alI0SkkzaDlyU1NncTdvblhTdmtRbFYtQ1ZSaTFzOWdGU2NCUVZTdERtT2RmYlYxbDBKR3dXLTJZNFFSOFk?oc=5",
-      "published": "2026-12-04T14:01:00+00:00",
-      "source": {
-        "name": "Berliner Morgenpost",
-        "url": "https://www.morgenpost.de"
-      }
-    },
-    {
-      "id": "cde7bbcda4ed",
-      "title": "Süßstoff kann Darmbakterien beeinflussen: Ein Antidepressivum verstärkte den Effekt - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYUdKMXdYQm9oelNyc0xiVEZ0UERia1FIS1dzLTlqUDBKbndwSGFaVWpiYVo2TFVUbFNxX3NOUFlsZjdXZ2hjdVhXVnYycmR0eTNJeG85MF9iUTVXNFhrV2VyNDhVSDMyU0JHZmFLN01OWlN0aXJsdDFhb2xVRFpNT1hwZ3F6eXgwUkFmNlVXZklmS191Q0ZKMzFIOTdkS0RsUkttNHBiVlR5Q1FYNHJFY2QzSG9QMlpIRGxGODF3?oc=5",
-      "published": "2026-12-04T22:01:52+00:00",
+      "id": "8e87ed6701ec",
+      "title": "Medikamente über Weihnachten: Was für Patienten dieses Jahr neu ist - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2RqX1FyMHdWZ0VpXzR6WnRYb0xHcFdjQm5xUzBYVm5jSVAyUXlUdXJ4YnBCWU9ZLXE4UGlXbmxGUTRWSmprb1JKNjhFcXlGY0lzRkppVnB2aU8xWkkwcFJVYWJIWEhaLUlTVFVjbnYxMHB2VkV6MThqVDlEWUhrcWJzSkdFY1JTdHh1UVBlSDl4bGlsR1ZPdGt0REJUY21TNlRWcUxyTQ?oc=5",
+      "published": "2026-12-04T11:21:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -84,13 +74,23 @@
       }
     },
     {
-      "id": "71ece9b07ed0",
-      "title": "Holunder bei Erkältung: Wie gut das alte Hausmittel wirkt - Frankfurter Rundschau",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5",
-      "published": "2026-12-04T08:56:00+00:00",
+      "id": "d63dfc76a24b",
+      "title": "Pharmabericht: Europa verliert im globalen Rennen um neue Medikamente - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTk5keXZkYXJCbFFKSF94SVk3Y3JFS0c5c1JsclBmZWZEVE1tVWJtVi0yd2M2ZndvSEpCR2lKaVAyV09SdGtjR2hmSHRXNVd0S3hiR0dCRWs1bjc4dHhtLWdXdjdzU1NBbndWSWhMcWdzSmZtUlB4QkxJMEk5MG40N3hRcUhtdk9FQ2QyWll1WXhVLTBRdWEzcVpsSmtCZ1YwVS1IaGx3?oc=5",
+      "published": "2026-12-01T13:15:19+00:00",
       "source": {
-        "name": "Frankfurter Rundschau",
-        "url": "https://www.fr.de"
+        "name": "Euronews.com",
+        "url": "https://de.euronews.com"
+      }
+    },
+    {
+      "id": "c17eefd70dd9",
+      "title": "German Health Report 2026: Deutsche sehen sichere Arzneimittelversorgung als zentrale Zukunftsaufgabe - Sandoz",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW5Zc3F2X2VVd2t1U0xjWFdZOVY3X1d0YXI1cVN3VzV1dGxmVVZ4am9xenZyZjlqX2x0WE1MWUR6OWUweGNjQTlCMFFfNnNZZTJTSmpUcGpZaVNmR0Q5N2FoVnA2OEpaX2hOU3ktcW5lcXRRdUpDQUJXdEZMWk1ac1VWeU9UbmktZ3NTOHpiWHJWc19aaW1JT2s4WE9SM0UxZExBWmR0SFhmNG1KcHc3Q0J6b3o?oc=5",
+      "published": "2026-10-08T07:00:00+00:00",
+      "source": {
+        "name": "Sandoz",
+        "url": "https://www.sandoz.com"
       }
     },
     {
@@ -134,10 +134,10 @@
       }
     },
     {
-      "id": "46e0a5cd402d",
-      "title": "Selbstzahlerleistungen beim Arzt: Viele Patienten fühlen sich unter Druck gesetzt - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNS13UzBYUmUyemhGTGI0RHdRRXdCa2RJTXZqVF8yVjZLSjJLZVJpNUFnU0t3M01BdWd0aVhaVldKaHdDTjZ3bmFvN0kxT0x1d2hUblZKVzJiRU92TUxPNmtzcS1JNzkzdTBKbXNTSDlhN2ljNW5nY0YyX1V5UF9qUDdKUUtHdmN0R2ZSdVFxd0lUYlFvZ204eHRRcFBDNExab25YMTlDLTNHOWV0Rno5MFg3dHFHR2xI?oc=5",
-      "published": "2026-12-04T08:52:30+00:00",
+      "id": "6439a573de86",
+      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
+      "published": "2026-12-01T10:12:25+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -154,20 +154,20 @@
       }
     },
     {
-      "id": "6439a573de86",
-      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
-      "published": "2026-12-01T10:12:25+00:00",
+      "id": "588e92e88d97",
+      "title": "Wenn Medikamente im Alter mehr schaden als nutzen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzlNYm13eW9mS01oby1LRk0wUEwxRVQ0eHNBeHI1cTcxR3ZNSjlQVUNiekJidVNQYXZ2U1pMM1c3TEFnOUFqQy1LWGpYeHJhb3RnMmVjSVZMUmltMEZDUEZSRFMxZzk5YVNlbmRCOGZWTW05ZjdVRzJ3cm1veUdMdnllWGxuZUs4SUJCenZn?oc=5",
+      "published": "2026-12-01T08:28:15+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
       }
     },
     {
-      "id": "588e92e88d97",
-      "title": "Wenn Medikamente im Alter mehr schaden als nutzen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzlNYm13eW9mS01oby1LRk0wUEwxRVQ0eHNBeHI1cTcxR3ZNSjlQVUNiekJidVNQYXZ2U1pMM1c3TEFnOUFqQy1LWGpYeHJhb3RnMmVjSVZMUmltMEZDUEZSRFMxZzk5YVNlbmRCOGZWTW05ZjdVRzJ3cm1veUdMdnllWGxuZUs4SUJCenZn?oc=5",
-      "published": "2026-12-01T08:28:15+00:00",
+      "id": "46e0a5cd402d",
+      "title": "Selbstzahlerleistungen beim Arzt: Viele Patienten fühlen sich unter Druck gesetzt - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNS13UzBYUmUyemhGTGI0RHdRRXdCa2RJTXZqVF8yVjZLSjJLZVJpNUFnU0t3M01BdWd0aVhaVldKaHdDTjZ3bmFvN0kxT0x1d2hUblZKVzJiRU92TUxPNmtzcS1JNzkzdTBKbXNTSDlhN2ljNW5nY0YyX1V5UF9qUDdKUUtHdmN0R2ZSdVFxd0lUYlFvZ204eHRRcFBDNExab25YMTlDLTNHOWV0Rno5MFg3dHFHR2xI?oc=5",
+      "published": "2026-12-04T08:52:30+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -204,16 +204,6 @@
       }
     },
     {
-      "id": "c17eefd70dd9",
-      "title": "German Health Report 2026: Deutsche sehen sichere Arzneimittelversorgung als zentrale Zukunftsaufgabe - Sandoz",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW5Zc3F2X2VVd2t1U0xjWFdZOVY3X1d0YXI1cVN3VzV1dGxmVVZ4am9xenZyZjlqX2x0WE1MWUR6OWUweGNjQTlCMFFfNnNZZTJTSmpUcGpZaVNmR0Q5N2FoVnA2OEpaX2hOU3ktcW5lcXRRdUpDQUJXdEZMWk1ac1VWeU9UbmktZ3NTOHpiWHJWc19aaW1JT2s4WE9SM0UxZExBWmR0SFhmNG1KcHc3Q0J6b3o?oc=5",
-      "published": "2026-10-08T07:00:00+00:00",
-      "source": {
-        "name": "Sandoz",
-        "url": "https://www.sandoz.com"
-      }
-    },
-    {
       "id": "4e6d48112005",
       "title": "Warken: Apotheken feste Säule für Gesundheitsversorgung in unserem Land - Bundesministerium für Gesundheit (BMG)",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT3NRWE1tbWNRMllaUC1GUGtRV3YxaWhZZ21nQThUT3NGbS1DbkFfRzdSd3RvUUVsTkVJdUpYRFp0ekFHV1JtTEJZZ0I5dWJvajgzZzdZZDk5S3FROHRoeVJzS3VBRTBuTldDWW52dG5kLWxpUTlMZmpLdUZZekxaOEJQYTlUbTdLRTBsR1k4TlE1ajIxYTFiZ041eFppZktLWjJZYVQyRlNOVEd1RGdIVmpBRDMteG1xdHdyUmVn?oc=5",
@@ -221,16 +211,6 @@
       "source": {
         "name": "Bundesministerium für Gesundheit (BMG)",
         "url": "https://www.bundesgesundheitsministerium.de"
-      }
-    },
-    {
-      "id": "c67078ce6b1f",
-      "title": "Nasolam© Nasenspray: Midazolam jetzt als nasales Fertigarzneimittel verfügbar - PressNetwork",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFAzMi1oVFZPb204VjU1MFBxaTlwaDlfd3FFcllOVzg5TllqaG1zUng4dEV3d0ZjM3dJeUhFM1RnZWpNdFJ6ZzNnS1kzLU92U3FoeVlYS1VBWGVlbmxCZ2xEZnozeTlOZ3FLYlQxVmtGOUQ5MFl3YmdwQlFSSEJOYjAyMlFQQVktRE1qdEE5NFo4cHZvVjJJOVVkVW9iaGF0amMw?oc=5",
-      "published": "2026-12-04T09:57:02+00:00",
-      "source": {
-        "name": "PressNetwork",
-        "url": "https://pressnetwork.de"
       }
     },
     {
@@ -244,6 +224,16 @@
       }
     },
     {
+      "id": "075a40db361f",
+      "title": "Medikamente auf Reisen: Das darf ins Handgepäck - ADAC",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmdDVl81RGdjdDZRNXNXSlRFTVhOSVpSQUlwUTlUelB6bnNFcVFRV09lQ2czNTdja0RsNHJVck00Y2hFVHZUM3kyaTRWOVZXWHQ0M182TVJrcGNGcUxtS1pFaU8wczRRRFRycTVmZnFmWE1lQ2g1eVVNekNQd3pSWWFHMnc1anVBY3plbTNB?oc=5",
+      "published": "2026-10-09T07:00:00+00:00",
+      "source": {
+        "name": "ADAC",
+        "url": "https://www.adac.de"
+      }
+    },
+    {
       "id": "d282b26354b3",
       "title": "Bayer nimmt Bestseller-Medikament in Deutschland vom Markt – wegen Krankenkassen-Neuerung - Fuldaer Zeitung",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRS1qZ0g4aW85RVc3RkJCVjF6SnpqRlJCV3hYYmRFb2pGNExocHNkUlh0bG96REM0MFFoaWticXh1ZC0zYWQ5WDBlNHF3anRyUm1NWGEtck5qbFIwZFFLTXNSWHZoUFd0U0UzUkVfd0wyM1ZZbTltbFNaR05manhnSjgzd3BKb0VUcnBBcXZEa0VTQnlYVG5OdTZaNlRFRU1kOTZpY3RjYkk1WUotSWVNRDJTbl92WlR4bEE1b01aZlg4RGtBRTFaRjRB?oc=5",
@@ -254,13 +244,13 @@
       }
     },
     {
-      "id": "075a40db361f",
-      "title": "Medikamente auf Reisen: Das darf ins Handgepäck - ADAC",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmdDVl81RGdjdDZRNXNXSlRFTVhOSVpSQUlwUTlUelB6bnNFcVFRV09lQ2czNTdja0RsNHJVck00Y2hFVHZUM3kyaTRWOVZXWHQ0M182TVJrcGNGcUxtS1pFaU8wczRRRFRycTVmZnFmWE1lQ2g1eVVNekNQd3pSWWFHMnc1anVBY3plbTNB?oc=5",
-      "published": "2026-10-09T07:00:00+00:00",
+      "id": "71ece9b07ed0",
+      "title": "Holunder bei Erkältung: Wie gut das alte Hausmittel wirkt - Frankfurter Rundschau",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5",
+      "published": "2026-12-04T08:56:00+00:00",
       "source": {
-        "name": "ADAC",
-        "url": "https://www.adac.de"
+        "name": "Frankfurter Rundschau",
+        "url": "https://www.fr.de"
       }
     },
     {
@@ -294,6 +284,16 @@
       }
     },
     {
+      "id": "c67078ce6b1f",
+      "title": "Nasolam© Nasenspray: Midazolam jetzt als nasales Fertigarzneimittel verfügbar - PressNetwork",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFAzMi1oVFZPb204VjU1MFBxaTlwaDlfd3FFcllOVzg5TllqaG1zUng4dEV3d0ZjM3dJeUhFM1RnZWpNdFJ6ZzNnS1kzLU92U3FoeVlYS1VBWGVlbmxCZ2xEZnozeTlOZ3FLYlQxVmtGOUQ5MFl3YmdwQlFSSEJOYjAyMlFQQVktRE1qdEE5NFo4cHZvVjJJOVVkVW9iaGF0amMw?oc=5",
+      "published": "2026-12-04T09:57:02+00:00",
+      "source": {
+        "name": "PressNetwork",
+        "url": "https://pressnetwork.de"
+      }
+    },
+    {
       "id": "d3c8e33fb113",
       "title": "SPD-Veranstaltung: ABDA kritisiert Missstände bei Arzneimittelzuzahlungen - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3plenZqam5qS1R0MUM0cGtNclY0ZFhGRTFwV2lVNmluLXRqOWp6V1pyVHE0TmRPNHJfbXBiTUh0VEN4Mm9lcG5rOW8zYUFSZHluaHNfZjk5andvSDU0ZUtyNXdQSXNkc2lHVDMtYnhSYTMyRlNZQm5YekR0cklwSHc5N3VrLUxiMlVXejlhVUk5OWpPOUt2ZVdjM3BBb0VCQWZiYQ?oc=5",
@@ -311,16 +311,6 @@
       "source": {
         "name": "SRF",
         "url": "https://www.srf.ch"
-      }
-    },
-    {
-      "id": "98d10899ce9f",
-      "title": "Lithium: Das vergessene Medikament, das als Hype zurückkommt - NZZ",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2JTblRSTWRxWFRTX1JPaUpCVTBXT196NG1icUp4OFp3c0ZtMUczc1lkQ0JrYnNXdlFsZWgzNFZweTdGOEo2ZV8yQUNxcElCLUVJa0VqVFI0X2NFUE4wRE9VZHdIeXlGYzVpeG8xTlZPSmRFcEVaQkJKYUM3SjhKOGt1WXBFbnNnS3g5b0RKSzVMZEFWTmlJcC05dTk1b2R3WHFPQ0tOQnJlVUxqVGNzOGkyUC1CWkFjN2pXUk5WQ2dnSmd4ZlpCaWZtSjUzLWFkWFdv?oc=5",
-      "published": "2026-12-03T04:25:00+00:00",
-      "source": {
-        "name": "NZZ",
-        "url": "https://www.nzz.ch"
       }
     },
     {
@@ -351,6 +341,16 @@
       "source": {
         "name": "DIE ZEIT",
         "url": "https://www.zeit.de"
+      }
+    },
+    {
+      "id": "98d10899ce9f",
+      "title": "Lithium: Das vergessene Medikament, das als Hype zurückkommt - NZZ",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2JTblRSTWRxWFRTX1JPaUpCVTBXT196NG1icUp4OFp3c0ZtMUczc1lkQ0JrYnNXdlFsZWgzNFZweTdGOEo2ZV8yQUNxcElCLUVJa0VqVFI0X2NFUE4wRE9VZHdIeXlGYzVpeG8xTlZPSmRFcEVaQkJKYUM3SjhKOGt1WXBFbnNnS3g5b0RKSzVMZEFWTmlJcC05dTk1b2R3WHFPQ0tOQnJlVUxqVGNzOGkyUC1CWkFjN2pXUk5WQ2dnSmd4ZlpCaWZtSjUzLWFkWFdv?oc=5",
+      "published": "2026-12-03T04:25:00+00:00",
+      "source": {
+        "name": "NZZ",
+        "url": "https://www.nzz.ch"
       }
     },
     {
@@ -404,16 +404,6 @@
       }
     },
     {
-      "id": "4e58c9f80e13",
-      "title": "Medizinische Grundversorgung sichern statt kaputtsparen - Presseportal.ch",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BY0JZaHRIaG8wSEFOVUJLT1lPR1RDQVQ4TjBOMUplbnpPR0R4Y3hfSVFXQVNrcUdULW1ZTmN3bXVNOW5iZWhEbU42YXJnWUxHYWNuMFY0eTQxc2N0TXFYUnIzcw?oc=5",
-      "published": "2026-12-03T07:00:03+00:00",
-      "source": {
-        "name": "Presseportal.ch",
-        "url": "https://www.presseportal.ch"
-      }
-    },
-    {
       "id": "509cdaf5e738",
       "title": "Pharma-Brief 7/2026: Autismus-Medikament, Ebola und Arzneimittelzugang - BUKO Pharma-Kampagne",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNU5SREpfZFVPZFQyZDV2VVFxMFpadDhlNDVKakE0OVJPLURtQmJlcnJabTBaNzQ4Um9kUWd2UzZwWHIxQWp4OFlYNnhJaU1OdTFpSy1mMkV5alpfSk0zTEUyM0pVNUp5aXFXM3ZLNEs4VFBhaEEyRXd0c0JzXzNYUElvUlF1MVlDaVpmOUw1Z1pGWU9FeFhkTXlpZGZ0WVpnWGlUcXl3?oc=5",
@@ -421,6 +411,16 @@
       "source": {
         "name": "BUKO Pharma-Kampagne",
         "url": "https://bukopharma.de"
+      }
+    },
+    {
+      "id": "4e58c9f80e13",
+      "title": "Medizinische Grundversorgung sichern statt kaputtsparen - Presseportal.ch",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BY0JZaHRIaG8wSEFOVUJLT1lPR1RDQVQ4TjBOMUplbnpPR0R4Y3hfSVFXQVNrcUdULW1ZTmN3bXVNOW5iZWhEbU42YXJnWUxHYWNuMFY0eTQxc2N0TXFYUnIzcw?oc=5",
+      "published": "2026-12-03T07:00:03+00:00",
+      "source": {
+        "name": "Presseportal.ch",
+        "url": "https://www.presseportal.ch"
       }
     },
     {
@@ -994,13 +994,13 @@
       }
     },
     {
-      "id": "08d257ba8207",
-      "title": "Hessisches Landesamt für Gesundheit u. Pflege / Zoll FFM - 1000 Pillen Zopiclon aus Indien - Freispruch statt Geldstrafe - Anwalt.de",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZDlsbHlFWmE2ZHVlRGlObHE5ek82dWFyd2IxWDlObUdVTTlUZ0dVYWQwYjNpVzNlRHEwbTNxeHZlMUMzelpUWkRWQWhPaGhvSUNzRk82dkxHeG9FLS01a09DNFJHZW1oMXB4dnJvbjFhWkl0dzRvaGFtdkJUYk1XQS1wYnFLcnBEVWxlRUpXR1ZISGM5c1NkWGZ3Vk5jSUcxM255SjI5bllnMDFfeV8zNlZMeVJjZmw5eG4tRVJsOXVENktFelJtVnFsdFFGUjJ4eVF6clZtZC1jVHk1X1EwNWdhLXA0VmdyenNEcm9VUGtuZw?oc=5",
-      "published": "2026-01-12T08:00:00+00:00",
+      "id": "cbd26157313c",
+      "title": "Haushaltspläne: Mehr Geld für Produktion kritischer Arzneimittel, keine Mittel für Gesundheit und Pflege - Aerzteblatt.de",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNa19XTmtzLWdGTUNhcTkyNVVMZnhDVnlNVkxETGwwVDZ1X3dFVExwZEpDZU0wREhkUk91WEgwV0lJSXEwNTJydG1TbjVRV0FVRy1rUDhwYWtBeVdkYVJuSXo2SmhPUHJ1cWRZYWc3YW5pN21mc18wZUp4Y2FSZG53QnJQZk1RZ2FFeXBxN2VkUDRFYy16ZjgxQkNSc3ppZ1ZPWGdNdG9SanVveHNHc2ZUQU5qV2JDQXpINnVVd2x5eXplUnBDZjJCdGJLRk9QemRtaEpvYlNrTjM0anBWaDRDbHBYY1d2NUtZY1N2Zmx1SWU?oc=5",
+      "published": "2025-11-11T08:00:00+00:00",
       "source": {
-        "name": "Anwalt.de",
-        "url": "https://www.anwalt.de"
+        "name": "Aerzteblatt.de",
+        "url": "https://www.aerzteblatt.de"
       }
     }
   ]

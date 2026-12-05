@@ -44,12 +44,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/canakinumab/": [
@@ -104,12 +104,17 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nachrichten zu Clomipramine",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Nachrichten zu Angststörungen (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/cyclosporine/": [
@@ -224,12 +229,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Nachrichten zu Epinephrine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/esketamine/": [
@@ -344,12 +349,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Nachrichten zu Indacaterol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/iron/": [
@@ -584,12 +589,24 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
+    }
+  ],
+  "/drugs/pregabalin/": [
+    {
+      "url": "/news/pregabalin/",
+      "title": "Nachrichten zu Pregabalin",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Nachrichten zu Angststörungen (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/prilocaine/": [
@@ -644,12 +661,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Nachrichten zu Regadenoson",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/regorafenib/": [
@@ -692,12 +709,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -709,12 +726,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -738,12 +755,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/sunitinib/": [

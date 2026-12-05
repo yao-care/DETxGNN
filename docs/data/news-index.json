@@ -1,7 +1,1006 @@
 {
-  "generated": "2026-12-04T22:11:02.939264+00:00",
-  "count": 59,
+  "generated": "2026-12-05T03:49:49.867927+00:00",
+  "count": 62,
   "news": [
+    {
+      "id": "f6fefd475286",
+      "title": "Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben – Du bist Halle - Du bist Halle",
+      "published": "2026-12-05T02:00:55+00:00",
+      "sources": [
+        {
+          "name": "Du bist Halle",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "Angststörungen",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c39ac474020",
+      "title": "Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen",
+      "published": "2026-12-04T12:57:32+00:00",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "44dc01b1cb98",
+      "title": "Reizüberflutung: So erging es Marco mit ADHS im \"Forsthaus\"",
+      "published": "2026-12-04T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce9b004e6ab3",
+      "title": "Studierende bringen jungen Menschen das Wissen über ADHS näher.",
+      "published": "2026-12-04T10:15:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1ZwbVBacEw0bzJTR2pIUzRSajNEZk96WnZlTDdhQlJmWlNtLUhfWHhrdXVqUG1BbllIRjN6RnZRMnZBd1JhN0FCX1FkMHoyRldXeV9VRnhEb2Q2amE3aGZEeWNYamZUMjE3bEZ2YlJWcmpNcHB6Nl9wQS1jUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c67078ce6b1f",
+      "title": "Nasolam© Nasenspray: Midazolam jetzt als nasales Fertigarzneimittel verfügbar",
+      "published": "2026-12-04T09:57:02+00:00",
+      "sources": [
+        {
+          "name": "PressNetwork",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFAzMi1oVFZPb204VjU1MFBxaTlwaDlfd3FFcllOVzg5TllqaG1zUng4dEV3d0ZjM3dJeUhFM1RnZWpNdFJ6ZzNnS1kzLU92U3FoeVlYS1VBWGVlbmxCZ2xEZnozeTlOZ3FLYlQxVmtGOUQ5MFl3YmdwQlFSSEJOYjAyMlFQQVktRE1qdEE5NFo4cHZvVjJJOVVkVW9iaGF0amMw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "midazolam",
+          "name": "Midazolam",
+          "slug": "midazolam",
+          "url": "/drugs/midazolam/"
+        }
+      ]
+    },
+    {
+      "id": "1985e0d91b3c",
+      "title": "Lehrerin mit ADHS: „Ich bin drei Hamster in einem Trenchcoat“",
+      "published": "2026-12-04T09:28:46+00:00",
+      "sources": [
+        {
+          "name": "WAZ",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98a390ab58e8",
+      "title": "zuviel Vermarktung, zu wenig echte Hilfe beim Thema ADHS",
+      "published": "2026-12-04T07:10:00+00:00",
+      "sources": [
+        {
+          "name": "NDR.de",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60b53e6fd31b",
+      "title": "„Immer wieder angeeckt“: Wir-sind-Helden-Frontfrau über ihre späte ADHS-Diagnose - Berliner Morgenpost",
+      "published": "2026-12-04T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdnpfX05ETS1CZjRNZF9SSVRueVpmR0lZUHpRaVlnMUswSFI5UVA2QzhnbzhNSHE4QWFkWXhWeGEyMVh6eHA2VEdYdy1ZSW9PRUtDTXkwZjE0TVFDRUoyRkx1UkZXZ0tqWjJOaTJXN25hSTZFdHFzSlZOUl9tem5md05wUDhSN0ZvTDg2d0pvWk9VQ2VaTC1oaGtNLUJNdU5FdThNdWd6MkYzdUNjci1uT1lpMVE1eWxOT2JJNkg2YlZ1N2kzbGUzYXFVSzNFV2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40a08c0a2a5e",
+      "title": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho",
+      "published": "2026-12-04T06:05:52+00:00",
+      "sources": [
+        {
+          "name": "SciFiScene",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "Alopezie",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "875b560710db",
+      "title": "ADHS-Nachteilsausgleich bringt Kindern laut Studie nichts - Schweiz heute",
+      "published": "2026-12-04T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a4d5f7bdef1",
+      "title": "ADHS: Ernährung, Zink und der Schulalltag - Einsiedler Anzeiger",
+      "published": "2026-12-04T00:39:49+00:00",
+      "sources": [
+        {
+          "name": "Einsiedler Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFpNTms1ekg3cUNCYWF6VUwzUjZ2eDA5SnpVV1dVdmdGQXdxUXYzc3NsMHZQOVpmeE1KdlYwRHU1a25KT0J2UUdVT1B5eFNKZXlxOC1lVnlsazE3ZTNlaEpwYnFodExkdEctNldzSUhHNmNLMmdUNkgxNUtpSUlhbHJRSjQ3VXRGS0ZvRmV1bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e52f3b75c2e",
+      "title": "Christian Wolf spricht offen über seinen Alltag mit ADHS",
+      "published": "2026-12-03T22:10:00+00:00",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlowRVJETDYteVB0Rk5BU29kNHltdjFLLWROczNRZlVTR19rU1FZUExFM3VIZmZBRUpmeGZuZE5CQUZWTjZsMEtVX3J4MUNCazVXTXJGNUNSbTA4ZzU1ZFVUTWpya0NQS25xODVLNzNBaE9iU0JGczNweU9YLVhISGR0QzFWcGhORjhzWTVFdmlCWGVRTHZaeldBaWFILUtobGgxUEZEQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "191bb48ef6c6",
+      "title": "Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters",
+      "published": "2026-12-02T18:01:17+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce22fddd5d30",
+      "title": "Akne: Mit Antiandrogenen gegen die Hautläsionen",
+      "published": "2026-12-02T03:29:00+00:00",
+      "sources": [
+        {
+          "name": "AerzteZeitung.de",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "methionine",
+              "name": "Methionine",
+              "url": "/drugs/methionine/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            },
+            {
+              "slug": "tocofersolan",
+              "name": "Tocofersolan",
+              "url": "/drugs/tocofersolan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a318d58b9fce",
+      "title": "ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-02T01:00:00+00:00",
+      "sources": [
+        {
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8462e72cc69c",
+      "title": "\"Das war völlig surreal\": Penélope Cruz drehte trotz Verdacht auf Hirnaneurysma weiter",
+      "published": "2026-12-01T21:03:05+00:00",
+      "sources": [
+        {
+          "name": "n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYi1xdzAxQlZRQ3lBczhKZ3lYRmRFSlRHRVFnNVZhY2M5REFISlJDZ0FkUlpNMFVQMWhWR3dncHNtMmhoR3VGZ0ZpeUxicHFybXZFTkJzYm15M1dHbkx4SWJZNUlxQXA5UFBFejkwYmpXWHljSHkwVFExVUo1QjI2QTFEcWRsamVaVjY2T1ZLeFR3eThQR0hOTWZSdC0zTzBtXzBJWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "Hirnaneurysma",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f90d66befbd",
+      "title": "AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand",
+      "published": "2026-12-01T13:08:38+00:00",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary amyloidosis",
+          "keyword": "AL-Amyloidose",
+          "related_drugs": [
+            {
+              "slug": "prucalopride",
+              "name": "Prucalopride",
+              "url": "/drugs/prucalopride/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8142343d311a",
+      "title": "Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.",
+      "published": "2026-12-01T11:36:26+00:00",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "methionine",
+              "name": "Methionine",
+              "url": "/drugs/methionine/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            },
+            {
+              "slug": "tocofersolan",
+              "name": "Tocofersolan",
+              "url": "/drugs/tocofersolan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dff8fe66edd2",
+      "title": "Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden",
+      "published": "2026-11-30T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medinside",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f9bf1d37ce25",
+      "title": "Orexo AB startet zulassungsrelevante klinische Studie zu OX640 zur Behandlung der Anaphylaxie - MarketScreener Deutschland",
+      "published": "2026-11-30T17:09:13+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN0RDclNSajRGd2R2dnVLZjFJMDQ3ZDJTSEVOajJFMEdvM3ZwRU5ZRDlqZUdEamJUYUthRExKTkdoN291UHN4RFNpZ2R1V3pnNUhZeV9sQm5iWUNReklrMDNhckxoWURBbW13S0JlUVFtdFp6NzR0NmdwUXRCZVhHbUhTMXJVdmdlbGVZa0RnRzdfcndUTEdYQ09wUk12cGU4UzJHR2xJR2t3ZmpDNUZ3T0lQQWVzODVkQ0dTUzhTR18xNmRhWllTeWh0NUxLZkZPelk5YTZKSWV0WHBlajB3NGtwRVFpTHBJRDJTZU4yZWo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "Anaphylaxie",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "673f5ea3f917",
+      "title": "Orexo startet zulassungsrelevante Studie zu nasalem Anaphylaxie-Medikament - MarketScreener Schweiz",
+      "published": "2026-11-30T09:06:26+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVTF6RndrWGI1SWJIV1NkSHI2VGlUVGVGMWRQYXlBRERaQ1lUbGZkbGNiZFFEazhvcHM2NUowUnM0T0tBaDNmWjZkbUhrbGt4dzFPNkpFVXViUW80b0lSVXduYWJpN1dhNVU2dkwxaE5teWNfVERvZlB1Ynpva2d6MWdtbHZVcDRsSjN1aWZiWkRYYU8taFpvaGdrTzdaOTlFRFVWSzhzaUUtbWd0SmtwZ194VFFYRVNvN1pGOUpybm9jdzBGLTh3XzM4OVJwWWx4empheEpQdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "Anaphylaxie",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a50f079e52ce",
+      "title": "Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet - MarketScreener Deutschland",
+      "published": "2026-11-30T08:06:17+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "Anaphylaxie",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e3dc97ccf78",
+      "title": "Medizinrecht: Komplikationen anlässlich IAight-Therapie bei Akne inversa, Landgericht München I, Az. 9 O 10292/24",
+      "published": "2026-11-29T12:31:06+00:00",
+      "sources": [
+        {
+          "name": "Anwalt.de",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0xsYy14U1BHQkxwZ1RUd1B1azREWmppNWpDYkI3RzY3bDZvRVhMdzgyM1YwMG1HNEE2Z3pQUmpRbGIzaXdDTGdpUURmMmlINFV4WDJ5QXUxUlAxSDJXd0NnVF9maDJjVmh2VG50THEyY2VnSjVPcVAwdWlEbmM1Z3N6LVp2eW9HQml4ZlBaVm5EMF8xRTk1bUZ0TjYyX0pxZm1HWTBtRjJacU50dEQ5c1ozRjUtZXVpQWxKRklvN3dJLVgzdHZBcWxfRXVSdmJHenVJZWhiam1JNi1VUWtZVFphWGVEODRnU3pGRHVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "methionine",
+              "name": "Methionine",
+              "url": "/drugs/methionine/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            },
+            {
+              "slug": "tocofersolan",
+              "name": "Tocofersolan",
+              "url": "/drugs/tocofersolan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "042ffb47f814",
       "title": "Nach Schlaganfall: Zwei Männer sind jetzt beste Freunde",
@@ -78,26 +1077,6 @@
               "url": "/drugs/dronedarone/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "c67078ce6b1f",
-      "title": "Nasolam© Nasenspray: Midazolam jetzt als nasales Fertigarzneimittel verfügbar",
-      "published": "2026-12-04T09:57:02+00:00",
-      "sources": [
-        {
-          "name": "PressNetwork",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFAzMi1oVFZPb204VjU1MFBxaTlwaDlfd3FFcllOVzg5TllqaG1zUng4dEV3d0ZjM3dJeUhFM1RnZWpNdFJ6ZzNnS1kzLU92U3FoeVlYS1VBWGVlbmxCZ2xEZnozeTlOZ3FLYlQxVmtGOUQ5MFl3YmdwQlFSSEJOYjAyMlFQQVktRE1qdEE5NFo4cHZvVjJJOVVkVW9iaGF0amMw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "midazolam",
-          "name": "Midazolam",
-          "slug": "midazolam",
-          "url": "/drugs/midazolam/"
         }
       ]
     },
@@ -357,56 +1336,6 @@
       ]
     },
     {
-      "id": "a318d58b9fce",
-      "title": "ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-02T01:00:00+00:00",
-      "sources": [
-        {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "77c0e1d553fe",
       "title": "Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer",
       "published": "2026-12-01T08:00:00+00:00",
@@ -472,360 +1401,6 @@
       ]
     },
     {
-      "id": "5c39ac474020",
-      "title": "Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen",
-      "published": "2026-12-04T12:57:32+00:00",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "44dc01b1cb98",
-      "title": "Reizüberflutung: So erging es Marco mit ADHS im \"Forsthaus\"",
-      "published": "2026-12-04T12:30:00+00:00",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ce9b004e6ab3",
-      "title": "Studierende bringen jungen Menschen das Wissen über ADHS näher.",
-      "published": "2026-12-04T10:15:23+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1ZwbVBacEw0bzJTR2pIUzRSajNEZk96WnZlTDdhQlJmWlNtLUhfWHhrdXVqUG1BbllIRjN6RnZRMnZBd1JhN0FCX1FkMHoyRldXeV9VRnhEb2Q2amE3aGZEeWNYamZUMjE3bEZ2YlJWcmpNcHB6Nl9wQS1jUg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a6a24a08a7d2",
-      "title": "Lehrerin mit ADHS: „Ich bin drei Hamster in einem Trenchcoat“ - WAZ | Westdeutsche Allgemeine Zeitung",
-      "published": "2026-12-04T09:28:46+00:00",
-      "sources": [
-        {
-          "name": "WAZ | Westdeutsche Allgemeine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "60b53e6fd31b",
-      "title": "„Immer wieder angeeckt“: Wir-sind-Helden-Frontfrau über ihre späte ADHS-Diagnose - Berliner Morgenpost",
-      "published": "2026-12-04T07:00:00+00:00",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdnpfX05ETS1CZjRNZF9SSVRueVpmR0lZUHpRaVlnMUswSFI5UVA2QzhnbzhNSHE4QWFkWXhWeGEyMVh6eHA2VEdYdy1ZSW9PRUtDTXkwZjE0TVFDRUoyRkx1UkZXZ0tqWjJOaTJXN25hSTZFdHFzSlZOUl9tem5md05wUDhSN0ZvTDg2d0pvWk9VQ2VaTC1oaGtNLUJNdU5FdThNdWd6MkYzdUNjci1uT1lpMVE1eWxOT2JJNkg2YlZ1N2kzbGUzYXFVSzNFV2M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "40a08c0a2a5e",
-      "title": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho",
-      "published": "2026-12-04T06:05:52+00:00",
-      "sources": [
-        {
-          "name": "SciFiScene",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "Alopezie",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "875b560710db",
-      "title": "ADHS-Nachteilsausgleich bringt Kindern laut Studie nichts - Schweiz heute",
-      "published": "2026-12-04T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "Schweiz heute",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5a4d5f7bdef1",
-      "title": "ADHS: Ernährung, Zink und der Schulalltag - Einsiedler Anzeiger",
-      "published": "2026-12-04T00:39:49+00:00",
-      "sources": [
-        {
-          "name": "Einsiedler Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFpNTms1ekg3cUNCYWF6VUwzUjZ2eDA5SnpVV1dVdmdGQXdxUXYzc3NsMHZQOVpmeE1KdlYwRHU1a25KT0J2UUdVT1B5eFNKZXlxOC1lVnlsazE3ZTNlaEpwYnFodExkdEctNldzSUhHNmNLMmdUNkgxNUtpSUlhbHJRSjQ3VXRGS0ZvRmV1bw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "44ea629e6f2d",
       "title": "ADHS: An welchem entscheidenden Merkmal Experten erkennen, ob wirklich eine Störung vorliegt",
       "published": "2026-12-03T22:49:44+00:00",
@@ -833,56 +1408,6 @@
         {
           "name": "WELT",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOWJwYWxHRi1wam0xbHB0UFExVXFaQW11NmtNWW45Z0NxNFEwZk16cFdZZVo2OG9ld2psWnM4ejJSOHJYVkxqWmNSZGZKNy1zbGRXVW5POExmdWpPZFpuUU1SNG5QN2s1VFo3WVFqWUtxMktUOGZjeFhJc1FzY2FaVzhJdjV5dG1aVmUtVXJpcmQ4cXRHOFU0cWd2SXpXOEVlZHdxQWxleU02SFMzeU5pajVBckx2ZndQNlpqRmQwVTMtNzFQZXp6UjFhTFRYSVFzb3MzcXU5SlZ3V0M3TWdjX0F5QlgtSEpqTktLdg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9e52f3b75c2e",
-      "title": "Christian Wolf spricht offen über seinen Alltag mit ADHS",
-      "published": "2026-12-03T22:10:00+00:00",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlowRVJETDYteVB0Rk5BU29kNHltdjFLLWROczNRZlVTR19rU1FZUExFM3VIZmZBRUpmeGZuZE5CQUZWTjZsMEtVX3J4MUNCazVXTXJGNUNSbTA4ZzU1ZFVUTWpya0NQS25xODVLNzNBaE9iU0JGczNweU9YLVhISGR0QzFWcGhORjhzWTVFdmlCWGVRTHZaeldBaWFILUtobGgxUEZEQQ?oc=5"
         }
       ],
       "keywords": [
@@ -970,430 +1495,6 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "191bb48ef6c6",
-      "title": "Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters",
-      "published": "2026-12-02T18:01:17+00:00",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ce22fddd5d30",
-      "title": "Akne: Mit Antiandrogenen gegen die Hautläsionen",
-      "published": "2026-12-02T03:29:00+00:00",
-      "sources": [
-        {
-          "name": "AerzteZeitung.de",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne",
-          "related_drugs": [
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "methionine",
-              "name": "Methionine",
-              "url": "/drugs/methionine/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            },
-            {
-              "slug": "risdiplam",
-              "name": "Risdiplam",
-              "url": "/drugs/risdiplam/"
-            },
-            {
-              "slug": "tocofersolan",
-              "name": "Tocofersolan",
-              "url": "/drugs/tocofersolan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8462e72cc69c",
-      "title": "\"Das war völlig surreal\": Penélope Cruz drehte trotz Verdacht auf Hirnaneurysma weiter",
-      "published": "2026-12-01T21:03:05+00:00",
-      "sources": [
-        {
-          "name": "n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYi1xdzAxQlZRQ3lBczhKZ3lYRmRFSlRHRVFnNVZhY2M5REFISlJDZ0FkUlpNMFVQMWhWR3dncHNtMmhoR3VGZ0ZpeUxicHFybXZFTkJzYm15M1dHbkx4SWJZNUlxQXA5UFBFejkwYmpXWHljSHkwVFExVUo1QjI2QTFEcWRsamVaVjY2T1ZLeFR3eThQR0hOTWZSdC0zTzBtXzBJWg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "Hirnaneurysma",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1f90d66befbd",
-      "title": "AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand",
-      "published": "2026-12-01T13:08:38+00:00",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary amyloidosis",
-          "keyword": "AL-Amyloidose",
-          "related_drugs": [
-            {
-              "slug": "prucalopride",
-              "name": "Prucalopride",
-              "url": "/drugs/prucalopride/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8142343d311a",
-      "title": "Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.",
-      "published": "2026-12-01T11:36:26+00:00",
-      "sources": [
-        {
-          "name": "Heute",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne",
-          "related_drugs": [
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "methionine",
-              "name": "Methionine",
-              "url": "/drugs/methionine/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            },
-            {
-              "slug": "risdiplam",
-              "name": "Risdiplam",
-              "url": "/drugs/risdiplam/"
-            },
-            {
-              "slug": "tocofersolan",
-              "name": "Tocofersolan",
-              "url": "/drugs/tocofersolan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dff8fe66edd2",
-      "title": "Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden",
-      "published": "2026-11-30T20:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medinside",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f9bf1d37ce25",
-      "title": "Orexo AB startet zulassungsrelevante klinische Studie zu OX640 zur Behandlung der Anaphylaxie - MarketScreener Deutschland",
-      "published": "2026-11-30T17:09:13+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN0RDclNSajRGd2R2dnVLZjFJMDQ3ZDJTSEVOajJFMEdvM3ZwRU5ZRDlqZUdEamJUYUthRExKTkdoN291UHN4RFNpZ2R1V3pnNUhZeV9sQm5iWUNReklrMDNhckxoWURBbW13S0JlUVFtdFp6NzR0NmdwUXRCZVhHbUhTMXJVdmdlbGVZa0RnRzdfcndUTEdYQ09wUk12cGU4UzJHR2xJR2t3ZmpDNUZ3T0lQQWVzODVkQ0dTUzhTR18xNmRhWllTeWh0NUxLZkZPelk5YTZKSWV0WHBlajB3NGtwRVFpTHBJRDJTZU4yZWo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "Anaphylaxie",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2ee740352132",
-      "title": "Orexo startet zulassungsrelevante Studie zu nasalem Anaphylaxie-Medikament - MarketScreener Deutschland",
-      "published": "2026-11-30T08:06:17+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFRLVGhuXzFiNy1jRDRZRWMzSUgzV1MwYi1vc3h3NURWdUljcEVWdmgtY2dtVVlaT05SSS1kVlRQaVhyZnU2dFhqdEdoeDJuZFIwRjJFd1R4Mmxfam16VjRINXZObU1JVkRkNGZpZ3ZOR3pJeEFJYzkyaFFXQUt2clJUZWdZRjFGemxzM1VpMVNKcDdzckxleUZUX19LVUpwR3lxNWZPX1QybVZDZXd0dFNSc3NZZC1GREx5UXJGT2VpRllwQ2FwMTN6bmdDczhWb0djTklLUQ?oc=5"
-        },
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "Anaphylaxie",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4e3dc97ccf78",
-      "title": "Medizinrecht: Komplikationen anlässlich IAight-Therapie bei Akne inversa, Landgericht München I, Az. 9 O 10292/24",
-      "published": "2026-11-29T12:31:06+00:00",
-      "sources": [
-        {
-          "name": "Anwalt.de",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0xsYy14U1BHQkxwZ1RUd1B1azREWmppNWpDYkI3RzY3bDZvRVhMdzgyM1YwMG1HNEE2Z3pQUmpRbGIzaXdDTGdpUURmMmlINFV4WDJ5QXUxUlAxSDJXd0NnVF9maDJjVmh2VG50THEyY2VnSjVPcVAwdWlEbmM1Z3N6LVp2eW9HQml4ZlBaVm5EMF8xRTk1bUZ0TjYyX0pxZm1HWTBtRjJacU50dEQ5c1ozRjUtZXVpQWxKRklvN3dJLVgzdHZBcWxfRXVSdmJHenVJZWhiam1JNi1VUWtZVFphWGVEODRnU3pGRHVB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne",
-          "related_drugs": [
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "methionine",
-              "name": "Methionine",
-              "url": "/drugs/methionine/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            },
-            {
-              "slug": "risdiplam",
-              "name": "Risdiplam",
-              "url": "/drugs/risdiplam/"
-            },
-            {
-              "slug": "tocofersolan",
-              "name": "Tocofersolan",
-              "url": "/drugs/tocofersolan/"
             }
           ]
         }

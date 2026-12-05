@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Epinephrine. 3 vorhergesagte Indikationen."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nachrichten zu Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Epinephrine?">
-<strong>Epinephrine</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Epinephrine</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Epinephrine mit de
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
 
 ### [Orexo AB startet zulassungsrelevante klinische Studie zu OX640 zur Behandlung der Anaphylaxie - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN0RDclNSajRGd2R2dnVLZjFJMDQ3ZDJTSEVOajJFMEdvM3ZwRU5ZRDlqZUdEamJUYUthRExKTkdoN291UHN4RFNpZ2R1V3pnNUhZeV9sQm5iWUNReklrMDNhckxoWURBbW13S0JlUVFtdFp6NzR0NmdwUXRCZVhHbUhTMXJVdmdlbGVZa0RnRzdfcndUTEdYQ09wUk12cGU4UzJHR2xJR2t3ZmpDNUZ3T0lQQWVzODVkQ0dTUzhTR18xNmRhWllTeWh0NUxLZkZPelk5YTZKSWV0WHBlajB3NGtwRVFpTHBJRDJTZU4yZWo?oc=5)
 
@@ -47,13 +47,23 @@ Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi8A
 
 ---
 
-### [Orexo startet zulassungsrelevante Studie zu nasalem Anaphylaxie-Medikament - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFRLVGhuXzFiNy1jRDRZRWMzSUgzV1MwYi1vc3h3NURWdUljcEVWdmgtY2dtVVlaT05SSS1kVlRQaVhyZnU2dFhqdEdoeDJuZFIwRjJFd1R4Mmxfam16VjRINXZObU1JVkRkNGZpZ3ZOR3pJeEFJYzkyaFFXQUt2clJUZWdZRjFGemxzM1VpMVNKcDdzckxleUZUX19LVUpwR3lxNWZPX1QybVZDZXd0dFNSc3NZZC1GREx5UXJGT2VpRllwQ2FwMTN6bmdDczhWb0djTklLUQ?oc=5)
+### [Orexo startet zulassungsrelevante Studie zu nasalem Anaphylaxie-Medikament - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVTF6RndrWGI1SWJIV1NkSHI2VGlUVGVGMWRQYXlBRERaQ1lUbGZkbGNiZFFEazhvcHM2NUowUnM0T0tBaDNmWjZkbUhrbGt4dzFPNkpFVXViUW80b0lSVXduYWJpN1dhNVU2dkwxaE5teWNfVERvZlB1Ynpva2d6MWdtbHZVcDRsSjN1aWZiWkRYYU8taFpvaGdrTzdaOTlFRFVWSzhzaUUtbWd0SmtwZ194VFFYRVNvN1pGOUpybm9jdzBGLTh3XzM4OVJwWWx4empheEpQdw?oc=5)
 
 2026-11-30 <span class="news-indication-tag">Anaphylaxie</span>
 
 <span class="news-basis">Bezug: “Anaphylaxie” → ursprüngliche Indikation</span>
 
-Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFRLVGhuXzFiNy1jRDRZRWMzSUgzV1MwYi1vc3h3NURWdUljcEVWdmgtY2dtVVlaT05SSS1kVlRQaVhyZnU2dFhqdEdoeDJuZFIwRjJFd1R4Mmxfam16VjRINXZObU1JVkRkNGZpZ3ZOR3pJeEFJYzkyaFFXQUt2clJUZWdZRjFGemxzM1VpMVNKcDdzckxleUZUX19LVUpwR3lxNWZPX1QybVZDZXd0dFNSc3NZZC1GREx5UXJGT2VpRllwQ2FwMTN6bmdDczhWb0djTklLUQ?oc=5) · [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5)
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVTF6RndrWGI1SWJIV1NkSHI2VGlUVGVGMWRQYXlBRERaQ1lUbGZkbGNiZFFEazhvcHM2NUowUnM0T0tBaDNmWjZkbUhrbGt4dzFPNkpFVXViUW80b0lSVXduYWJpN1dhNVU2dkwxaE5teWNfVERvZlB1Ynpva2d6MWdtbHZVcDRsSjN1aWZiWkRYYU8taFpvaGdrTzdaOTlFRFVWSzhzaUUtbWd0SmtwZ194VFFYRVNvN1pGOUpybm9jdzBGLTh3XzM4OVJwWWx4empheEpQdw?oc=5)
+
+---
+
+### [Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Bezug: “Anaphylaxie” → ursprüngliche Indikation</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5)
 
 ---
 

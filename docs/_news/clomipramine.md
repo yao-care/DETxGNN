@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clomipramine. 8 vorhergesagte Indikationen."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nachrichten zu Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Clomipramine?">
-<strong>Clomipramine</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Clomipramine</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clomipramine mit d
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (17)
+
+### [Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben – Du bist Halle - Du bist Halle](https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Angststörungen</span>
+
+<span class="news-basis">Bezug: “Angststörungen” → vorhergesagte Indikation „Angststörung (anxiety disorder)“ (L1)</span>
+
+Quelle: [Du bist Halle](https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5)
+
+---
 
 ### [Reizüberflutung: So erging es Marco mit ADHS im "Forsthaus"](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
 
@@ -62,13 +72,23 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1
 
 ---
 
-### [Lehrerin mit ADHS: „Ich bin drei Hamster in einem Trenchcoat“ - WAZ | Westdeutsche Allgemeine Zeitung](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
+### [Lehrerin mit ADHS: „Ich bin drei Hamster in einem Trenchcoat“](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
 
 2026-12-04 <span class="news-indication-tag">ADHS</span>
 
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
 
-Quelle: [WAZ | Westdeutsche Allgemeine Zeitung](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
+
+---
+
+### [zuviel Vermarktung, zu wenig echte Hilfe beim Thema ADHS](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [NDR.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
 
 ---
 
