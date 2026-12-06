@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Guanfacine. 7 vorhergesagte Indikationen."
 permalink: /news/guanfacine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Nachrichten zu Guanfacine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Guanfacine?">
-<strong>Guanfacine</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Guanfacine</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Guanfacine mit den
 <p><a href="{{ '/drugs/guanfacine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
 
 ### [Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
 
@@ -58,6 +58,16 @@ Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazV
 <span class="news-basis">Bezug: “Restless Legs” → vorhergesagte Indikation „Restless-Legs-Syndrom (restless legs syndrome)“ (L5)</span>
 
 Quelle: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
+
+---
+
+### [South Park Staffel 11 Folge 8: Ein bisschen Tourette](https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Panobinostat. 1 vorhergesagte Indikationen."
 permalink: /news/panobinostat/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nachrichten zu Panobinostat
@@ -55,6 +55,16 @@ Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYR
 
 ---
 
+### [Kanzler Merz operiert: Gutartiger Tumor am Finger entfernt - Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
+
+---
+
 ### [Blaulicht gegen Tumor-DNA: Photocure-Aktie nach US-Urologiekongress gefragt Neue Studiendaten](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
 
 2026-12-04 <span class="news-indication-tag">Tumor</span>
@@ -72,16 +82,6 @@ Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
 
 Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
-
----
-
-### [Kanzler Merz operiert: Gutartiger Tumor am Finger entfernt - Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5) · [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BZWhwOHcxSGI1eC1zYXlhaFE2bVRJNkRxcFVLNVFFSkc4U2gxWkpzM3N6eGpBeW4wamlKcThqSlNfZw?oc=5)
 
 ---
 

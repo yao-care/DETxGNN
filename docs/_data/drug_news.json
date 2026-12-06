@@ -401,6 +401,18 @@
       "count": 4
     }
   ],
+  "/drugs/fentanyl/": [
+    {
+      "url": "/news/fentanyl/",
+      "title": "Nachrichten zu Fentanyl",
+      "count": 1
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/fulvestrant/": [
     {
       "url": "/news/fulvestrant/",
@@ -452,6 +464,18 @@
       "count": 1
     }
   ],
+  "/drugs/granisetron/": [
+    {
+      "url": "/news/granisetron/",
+      "title": "Nachrichten zu Granisetron",
+      "count": 1
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/grazoprevir/": [
     {
       "url": "/news/grazoprevir/",
@@ -478,12 +502,17 @@
     {
       "url": "/news/guanfacine/",
       "title": "Nachrichten zu Guanfacine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
       "count": 2
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/idelalisib/": [
@@ -561,6 +590,18 @@
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
       "count": 3
+    }
+  ],
+  "/drugs/lacosamide/": [
+    {
+      "url": "/news/lacosamide/",
+      "title": "Nachrichten zu Lacosamide",
+      "count": 1
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/lamivudine/": [
@@ -1090,6 +1131,18 @@
       "count": 1
     }
   ],
+  "/drugs/sevoflurane/": [
+    {
+      "url": "/news/sevoflurane/",
+      "title": "Nachrichten zu Sevoflurane",
+      "count": 1
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/simvastatin/": [
     {
       "url": "/news/simvastatin/",
@@ -1350,6 +1403,18 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/zonisamide/": [
+    {
+      "url": "/news/zonisamide/",
+      "title": "Nachrichten zu Zonisamide",
+      "count": 1
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
       "count": 1
     }
   ]
