@@ -104,12 +104,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Nachrichten zu Carfilzomib",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/cilastatin/": [
@@ -124,16 +124,28 @@
       "count": 1
     }
   ],
+  "/drugs/cladribine/": [
+    {
+      "url": "/news/cladribine/",
+      "title": "Nachrichten zu Cladribine",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
+      "count": 1
+    }
+  ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Nachrichten zu Clofarabine",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/clomipramine/": [
@@ -169,12 +181,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nachrichten zu Cytarabine",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/darolutamide/": [
@@ -193,24 +205,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nachrichten zu Dasatinib",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nachrichten zu Daunorubicin",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -246,24 +258,24 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nachrichten zu Docetaxel",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nachrichten zu Doxorubicin",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/dronedarone/": [
@@ -297,13 +309,13 @@
       "count": 2
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 1
     },
     {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -338,6 +350,11 @@
       "count": 3
     },
     {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 1
+    },
+    {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
       "count": 1
@@ -345,11 +362,6 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -381,12 +393,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nachrichten zu Everolimus",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/fenbendazole/": [
@@ -437,6 +449,11 @@
       "count": 3
     },
     {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 1
+    },
+    {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
       "count": 1
@@ -444,11 +461,6 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -483,6 +495,11 @@
       "count": 3
     },
     {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 1
+    },
+    {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
       "count": 1
@@ -490,11 +507,6 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -519,12 +531,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nachrichten zu Idelalisib",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -616,11 +628,28 @@
       "count": 1
     }
   ],
+  "/drugs/laronidase/": [
+    {
+      "url": "/news/laronidase/",
+      "title": "Nachrichten zu Laronidase",
+      "count": 1
+    },
+    {
+      "url": "/news/sanfilippo-syndrome/",
+      "title": "Nachrichten zu Kinderdemenz (sanfilippo syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/ledipasvir/": [
     {
       "url": "/news/ledipasvir/",
       "title": "Nachrichten zu Ledipasvir",
       "count": 3
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 1
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -631,35 +660,30 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
-    },
-    {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Nachrichten zu Lenalidomide",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nachrichten zu Lenvatinib",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/linaclotide/": [
@@ -690,12 +714,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Nachrichten zu Maraviroc",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/acne/",
@@ -731,12 +755,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nachrichten zu Mercaptopurine",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -799,6 +823,18 @@
       "count": 1
     }
   ],
+  "/drugs/natalizumab/": [
+    {
+      "url": "/news/natalizumab/",
+      "title": "Nachrichten zu Natalizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
+      "count": 1
+    }
+  ],
   "/drugs/nepafenac/": [
     {
       "url": "/news/nepafenac/",
@@ -811,16 +847,33 @@
       "count": 2
     }
   ],
+  "/drugs/ocrelizumab/": [
+    {
+      "url": "/news/ocrelizumab/",
+      "title": "Nachrichten zu Ocrelizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
+      "count": 1
+    }
+  ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
       "title": "Nachrichten zu Ofatumumab",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
+      "count": 1
     }
   ],
   "/drugs/omalizumab/": [
@@ -863,24 +916,24 @@
     {
       "url": "/news/panobinostat/",
       "title": "Nachrichten zu Panobinostat",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nachrichten zu Pazopanib",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/pegaspargase/": [
@@ -914,13 +967,13 @@
       "count": 2
     },
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 1
     },
     {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -1029,12 +1082,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Nachrichten zu Regorafenib",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/remdesivir/": [
@@ -1162,6 +1215,11 @@
       "count": 3
     },
     {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 1
+    },
+    {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
       "count": 1
@@ -1169,11 +1227,6 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -1193,12 +1246,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nachrichten zu Sunitinib",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/telmisartan/": [
@@ -1301,12 +1354,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "Nachrichten zu Vandetanib",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/varenicline/": [
@@ -1328,6 +1381,11 @@
       "count": 3
     },
     {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 1
+    },
+    {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
       "count": 1
@@ -1336,23 +1394,18 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
-    },
-    {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
     }
   ],
   "/drugs/venetoclax/": [
     {
       "url": "/news/venetoclax/",
       "title": "Nachrichten zu Venetoclax",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -1379,6 +1432,11 @@
       "count": 3
     },
     {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 1
+    },
+    {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
       "count": 1
@@ -1386,11 +1444,6 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 1
     }
   ],
