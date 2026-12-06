@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 4 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 5 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 ---
 
 # Nachrichten zu Blasenkrebs (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu](https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5)
+
+2026-12-03
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5)
+
+---
 
 ### [UroGen Pharma Ltd. meldet eine zwölfmonatige Ansprechdauer in der Phase-3-UTOPIA-Studie mit UGN-103 bei rezidivierendem nicht-muskelinvasivem Blasenkrebs mit niedriggradigem, intermediärem Risiko - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYXZaeVJjS0QyOXVJMWhiTmhXY2diUVhfYzlNZWFWOWw4dUVuX1BlS1laWjBEckRoX29hOW9wZWtsVERlaklFR3JEQXd3eGkxaWU3YjRnRG1DRVBPWDFOX2kzdWd6Q003RTRuV0w2NWJCTHVRWWFSZzQ3eFZybTY1TXYxYTk1WElmSXdLcHdRMkd4VTJhN2NpUzVDOElIUVRLWW15VS1KWVZfNXZlTUFSOC16MElwaWo0QnVKbWx5R1BDYjlKekR1dDI2cTlMVnJmb3FRV3BydmE1bUVlMXpfcXB3Um9HRWotanRWR1lyWUNPcmRoRVEtcw?oc=5)
 

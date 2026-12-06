@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-06T12:35:39.211487+00:00",
-  "total_count": 134,
-  "matched_count": 94,
+  "last_updated": "2026-12-06T20:55:36.002550+00:00",
+  "total_count": 127,
+  "matched_count": 95,
   "news": [
+    {
+      "id": "0f394ab5f1d2",
+      "title": "Verhinderung von gefälschten Arzneimitteln und Nahrungsergänzungsmitteln auf digitalen Plattformen.",
+      "published": "2026-12-06T16:37:13+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbU1iX3VKUW1aNUZfdk5YRjVTM1UzbjcwdEFTVklpbjc2Tl91Qm9ZSmVsZmZQdkFUR21ramNIWUFaZFJFZ2ZQOVVkZVJVR1Y3NGVkajQ2YTNEQ3hNdy1SWHUyTXktSE92QjFTejFlQjkwYWRyUTNFdkE3d1Qzd203NXRHSEwxeEwxbHYyWnNRR1ZWUmh0a29n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "8d1b44d7ba3c",
       "title": "Nach fast zwei Jahren Bemühungen gelangt ein lebenswichtiges Medikament für schwangere Frauen nach Rumänien / Jährlich könnten etwa 1,2 Millionen Labetalol-Tabletten importiert werden",
@@ -17,137 +30,66 @@
       "matched_keywords": []
     },
     {
-      "id": "02d24a0ca795",
-      "title": "Novo Nordisk: 450 oder 223 DKK? Kursziele und Ratings der Analysten vor Q3-Zahlen auf einen Blick - Aktiennews",
-      "published": "2026-12-06T07:47:23+00:00",
-      "summary": "Novo Nordisk: 450 oder 223 DKK? Kursziele und Ratings der Analysten vor Q3-Zahlen auf einen Blick - Aktiennews&nbsp;&nbsp;AktienCheck.de",
+      "id": "0c378e0bd8e9",
+      "title": "Hautkrebs-Prävention: Experten empfehlen Verbot von Solarien",
+      "published": "2026-12-06T09:50:43+00:00",
+      "summary": "Hautkrebs-Prävention: Experten empfehlen Verbot von Solarien&nbsp;&nbsp;healthcare-in-europe.com",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc0hpb1FQYUNQbXY4aGo2bk5RWllsRVJ4SHRvRUtTeFhFSmdrX2syallSMHpYdjdEd2ktcTNKTExua2xTUkdDUXBNVDJucm1QWGc0RHVwd0NMd000MXhuWmFTdkU5MVZjU2tpb0hsTWtFekJvXzhoelRsSGdkdEZlM25fZTJuRTZJNEZLS1VNcFJkWktIT2hUM0xMWjZmSm1xRFRKTGRrLXFWNmZabTNhWlBCa0s5eDh3ZWpPTGFTcHRzSVhhbDR3OWlmTEFGenY0Unk4cUNLejRSRDlwN0I5Vg?oc=5"
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWxpb0dnNEpVRWkwcHBGXzhtZWFRbnpjdFBFdS0tYlZiVlJpZ3dRamZTSGV4djhjLUFoVEJwTXplWWdEVGVJdmFLTC1FYzh6Tng3UlYzUkV6a1UwbkphaENock14UHhJQ3otaDZrbjZJRXJGOWlubWp1eWloN016NG9RaG41Q3Ni?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b47f432622f3",
-      "title": "Biogen-Aktie: gemischte Ergebnisse im Multiple Sklerose-Segment? - Aktienanalyse",
-      "published": "2026-12-06T07:09:35+00:00",
-      "summary": "Biogen-Aktie: gemischte Ergebnisse im Multiple Sklerose-Segment? - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOblo0aHphLTYtZ29uUGlscmNyZHZYaEh3eU0xbmw5X1VWR0E1UUk3clQ0VWpuQ2JFRGpQQlRBSS1kcXNQVXE3ZUJFbkdKbEF3dHhVZGd6M0Z6aFZreVhvSWtoYlVHclVpN2dvcnhCd3JzMTRRT0RGN2twQ045bTE4TFFibUJsWkN2QlVjbGhMdUtOc1hQZk5OVzBrVWJ3OWNBN045V2JfRWFhbVkzLWZ3Vl9QNXljN3gtWmdDMVpR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "Multiple Sklerose"
-        }
-      ]
-    },
-    {
-      "id": "03c9beb38b8d",
-      "title": "«Julias Leben ist lebenswert» – Eltern kämpfen um Therapie",
-      "published": "2026-12-06T04:00:00+00:00",
-      "summary": "«Julias Leben ist lebenswert» – Eltern kämpfen um Therapie&nbsp;&nbsp;Beobachter",
-      "sources": [
-        {
-          "name": "Beobachter",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU054alRJb2NNZTlOSlE0REFTaV9CMlk5ZFVuOWEtOUg2Z3BMV2cwTzBlaWs1UFp4TFhXNWc0N2o0T1JzdGtvTEotUDBqbk9IMURUVEhfTFZlVG5kUWJpRlhpTm5QcTduYnpqSU9VN1djNWRRM2YwZ2JwSExJelJqd1hEWEwzMnZlZk5IQVIwU3gwcVA2U3pubHM0cHJFU3RHdlBFMDFfMW9jZXBKU293cGQ1OWQxN0U4eWd2VHhiRTlROFRjcjk3NFI1NjNadw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4c91e277e076",
-      "title": "Medikamentenpreise: Was darf ein halbes Jahr mehr Leben kosten? - Oltner Tagblatt",
+      "id": "1484495f1480",
+      "title": "Medikamentenpreise: Was darf ein halbes Jahr mehr Leben kosten? - Schweiz heute",
       "published": "2026-12-06T04:00:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Oltner Tagblatt",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNlA4bEtVRjhoVldZUWJfazJjZEQ5d0ptQUh2UWFPSVVxTGUzMWJ2dHBjcEtzQkF5SGo5RGVPWHU1UmFUcFBIREpDNmh4QkxpREJhZVp6ZmhSdTJkQlhMY1RMOGZJdE9GVFhBcG9tM25GUmdNbFAzX20tb0xTMHd1ZGxaNjZ6cG1zNGM2bWdBc09UcVhUd2dsOW4ybElsZ2FFMzJqMUdDdUI5Qlp4VlE?oc=5"
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEdPWWRNeGtoTldMVVBwX3pMT3NNZ2drWC11V1hvcVkzLS1rUkFSWlpJajZuVDRmb1dpWkNXU0tJUUl6UW4wZFJtMkRnMG5Ec3VZTEZRcHJMQURkQmRPeGdtR1NzNENGNnRlYjJMRm1MSU5uUXdadkw0anMtSkdSaEFrdEMtUEYwdFk4WTBWekZ0MWx5ZnRnempmY2pIWjE1X1d0OXNFZDhBY2s?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "5dd2e3ebcbc4",
-      "title": "Roche-Aktie kaufen! HAVEN 3 erfolgreich - Aktienanalyse",
-      "published": "2026-12-05T19:45:51+00:00",
-      "summary": "Roche-Aktie kaufen! HAVEN 3 erfolgreich - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "0b81ef477d7b",
+      "title": "Simone Thomalla übers Älterwerden: „Das ist verdammt angenehm“ - Berliner Morgenpost",
+      "published": "2026-12-05T12:00:00+00:00",
+      "summary": "Simone Thomalla übers Älterwerden: „Das ist verdammt angenehm“&nbsp;&nbsp;Berliner Morgenpost",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmRaV3l2Qm1WbFhmXzVnbWFZV2xwaksxTU1fblFlUjF2aVVDSjhKcUhNWUtWc3BRZTJ6TlF5ZzZ6MEVxV3BLVWhJY1dCZWU3dlZLQVAzTXF4eDBqUTBPYmc3ZnRMNWdtYUw0R3dYa2p5UXVMSVB0MENiYW1NSDBVZlA0NndzMEx2amNfZlNkUzhmWlVmQThvRFYwNXF6S1ZzVVE?oc=5"
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2ZRRG5wMXZ3S2NRY3BKRXY5eGtLamdGdGQwOGxIb0pEZ2JieWNWLVRxMUtDaHJBdkhGcmpGbnRBVGl5ME81Rkk0YTR5aW9MR3lkcjFFMFZFREQtMXFpXzJBSklFNzlrazVqY1I4R3Q1ZW8weWtIMDJQSTZpS3FqX3ZjS1dXdFh3elRBcTNuUmFMZV9WS2FBb3B5cGo1T1hEU3B0a1g0ZUpQNktvWm54SGtQS1RqNWU4YWZIUA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "63b4520c9774",
-      "title": "Konzert von Schlagerstar Semino Rossi kurzfristig absesagt – Ersatztermin steht bereits fest",
-      "published": "2026-12-05T16:38:27+00:00",
-      "summary": "Konzert von Schlagerstar Semino Rossi kurzfristig absesagt – Ersatztermin steht bereits fest&nbsp;&nbsp;Merkur",
+      "id": "381367d764bf",
+      "title": "Krebsstatistik: Wo in Deutschland Nachholbedarf besteht",
+      "published": "2026-12-04T17:03:46+00:00",
+      "summary": "Krebsstatistik: Wo in Deutschland Nachholbedarf besteht&nbsp;&nbsp;FAZ",
       "sources": [
         {
-          "name": "Merkur",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3lOQmpUemhaT1F4M1UtUk50YlRwdW9jbVBYb1lUdnlQTkNNQ01Xel9aUFNRUTFBUmU1ZFRDaC1tQzBGaTVyU2F0aHF5Z21kOGNFaUp6bDA2RUJPRnRMNlRqTDlpUnBBbVlfYzg1MmFOaUNkSkZxcU45X05adnJWS1c1TGJ2bndPb3Y5cm9PdUVmSkxwbkh1ZjV5c3U5V3BNQmNlRXJQNmxwQQ?oc=5"
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjYwU1p3ZHBUTG55TDdydHpZUHZQMmhobDI4ck5jdDg4UURKWUZzLUl4OVNoZnpsaWoxcVdlZzV0eEJWTHZGdHlnMkgwcm9seUUxNUFrZFFnSUMyckhsQmtac1VSczNWa0VNUFEwYUpDYm16aGU4Q1h1N29WcjJfcC1NUV9ZMndIOUJhSHltRUxsNmlCeTlMRkZTeTd0LWlpakxiS2FlWXVZNi1HSWN5MGR4ckYzQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "63234029dbcd",
-      "title": "Novo Nordisk: Hohe Erwartungen des Marktes nicht erfüllt - Aktienanalyse",
-      "published": "2026-12-05T14:43:39+00:00",
-      "summary": "Novo Nordisk: Hohe Erwartungen des Marktes nicht erfüllt - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "4989260f19c2",
+      "title": "Johnson & Johnson-Aktie: Erda-iDRS erreicht Phase-III-Endpunkt - AD HOC NEWS",
+      "published": "2026-12-04T16:55:59+00:00",
+      "summary": "Johnson & Johnson-Aktie: Erda-iDRS erreicht Phase-III-Endpunkt&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONE1FY0RrU0Utc3d2VFYtcmZVZk9XcFpnVDd3NHJEWTRWUDFRSy0wOWhlWkFiUVV3V3BpTW5hX0VMdmJTZl92dHUxS0FSYm5QVG5wcDhwd1pkSmJ5c0dOaE10NVgwb3dCVWoyZzQzWTNLemN0Z2tXS1VDR0NUTXJhRUxCTkJhdWY5OGNETVdsZGFmSW4zaF9fRUJvcnRSaFFaUGtvTjIyLXFkT2tXOEJKVmNnUXlXUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d3eb757428c5",
-      "title": "Sonntagsvorlesung in Freiberg: Was gegen Schulterschmerzen hilft - Freie Presse",
-      "published": "2026-12-05T14:00:00+00:00",
-      "summary": "Sonntagsvorlesung in Freiberg: Was gegen Schulterschmerzen hilft&nbsp;&nbsp;Freie Presse",
-      "sources": [
-        {
-          "name": "Freie Presse",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWFoZk1tU2R1cUhKbFY2SVUyN0U1ZEdITzlmWDVjYlVpVW95enI3NUlJZ2N5dUFmMlUtU0JkQkpHZVU5aGNIZjBMQXJiRTJLQnA4T3dFbkJwM3BfNVRlZDJTWW0tWGxRR1hvcl9ULVV1b014djNVeHRROWlwREcxVVBMUjBDR3N1TV9wME5UTjZjLTJRZVdNeTFKbndhVjNfZnVWZndGTmRqcHpCWWxmYkx2RUZ1dzZWMjhlLTVmR1NyQXNoQ2ZZZQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e4af2d60140a",
-      "title": "Mandeln ganz oder teilweise entfernen? Was eine neue Studie zeigt",
-      "published": "2026-12-05T07:55:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazU0SkdseW1GUEFMOXpUUUprQllLYjE3UDQzZDN0cy1yTmtxc3pILWxsUDVBeVRSdDhpZnp0VlVEeTN4LVI2QlBQR1lvWnlidkJqYlJyMkVBVkE3N2xtbGIycGtFTFZsMXd4cm9DY0p4QWFiTHhRS1lCTlVuenotdlQ1a0pjaUNLWExaOE13NldJVks1dFRZc2R3YTBZcC1wT2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c8df329109b3",
-      "title": "Placebo sagt Wien-Konzert wegen Krankheit ab",
-      "published": "2026-12-04T17:58:51+00:00",
-      "summary": "Placebo sagt Wien-Konzert wegen Krankheit ab&nbsp;&nbsp;vienna.at",
-      "sources": [
-        {
-          "name": "vienna.at",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEpNNFhBTEROVUdtek9odUZJYkVMV3pUblZ6a0RMNTdvQlZUMWJSUndXV3RSc3RTNWotcG1QLVc2d0hNamFYcy03ZWlXaGxQRWFRYTlsXzdiVm1yV3AwQ3pGcGFhMkVHOG05ejJzaDFqRk9sZklqWmlqNGR0ZHVoV1VNTXo?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMzc1R0JNeERSbzdTNTZCbWVndUxwYmlXdURHYmhDODBQd1NUY1k0cTdXTlhjLTgxQnV6YUp0Q21Da1lVZDhncEdYQ284MG1RV204OUhrTndKampGNFdweUhvS1FfQWNVNFlQc293V1ZWNUY2T3R2ancwUDM0TEpZUFltNEVRSGMxdHdtZ28wcDBtWVM4b3dicDlWRXVZa0k3cll1Q3J1NmFvQUV3cHN1VWE0VDg1ZmFLTVFaVGJXYw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -166,14 +108,14 @@
       "matched_keywords": []
     },
     {
-      "id": "960bec6a9d28",
-      "title": "Fokus Fürth: Fürther Christkind Joanna Toombs in weihnachtlicher Mission - Franken Fernsehen",
-      "published": "2026-12-04T12:22:00+00:00",
-      "summary": "Fokus Fürth: Fürther Christkind Joanna Toombs in weihnachtlicher Mission&nbsp;&nbsp;Franken Fernsehen",
+      "id": "3c9bef2a3353",
+      "title": "Heino Ferch über düstere Seiten des Lebens: „Man muss an das Gute glauben“ - Berliner Morgenpost",
+      "published": "2026-12-04T12:16:02+00:00",
+      "summary": "Heino Ferch über düstere Seiten des Lebens: „Man muss an das Gute glauben“&nbsp;&nbsp;Berliner Morgenpost",
       "sources": [
         {
-          "name": "Franken Fernsehen",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWnVVR1lJVWVHQklfaVRxZkFvTUhDZGVrc01aaFh3Y28zY3RDMEI1cWcwaHFTRHdxZmM2bmdlTm55ejNuY0lhMjc2T0FVWlBjMmNHU1NTbkVBUEIzbElaLWxoMkF2VkJUbjZjQlQwRkpmTk5haUtOTHUtLWk4VXozWVBjRWFTSVRKUGd1aXEzMUZ3TXh6enNYLVRINFJYWlltOVNsTXFheUs0dDdUcUVpR3IydjR1STJmcUdJcEVB?oc=5"
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkd0T2l6X3prc0VlVklEa2JKek5ZcU44YVdCbzNLd051T2FtcVBSdDBFSEJlb1BNN0dGaGN3dW9VMDBBOEpVU0dfT2pmMFFuWTQwSmNPLWxvSXpOUzhDdUhkbHZTRWtENXhueGl5aWdCQjAxUmN4aHJZcEZPM1VNYzRrNkNHNExrS2Jhb2MzbHdWRW1VYnBlVk5HMmVZUURwRjJ2c2VfY2VVVVdjZEJPa1FnejgzZkNLeTQtYWpSbnFIQ2I4ZDNsUWVORQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -231,34 +173,27 @@
       "matched_keywords": []
     },
     {
-      "id": "cde7bbcda4ed",
-      "title": "Süßstoff kann Darmbakterien beeinflussen: Ein Antidepressivum verstärkte den Effekt",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "",
+      "id": "f65dfd290a07",
+      "title": "Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu",
+      "published": "2026-12-03T22:19:32+00:00",
+      "summary": "Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYUdKMXdYQm9oelNyc0xiVEZ0UERia1FIS1dzLTlqUDBKbndwSGFaVWpiYVo2TFVUbFNxX3NOUFlsZjdXZ2hjdVhXVnYycmR0eTNJeG85MF9iUTVXNFhrV2VyNDhVSDMyU0JHZmFLN01OWlN0aXJsdDFhb2xVRFpNT1hwZ3F6eXgwUkFmNlVXZklmS191Q0ZKMzFIOTdkS0RsUkttNHBiVlR5Q1FYNHJFY2QzSG9QMlpIRGxGODF3?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f16877cb075e",
-      "title": "Die Zahl der Fälle von Brustkrebs, der nicht als Knoten beginnt, nimmt zu.",
-      "published": "2026-12-03T21:45:00+00:00",
-      "summary": "Die Zahl der Fälle von Brustkrebs, der nicht als Knoten beginnt, nimmt zu.&nbsp;&nbsp;KOHA.net",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "KOHA.net",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVRBYUpObFlnN1pTTVJ1UUtVX0NrRlVLSXAwZGFMTnVzVU9qRHlLcTBuM29rOWYtaGJnTjNMaFAzZU1Xc0xZMms3NDF6OGFpbXIxbWhLN05lMk90UjYxWGhMblZ5bXIxemhuQnhfQlhhSzhTWjhwWFJfQlBzeWdGSWdNQWY2MmR0Zkh6Y2dLdG5lR2w1VXUzQXVERDZPOXg4SFRJRFI4UWFpTUkxNGdv?oc=5"
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
-      "id": "7f5340b562cb",
-      "title": "Erschwinglicher Schutz Hoffnung auf einen Durchbruch in der HIV-Prävention in Afrika",
+      "id": "4c0b808af4d7",
+      "title": "Hoffnung auf einen Durchbruch in der HIV-Prävention in Afrika",
       "published": "2026-12-03T15:18:12+00:00",
       "summary": "",
       "sources": [
@@ -296,75 +231,56 @@
       "matched_keywords": []
     },
     {
-      "id": "5ba11bbc5c31",
-      "title": "Welchen Überlebensvorteil übergewichtige Darmkrebs-Patienten wirklich haben - Ärzte Zeitung",
-      "published": "2026-12-03T06:48:00+00:00",
-      "summary": "Welchen Überlebensvorteil übergewichtige Darmkrebs-Patienten wirklich haben&nbsp;&nbsp;Ärzte Zeitung",
+      "id": "cf5bde69def5",
+      "title": "Überraschung bei Promi-Tischtennis-WM: ProSieben holt Karl Lauterbach an die Platte - Berliner Morgenpost",
+      "published": "2026-12-02T15:13:42+00:00",
+      "summary": "Überraschung bei Promi-Tischtennis-WM: ProSieben holt Karl Lauterbach an die Platte&nbsp;&nbsp;Berliner Morgenpost",
       "sources": [
         {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmxmZWRaWHlwRU5uLU9paDVaSUExS191THg4dEVDV0JlVHRKTVEwNDlRQnlDNmVvQ1VsbGFOejdtbk8zWGROeFNJWWxHa1RjT1R0aEdZV282VFFQR3BJZkJONDRBbGxUZ2xoeTFMbVdiTWZYYTNfNkFxQzlyRDdzRThjUEg3ejM0NnlhdER1eFdfQVRWMm4yUTJYX0M4TE9p?oc=5"
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQmtrUWxHUkRSZlNUcmVKRHA0V194MVVwMC1lMUhBLUozM3NkRTgyLVB4VEtOZXJjQTA5Z013Ti1nZ18teWo5a0RteWo2T2xabFc0TktHMThzYUFrZXBMMXp3cW5PNXd0b2thR1VEX0ZNZHhDOFNQN2JmVC0zbkZlWV94bzJGemRoN1pUUzVWVVRPRzVCWU84MjhJWEhEamdPOTk4WGZWX1NDS19LT1JicHNtVmxkcGk2eWpPQ1B3Wm1NblZoOWR2Qy14NVl2UndkZWp4OTdFVQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f46d7be046ae",
-      "title": "Schwerbehinderung: Trotz bleibender Einschränkungen kann der GdB herabgesetzt werden - Gegen Hartz IV",
-      "published": "2026-12-02T18:36:45+00:00",
-      "summary": "Schwerbehinderung: Trotz bleibender Einschränkungen kann der GdB herabgesetzt werden&nbsp;&nbsp;Gegen Hartz IV",
+      "id": "3c5c8391dcea",
+      "title": "Moritz Bleibtreu: „Das ist das Wichtigste, was man einem Kind mitgeben kann“ - Berliner Morgenpost",
+      "published": "2026-12-02T14:30:57+00:00",
+      "summary": "Moritz Bleibtreu: „Das ist das Wichtigste, was man einem Kind mitgeben kann“&nbsp;&nbsp;Berliner Morgenpost",
       "sources": [
         {
-          "name": "Gegen Hartz IV",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT2pUMXNmOUxlRmxMNGtWQXNHOVBmREhXSDYxSEFLdHhMSldzcHZDdXJMQ3NxN18xR1BsYWQtaUxFUWpPc1Brb3YtbHZhcGJDMER2OHhRejFSem5vZU45akg0LThCeXEzVUVaVkViWlZwVFBFaTBPclUtUk9DY0NwcnhJcWtxWF9PbUtfSUlpWTJNTWJUME1FdC1GaWotSzlGcUFFSnJ5MjJSNzBlSXFCc0M4VjV6Smc?oc=5"
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlU1VHZfTkdDVjl0emJXd1dmcGE5cDR3OXRnaVpVT0RXWGdTb1J6R1RnWFFESURjMGloeUc3XzFJZUJEWTgteXpCWDJpTGItVlJKVXkzcXVkMHFvblBhMnMxdi04c1hWX1o3VnZHOE5KS2tvc2Uzd3lHRFhSSklRTDlIVEFjbnR2LXJjYTM5aEJuOEcwUndkUXU2aE9CUlo0bi1IUHZhR3NjQkJOdWUtX1NkUTlZMUJEbUVmaUFOV3EtUm03bWdIYw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "9483ac84ab37",
-      "title": "Frau nimmt die traurigste Katze aus dem Tierheim mit nach Hause: Was dann passiert, ist herzerwärmend",
-      "published": "2026-12-02T09:43:59+00:00",
-      "summary": "Frau nimmt die traurigste Katze aus dem Tierheim mit nach Hause: Was dann passiert, ist herzerwärmend&nbsp;&nbsp;TAG24",
+      "id": "189e52493dae",
+      "title": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein",
+      "published": "2026-12-02T04:31:42+00:00",
+      "summary": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein&nbsp;&nbsp;SWR",
       "sources": [
         {
-          "name": "TAG24",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX19yd3B0cVo0bnhETXB4amRVUkZyaTIyaEZXX2NGRk5JQjN2NXJ0eFVPOTc4SGZMY3B4dy1zZnN0aXJndmtyTmI4SmlxWnhSMnlvUF9LTlhiSlAwSlRSdUNZbkZnQkN2enpPNkJPQTlLcmJaSHNFdzdPYzZpMFY0N0tqV1ltcW5vTVZNZWppX0FHSGZpakdUWk80NXFFWk5PQXJJWjFtMDBRQXE0cWxJQy1RU0tXQmtjMk1UeHNlblZ2RTlrLU1hRFg5U1NDSWZMbFNIMmI2b1cyRzVWN2NVWVFR?oc=5"
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM21QS1VCU2xsbXFCMjY1cExxbmtsOGFHYWdIeUhlR003RGhndDZoR0dHV2RZTlpnUmlsU2Q2RTV1eWs5VkR5VW4tZW9XS2t0VWlpVS13M1lBQmxldGREU01kRUx2Q0VRMDVQLTFpRWYyN1dXa3JRSDl1SEJETzdiRUhGQWlOVnVOYnozOE96RUo3VVdPNjhOS05waS1ZdFgtMkh5M3RLbmhrR0Y2R3VZcENHVXZhZGo1NXVIdTBkR1JVWG4t?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3fc6e9389684",
-      "title": "Wie geht es Manfred Bender mit seiner Krebsdiagnose?",
-      "published": "2026-12-02T08:10:00+00:00",
-      "summary": "Wie geht es Manfred Bender mit seiner Krebsdiagnose?&nbsp;&nbsp;Newsflash24",
+      "id": "3e6de6e21806",
+      "title": "Jeanette Hain und Sohn Jonas über gemeinsame Auftritte: „Es gibt ein paar Ideen“ - Berliner Morgenpost",
+      "published": "2026-12-01T16:00:00+00:00",
+      "summary": "Jeanette Hain und Sohn Jonas über gemeinsame Auftritte: „Es gibt ein paar Ideen“&nbsp;&nbsp;Berliner Morgenpost",
       "sources": [
         {
-          "name": "Newsflash24",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUZpVGljbnlRQUt5a2hYeENlM1owUDlNcmY2LXdpTnU0bDBoTHZpVWtuMGVKa0UxVzc4SnhjUWNLTmpCQ2ZJZWJMdlZDbnFyZm5DaldjZno4YU82VG5YZFhjTjNnUWZ6WlJFcjRXNV83NFByb281MkRvTVpzMEVsTHRzcjJIck5QemN5ME1B?oc=5"
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVZ1RGJhc0V5VDRjT2tqUXdoeVFNX21fRW12Tmg3bTV5MkotTklGT090RHlZRHFiNXFJVmExZW9wRXZ3cnFPRTc4ZTJxT2RNTk1KQzlDZnNxUHFIeGtyX3Q0cl9qbEIzd1AyTmF3SmhtdDNrOE44OEI1Vmx4eXVRTnBHRmNXNnpSWktDNDUxdFBwdGxhZ1Z5dW1YZWxEcThzSTB3M0dB?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "ef71c670928d",
-      "title": "\"Glück im Unglück\": Ex-Bayern-Profi Manfred Bender an Krebs erkrankt",
-      "published": "2026-12-01T17:23:10+00:00",
-      "summary": "\"Glück im Unglück\": Ex-Bayern-Profi Manfred Bender an Krebs erkrankt&nbsp;&nbsp;T-Online",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGhRam03NkFXTXg2b1lkZk1fNlhtYi1vUjB6TS11XzZHSWpuQ0s0T2xmU0hwc05nX1BsRi1EeG5wTjE5YWZjY1RWSGoxTnViUl8zVW9KWG41RlNhanNndkdqR084TDFUVWxfb1QyeDBBVUloQzZ1S0VfbjU4SlRBN0FpVEh5R0hNX0JERGJTckJINTZRTW55QzNsaG0wSW81c2RCYksza3hucGRqMXAyVmoxU3RwWUdNQUsteVpHa0pXUDBFb1E?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
     },
     {
       "id": "705dfb43dd25",
@@ -391,25 +307,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "29a443f9ec2c",
-      "title": "Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.",
-      "published": "2026-12-01T12:56:06+00:00",
-      "summary": "Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B"
-        }
-      ]
     },
     {
       "id": "303744464daf",
@@ -464,91 +361,14 @@
       "matched_keywords": []
     },
     {
-      "id": "837697e4529d",
-      "title": "Neuer Durchbruch bei Leberkrebs: Therapie verdoppelt Überlebensrate nach 6 Jahren - Frankfurter Rundschau",
-      "published": "2026-11-30T19:02:00+00:00",
-      "summary": "Neuer Durchbruch bei Leberkrebs: Therapie verdoppelt Überlebensrate nach 6 Jahren&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "44f6e22ad34f",
+      "title": "Jonas Deichmann startet Weltumrundung: „Alle Zutaten eines großen Abenteuers“ - Berliner Morgenpost",
+      "published": "2026-11-30T15:00:00+00:00",
+      "summary": "Jonas Deichmann startet Weltumrundung: „Alle Zutaten eines großen Abenteuers“&nbsp;&nbsp;Berliner Morgenpost",
       "sources": [
         {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUVIySzNwY0d1ZlpVcjVCLW9ORDA4RDNWUU93N1FsbXB2dlRIWE9XLUxOOVJRV2dqSkFYcFN4bEJaRnNscGpNTVZVMjFHZi1TUzlILWJuUU1pdDktRi02VTE0TTlLZlhZWTQwUGpiT2t6QllyLXhDNjNUaFByRnhtNDZ0dnQ1dE95ckVUUVdVSS0zOXk3RVBJMTBaOFdvWXJBVHhpQVp2WjdzZ2o0WnFmUUNCZFhrbFBGcld0aUFn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ffa89937b48c",
-      "title": "CLN2-Kinderdemenz: „Wir saugen jeden Moment mit ihnen auf“",
-      "published": "2026-11-30T17:49:51+00:00",
-      "summary": "CLN2-Kinderdemenz: „Wir saugen jeden Moment mit ihnen auf“&nbsp;&nbsp;BILD",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPczlCa21WenRzSDdIZnlkMU1OU19KMlpYYTd3dHRER3hhbkJBdGJKYzR2YWVqdnRjdUw3WXUzS3FDa185b09ibGJ0Mjk1VnF4cllrTllJdEd2TV9NOGctY3hZajlsUE55U2V6a1JDeWRjb2RtcVhvLVcxLUpNTW9wcGhEaWtIQTNjVHNJTmFmREpCb19MN0E5cDV6Yy1QV2hJZ3hfNm1Ec1NvU3hrRE45bTF1NHJPR1hPbXpOUnNzX251SlJV?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "sanfilippo syndrome",
-          "keyword": "Kinderdemenz"
-        }
-      ]
-    },
-    {
-      "id": "bb86c4d23ca6",
-      "title": "Pfizer Aktie: FDA kassiert die Oxbryta-Zulassungen endgültig ein - Börse Express",
-      "published": "2026-11-30T14:04:08+00:00",
-      "summary": "Pfizer Aktie: FDA kassiert die Oxbryta-Zulassungen endgültig ein&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaGtCemh5Vzc1RjJLTWpYTFhYdHpUN3ZKRng5T0N5RktuUEdYVUlwUWFlNWV0MVpDaVN3TFFoZXRDVDdHMHlBZGwtRFhlNndBNFVGVXJtWHRpWE5HOHpaelNxc2I0a2Nna2VqQS1XTWN2WGwtLS1LMnpVQm43NFpLbEVvMm1WLTNmSUhDMkpUZ2phM3dvZGQxWmZNRWJKT0o2c19rTUt2N0lnZ1pNSkVaZ0xyR093bkk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bf872c0dbc40",
-      "title": "Novo Nordisk Aktie: EU-Kommission gibt grünes Licht für FREHEMGO",
-      "published": "2026-11-30T13:25:08+00:00",
-      "summary": "Novo Nordisk Aktie: EU-Kommission gibt grünes Licht für FREHEMGO&nbsp;&nbsp;Finanztrends",
-      "sources": [
-        {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGZQUU1nbFRMMmQwZUhGRzhrOUlmY09rcThCZTRSM2FIZFN6RUNaSWZNX3F4YXNyRGJTNkVTOE1FaWhuSXNKOHIxRWpiTzQ3QVdEMFQyVk9GYVFBVUZZMi1BT3libmdVSDZQUmRfVnZyZTJMY2Nid3JYTVFOMFdVZDFON1NEc0tuWF80VUw0dVJfek81bDlRUk1oQ19wc1ljVFhz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "abae5a8dc90c",
-      "title": "Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs - JOURNAL ONKOLOGIE",
-      "published": "2026-11-30T11:00:59+00:00",
-      "summary": "Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs&nbsp;&nbsp;JOURNAL ONKOLOGIE",
-      "sources": [
-        {
-          "name": "JOURNAL ONKOLOGIE",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Onkologie"
-        }
-      ]
-    },
-    {
-      "id": "67425d13fcaf",
-      "title": "Formycon: Neuer FYB206-Partner für Brasilien und Mexiko",
-      "published": "2026-11-30T07:28:24+00:00",
-      "summary": "Formycon: Neuer FYB206-Partner für Brasilien und Mexiko&nbsp;&nbsp;4investors.de",
-      "sources": [
-        {
-          "name": "4investors.de",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11Wk1RcUE4NThuY1pSaVBIbHBkNlowNHpoTkdkM3A0dHNSNko0NW9KZGVkRGxPUFY1S2JJVGNDTTk0Y20wNFlxbkRHczlXMmZ3ZTZNckZwOWo2SHRtN3FqTm42OXJZUHVBcC1ILVVidHRBNEtSNlZycUtibkw?oc=5"
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSURqclAxUjVXU1F5SVNOYVc5RnoyZU8xSm5oazRaYzdmX3BWSkFzcU5ZZ0luVkJXdFRHYVdhcDUxY2d5Q1BaTTFNRjJydEx2bUxaRFJzeFBWWXpfaWYxNXBUcTJ6bEZUWktuSGNxS0ZRaTR3UUtXZHhfVzVfdWVIeTNJc3h4SmZqckpVWWNOQ3E3UFAxbE1DLXU1T3lwRVpGcGZmakdib1VuSkd3UGF0N0VTN1RRYnA1T0Z3b1JubFd3bkt3YXFoZWxR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -617,6 +437,101 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "b47f432622f3",
+      "title": "Biogen-Aktie: gemischte Ergebnisse im Multiple Sklerose-Segment? - Aktienanalyse",
+      "published": "2026-12-06T07:09:35+00:00",
+      "summary": "Biogen-Aktie: gemischte Ergebnisse im Multiple Sklerose-Segment? - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOblo0aHphLTYtZ29uUGlscmNyZHZYaEh3eU0xbmw5X1VWR0E1UUk3clQ0VWpuQ2JFRGpQQlRBSS1kcXNQVXE3ZUJFbkdKbEF3dHhVZGd6M0Z6aFZreVhvSWtoYlVHclVpN2dvcnhCd3JzMTRRT0RGN2twQ045bTE4TFFibUJsWkN2QlVjbGhMdUtOc1hQZk5OVzBrVWJ3OWNBN045V2JfRWFhbVkzLWZ3Vl9QNXljN3gtWmdDMVpR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "Multiple Sklerose"
+        }
+      ]
+    },
+    {
+      "id": "ef71c670928d",
+      "title": "\"Glück im Unglück\": Ex-Bayern-Profi Manfred Bender an Krebs erkrankt",
+      "published": "2026-12-01T17:23:10+00:00",
+      "summary": "\"Glück im Unglück\": Ex-Bayern-Profi Manfred Bender an Krebs erkrankt&nbsp;&nbsp;T-Online",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGhRam03NkFXTXg2b1lkZk1fNlhtYi1vUjB6TS11XzZHSWpuQ0s0T2xmU0hwc05nX1BsRi1EeG5wTjE5YWZjY1RWSGoxTnViUl8zVW9KWG41RlNhanNndkdqR084TDFUVWxfb1QyeDBBVUloQzZ1S0VfbjU4SlRBN0FpVEh5R0hNX0JERGJTckJINTZRTW55QzNsaG0wSW81c2RCYksza3hucGRqMXAyVmoxU3RwWUdNQUsteVpHa0pXUDBFb1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "29a443f9ec2c",
+      "title": "Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.",
+      "published": "2026-12-01T12:56:06+00:00",
+      "summary": "Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B"
+        }
+      ]
+    },
+    {
+      "id": "ffa89937b48c",
+      "title": "CLN2-Kinderdemenz: „Wir saugen jeden Moment mit ihnen auf“",
+      "published": "2026-11-30T17:49:51+00:00",
+      "summary": "CLN2-Kinderdemenz: „Wir saugen jeden Moment mit ihnen auf“&nbsp;&nbsp;BILD",
+      "sources": [
+        {
+          "name": "BILD",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPczlCa21WenRzSDdIZnlkMU1OU19KMlpYYTd3dHRER3hhbkJBdGJKYzR2YWVqdnRjdUw3WXUzS3FDa185b09ibGJ0Mjk1VnF4cllrTllJdEd2TV9NOGctY3hZajlsUE55U2V6a1JDeWRjb2RtcVhvLVcxLUpNTW9wcGhEaWtIQTNjVHNJTmFmREpCb19MN0E5cDV6Yy1QV2hJZ3hfNm1Ec1NvU3hrRE45bTF1NHJPR1hPbXpOUnNzX251SlJV?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sanfilippo syndrome",
+          "keyword": "Kinderdemenz"
+        }
+      ]
+    },
+    {
+      "id": "abae5a8dc90c",
+      "title": "Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs - JOURNAL ONKOLOGIE",
+      "published": "2026-11-30T11:00:59+00:00",
+      "summary": "Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs&nbsp;&nbsp;JOURNAL ONKOLOGIE",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie"
+        }
+      ]
     },
     {
       "id": "6c35adabbcd9",

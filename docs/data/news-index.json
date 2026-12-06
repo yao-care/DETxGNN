@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-06T12:35:39.316917+00:00",
-  "count": 94,
+  "generated": "2026-12-06T20:55:36.039190+00:00",
+  "count": 95,
   "news": [
+    {
+      "id": "f65dfd290a07",
+      "title": "Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu",
+      "published": "2026-12-03T22:19:32+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b47f432622f3",
       "title": "Biogen-Aktie: gemischte Ergebnisse im Multiple Sklerose-Segment? - Aktienanalyse",
