@@ -100,6 +100,18 @@
       "count": 1
     }
   ],
+  "/drugs/caplacizumab/": [
+    {
+      "url": "/news/caplacizumab/",
+      "title": "Nachrichten zu Caplacizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/hemophilia/",
+      "title": "Nachrichten zu Hämophilie (hemophilia)",
+      "count": 1
+    }
+  ],
   "/drugs/carfilzomib/": [
     {
       "url": "/news/carfilzomib/",
@@ -328,6 +340,18 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/emicizumab/": [
+    {
+      "url": "/news/emicizumab/",
+      "title": "Nachrichten zu Emicizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/hemophilia/",
+      "title": "Nachrichten zu Hämophilie (hemophilia)",
       "count": 1
     }
   ],
