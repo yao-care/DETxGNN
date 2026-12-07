@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Meropenem. 7 vorhergesagte Indikationen."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-07
 ---
 
 # Nachrichten zu Meropenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Meropenem?">
-<strong>Meropenem</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Meropenem</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Meropenem mit den 
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an - Börse Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Borreliose</span>
+
+<span class="news-basis">Bezug: “Borreliose” → vorhergesagte Indikation „Lyme disease“ (L5)</span>
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5)
+
+---
 
 ### [Valneva Aktie: Die Entscheidung über den Borreliose-Impfstoff rückt näher](https://news.google.com/rss/articles/CBMifEFVX3lxTE9OQmE4NEFyalpxa3BMcS1obWxiZzEtT1huQzNHUGoxWXhpWnlTN2pjb0gtTzF0SUhMUVlYemplWmRVckVSNVNQNEZxOUZHRjN6Q3Q5ZHp4eDBfb3FWamZwUk9oc0dOeGFVTkRpTG9KRkltVzNObDdNekMwSVA?oc=5)
 

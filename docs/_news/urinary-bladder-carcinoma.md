@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 5 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 9 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nachrichten zu Blasenkrebs (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (9)
+
+### [Johnson & Johnson Aktie: Blasenkrebs-Implantat schlägt Chemo - AD HOC NEWS](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2h3SW5KbnBCczJQRVNIVURvR2hoRzJGSDB0SzlTQlpIVlYtLWEtc3FnMXV5M0FWWWoxa01Hbjc3UkpoV240QTJHelk4ZGhNcFdxcTVsd1RLaUZpRDZwVHd3N2dzdGtHZnNrT3hIVkl2U3hlQ2EyTmR2NTB6Z1dLdHBVNFNZZVVEaXhDU2p1NnZiM2FBaHh4dU9OU3VzTXB6Q0o4d05QUW5BYzh6a0V0QlZzZktIYVdNVzN2enFJZFU5Wml3VGtHb25n?oc=5)
+
+2026-12-04
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2h3SW5KbnBCczJQRVNIVURvR2hoRzJGSDB0SzlTQlpIVlYtLWEtc3FnMXV5M0FWWWoxa01Hbjc3UkpoV240QTJHelk4ZGhNcFdxcTVsd1RLaUZpRDZwVHd3N2dzdGtHZnNrT3hIVkl2U3hlQ2EyTmR2NTB6Z1dLdHBVNFNZZVVEaXhDU2p1NnZiM2FBaHh4dU9OU3VzTXB6Q0o4d05QUW5BYzh6a0V0QlZzZktIYVdNVzN2enFJZFU5Wml3VGtHb25n?oc=5)
+
+---
 
 ### [Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu](https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5)
 
 2026-12-03
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5)
+
+---
+
+### [J&J-Behandlung verzögert das Wiederauftreten von Blasenkrebs in einer Studie im fortgeschrittenen Stadium](https://news.google.com/rss/articles/CBMieEFVX3lxTE5MeU9kS3U2Sk4zaDdvOXBwMHFMWDJXQ25LQ1RTVzdCX2VuaE5mbkN4TW91Q1A0eDVRc29TT293ZW5XT3ZOVzNyS01yWFVNc3lTSjZYblBzQVYwOE9Wbk5ZNlhnZW5IR01rX0FjXzNJdG1faXpTV3FYeQ?oc=5)
+
+2026-12-03
+
+Quelle: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE5MeU9kS3U2Sk4zaDdvOXBwMHFMWDJXQ25LQ1RTVzdCX2VuaE5mbkN4TW91Q1A0eDVRc29TT293ZW5XT3ZOVzNyS01yWFVNc3lTSjZYblBzQVYwOE9Wbk5ZNlhnZW5IR01rX0FjXzNJdG1faXpTV3FYeQ?oc=5)
+
+---
+
+### [J&J: Blasenkrebs-Medikament erreicht primären Endpunkt in Phase-3-Studie - Investing.com Deutsch](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2ZYbmMwUnZWa2kydEhNVVR0SVBIcDdsQ292T05TX2tVaDg3Wl85YWtkMkhjZlEyUG1jWE5VY3phZGVJc0Z3dWtGQzF5dkN6dXlRTHE4aUt6amF0LVFWWDZjZmliemZPdnVBZGRrdnFTV0NVeVp5ZG9vX1RxZFVWWl9SVlR2cVBud1p3dW5zUDYwUE5SYWhEY1lIOXJSNTRqSE9YMnd1V2Z5QXRfRkxLZlVKakl4VmM4X1RxYUNrRVI?oc=5)
+
+2026-12-03
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2ZYbmMwUnZWa2kydEhNVVR0SVBIcDdsQ292T05TX2tVaDg3Wl85YWtkMkhjZlEyUG1jWE5VY3phZGVJc0Z3dWtGQzF5dkN6dXlRTHE4aUt6amF0LVFWWDZjZmliemZPdnVBZGRrdnFTV0NVeVp5ZG9vX1RxZFVWWl9SVlR2cVBud1p3dW5zUDYwUE5SYWhEY1lIOXJSNTRqSE9YMnd1V2Z5QXRfRkxLZlVKakl4VmM4X1RxYUNrRVI?oc=5)
+
+---
+
+### [Die Blasenkrebs-Therapie von Johnson & Johnson erreicht in einer Studie im späten Stadium das Hauptziel](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bnJuWFRvbVhCdERjc29FYnVhQlZ2OXRpd2RkSjF0MmttYzN1QWRBMXBhdDFzODl0UWxKNWJ1N19saElZc1hYekJDRC1sWWZsYXBmZU9MWVNNUFJhWGdkem43a1VrZkVrODIyUndMZGpJcWtDLWRr?oc=5)
+
+2026-12-03
+
+Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bnJuWFRvbVhCdERjc29FYnVhQlZ2OXRpd2RkSjF0MmttYzN1QWRBMXBhdDFzODl0UWxKNWJ1N19saElZc1hYekJDRC1sWWZsYXBmZU9MWVNNUFJhWGdkem43a1VrZkVrODIyUndMZGpJcWtDLWRr?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtclNpNUY3QWxrQXhiekU1T09BWnlGMlp5SkVQNnRIUUVmdW1fR3FrenNPTERBWU5mQUxJQ1pWb3lLSi1YVWN1ZWRHYTNzdXlwaFVLTEVvRkJZVk5ZRXEwdFphRlQ2elFSbTZsUm9Tdm9PNkJtMzdpeQ?oc=5)
 
 ---
 

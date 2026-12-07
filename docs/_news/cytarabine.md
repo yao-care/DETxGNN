@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cytarabine. 9 vorhergesagte Indikationen."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nachrichten zu Cytarabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cytarabine?">
-<strong>Cytarabine</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Cytarabine</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cytarabine mit den
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (15)
 
 ### [Jax Taylor erhält nach Tumor-OP positive Krebsnachricht](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
 
@@ -50,6 +50,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cytarabine mit den
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „kleinzelligem Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
+
+---
+
+### [Erste Patientendaten zu AVZO-103: Avenzo-Aktie schießt nach oben Krebs-ADC im Fokus](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „kleinzelligem Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Maraviroc. 10 vorhergesagte Indikationen."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nachrichten zu Maraviroc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Maraviroc?">
-<strong>Maraviroc</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Maraviroc</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Maraviroc mit den 
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (18)
 
 ### [Jax Taylor erhält nach Tumor-OP positive Krebsnachricht](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Maraviroc mit den 
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
+
+---
+
+### [Erste Patientendaten zu AVZO-103: Avenzo-Aktie schießt nach oben Krebs-ADC im Fokus](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5)
 
 ---
 

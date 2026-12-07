@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pregabalin. 6 vorhergesagte Indikationen."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Nachrichten zu Pregabalin
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pregabalin mit den
 
 ## Verwandte Nachrichten (1)
 
-### [Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben – Du bist Halle - Du bist Halle](https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5)
+### [Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben - Du bist Halle](https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5)
 
 2026-12-05 <span class="news-indication-tag">Angststörungen</span>
 

@@ -1,7 +1,654 @@
 {
-  "generated": "2026-12-07T02:54:06.122649+00:00",
-  "count": 96,
+  "generated": "2026-12-07T12:07:03.819574+00:00",
+  "count": 106,
   "news": [
+    {
+      "id": "07bb3d770e39",
+      "title": "ADHS: Extrazeit und Pausen bringen Schulkindern nichts - Der Bund",
+      "published": "2026-12-05T17:31:33+00:00",
+      "sources": [
+        {
+          "name": "Der Bund",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5107bee70d31",
+      "title": "Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben - Du bist Halle",
+      "published": "2026-12-05T02:00:55+00:00",
+      "sources": [
+        {
+          "name": "Du bist Halle",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "Angststörungen",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1804928793ab",
+      "title": "Erste Patientendaten zu AVZO-103: Avenzo-Aktie schießt nach oben Krebs-ADC im Fokus",
+      "published": "2026-12-04T19:00:20+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c39ac474020",
+      "title": "Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen",
+      "published": "2026-12-04T12:57:32+00:00",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a8496bcdcdbd",
+      "title": "Blasenentzündung kommt immer wieder: Was Forscher jetzt testen",
+      "published": "2026-12-04T08:02:46+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHQ2QkI2UmhFdmxGcmUzYUlZNkhwblZtSVdYbU1KV3JIekdaOEIyeEVVUGk5UnZFSzE4TVZxZWNQNnk0X2wxa0J3anBYM0tNTXBHTlhlTmI2ZHN4b21PTHZnMUJiY3B3WEx6UzZyZlNQNHRmdVQ1N3NyX3c4MmY4MDEzeUZOdHE0OEUzb1gyd3lYMDRGc19CejdGZlRTMnFfbHJld1JVcWFOR2dUTzFtaDNnUFlKcGxDdWNfYmRTNEo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Blasenentzündung",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83359cfda748",
+      "title": "Johnson & Johnson Aktie: Blasenkrebs-Implantat schlägt Chemo - AD HOC NEWS",
+      "published": "2026-12-04T02:33:39+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2h3SW5KbnBCczJQRVNIVURvR2hoRzJGSDB0SzlTQlpIVlYtLWEtc3FnMXV5M0FWWWoxa01Hbjc3UkpoV240QTJHelk4ZGhNcFdxcTVsd1RLaUZpRDZwVHd3N2dzdGtHZnNrT3hIVkl2U3hlQ2EyTmR2NTB6Z1dLdHBVNFNZZVVEaXhDU2p1NnZiM2FBaHh4dU9OU3VzTXB6Q0o4d05QUW5BYzh6a0V0QlZzZktIYVdNVzN2enFJZFU5Wml3VGtHb25n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f65dfd290a07",
+      "title": "Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu",
+      "published": "2026-12-03T22:19:32+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5b8d209a691",
+      "title": "J&J-Behandlung verzögert das Wiederauftreten von Blasenkrebs in einer Studie im fortgeschrittenen Stadium",
+      "published": "2026-12-03T13:42:13+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MeU9kS3U2Sk4zaDdvOXBwMHFMWDJXQ25LQ1RTVzdCX2VuaE5mbkN4TW91Q1A0eDVRc29TT293ZW5XT3ZOVzNyS01yWFVNc3lTSjZYblBzQVYwOE9Wbk5ZNlhnZW5IR01rX0FjXzNJdG1faXpTV3FYeQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29ec5e9a760f",
+      "title": "J&J: Blasenkrebs-Medikament erreicht primären Endpunkt in Phase-3-Studie - Investing.com Deutsch",
+      "published": "2026-12-03T13:39:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2ZYbmMwUnZWa2kydEhNVVR0SVBIcDdsQ292T05TX2tVaDg3Wl85YWtkMkhjZlEyUG1jWE5VY3phZGVJc0Z3dWtGQzF5dkN6dXlRTHE4aUt6amF0LVFWWDZjZmliemZPdnVBZGRrdnFTV0NVeVp5ZG9vX1RxZFVWWl9SVlR2cVBud1p3dW5zUDYwUE5SYWhEY1lIOXJSNTRqSE9YMnd1V2Z5QXRfRkxLZlVKakl4VmM4X1RxYUNrRVI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3e5c83f1ec3",
+      "title": "Die Blasenkrebs-Therapie von Johnson & Johnson erreicht in einer Studie im späten Stadium das Hauptziel",
+      "published": "2026-12-03T13:34:05+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bnJuWFRvbVhCdERjc29FYnVhQlZ2OXRpd2RkSjF0MmttYzN1QWRBMXBhdDFzODl0UWxKNWJ1N19saElZc1hYekJDRC1sWWZsYXBmZU9MWVNNUFJhWGdkem43a1VrZkVrODIyUndMZGpJcWtDLWRr?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtclNpNUY3QWxrQXhiekU1T09BWnlGMlp5SkVQNnRIUUVmdW1fR3FrenNPTERBWU5mQUxJQ1pWb3lLSi1YVWN1ZWRHYTNzdXlwaFVLTEVvRkJZVk5ZRXEwdFphRlQ2elFSbTZsUm9Tdm9PNkJtMzdpeQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c26c79c27904",
+      "title": "Botox-Injektionen helfen bei spastischer Bewegungsstörung",
+      "published": "2026-12-03T13:02:53+00:00",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GUVhhYzBCR3JQV3l2cUZnSTE0UDVSU2ZsbnkzYmlkTzNWcm1yWlZLekVlZ0k2cVcwWlRTMXpjTC03cEdOZWdtaWMxQkFLbjB3dmI0NmYyZXdfbmpYU0JON0l1enVMVXVOR2FGWnRiUk9UcHJzcTY1Yg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "Bewegungsstörung",
+          "related_drugs": [
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f549418334e6",
+      "title": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an - Börse Express",
+      "published": "2026-12-03T02:32:11+00:00",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba2023d7fe35",
+      "title": "James Acaster über seine Diagnose von ADHS und Autismus",
+      "published": "2026-12-03T01:28:55+00:00",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR2ZBMklBSW1XVnFILWNtN0xYeHlEWVpkUk14MU8xQnJMbUs4ZlJ3VjZydjJzbHhDbXNZSzRaT2xxeFI3aEk0WGt6ME1DdkwzY1gwR1pRUFVXWFVCNEZZVzBGRTViOFEtX3B6a3Y4R2lNNHMwMHN5YWpXMThTdGtITFFGN053ZDREQzFfTzM3bEJ6dmtWVXNtaFBHT2VwSWJvdWVVYkJGOWlRbm9qNE5Lalp3ekZ0SGk5X0hqODg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a080f190b9aa",
+      "title": "MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu - Investing.com Deutsch",
+      "published": "2026-12-02T13:10:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVJ0bkxfR0NDS0tZY0Q0Qy1Pdy1FbGtySFBVVUtsamo4S29rOEgwOWl3WHJodUhiYUdfTS1HNVVZczNhVC1lTDlxODdwdEhRM09Jei1KeEp2WFVKRDJ0VzlZY3hGeFZGLXVaRUQzQURrX2g3eVBFamV5b2xqTW1tWE5iUGh0TC02LUdUQ1BRVDVrZnZHZjlad0RCeE9nYjJFYkIxWVhENlhVS0EtbDZLMTM4d0hlWFBQb1RkbzBKbVUtMjNsd29PNHczTjFiUVFNX19NcVp3?oc=5"
+        },
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY3hfQ0RwSkVwbFRES3ZnWldJWk5vdU92X0laZF9oaWs3QTc4V0YtWlNodDhIdW1jdE1veUM0TmZPT0Z0d0d4ZE9iUjBSTGFvNTE1MGNMcEttZ1lFWVVuVjU3TTFfMlZlckNKTm1lUHN1S3BaTlo2RGRFYmd6Tlk1eG9JbUkwYjhaTk5qNU5PMEh6cWdXdTAyWmVCNk5zVWdrU1BhV2xxTW95bXh1MUhhdWlmcktUaUVBV0tnMnNjRi1ibUxFbjAyQ3VySGUtdmJPZEJIWDQ0NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Augenerkrankung",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "693f49812097",
+      "title": "Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.",
+      "published": "2026-12-02T09:56:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dff8fe66edd2",
+      "title": "Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden",
+      "published": "2026-11-30T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medinside",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "6feeec13d556",
       "title": "Roche-Aktie: ACE910 für Hämophilie A mit Inhibitoren erreicht primären Endpunkt in Phase-III-Studie - Aktienanalyse",
@@ -306,31 +953,6 @@
               "slug": "venetoclax",
               "name": "Venetoclax",
               "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f65dfd290a07",
-      "title": "Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu",
-      "published": "2026-12-03T22:19:32+00:00",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary bladder carcinoma",
-          "keyword": "Blasenkrebs",
-          "related_drugs": [
-            {
-              "slug": "fenbendazole",
-              "name": "Fenbendazole",
-              "url": "/drugs/fenbendazole/"
             }
           ]
         }
@@ -2347,50 +2969,6 @@
       ]
     },
     {
-      "id": "f6fefd475286",
-      "title": "Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben – Du bist Halle - Du bist Halle",
-      "published": "2026-12-05T02:00:55+00:00",
-      "sources": [
-        {
-          "name": "Du bist Halle",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "Angststörungen",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5c39ac474020",
-      "title": "Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen",
-      "published": "2026-12-04T12:57:32+00:00",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "44dc01b1cb98",
       "title": "Reizüberflutung: So erging es Marco mit ADHS im \"Forsthaus\"",
       "published": "2026-12-04T12:30:00+00:00",
@@ -3096,31 +3674,6 @@
       ]
     },
     {
-      "id": "dff8fe66edd2",
-      "title": "Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden",
-      "published": "2026-11-30T20:00:00+00:00",
-      "sources": [
-        {
-          "name": "Medinside",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "f9bf1d37ce25",
       "title": "Orexo AB startet zulassungsrelevante klinische Studie zu OX640 zur Behandlung der Anaphylaxie - MarketScreener Deutschland",
       "published": "2026-11-30T17:09:13+00:00",
@@ -3784,40 +4337,6 @@
       ]
     },
     {
-      "id": "a080f190b9aa",
-      "title": "MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu - Investing.com Deutsch",
-      "published": "2026-12-02T13:10:00+00:00",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVJ0bkxfR0NDS0tZY0Q0Qy1Pdy1FbGtySFBVVUtsamo4S29rOEgwOWl3WHJodUhiYUdfTS1HNVVZczNhVC1lTDlxODdwdEhRM09Jei1KeEp2WFVKRDJ0VzlZY3hGeFZGLXVaRUQzQURrX2g3eVBFamV5b2xqTW1tWE5iUGh0TC02LUdUQ1BRVDVrZnZHZjlad0RCeE9nYjJFYkIxWVhENlhVS0EtbDZLMTM4d0hlWFBQb1RkbzBKbVUtMjNsd29PNHczTjFiUVFNX19NcVp3?oc=5"
-        },
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY3hfQ0RwSkVwbFRES3ZnWldJWk5vdU92X0laZF9oaWs3QTc4V0YtWlNodDhIdW1jdE1veUM0TmZPT0Z0d0d4ZE9iUjBSTGFvNTE1MGNMcEttZ1lFWVVuVjU3TTFfMlZlckNKTm1lUHN1S3BaTlo2RGRFYmd6Tlk1eG9JbUkwYjhaTk5qNU5PMEh6cWdXdTAyWmVCNk5zVWdrU1BhV2xxTW95bXh1MUhhdWlmcktUaUVBV0tnMnNjRi1ibUxFbjAyQ3VySGUtdmJPZEJIWDQ0NA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "Augenerkrankung",
-          "related_drugs": [
-            {
-              "slug": "brodalumab",
-              "name": "Brodalumab",
-              "url": "/drugs/brodalumab/"
-            },
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ae6720a522b5",
       "title": "Valneva Aktie: Die Entscheidung über den Borreliose-Impfstoff rückt näher",
       "published": "2026-12-02T12:06:10+00:00",
@@ -3837,126 +4356,6 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "693f49812097",
-      "title": "Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.",
-      "published": "2026-12-02T09:56:25+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Tumor",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
             }
           ]
         }

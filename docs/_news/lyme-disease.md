@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Borreliose (lyme disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Borreliose (lyme disease). 5 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Borreliose (lyme disease). 6 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-07
 ---
 
 # Nachrichten zu Borreliose (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Borreliose (lyme disease)?">
-<strong>Borreliose (lyme disease)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Borreliose (lyme disease)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Borreliose“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an - Börse Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5)
+
+2026-12-03
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5)
+
+---
 
 ### [Valneva Aktie: Die Entscheidung über den Borreliose-Impfstoff rückt näher](https://news.google.com/rss/articles/CBMifEFVX3lxTE9OQmE4NEFyalpxa3BMcS1obWxiZzEtT1huQzNHUGoxWXhpWnlTN2pjb0gtTzF0SUhMUVlYemplWmRVckVSNVNQNEZxOUZHRjN6Q3Q5ZHp4eDBfb3FWamZwUk9oc0dOeGFVTkRpTG9KRkltVzNObDdNekMwSVA?oc=5)
 
