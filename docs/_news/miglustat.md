@@ -1,16 +1,141 @@
 ---
-layout: id_redirect
-permalink: /news/miglustat/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Miglustat"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Miglustat. 10 vorhergesagte Indikationen."
+permalink: /news/miglustat/
+last_modified_at: 2026-12-07
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/miglustat/">
-<meta http-equiv="refresh" content="0; url=/drugs/miglustat/">
-<script>location="/drugs/miglustat/"</script>
-<a href="/drugs/miglustat/">/drugs/miglustat/</a>
-</html>
+
+# Nachrichten zu Miglustat
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Miglustat?">
+<strong>Miglustat</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Miglustat mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
+<li>Autosomal-rezessives ichthyotisches Syndrom mit letalem Verlauf (autosomal ichthyosis syndrome with fatal disease course)</li>
+<li>cholesteryl ester storage disease</li>
+<li>Krabbe disease</li>
+<li>metachromatic leukodystrophy</li>
+<li>Wolman disease with hypolipoproteinemia and acanthocytosis</li>
+<li>encephalopathy due to prosaposin deficiency</li>
+<li>Tay-Sachs disease</li>
+<li>benign neoplasm of adrenal gland</li>
+<li>recessive X-linked ichthyosis</li>
+<li class="indication-matched">fatty acid hydroxylase-associated neurodegeneration<span class="indication-tag">📰 FAHN</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/miglustat/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (5)
+
+### [Weihnachtszauber mit Marcus Fahn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPenVYVnB0STk0Rm1FamJYN3BLVmF4WGxFZnNEOUVBSVZxYm1BZFpEZzY0T3lFRDJUQTQ5TURibTE5c0M0ZkpaTkxqbE45clhsLTdkOEFfTE51VTFHSTZkajZaWkM1MHE1ak9VRHI5ZHV6WnlIcGoxSXdEQzNVWkhiWFBBazhBUE91MmR4RFVEZHB2a1VmblJIMEhEb0d3OXhRaWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">FAHN</span>
+
+<span class="news-basis">Bezug: “FAHN” → vorhergesagte Indikation „fatty acid hydroxylase-associated neurodegeneration“ (L5)</span>
+
+Quelle: [tele.at](https://news.google.com/rss/articles/CBMiogFBVV95cUxPenVYVnB0STk0Rm1FamJYN3BLVmF4WGxFZnNEOUVBSVZxYm1BZFpEZzY0T3lFRDJUQTQ5TURibTE5c0M0ZkpaTkxqbE45clhsLTdkOEFfTE51VTFHSTZkajZaWkM1MHE1ak9VRHI5ZHV6WnlIcGoxSXdEQzNVWkhiWFBBazhBUE91MmR4RFVEZHB2a1VmblJIMEhEb0d3OXhRaWc?oc=5)
+
+---
+
+### [Weihnachtszauber mit Marcus Fahn - Gruselige Gesellen - hier anschauen - ARD Mediathek](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlpCUmx1UkZKUE5WOFpqeG1zSGR3RVpnZHpMSWZYWFRZdzB2cEwtdkk2V2QyWDhPcVV6TVFORU9aZVJzR2J2bUY0QU5nZ3psU0NEcmM0TTJhZ29iRHNCeVVQSnRPT2FZNFdkS0VwT3h0TU9QTnI3WlVsTl9oLWlaSEZEcTVwbV94eGpaS3h3?oc=5)
+
+2026-12-05 <span class="news-indication-tag">FAHN</span>
+
+<span class="news-basis">Bezug: “FAHN” → vorhergesagte Indikation „fatty acid hydroxylase-associated neurodegeneration“ (L5)</span>
+
+Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlpCUmx1UkZKUE5WOFpqeG1zSGR3RVpnZHpMSWZYWFRZdzB2cEwtdkk2V2QyWDhPcVV6TVFORU9aZVJzR2J2bUY0QU5nZ3psU0NEcmM0TTJhZ29iRHNCeVVQSnRPT2FZNFdkS0VwT3h0TU9QTnI3WlVsTl9oLWlaSEZEcTVwbV94eGpaS3h3?oc=5)
+
+---
+
+### ["Weihnachtszauber mit Marcus Fahn" in der Mediathek ansehen - TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5)
+
+2026-12-03 <span class="news-indication-tag">FAHN</span>
+
+<span class="news-basis">Bezug: “FAHN” → vorhergesagte Indikation „fatty acid hydroxylase-associated neurodegeneration“ (L5)</span>
+
+Quelle: [TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5)
+
+---
+
+### [Weihnachtszauber mit Marcus Fahn (S1/F5) im TV Programm: 06.12. - 13:15 - BR](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5)
+
+2026-12-03 <span class="news-indication-tag">FAHN</span>
+
+<span class="news-basis">Bezug: “FAHN” → vorhergesagte Indikation „fatty acid hydroxylase-associated neurodegeneration“ (L5)</span>
+
+Quelle: [HÖRZU](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5)
+
+---
+
+### [Ein Advent voller Begegnungen: Weihnachtszauber mit Marcus Fahn | BR.de](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZWb0oxejhTQ3Q2d1Y5dV9zU3pxeEduampOd3Z1VkFGcHpaRGUyQ2h5eFpLalpZQ1dkSXdSUjE0WjBxaWlOYTcwS3BZV3JsYmlZbmJ0OVRuUXJNd1EtbFowZWljYjllS1ZpMHpFR2t2b2o3end0dHBtREdHWGVob2k0NVZMYnUyY0tZWWx4NFNVOVZ0TTc0TWdjdjZrVERQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">FAHN</span>
+
+<span class="news-basis">Bezug: “FAHN” → vorhergesagte Indikation „fatty acid hydroxylase-associated neurodegeneration“ (L5)</span>
+
+Quelle: [BR](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZWb0oxejhTQ3Q2d1Y5dV9zU3pxeEduampOd3Z1VkFGcHpaRGUyQ2h5eFpLalpZQ1dkSXdSUjE0WjBxaWlOYTcwS3BZV3JsYmlZbmJ0OVRuUXJNd1EtbFowZWljYjllS1ZpMHpFR2t2b2o3end0dHBtREdHWGVob2k0NVZMYnUyY0tZWWx4NFNVOVZ0TTc0TWdjdjZrVERQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

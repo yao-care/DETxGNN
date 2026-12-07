@@ -1,7 +1,410 @@
 {
-  "generated": "2026-12-07T12:07:03.819574+00:00",
-  "count": 106,
+  "generated": "2026-12-07T14:11:44.943307+00:00",
+  "count": 118,
   "news": [
+    {
+      "id": "85bcd94d85d9",
+      "title": "Weihnachtszauber mit Marcus Fahn",
+      "published": "2026-12-07T03:22:42+00:00",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenVYVnB0STk0Rm1FamJYN3BLVmF4WGxFZnNEOUVBSVZxYm1BZFpEZzY0T3lFRDJUQTQ5TURibTE5c0M0ZkpaTkxqbE45clhsLTdkOEFfTE51VTFHSTZkajZaWkM1MHE1ak9VRHI5ZHV6WnlIcGoxSXdEQzNVWkhiWFBBazhBUE91MmR4RFVEZHB2a1VmblJIMEhEb0d3OXhRaWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15f5bc81404c",
+      "title": "Fibromyalgie: Zuzahlungsbefreiung greift erst ab einem FIQR-Wert über 82 - AD HOC NEWS",
+      "published": "2026-12-06T15:09:14+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGVXbXhBLXIwcG9oS3NaZU9Zay01YUhEUzE2X0pCdE1DcUYtSEY1U1FHdjhzMEVvSW10Z3psTlAzenFnbkVXN1pVSmo4Y1pwd2o0SGVQVFRIM3FwaHNxRmZ6RFVucFFhdzV5eGRtY2xZTkVGbmJnMDFPem1EUUJneUpmRnRNMVN1X19vZlFLd2pBQnJwQlBCR2RLeEFHOWEwMFVoaHZya0JaMm11bVd3cWtfZEVRTWFwSWMyWUpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "261c6a9e0732",
+      "title": "Weihnachtszauber mit Marcus Fahn - Gruselige Gesellen - hier anschauen - ARD Mediathek",
+      "published": "2026-12-05T23:59:02+00:00",
+      "sources": [
+        {
+          "name": "ARD Mediathek",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlpCUmx1UkZKUE5WOFpqeG1zSGR3RVpnZHpMSWZYWFRZdzB2cEwtdkk2V2QyWDhPcVV6TVFORU9aZVJzR2J2bUY0QU5nZ3psU0NEcmM0TTJhZ29iRHNCeVVQSnRPT2FZNFdkS0VwT3h0TU9QTnI3WlVsTl9oLWlaSEZEcTVwbV94eGpaS3h3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97d637bb0aef",
+      "title": "Solidarisches Weihnachtskonzert in La Mercè de Palma für Fibromyalgie",
+      "published": "2026-12-05T13:28:14+00:00",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVpoSWVDaGI3bGFaU19fUWNidXhFZU5INWc3N2F1NDJDbWM4WUV5a2JramNjd0pSTHVQYlZxYW1IVHM2Wm5CWGhhNGtPc1EzbVlLVl9TNVcxMnFYaHJ3amtMcTkza3Y2bV9UYUxDZ2g5V2xhUEhfMGhDMmFkaVF0V1lsdER2LS01bzlNMnh1R1pfTnEtX1F5N2Vfdi1vWlh1RE1ibEJ0MGVZNFhJLVE2VWFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40a0578117f6",
+      "title": "Türchen 4: Wie ein Detmolder und sein Zwillingsbruder gemeinsam gegen den Krebs kämpfen - Lippische Landes",
+      "published": "2026-12-04T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Lippische Landes-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "565177b4896f",
+      "title": "Fibromyalgie: IOMA soll Behandlungen, Medikamente und Assistenz übernehmen - AD HOC NEWS",
+      "published": "2026-12-04T01:48:13+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkNBbkRNUXBpZVFWOVJjejJMTXIwMUFRQnpRQkg5TVZLMmlVMlhraGVNT2U5aTdjVWgtSm1FaGZKZ2FPVUlRdVRBMXAtZ01EUkJmQVBpOGhUQjdTV3FqZFR2S3hfYzdVWWRQSkJkejBsZEttZ2JVQ1l6NFZ2RzA5aEVBc1VRM3pSUWFDWWtkSU51VXhVZEJkdFVSblBSMnp1Z2RLNzhUTTlrNW5BRmZvUXU2M05RQ2lGWjEzU193QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3dd7e4705589",
+      "title": "Fibromyalgie: TENS senkt Bewegungsschmerz und Fatigue nach 60 Tagen - AD HOC NEWS",
+      "published": "2026-12-04T01:48:13+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2RHWGg2ci1CLXlYZ0lmeGNVVUZOTWNyWi01QlUxcDNHb0tQQXV0bDQ0LUVuQzhJTUhnNWYxSHFqemoyaXlPREtxUDdyUlUxVlJabWVMd3NwUXpnMmoxdEdZblJueHlkVnVTY0s5TFBEMkl0ZTBQeTVWeWJwU3hMZTB5Nkdwek1LTGVObk9RR2k5ejlWZUh1WkNIMWF6b1g5MC1FcW55YURqM0E3ekxPUlZWX2FnQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1f87b76ee81",
+      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
+      "published": "2026-12-03T07:04:47+00:00",
+      "sources": [
+        {
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24b552024792",
+      "title": "Weihnachtszauber mit Marcus Fahn (S1/F5) im TV Programm: 06.12. - 13:15 - BR",
+      "published": "2026-12-03T06:35:31+00:00",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bf57805ea72",
+      "title": "Neue EPI-O-Daten zeigen gesundheitliche Folgen schon bei Übergewicht / Von wegen, \"nur ein paar Pfunde zuviel\"",
+      "published": "2026-12-02T11:24:00+00:00",
+      "sources": [
+        {
+          "name": "SZ.de",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9weGJxQk1ZWElETE1hRWp1MjRVR3lkZmpoSmJFT0NCeFV2a0RJekoxSmNtTW1RazJ0WW1nSU1zRUllSVdFQm5lT3RvOTJxNGdPeGtaM3h6RlhQWXRaTmFFcFRrLVZ0cmVnRnMyLVZVSzZZRW9sNThv0gF8QVVfeXFMTVB2YU1aaGtZZlVpZGNianMxSU9VcUtPcWxwTEFlWE93RGR6b083anYzalNmbTZqLWJiTjluSnhlNEt1VjNZZDlpYVg2eXNiZ1p3S2NkaXN1aWFJV05fejEyRHN5NE1KVUtFZnV3cXVndkxJcnBXd2ZWSF8xbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "Übergewicht",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "262ead17bcb2",
+      "title": "Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau",
+      "published": "2026-12-02T10:59:59+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "Arthrose",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0b3a4231308d",
+      "title": "Ein Advent voller Begegnungen: Weihnachtszauber mit Marcus Fahn | BR.de",
+      "published": "2026-11-30T19:59:00+00:00",
+      "sources": [
+        {
+          "name": "BR",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZWb0oxejhTQ3Q2d1Y5dV9zU3pxeEduampOd3Z1VkFGcHpaRGUyQ2h5eFpLalpZQ1dkSXdSUjE0WjBxaWlOYTcwS3BZV3JsYmlZbmJ0OVRuUXJNd1EtbFowZWljYjllS1ZpMHpFR2t2b2o3end0dHBtREdHWGVob2k0NVZMYnUyY0tZWWx4NFNVOVZ0TTc0TWdjdjZrVERQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "07bb3d770e39",
       "title": "ADHS: Extrazeit und Pausen bringen Schulkindern nichts - Der Bund",

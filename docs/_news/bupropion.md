@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bupropion?">
-<strong>Bupropion</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bupropion</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bupropion mit den 
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (19)
 
 ### [ADHS: Extrazeit und Pausen bringen Schulkindern nichts - Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5)
 
@@ -161,6 +161,16 @@ Quelle: [Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlV
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR2ZBMklBSW1XVnFILWNtN0xYeHlEWVpkUk14MU8xQnJMbUs4ZlJ3VjZydjJzbHhDbXNZSzRaT2xxeFI3aEk0WGt6ME1DdkwzY1gwR1pRUFVXWFVCNEZZVzBGRTViOFEtX3B6a3Y4R2lNNHMwMHN5YWpXMThTdGtITFFGN053ZDREQzFfTzM3bEJ6dmtWVXNtaFBHT2VwSWJvdWVVYkJGOWlRbm9qNE5Lalp3ekZ0SGk5X0hqODg?oc=5)
+
+---
+
+### [Neue EPI-O-Daten zeigen gesundheitliche Folgen schon bei Übergewicht / Von wegen, "nur ein paar Pfunde zuviel"](https://news.google.com/rss/articles/CBMid0FVX3lxTE9weGJxQk1ZWElETE1hRWp1MjRVR3lkZmpoSmJFT0NCeFV2a0RJekoxSmNtTW1RazJ0WW1nSU1zRUllSVdFQm5lT3RvOTJxNGdPeGtaM3h6RlhQWXRaTmFFcFRrLVZ0cmVnRnMyLVZVSzZZRW9sNThv0gF8QVVfeXFMTVB2YU1aaGtZZlVpZGNianMxSU9VcUtPcWxwTEFlWE93RGR6b083anYzalNmbTZqLWJiTjluSnhlNEt1VjNZZDlpYVg2eXNiZ1p3S2NkaXN1aWFJV05fejEyRHN5NE1KVUtFZnV3cXVndkxJcnBXd2ZWSF8xbw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Übergewicht</span>
+
+<span class="news-basis">Bezug: “Übergewicht” → ursprüngliche Indikation</span>
+
+Quelle: [SZ.de](https://news.google.com/rss/articles/CBMid0FVX3lxTE9weGJxQk1ZWElETE1hRWp1MjRVR3lkZmpoSmJFT0NCeFV2a0RJekoxSmNtTW1RazJ0WW1nSU1zRUllSVdFQm5lT3RvOTJxNGdPeGtaM3h6RlhQWXRaTmFFcFRrLVZ0cmVnRnMyLVZVSzZZRW9sNThv0gF8QVVfeXFMTVB2YU1aaGtZZlVpZGNianMxSU9VcUtPcWxwTEFlWE93RGR6b083anYzalNmbTZqLWJiTjluSnhlNEt1VjNZZDlpYVg2eXNiZ1p3S2NkaXN1aWFJV05fejEyRHN5NE1KVUtFZnV3cXVndkxJcnBXd2ZWSF8xbw?oc=5)
 
 ---
 

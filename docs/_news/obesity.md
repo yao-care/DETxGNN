@@ -1,0 +1,47 @@
+---
+layout: default
+title: "Nachrichten zu Übergewicht (obesity)"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Übergewicht (obesity). 1 Beiträge, 2 verwandte Arzneimittel."
+permalink: /news/obesity/
+last_modified_at: 2026-12-07
+---
+
+# Nachrichten zu Übergewicht (obesity)
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Übergewicht (obesity)?">
+<strong>Übergewicht (obesity)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+</p>
+
+<div class="key-takeaway">
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Übergewicht“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel, deren ursprüngliche Indikation diese Krankheit nennt</strong>
+<p>Der Text der ursprünglichen Indikation der folgenden Arzneimittel nennt diese Krankheit. Das ist eine bestehende Anwendung, keine Vorhersage:</p>
+<ul>
+<li><a href="{{ '/drugs/bupropion/' | relative_url }}">Bupropion</a></li>
+<li><a href="{{ '/drugs/orlistat/' | relative_url }}">Orlistat</a></li>
+</ul>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Neue EPI-O-Daten zeigen gesundheitliche Folgen schon bei Übergewicht / Von wegen, "nur ein paar Pfunde zuviel"](https://news.google.com/rss/articles/CBMid0FVX3lxTE9weGJxQk1ZWElETE1hRWp1MjRVR3lkZmpoSmJFT0NCeFV2a0RJekoxSmNtTW1RazJ0WW1nSU1zRUllSVdFQm5lT3RvOTJxNGdPeGtaM3h6RlhQWXRaTmFFcFRrLVZ0cmVnRnMyLVZVSzZZRW9sNThv0gF8QVVfeXFMTVB2YU1aaGtZZlVpZGNianMxSU9VcUtPcWxwTEFlWE93RGR6b083anYzalNmbTZqLWJiTjluSnhlNEt1VjNZZDlpYVg2eXNiZ1p3S2NkaXN1aWFJV05fejEyRHN5NE1KVUtFZnV3cXVndkxJcnBXd2ZWSF8xbw?oc=5)
+
+2026-12-02
+
+Quelle: [SZ.de](https://news.google.com/rss/articles/CBMid0FVX3lxTE9weGJxQk1ZWElETE1hRWp1MjRVR3lkZmpoSmJFT0NCeFV2a0RJekoxSmNtTW1RazJ0WW1nSU1zRUllSVdFQm5lT3RvOTJxNGdPeGtaM3h6RlhQWXRaTmFFcFRrLVZ0cmVnRnMyLVZVSzZZRW9sNThv0gF8QVVfeXFMTVB2YU1aaGtZZlVpZGNianMxSU9VcUtPcWxwTEFlWE93RGR6b083anYzalNmbTZqLWJiTjluSnhlNEt1VjNZZDlpYVg2eXNiZ1p3S2NkaXN1aWFJV05fejEyRHN5NE1KVUtFZnV3cXVndkxJcnBXd2ZWSF8xbw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>

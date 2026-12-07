@@ -1,707 +1,564 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-07T12:05:59.289916+00:00",
-  "count": 49,
+  "fetched_at": "2026-12-07T14:10:49.089436+00:00",
+  "count": 38,
   "queries": [
-    "Analbuminämie",
-    "Anaphylaxie",
-    "Aneurysma im Gehirn",
-    "Angiodysplasie",
-    "Angiolipom",
-    "Angiosarkom der Leber",
-    "Angioödem",
-    "Angststörungen",
-    "Ansteckende Blutarmut der Einhufer",
-    "Antisynthetase-Syndrom",
-    "Apoplex",
-    "Arbovirose",
-    "Arbovirus-Infektion",
-    "Arginase-1-Mangel",
-    "Arginasemangel",
-    "Astrovirus-Infektion",
-    "Atemwegsfehlbildung",
-    "Atrophodermia vermiculata",
-    "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung",
-    "Aufmerksamkeitsdefizitstörung",
-    "Augenerkrankung",
-    "Augenkrankheit",
-    "Ausbleiben der Regelblutung",
-    "Aussatz",
-    "Autoimmunoophoritis",
-    "Autosomal-rezessives familiäres Mittelmeerfieber",
-    "Autosomale Thrombozytopenie mit normalen Thrombozyten",
-    "BCR-ABL-positive CML",
-    "Bacteroidaceae-Infektionen",
-    "Badeotitis",
-    "Bakterielle Arthritis",
-    "Basilarismigräne",
-    "Bauchfellmesotheliom",
-    "Bauchhöhlenschwangerschaft",
-    "Bauchspeicheldrüsenentzündung",
-    "Bauchtyphus",
-    "Beckenvarizen",
-    "Beckenvenensporn",
-    "Beckenvenensyndrom",
-    "Benigne paroxysmale Tortikollis des Säuglingsalters",
-    "Berufsdermatose",
-    "Beta-Ketothiolase-Mangel",
-    "Bewegungsstörung",
-    "Bindehautentzündung",
-    "Bland-White-Garland-Syndrom",
-    "Blasenbilharziose",
-    "Blasenentzündung",
-    "Blasenkarzinom",
-    "Blasenkrebs",
-    "Blasentumor",
-    "Blastenkrise",
-    "Blastenschub",
-    "Blau-Syndrom",
-    "Blue-Toe-Syndrom",
-    "Bluterkrankheit",
-    "Blutgruppeninkompatibilität",
-    "Blutgruppenunverträglichkeit",
-    "Borkenflechte",
-    "Borreliose",
-    "Bovines Herpesvirus 1"
+    "Ewing-Sarkom",
+    "Exostose",
+    "Expositionskeratitis",
+    "Exposure-Keratitis",
+    "Extrakutanes Mastozytom",
+    "FAHN",
+    "FIV-Infektion",
+    "FNAIT",
+    "Faciodigitogenitales Syndrom",
+    "Faktor-V-Mangel",
+    "Faktor-XI-Mangel",
+    "Faktor-XIII-Mangel",
+    "Familiäre generalisierte Lentiginose",
+    "Familiäre horizontale Blickparese mit progressiver Skoliose",
+    "Familiäre viszerale Myopathie",
+    "Familiäres Mittelmeerfieber",
+    "Fasciolose",
+    "Fasziolose",
+    "Faziodigitogenitales Syndrom",
+    "Feline erworbene Immunschwäche",
+    "Felines Immunschwächevirus",
+    "Fettsucht",
+    "Fibroepithelialer Polyp",
+    "Fibroma pendulans",
+    "Fibromyalgie",
+    "Fibromyalgie-Syndrom",
+    "Folliculitis decalvans",
+    "Follikuläres Lymphom",
+    "GPI-Mangel",
+    "Galaktosämie",
+    "Gallereflux",
+    "Gastrin-Sekretionsstörung",
+    "Gastroparese",
+    "Gaucher-Krankheit",
+    "Gebärmutterband-Adenokarzinom",
+    "Gebärmutterpolyp",
+    "Gebärmutterpolypen",
+    "Gehirnblutung",
+    "Gehörgangsentzündung",
+    "Gehörgangspolyp",
+    "Gelenkempyem",
+    "Gelenkinfektion",
+    "Gelenkverschleiß",
+    "Gerstenkorn",
+    "Gestose",
+    "Gicht",
+    "Gingivafibromatose",
+    "Gingivale Fibromatose",
+    "Glanzmann-Thrombasthenie",
+    "Glaskörperabhebung",
+    "Glaskörperablösung",
+    "Glaukom",
+    "Glaukomanfall",
+    "Globoidzell-Leukodystrophie",
+    "Glossodynie",
+    "Glottis-Plattenepithelkarzinom",
+    "Glucosephosphatisomerase-Mangel",
+    "Glykogenose",
+    "Glykogenose Typ 1",
+    "Glykogenspeicherkrankheit"
   ],
   "failed": 3,
   "news": [
     {
-      "id": "4f2249ed825e",
-      "title": "Nestlé: Start des Übernahmeangebots für Aimmune Therapeutics - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-06T08:42:16+00:00",
-      "summary": "Nestlé: Start des Übernahmeangebots für Aimmune Therapeutics - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "1f7c98838c09",
+      "title": "Bethesda lässt einen krebskranken Fan The Elder Scrolls 6 spielen - WinFuture",
+      "published": "2026-12-07T12:04:00+00:00",
+      "summary": "Bethesda lässt einen krebskranken Fan The Elder Scrolls 6 spielen&nbsp;&nbsp;WinFuture",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlZrX1k3MVZHRDdHU0J2bmxiLUhkTVMyaEIxeUZLOHh5T2Q4aGVYMnRkYXo2emFVd01OdVF0OW9hZ25wcWZiZUsxekVKZ19RcFNZd3BDT2JVUjF4cVlIWUZ0MGVHYXE4YnlQLW5Bb0pabll1OFA4MThvdXBHc1QxcDBCMHpNd3dRSkJvQzg5YjF0YUtSNzQ1bm5LVnhZTG9URHZ1dFZYWUpER3dBUjdraHVKck5aeHJmMVRmY2ZEclNOTk0?oc=5"
+          "name": "WinFuture",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXaVFjMTJ1UHJsS19JRjhFSkhZc0cydEY1T2FvTER5MzAwNGdyRnhiLVB6S2ppRzA3czllOTVLWFkyZUpoU2RTTHA0dlBYUQ?oc=5"
         }
       ],
-      "query": "Anaphylaxie"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "6d43bc6a8416",
-      "title": "Pharvaris-Aktie: Zulassung im Blick – Morgan-Stanley-Ziel liegt 80 Prozent über dem Kurs - AktienCheck.de",
-      "published": "2026-11-30T14:35:47+00:00",
-      "summary": "Pharvaris-Aktie: Zulassung im Blick – Morgan-Stanley-Ziel liegt 80 Prozent über dem Kurs&nbsp;&nbsp;AktienCheck.de",
+      "id": "7fc37925447a",
+      "title": "OZ hilft: „Ich muss für mein Kind stark sein“ – Mutter bangt um krebskranke Sophie (14) - Ostsee Zeitung",
+      "published": "2026-12-07T10:00:00+00:00",
+      "summary": "OZ hilft: „Ich muss für mein Kind stark sein“ – Mutter bangt um krebskranke Sophie (14)&nbsp;&nbsp;Ostsee Zeitung",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlg1dUVOZ1pFcDBxM3VEVVFuS01tTnl4X2VCa2tBZkdLbVRYd0QwMHV3ZmhSR2t6SnZ6YjlMOTlZamx5TVJmQ0lnMTBXNWJsRHU5dU4xRXB2TnZHbWZyUEp0Y3REOUtjTGNfZlIzaXJaMm1YSnZaeFlFS3NNZkg0VFVlMWRXQjk2eUZxVlNIekNzSG9UMWV4TkVmTmpTclhxVnRKOENLRl9KREtM?oc=5"
+          "name": "Ostsee Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeWhmTEdPdkhTR1V1ZExhcnEtNE9jY0NUQ3RsT2dITzVYNE1KcFJJVERCRVFobGpLUnZLSVNyR1BHbGNzVnJKeTMtSDlGRktDSEplNnVwNUxhcTFFZmRJOUpvb3JJM1EzTXV3Sl9SN2xIMjNzWGpnOGFkQXk5UFkycGZaSlZyUDVZSGNKZkxRejAwMTFTTDIxaThaVzdzQUJHNXBrbkFVbTh3UkRfLVZONzctcDVabkN3WXVDa0FjUng4dW9RMzZadEd3b0UtbzljZWFIa3N5TzNwRVo4MkVkZHpaaXZZbFlLUFJkLVh3LTJfQdIBjgJBVV95cUxQOXpsMlRROHVmcjFjb3N4Vi1jZEI5bUJ6UzZaR0laSExsd2JDaDdoci1xZzd5TzZwTnZSck83aEJ6Rzg1NmR1QzdRRnljRWJZSmt3eHRUNTRVbGowNHJaMWhMNy1RLU8yakdmaVhRRGNGMzVub1JsYW5uTGJKUWxTTm1XMnJYU1QyUHVxYm1nakw5anhId3h2dXhwOGdXei1pbkk3eE54LWo2d0hxbHRSZE9fdlZuMndwMjJkUy11a1RMcEVSNW4wWElwVkZJSVRrWF9pNmljQTB3LXl0VmJRXzZrNXhPVnVFWHhhRXUzT3J1cm9xSXVMQU53OHJ3Zm02Tml3ZnZiSlNJLW9TbVE?oc=5"
         }
       ],
-      "query": "Angioödem"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "4fe5fe1ae6fb",
-      "title": "Therapie mit Psychedelika: LSD verändert das Gehirn bei Depressiven - Spektrum der Wissenschaft",
-      "published": "2026-12-05T08:00:00+00:00",
-      "summary": "Therapie mit Psychedelika: LSD verändert das Gehirn bei Depressiven&nbsp;&nbsp;Spektrum der Wissenschaft",
+      "id": "a5d8fd8e67f9",
+      "title": "Bethesda lässt totkranken Fan The Elder Scrolls 6: Sentinel vorzeitig spielen - IGN Deutschland",
+      "published": "2026-12-07T09:44:00+00:00",
+      "summary": "Bethesda lässt totkranken Fan The Elder Scrolls 6: Sentinel vorzeitig spielen&nbsp;&nbsp;IGN Deutschland",
       "sources": [
         {
-          "name": "Spektrum der Wissenschaft",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONFdzdUxPTU9ac2NWZFo5Ulo0eVBMRkcyc3ZGRGE2UDdUdFc0Tm1uOEJwMkRkNjN0SVpjUG4yTDRCRmZwaV9wdTRXOTZuS3VObVprWUlNZXRsc21oWkMtdXhIa3BHNVJ5NnVvVl8td2NwUWFzME9nSmJJZFRyS3JzTUR3NUt0cmRJOHpkMTlOdw?oc=5"
+          "name": "IGN Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVpWY0REc3BxZUVoaUhJQzFtN2FvUFUwb1oxVmFWR2ktOFlSNFFvUDF0ODZnWGZCak9KUnIyMnc1OUhhdVZJeTJITnFaSzFsTzNXYlNiRlNOY1poMWhyS3Vnam1DNVQyMS0yd0JMOEZOS1hNLUJrZFAtZnpfZ292RGJqUXY3Ums5b2FNZWxfM0RvbkdLLW1QdEJzeUtzam1OejJCVHpFdktVeTlCLTM1VzNobDBNTFF0TFlWcDJpZWZwNTNOTFhSek5qNTg?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "5107bee70d31",
-      "title": "Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben - Du bist Halle",
-      "published": "2026-12-05T02:00:55+00:00",
-      "summary": "Fast 41 Prozent mehr Angststörungen: Ehrenamt in Sachsen-Anhalt hilft Menschen mit psychischen Beeinträchtigungen zurück ins gesellschaftliche Leben&nbsp;&nbsp;Du bist Halle",
+      "id": "b26af9672079",
+      "title": "Ein letzter Herzenswunsch: Bethesda lässt todkranken Fan The Elder Scrolls VI spielen - ComputerBase",
+      "published": "2026-12-07T08:47:00+00:00",
+      "summary": "Ein letzter Herzenswunsch: Bethesda lässt todkranken Fan The Elder Scrolls VI spielen&nbsp;&nbsp;ComputerBase",
       "sources": [
         {
-          "name": "Du bist Halle",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5"
+          "name": "ComputerBase",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDF4aVlsd1hab29EYkM1amFRTVE2bF8xUEVLalM4MnU1aVhXR3FYWmcxc0tZNlUwZFRBNTd0Z1NNZ3VZaXhQb25hVjRUZDB6UWczcTNpNUxJZFExdkFSajdWTGI0ejg3LWhLemRMQmFULU5CUENoaV9SZEx2UmZSZ3ZYZEZKdUM5Q3pLbFF4enVYeUNfSnlhTHdUc05XQm43bHZpbmJ0Ry1VZlNpWFNqM3I1TTBpTzdmT21zcm0tcUlYaGtSdlY5UVI2SzJBMzhyeFJXazM1VDg2b3REdmVTUjRlSUlMUXgzcUE?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "5c39ac474020",
-      "title": "Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen",
-      "published": "2026-12-04T12:57:32+00:00",
-      "summary": "Drei Tage Fasten löst Symptome wie bei einer Depression aus&nbsp;&nbsp;Forschung und Wissen",
+      "id": "14f3e8a1b1d9",
+      "title": "The Elder Scrolls 6 Sentinel: „Genau das, was Fans wollen“ - Bethesda lässt kranken Spieler vorab ran - PLAY3.DE",
+      "published": "2026-12-07T07:00:00+00:00",
+      "summary": "The Elder Scrolls 6 Sentinel: „Genau das, was Fans wollen“ - Bethesda lässt kranken Spieler vorab ran&nbsp;&nbsp;PLAY3.DE",
       "sources": [
         {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5"
+          "name": "PLAY3.DE",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWVdrQVROY213MGZzUzM2Sks2aGpoQVBnN2xibFZZSU51bUpOSDJOLWc2bnA3cjJwU2tpZjFWejlsS0NMS3pOXzVteHRCWVM3emdMWEs5QTNtWDVvS3JDdm5PbWpTc0VIM09WV0FqbmhaMU9XSGtKalRWZVdXVWFFUGl6WVhDa3lseEI4M3g1N3hVWEZiUTQ2LV9ob0t3TEd1RFNGaVVuamZUaHh2UlNJaENSYktZTXYwZzhsSjBXLW9VU0Zpa0Ftag?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "45c1042f1042",
-      "title": "Hüten Sie sich vor dem Teufelskreis aus Herz-Kreislauf-Erkrankungen und Angstzuständen. - Vietnam.vn",
-      "published": "2026-12-04T03:31:40+00:00",
-      "summary": "Hüten Sie sich vor dem Teufelskreis aus Herz-Kreislauf-Erkrankungen und Angstzuständen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4beb39d45692",
+      "title": "Bethesda lädt schwerkranken Fan ins Studio ein und lässt ihn The Elder Scrolls 6 vorab spielen - Eurogamer.de",
+      "published": "2026-12-07T06:25:00+00:00",
+      "summary": "Bethesda lädt schwerkranken Fan ins Studio ein und lässt ihn The Elder Scrolls 6 vorab spielen&nbsp;&nbsp;Eurogamer.de",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOTZGX2VrNXNzU1lBdjllVHdnLUZDcDVJSmlRRFJJV3ZCdGxxZnBjOXF0WGZKVVdhckJSTHhZZDhENk1iNnJuWHJMTkhLdzFQc2Q1VnQ0UEF6UTRVb3h2VUl4SnFDV3dwR3NoNzR1NFVSWWRUaWVQMGpfcU9MRWRGVw?oc=5"
+          "name": "Eurogamer.de",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13WUVoY1pyaVh5WklnQ1BoVUlZQTFmS1RyNUVSOHZUbi1OMzV2UXU5cWkxNS1ROEFzNThkUncwV1dXNzg4NmNrUjFLc0xaM1RpaXY2aXl1ZEdiVVZ2Um1leExLRXFNWHItTV9pYW5HUQ?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "5812639e06ae",
-      "title": "Das psychiatrische Krankenhaus von Ho-Chi-Minh-Stadt erweitert seine Einrichtungen mit einem Projekt zur Schaffung von 1.000 zusätzlichen Betten. - Vietnam.vn",
-      "published": "2026-12-03T09:00:04+00:00",
-      "summary": "Das psychiatrische Krankenhaus von Ho-Chi-Minh-Stadt erweitert seine Einrichtungen mit einem Projekt zur Schaffung von 1.000 zusätzlichen Betten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0d9843ebd962",
+      "title": "The Elder Scrolls VI: Sentinel : Bethesda erfüllt todkrankem Fan seinen Traum - XboxDynasty",
+      "published": "2026-12-07T06:00:00+00:00",
+      "summary": "The Elder Scrolls VI: Sentinel : Bethesda erfüllt todkrankem Fan seinen Traum&nbsp;&nbsp;XboxDynasty",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTd6VWRISjZhc2ZfNE5KdFdIM0pSVmx4cXdaeVc1aEtDMzM4dFFDZ2pHMjFyRFRtTzY4VUVYaElELWtRRm1mTmZIR29NZWpmajdJeER1UHRXRVN6VkVzY0hxemFXTFBpazgwcGVFUGZ2aDN4a1NkZFBlUll5cThFYTF0bzJYb1NhWWlJYzdWQi1ESEhXbXNwazBpRUY?oc=5"
+          "name": "XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzZ2RE1saExUS1pVY202V2tMZ0RfRTVBZEFtYzRjMVBpMWgzX3Z6U0xDM2FWRjQ0V3RlUko0QWhRelpwQ3pkbXRTU3VpbURIQW96TjV5Vks0cFNISllJVjdBNVBtN01SUzBVQ0g2YzYwNVhON1dUUUhtZFd0NXZ2ZUZxM2dxc3NHNE1vbEdFVHRJMndmdVJjZGtsbzdKRmttSS1SaERkdW9DUFlT?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "88071f463166",
-      "title": "Angst erhöht das Schlaganfallrisiko um 71 %: Herzpatienten sollten nicht nachlässig werden. - Vietnam.vn",
-      "published": "2026-12-02T10:50:38+00:00",
-      "summary": "Angst erhöht das Schlaganfallrisiko um 71 %: Herzpatienten sollten nicht nachlässig werden.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalU1RmFEVDI5UjNHNzVhc3E3Q1NXTHVxZjllSnVKaWNSbVpuRENCZ3Z3ZUFWQVVZWElSdEJGeHZQQzBNaG9rS3VIVGR1ZGJGTzJqYnRocUxiZjlzYU9kX0hWNjVkWXZVWjBEQXoxdllmSm1OdWJxRTJjUTd0SmZjYUhMc3NsZDl3aVVfa1QxUTg?oc=5"
-        }
-      ],
-      "query": "Angststörungen"
-    },
-    {
-      "id": "235ba19989de",
-      "title": "Gegen Schmerzen und Angst: Dieses Medikament birgt ein Suchtrisiko - KOSMO | Eine starke Verbindung!",
-      "published": "2026-12-02T10:41:27+00:00",
-      "summary": "Gegen Schmerzen und Angst: Dieses Medikament birgt ein Suchtrisiko&nbsp;&nbsp;KOSMO | Eine starke Verbindung!",
-      "sources": [
-        {
-          "name": "KOSMO | Eine starke Verbindung!",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkZRZG1VaEFjUnN4aXhpdmQzVjZrUGxCUko2UEFiNlp6cDRhZ09lYzhKNlUzQkxaNUZKc1I1SFBHRDQtck4zTFpKZFQ4VnBoYUhWc1NqTFdEcTJPd3NqcUQtVE9uN1BGQ0NJZHZTejFhVFlqS0ZIcEtOLTBZa3dqYzRfU0ZieVdEN2ktQ1VudVI?oc=5"
-        }
-      ],
-      "query": "Angststörungen"
-    },
-    {
-      "id": "69482e642926",
-      "title": "Jeder Zweite ohne bezahlbare Heizung leidet an einer psychischen Störung - Forschung und Wissen",
-      "published": "2026-12-01T11:58:00+00:00",
-      "summary": "Jeder Zweite ohne bezahlbare Heizung leidet an einer psychischen Störung&nbsp;&nbsp;Forschung und Wissen",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOblBCSHMzOV93RFo4cklER1FuYktpWkdzUEZuTGNPem54aFp0UTlGcTc4RjhTcTI0TW1HbWNHblNROHI0dkVPZV9DbjdaMExzV2hkZ3JnMEhPUi1IVkFpeTZSdE1RcF84ZWlTNjlQWHZMX1dmYTYxRk9RRnhhN0NhRV9IVjdKaTk5ZkFVN3pxdVVCWUI3bFdHMkd6c2tGQVlNWS0yV1VVRXpPX1pDZFVSZ084UWtrZGVvTDhrQ29WT0tHbjFFenVMVmtDX3liMVZKek91VWVKSQ?oc=5"
-        }
-      ],
-      "query": "Angststörungen"
-    },
-    {
-      "id": "20c5d328522d",
-      "title": "„Krankhafte Angst kann man prinzipiell vor allem entwickeln – sogar vor Vierecken“ - swp.de",
-      "published": "2026-12-01T04:00:00+00:00",
-      "summary": "„Krankhafte Angst kann man prinzipiell vor allem entwickeln – sogar vor Vierecken“&nbsp;&nbsp;swp.de",
-      "sources": [
-        {
-          "name": "swp.de",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1R4eXFXa1M5UmtJR1lxSXExamtPSlVsZ2JkTk1JQ0t4ZzBCb2FmZEczOGsyTEllMUNyWFZiY09SMDNZZzEzbGVpX1BGM3g1bzFuWmRrMXQxNmh1LUhZQjFfNHBrcGRXQ2loaGJYSXhab1hjZ0wwZk9yaGVnUDhiY0puMlg0WlZ4dnFYaG01bHFONmF1bEJ6cFZaMHFPNVJhWGh0Wm83R1lWek15aTVocVhMQkpWcmRxcjk0M3BUY2x6WVl4OGIyZmhNN0d2LTVfVWp4NDBjemtCeFB5MmVCSE5TN2tmZUtaTUtwMGhHeTUxdw?oc=5"
-        }
-      ],
-      "query": "Angststörungen"
-    },
-    {
-      "id": "dff8fe66edd2",
-      "title": "Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden - Medinside",
-      "published": "2026-11-30T20:00:00+00:00",
-      "summary": "Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden&nbsp;&nbsp;Medinside",
-      "sources": [
-        {
-          "name": "Medinside",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5"
-        }
-      ],
-      "query": "Angststörungen"
-    },
-    {
-      "id": "07bb3d770e39",
-      "title": "ADHS: Extrazeit und Pausen bringen Schulkindern nichts - Der Bund",
-      "published": "2026-12-05T17:31:33+00:00",
-      "summary": "ADHS: Extrazeit und Pausen bringen Schulkindern nichts&nbsp;&nbsp;Der Bund",
-      "sources": [
-        {
-          "name": "Der Bund",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5"
-        }
-      ],
-      "query": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung"
-    },
-    {
-      "id": "912ef4b2b838",
-      "title": "Das verkannte Gehirn: Wie ADS bei Erwachsenen – und besonders bei Frauen – endlich erkannt wird - Vital",
-      "published": "2026-12-05T08:10:00+00:00",
-      "summary": "Das verkannte Gehirn: Wie ADS bei Erwachsenen – und besonders bei Frauen – endlich erkannt wird&nbsp;&nbsp;Vital",
-      "sources": [
-        {
-          "name": "Vital",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTVhWWkVQWlZOTDl5b3VxSW5rSTNFZ2dqQzZyZXoyTENtSUNoTkQtaC04WkkxQWtZYlBaU2ZON2w1NXdQVDNQMkhqbmt2eXlYQWswalZSYVVrcmFQeTFsZjFLWFlXeG1ya3JQQlZSVmx4dXBkZHdDM2diRFBwUFdJMGpjWkZqUkZaaUR5d255UEN1ZUlXQVd5TTUzRkM1dG9maGtXZGpoY2dZM0NZUUNmTnZURTZoYnNIMDlkWnNDbW9hNDFwbHV3TDgzcUZ2ZndWendlek53?oc=5"
-        }
-      ],
-      "query": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung"
-    },
-    {
-      "id": "ba2023d7fe35",
-      "title": "James Acaster über seine Diagnose von ADHS und Autismus - KarloBag.eu",
-      "published": "2026-12-03T01:28:55+00:00",
-      "summary": "James Acaster über seine Diagnose von ADHS und Autismus&nbsp;&nbsp;KarloBag.eu",
+      "id": "39d1d86666e5",
+      "title": "Bethesda lässt Fan The Elder Scrolls VI vorab anspielen - KarloBag.eu",
+      "published": "2026-12-07T00:45:33+00:00",
+      "summary": "Bethesda lässt Fan The Elder Scrolls VI vorab anspielen&nbsp;&nbsp;KarloBag.eu",
       "sources": [
         {
           "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR2ZBMklBSW1XVnFILWNtN0xYeHlEWVpkUk14MU8xQnJMbUs4ZlJ3VjZydjJzbHhDbXNZSzRaT2xxeFI3aEk0WGt6ME1DdkwzY1gwR1pRUFVXWFVCNEZZVzBGRTViOFEtX3B6a3Y4R2lNNHMwMHN5YWpXMThTdGtITFFGN053ZDREQzFfTzM3bEJ6dmtWVXNtaFBHT2VwSWJvdWVVYkJGOWlRbm9qNE5Lalp3ekZ0SGk5X0hqODg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUnI4UFlwZGJGMjItTkVpZUM5QkJyVEZJTFc1eGZtYkEzQ0RpVXgzNXVFRzZXVl9pdWg2LWdORmxrNGFOTDJBaFV5R0l6VVZMOVNvaHZQamFGZ1ZyUE5ZMFFuY2pONHFHVFlBLWtvTXNiOHlzS1hLaUs1VEU1aHhaUXN2UnIwVFVhQUZmbE54aEpwbVNBVFlmVFhwbWFDN0xNT25rMXA3TF9WNnk0MTdlVVgyUGdmejF4ZlE?oc=5"
         }
       ],
-      "query": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "7574daf775db",
-      "title": "Kim Klein (33) hat weniger als zehn Prozent Sehkraft Und trotzdem: „Mein Leben ist sehr bunt“ - Recklinghäuser Zeitung",
-      "published": "2026-12-05T16:00:00+00:00",
-      "summary": "Kim Klein (33) hat weniger als zehn Prozent Sehkraft Und trotzdem: „Mein Leben ist sehr bunt“&nbsp;&nbsp;Recklinghäuser Zeitung",
+      "id": "40a0578117f6",
+      "title": "Türchen 4: Wie ein Detmolder und sein Zwillingsbruder gemeinsam gegen den Krebs kämpfen - Lippische Landes-Zeitung",
+      "published": "2026-12-04T04:00:00+00:00",
+      "summary": "Türchen 4: Wie ein Detmolder und sein Zwillingsbruder gemeinsam gegen den Krebs kämpfen&nbsp;&nbsp;Lippische Landes-Zeitung",
       "sources": [
         {
-          "name": "Recklinghäuser Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUI5THdMaTNBUGJtTVJkZ2NKTWV2V3JZSXM5MHZnbjRsTUhka1h4ODBVOGhaRVJLOWtQNVZPS25Kcm1jVXY5NTdKRDBkSDI5R2dHMGRHMU4zcnFQNVA3dEljZ0szN2hWdFJDTkRNM0tSTEZTd09EZ2otWEtfb09uWURjM3NSWXdPYWJ3S2doam9MRnd4WXFqTDhQbGt2R3J0V0x2OTNScjh4ZE9nSTlDU1Y1QWxFenZCODd1U1JLSi14MnJPQnV1NGhEeWJTdkVRV1Mwbw?oc=5"
+          "name": "Lippische Landes-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "e9739b72399b",
-      "title": "Bielefeld kompakt: Bielefeld: Bauprojekte, alltägliche Inspiration und Schulpläne im Fokus - Neue Westfälische",
-      "published": "2026-12-05T15:14:53+00:00",
-      "summary": "Bielefeld kompakt: Bielefeld: Bauprojekte, alltägliche Inspiration und Schulpläne im Fokus&nbsp;&nbsp;Neue Westfälische",
+      "id": "b5360a3b5f87",
+      "title": "WeihnachtsDANKE in Prottes: 7.370 Euro und ein flauschiges Weihnachtswunder für Sophie - MeinBezirk.at",
+      "published": "2026-12-02T10:47:17+00:00",
+      "summary": "WeihnachtsDANKE in Prottes: 7.370 Euro und ein flauschiges Weihnachtswunder für Sophie&nbsp;&nbsp;MeinBezirk.at",
       "sources": [
         {
-          "name": "Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOM3lhQXNPNDZ2THBPWWV1NS1UVDBGMXQtaGlFN1RVUHVoVi1aYVZHX0ZBNm5lUmJReWhTNkdmOFNiaC1DTlRmUmdDOHE0LVhkcGRWZGhrTGZ2XzFnLTlrcjM4UjJMZjdjdE5Ocktjb196RlZGUERwNVBxZ2xQQkIyZGE1dVlUWDRRYURzZnNIQjVUNzlHUHNDcGJnSFZxeEpGXzh4RERucjMzaV9DUHE2Q2lycmZ3Q1FyTm9wdGMtazd5RGp3MzhDNWltOVBfaHVMbnEteEFPeDhXWU41ZTBsWEVR?oc=5"
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY01QejY3R3ZlMFp3OXl6c0REVF9fSGdBMFNucm5TLWI5NGtQSzJ0MTlPMmJwUnRvVV9GbU1GbTF2TktGU1hiSVVNcFJfSDVLRmZ0cVlNX0FjYU40VmVrVlNmVEtYdllvdlZvNWpKYW5YWERDV2t3RHpKWG9MdlV0UlpwcGJ0a1lGN3I3SkxaT0xmVFdpQ29GOERfWkJhUHF0ZFhIWDBZakY5ODFMdVVad3VCR0M?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "6e4f8f9d833f",
-      "title": "Orgelkonzert bei Musica sacra: Ein Meister der „leisen“ Töne war in Kleve zu Gast - RP Online",
-      "published": "2026-12-05T04:26:00+00:00",
-      "summary": "Orgelkonzert bei Musica sacra: Ein Meister der „leisen“ Töne war in Kleve zu Gast&nbsp;&nbsp;RP Online",
+      "id": "85bcd94d85d9",
+      "title": "Weihnachtszauber mit Marcus Fahn - tele.at",
+      "published": "2026-12-07T03:22:42+00:00",
+      "summary": "Weihnachtszauber mit Marcus Fahn&nbsp;&nbsp;tele.at",
       "sources": [
         {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxsVUlweW01Sjkwa3lZN0dkOFI1dzRGdi1SaVRQNlk5YWdkc19saUhuSGo1a3ZsVU05ZENMX3FNRktTSEt0TnRLd0NZazQ3d1JoMWFwODhqUExmWWUxMUxtNlJqWE1pazZjejhpRXo3R19naFNZcVRuU0pjSEZtMzFoeGRwTmVsSF9CLWFybE5aWDJneDBkRTdOMUZiV0pFVkV6OEtDaTZiSDV1YUE?oc=5"
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenVYVnB0STk0Rm1FamJYN3BLVmF4WGxFZnNEOUVBSVZxYm1BZFpEZzY0T3lFRDJUQTQ5TURibTE5c0M0ZkpaTkxqbE45clhsLTdkOEFfTE51VTFHSTZkajZaWkM1MHE1ak9VRHI5ZHV6WnlIcGoxSXdEQzNVWkhiWFBBazhBUE91MmR4RFVEZHB2a1VmblJIMEhEb0d3OXhRaWc?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "FAHN"
     },
     {
-      "id": "a80468bec1c6",
-      "title": "Mona mittendrin - TV Digital",
-      "published": "2026-12-03T23:03:32+00:00",
-      "summary": "Mona mittendrin&nbsp;&nbsp;TV Digital",
+      "id": "261c6a9e0732",
+      "title": "Weihnachtszauber mit Marcus Fahn - Gruselige Gesellen - hier anschauen - ARD Mediathek",
+      "published": "2026-12-05T23:59:02+00:00",
+      "summary": "Weihnachtszauber mit Marcus Fahn - Gruselige Gesellen - hier anschauen&nbsp;&nbsp;ARD Mediathek",
       "sources": [
         {
-          "name": "TV Digital",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlZrVDRlT203NnNlSzhNS1dicUlpU2RtTTdtUkQ4SHhrNThoQVQ2dTFWZXRxUG9RckNhbmhPNlNSOXJ1bW1pVFZ4bkFEQnJPOFhDSTE1Ry1pb0ZWWm5VdUhLOGVERVp0TFdQQnNIN0RKaGZmMEFURmEtZjh4YXhPNEhKck5selhLWVlzNUpHa0d1aUVWVDBrOHVmMUEyMTRvSmhyN3BaN1dUak4zNVNnbFU1TEZ2QVVreWp4NEdVcnZUblh2bGw4?oc=5"
+          "name": "ARD Mediathek",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlpCUmx1UkZKUE5WOFpqeG1zSGR3RVpnZHpMSWZYWFRZdzB2cEwtdkk2V2QyWDhPcVV6TVFORU9aZVJzR2J2bUY0QU5nZ3psU0NEcmM0TTJhZ29iRHNCeVVQSnRPT2FZNFdkS0VwT3h0TU9QTnI3WlVsTl9oLWlaSEZEcTVwbV94eGpaS3h3?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "FAHN"
     },
     {
-      "id": "03f9da7e7d31",
-      "title": "«Mona mittendrin»: Leben mit Sehbeeinträchtigung – Wenn das Augenlicht schwindet - Medienportal - SRF",
+      "id": "53dbfe4aace1",
+      "title": "Pop meets Klassik : Night of the Proms | BR.de - BR",
       "published": "2026-12-03T08:00:00+00:00",
-      "summary": "«Mona mittendrin»: Leben mit Sehbeeinträchtigung – Wenn das Augenlicht schwindet&nbsp;&nbsp;Medienportal - SRF",
+      "summary": "Pop meets Klassik : Night of the Proms | BR.de&nbsp;&nbsp;BR",
       "sources": [
         {
-          "name": "Medienportal - SRF",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnFQUFFLdGloVXNHOFcwNVBhRksyNE9ZVDRzMGduOGR3MWVXVk1qcDJxM0RDMGU1U0otTlE0aV9kT3dKNVY4cGIyZW9oZW5TX05UXzFLZjFSUjk3YjNKcF93d1hFeENwdEd2MzBoZDg1bi1LQ1FINTBDLTduLU0yYXlLX0NzajNvNzdlc3YwREd3OTNmMDRLT0VUOHVNeGlWb2xaQUVGT2pwU3FLRUxOeFlZNkFaUGc?oc=5"
+          "name": "BR",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTdsUXN5Zkw0TVo0VU1YQm1JOXE0Q09wdWF1bWgxaGxoem15aXZQdDZTQy1UbklzY25kSnFuRk0zTXctbVBuYmwyN0s3Y003cjVnZjI2Tmtka1Y0cUZEenJ6empBTXhxeDJNQW1ZbWZiME1HWjZ0aUpwT3Vkal84ZVdIOGRkMkJV?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "FAHN"
     },
     {
-      "id": "a080f190b9aa",
-      "title": "MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu - Investing.com Deutsch",
-      "published": "2026-12-02T18:05:00+00:00",
-      "summary": "MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "b1f87b76ee81",
+      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
+      "published": "2026-12-03T07:04:47+00:00",
+      "summary": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen&nbsp;&nbsp;TV Spielfilm",
       "sources": [
         {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVJ0bkxfR0NDS0tZY0Q0Qy1Pdy1FbGtySFBVVUtsamo4S29rOEgwOWl3WHJodUhiYUdfTS1HNVVZczNhVC1lTDlxODdwdEhRM09Jei1KeEp2WFVKRDJ0VzlZY3hGeFZGLXVaRUQzQURrX2g3eVBFamV5b2xqTW1tWE5iUGh0TC02LUdUQ1BRVDVrZnZHZjlad0RCeE9nYjJFYkIxWVhENlhVS0EtbDZLMTM4d0hlWFBQb1RkbzBKbVUtMjNsd29PNHczTjFiUVFNX19NcVp3?oc=5"
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "FAHN"
     },
     {
-      "id": "3321aab56f1f",
-      "title": "MeiraGTx reicht EU-Zulassungsantrag für Gentherapie gegen seltene Augenerkrankung ein - Investing.com Deutsch",
-      "published": "2026-12-02T13:10:00+00:00",
-      "summary": "MeiraGTx reicht EU-Zulassungsantrag für Gentherapie gegen seltene Augenerkrankung ein&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "24b552024792",
+      "title": "Weihnachtszauber mit Marcus Fahn (S1/F5) im TV Programm: 06.12. - 13:15 - BR - HÖRZU",
+      "published": "2026-12-03T06:35:31+00:00",
+      "summary": "Weihnachtszauber mit Marcus Fahn (S1/F5) im TV Programm: 06.12. - 13:15 - BR&nbsp;&nbsp;HÖRZU",
       "sources": [
         {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY3hfQ0RwSkVwbFRES3ZnWldJWk5vdU92X0laZF9oaWs3QTc4V0YtWlNodDhIdW1jdE1veUM0TmZPT0Z0d0d4ZE9iUjBSTGFvNTE1MGNMcEttZ1lFWVVuVjU3TTFfMlZlckNKTm1lUHN1S3BaTlo2RGRFYmd6Tlk1eG9JbUkwYjhaTk5qNU5PMEh6cWdXdTAyWmVCNk5zVWdrU1BhV2xxTW95bXh1MUhhdWlmcktUaUVBV0tnMnNjRi1ibUxFbjAyQ3VySGUtdmJPZEJIWDQ0NA?oc=5"
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "FAHN"
     },
     {
-      "id": "c26c79c27904",
-      "title": "Botox-Injektionen helfen bei spastischer Bewegungsstörung - healthcare-in-europe.com",
-      "published": "2026-12-03T13:02:53+00:00",
-      "summary": "Botox-Injektionen helfen bei spastischer Bewegungsstörung&nbsp;&nbsp;healthcare-in-europe.com",
+      "id": "0b3a4231308d",
+      "title": "Ein Advent voller Begegnungen: Weihnachtszauber mit Marcus Fahn | BR.de - BR",
+      "published": "2026-11-30T19:59:00+00:00",
+      "summary": "Ein Advent voller Begegnungen: Weihnachtszauber mit Marcus Fahn | BR.de&nbsp;&nbsp;BR",
       "sources": [
         {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GUVhhYzBCR3JQV3l2cUZnSTE0UDVSU2ZsbnkzYmlkTzNWcm1yWlZLekVlZ0k2cVcwWlRTMXpjTC03cEdOZWdtaWMxQkFLbjB3dmI0NmYyZXdfbmpYU0JON0l1enVMVXVOR2FGWnRiUk9UcHJzcTY1Yg?oc=5"
+          "name": "BR",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZWb0oxejhTQ3Q2d1Y5dV9zU3pxeEduampOd3Z1VkFGcHpaRGUyQ2h5eFpLalpZQ1dkSXdSUjE0WjBxaWlOYTcwS3BZV3JsYmlZbmJ0OVRuUXJNd1EtbFowZWljYjllS1ZpMHpFR2t2b2o3end0dHBtREdHWGVob2k0NVZMYnUyY0tZWWx4NFNVOVZ0TTc0TWdjdjZrVERQ?oc=5"
         }
       ],
-      "query": "Bewegungsstörung"
+      "query": "FAHN"
     },
     {
-      "id": "2ebe76a0d7c7",
-      "title": "Mannheim: Tote Tauben mit hochansteckendem Virus entdeckt - Stuttgarter Nachrichten",
-      "published": "2026-12-07T10:50:45+00:00",
-      "summary": "Mannheim: Tote Tauben mit hochansteckendem Virus entdeckt&nbsp;&nbsp;Stuttgarter Nachrichten",
-      "sources": [
-        {
-          "name": "Stuttgarter Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWUZxVkc3dFRTbXQ4VThfRlRCOEpmZmVmVGd3aENQd1N3U0ptR3dVRS1QY0RSWDlVQWZ4MWpCYkFnRTRUSFlZRGJiTFRsUXhjY3pSZG9iaEc4T0t4c2c1czlVeUl1dUVIVnA2Y0NYamFBWVRZMDFqcGdkQ09jaWJzTlpBNG92aDVKWUh2MDNXMWZab3RVNlNROGhMMFdlbXJHUE4wMEg1VFdhZGdMZnltNnk4U0t2ZmhPWDd1VFhlQWRRMnJFempN?oc=5"
-        }
-      ],
-      "query": "Bindehautentzündung"
-    },
-    {
-      "id": "a8496bcdcdbd",
-      "title": "Blasenentzündung kommt immer wieder: Was Forscher jetzt testen - T-Online",
-      "published": "2026-12-04T08:02:46+00:00",
-      "summary": "Blasenentzündung kommt immer wieder: Was Forscher jetzt testen&nbsp;&nbsp;T-Online",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHQ2QkI2UmhFdmxGcmUzYUlZNkhwblZtSVdYbU1KV3JIekdaOEIyeEVVUGk5UnZFSzE4TVZxZWNQNnk0X2wxa0J3anBYM0tNTXBHTlhlTmI2ZHN4b21PTHZnMUJiY3B3WEx6UzZyZlNQNHRmdVQ1N3NyX3c4MmY4MDEzeUZOdHE0OEUzb1gyd3lYMDRGc19CejdGZlRTMnFfbHJld1JVcWFOR2dUTzFtaDNnUFlKcGxDdWNfYmRTNEo?oc=5"
-        }
-      ],
-      "query": "Blasenentzündung"
-    },
-    {
-      "id": "f423aa02ac4f",
-      "title": "Warum haben Frauen so oft Blasenentzündungen? Und was hilft wirklich? - Der Standard",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Warum haben Frauen so oft Blasenentzündungen? Und was hilft wirklich?&nbsp;&nbsp;Der Standard",
-      "sources": [
-        {
-          "name": "Der Standard",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEFDR3d2N1M0X3lncGpjOUp5SWlyOHdJQVNEVjFSbGJjdnJvNE1sRU9LaklZaGpudFhtcDVxSERsc045a2RwdU1RZGZkRXh2NWJLMlBfN0Y0d0VQYVlDNVNkNzNpemdmdWE4UGVxdUhQZXpwdVA2bnNxREU1M29wa241bHJWTXdfSWRTMHRKcmxTT05nd2k0V1FGWHlOVWpRT2pRRV94by01dkRyRTFqT1ZfME1zQQ?oc=5"
-        }
-      ],
-      "query": "Blasenentzündung"
-    },
-    {
-      "id": "3ba91164851e",
-      "title": "Non-Hodgkin-Lymphome: Immunchemotherapie verlängert Gesamtüberleben - Aerzteblatt.de",
-      "published": "2026-12-04T21:23:08+00:00",
-      "summary": "Non-Hodgkin-Lymphome: Immunchemotherapie verlängert Gesamtüberleben&nbsp;&nbsp;Aerzteblatt.de",
-      "sources": [
-        {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3FUZXZIZG15bWpZNGhNTkIwNGtPNUZnanB1LU1NRkNKZjdsZjE4SnAwQjhHUzJYSTFWVkpXWktNcUVPZm1WZTR5clkxLUlhS3BnVWt3VEt4SEZtU0w2cUZ2OGZaZnBwUDVKdTdqZEg1dXl4eEtFc2tqZ21OTV9RMmJWc0pUY3J1UDVkU1U4NjdERmd2STBXbnVudEM3TVBVaVhUODlqVzdqNU1kRkRNOGxWMkRZVUpMOUVHakxXMHNHSmgwX1N2X2pGR3dmUmpEOWJUMjN3?oc=5"
-        }
-      ],
-      "query": "Blasenkarzinom"
-    },
-    {
-      "id": "1804928793ab",
-      "title": "Erste Patientendaten zu AVZO-103: Avenzo-Aktie schießt nach oben Krebs-ADC im Fokus - AktienCheck.de",
-      "published": "2026-12-04T19:00:20+00:00",
-      "summary": "Erste Patientendaten zu AVZO-103: Avenzo-Aktie schießt nach oben Krebs-ADC im Fokus&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "4989260f19c2",
-      "title": "Johnson & Johnson-Aktie: Erda-iDRS erreicht Phase-III-Endpunkt - AD HOC NEWS",
-      "published": "2026-12-04T16:55:59+00:00",
-      "summary": "Johnson & Johnson-Aktie: Erda-iDRS erreicht Phase-III-Endpunkt&nbsp;&nbsp;AD HOC NEWS",
+      "id": "15f5bc81404c",
+      "title": "Fibromyalgie: Zuzahlungsbefreiung greift erst ab einem FIQR-Wert über 82 - AD HOC NEWS",
+      "published": "2026-12-06T15:09:14+00:00",
+      "summary": "Fibromyalgie: Zuzahlungsbefreiung greift erst ab einem FIQR-Wert über 82&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
           "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMzc1R0JNeERSbzdTNTZCbWVndUxwYmlXdURHYmhDODBQd1NUY1k0cTdXTlhjLTgxQnV6YUp0Q21Da1lVZDhncEdYQ284MG1RV204OUhrTndKampGNFdweUhvS1FfQWNVNFlQc293V1ZWNUY2T3R2ancwUDM0TEpZUFltNEVRSGMxdHdtZ28wcDBtWVM4b3dicDlWRXVZa0k3cll1Q3J1NmFvQUV3cHN1VWE0VDg1ZmFLTVFaVGJXYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGVXbXhBLXIwcG9oS3NaZU9Zay01YUhEUzE2X0pCdE1DcUYtSEY1U1FHdjhzMEVvSW10Z3psTlAzenFnbkVXN1pVSmo4Y1pwd2o0SGVQVFRIM3FwaHNxRmZ6RFVucFFhdzV5eGRtY2xZTkVGbmJnMDFPem1EUUJneUpmRnRNMVN1X19vZlFLd2pBQnJwQlBCR2RLeEFHOWEwMFVoaHZya0JaMm11bVd3cWtfZEVRTWFwSWMyWUpn?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Fibromyalgie"
     },
     {
-      "id": "83359cfda748",
-      "title": "Johnson & Johnson Aktie: Blasenkrebs-Implantat schlägt Chemo - AD HOC NEWS",
-      "published": "2026-12-04T02:33:39+00:00",
-      "summary": "Johnson & Johnson Aktie: Blasenkrebs-Implantat schlägt Chemo&nbsp;&nbsp;AD HOC NEWS",
+      "id": "ec6bee0244ed",
+      "title": "Stetes Gehen hilft gegen chronische Schmerzen - Ärzte Zeitung",
+      "published": "2026-12-06T03:55:00+00:00",
+      "summary": "Stetes Gehen hilft gegen chronische Schmerzen&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ09SaUdmaUlNYm13NXpyM3VRQ1VlZzk0OHNrbG40WFliX2FuaWt4d2RRVTJXcmtIRnBLbWNrVnNSdGJCazR4TkVsWms4Z1VPdEQ4bFRFSzUtbkY0TFJ1NE5CTnRHbE40Mm5ybUl3QzVFcnhJN3o0XzlZYTZkUllWTjJZbndURktvUHp0WFJFMTh5WmpEejhVdGx3?oc=5"
+        }
+      ],
+      "query": "Fibromyalgie"
+    },
+    {
+      "id": "97d637bb0aef",
+      "title": "Solidarisches Weihnachtskonzert in La Mercè de Palma für Fibromyalgie - Foro3D",
+      "published": "2026-12-05T13:28:14+00:00",
+      "summary": "Solidarisches Weihnachtskonzert in La Mercè de Palma für Fibromyalgie&nbsp;&nbsp;Foro3D",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVpoSWVDaGI3bGFaU19fUWNidXhFZU5INWc3N2F1NDJDbWM4WUV5a2JramNjd0pSTHVQYlZxYW1IVHM2Wm5CWGhhNGtPc1EzbVlLVl9TNVcxMnFYaHJ3amtMcTkza3Y2bV9UYUxDZ2g5V2xhUEhfMGhDMmFkaVF0V1lsdER2LS01bzlNMnh1R1pfTnEtX1F5N2Vfdi1vWlh1RE1ibEJ0MGVZNFhJLVE2VWFR?oc=5"
+        }
+      ],
+      "query": "Fibromyalgie"
+    },
+    {
+      "id": "565177b4896f",
+      "title": "Fibromyalgie: IOMA soll Behandlungen, Medikamente und Assistenz übernehmen - AD HOC NEWS",
+      "published": "2026-12-04T01:48:13+00:00",
+      "summary": "Fibromyalgie: IOMA soll Behandlungen, Medikamente und Assistenz übernehmen&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
           "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2h3SW5KbnBCczJQRVNIVURvR2hoRzJGSDB0SzlTQlpIVlYtLWEtc3FnMXV5M0FWWWoxa01Hbjc3UkpoV240QTJHelk4ZGhNcFdxcTVsd1RLaUZpRDZwVHd3N2dzdGtHZnNrT3hIVkl2U3hlQ2EyTmR2NTB6Z1dLdHBVNFNZZVVEaXhDU2p1NnZiM2FBaHh4dU9OU3VzTXB6Q0o4d05QUW5BYzh6a0V0QlZzZktIYVdNVzN2enFJZFU5Wml3VGtHb25n?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkNBbkRNUXBpZVFWOVJjejJMTXIwMUFRQnpRQkg5TVZLMmlVMlhraGVNT2U5aTdjVWgtSm1FaGZKZ2FPVUlRdVRBMXAtZ01EUkJmQVBpOGhUQjdTV3FqZFR2S3hfYzdVWWRQSkJkejBsZEttZ2JVQ1l6NFZ2RzA5aEVBc1VRM3pSUWFDWWtkSU51VXhVZEJkdFVSblBSMnp1Z2RLNzhUTTlrNW5BRmZvUXU2M05RQ2lGWjEzU193QQ?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Fibromyalgie"
     },
     {
-      "id": "f65dfd290a07",
-      "title": "Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu - AktienCheck.de",
-      "published": "2026-12-03T22:19:32+00:00",
-      "summary": "Theralase Aktie: Licht gegen Blasenkrebs – Anleger greifen vor der Telefonkonferenz zu&nbsp;&nbsp;AktienCheck.de",
+      "id": "3dd7e4705589",
+      "title": "Fibromyalgie: TENS senkt Bewegungsschmerz und Fatigue nach 60 Tagen - AD HOC NEWS",
+      "published": "2026-12-04T01:48:13+00:00",
+      "summary": "Fibromyalgie: TENS senkt Bewegungsschmerz und Fatigue nach 60 Tagen&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2RHWGg2ci1CLXlYZ0lmeGNVVUZOTWNyWi01QlUxcDNHb0tQQXV0bDQ0LUVuQzhJTUhnNWYxSHFqemoyaXlPREtxUDdyUlUxVlJabWVMd3NwUXpnMmoxdEdZblJueHlkVnVTY0s5TFBEMkl0ZTBQeTVWeWJwU3hMZTB5Nkdwek1LTGVObk9RR2k5ejlWZUh1WkNIMWF6b1g5MC1FcW55YURqM0E3ekxPUlZWX2FnQQ?oc=5"
+        }
+      ],
+      "query": "Fibromyalgie"
+    },
+    {
+      "id": "7f5beda158d4",
+      "title": "Alle Artikel zum Thema: Petra Tralau - Nordsee-Zeitung",
+      "published": "2026-12-03T23:31:21+00:00",
+      "summary": "Alle Artikel zum Thema: Petra Tralau&nbsp;&nbsp;Nordsee-Zeitung",
+      "sources": [
+        {
+          "name": "Nordsee-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05ZWg5SnhCZ04wY1p2RHFOZkxBQjczQnpoUXd3UEt5RzFTZmxGUFAzQmRhaVp5ZmxmVTRHZGNoYnZrOXFSUEpUbVFmeHpQX1hXMEc3QkUtdEs0MzhtdG9DTUpXMTRWaEtURHNDQnRTdFVIR3FXN0VrdQ?oc=5"
+        }
+      ],
+      "query": "Fibromyalgie"
+    },
+    {
+      "id": "a38616d5dcb9",
+      "title": "MorphoSys: Die Aktie nach vorläufigen Zahlen für das vierte Quartal etwas unter Druck - Aktienanalyse - AktienCheck.de",
+      "published": "2026-12-06T16:04:54+00:00",
+      "summary": "MorphoSys: Die Aktie nach vorläufigen Zahlen für das vierte Quartal etwas unter Druck - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY3pTcXcxdUIzX2lfQ21Ob0VnT2hBSUlsZUNlZmlaWXYybEwzYW5pckU4SmNqSUNjSnhvcFNHdGxoNUxuLXdTdEQtc0hRdnpPQWRJMFdqWDdlZnpFRGVIallJTHRYZ0diRGhwR01FWjFmNVFPRUowSEd1ODg0N3NBX1RWd3NsS2dQQXNkdXUyR1Bkdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY2lXN2hSNXhZdzlkTGxEVEFJRUhlYWROcnFmZERnb0ZUeHdDT2NQTmF5NWhfTGYxMV9GaWU1c09BenVLR1l2SVNVTTdoMVZ6YXpjUHhCekp3Vi1RenFOcXg4NXkwZ2xRaHoxazdSdUxWM0tYajkxVjhGQ2RBNVM2Q3JKR3dhZXlhNXpPWmpQZHFBM3NOcXJLZVp2c3hTazhDMEM4T1FnU194TlQzNzdxVFhNN28zRDFfOFc0cW5KUlFlMTY2VGFSemx4a0JMaFRuelE?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Follikuläres Lymphom"
     },
     {
-      "id": "b8d818935e73",
-      "title": "Pascale-Institut in Neapel für patientenorientierte Versorgung ausgezeichnet - Il Mattino",
-      "published": "2026-12-03T14:06:03+00:00",
-      "summary": "Pascale-Institut in Neapel für patientenorientierte Versorgung ausgezeichnet&nbsp;&nbsp;Il Mattino",
-      "sources": [
-        {
-          "name": "Il Mattino",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXJXc2EtRTZUejJzOWw5T3hQdzlNVm81bzN6Q0VKVTlEbkdud2tpSVVWSmtpa09PT1A2VmZ0dy1mcVU0ODBPUnVXWDJJWmRKeU9tbzZoYmhtMVp0Yi01RVEycnRFTERzV1dBa2h0UmFnZVYwT2c0Uk56cjJVaG84UW1ub0lIekxZVnZLRnhoRkpTVGhoRVpneGh2SnltSUpJc1dRekwtcG9YbUFZdF9LMEFrTFpDNDBi0gG-AUFVX3lxTFBYOXJMaTRYOVFnbEdVSnVVVTUyTURTdTNOS0NNSVVlMmF0MXpGRFlkeExlUkg1LUNHdDFtRktna2pIR0xEaGYwNklHa09mMHF5SUFGY0E5Z2hFa3pQU2ROUzJTTjdtYzdZb2d6dFZtZXJxY0tZLXlGOWZTUjdzSGVRd2RNWHJhQ21CUndEOGdOeG5wR2NSMW5JVWxiZWx3ZW5qUFNJc1JUa0E5UWlkd2hwNktmZkFqSjhEM1RORWc?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "b5b8d209a691",
-      "title": "J&J-Behandlung verzögert das Wiederauftreten von Blasenkrebs in einer Studie im fortgeschrittenen Stadium - TradingView",
-      "published": "2026-12-03T13:42:13+00:00",
-      "summary": "J&amp;J-Behandlung verzögert das Wiederauftreten von Blasenkrebs in einer Studie im fortgeschrittenen Stadium&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MeU9kS3U2Sk4zaDdvOXBwMHFMWDJXQ25LQ1RTVzdCX2VuaE5mbkN4TW91Q1A0eDVRc29TT293ZW5XT3ZOVzNyS01yWFVNc3lTSjZYblBzQVYwOE9Wbk5ZNlhnZW5IR01rX0FjXzNJdG1faXpTV3FYeQ?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "29ec5e9a760f",
-      "title": "J&J: Blasenkrebs-Medikament erreicht primären Endpunkt in Phase-3-Studie - Investing.com Deutsch",
-      "published": "2026-12-03T13:39:00+00:00",
-      "summary": "J&amp;J: Blasenkrebs-Medikament erreicht primären Endpunkt in Phase-3-Studie&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2ZYbmMwUnZWa2kydEhNVVR0SVBIcDdsQ292T05TX2tVaDg3Wl85YWtkMkhjZlEyUG1jWE5VY3phZGVJc0Z3dWtGQzF5dkN6dXlRTHE4aUt6amF0LVFWWDZjZmliemZPdnVBZGRrdnFTV0NVeVp5ZG9vX1RxZFVWWl9SVlR2cVBud1p3dW5zUDYwUE5SYWhEY1lIOXJSNTRqSE9YMnd1V2Z5QXRfRkxLZlVKakl4VmM4X1RxYUNrRVI?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "e3e5c83f1ec3",
-      "title": "Die Blasenkrebs-Therapie von Johnson & Johnson erreicht in einer Studie im späten Stadium das Hauptziel - TradingView",
-      "published": "2026-12-03T13:34:05+00:00",
-      "summary": "Die Blasenkrebs-Therapie von Johnson & Johnson erreicht in einer Studie im späten Stadium das Hauptziel&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bnJuWFRvbVhCdERjc29FYnVhQlZ2OXRpd2RkSjF0MmttYzN1QWRBMXBhdDFzODl0UWxKNWJ1N19saElZc1hYekJDRC1sWWZsYXBmZU9MWVNNUFJhWGdkem43a1VrZkVrODIyUndMZGpJcWtDLWRr?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "f843fc545963",
-      "title": "Die Blasenkrebs-Therapie von Johnson & Johnson erreicht in einer Studie im späten Stadium das Hauptziel - TradingView",
-      "published": "2026-12-03T13:34:05+00:00",
-      "summary": "Die Blasenkrebs-Therapie von Johnson & Johnson erreicht in einer Studie im späten Stadium das Hauptziel&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtclNpNUY3QWxrQXhiekU1T09BWnlGMlp5SkVQNnRIUUVmdW1fR3FrenNPTERBWU5mQUxJQ1pWb3lLSi1YVWN1ZWRHYTNzdXlwaFVLTEVvRkJZVk5ZRXEwdFphRlQ2elFSbTZsUm9Tdm9PNkJtMzdpeQ?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "693f49812097",
-      "title": "Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt. - Vietnam.vn",
-      "published": "2026-12-02T09:56:25+00:00",
-      "summary": "Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5"
-        }
-      ],
-      "query": "Blasentumor"
-    },
-    {
-      "id": "a0ddeb3df1af",
-      "title": "Bayer übergewichten - AktienCheck.de",
-      "published": "2026-12-05T18:33:39+00:00",
-      "summary": "Bayer übergewichten&nbsp;&nbsp;AktienCheck.de",
+      "id": "7133fe943e67",
+      "title": "Evotec: Erweiterung der Zusammenarbeit mit Centogene - Aktienanalyse - AktienCheck.de",
+      "published": "2026-12-06T06:27:16+00:00",
+      "summary": "Evotec: Erweiterung der Zusammenarbeit mit Centogene - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DbmRDZzRnTExGRTFrTFNNc0lHUjZGeG9RNm1WYWFlQjE3RUxrRFRHUVpFTS1xWnBmWi1HdTJrT3FBYTJxNVAyVTd1dWl5dk5WaFlybzNTNFc3Tk9yWHRPTkVxdzRtVlZMYTdqWV9NLW1UOG4yanc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWG1fZ1JjY0F2RU42VU0yRmRRakZQMHd4elBxMjdNcEY2azNXZGtEcWRtVnBhYkpTSnFNcW1JMmJzLWhqREhhMGkyYXFsWXZsTHV4Ty0yaVRXY0oyaGo5SUQzd3B5WHFaNEhJdzg3cGlNaGZyWjNxc2N3cXlKRUJyc0lGZ1dSQlpkdWpHeUdmb3IzcUFEQU1kbmdhSV9WNXBjZGVRUUNCZEpFQQ?oc=5"
         }
       ],
-      "query": "Bluterkrankheit"
+      "query": "Gaucher-Krankheit"
     },
     {
-      "id": "4f13f871bc2c",
-      "title": "Vier Kinder starben: Mediziner erklärt Goethes Familientragödie - Gießener Anzeiger",
-      "published": "2026-12-05T09:00:00+00:00",
-      "summary": "Vier Kinder starben: Mediziner erklärt Goethes Familientragödie&nbsp;&nbsp;Gießener Anzeiger",
+      "id": "b54d118155a2",
+      "title": "Trotz Halbseitenlähmung: PVA wollte Mann das Pflegegeld kürzen - 5 Minuten",
+      "published": "2026-12-04T06:04:05+00:00",
+      "summary": "Trotz Halbseitenlähmung: PVA wollte Mann das Pflegegeld kürzen&nbsp;&nbsp;5 Minuten",
       "sources": [
         {
-          "name": "Gießener Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObVFzLWJ0RHpib0RwdThJb1FZVTRKOUZDV0dyRFM0bFk3MXNfN1FRNFlJX3VqeUlKMWt6LTI2Nmt3VkR2VlFYLTNWUzB5X0JSQ1duOHR5bHlvVnRKVndjM3lnWHJtYmlVanJPTS03YUo4ME44RktLdVlvWDBvN1hEY3AwdUlpdm00b1hxTEpua3Vxc2RGRGZKLUgycnl4RGw5Qm93cDZjUFVSVkRsVU9pd2lYR28tZ1RFZUxUZks4OGRsWUk1?oc=5"
+          "name": "5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEJiV3hpZ0hPVHh4NTFvLWFtaWE1TDRoMDlWZTZCVFFPUVpLdUpPeGNHWVdMRnJIbnZCbzRUM2NaODgtek5Nc1k4TFV4V3VCRk1ONG5CT0QtTkpjcUlKSklLZnlQYklINXJXLWNhMGpuREpGcVRodkpNaVluZXlISnlNSVpZM0Izb2FlRlFyLWUya3ZoZ1k2aVVKVzFJLXZDR2oyMUVDTmJTUzNZaGctY0VZa3E?oc=5"
         }
       ],
-      "query": "Blutgruppenunverträglichkeit"
+      "query": "Gehirnblutung"
     },
     {
-      "id": "880e9dd4d043",
-      "title": "Valneva: Blockbuster-Potenzial - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-06T07:15:40+00:00",
-      "summary": "Valneva: Blockbuster-Potenzial - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "167b5306edfc",
+      "title": "Daniele Scardina, Weihnachten mit der Familie nach 10 Monaten im Krankenhaus: „Gott sei Dank bin ich zu Hause“ - L'Unione Sarda",
+      "published": "2026-12-03T01:58:59+00:00",
+      "summary": "Daniele Scardina, Weihnachten mit der Familie nach 10 Monaten im Krankenhaus: „Gott sei Dank bin ich zu Hause“&nbsp;&nbsp;L'Unione Sarda",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObi1rTnEyM1ItVDRUeTd4Wi1JT3doOHRZYVNGaW03R1NVb3NVNHVHUEdLNnA0WVVvNzAtY0dDQXZiT0VUME1HcmNhbnlwM3RHdEZIeXVhMV9QZlllbkpDZFdFMnZJX1RVSkpPOXRQZ1MxR2hnZlltMWIxU1RYRjJEeWFRNkprWE43TEphWmUxNHdza0U1RVh3?oc=5"
+          "name": "L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNWtNbklfc05QLUlraHIySkhOcDJPM1VRSW90cTZHanVTU2JJcnM5RUdYNUF6OGp6YVRFd21la05HZmtkUlBNNjIyTFh0bU14cTdpaF9EaDd0UE1IUkxxODBmaUU5aUhvejNYbHZFTmlaaF9MMnZHSW4zdExORnp0dXBOeEtYeVlneW01WWdRblRabGlaTW9tbHlyTE5FN0VpODRoNkRGVDdoOUVyTDVvSXdnbl9tQ3BtRVgyb2p5aFJUVjRsTUNDX2ozU0o3UTViQ1NIY2lwVzZjdE5saGszRjZ30gHiAUFVX3lxTE01a01uSV9zTlAtSWtocjJKSE5wMk8zVVFJb3RxNkdqdVNTYklyczlFR1g1QXo4anphVEV3bWVrTkdma2RSUE02MjJMWHRtTXhxN2loX0RoN3RQTUhSTHE4MGZpRTlpSG96M1hsdkVOaVpoX0wydkdJbjN0TE5GenR1cE54S1h5WWd5bTVZZ1FuVFpsaVpNb21seXJMTkU3RWk4NGg2REZUN2g5RXJMNW9Jd2duX21DcG1FWDJvanloUlRWNGxNQ0NfajNTSjdRNWJDU0hjaXBXNmN0TmxoazNGNnc?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Gehirnblutung"
     },
     {
-      "id": "4849896f5d40",
-      "title": "Valneva: Nichts für schwache Nerven - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-06T01:50:01+00:00",
-      "summary": "Valneva: Nichts für schwache Nerven - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "0bf57805ea72",
+      "title": "Neue EPI-O-Daten zeigen gesundheitliche Folgen schon bei Übergewicht / Von wegen, \"nur ein paar Pfunde zuviel\" - SZ.de",
+      "published": "2026-12-02T11:24:00+00:00",
+      "summary": "Neue EPI-O-Daten zeigen gesundheitliche Folgen schon bei Übergewicht / Von wegen, \"nur ein paar Pfunde zuviel\"&nbsp;&nbsp;SZ.de",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEN1ZGdBX3BkTFQyWWJ0dDZRSHJTNzVGZDduMm9XOW9SaFdpczN0NExTbjRDdHpOM3JzZ05mQ19CTlFWODZUNTg1dmFtSkdlb0NIa0tibFl6Z21VemFIb3JwYVBFVzJWWXpvY0JIWF9fdFVQR1lseVRVM0w0RWhVZjBoYnFNV2J2eW9DMnFQRm56dlRNTVZsZ2lsS1l1Zk0?oc=5"
+          "name": "SZ.de",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9weGJxQk1ZWElETE1hRWp1MjRVR3lkZmpoSmJFT0NCeFV2a0RJekoxSmNtTW1RazJ0WW1nSU1zRUllSVdFQm5lT3RvOTJxNGdPeGtaM3h6RlhQWXRaTmFFcFRrLVZ0cmVnRnMyLVZVSzZZRW9sNThv0gF8QVVfeXFMTVB2YU1aaGtZZlVpZGNianMxSU9VcUtPcWxwTEFlWE93RGR6b083anYzalNmbTZqLWJiTjluSnhlNEt1VjNZZDlpYVg2eXNiZ1p3S2NkaXN1aWFJV05fejEyRHN5NE1KVUtFZnV3cXVndkxJcnBXd2ZWSF8xbw?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Gelenkverschleiß"
     },
     {
-      "id": "f549418334e6",
-      "title": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an - Börse Express",
-      "published": "2026-12-03T02:32:11+00:00",
-      "summary": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "858cf5ab6098",
-      "title": "Valneva Aktie: First Berlin bleibt bei Kaufen - Börse Express",
-      "published": "2026-12-02T20:15:10+00:00",
-      "summary": "Valneva Aktie: First Berlin bleibt bei Kaufen&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEYzS1MzaEktNGFacm9aUU9tbVBGQVAwUXZ3anpRdmg0OUswUWdCelNKVUZtUDM2MEhVM082NWh1allMWDlBU0NXaDVJN2gyV1FHMFpGMEc4c0NIVXB2cUFFVUJ1M0dBOEhZQVNLVHhuQW9RSWkzLWZRWXBWc2swYkFOZl9ySGFVUGJhQzhobUNlZk8xSURBN0FrSUo?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "398beacb3f60",
-      "title": "Alle 4investors.de-Berichte der letzten Jahre zu: Marvell Technology | WKN: A3CNLD - 4investors.de",
-      "published": "2026-12-02T15:38:52+00:00",
-      "summary": "Alle 4investors.de-Berichte der letzten Jahre zu: Marvell Technology | WKN: A3CNLD&nbsp;&nbsp;4investors.de",
-      "sources": [
-        {
-          "name": "4investors.de",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43d3ctMlIwZGU3ZEdhWEh0ejFzdEtkX09VVW5UYUtuRlM1UE9hR3VVLUZ0REQ0ZXhxbVJhWTVvOXlmUjZCRENnRGl1VG01OTFVWTJ3U0Z1WEw3LXpZSGU2NzBMcy1tYlBOZmZUb0xR?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "6228716e84cc",
-      "title": "Valneva Aktie: Wainwright stutzt Kursziel auf 13 Dollar - Börse Express",
-      "published": "2026-12-02T09:58:09+00:00",
-      "summary": "Valneva Aktie: Wainwright stutzt Kursziel auf 13 Dollar&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeThkV3pib1VoUTNLaVhUQ1NRMzcwczYxWk9GRnAzaHkxamxycG16WXdHOGF3R3cyTTRrWjYzQUhuWkN5MkdvOWE4QWxINjYtUXZJeVAxMkN5ZW9vbjB1UDVLVWFpUE9JV0s0QThwbXlGZUkwTWJsbFRtZC1fRmNJYy0yLXdCdU5qSU1zeXRXWFVod0dQS0ROdG53d0VJNF9fbGVNS0ZvNkl5QQ?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "0bcc5ded8c17",
-      "title": "Valneva Aktie: HC Wainwright kappt Kursziel auf 13 Dollar - Finanztrends",
-      "published": "2026-12-01T11:30:20+00:00",
-      "summary": "Valneva Aktie: HC Wainwright kappt Kursziel auf 13 Dollar&nbsp;&nbsp;Finanztrends",
-      "sources": [
-        {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3d5UUR1NXZ5UjF4NkxTQ1cwcU94eGM1TzVfRHV4Z3E3dmkwZFlaZFFyTVoyb0JaWXlXWlhhX19RN0xpNXVWV25VOTFOZXZCYnh4Mm45VjZfWHQtLUZicU1hdUZHdTFpX1VyMGFZUndvdW1CellNa1pvY3hnR2E3b3Y3dUhEYVlSNzJuSVA4WFZkUjRn?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "6b15272d05c4",
-      "title": "Zoetis Aktie: Erster Lyme-Impfstoff für Pferde lizenziert - Börse Express",
-      "published": "2026-12-01T03:57:09+00:00",
-      "summary": "Zoetis Aktie: Erster Lyme-Impfstoff für Pferde lizenziert&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWt3TFNZY2RrMmZDVXJkRHNpblcyZ3Q2blB5ZllVOFhhbDBFUXdwYVZEYkVtdDdmSFNkai1oYlQ2Mjhnc3dncGV3N243VXZmd1R1Y0pzOGJ3SEdSclBRUDhsbVNmd0JYVHhiRE45b1dYQ1o2TzlDQm83cm9NUFR1NlQybFdKSkhEZHBRQlQySXJELU82ci1KWThWOHVXZmMwc3lNRTNXTzAxUEtIVWc?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "fac2c0b1ede0",
-      "title": "Vom Zeckenstich zur Fleischallergie: Wissenschaftler erforschen den rätselhaften Zusammenhang - Frankfurter Rundschau",
-      "published": "2026-11-30T20:00:38+00:00",
-      "summary": "Vom Zeckenstich zur Fleischallergie: Wissenschaftler erforschen den rätselhaften Zusammenhang&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "262ead17bcb2",
+      "title": "Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau",
+      "published": "2026-12-02T10:59:59+00:00",
+      "summary": "Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
           "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZVhqdFVwR0hHS29uOVpWcDI2QXZNNGpfWWpPbGhtWHFWMS13RWNsQjNES3JRWnMtaTBZWmNtY0xVemlFXzl0VWU3NkNfQUJiRTNMWWwxNkY0aC1oQ3BHaW4zM0hicE5naFV1Vm90MEsxUWp2S3hCMzVrMjdySlFiWWd4cXpmZy0za1h3azlyS292dmpjSFZKWEg2Sm1kOTd4TDNZSFc4NUR1SXRpZlFQWEVzZkNwczNqX2RMNkpJTmstM1AzTk1naHJMdXZLM2t5?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Gelenkverschleiß"
     },
     {
-      "id": "343ed9260af5",
-      "title": "Valneva: US-Militärauftrag bringt bis zu 75 Millionen Dollar - 4investors.de",
-      "published": "2026-11-30T12:17:09+00:00",
-      "summary": "Valneva: US-Militärauftrag bringt bis zu 75 Millionen Dollar&nbsp;&nbsp;4investors.de",
+      "id": "ca08477054c7",
+      "title": "Ausstellung in Haßfurt zeigt neue Perspektiven auf das Wohnen - in-und-um-schweinfurt.de",
+      "published": "2026-12-06T13:26:44+00:00",
+      "summary": "Ausstellung in Haßfurt zeigt neue Perspektiven auf das Wohnen&nbsp;&nbsp;in-und-um-schweinfurt.de",
       "sources": [
         {
-          "name": "4investors.de",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ySk9keElZbGp3MEVJcWxpS1BGcXlxZkdnOHR2NFhBMWtveW5IR0tKZzRZSTVpSWF5VVlnSWFyZG56SVJzMVBTMjc3aUc1elNpTzVwVWhiNHBBenIzUVdjRjhTNzNqbklZZFI2cU1Jcm1WekUyYVFiaFJGWlY?oc=5"
+          "name": "in-und-um-schweinfurt.de",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd296SlV2Y3ZEN1NwaFV1N1JCNWJ5X3hlTjZpMktaZUdwX0owSlZfcmxFSUl3TGdHR0kxb1MxTnhQMkxUZ3hZRXdkeFpHam1MbWRYYzg4R184VXJudG9pemR1VE1BQUhTOFh3M3lCa0RnbU9oLUNtbUNCcHlMREhTQjl5MG5nUVlxcmNCczJkV1ByeFlFYkFPMVZzUFk4NVpuekxPcg?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Gerstenkorn"
+    },
+    {
+      "id": "479f4c9c8d25",
+      "title": "Die Senioren-WG gestaltet den Alltag gemeinsam - Schwäbische Zeitung",
+      "published": "2026-12-03T15:27:00+00:00",
+      "summary": "Die Senioren-WG gestaltet den Alltag gemeinsam&nbsp;&nbsp;Schwäbische Zeitung",
+      "sources": [
+        {
+          "name": "Schwäbische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMXFucGZMd2Y3SVpVa284ajVsdWpCVjJuRUd1a2JKc3Ztby1sLUZYOFFfb3RtWFFZcWI3S3NBNlJlcElGZ21NZmZTeEpuTUhHQlpxb21hc0c4cWlKd01icUJXNFNEempCSENhSklKNFBBekh6QTNSZzVsaWtLSW1iTjQ3UkVQVHFEdzZxMi1DZzJ2d3NGUVZ2ekp5MDRNQ2R1REZ2WHgxM205TnViRWtOUw?oc=5"
+        }
+      ],
+      "query": "Gerstenkorn"
+    },
+    {
+      "id": "e2bc8fea7b2d",
+      "title": "Junge Musiker begeistern beim Schülervorspiel in Harthausen - Schwäbische",
+      "published": "2026-12-03T09:12:00+00:00",
+      "summary": "Junge Musiker begeistern beim Schülervorspiel in Harthausen&nbsp;&nbsp;Schwäbische",
+      "sources": [
+        {
+          "name": "Schwäbische",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVJBbnNYZmpzckRCUU9LQWdfTnFEN2dBa1FDMEctSWhJeHJhaU5XbmJHR2RVSVRtLWFOc2lERVRSU1d4V3dyVGt0bGhoVWRnZUVUZUlIaGZxb1RBQmloX3dDMERsSmlCMkdDZ0ZiamZFLXhLckZWZm16N3VwOEp6Rk5tY0lVUDdQNWdhbDlqVzdCSDlYdk5wQW1mYnJUMXNyck11Y2xRVXkwZzJYQUdsMi1vLUx6ME1DRUxWNXh1QXg?oc=5"
+        }
+      ],
+      "query": "Gerstenkorn"
+    },
+    {
+      "id": "e903ff29dd12",
+      "title": "Landkreis Haßberge: Türöffner-Ausstellung zeigt Wohnideen für alle Generationen - Main-Post",
+      "published": "2026-12-01T13:17:26+00:00",
+      "summary": "Landkreis Haßberge: Türöffner-Ausstellung zeigt Wohnideen für alle Generationen&nbsp;&nbsp;Main-Post",
+      "sources": [
+        {
+          "name": "Main-Post",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNakd0Ti1Yd3JsZXJTVGxvODc2aG1uRlpKTDFXNWJkVnYzUFlFUUctT1YtUXJQaWpfWUUyNUdmWlh2NzRuWDVIbVJjWGctcFdhYk9wQ1dLWmc3dnV6b18tVEJSU3ZYLUpYSE04MVJKYUxhMDc5dkxCUjFMQmRDZm93Z19vOWZtYi1vUG12VVdJNXlIUmpLZU9nXzFmWHZVWnFfS1lTbndmZGk2MWNrZXhGdWxRakRDdEFKTHdQWUo0UnE1bnZJZlc4V2huLUhBNC1WNWZuYWdNQzg?oc=5"
+        }
+      ],
+      "query": "Gerstenkorn"
+    },
+    {
+      "id": "e6cf00ed4c6d",
+      "title": "Carl Zeiss Meditec akkumulieren - AktienCheck.de",
+      "published": "2026-12-06T10:35:33+00:00",
+      "summary": "Carl Zeiss Meditec akkumulieren&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSXI0WUVLcU9uZ0s4b042WFNfbU9vaDlxOXJaSkJaME5wbkxLZHJyaldweWJhdndDaGQzUFotOUQtT1hTaGRLNUhCM1U1Ml8tV2ZvWDdqaXRxS082YmZvTzdHY3pGWFJBMWFrNEZyRk1sdWtUWnpmY3hUSzZfLWNKRHRNNVY?oc=5"
+        }
+      ],
+      "query": "Glaukom"
+    },
+    {
+      "id": "4708fc06d1cd",
+      "title": "Igel-Report – Nutzlose Gesundheitsleistungen weiterhin gefragt - nd-aktuell.de",
+      "published": "2026-12-04T14:47:13+00:00",
+      "summary": "Igel-Report – Nutzlose Gesundheitsleistungen weiterhin gefragt&nbsp;&nbsp;nd-aktuell.de",
+      "sources": [
+        {
+          "name": "nd-aktuell.de",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ2U2aVdXYU9hZjNydTBjcXNGd0w3aU10WlF2Unc2ZWpYZktWb0c2NXh0UjM1YnE5X2V2a0l0VlJoMDhMbllFTm9EeWZWN0xVN01WLTVoMGc2WEVybnF4US02b19rS2FLWnJueFZjT3JJYTI5ZllpSmp1cE9tQ1Ywa0o5MENnM2pjUjl5cnA2RGE2ZktfY2dmSzh0WUxYb0YtWGtfUUNrMVBHbTA?oc=5"
+        }
+      ],
+      "query": "Glaukom"
+    },
+    {
+      "id": "d67d1e584c67",
+      "title": "Welche IGeL-Leistungen sind sinnvoll? Laut IGeL-Report 2026 keine einzige eindeutig - Nacionale",
+      "published": "2026-12-04T02:28:48+00:00",
+      "summary": "Welche IGeL-Leistungen sind sinnvoll? Laut IGeL-Report 2026 keine einzige eindeutig&nbsp;&nbsp;Nacionale",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVBqVkdENlRQb0tHZV94NUJiaWRpNUdSZzJ4bzdjMDA4a1dQN2M4Z2ZqdFdvaFNxSmVfektKWHF3b0ZiVndSTGR5amJ5eUdZZXk1QVNHUTBVSWE0SU1GTURrc3lRZ2J1Z2ZTX0NPSHp5VVc1WHNSckJEcUN6OUs0QXlWVzZNcldWbjAxNEY4cUpGN2tCM0ZocTRRTTJQbTZqTm11MGpKTnRQN1QxckdmQ1JTV2xVNVhGdV9PV1hpdDh0UQ?oc=5"
+        }
+      ],
+      "query": "Glaukom"
+    },
+    {
+      "id": "d46741e8a6a0",
+      "title": "Medizinischer Dienst: Patientenrechte kommen bei Igel-Leistungen zu kurz - TRENDYone",
+      "published": "2026-12-03T10:33:35+00:00",
+      "summary": "Medizinischer Dienst: Patientenrechte kommen bei Igel-Leistungen zu kurz&nbsp;&nbsp;TRENDYone",
+      "sources": [
+        {
+          "name": "TRENDYone",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cS04UXRncGx6elplTTJ6NUFPOEd1bC1zY2Q5TVYyQlpjR2xJVHB0Vk5RSXIwNzhOR182UE1HOTlYeDFCVVlDUG50a181MDBhakMxS3FHeXNGYk80QllycEpwR01oR0E?oc=5"
+        }
+      ],
+      "query": "Glaukom"
+    },
+    {
+      "id": "e42e100d6f7f",
+      "title": "Wie ein Wimpernserum meine Augenfarbe veränderte - Il Mattino",
+      "published": "2026-12-01T22:32:16+00:00",
+      "summary": "Wie ein Wimpernserum meine Augenfarbe veränderte&nbsp;&nbsp;Il Mattino",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUJLNEFTanB4QW1UY1RoSTViakY2VzJ1S0pFcG9vaXRia08tWFpTdXdsSzNCTXV4ZEI1a1BtUXNlR1FNbkNIenAwZmxKcVBUd1Z4SEVFNU4xRjM3YlV6RVFQejdEb1J2b01LeHJhZkFkRDh1MXFhcjBwMGUxZUFaNE4tRmZyX2g5ZWJvQm5qLWlVY03SAZgBQVVfeXFMTTJJWVUtME5HWDM2d1pUeDZTVl96XzZBWXZLX0NORkIwVWZCNmM0cVZGSk00RUc5bmVSdnRZMXlFaENQelBvajNhOFJLZ3o0WHJrTlZkOWdnSGZPRS1yVEdheEI5a1BIdjV3ZzBVWWhqT0JhR3Y4QThDR3VndkJLOHNXaHFmMTJablRpZkt5c2JaZlYzazkzYWQ?oc=5"
+        }
+      ],
+      "query": "Glaukom"
+    },
+    {
+      "id": "3a89fb406ee9",
+      "title": "Auszeichnung mit dem Bundesverdienstkreuz: Meerbuscherin für Einsatz gegen seltene Krankheit geeehrt - RP Online",
+      "published": "2026-12-05T04:15:00+00:00",
+      "summary": "Auszeichnung mit dem Bundesverdienstkreuz: Meerbuscherin für Einsatz gegen seltene Krankheit geeehrt&nbsp;&nbsp;RP Online",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZWoyRlpzSWNrZzZlNmgxdkVPaEdvV2dkdTlBNGk1anZQRnU5MkRMWXowZ3NzcExnZkxiSTEzdU0xeEFnNllUTmxweGVUTGhwaTI2ay1vUDdQVkNPM2s3ekZEVG1Gak9GSjdMX1Q5UmM3MmRrVGtCLVNrOUFxaXp4X0tDTnJmbzZZTVJoNVV4elZocVJxT0RsNXpYbmFiREVvdHVJT19rRHV6OGNreGRWWjN3emxHczc3ZHVQTjVYTjlqUWduMTl4RDZrMUVJMk92eDZF?oc=5"
+        }
+      ],
+      "query": "Glykogenose"
     }
   ]
 }

@@ -1,0 +1,78 @@
+---
+layout: default
+title: "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration). 5 Beiträge, 1 verwandte Arzneimittel."
+permalink: /news/fatty-acid-hydroxylase-associated-neurodegeneration/
+last_modified_at: 2026-12-07
+---
+
+# Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu FAHN (fatty acid hydroxylase-associated neurodegeneration)?">
+<strong>FAHN (fatty acid hydroxylase-associated neurodegeneration)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+</p>
+
+<div class="key-takeaway">
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „FAHN“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
+<p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
+<ul>
+<li><a href="{{ '/drugs/miglustat/' | relative_url }}">Miglustat</a></li>
+</ul>
+</div>
+
+## Verwandte Nachrichten (5)
+
+### [Weihnachtszauber mit Marcus Fahn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPenVYVnB0STk0Rm1FamJYN3BLVmF4WGxFZnNEOUVBSVZxYm1BZFpEZzY0T3lFRDJUQTQ5TURibTE5c0M0ZkpaTkxqbE45clhsLTdkOEFfTE51VTFHSTZkajZaWkM1MHE1ak9VRHI5ZHV6WnlIcGoxSXdEQzNVWkhiWFBBazhBUE91MmR4RFVEZHB2a1VmblJIMEhEb0d3OXhRaWc?oc=5)
+
+2026-12-07
+
+Quelle: [tele.at](https://news.google.com/rss/articles/CBMiogFBVV95cUxPenVYVnB0STk0Rm1FamJYN3BLVmF4WGxFZnNEOUVBSVZxYm1BZFpEZzY0T3lFRDJUQTQ5TURibTE5c0M0ZkpaTkxqbE45clhsLTdkOEFfTE51VTFHSTZkajZaWkM1MHE1ak9VRHI5ZHV6WnlIcGoxSXdEQzNVWkhiWFBBazhBUE91MmR4RFVEZHB2a1VmblJIMEhEb0d3OXhRaWc?oc=5)
+
+---
+
+### [Weihnachtszauber mit Marcus Fahn - Gruselige Gesellen - hier anschauen - ARD Mediathek](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlpCUmx1UkZKUE5WOFpqeG1zSGR3RVpnZHpMSWZYWFRZdzB2cEwtdkk2V2QyWDhPcVV6TVFORU9aZVJzR2J2bUY0QU5nZ3psU0NEcmM0TTJhZ29iRHNCeVVQSnRPT2FZNFdkS0VwT3h0TU9QTnI3WlVsTl9oLWlaSEZEcTVwbV94eGpaS3h3?oc=5)
+
+2026-12-05
+
+Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlpCUmx1UkZKUE5WOFpqeG1zSGR3RVpnZHpMSWZYWFRZdzB2cEwtdkk2V2QyWDhPcVV6TVFORU9aZVJzR2J2bUY0QU5nZ3psU0NEcmM0TTJhZ29iRHNCeVVQSnRPT2FZNFdkS0VwT3h0TU9QTnI3WlVsTl9oLWlaSEZEcTVwbV94eGpaS3h3?oc=5)
+
+---
+
+### ["Weihnachtszauber mit Marcus Fahn" in der Mediathek ansehen - TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5)
+
+2026-12-03
+
+Quelle: [TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5)
+
+---
+
+### [Weihnachtszauber mit Marcus Fahn (S1/F5) im TV Programm: 06.12. - 13:15 - BR](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5)
+
+2026-12-03
+
+Quelle: [HÖRZU](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5)
+
+---
+
+### [Ein Advent voller Begegnungen: Weihnachtszauber mit Marcus Fahn | BR.de](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZWb0oxejhTQ3Q2d1Y5dV9zU3pxeEduampOd3Z1VkFGcHpaRGUyQ2h5eFpLalpZQ1dkSXdSUjE0WjBxaWlOYTcwS3BZV3JsYmlZbmJ0OVRuUXJNd1EtbFowZWljYjllS1ZpMHpFR2t2b2o3end0dHBtREdHWGVob2k0NVZMYnUyY0tZWWx4NFNVOVZ0TTc0TWdjdjZrVERQ?oc=5)
+
+2026-11-30
+
+Quelle: [BR](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZWb0oxejhTQ3Q2d1Y5dV9zU3pxeEduampOd3Z1VkFGcHpaRGUyQ2h5eFpLalpZQ1dkSXdSUjE0WjBxaWlOYTcwS3BZV3JsYmlZbmJ0OVRuUXJNd1EtbFowZWljYjllS1ZpMHpFR2t2b2o3end0dHBtREdHWGVob2k0NVZMYnUyY0tZWWx4NFNVOVZ0TTc0TWdjdjZrVERQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
