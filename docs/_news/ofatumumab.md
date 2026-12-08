@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumab. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Ofatumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ofatumumab?">
-<strong>Ofatumumab</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Ofatumumab</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ofatumumab mit den
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (19)
+
+### [Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Infovaticana.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
+
+---
 
 ### [Biogen-Aktie: gemischte Ergebnisse im Multiple Sklerose-Segment? - Aktienanalyse](https://news.google.com/rss/articles/CBMivgFBVV95cUxOblo0aHphLTYtZ29uUGlscmNyZHZYaEh3eU0xbmw5X1VWR0E1UUk3clQ0VWpuQ2JFRGpQQlRBSS1kcXNQVXE3ZUJFbkdKbEF3dHhVZGd6M0Z6aFZreVhvSWtoYlVHclVpN2dvcnhCd3JzMTRRT0RGN2twQ045bTE4TFFibUJsWkN2QlVjbGhMdUtOc1hQZk5OVzBrVWJ3OWNBN045V2JfRWFhbVkzLWZ3Vl9QNXljN3gtWmdDMVpR?oc=5)
 
@@ -155,6 +165,16 @@ Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
+
+---
+
+### [Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Tumor</span> <span class="news-indication-tag">Eileiterschwangerschaft</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
 
 ---
 

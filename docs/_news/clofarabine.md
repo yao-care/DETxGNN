@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clofarabine. 8 vorhergesagte Indikationen."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Clofarabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Clofarabine?">
-<strong>Clofarabine</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Clofarabine</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clofarabine mit de
 <p><a href="{{ '/drugs/clofarabine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (18)
+
+### [Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L1), vorhergesagte Indikation „neuroblastoma“ (L4)</span>
+
+Quelle: [Infovaticana.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
+
+---
 
 ### [Jax Taylor erhält nach Tumor-OP positive Krebsnachricht](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
 
@@ -149,6 +159,16 @@ Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L1), vorhergesagte Indikation „neuroblastoma“ (L4)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
+
+---
+
+### [Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Tumor</span> <span class="news-indication-tag">Eileiterschwangerschaft</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L1), vorhergesagte Indikation „neuroblastoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Maraviroc. 10 vorhergesagte Indikationen."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Maraviroc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Maraviroc?">
-<strong>Maraviroc</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Maraviroc</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Maraviroc mit den 
 <li>primärem kutanem B-Zell-Lymphom (primary cutaneous B-cell lymphoma)</li>
 <li>candidiasis</li>
 <li>complement component 4a deficiency</li>
-<li>cytomegalovirus infection</li>
+<li class="indication-matched">cytomegalovirus infection<span class="indication-tag">📰 CMV-Infektion</span></li>
 <li>HER2-positives Mammakarzinom (HER2 positive breast carcinoma)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (22)
+
+### [Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [Infovaticana.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
+
+---
 
 ### [Jax Taylor erhält nach Tumor-OP positive Krebsnachricht](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
 
@@ -61,6 +71,16 @@ Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5)
+
+---
+
+### [Loïc Meillard kämpft nach CMV-Infektion mit Erschöpfung](https://news.google.com/rss/articles/CBMibEFVX3lxTE13ODRUbzBDWURYb0duYzVCOEppbTNaMHZhbklBRmJmZ2VIRnhPNDROZFdzMFpCRDkyOFg5ZUdlOWNxNjVETktmRXRHZWNZdWdZYUhWbjZEQWZpVXBxOEV3LURRUmE1LTVDd2VqZA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">CMV-Infektion</span>
+
+<span class="news-basis">Bezug: “CMV-Infektion” → vorhergesagte Indikation „cytomegalovirus infection“ (L5)</span>
+
+Quelle: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMibEFVX3lxTE13ODRUbzBDWURYb0duYzVCOEppbTNaMHZhbklBRmJmZ2VIRnhPNDROZFdzMFpCRDkyOFg5ZUdlOWNxNjVETktmRXRHZWNZdWdZYUhWbjZEQWZpVXBxOEV3LURRUmE1LTVDd2VqZA?oc=5)
 
 ---
 
@@ -151,6 +171,16 @@ Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
+
+---
+
+### [Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Tumor</span> <span class="news-indication-tag">Eileiterschwangerschaft</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
 
 ---
 

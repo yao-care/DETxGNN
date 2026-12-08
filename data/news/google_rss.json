@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T02:34:57.511644+00:00",
+  "fetched_at": "2026-12-08T03:46:54.890684+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -24,16 +24,6 @@
       }
     },
     {
-      "id": "b183eced5728",
-      "title": "„Die Pille ist nur noch bedingt zeitgemäß“ - SZ.de",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakZucG5oeVB0Zms5a2Z4ckpSTHRPZ1FrZGZ0SUF0b2tfdEl1Z0pMMVhOdzA4WGNYeHROQy1GSkptYWxQMUtZcEhRR1k2UmNKeUFQdHVscFpEX0lTNHZNdmJ3SE4yb1JwT3VzNGN4RzdwOTZJWUo4ZFlxS2NXWEdaUzJXYzEwTkJqSXJ0UXFkblhpbGRlX0Vuc2dReEEtZTJRcktHTndTNlFLNkdhMzQ0dE1NM3R2dw?oc=5",
-      "published": "2026-12-07T08:09:34+00:00",
-      "source": {
-        "name": "SZ.de",
-        "url": "https://www.sueddeutsche.de"
-      }
-    },
-    {
       "id": "771e39721ce1",
       "title": "Im Zwickauer Krankenhaus hängen Medikamente jetzt an Schlüsselringen - Freie Presse",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcUNaX3B4dHFmMUEtUnpLU240cHRUQUZPc2g1SWVkZ2REaWhjRDlUbWdqMThkNmM5djUzMmh4ckUzTXJsSkNlQVZkd2ZNVncwSThhNHhMTW9najNESTdFLWJDXzJPdmVaQml0Uk9RTDhNeWtvREVyb08wcTVzY0JjUk1MVE02TFR2YkNqZF9nLVY0d1B1YXhkRkxEc2VEcWM4MFBsRjhOR01aZGxIeVJLajd5Mlp6MHYyN0ExUmw1NnRYRkVWSklrbGlsLWlSQQ?oc=5",
@@ -41,6 +31,16 @@
       "source": {
         "name": "Freie Presse",
         "url": "https://www.freiepresse.de"
+      }
+    },
+    {
+      "id": "b183eced5728",
+      "title": "„Die Pille ist nur noch bedingt zeitgemäß“ - SZ.de",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakZucG5oeVB0Zms5a2Z4ckpSTHRPZ1FrZGZ0SUF0b2tfdEl1Z0pMMVhOdzA4WGNYeHROQy1GSkptYWxQMUtZcEhRR1k2UmNKeUFQdHVscFpEX0lTNHZNdmJ3SE4yb1JwT3VzNGN4RzdwOTZJWUo4ZFlxS2NXWEdaUzJXYzEwTkJqSXJ0UXFkblhpbGRlX0Vuc2dReEEtZTJRcktHTndTNlFLNkdhMzQ0dE1NM3R2dw?oc=5",
+      "published": "2026-12-07T08:09:34+00:00",
+      "source": {
+        "name": "SZ.de",
+        "url": "https://www.sueddeutsche.de"
       }
     },
     {

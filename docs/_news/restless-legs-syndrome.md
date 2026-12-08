@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)"
+title: "Nachrichten zu Restless Legs (restless legs syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Restless-Legs-Syndrom (restless legs syndrome). 2 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Restless Legs (restless legs syndrome). 3 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
-# Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)
+# Nachrichten zu Restless Legs (restless legs syndrome)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Restless-Legs-Syndrom (restless legs syndrome)?">
-<strong>Restless-Legs-Syndrom (restless legs syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Restless Legs (restless legs syndrome)?">
+<strong>Restless Legs (restless legs syndrome)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Restless-Legs-Syndrom“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Restless Legs“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Restless-Legs-Syn
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Neu im Shop: Mini-Buch "Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern"](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5)
+
+2026-12-07
+
+Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5)
+
+---
 
 ### [Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
 

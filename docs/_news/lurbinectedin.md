@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Lurbinectedin. 10 vorhergesagte Indikationen."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Lurbinectedin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lurbinectedin?">
-<strong>Lurbinectedin</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Lurbinectedin</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lurbinectedin mit 
 <li>HIV-Infektion (HIV infectious disease)</li>
 <li>Rheumatoide Arthritis (rheumatoid arthritis)</li>
 <li>Amyotrophe Lateralsklerose (amyotrophic lateral sclerosis)</li>
-<li>cytomegalovirus infection</li>
+<li class="indication-matched">cytomegalovirus infection<span class="indication-tag">📰 CMV-Infektion</span></li>
 <li>Feline erworbene Immunschwäche (feline acquired immunodeficiency syndrome)</li>
 <li>Simian-Immundefizienzvirus-Infektion (simian immunodeficiency virus infection)</li>
 <li>malignant catarrh</li>
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lurbinectedin mit 
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Loïc Meillard kämpft nach CMV-Infektion mit Erschöpfung](https://news.google.com/rss/articles/CBMibEFVX3lxTE13ODRUbzBDWURYb0duYzVCOEppbTNaMHZhbklBRmJmZ2VIRnhPNDROZFdzMFpCRDkyOFg5ZUdlOWNxNjVETktmRXRHZWNZdWdZYUhWbjZEQWZpVXBxOEV3LURRUmE1LTVDd2VqZA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">CMV-Infektion</span>
+
+<span class="news-basis">Bezug: “CMV-Infektion” → vorhergesagte Indikation „cytomegalovirus infection“ (L5)</span>
+
+Quelle: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMibEFVX3lxTE13ODRUbzBDWURYb0duYzVCOEppbTNaMHZhbklBRmJmZ2VIRnhPNDROZFdzMFpCRDkyOFg5ZUdlOWNxNjVETktmRXRHZWNZdWdZYUhWbjZEQWZpVXBxOEV3LURRUmE1LTVDd2VqZA?oc=5)
+
+---
 
 ### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 
