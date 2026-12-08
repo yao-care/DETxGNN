@@ -1,7 +1,127 @@
 {
-  "generated": "2026-12-08T03:48:09.579678+00:00",
-  "count": 123,
+  "generated": "2026-12-08T13:42:04.813876+00:00",
+  "count": 124,
   "news": [
+    {
+      "id": "c0c2d4afcf12",
+      "title": "Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE",
+      "published": "2026-12-04T00:06:21+00:00",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4d20a9c013fe",
       "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"",

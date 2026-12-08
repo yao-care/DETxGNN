@@ -1,17 +1,69 @@
 {
-  "last_updated": "2026-12-08T03:48:09.450761+00:00",
-  "total_count": 168,
-  "matched_count": 123,
+  "last_updated": "2026-12-08T13:42:04.774142+00:00",
+  "total_count": 157,
+  "matched_count": 124,
   "news": [
     {
-      "id": "7ac33a4785d2",
-      "title": "Kodiak Sciences-Aktie: H.C. Wainwright hebt Kursziel auf 130 Dollar - AD HOC NEWS",
-      "published": "2026-12-07T21:57:08+00:00",
-      "summary": "Kodiak Sciences-Aktie: H.C. Wainwright hebt Kursziel auf 130 Dollar&nbsp;&nbsp;AD HOC NEWS",
+      "id": "2cabf8380ee4",
+      "title": "ALX Oncology meldet 42 % Ansprechrate in Phase-1-Studie zu ALX2004",
+      "published": "2026-12-08T12:06:00+00:00",
+      "summary": "ALX Oncology meldet 42 % Ansprechrate in Phase-1-Studie zu ALX2004&nbsp;&nbsp;Investing.com",
       "sources": [
         {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdEI3R1VwMU5rbVRmaXhkQ0lfZU1hclRtRDFheGl2MlY0bXRFbm85OUllNWlvOWRGWm16eWMyaDU2UlFWMWc0MDlCakZIVVF2LVUwaGtDemIxZFF4Rm1WRkxZTEdLU0FDVDdLMTlHTGswMHY1bldXbVNKNzRlRW1DaUduWFZ0Ulo4ZzloZFdySVVYVEZyY2VDTU9QMG93NzZPeUYzWjJlUDZTUzlZRlk5bmtuRTRudmZMSUJGRHVvX0JUWmU5YkxN?oc=5"
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZfcWdkeHctU1Q5UmJucUhHTkJSWlp2aVRuUlNQckhYaTZQYW9RSDNWXzgzNGFPanBkQVRWdUtmdUhPdDdGOGY4X2Q1RmhDUzlwVkdhbU5aelp0X2NmM2dSS3pJdndROHpDR01uRmNrN1BjVllCSGZRbDhkSnQwT3BMbEhwYVlSQXdESkM4UW1RUG56bFI1TEVIUUVFWHBwVVNIWDNjZU9oR3IzVWtaOFh1a0lzb0FhZWJz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8bdcf1280b52",
+      "title": "Zeit, die zählt: Wie lässt sich der Nutzen neuer Krebstherapien fair bewerten?",
+      "published": "2026-12-08T11:13:45+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Presseportal",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLanhGcVQ5UDRHRmNOdHkzLUZBS1JlQlZ5RWF4VnhjbDd2eGsycjRyWEpmRF9UdUNUMU9NeF9PWjFvd1VrbmladzVuYUczU3MzVkhZV1pwcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d04192819003",
+      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
+      "published": "2026-12-08T04:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4440fd276c77",
+      "title": "Was verursacht das gehäufte Auftreten von Bläschen im Bereich der Lippenlinie?",
+      "published": "2026-12-07T23:52:53+00:00",
+      "summary": "Was verursacht das gehäufte Auftreten von Bläschen im Bereich der Lippenlinie?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6VHdsNl93dTMxVE1PUXZTTHhMX3lTdjRYd1RMQVNhT2VnYnd2Y0VlbjlUY3VCaS03QnV0ZlFzcERNRkR6X1A3dTIzM3VHS0F3WXoxODljaE9KcUFaTy1iVVk5b0JtblpNTDUyM3JQUmx3bGdqRXhiRnVWUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "82b1f197ee18",
+      "title": "BioCryst Pharmaceuticals-Aktie: NICE empfiehlt Orladeyo im NHS",
+      "published": "2026-12-07T21:25:09+00:00",
+      "summary": "BioCryst Pharmaceuticals-Aktie: NICE empfiehlt Orladeyo im NHS&nbsp;&nbsp;ad-hoc-news.de",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVDZKYTN6aTY1M2xfZGNJLUphYWdnbVVtdkp3QTVGX0kyMkVtMDQ4ZEJwYjROaUttS01tVWExVlJfMWdJMC1MWjQ0VmxVV3pQNlVCM0xNVzZ6ZDZaMUlocmVQNEV3WE95bl9WdVBKcXVjYi1kTFR6TzlTczlDSzZ6cmQ3OUJZT0NjUm9JQVUwSHB6UXZrR3JpNnZGYkg3LTdLMDNRbzJaalJDZkhtS1VIMzEydWlGMHpDTTNwYnI1aUsyUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -82,55 +134,43 @@
       "matched_keywords": []
     },
     {
-      "id": "b183eced5728",
+      "id": "4d4fe0c838e1",
       "title": "„Die Pille ist nur noch bedingt zeitgemäß“",
       "published": "2026-12-07T08:09:34+00:00",
       "summary": "",
       "sources": [
         {
           "name": "SZ.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakZucG5oeVB0Zms5a2Z4ckpSTHRPZ1FrZGZ0SUF0b2tfdEl1Z0pMMVhOdzA4WGNYeHROQy1GSkptYWxQMUtZcEhRR1k2UmNKeUFQdHVscFpEX0lTNHZNdmJ3SE4yb1JwT3VzNGN4RzdwOTZJWUo4ZFlxS2NXWEdaUzJXYzEwTkJqSXJ0UXFkblhpbGRlX0Vuc2dReEEtZTJRcktHTndTNlFLNkdhMzQ0dE1NM3R2dw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzRwQnh4S3FCdlRtNkpJbVc1bGl1TEtpQ2xCYXh3eVhXVmxhbVROX0cxaG1WejdIcVJJT0E0QXo1aG96a1lsQ2lGV2pHeGpRd0lsM0NvMWxObFFreWVjOFd1ZXNFMG5Kc3V3RnRNM1ppR255V0doTF9BVG5rMFBma0VGaG14Uzd4WExvNkNzS1IzVUdPXzY5SFNWdDRsd21JYmVXUENZQ1QxcHQ5SEIwbGFpRDFldw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4d20a9c013fe",
-      "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"&nbsp;&nbsp;openPR.de",
+      "id": "78158ee4303c",
+      "title": "Telix Pharmaceuticals: Hochspannende Story! Aktienanalyse",
+      "published": "2026-12-07T04:22:09+00:00",
+      "summary": "Telix Pharmaceuticals: Hochspannende Story! Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "openPR.de",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmdqY1YyX2RYelBtMTZFSzV1dVBUaWlnZ1VqU3FmSHNqMFJMRHItNDdxa3d4dkVScnBwUFl6N3BocEkzSklhOENHVU94YUpxaXM5QWloNzhPQ3NtUDQ5eW9Db3BHazJZU3pleWF4SzVLZnZQenFOcmk3bVVZaUtmSjVzcnNiQ1RoaWVONUx5TW04ZExoQ2phemRKMFptNXJTekt2ekdDQQ?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Restless Legs"
-        }
-      ]
+      "matched_keywords": []
     },
     {
-      "id": "fc4e008c025a",
-      "title": "Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe",
-      "published": "2026-12-07T04:51:00+00:00",
-      "summary": "Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe&nbsp;&nbsp;Infovaticana.com",
+      "id": "467417926e9f",
+      "title": "Vorsicht vor Komplikationen bei Schönheitsbehandlungen zu Hause.",
+      "published": "2026-12-07T03:39:39+00:00",
+      "summary": "Vorsicht vor Komplikationen bei Schönheitsbehandlungen zu Hause.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Infovaticana.com",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SR3lPVFhfaTdtLVRXMTZQYUNsS1NBME9IWTZNLWc2R0hTVzZFdjRHOG9FUWZEQWp3RkNWMFh2cmZ5OG03dDVKdUtLdWF6N3BMRGFHbVVyc1FDRE9UalF3cjllSzlVVzMtS0hQbEM4U1lIbTZ5YmtXSQ?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "480a797caa47",
@@ -146,79 +186,66 @@
       "matched_keywords": []
     },
     {
-      "id": "d0784328416e",
-      "title": "Herpesvirus im Gehirn: Was eine Mäusestudie über Gedächtnis zeigt - Around Prague",
-      "published": "2026-12-06T13:54:42+00:00",
-      "summary": "Herpesvirus im Gehirn: Was eine Mäusestudie über Gedächtnis zeigt&nbsp;&nbsp;Around Prague",
+      "id": "0f394ab5f1d2",
+      "title": "Verhinderung von gefälschten Arzneimitteln und Nahrungsergänzungsmitteln auf digitalen Plattformen.",
+      "published": "2026-12-06T16:37:13+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Around Prague",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRndxTHd0cE5FelN3RGR3N1FBOW51Unpia1N2OFNUSUVuOENWeTZYdEliaXV3dEVQdXM4ZVd6NGwxNktMV3VvSU9HVkVfZVBsZVUybmtpWlhGendQdW9pM3hrMEFlWk9rN1pkbVFBSTZRc1FmQlpreTdEeEg5MG1GMi02Qm1FZXkzMFpuWGhFNEd5eFIyNzZIcnNNakU2M3VZRl9KUWVB?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbU1iX3VKUW1aNUZfdk5YRjVTM1UzbjcwdEFTVklpbjc2Tl91Qm9ZSmVsZmZQdkFUR21ramNIWUFaZFJFZ2ZQOVVkZVJVR1Y3NGVkajQ2YTNEQ3hNdy1SWHUyTXktSE92QjFTejFlQjkwYWRyUTNFdkE3d1Qzd203NXRHSEwxeEwxbHYyWnNRR1ZWUmh0a29n?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "880e9dd4d043",
-      "title": "Valneva: Blockbuster-Potenzial - Aktienanalyse",
-      "published": "2026-12-06T07:15:40+00:00",
-      "summary": "Valneva: Blockbuster-Potenzial - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "4e6fd7511893",
+      "title": "Roche-Aktie: Onartuzumab (MetMAb) bei 2/3L Lungenkrebs fehlgeschlagen - Aktienanalyse",
+      "published": "2026-12-06T12:15:41+00:00",
+      "summary": "Roche-Aktie: Onartuzumab (MetMAb) bei 2/3L Lungenkrebs fehlgeschlagen - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObi1rTnEyM1ItVDRUeTd4Wi1JT3doOHRZYVNGaW03R1NVb3NVNHVHUEdLNnA0WVVvNzAtY0dDQXZiT0VUME1HcmNhbnlwM3RHdEZIeXVhMV9QZlllbkpDZFdFMnZJX1RVSkpPOXRQZ1MxR2hnZlltMWIxU1RYRjJEeWFRNkprWE43TEphWmUxNHdza0U1RVh3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb2d4cDFlX1ZfaGUxQXBmZnJrcllyQmgzSFgyb2k5T1pFeFhxSjRPQ3JEMWdPTGN4WXA1YTRYMDk0M3B4Yl90eFFHMjZrYjAwaXkxV3p4cVBHSkstYld0MHNwMkp0WTBtdTdJdmJuVlRJTS03Mjc4ZlBTclFNdy1zdkl2TER5Z0tsVE9ZQ29GaEtqZGZLbXRYZVhKdUMwamFxS2xJUDlueVRxRzRUS1ZaTG1MamRfbjZqUEY3dmxkSkxKUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4849896f5d40",
-      "title": "Valneva: Nichts für schwache Nerven - Aktienanalyse",
-      "published": "2026-12-06T01:50:01+00:00",
-      "summary": "Valneva: Nichts für schwache Nerven - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "6238e3cc97f5",
+      "title": "Pfizer-Aktie: Übernahme von Anacor Pharmaceuticals vereinbart - Aktienanalyse",
+      "published": "2026-12-05T20:10:56+00:00",
+      "summary": "Pfizer-Aktie: Übernahme von Anacor Pharmaceuticals vereinbart - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEN1ZGdBX3BkTFQyWWJ0dDZRSHJTNzVGZDduMm9XOW9SaFdpczN0NExTbjRDdHpOM3JzZ05mQ19CTlFWODZUNTg1dmFtSkdlb0NIa0tibFl6Z21VemFIb3JwYVBFVzJWWXpvY0JIWF9fdFVQR1lseVRVM0w0RWhVZjBoYnFNV2J2eW9DMnFQRm56dlRNTVZsZ2lsS1l1Zk0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXFKVE9qbXFTTmdWMFROVUR3b0lRVmFQMmtvQ0tIM0NzZGVPeUZVM19iZ3lIVHNBWVMyTHZzUGxWUnVva3h2YURYRWZtdFRGdklsRGNfWlBBLXdudnJVVVhFY3QySi1rbTRkRXF5dHlVanFEQkRCYUpPYWFVU0wyTGJoREFtbnE0Wl95WE5PWDRIQlhORXRqLWI0RTV5Wmd6RkJNeVE5NkktcEFDMUpyVWExUy13aXNZdnNzV1J0UlI?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6f2ea9b6a547",
-      "title": "Trauma Rescue Squad - HART im Einsatz",
-      "published": "2026-12-05T18:01:17+00:00",
-      "summary": "Trauma Rescue Squad - HART im Einsatz&nbsp;&nbsp;tele.at",
+      "id": "d51bf7d90a88",
+      "title": "Evotec: Neue Partnerschaft mit Indivumed - Aktienanalyse",
+      "published": "2026-12-05T19:03:24+00:00",
+      "summary": "Evotec: Neue Partnerschaft mit Indivumed - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXhlWjdxNmhTa281M05vV1NtMFNlOTdQZG14cFZWZmdXOXVNOWczZjA4U2JMUWhnTERCUWhKOGR3VGVydGNzNWo0NjM1X3lCSXVldzhUeDhLOUg4YjRxS05XRkhndnBFWW1MN0JwWDRVdk9BT2JodzJZRFBjWnBMRTR2NndkNlZKU2VrTjBVLWdnQTdOM0I5dUhPOA?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmMzTVlfRFlfdHZOWk8ydlFGaVdKSUxBYWNTNUFfbGgwNTQ2TFo3SkphOWZoQXpCVUN3ZkpoOVRGSWcwa2d2RUh6WDZHNkJkWnVra3NzZmNUdlRpcHg3T25mOGRiUHRMOUd4c0dfOVRoODkzX3FFSlJpOVRpSWprWmRMSG5meG44TU1maEdsSmw2LTdUeVcxTC1FRm1ZT3c?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8492a965c1b7",
-      "title": "FSME nach Zeckenstich: Wie ein Betroffener seine schwere Krankheit erlebt hat",
-      "published": "2026-12-05T17:00:00+00:00",
-      "summary": "FSME nach Zeckenstich: Wie ein Betroffener seine schwere Krankheit erlebt hat&nbsp;&nbsp;SWR",
+      "id": "40c9e00dba29",
+      "title": "Bayer \"buy\"",
+      "published": "2026-12-05T17:46:24+00:00",
+      "summary": "Bayer \"buy\"&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUVktWHZXbkdKVEJKYUFpdGVBQy1ueV9rVTYxSFk2VkhDTDNPalVkSU1fU0wwZV9FSFVIaE9tbXpmYlNSSTBES3JHdDV4UFJ4Rm9abmFUbi0zdU85cW5NX21lcDBLbjJzeC1RVHhWMXQ1Z01RMEV5YXRUanRXUEwwT254LVFCQWpnS3gxcnlYNFU0Y2R2SXd0eXc0MmFXUGJSelpzWXM4Y3h6MzFQLXR2dW5ORF9nS0xMOXl5MU5TMGVRTFNxM1UwMl9ZTDRkTjA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a1357cfe3a61",
-      "title": "Kuriose Schlaftipps auf Social Media - das hält ein Schlafmediziner davon - Lausitzer Rundschau",
-      "published": "2026-12-05T10:03:11+00:00",
-      "summary": "Kuriose Schlaftipps auf Social Media - das hält ein Schlafmediziner davon&nbsp;&nbsp;Lausitzer Rundschau",
-      "sources": [
-        {
-          "name": "Lausitzer Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTzloZlFKLWNVbUtmYWFxT21rdmNMS2ZBNkhTeTJIZTVQSFcxV0NBeTVRQ1FvUHVQZ1hIWU1QcHlzci1oaGg1dzJTWGxQb2RwWTh0Y1RQYWFiUlQ0bVNLczkxU1hFekZTb0pBNkp6VXpqdEQtdjEtUXFpeGRxWmM2ZW40TkRlUGZmRExSdUlfRDFraGtldVgxc0RONE5wbGN3QXBrbkNQeVpxZ0c5MWxZN2NaSGF6SnV2VUw3elB1dFl3VjY2TDlpck1RODR6U2NyNmFoM1lnempmQnc?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpcTAycUtrQldxdmJCb055RnpWNGlldnpyRkJJemJQOTU0N1pkX3hvcDJETWRpQXUtd05fRm9ac3hCQ2ExR2ZHdjg2cDdzV1BNV01nR0NsS3dJOVlOVVRpSUg0Z3Q2YnRV?oc=5"
         }
       ],
       "matched_keywords": []
@@ -237,72 +264,27 @@
       "matched_keywords": []
     },
     {
-      "id": "343dd3e7b12c",
-      "title": "Nachdem er einen Pickleball-Fang verpasst hatte, stellte der Mann bei einer medizinischen Untersuchung fest, dass er fast blind war.",
-      "published": "2026-12-05T03:37:05+00:00",
-      "summary": "Nachdem er einen Pickleball-Fang verpasst hatte, stellte der Mann bei einer medizinischen Untersuchung fest, dass er fast blind war.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0ef387046f56",
+      "title": "Voronoi startet Entwicklung von VRN11 als Erstlinienbehandlung für Lungenkrebs und beginnt mit klinischen Studien in Korea",
+      "published": "2026-12-05T07:10:25+00:00",
+      "summary": "Voronoi startet Entwicklung von VRN11 als Erstlinienbehandlung für Lungenkrebs und beginnt mit klinischen Studien in Korea&nbsp;&nbsp;재경일보",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUFWc2VOSTd5Vkszak5ULUF6Mm5kUDEwZnhuVWUzT082Vzh4QjAwUmtlUm03OUNpQ2cxOEFkOHAzRVZvQ2RmWXFPczdLT3FkV3NaaEcwd1BMTFNJNExteVU0SWxYdVpyX25XTVFHbVNiNkc3ck03ZWNMa25vQ2lBLXRBZW9sZDlkZWZCZ2VhNFJTSTBwRG9XSFg4MUpEWHVGbUNlenlDaw?oc=5"
+          "name": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ud2N2dFpyUmpOQ3NyQU04cFltS09HdTl1UGNiTmQ1S2w3RzFNV1FvakRqRklmblpMeG9DaWFKcURSenJfT0NQd1hZdTZuTTY2a0g5SmpBZjNCNWE0alg4dQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1ed639539d79",
-      "title": "Loïc Meillard kämpft nach CMV-Infektion mit Erschöpfung",
-      "published": "2026-12-04T17:45:57+00:00",
-      "summary": "Loïc Meillard kämpft nach CMV-Infektion mit Erschöpfung&nbsp;&nbsp;SuaraGarut.ID",
+      "id": "e407c76ee058",
+      "title": "DGN One | Artikel Details - DGN One",
+      "published": "2026-12-04T11:58:57+00:00",
+      "summary": "DGN One | Artikel Details&nbsp;&nbsp;DGN One",
       "sources": [
         {
-          "name": "SuaraGarut.ID",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13ODRUbzBDWURYb0duYzVCOEppbTNaMHZhbklBRmJmZ2VIRnhPNDROZFdzMFpCRDkyOFg5ZUdlOWNxNjVETktmRXRHZWNZdWdZYUhWbjZEQWZpVXBxOEV3LURRUmE1LTVDd2VqZA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cytomegalovirus infection",
-          "keyword": "CMV-Infektion"
-        }
-      ]
-    },
-    {
-      "id": "e6f785125b7b",
-      "title": "Supplements: Ärztin erklärt, warum sie von Ashwagandha die Finger lassen würde - Berliner Morgenpost",
-      "published": "2026-12-04T15:18:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONF9XYXl3d2gwR3pyWHFLS2NOYnA2WUUwRHFuWmh5OWZjcXhRT2E2RXhmMFdhbTRMVURuR1BxdVJLckY3MlNydkFZS1BTR280ZjJyTllMd3VCUkZ1MXQyaENXSllxMDZkS0s1azVYWGtYckpZRVQzN2IwYVZLYUg3UEl6RktTZ0xTOThBX1p5SFF0SzJxY0RUY1k3TmsxSU5YMkhKanRnUXdTWUpxNHN5d0FQYzItbHlhLTU1LTZKN0Flbmo5em5BVzBNMTN6WTdNVGpFUzFBZmZkTUVnd3dB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9c4eeafb98b6",
-      "title": "Wegen Shop Apotheke: Apothekerin kündigt Allianz - apotheke adhoc",
-      "published": "2026-12-04T14:20:50+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "apotheke adhoc",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ281RzZ4Y3hRNzV1TjBLcEdEd2xxZGNBNnBnQlRMdFZlQ0VJMGRSSGN4NHVhSFc3U3g3NkNFa1FfRUh0SVFTRm53YVRMNnZmdV90N1ZOaFQ4d2JXTmdNT0VaWXBRSzIzNTZQUUxvQXg0MmtVai1LWjV3UWd4TWpid2VzWFVDRjZCZkVRdDJnQUlRdFQ1SW9ETXJJT2lOT3NpUDYtcWQ2WTg1V2N2SGFYOUVYX0c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0aca09476a5d",
-      "title": "Kodiak Sciences: H.C. Wainwright hebt Kursziel vor Studiendaten auf $130 an - Investing.com Deutsch",
-      "published": "2026-12-04T11:54:00+00:00",
-      "summary": "Kodiak Sciences: H.C. Wainwright hebt Kursziel vor Studiendaten auf $130 an&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcHdMTDhOZ0Q1ZDh3bTZRdDIxd1ZyUmJSNEU0Nll2dVJKMGRTYmhJRE1Cd2NCSjl1U3hyaHhSLV9yOElaSV8xTmtZQlRaWnZyeDlzVF9QcXNpdEhscVI3UlpjN21qbzFYNC13dDI1OFVNSzZha24taFNRRF9TajRDTDJQd3dFRE9lQy0xYzV2OVJRYmlCdm9zNWVYY1NpYXN2OXFlbjZLd2FjazdQeWVNNWFTLWhEaDA5Y2x4TS14OFNhVHNyQ0k5UThn?oc=5"
+          "name": "DGN One",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjJ2XzRIX20xWlBoWnluM3kwM0xteXRsb1hqd21kb1pJS2gxdm5LM0R0ZEhhOFVaOHk0OTFJYUE2V2hUMDJ0dUo0REFBeUt0bFNNSVEzQjdJRUFIbFN5OUljaWRNQi1wdGc1SFo2M21aT2JLTVBpZW5rS2EtbzhpMmh3UjdTbUtTWDAwRVNJcVJhYmJRNGJsMWdld3p3MWJocExMOFJFajBOYlRaT05sS0lB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -334,183 +316,23 @@
       "matched_keywords": []
     },
     {
-      "id": "ea4666d82c40",
-      "title": "Surrozen auf Piper Sandler-Konferenz: Finanzstarke Offensive bei Netzhauterkrankungen - Investing.com Deutsch",
-      "published": "2026-12-03T15:30:00+00:00",
-      "summary": "Surrozen auf Piper Sandler-Konferenz: Finanzstarke Offensive bei Netzhauterkrankungen&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "c0c2d4afcf12",
+      "title": "Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE",
+      "published": "2026-12-04T00:06:21+00:00",
+      "summary": "Studien-Highlights vom ESMO 2026&nbsp;&nbsp;JOURNAL ONKOLOGIE",
       "sources": [
         {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDdtVEhCLWg0TTlaZFA4aGZEVHV2QWFDTVVzQ2pNUk4xS1ByeFNsRDlubEZYZzA5SXZpWnlWclJFaVk3dE9lU3c0VFU0RjBldk9SdnFBZnZ4OUxzY0JJT2poX0tCS2pYLTFQTEVqQ2pKR3hDdklPSjVfaFBWR2lJTEZKXzlHQ0N4WVdCMFNLU0dENmRWSW9IQ1pJUlJuMmdMeXNYVndPb21CbnhLZmtLS3JJVnk4SE9oU253LW5sSUVQMlJwM25CR2huZm42d0FwaTQ5Zg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "54b3f4b34bdc",
-      "title": "Loïc Meillard kämpft mit CMV – Millionen Menschen in der Schweiz haben es auch - 20 Minuten",
-      "published": "2026-12-03T13:29:16+00:00",
-      "summary": "Loïc Meillard kämpft mit CMV – Millionen Menschen in der Schweiz haben es auch&nbsp;&nbsp;20 Minuten",
-      "sources": [
-        {
-          "name": "20 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWhVeXN0MmI3Z0JxenEzLW5ybzBDcmw5TXk5UGk5SVBnSFdfb1A4WXQ4YkgxWjQtbU44OUY1aS1OOWlVVk43WnFuWk5sR0Vobms3VlJzaTcwS0MybDRVOS1QSUo5SzlqN2tRUUVUdHhHTm41Yl9Rb2lLRjlZS3pIeGZxdVdkSGM2SzdfX1NiRXY2RURRUzUxM1gtNVVsdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0ab7934490e7",
-      "title": "Lungenkrebs: Rund jeder achte Erkrankte hatte nie geraucht",
-      "published": "2026-12-03T12:39:52+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVNTdDFMNmd1RXg2djM3OVdjSUxXMmdpbGJEeDE0U2xoWjM0UWc2UGpjZU1SZUtsVTNVa2ExdnpwRUdDZW5ibk1ZUTRLdU5qdk83QTZkdVdNVnV5QW1UUTVZRTFJWEV3UDZLUWdOX3NZRlFrOXVMSm1aSTI1N3Rpb04xTkFJcGVwY1l3NUhpVkFOczZpMG11RA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bc2ac87bd989",
-      "title": "Webinar Healing Culture – Gesundheit als Gestaltungsraum",
-      "published": "2026-12-03T05:00:00+00:00",
-      "summary": "Webinar Healing Culture – Gesundheit als Gestaltungsraum&nbsp;&nbsp;openPR.de",
-      "sources": [
-        {
-          "name": "openPR.de",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVDJBZm82ODdZcEJ3ZFQ4N3RRSjRMTTJ0cVFESnQ3cTBkTU94VTFJVHIxa1ZjNlhRVENTYjV4WEFiTmFWMGtnZ3F6MXJxWDNYd0VHSXhFUHg3UVlBc1JBLXRjQUw3TVJTc3k1SDd2cDVZQ2V5RUVOdHdnYWhFYWkwb1piUWc0cEhhNkJrNHp0SHh5SEhnZWZLMzNR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b3b4e4d98c92",
-      "title": "Durch die Messung der Herzfrequenz in 6 Sekunden eröffnet KI neue Wege in der Gesundheitsversorgung.",
-      "published": "2026-12-03T02:45:18+00:00",
-      "summary": "Durch die Messung der Herzfrequenz in 6 Sekunden eröffnet KI neue Wege in der Gesundheitsversorgung.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSnNWNXpySDdOQnFlcnV2cExGQ1hFUjBHZVR6UXFfeWNuNV8yMDBxdnZVcFdkcENqX3pnU3p0SlFFb2R4M1RseFNVY0NuV0dxVDQ3X1NmYzlIZEVoSTAzdEV1RS1NZVVYMEJ1VVI5Y2ZBVzQwZ21nVW1yY1JzUGRtRThQeEswSGRlVzFibm5QNA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f549418334e6",
-      "title": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an - Börse Express",
-      "published": "2026-12-03T02:32:11+00:00",
-      "summary": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose"
-        }
-      ]
-    },
-    {
-      "id": "858cf5ab6098",
-      "title": "Valneva Aktie: First Berlin bleibt bei Kaufen - Börse Express",
-      "published": "2026-12-02T20:15:10+00:00",
-      "summary": "Valneva Aktie: First Berlin bleibt bei Kaufen&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEYzS1MzaEktNGFacm9aUU9tbVBGQVAwUXZ3anpRdmg0OUswUWdCelNKVUZtUDM2MEhVM082NWh1allMWDlBU0NXaDVJN2gyV1FHMFpGMEc4c0NIVXB2cUFFVUJ1M0dBOEhZQVNLVHhuQW9RSWkzLWZRWXBWc2swYkFOZl9ySGFVUGJhQzhobUNlZk8xSURBN0FrSUo?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ae6720a522b5",
-      "title": "Valneva Aktie: Die Entscheidung über den Borreliose-Impfstoff rückt näher",
-      "published": "2026-12-02T12:06:10+00:00",
-      "summary": "Valneva Aktie: Die Entscheidung über den Borreliose-Impfstoff rückt näher&nbsp;&nbsp;4investors.de",
-      "sources": [
-        {
-          "name": "4investors.de",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OQmE4NEFyalpxa3BMcS1obWxiZzEtT1huQzNHUGoxWXhpWnlTN2pjb0gtTzF0SUhMUVlYemplWmRVckVSNVNQNEZxOUZHRjN6Q3Q5ZHp4eDBfb3FWamZwUk9oc0dOeGFVTkRpTG9KRkltVzNObDdNekMwSVA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose"
-        }
-      ]
-    },
-    {
-      "id": "6228716e84cc",
-      "title": "Valneva Aktie: Wainwright stutzt Kursziel auf 13 Dollar - Börse Express",
-      "published": "2026-12-02T09:58:09+00:00",
-      "summary": "Valneva Aktie: Wainwright stutzt Kursziel auf 13 Dollar&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeThkV3pib1VoUTNLaVhUQ1NRMzcwczYxWk9GRnAzaHkxamxycG16WXdHOGF3R3cyTTRrWjYzQUhuWkN5MkdvOWE4QWxINjYtUXZJeVAxMkN5ZW9vbjB1UDVLVWFpUE9JV0s0QThwbXlGZUkwTWJsbFRtZC1fRmNJYy0yLXdCdU5qSU1zeXRXWFVod0dQS0ROdG53d0VJNF9fbGVNS0ZvNkl5QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2cd591e329fd",
-      "title": "Die KI-Technologie erweitert die Möglichkeiten zur Überwachung und Betreuung von Patienten zu Hause.",
-      "published": "2026-12-02T09:50:27+00:00",
-      "summary": "Die KI-Technologie erweitert die Möglichkeiten zur Überwachung und Betreuung von Patienten zu Hause.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWU1YeTRmTWxRMXBKMW1fR2NodWF6VExiUnQ3MEZBQm1GUUZhdVJrSGN5Tk9MdWNIMWdLT3RXNVpaQk91QjdBOEIyRGxrcjFpWnZ1ZXNYMkQxNFJqMERBWVkyLXE2Zjh4UmVjTE5fRjIxTzNfd01TcThqNWthb3ZyUi1vNjl4Q216Ql85RkFqQV9nZzd4ZUh0Ymh5Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b4e6d739228b",
-      "title": "Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.",
-      "published": "2026-12-02T08:58:05+00:00",
-      "summary": "Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5"
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
           "name": "cancer",
-          "keyword": "Tumor"
-        },
-        {
-          "type": "indication",
-          "name": "tubal pregnancy",
-          "keyword": "Eileiterschwangerschaft"
+          "keyword": "Onkologie"
         }
       ]
-    },
-    {
-      "id": "8ad52958bb71",
-      "title": "Hau Hoang, der sich einer Krebsbehandlung unterzieht, gibt Ratschläge zu einer weit verbreiteten Angewohnheit junger Menschen.",
-      "published": "2026-12-02T08:05:35+00:00",
-      "summary": "Hau Hoang, der sich einer Krebsbehandlung unterzieht, gibt Ratschläge zu einer weit verbreiteten Angewohnheit junger Menschen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0RzRFNnQ2xuUkk5Z1pzSkVBRGZjY29hc2xGUGxQd1pjSi1oQ2hXcGpKSVl4dkJMNEtxajZkZUNYbURXLTYwaVVUS3NzYXV4dTlGRkNkYVl4ZHpkbmZrZDNxMFlyVi1hQlMtcWp5cUNNdjFac3F5QWJQN2U3eXBVb0RicUFzSUlfTjUxRW5pU2hlSmdzamRRVUpCSU82MTN0V1MyVkhBMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "858786c29a47",
@@ -521,32 +343,6 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTJyeDFFZy10cmFhLVl5b2hBZDlobmRDRFFXLUdTRUJ1VG9taWhUUVF4ZjJaQnduMGdHSlIyZmZ1ZG5PcFRJZ010UHJnN3MwLWVwSV9KUlhnOXdRdVVmVEk1TzdzOFlQdHFlQ09CVnRNV3pGcDV3cl91LW1GT1FBRy1scDRzNFNnYW44V1NLbU5oR29sQ2xQWmxrVXM0MFA0NDFMVHFmMlM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d85be5c20992",
-      "title": "Eine in Vietnam verbreitete Meeresfrüchteart, die reich an Omega-3-Fettsäuren ist, ist gut für die Gesundheit.",
-      "published": "2026-12-01T11:35:12+00:00",
-      "summary": "Eine in Vietnam verbreitete Meeresfrüchteart, die reich an Omega-3-Fettsäuren ist, ist gut für die Gesundheit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZkFvXzBaTjdCNnp1cTlhUFdTSDh0M3dWZ3hzV2JJZlZhRy1NOC1ERUhpUjFaY252cGJZRG1TSGNKOUpiZE1DdnFzejJNWFJ3S1g0SDhTbUZNZjRWLUZiS3JIYTZYWDVnY29Oa2JDMlpjMUh5NmJ0TDh6RGNtUEZncEJkcmgycEVZWFczSHRkbGJsNFFT?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0bcc5ded8c17",
-      "title": "Valneva Aktie: HC Wainwright kappt Kursziel auf 13 Dollar",
-      "published": "2026-12-01T11:30:20+00:00",
-      "summary": "Valneva Aktie: HC Wainwright kappt Kursziel auf 13 Dollar&nbsp;&nbsp;Finanztrends",
-      "sources": [
-        {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3d5UUR1NXZ5UjF4NkxTQ1cwcU94eGM1TzVfRHV4Z3E3dmkwZFlaZFFyTVoyb0JaWXlXWlhhX19RN0xpNXVWV25VOTFOZXZCYnh4Mm45VjZfWHQtLUZicU1hdUZHdTFpX1VyMGFZUndvdW1CellNa1pvY3hnR2E3b3Y3dUhEYVlSNzJuSVA4WFZkUjRn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -586,58 +382,6 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzlNYm13eW9mS01oby1LRk0wUEwxRVQ0eHNBeHI1cTcxR3ZNSjlQVUNiekJidVNQYXZ2U1pMM1c3TEFnOUFqQy1LWGpYeHJhb3RnMmVjSVZMUmltMEZDUEZSRFMxZzk5YVNlbmRCOGZWTW05ZjdVRzJ3cm1veUdMdnllWGxuZUs4SUJCenZn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f7a58ee17fb0",
-      "title": "Eine frühzeitige Untersuchung auf diabetische Retinopathie schützt Ihr Augenlicht.",
-      "published": "2026-12-01T07:37:41+00:00",
-      "summary": "Eine frühzeitige Untersuchung auf diabetische Retinopathie schützt Ihr Augenlicht.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWVFdHFtUWZyTWZOUWpwdWN5VWZZQjJDU0xQemFhY1JkWHFfMWlRMDE0TmMxRThnRFd5OU54VjJVOVE3WkNRQnhoU2o4Ny1UcG5WNjc1bl9Nc2dMRC0tX2RBb3E3ZUt6SURrOUh1VVJMa3dZT2ZLU21ydlRTZWpjbUR0NWpKZ3l4NEg0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7c54cb31d3ab",
-      "title": "Gefahr im Verzug",
-      "published": "2026-12-01T07:04:46+00:00",
-      "summary": "Gefahr im Verzug&nbsp;&nbsp;Heute",
-      "sources": [
-        {
-          "name": "Heute",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mN21CYzFLUk9jTVBrbDVxaENGc3VLX2JSaHNPUlBsRGR6bGFwUGpIZXVqRVVQZFJxVFZEdHlVenVFbkVXa2RINlRJZXRhcHR1X1NWdVFNNnNKR2N6QWdINkZMcGF3bXJ0NTBjOGRvLTdkbV9pUlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0116d1d433d7",
-      "title": "Valneva Aktie: Montagsplus nach Pentagon-Auftrag - Börse Express",
-      "published": "2026-12-01T06:53:06+00:00",
-      "summary": "Valneva Aktie: Montagsplus nach Pentagon-Auftrag&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQklmRDhWbjFxX0pFYjBFNUlrb0M5VkdaRGIyNEd1U00tYWlIenhLS2V3MUZmWlpTampwbUZtd1JtMEJ0SUcyRUc5ZzZhNGtGdXVzVTJ1eUVVNmRCMnlmRHI2Z0ZyakNZM3F3UmtBUDRFVTBzMHRCZnJqcWl3T1NYc3VoMVhGZzFzbFRaRm5ES0g2WUIxNnNmaTdudlNfRGpL?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6b15272d05c4",
-      "title": "Zoetis Aktie: Erster Lyme-Impfstoff für Pferde lizenziert - Börse Express",
-      "published": "2026-12-01T03:57:09+00:00",
-      "summary": "Zoetis Aktie: Erster Lyme-Impfstoff für Pferde lizenziert&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWt3TFNZY2RrMmZDVXJkRHNpblcyZ3Q2blB5ZllVOFhhbDBFUXdwYVZEYkVtdDdmSFNkai1oYlQ2Mjhnc3dncGV3N243VXZmd1R1Y0pzOGJ3SEdSclBRUDhsbVNmd0JYVHhiRE45b1dYQ1o2TzlDQm83cm9NUFR1NlQybFdKSkhEZHBRQlQySXJELU82ci1KWThWOHVXZmMwc3lNRTNXTzAxUEtIVWc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -706,6 +450,125 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "4d20a9c013fe",
+      "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"&nbsp;&nbsp;openPR.de",
+      "sources": [
+        {
+          "name": "openPR.de",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless Legs"
+        }
+      ]
+    },
+    {
+      "id": "fc4e008c025a",
+      "title": "Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe",
+      "published": "2026-12-07T04:51:00+00:00",
+      "summary": "Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe&nbsp;&nbsp;Infovaticana.com",
+      "sources": [
+        {
+          "name": "Infovaticana.com",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "1ed639539d79",
+      "title": "Loïc Meillard kämpft nach CMV-Infektion mit Erschöpfung",
+      "published": "2026-12-04T17:45:57+00:00",
+      "summary": "Loïc Meillard kämpft nach CMV-Infektion mit Erschöpfung&nbsp;&nbsp;SuaraGarut.ID",
+      "sources": [
+        {
+          "name": "SuaraGarut.ID",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13ODRUbzBDWURYb0duYzVCOEppbTNaMHZhbklBRmJmZ2VIRnhPNDROZFdzMFpCRDkyOFg5ZUdlOWNxNjVETktmRXRHZWNZdWdZYUhWbjZEQWZpVXBxOEV3LURRUmE1LTVDd2VqZA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cytomegalovirus infection",
+          "keyword": "CMV-Infektion"
+        }
+      ]
+    },
+    {
+      "id": "f549418334e6",
+      "title": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an - Börse Express",
+      "published": "2026-12-03T02:32:11+00:00",
+      "summary": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose"
+        }
+      ]
+    },
+    {
+      "id": "ae6720a522b5",
+      "title": "Valneva Aktie: Die Entscheidung über den Borreliose-Impfstoff rückt näher",
+      "published": "2026-12-02T12:06:10+00:00",
+      "summary": "Valneva Aktie: Die Entscheidung über den Borreliose-Impfstoff rückt näher&nbsp;&nbsp;4investors.de",
+      "sources": [
+        {
+          "name": "4investors.de",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OQmE4NEFyalpxa3BMcS1obWxiZzEtT1huQzNHUGoxWXhpWnlTN2pjb0gtTzF0SUhMUVlYemplWmRVckVSNVNQNEZxOUZHRjN6Q3Q5ZHp4eDBfb3FWamZwUk9oc0dOeGFVTkRpTG9KRkltVzNObDdNekMwSVA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose"
+        }
+      ]
+    },
+    {
+      "id": "b4e6d739228b",
+      "title": "Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.",
+      "published": "2026-12-02T08:58:05+00:00",
+      "summary": "Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor"
+        },
+        {
+          "type": "indication",
+          "name": "tubal pregnancy",
+          "keyword": "Eileiterschwangerschaft"
+        }
+      ]
     },
     {
       "id": "07bb3d770e39",
