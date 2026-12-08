@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Risankizumab. 10 vorhergesagte Indikationen."
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Risankizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Risankizumab?">
-<strong>Risankizumab</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Risankizumab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Risankizumab mit d
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Von Arthrose bis ADHS: Ergotherapie Walbrunn in Floß kann viel mehr, als viele wissen](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0dmUWVxOG04NFY0MVpTY3U3cXhlOXBSQ1hZZGxZRTJXTEc2R1NGdXgzLUlzdzU0ZU5xcVN5bUFpVmJpSjR0cTdNUjVFVUxnbDhKNElxR25WQ0ZVWEpHcHQ5UnFaS2pRRmFkbEl1TzdoWm9OREhkNTU5NEE2a1FmRklyaXRHaVBvWHBqVEJramlxOGwzTFA3blpBZnNkZUVfOTFadUhIc1BUQ2MtZkxGU1gyVzd2dU5kclNRMTl4NkljNHhmLVdwSg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Arthrose</span> <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
+
+Quelle: [Oberpfalzecho](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0dmUWVxOG04NFY0MVpTY3U3cXhlOXBSQ1hZZGxZRTJXTEc2R1NGdXgzLUlzdzU0ZU5xcVN5bUFpVmJpSjR0cTdNUjVFVUxnbDhKNElxR25WQ0ZVWEpHcHQ5UnFaS2pRRmFkbEl1TzdoWm9OREhkNTU5NEE2a1FmRklyaXRHaVBvWHBqVEJramlxOGwzTFA3blpBZnNkZUVfOTFadUhIc1BUQ2MtZkxGU1gyVzd2dU5kclNRMTl4NkljNHhmLVdwSg?oc=5)
+
+---
 
 ### [Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Methotrexate. 7 vorhergesagte Indikationen."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Methotrexate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methotrexate?">
-<strong>Methotrexate</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Methotrexate</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methotrexate mit d
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Von Arthrose bis ADHS: Ergotherapie Walbrunn in Floß kann viel mehr, als viele wissen](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0dmUWVxOG04NFY0MVpTY3U3cXhlOXBSQ1hZZGxZRTJXTEc2R1NGdXgzLUlzdzU0ZU5xcVN5bUFpVmJpSjR0cTdNUjVFVUxnbDhKNElxR25WQ0ZVWEpHcHQ5UnFaS2pRRmFkbEl1TzdoWm9OREhkNTU5NEE2a1FmRklyaXRHaVBvWHBqVEJramlxOGwzTFA3blpBZnNkZUVfOTFadUhIc1BUQ2MtZkxGU1gyVzd2dU5kclNRMTl4NkljNHhmLVdwSg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Arthrose</span> <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
+
+Quelle: [Oberpfalzecho](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0dmUWVxOG04NFY0MVpTY3U3cXhlOXBSQ1hZZGxZRTJXTEc2R1NGdXgzLUlzdzU0ZU5xcVN5bUFpVmJpSjR0cTdNUjVFVUxnbDhKNElxR25WQ0ZVWEpHcHQ5UnFaS2pRRmFkbEl1TzdoWm9OREhkNTU5NEE2a1FmRklyaXRHaVBvWHBqVEJramlxOGwzTFA3blpBZnNkZUVfOTFadUhIc1BUQ2MtZkxGU1gyVzd2dU5kclNRMTl4NkljNHhmLVdwSg?oc=5)
+
+---
 
 ### [Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
 

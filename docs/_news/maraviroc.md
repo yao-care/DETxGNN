@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Maraviroc?">
-<strong>Maraviroc</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Maraviroc</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Maraviroc mit den 
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (25)
+
+### [Pickelsticker: Trend erobert auch Deutschland: Sichtbare Verletzlichkeit: Doch helfen sie wirklich gegen Akne?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFo4SHJXaS1pdTlWbkY5QjI1SDhVTXlLRWpOMVpkWWpycml4UDJseS1raFNZM2tDb0ZFaFFxRFd0cGFoRjU1U0Z2LTMxY2F5R1V1Q052UXFxQ3BSbVpqS0tDM3BKR0NUWkV4R2VTaUR0SXJEYTBXelM3RDlFZXl4a2QtQW1EYzF0UmhOWEMwLTNLdGpXOTdHRlJIdkdfUjFUNUF6OXpMSW4tSmdsQlZxakxCZUFkdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [MarktSpiegel](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFo4SHJXaS1pdTlWbkY5QjI1SDhVTXlLRWpOMVpkWWpycml4UDJseS1raFNZM2tDb0ZFaFFxRFd0cGFoRjU1U0Z2LTMxY2F5R1V1Q052UXFxQ3BSbVpqS0tDM3BKR0NUWkV4R2VTaUR0SXJEYTBXelM3RDlFZXl4a2QtQW1EYzF0UmhOWEMwLTNLdGpXOTdHRlJIdkdfUjFUNUF6OXpMSW4tSmdsQlZxakxCZUFkdw?oc=5)
+
+---
 
 ### [Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
 
@@ -51,6 +61,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Maraviroc mit den 
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
 
 Quelle: [Infovaticana.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
+
+---
+
+### [Pflege für fettige, zu Akne neigende und empfindliche Haut: Was zeichnet dieses Trioderma-Duo aus?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOTVZcllrR0xvTlZCWllTQjNqRWljT2VlM1NOb2RpNVpFX3pDU2lGMzNfYkNkUnVrYUcyU1FqakVBZUNBdGhCUWd6TGoyVTEtaXNWMk5HR3NlUmhfUFcwRVJOZzNmLXNkb3NfSm1wLXlaOWNNczZHV05DdWdHTG1NTW91QnloRzNlOGFpRWFUdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOTVZcllrR0xvTlZCWllTQjNqRWljT2VlM1NOb2RpNVpFX3pDU2lGMzNfYkNkUnVrYUcyU1FqakVBZUNBdGhCUWd6TGoyVTEtaXNWMk5HR3NlUmhfUFcwRVJOZzNmLXNkb3NfSm1wLXlaOWNNczZHV05DdWdHTG1NTW91QnloRzNlOGFpRWFUdw?oc=5)
 
 ---
 

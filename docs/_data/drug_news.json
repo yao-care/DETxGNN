@@ -3,24 +3,24 @@
     {
       "url": "/news/abatacept/",
       "title": "Nachrichten zu Abatacept",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/adalimumab/": [
     {
       "url": "/news/adalimumab/",
       "title": "Nachrichten zu Adalimumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amlodipine/": [
@@ -39,12 +39,12 @@
     {
       "url": "/news/anakinra/",
       "title": "Nachrichten zu Anakinra",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/atosiban/": [
@@ -63,12 +63,12 @@
     {
       "url": "/news/baricitinib/",
       "title": "Nachrichten zu Baricitinib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/bezlotoxumab/": [
@@ -128,12 +128,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/obesity/",
@@ -241,12 +241,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nachrichten zu Clomipramine",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -494,12 +494,12 @@
     {
       "url": "/news/etanercept/",
       "title": "Nachrichten zu Etanercept",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/everolimus/": [
@@ -542,12 +542,12 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Nachrichten zu Fulvestrant",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -593,12 +593,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Nachrichten zu Golimumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/granisetron/": [
@@ -721,12 +721,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Nachrichten zu Ketoconazole",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/lacosamide/": [
@@ -791,12 +791,12 @@
     {
       "url": "/news/leflunomide/",
       "title": "Nachrichten zu Leflunomide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lenalidomide/": [
@@ -856,7 +856,7 @@
     {
       "url": "/news/maraviroc/",
       "title": "Nachrichten zu Maraviroc",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/cancer/",
@@ -866,7 +866,7 @@
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/cytomegalovirus-infection/",
@@ -890,12 +890,12 @@
     {
       "url": "/news/meloxicam/",
       "title": "Nachrichten zu Meloxicam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/memantine/": [
@@ -943,29 +943,29 @@
     {
       "url": "/news/methionine/",
       "title": "Nachrichten zu Methionine",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/methotrexate/": [
     {
       "url": "/news/methotrexate/",
       "title": "Nachrichten zu Methotrexate",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 2
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
-    },
-    {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
     }
   ],
   "/drugs/micafungin/": [
@@ -984,12 +984,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Nachrichten zu Miconazole",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/midazolam/": [
@@ -1193,12 +1193,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 18
+      "count": 22
     }
   ],
   "/drugs/pravastatin/": [
@@ -1318,24 +1318,24 @@
     {
       "url": "/news/risankizumab/",
       "title": "Nachrichten zu Risankizumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/risdiplam/": [
     {
       "url": "/news/risdiplam/",
       "title": "Nachrichten zu Risdiplam",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -1366,12 +1366,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1383,12 +1383,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1463,12 +1463,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 18
+      "count": 22
     }
   ],
   "/drugs/sunitinib/": [
@@ -1523,24 +1523,24 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Nachrichten zu Tocilizumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tocofersolan/": [
     {
       "url": "/news/tocofersolan/",
       "title": "Nachrichten zu Tocofersolan",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/tolcapone/": [
@@ -1583,24 +1583,24 @@
     {
       "url": "/news/upadacitinib/",
       "title": "Nachrichten zu Upadacitinib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ustekinumab/": [
     {
       "url": "/news/ustekinumab/",
       "title": "Nachrichten zu Ustekinumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/valsartan/": [
