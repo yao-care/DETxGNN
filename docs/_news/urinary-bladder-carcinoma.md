@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 9 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 10 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Blasenkrebs (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (10)
 
 ### [Johnson & Johnson Aktie: Blasenkrebs-Implantat schlägt Chemo - AD HOC NEWS](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2h3SW5KbnBCczJQRVNIVURvR2hoRzJGSDB0SzlTQlpIVlYtLWEtc3FnMXV5M0FWWWoxa01Hbjc3UkpoV240QTJHelk4ZGhNcFdxcTVsd1RLaUZpRDZwVHd3N2dzdGtHZnNrT3hIVkl2U3hlQ2EyTmR2NTB6Z1dLdHBVNFNZZVVEaXhDU2p1NnZiM2FBaHh4dU9OU3VzTXB6Q0o4d05QUW5BYzh6a0V0QlZzZktIYVdNVzN2enFJZFU5Wml3VGtHb25n?oc=5)
 
@@ -61,6 +61,14 @@ Quelle: [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTE5MeU9kS
 2026-12-03
 
 Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2ZYbmMwUnZWa2kydEhNVVR0SVBIcDdsQ292T05TX2tVaDg3Wl85YWtkMkhjZlEyUG1jWE5VY3phZGVJc0Z3dWtGQzF5dkN6dXlRTHE4aUt6amF0LVFWWDZjZmliemZPdnVBZGRrdnFTV0NVeVp5ZG9vX1RxZFVWWl9SVlR2cVBud1p3dW5zUDYwUE5SYWhEY1lIOXJSNTRqSE9YMnd1V2Z5QXRfRkxLZlVKakl4VmM4X1RxYUNrRVI?oc=5)
+
+---
+
+### [Therapie von Johnson & Johnson gegen Blasenkrebs erreicht Hauptziel in Studie im Spätstadium - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY3dwbXpUbFg3ck02emtMWjctWHhQb2dFQlBSVWVfTDdHQ2pVZ29Jd0FYbHNaNkN2am5Ebkc2ek5QZDBuekZoXzBjS1VkdjdVTTN4Ql9OWDRmdHZVTzNNbHdfRWZHaVFtbW1kYzhDcm1MWDVHdEtvUkU3QVRjdUd6MDVrZk9RbEZ1LUVFODgyX1J5TGIzS2dJZmtIMlJYZWt3U1hVZTV3cngxOXlIeWFDdUdpUWlIcmpBeVJoMmsxeVFTSy1fYy1sMFl0eXdYU3JiVzBoX2ZST0c0cXZ3NFBGWVgzUHU5WVI5enRUYUV3?oc=5)
+
+2026-12-03
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY3dwbXpUbFg3ck02emtMWjctWHhQb2dFQlBSVWVfTDdHQ2pVZ29Jd0FYbHNaNkN2am5Ebkc2ek5QZDBuekZoXzBjS1VkdjdVTTN4Ql9OWDRmdHZVTzNNbHdfRWZHaVFtbW1kYzhDcm1MWDVHdEtvUkU3QVRjdUd6MDVrZk9RbEZ1LUVFODgyX1J5TGIzS2dJZmtIMlJYZWt3U1hVZTV3cngxOXlIeWFDdUdpUWlIcmpBeVJoMmsxeVFTSy1fYy1sMFl0eXdYU3JiVzBoX2ZST0c0cXZ3NFBGWVgzUHU5WVI5enRUYUV3?oc=5)
 
 ---
 
