@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dronedarone. 9 vorhergesagte Indikationen."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dronedarone?">
-<strong>Dronedarone</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dronedarone</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dronedarone mit de
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (15)
+
+### [Bobpilotin Beierl: "Soll ich mich nach dem Schlaganfall eingraben?"](https://news.google.com/rss/articles/CBMirwFBVV95cUxQc05UTk9VQmlZa210NkVINHg1TW04Tl94VG5QZlJDbGVhazRVMzVHYTJ6VUthYzBiWFQyVTFEbUUwYThERWw4cUw4RkJxVTVPVG9ySWVxbENTS2tnbS1xekVKRWE5Mk9RbXItMTdrc0djWldrZERtNWpmdTFHbmZtMjJJbV9oYU53aXlCeHNza1lWQ0JPOGtFeWpldkFVV2k5ZkxhREdZS3U3LWVzcVhn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [derStandard.de](https://news.google.com/rss/articles/CBMirwFBVV95cUxQc05UTk9VQmlZa210NkVINHg1TW04Tl94VG5QZlJDbGVhazRVMzVHYTJ6VUthYzBiWFQyVTFEbUUwYThERWw4cUw4RkJxVTVPVG9ySWVxbENTS2tnbS1xekVKRWE5Mk9RbXItMTdrc0djWldrZERtNWpmdTFHbmZtMjJJbV9oYU53aXlCeHNza1lWQ0JPOGtFeWpldkFVV2k5ZkxhREdZS3U3LWVzcVhn?oc=5)
+
+---
+
+### [Ina Borck verrät, was nach dem Schlaganfall schwer war](https://news.google.com/rss/articles/CBMiowFBVV95cUxObE9FT3RwNVNFX25JRGZQMTl4eDB2dlJIMVotcG5SdmxWYkFHdS1CcTdiazVDMzN1SXdwQ0h6Ym4zemtveXB6ODhjYkNWM29kUWh0TlFmUW1UdERiZG9iQVc4MjBuZW5Od3l3SjB6MC1TTmtSc3hSYVdsdXJsM1FNVTN4eUhPTHRqS0h0TWRqSS1ZUnJ6N3pNY0JlNHpDLV9COEpv?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Promiflash](https://news.google.com/rss/articles/CBMiowFBVV95cUxObE9FT3RwNVNFX25JRGZQMTl4eDB2dlJIMVotcG5SdmxWYkFHdS1CcTdiazVDMzN1SXdwQ0h6Ym4zemtveXB6ODhjYkNWM29kUWh0TlFmUW1UdERiZG9iQVc4MjBuZW5Od3l3SjB6MC1TTmtSc3hSYVdsdXJsM1FNVTN4eUhPTHRqS0h0TWRqSS1ZUnJ6N3pNY0JlNHpDLV9COEpv?oc=5)
+
+---
+
+### [Samira Klaho erhält den Motivationspreis der Schlaganfall-Hilfe: „So was war noch nie da“ - Recklinghäuser Zeitung](https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXZPUk1KY0NjQVZiVkhwUkhOMmt1dTd4UDd0MUhuVUdoeWlsSkk3VVZHLXctOUxxXzhJZHV0bkpTdFlZdDVQcTk2T0lWdlNzVEYxcUlVRDd2OEREcVNSSWY5RE5ES2pDV1FRNnFwOUx1cENON2lqVFBoUHc4bHNMbDRKeExtME0wakZhRU91QVNaaHBLZ2ZmOXR1UjFZNEhNMGljX3VuRG9GSTRRc1lIXzd0X0U5a1JOTFdTc2J4QWhabF9N?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Recklinghäuser Zeitung](https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXZPUk1KY0NjQVZiVkhwUkhOMmt1dTd4UDd0MUhuVUdoeWlsSkk3VVZHLXctOUxxXzhJZHV0bkpTdFlZdDVQcTk2T0lWdlNzVEYxcUlVRDd2OEREcVNSSWY5RE5ES2pDV1FRNnFwOUx1cENON2lqVFBoUHc4bHNMbDRKeExtME0wakZhRU91QVNaaHBLZ2ZmOXR1UjFZNEhNMGljX3VuRG9GSTRRc1lIXzd0X0U5a1JOTFdTc2J4QWhabF9N?oc=5)
+
+---
+
+### [Schlaganfall mit 33, Koma, geplatzter Berufstraum: So geht es Bruno 23 Jahre nach seinem Schlaganfall](https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnQ3djk0SlY3dUptLTdKdVM2RGg4XzhBRFpQSy1udTVzN2xIcHJzd0I0WTM0dEV3U2pMTzBPZGZIZDE2aW1nenVfLVZkM25KLXNvbE5IQkhrOFZMRTZHNzJxM3d1UDFOVVlucFV6Tmg4alJPVWFKM2RidzRmSkNWWlZ6S3RXc0M5WkxXeGtMRTIxSUpCN1BOSWRvWENKUmI1TFpuNTN6Y21UOUd2dTlVRjE0SEVYcms?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnQ3djk0SlY3dUptLTdKdVM2RGg4XzhBRFpQSy1udTVzN2xIcHJzd0I0WTM0dEV3U2pMTzBPZGZIZDE2aW1nenVfLVZkM25KLXNvbE5IQkhrOFZMRTZHNzJxM3d1UDFOVVlucFV6Tmg4alJPVWFKM2RidzRmSkNWWlZ6S3RXc0M5WkxXeGtMRTIxSUpCN1BOSWRvWENKUmI1TFpuNTN6Y21UOUd2dTlVRjE0SEVYcms?oc=5)
+
+---
+
+### [Das sind unsere guten Seelen: Schlaganfall-Hilfe: Motivationspreis für Ulrich Joerg](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTdVcnFoN2d1TWY5dFpWQlg1Qk9ucF9FZ1J0SERNbmtjYkZ2UDR6Sjd5eUNGNWVvQ0J0cEZreFlwbGNNVFE0MHNNbGg2VmY1Y05lOFNIc280VmNDZlZnTkc2NUNBRmlEWndGREo0dGNDTkRCUm5wNW45aTI2SXNQbXE5clVKM2w2Wm1rcy1vTnpKVG5UWkZyajVCT084UW1TSUxJZVR1b2VmNWV0dm1QenpuOVR2ZnEwa2o2RC1n?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Rhein-Zeitung](https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTdVcnFoN2d1TWY5dFpWQlg1Qk9ucF9FZ1J0SERNbmtjYkZ2UDR6Sjd5eUNGNWVvQ0J0cEZreFlwbGNNVFE0MHNNbGg2VmY1Y05lOFNIc280VmNDZlZnTkc2NUNBRmlEWndGREo0dGNDTkRCUm5wNW45aTI2SXNQbXE5clVKM2w2Wm1rcy1vTnpKVG5UWkZyajVCT084UW1TSUxJZVR1b2VmNWV0dm1QenpuOVR2ZnEwa2o2RC1n?oc=5)
+
+---
+
+### [Auf drei Rädern zurück ins Leben: Zwei Schlaganfall-Überlebende radeln quer durch Deutschland - Soester Anzeiger](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMEM4S0FXNmVIelFvNXhtNDdkdTY1b2VHamtkNm5oeVN1bU9ScEZ6dFpfN2V6MFR5LXEzeEg0UzF6QWo2bkZtdFN0LWxzWjFDelhTZGhUcVluVTlUbkRGLUdxMjNLSmdzdEcyLW11Y1picUNudVE2OXNDNTNGOWlGWFRmTW5mNTRIQ2Q1TF9rTjFOQ3hlQXFzYlI1TXMwZnM0X18xUUt0c0JDdVlfamlzYk5wT2Y4REcxemhDdjRyTkVDaWs2Y2tnV1lKc0NrcmVic0MtZWtvZHdxZlYtdmFYZnpIa2lqNWR5T3c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Soester Anzeiger](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMEM4S0FXNmVIelFvNXhtNDdkdTY1b2VHamtkNm5oeVN1bU9ScEZ6dFpfN2V6MFR5LXEzeEg0UzF6QWo2bkZtdFN0LWxzWjFDelhTZGhUcVluVTlUbkRGLUdxMjNLSmdzdEcyLW11Y1picUNudVE2OXNDNTNGOWlGWFRmTW5mNTRIQ2Q1TF9rTjFOQ3hlQXFzYlI1TXMwZnM0X18xUUt0c0JDdVlfamlzYk5wT2Y4REcxemhDdjRyTkVDaWs2Y2tnV1lKc0NrcmVic0MtZWtvZHdxZlYtdmFYZnpIa2lqNWR5T3c?oc=5)
+
+---
+
+### [Der Mann erlitt beim Schwimmen im Meer vor Nha Trang einen Schlaganfall.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2M4RFpEaEltN0h0WXJDdmREWE1sQmpPdkFJRllBd1ZpSTR4VV9NbDBiMGNyNkRSU0NBamdIY0JIN3g5V0pCVEp5NGtyRDhhX1BOazk0QnNobDE2dmc2S3lLSXJUTVJZZEQ1NlE3RWUwUG42VUltaXNTU1RpTDZDaA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2M4RFpEaEltN0h0WXJDdmREWE1sQmpPdkFJRllBd1ZpSTR4VV9NbDBiMGNyNkRSU0NBamdIY0JIN3g5V0pCVEp5NGtyRDhhX1BOazk0QnNobDE2dmc2S3lLSXJUTVJZZEQ1NlE3RWUwUG42VUltaXNTU1RpTDZDaA?oc=5)
+
+---
 
 ### [Mario Larcher erlitt am Berg einen Schlaganfall – Im Klinikum Traunstein fühlte er sich gut aufgehoben - Traunsteiner Tagblatt](https://news.google.com/rss/articles/CBMingJBVV95cUxPZGVJT0t1UzM5NVVJbXgzT1cxNVFDdWVSSWJ4N0VXVmgzZFlsUGpVWGF5WldEZGM2aUxpWHV1ZmdZT1lXclJoRTdnUEd1aDdVTmZ1Zmg2Rk1lMFNDbmVUdVJURHlTWTdhSnZjRGhCSlhyVWFXUml3YTJGeEZvcDJIeTlHbnh4bi04bHZ2RlJSb3JQR0hpejZ0bXhFWTZKdEJlbHBPVDJLemtYLUxHbzkwNTNKOFhLNzhIaWo2TGdsM0x5OW9TUXpSM0syLW5JV1FhalVhUkh4UVl4U1c0ODNaTmotV0pVSVVreXFLT3dtMUNoTUI2WWZWMU9mcmE0VWFNUEYyOWV2WV9jdGt5WFh5Z3R5UjlOUmVWalpOcTFB?oc=5)
 

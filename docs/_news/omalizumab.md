@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Omalizumab. 9 vorhergesagte Indikationen."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Omalizumab?">
-<strong>Omalizumab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Omalizumab</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Omalizumab mit den
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (4)
+
+### [Verkühlt? Die besten Hausmittel gegen Husten, Schnupfen und Halsschmerzen](https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xSV2R4aHlxNVpIXzFRQWQzZDNlb2VOdmpFLV9LY2JpT3dOUTd6d09Uc1JXVUZhdEktd2RWVld2djlpalhUSXFJcW9MdHdnRW4waURiSzVmdTNSb1F4ZmZ1X1BDR2NzY0tsS0szWjFLTlJkcU9wY19rQWJLbXczX1JCbzF2ZWN2Q0g0N0d4b1Zzd0s0ZFVYU2R6TktENzFMZnVCaGRGTQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → ursprüngliche Indikation</span>
+
+Quelle: [looklive.at](https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xSV2R4aHlxNVpIXzFRQWQzZDNlb2VOdmpFLV9LY2JpT3dOUTd6d09Uc1JXVUZhdEktd2RWVld2djlpalhUSXFJcW9MdHdnRW4waURiSzVmdTNSb1F4ZmZ1X1BDR2NzY0tsS0szWjFLTlJkcU9wY19rQWJLbXczX1JCbzF2ZWN2Q0g0N0d4b1Zzd0s0ZFVYU2R6TktENzFMZnVCaGRGTQ?oc=5)
+
+---
+
+### [Gregoritsch bricht Rekord: "Wird Alaba schnupfen"](https://news.google.com/rss/articles/CBMifkFVX3lxTE10N3RfU01QZFFsNTFBTTVQQVFzaWNRbWpVZDgwWGFweFRQa2JMX0Jfb29UQmNVOFRlZTBxZnVVSFZzUnRHcFFVNm9Uc0dsX2k5UU9iaDdyX2RWa3k2STJmNU9UdEstR0YwcldDWWlDaE5iYWpoNXkzeVMwdjkwZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → ursprüngliche Indikation</span>
+
+Quelle: [weekend.at](https://news.google.com/rss/articles/CBMifkFVX3lxTE10N3RfU01QZFFsNTFBTTVQQVFzaWNRbWpVZDgwWGFweFRQa2JMX0Jfb29UQmNVOFRlZTBxZnVVSFZzUnRHcFFVNm9Uc0dsX2k5UU9iaDdyX2RWa3k2STJmNU9UdEstR0YwcldDWWlDaE5iYWpoNXkzeVMwdjkwZw?oc=5)
+
+---
 
 ### [Gegen Husten und Schnupfen sind viele Kräuter gewachsen - Kleine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxObnNnVE1XLW0xRWxpWmk2Tzc4UktsWTRabmhPaDhJWHRkZDJIX3p2b2Z2YXVDX0JyTXZ3Y3o2OWkzejBOSHRwWFBYaW13V0tlWGp6Ym5aWWVrU0wyNnN1amh6Ql94SmlwMk0zbHdpcW9Bb0p4RF9QaDBGSzEwYkxFUlBrUnIzRHJDTjM2MDJWN3FBOFFjWVhXR2N6RUN5dFNKaS1NZQ?oc=5)
 

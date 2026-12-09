@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantine?">
-<strong>Memantine</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantine mit den 
 <p><a href="{{ '/drugs/memantine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Alzheimer</span>
+
+<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
+
+Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5)
+
+---
 
 ### [Sanofi plant 41-Milliarden-Dollar-Übernahme - Mesoblast erschließt neue Perspektive bei Lungenhochdruck](https://news.google.com/rss/articles/CBMigwJBVV95cUxPV1FYR2VjRldnOEcwV1c4b01STk5vemRfS2t5RUE2THd5ZlBuT3NMeS11RWk0Xzdqekx4WjhUVldZZnY0Rzlvd1hwTmZtVGFKd2VkZ20xOWhOcXFaOTdfckYya2xxdlNlNE0wLVVhbFFmT2hzZGpJU1FSU1lQTXllNFFBcnFwSlRiZDRWV1l6VFkxbFZrZ0VCOFV3Y3ZjVE82YndMajhUTW5DTndaREVVZWptbzU0V3NMVmp0T2JWMmdXZmFFd1YzZW9tVU5YRUw1Yjc5VmtNelc0RjRBc2pQM2t5cHlnd2R1MThRSC1vb3BXLXV1QURaeWMxNDh5Y0dJWDZJ?oc=5)
 

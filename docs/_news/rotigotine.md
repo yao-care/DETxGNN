@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rotigotine?">
-<strong>Rotigotine</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Rotigotine</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotine mit den
 <li><strong>Evidenzniveau</strong>: L5</li>
 <li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
 <li>Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)</li>
-<li>schizophrenia</li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 Schizophrenie</span></li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>Faciodigitogenitales Syndrom (faciodigitogenital syndrome)</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotine mit den
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (27)
+## Verwandte Nachrichten (31)
+
+### [Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5)
+
+---
 
 ### [Vortrag zu ADHS und Autismus - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVN0ZGU3T3RBNUIwS3MzNV9FYU96UzNxODlNbFRJRUlaRm9ia0d0OWQzMEl5QzJqY3RuMzRCS2N3Q1VKWEhMOGRacmgxSW1lcFFTM01lc1pGZnZFMm5SN2ZNV1NpSUJfTzFPbE0yUnFtUm9XN3UydEE5aGVrNDVlVl9MTFhCSWV2TFI1UA?oc=5)
 
@@ -51,6 +61,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotine mit den
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVN0ZGU3T3RBNUIwS3MzNV9FYU96UzNxODlNbFRJRUlaRm9ia0d0OWQzMEl5QzJqY3RuMzRCS2N3Q1VKWEhMOGRacmgxSW1lcFFTM01lc1pGZnZFMm5SN2ZNV1NpSUJfTzFPbE0yUnFtUm9XN3UydEE5aGVrNDVlVl9MTFhCSWV2TFI1UA?oc=5)
+
+---
+
+### [Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen](https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [EurekAlert!](https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5)
 
 ---
 
@@ -101,6 +121,16 @@ Quelle: [Gelbe Liste](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3BFV
 <span class="news-basis">Bezug: “Restless Legs” → ursprüngliche Indikation</span>
 
 Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5)
+
+---
+
+### [Pfizer Schizophrenie-Medikament](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5)
 
 ---
 
@@ -161,6 +191,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [WAZ](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
+
+---
+
+### ["No Stigma": Initiative tritt Schizophrenie-Klischees entgegen](https://news.google.com/rss/articles/CBMiP0FVX3lxTE85MnJESXBkMEp6R1JEYm5xZDNhbmJTc0JmYVU0bkwzOGtucy1NVXRhTmFsclljeHk4YlV3QXJoVQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [DWDL](https://news.google.com/rss/articles/CBMiP0FVX3lxTE85MnJESXBkMEp6R1JEYm5xZDNhbmJTc0JmYVU0bkwzOGtucy1NVXRhTmFsclljeHk4YlV3QXJoVQ?oc=5)
 
 ---
 

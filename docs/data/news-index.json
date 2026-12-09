@@ -1,7 +1,566 @@
 {
-  "generated": "2026-12-09T02:07:35.713617+00:00",
-  "count": 144,
+  "generated": "2026-12-09T15:29:24.269934+00:00",
+  "count": 163,
   "news": [
+    {
+      "id": "94b5eb6e53ac",
+      "title": "Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost",
+      "published": "2026-12-09T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "WP | Westfalenpost",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "Schuppenflechte",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42c324012d12",
+      "title": "Bobpilotin Beierl: \"Soll ich mich nach dem Schlaganfall eingraben?\"",
+      "published": "2026-12-09T13:33:00+00:00",
+      "sources": [
+        {
+          "name": "derStandard.de",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc05UTk9VQmlZa210NkVINHg1TW04Tl94VG5QZlJDbGVhazRVMzVHYTJ6VUthYzBiWFQyVTFEbUUwYThERWw4cUw4RkJxVTVPVG9ySWVxbENTS2tnbS1xekVKRWE5Mk9RbXItMTdrc0djWldrZERtNWpmdTFHbmZtMjJJbV9oYU53aXlCeHNza1lWQ0JPOGtFeWpldkFVV2k5ZkxhREdZS3U3LWVzcVhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f20c6c8f57fe",
+      "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung",
+      "published": "2026-12-09T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fe0fab1b98b4",
+      "title": "Ina Borck verrät, was nach dem Schlaganfall schwer war",
+      "published": "2026-12-09T07:48:00+00:00",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObE9FT3RwNVNFX25JRGZQMTl4eDB2dlJIMVotcG5SdmxWYkFHdS1CcTdiazVDMzN1SXdwQ0h6Ym4zemtveXB6ODhjYkNWM29kUWh0TlFmUW1UdERiZG9iQVc4MjBuZW5Od3l3SjB6MC1TTmtSc3hSYVdsdXJsM1FNVTN4eUhPTHRqS0h0TWRqSS1ZUnJ6N3pNY0JlNHpDLV9COEpv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68d8b8983b41",
+      "title": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan",
+      "published": "2026-12-09T05:33:11+00:00",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6c081e0e6de",
+      "title": "Samira Klaho erhält den Motivationspreis der Schlaganfall-Hilfe: „So was war noch nie da“ - Recklinghäuser Zeitung",
+      "published": "2026-12-09T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Recklinghäuser Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXZPUk1KY0NjQVZiVkhwUkhOMmt1dTd4UDd0MUhuVUdoeWlsSkk3VVZHLXctOUxxXzhJZHV0bkpTdFlZdDVQcTk2T0lWdlNzVEYxcUlVRDd2OEREcVNSSWY5RE5ES2pDV1FRNnFwOUx1cENON2lqVFBoUHc4bHNMbDRKeExtME0wakZhRU91QVNaaHBLZ2ZmOXR1UjFZNEhNMGljX3VuRG9GSTRRc1lIXzd0X0U5a1JOTFdTc2J4QWhabF9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a9729d74820",
+      "title": "Schlaganfall mit 33, Koma, geplatzter Berufstraum: So geht es Bruno 23 Jahre nach seinem Schlaganfall",
+      "published": "2026-12-08T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnQ3djk0SlY3dUptLTdKdVM2RGg4XzhBRFpQSy1udTVzN2xIcHJzd0I0WTM0dEV3U2pMTzBPZGZIZDE2aW1nenVfLVZkM25KLXNvbE5IQkhrOFZMRTZHNzJxM3d1UDFOVVlucFV6Tmg4alJPVWFKM2RidzRmSkNWWlZ6S3RXc0M5WkxXeGtMRTIxSUpCN1BOSWRvWENKUmI1TFpuNTN6Y21UOUd2dTlVRjE0SEVYcms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dece52443c82",
+      "title": "Das sind unsere guten Seelen: Schlaganfall-Hilfe: Motivationspreis für Ulrich Joerg",
+      "published": "2026-12-08T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Rhein-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTdVcnFoN2d1TWY5dFpWQlg1Qk9ucF9FZ1J0SERNbmtjYkZ2UDR6Sjd5eUNGNWVvQ0J0cEZreFlwbGNNVFE0MHNNbGg2VmY1Y05lOFNIc280VmNDZlZnTkc2NUNBRmlEWndGREo0dGNDTkRCUm5wNW45aTI2SXNQbXE5clVKM2w2Wm1rcy1vTnpKVG5UWkZyajVCT084UW1TSUxJZVR1b2VmNWV0dm1QenpuOVR2ZnEwa2o2RC1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d25c72dd967f",
+      "title": "Neue SHG Schuppenflechte und Neurodermitis",
+      "published": "2026-12-08T16:16:00+00:00",
+      "sources": [
+        {
+          "name": "Nordkurier",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3MkRvYklBQjczYXJZdkFKS01LcW9PQ0JGM1Vva3RPUWVDUU1yQ0tmYWw1TkdWM0Zhc04yQkgzQTJwQnlLb01fODJFQlJXZy1ZRW52cWRtNzhyMlVXdHRxYWJDMXN1c3hwdUZsMjluLVMzbHJoc0d2VHFDTnFFd1N1THE4aFp6Uk1CT0FibWNiWjdkX29TZE9ONFp5ZFFDenVz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "Schuppenflechte",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9feb04774833",
+      "title": "Auf drei Rädern zurück ins Leben: Zwei Schlaganfall-Überlebende radeln quer durch Deutschland - Soester Anzeiger",
+      "published": "2026-12-08T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "Soester Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMEM4S0FXNmVIelFvNXhtNDdkdTY1b2VHamtkNm5oeVN1bU9ScEZ6dFpfN2V6MFR5LXEzeEg0UzF6QWo2bkZtdFN0LWxzWjFDelhTZGhUcVluVTlUbkRGLUdxMjNLSmdzdEcyLW11Y1picUNudVE2OXNDNTNGOWlGWFRmTW5mNTRIQ2Q1TF9rTjFOQ3hlQXFzYlI1TXMwZnM0X18xUUt0c0JDdVlfamlzYk5wT2Y4REcxemhDdjRyTkVDaWs2Y2tnV1lKc0NrcmVic0MtZWtvZHdxZlYtdmFYZnpIa2lqNWR5T3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91c80594b851",
+      "title": "Fast jeder zweite Schüler klagt über Schlafstörungen - Apotheke Adhoc",
+      "published": "2026-12-08T12:17:53+00:00",
+      "sources": [
+        {
+          "name": "Apotheke Adhoc",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXVoVnZ4UUxFUWRVTjhydW9pRVJOaXJaMkp4RWJEYnR2aGFUbnFmSjhFMkVQbk1FOXltSjJ6WnQ2MnZtbHN5ZnpSQUtWd25qU3V4NE84YW1COVV0cDhOc09IZjZKWEladFhxcHpZUXc1aG1qcGU0YnllZ2t5bTFKSU1UMW0xc0ZxZTdhblA3c0VuQW8wUUo4UDl1U1JMdEdrQ3ZPT09hcTZwVVZTZnlnTkFKdms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "linaclotide",
+              "name": "Linaclotide",
+              "url": "/drugs/linaclotide/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "remimazolam",
+              "name": "Remimazolam",
+              "url": "/drugs/remimazolam/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "tasimelteon",
+              "name": "Tasimelteon",
+              "url": "/drugs/tasimelteon/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defd82b2dd37",
+      "title": "Verkühlt? Die besten Hausmittel gegen Husten, Schnupfen und Halsschmerzen",
+      "published": "2026-12-08T12:05:19+00:00",
+      "sources": [
+        {
+          "name": "looklive.at",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xSV2R4aHlxNVpIXzFRQWQzZDNlb2VOdmpFLV9LY2JpT3dOUTd6d09Uc1JXVUZhdEktd2RWVld2djlpalhUSXFJcW9MdHdnRW4waURiSzVmdTNSb1F4ZmZ1X1BDR2NzY0tsS0szWjFLTlJkcU9wY19rQWJLbXczX1JCbzF2ZWN2Q0g0N0d4b1Zzd0s0ZFVYU2R6TktENzFMZnVCaGRGTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "Schnupfen",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac59a2b5265a",
+      "title": "Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen",
+      "published": "2026-12-08T06:39:57+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b989c6d45770",
+      "title": "Der Mann erlitt beim Schwimmen im Meer vor Nha Trang einen Schlaganfall.",
+      "published": "2026-12-08T04:47:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2M4RFpEaEltN0h0WXJDdmREWE1sQmpPdkFJRllBd1ZpSTR4VV9NbDBiMGNyNkRSU0NBamdIY0JIN3g5V0pCVEp5NGtyRDhhX1BOazk0QnNobDE2dmc2S3lLSXJUTVJZZEQ1NlE3RWUwUG42VUltaXNTU1RpTDZDaA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf99ad486275",
+      "title": "Takeda-Aktie: FDA prüft Zasocitinib gegen Schuppenflechte",
+      "published": "2026-12-07T15:37:23+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkdFNXRid3JrT3pDTlFTM2xkWkllUm03amJkanJ1QlU2Mi00LWFkLU9TcU0tMmlDTHdIU3g2Y2ZhMFB3U0FtNXRGRzc4SG1KQXJaRmRkMENOazN6TEN3dndPVFR6QW5BNkhUWW9mR0xKb29oMmlXSjhZS3kwUGhJdUMyNXZBblFVLW5jWUxDSFhXXzlBeDFEODlIaDJaTDRxU3B5c1hGa3VQdE9mcWk1ZDhUajN0MjVhNFU5MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "Schuppenflechte",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d20a9c013fe",
+      "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"",
+      "published": "2026-12-07T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "openPR.de",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless Legs",
+          "related_drugs": [
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee5f42f610d6",
+      "title": "Pfizer Schizophrenie-Medikament",
+      "published": "2026-12-07T04:16:16+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1258fd1b750",
+      "title": "5 Traps Ryan Murphy's Glee Reboot Has To Avoid",
+      "published": "2026-12-07T02:43:43+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CWnNDTkthZDBtSC1DOUVSYmxYV2dTelRDdEY2WE4yektLRFNJVVhVamkzSGxpdUxfODlGbzBUSUR1WkhITFJGZkFUXzdsOS1aYVVycllvMXZ1UXppS1EtTlVhN283eVVZQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b34b45985a5d",
+      "title": "Gregoritsch bricht Rekord: \"Wird Alaba schnupfen\"",
+      "published": "2026-12-06T09:15:58+00:00",
+      "sources": [
+        {
+          "name": "weekend.at",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10N3RfU01QZFFsNTFBTTVQQVFzaWNRbWpVZDgwWGFweFRQa2JMX0Jfb29UQmNVOFRlZTBxZnVVSFZzUnRHcFFVNm9Uc0dsX2k5UU9iaDdyX2RWa3k2STJmNU9UdEstR0YwcldDWWlDaE5iYWpoNXkzeVMwdjkwZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "Schnupfen",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d4224f0e76d",
+      "title": "\"No Stigma\": Initiative tritt Schizophrenie-Klischees entgegen",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DWDL",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE85MnJESXBkMEp6R1JEYm5xZDNhbmJTc0JmYVU0bkwzOGtucy1NVXRhTmFsclljeHk4YlV3QXJoVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "07665f9dd508",
       "title": "Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.",
@@ -827,41 +1386,6 @@
               "slug": "imidacloprid",
               "name": "Imidacloprid",
               "url": "/drugs/imidacloprid/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d20a9c013fe",
-      "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"",
-      "published": "2026-12-07T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "openPR.de",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Restless Legs",
-          "related_drugs": [
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
             }
           ]
         }

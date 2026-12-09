@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Natalizumab. 5 vorhergesagte Indikationen."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Natalizumab?">
-<strong>Natalizumab</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Natalizumab</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumab mit de
 <li><strong>Vorhergesagte Indikationen (5)</strong>:<ul>
 <li>bronchitis</li>
 <li>parapsoriasis</li>
-<li>psoriasis</li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 Schuppenflechte</span></li>
 <li>Schwere nichtproliferative diabetische Retinopathie (severe nonproliferative diabetic retinopathy)</li>
 <li>acute lichenoid pityriasis</li>
 </ul></li>
@@ -37,7 +37,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumab mit de
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (4)
+
+### [Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schuppenflechte</span>
+
+<span class="news-basis">Bezug: “Schuppenflechte” → vorhergesagte Indikation „psoriasis“ (L5)</span>
+
+Quelle: [WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5)
+
+---
+
+### [Neue SHG Schuppenflechte und Neurodermitis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3MkRvYklBQjczYXJZdkFKS01LcW9PQ0JGM1Vva3RPUWVDUU1yQ0tmYWw1TkdWM0Zhc04yQkgzQTJwQnlLb01fODJFQlJXZy1ZRW52cWRtNzhyMlVXdHRxYWJDMXN1c3hwdUZsMjluLVMzbHJoc0d2VHFDTnFFd1N1THE4aFp6Uk1CT0FibWNiWjdkX29TZE9ONFp5ZFFDenVz?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schuppenflechte</span>
+
+<span class="news-basis">Bezug: “Schuppenflechte” → vorhergesagte Indikation „psoriasis“ (L5)</span>
+
+Quelle: [Nordkurier](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3MkRvYklBQjczYXJZdkFKS01LcW9PQ0JGM1Vva3RPUWVDUU1yQ0tmYWw1TkdWM0Zhc04yQkgzQTJwQnlLb01fODJFQlJXZy1ZRW52cWRtNzhyMlVXdHRxYWJDMXN1c3hwdUZsMjluLVMzbHJoc0d2VHFDTnFFd1N1THE4aFp6Uk1CT0FibWNiWjdkX29TZE9ONFp5ZFFDenVz?oc=5)
+
+---
+
+### [Takeda-Aktie: FDA prüft Zasocitinib gegen Schuppenflechte](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkdFNXRid3JrT3pDTlFTM2xkWkllUm03amJkanJ1QlU2Mi00LWFkLU9TcU0tMmlDTHdIU3g2Y2ZhMFB3U0FtNXRGRzc4SG1KQXJaRmRkMENOazN6TEN3dndPVFR6QW5BNkhUWW9mR0xKb29oMmlXSjhZS3kwUGhJdUMyNXZBblFVLW5jWUxDSFhXXzlBeDFEODlIaDJaTDRxU3B5c1hGa3VQdE9mcWk1ZDhUajN0MjVhNFU5MA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Schuppenflechte</span>
+
+<span class="news-basis">Bezug: “Schuppenflechte” → vorhergesagte Indikation „psoriasis“ (L5)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkdFNXRid3JrT3pDTlFTM2xkWkllUm03amJkanJ1QlU2Mi00LWFkLU9TcU0tMmlDTHdIU3g2Y2ZhMFB3U0FtNXRGRzc4SG1KQXJaRmRkMENOazN6TEN3dndPVFR6QW5BNkhUWW9mR0xKb29oMmlXSjhZS3kwUGhJdUMyNXZBblFVLW5jWUxDSFhXXzlBeDFEODlIaDJaTDRxU3B5c1hGa3VQdE9mcWk1ZDhUajN0MjVhNFU5MA?oc=5)
+
+---
 
 ### [Biogen-Aktie: gemischte Ergebnisse im Multiple Sklerose-Segment? - Aktienanalyse](https://news.google.com/rss/articles/CBMivgFBVV95cUxOblo0aHphLTYtZ29uUGlscmNyZHZYaEh3eU0xbmw5X1VWR0E1UUk3clQ0VWpuQ2JFRGpQQlRBSS1kcXNQVXE3ZUJFbkdKbEF3dHhVZGd6M0Z6aFZreVhvSWtoYlVHclVpN2dvcnhCd3JzMTRRT0RGN2twQ045bTE4TFFibUJsWkN2QlVjbGhMdUtOc1hQZk5OVzBrVWJ3OWNBN045V2JfRWFhbVkzLWZ3Vl9QNXljN3gtWmdDMVpR?oc=5)
 

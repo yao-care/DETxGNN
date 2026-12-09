@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pitolisant?">
-<strong>Pitolisant</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Pitolisant</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisant mit den
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (24)
+
+### [Fast jeder zweite Schüler klagt über Schlafstörungen - Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXVoVnZ4UUxFUWRVTjhydW9pRVJOaXJaMkp4RWJEYnR2aGFUbnFmSjhFMkVQbk1FOXltSjJ6WnQ2MnZtbHN5ZnpSQUtWd25qU3V4NE84YW1COVV0cDhOc09IZjZKWEladFhxcHpZUXc1aG1qcGU0YnllZ2t5bTFKSU1UMW0xc0ZxZTdhblA3c0VuQW8wUUo4UDl1U1JMdEdrQ3ZPT09hcTZwVVZTZnlnTkFKdms?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Insomnie (insomnia (disease))“ (L5)</span>
+
+Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXVoVnZ4UUxFUWRVTjhydW9pRVJOaXJaMkp4RWJEYnR2aGFUbnFmSjhFMkVQbk1FOXltSjJ6WnQ2MnZtbHN5ZnpSQUtWd25qU3V4NE84YW1COVV0cDhOc09IZjZKWEladFhxcHpZUXc1aG1qcGU0YnllZ2t5bTFKSU1UMW0xc0ZxZTdhblA3c0VuQW8wUUo4UDl1U1JMdEdrQ3ZPT09hcTZwVVZTZnlnTkFKdms?oc=5)
+
+---
 
 ### [Vortrag zu ADHS und Autismus - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVN0ZGU3T3RBNUIwS3MzNV9FYU96UzNxODlNbFRJRUlaRm9ia0d0OWQzMEl5QzJqY3RuMzRCS2N3Q1VKWEhMOGRacmgxSW1lcFFTM01lc1pGZnZFMm5SN2ZNV1NpSUJfTzFPbE0yUnFtUm9XN3UydEE5aGVrNDVlVl9MTFhCSWV2TFI1UA?oc=5)
 
