@@ -23,16 +23,62 @@
       "count": 2
     }
   ],
+  "/drugs/aliskiren/": [
+    {
+      "url": "/news/aliskiren/",
+      "title": "Nachrichten zu Aliskiren",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/alpelisib/": [
+    {
+      "url": "/news/alpelisib/",
+      "title": "Nachrichten zu Alpelisib",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/ambrisentan/": [
+    {
+      "url": "/news/ambrisentan/",
+      "title": "Nachrichten zu Ambrisentan",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/amlodipine/": [
     {
       "url": "/news/amlodipine/",
       "title": "Nachrichten zu Amlodipine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nachrichten zu Hirnblutung (intracerebral hemorrhage)",
       "count": 4
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
     }
   ],
   "/drugs/anakinra/": [
@@ -45,6 +91,18 @@
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 2
+    }
+  ],
+  "/drugs/aprepitant/": [
+    {
+      "url": "/news/aprepitant/",
+      "title": "Nachrichten zu Aprepitant",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/atosiban/": [
@@ -87,12 +145,34 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/bosentan/": [
+    {
+      "url": "/news/bosentan/",
+      "title": "Nachrichten zu Bosentan",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
     }
   ],
   "/drugs/brodalumab/": [
@@ -128,12 +208,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/obesity/",
@@ -241,12 +321,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nachrichten zu Clomipramine",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -478,6 +558,18 @@
       "count": 3
     }
   ],
+  "/drugs/erdafitinib/": [
+    {
+      "url": "/news/erdafitinib/",
+      "title": "Nachrichten zu Erdafitinib",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/esketamine/": [
     {
       "url": "/news/esketamine/",
@@ -581,12 +673,12 @@
     {
       "url": "/news/glucagon/",
       "title": "Nachrichten zu Glucagon",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Nachrichten zu Reizdarmsyndrom (irritable bowel syndrome)",
-      "count": 1
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 2
     }
   ],
   "/drugs/golimumab/": [
@@ -639,12 +731,12 @@
     {
       "url": "/news/guanfacine/",
       "title": "Nachrichten zu Guanfacine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -669,16 +761,33 @@
       "count": 2
     }
   ],
+  "/drugs/iloprost/": [
+    {
+      "url": "/news/iloprost/",
+      "title": "Nachrichten zu Iloprost",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/imidacloprid/": [
     {
       "url": "/news/imidacloprid/",
       "title": "Nachrichten zu Imidacloprid",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Nachrichten zu Reizdarmsyndrom (irritable bowel syndrome)",
-      "count": 1
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 2
     }
   ],
   "/drugs/imipenem/": [
@@ -703,6 +812,18 @@
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
       "count": 3
+    }
+  ],
+  "/drugs/irbesartan/": [
+    {
+      "url": "/news/irbesartan/",
+      "title": "Nachrichten zu Irbesartan",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
     }
   ],
   "/drugs/iron/": [
@@ -827,12 +948,12 @@
     {
       "url": "/news/linaclotide/",
       "title": "Nachrichten zu Linaclotide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Nachrichten zu Reizdarmsyndrom (irritable bowel syndrome)",
-      "count": 1
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 2
     }
   ],
   "/drugs/lurbinectedin/": [
@@ -902,12 +1023,17 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
       "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -958,13 +1084,13 @@
       "count": 4
     },
     {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
     },
     {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 2
     }
   ],
@@ -1104,12 +1230,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Nachrichten zu Oxybutynin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/panobinostat/": [
@@ -1193,12 +1319,24 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 22
+      "count": 23
+    }
+  ],
+  "/drugs/prasugrel/": [
+    {
+      "url": "/news/prasugrel/",
+      "title": "Nachrichten zu Prasugrel",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/pravastatin/": [
@@ -1366,34 +1504,34 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/safinamide/": [
@@ -1405,6 +1543,18 @@
     {
       "url": "/news/myelitis/",
       "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/selpercatinib/": [
+    {
+      "url": "/news/selpercatinib/",
+      "title": "Nachrichten zu Selpercatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -1463,12 +1613,24 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 22
+      "count": 23
+    }
+  ],
+  "/drugs/sotatercept/": [
+    {
+      "url": "/news/sotatercept/",
+      "title": "Nachrichten zu Sotatercept",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
     }
   ],
   "/drugs/sunitinib/": [
@@ -1483,16 +1645,33 @@
       "count": 19
     }
   ],
+  "/drugs/tadalafil/": [
+    {
+      "url": "/news/tadalafil/",
+      "title": "Nachrichten zu Tadalafil",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/telmisartan/": [
     {
       "url": "/news/telmisartan/",
       "title": "Nachrichten zu Telmisartan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nachrichten zu Hirnblutung (intracerebral hemorrhage)",
       "count": 4
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
     }
   ],
   "/drugs/teprotumumab/": [
@@ -1567,16 +1746,45 @@
       "count": 1
     }
   ],
+  "/drugs/travoprost/": [
+    {
+      "url": "/news/travoprost/",
+      "title": "Nachrichten zu Travoprost",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/treprostinil/": [
+    {
+      "url": "/news/treprostinil/",
+      "title": "Nachrichten zu Treprostinil",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/tryptophan/": [
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/upadacitinib/": [
@@ -1607,12 +1815,17 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nachrichten zu Herzschwäche (heart disease)",
       "count": 5
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
     }
   ],
   "/drugs/vandetanib/": [
@@ -1631,12 +1844,17 @@
     {
       "url": "/news/varenicline/",
       "title": "Nachrichten zu Varenicline",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
+      "count": 1
     }
   ],
   "/drugs/velpatasvir/": [

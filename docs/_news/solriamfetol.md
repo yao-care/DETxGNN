@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Solriamfetol. 10 vorhergesagte Indikationen."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Solriamfetol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Solriamfetol?">
-<strong>Solriamfetol</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Solriamfetol</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Solriamfetol mit d
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (23)
 
 ### [Vortrag zu ADHS und Autismus - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVN0ZGU3T3RBNUIwS3MzNV9FYU96UzNxODlNbFRJRUlaRm9ia0d0OWQzMEl5QzJqY3RuMzRCS2N3Q1VKWEhMOGRacmgxSW1lcFFTM01lc1pGZnZFMm5SN2ZNV1NpSUJfTzFPbE0yUnFtUm9XN3UydEE5aGVrNDVlVl9MTFhCSWV2TFI1UA?oc=5)
 
@@ -101,6 +101,16 @@ Quelle: [Gelbe Liste](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3BFV
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
 
 Quelle: [Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5)
+
+---
+
+### [ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
+
+Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ropinirole. 10 vorhergesagte Indikationen."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ropinirole?">
-<strong>Ropinirole</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Ropinirole</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ropinirole mit den
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (25)
+## Verwandte Nachrichten (27)
 
 ### [Vortrag zu ADHS und Autismus - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVN0ZGU3T3RBNUIwS3MzNV9FYU96UzNxODlNbFRJRUlaRm9ia0d0OWQzMEl5QzJqY3RuMzRCS2N3Q1VKWEhMOGRacmgxSW1lcFFTM01lc1pGZnZFMm5SN2ZNV1NpSUJfTzFPbE0yUnFtUm9XN3UydEE5aGVrNDVlVl9MTFhCSWV2TFI1UA?oc=5)
 
@@ -104,6 +104,16 @@ Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ
 
 ---
 
+### [Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → ursprüngliche Indikation</span>
+
+Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5)
+
+---
+
 ### [ADHS: Extrazeit und Pausen bringen Schulkindern nichts - Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5)
 
 2026-12-05 <span class="news-indication-tag">ADHS</span>
@@ -111,6 +121,16 @@ Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L3)</span>
 
 Quelle: [Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5)
+
+---
+
+### [ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L3)</span>
+
+Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Memantine. 4 vorhergesagte Indikationen."
 permalink: /news/memantine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Memantine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantine?">
-<strong>Memantine</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantine</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantine mit den 
 <p><a href="{{ '/drugs/memantine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Sanofi plant 41-Milliarden-Dollar-Übernahme - Mesoblast erschließt neue Perspektive bei Lungenhochdruck](https://news.google.com/rss/articles/CBMigwJBVV95cUxPV1FYR2VjRldnOEcwV1c4b01STk5vemRfS2t5RUE2THd5ZlBuT3NMeS11RWk0Xzdqekx4WjhUVldZZnY0Rzlvd1hwTmZtVGFKd2VkZ20xOWhOcXFaOTdfckYya2xxdlNlNE0wLVVhbFFmT2hzZGpJU1FSU1lQTXllNFFBcnFwSlRiZDRWV1l6VFkxbFZrZ0VCOFV3Y3ZjVE82YndMajhUTW5DTndaREVVZWptbzU0V3NMVmp0T2JWMmdXZmFFd1YzZW9tVU5YRUw1Yjc5VmtNelc0RjRBc2pQM2t5cHlnd2R1MThRSC1vb3BXLXV1QURaeWMxNDh5Y0dJWDZJ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Lungenhochdruck</span>
+
+<span class="news-basis">Bezug: “Lungenhochdruck” → vorhergesagte Indikation „Pulmonale Hypertonie (pulmonary hypertension)“ (L5)</span>
+
+Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMigwJBVV95cUxPV1FYR2VjRldnOEcwV1c4b01STk5vemRfS2t5RUE2THd5ZlBuT3NMeS11RWk0Xzdqekx4WjhUVldZZnY0Rzlvd1hwTmZtVGFKd2VkZ20xOWhOcXFaOTdfckYya2xxdlNlNE0wLVVhbFFmT2hzZGpJU1FSU1lQTXllNFFBcnFwSlRiZDRWV1l6VFkxbFZrZ0VCOFV3Y3ZjVE82YndMajhUTW5DTndaREVVZWptbzU0V3NMVmp0T2JWMmdXZmFFd1YzZW9tVU5YRUw1Yjc5VmtNelc0RjRBc2pQM2t5cHlnd2R1MThRSC1vb3BXLXV1QURaeWMxNDh5Y0dJWDZJ?oc=5)
+
+---
 
 ### [Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
 

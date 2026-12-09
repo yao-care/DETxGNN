@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clomipramine. 8 vorhergesagte Indikationen."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Clomipramine?">
-<strong>Clomipramine</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Clomipramine</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clomipramine mit d
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (24)
 
 ### [Vortrag zu ADHS und Autismus - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVN0ZGU3T3RBNUIwS3MzNV9FYU96UzNxODlNbFRJRUlaRm9ia0d0OWQzMEl5QzJqY3RuMzRCS2N3Q1VKWEhMOGRacmgxSW1lcFFTM01lc1pGZnZFMm5SN2ZNV1NpSUJfTzFPbE0yUnFtUm9XN3UydEE5aGVrNDVlVl9MTFhCSWV2TFI1UA?oc=5)
 
@@ -109,6 +109,16 @@ Quelle: [Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQx
 <span class="news-basis">Bezug: “Angststörungen” → vorhergesagte Indikation „Angststörung (anxiety disorder)“ (L1)</span>
 
 Quelle: [Du bist Halle](https://news.google.com/rss/articles/CBMihAJBVV95cUxPN0I2b1FSNGFvajVfVkt1aUN3SzdzTzlxVVBtWUtnSG9nMEN4VGxvcVF6VDVYWVY1dHZ5cFVyU09vcmdJdnQ3d2hCTDQ2Z1JSZHBnTEhMd2RyaWZBQTlPaVJFMGtObS01X21Wck9FYlRnV28tcEZuNV9BS0N4WTJFY19oYXFoSHh4aE5kQ0tpZHltT3BWY2hUQ2dSQ2packFVVmI1YjFRYmlKcC1zVzFhUU1FZXo3YVVCa3JCWFVwQTFqa2NPcy1FRWpPa1FuWmJmbGE1OFB3TU1LVnZKd25jRnlaTkxaTzdzQWxCX0FhNEFyS0xMTG1pLWZHRTZtUWs1eXhHdA?oc=5)
+
+---
+
+### [ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
 
 ---
 

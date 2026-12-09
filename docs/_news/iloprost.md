@@ -1,16 +1,105 @@
 ---
-layout: id_redirect
-permalink: /news/iloprost/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Iloprost"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Iloprost. 4 vorhergesagte Indikationen."
+permalink: /news/iloprost/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/iloprost/">
-<meta http-equiv="refresh" content="0; url=/drugs/iloprost/">
-<script>location="/drugs/iloprost/"</script>
-<a href="/drugs/iloprost/">/drugs/iloprost/</a>
-</html>
+
+# Nachrichten zu Iloprost
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Iloprost?">
+<strong>Iloprost</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Iloprost mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (4)</strong>:<ul>
+<li>Hypotrichosis simplex der Kopfhaut (hypotrichosis simplex of the scalp)</li>
+<li>congenital hypotrichosis milia</li>
+<li>Pulmonale arteriovenöse Malformation (pulmonary arteriovenous malformation (disease))</li>
+<li>diffuse alopecia areata</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/iloprost/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (2)
+
+### [Sanofi plant 41-Milliarden-Dollar-Übernahme - Mesoblast erschließt neue Perspektive bei Lungenhochdruck](https://news.google.com/rss/articles/CBMigwJBVV95cUxPV1FYR2VjRldnOEcwV1c4b01STk5vemRfS2t5RUE2THd5ZlBuT3NMeS11RWk0Xzdqekx4WjhUVldZZnY0Rzlvd1hwTmZtVGFKd2VkZ20xOWhOcXFaOTdfckYya2xxdlNlNE0wLVVhbFFmT2hzZGpJU1FSU1lQTXllNFFBcnFwSlRiZDRWV1l6VFkxbFZrZ0VCOFV3Y3ZjVE82YndMajhUTW5DTndaREVVZWptbzU0V3NMVmp0T2JWMmdXZmFFd1YzZW9tVU5YRUw1Yjc5VmtNelc0RjRBc2pQM2t5cHlnd2R1MThRSC1vb3BXLXV1QURaeWMxNDh5Y0dJWDZJ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Lungenhochdruck</span>
+
+<span class="news-basis">Bezug: “Lungenhochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMigwJBVV95cUxPV1FYR2VjRldnOEcwV1c4b01STk5vemRfS2t5RUE2THd5ZlBuT3NMeS11RWk0Xzdqekx4WjhUVldZZnY0Rzlvd1hwTmZtVGFKd2VkZ20xOWhOcXFaOTdfckYya2xxdlNlNE0wLVVhbFFmT2hzZGpJU1FSU1lQTXllNFFBcnFwSlRiZDRWV1l6VFkxbFZrZ0VCOFV3Y3ZjVE82YndMajhUTW5DTndaREVVZWptbzU0V3NMVmp0T2JWMmdXZmFFd1YzZW9tVU5YRUw1Yjc5VmtNelc0RjRBc2pQM2t5cHlnd2R1MThRSC1vb3BXLXV1QURaeWMxNDh5Y0dJWDZJ?oc=5)
+
+---
+
+### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Hypertonie</span>
+
+<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

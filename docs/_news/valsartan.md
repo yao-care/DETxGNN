@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Valsartan. 6 vorhergesagte Indikationen."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Valsartan?">
-<strong>Valsartan</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Valsartan</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Valsartan mit den 
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Für ältere Menschen mit Herzschwäche kann Kälte riskant sein – so schützen sie sich](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFI2RE5ORGNYOGtUZnpqZ3dCM2JHU0x4MVM1TUhFMFZ2WVJma2NZUWxkc1lCZFNpRTJ4UEtVbndHZ05ST0tDSFFYX3haWmdyazR4Z2lsVTVibzFsc1YxMDE4aFhhWW5jeVYwSThJOGZaNFJKZWlXMXNzTmhmVG5zcE9oTUhESlpDQW85RVA1Zm15VV9udmZmZTdNZzhOWlE3cnFCWFlJeUtidVROcnk5d3FLWjhucDhJWlpKLUlWSjczaVc0UzVQQVRLcHZtZDA?oc=5)
 
@@ -67,6 +67,16 @@ Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1
 <span class="news-basis">Bezug: “Herzkrankheit” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVzbnNoWnRFSWxRV2drUElVYlhJLUwxTW9DM2FjdG8ydElqYjJkaHgzRWNWNERtY1VOTGppNVZtLTB6dlNDeHI4ZjZGMTZ0ZUJaY2NVN2pyUHdYdktTaEs1REVKVTFGMmU5N1J5TlNkVkpOajZ3SnIyVTczbUVFdWF0c1BEX2xienVTd2daTlpxOTVDZlpVLS1FSEszMXVpc3c?oc=5)
+
+---
+
+### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Hypertonie</span>
+
+<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
 
 ---
 

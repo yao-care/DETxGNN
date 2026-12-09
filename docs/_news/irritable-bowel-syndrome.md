@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Reizdarmsyndrom (irritable bowel syndrome)"
+title: "Nachrichten zu Reizdarm (irritable bowel syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Reizdarmsyndrom (irritable bowel syndrome). 1 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Reizdarm (irritable bowel syndrome). 2 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
-# Nachrichten zu Reizdarmsyndrom (irritable bowel syndrome)
+# Nachrichten zu Reizdarm (irritable bowel syndrome)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Reizdarmsyndrom (irritable bowel syndrome)?">
-<strong>Reizdarmsyndrom (irritable bowel syndrome)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Reizdarm (irritable bowel syndrome)?">
+<strong>Reizdarm (irritable bowel syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Reizdarmsyndrom“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Reizdarm“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Reizdarmsyndrom�
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5)
+
+2026-12-07
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5)
+
+---
 
 ### [Antibiotikaeinsatz in der Kindheit mit Reizdarmsyndrom in Verbindung gebracht](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5)
 

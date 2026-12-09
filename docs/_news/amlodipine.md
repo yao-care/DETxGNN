@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Amlodipine. 9 vorhergesagte Indikationen."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Amlodipine?">
-<strong>Amlodipine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Amlodipine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Amlodipine mit den
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Ski-Star Sarrazin – Hirnblutung, Koma – jetzt ging Comeback völlig daneben](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1AxTkNWTExWYlZ5VTR0QW5BeGJQUEV3UjNxSzBrZXhuYkZDdk5XYTFnNVpZNzFyd043SXliNU1kVm9EbEhLRDJVYlNZRUppcXBKLUQxOXdpX0d4QmlaRG5WTXVDVGZaVW1qWl9PM1J4cnZnc0hGNFhJc1VmTjZQM2REa0FMWDFPcFkxUV9R?oc=5)
 
@@ -80,6 +80,16 @@ Quelle: [NN.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWo5WGpJSl9
 <span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
 
 Quelle: [OZ online](https://news.google.com/rss/articles/CBMingFBVV95cUxNMGptMGVRdy1FbWN4R3pmclB1S1dZQVNPeVZzTTJhSHhHZXNqWC1OOHdiMmhiUG16cjJ6bXc2MmQ4dmxhWkpTblFuYUt0ci1kcll1bXd6c0t1M185YWtONDRuZkliT0tzWkJXcWxQYmFpTlJ1MGh1ZFIySUFkM29qSkRtTlhOdjBoaFBlZGQtRGU5LTFVMS1tTklYblg0QQ?oc=5)
+
+---
+
+### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Hypertonie</span>
+
+<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
 
 ---
 
