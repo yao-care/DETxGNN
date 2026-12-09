@@ -179,16 +179,16 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 4
-    },
-    {
-      "url": "/news/eye-disease/",
-      "title": "Nachrichten zu Augenerkrankung (eye disease)",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
+      "count": 3
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Nachrichten zu Augenerkrankung (eye disease)",
       "count": 2
     }
   ],
@@ -273,12 +273,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Nachrichten zu Carfilzomib",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/cilastatin/": [
@@ -309,12 +309,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Nachrichten zu Clofarabine",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/clomipramine/": [
@@ -350,12 +350,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nachrichten zu Cytarabine",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/darolutamide/": [
@@ -374,24 +374,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nachrichten zu Dasatinib",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nachrichten zu Daunorubicin",
-      "count": 21
+      "count": 27
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -427,24 +427,24 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nachrichten zu Docetaxel",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nachrichten zu Doxorubicin",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/dronedarone/": [
@@ -598,12 +598,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nachrichten zu Everolimus",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/fenbendazole/": [
@@ -748,12 +748,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nachrichten zu Idelalisib",
-      "count": 21
+      "count": 27
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -830,12 +830,12 @@
     {
       "url": "/news/iron/",
       "title": "Nachrichten zu Iron",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ketoconazole/": [
@@ -924,24 +924,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Nachrichten zu Lenalidomide",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nachrichten zu Lenvatinib",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/linaclotide/": [
@@ -977,12 +977,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Nachrichten zu Maraviroc",
-      "count": 25
+      "count": 31
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     },
     {
       "url": "/news/acne/",
@@ -1040,12 +1040,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nachrichten zu Mercaptopurine",
-      "count": 21
+      "count": 27
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -1177,12 +1177,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nachrichten zu Ofatumumab",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -1242,24 +1242,24 @@
     {
       "url": "/news/panobinostat/",
       "title": "Nachrichten zu Panobinostat",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nachrichten zu Pazopanib",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/pegaspargase/": [
@@ -1432,12 +1432,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Nachrichten zu Regorafenib",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/remdesivir/": [
@@ -1625,7 +1625,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Nachrichten zu Sotatercept",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/transitional-cell-carcinoma/",
+      "title": "Nachrichten zu Urothelkarzinom (transitional cell carcinoma)",
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
@@ -1637,12 +1642,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nachrichten zu Sunitinib",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/tadalafil/": [
@@ -1832,12 +1837,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "Nachrichten zu Vandetanib",
-      "count": 19
+      "count": 25
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     }
   ],
   "/drugs/varenicline/": [
@@ -1883,12 +1888,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nachrichten zu Venetoclax",
-      "count": 21
+      "count": 27
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 19
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 25
     },
     {
       "url": "/news/hodgkins-lymphoma/",

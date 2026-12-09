@@ -1,486 +1,343 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-09T00:58:03.846805+00:00",
-  "count": 32,
+  "fetched_at": "2026-12-09T02:06:37.297770+00:00",
+  "count": 21,
   "queries": [
-    "Progesteronrezeptor-negativer Brustkrebs",
-    "Progesteronrezeptor-positiver Brustkrebs",
-    "Prostata-Leiomyom",
-    "Prothrombinmangel",
-    "Proximales 16p11.2-Mikrodeletionssyndrom",
-    "Präeklampsie",
-    "Präkanzerose",
-    "Prämalignes Neoplasma",
-    "Pseudo-von-Willebrand-Krankheit",
-    "Pseudo-von-Willebrand-Syndrom",
-    "Pseudoachondroplasie",
-    "Pseudoallergie",
-    "Pseudokrupp",
-    "Pulmonale Hypertonie",
-    "Pulmonale arteriovenöse Malformation",
-    "Pulmonales Blastom",
-    "Pulmonalklappenerkrankung",
-    "Punktförmige epitheliale Keratokonjunktivitis",
-    "Pyruvatkinasemangel",
-    "Quincke-Ödem",
-    "RRMS",
-    "Rasmussen-Enzephalitis",
-    "Raynaud-Syndrom",
-    "Reaktive Thrombozytose",
-    "Refraktäre Zytopenie des Kindesalters",
-    "Reizdarm",
-    "Reizdarmsyndrom",
-    "Reizdarmsyndroms",
-    "Reizleitungsstörung",
-    "Renale Hypourikämie",
-    "Renale Osteodystrophie",
-    "Renale tubuläre Azidose",
-    "Respiratorische Fehlbildung",
-    "Restless Legs",
-    "Restless-Legs-Syndrom",
-    "Retikuläre Dysgenesie",
-    "Retroperitonealtumor",
-    "Rhabdoid-Tumor-Prädispositionssyndrom",
-    "Rhabdoider Tumor",
-    "Rhabdoidtumor",
-    "Richter-Syndrom",
-    "Richter-Transformation",
-    "Riesenpapillenkonjunktivitis",
-    "Rippenfellkrebs",
-    "Rosazea-Konjunktivitis",
-    "Rückenmarksentzündung",
-    "SCAD",
-    "SCLC",
-    "SIV-Infektion",
-    "SSSS",
-    "Salmonelleninfektion",
-    "Salmonellenvergiftung",
-    "Salmonellose",
-    "Sanfilippo-Syndrom",
-    "Sarkoglykanopathie",
-    "Scheidenpilz",
-    "Scheie-Syndrom",
-    "Schilddrüsenhormonresistenz",
-    "Schilddrüsenüberfunktion",
-    "Schizoide Persönlichkeitsstörung"
+    "Translokationsnierenzellkarzinom",
+    "Trichotillomanie",
+    "Trigeminusneurinom",
+    "Trigeminusschwannom",
+    "Trockenes Auge",
+    "Trockenes-Auge-Syndrom",
+    "Truncus-coeliacus-Kompressionssyndrom",
+    "Tränendrüsenprolaps",
+    "Tubargravidität",
+    "Tumor",
+    "Turner-Syndrom",
+    "Typhus",
+    "Typhus abdominalis",
+    "Ulcus duodeni",
+    "Ulerythema ophryogenes",
+    "Ulkuskrankheit",
+    "Ullrich-Turner-Syndrom",
+    "Ureaplasma-Urethritis",
+    "Ureter-Tuberkulose",
+    "Urogenitaltuberkulose",
+    "Urothelkarzinom",
+    "Urothelkarzinom der prostatischen Harnröhre",
+    "Vaginalmykose",
+    "Varikose",
+    "Varizen",
+    "Varizenblutung",
+    "Venookklusive Lebererkrankung",
+    "Ventrikelseptumaneurysma",
+    "Ventrikelseptumdefekt",
+    "Vibrio-Infektion",
+    "Vibrionen-Infektion",
+    "Viszerale Kalziphylaxie",
+    "Vitamin-K-Mangelblutung",
+    "Vitaminmangel",
+    "Vitaminüberdosierung",
+    "Vulvovaginale Candidose",
+    "Vulväre invertierte follikuläre Keratose",
+    "WHIM-Syndrom",
+    "Wangenbrand",
+    "Weichteilrheuma",
+    "Weitwinkelglaukom",
+    "Weißfingerkrankheit",
+    "Wernicke-Korsakow-Syndrom",
+    "Wiesengräserdermatitis",
+    "Wildervanck-Syndrom",
+    "Willis-Ekbom-Krankheit",
+    "Winkelblockglaukom",
+    "X-chromosomal rezessive Ichthyose",
+    "X-chromosomale Ichthyose ohne Steroidsulfatase-Mangel",
+    "Zoster ophthalmicus",
+    "Zungenbrennen",
+    "Zwangserkrankung",
+    "Zwangsstörung",
+    "Zyklische Hämatopoese",
+    "Zystinose",
+    "Zystische Neoplasie",
+    "Zytomegalie",
+    "Zäkum-Zottenadenom",
+    "adenosquamösem Gallenblasenkarzinom",
+    "akute hepatische Porphyrie"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "8d1b44d7ba3c",
-      "title": "Nach fast zwei Jahren Bemühungen gelangt ein lebenswichtiges Medikament für schwangere Frauen nach Rumänien / Jährlich könnten etwa 1,2 Millionen Labetalol-Tabletten importiert werden - Informat.ro",
-      "published": "2026-12-06T10:07:48+00:00",
-      "summary": "Nach fast zwei Jahren Bemühungen gelangt ein lebenswichtiges Medikament für schwangere Frauen nach Rumänien / Jährlich könnten etwa 1,2 Millionen Labetalol-Tabletten importiert werden&nbsp;&nbsp;Informat.ro",
-      "sources": [
-        {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDBLX0NqaTZWZzBkaDFIclJsOWlrNnJEWnRsTVB4NWltRm51emVXTm1QdlZFUXQ1UzAwMUdYdXZvQXdMOWdDMXpsMVVJa05ZSHVXS0dsbkpHSGVsblEtbUl0NEZjTHYxNV9YZDJwZ2VTRE5xRXVPVDZtUTJCRVUxaFJ2b2NKNU9ITUFTWVZmUndZbElqanRXWG1JN1phY1J2RkJyTnJpN2pzS085LXA3NWppcw?oc=5"
-        }
-      ],
-      "query": "Präeklampsie"
-    },
-    {
-      "id": "0cb8204253ea",
-      "title": "Eine MIT- und Kaiser-Studie zeigt, dass KI anhand von Routinedaten manche Schwangerschaftskomplikationen frühzeitig vorhersagen kann - news.lavx.hu",
-      "published": "2026-12-04T09:08:54+00:00",
-      "summary": "Eine MIT- und Kaiser-Studie zeigt, dass KI anhand von Routinedaten manche Schwangerschaftskomplikationen frühzeitig vorhersagen kann&nbsp;&nbsp;news.lavx.hu",
-      "sources": [
-        {
-          "name": "news.lavx.hu",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWVREaFl1LTloSDJla2RzTm16MzFiQzZpcVIyNDI2UzlpeXBrcXRJWVhCOWVGa0tPc1RwTVYwc1Rpakxfd0Rmc0k3d3AzeGNBVjJycGJ3aWp6N2RLT1M4YVZncnJoa1E0cmQ4cm52SmNrM3hmN2RxVWRYSElFRHdxQm1DRlg3WmJ2aVRpSjd4LUZxUHJuMVFBY3BwNjV0aVBKRmNxaXlpcG1uWkNlN1pZZXFGNGxwV0FiaFVHZDVlbHpsakJZbjNRckRfSmpvNVlISlhNMDF0Nk55YzVoNWM5MmlUYVhaZjZPT0RabmJ5eGZuRDZY?oc=5"
-        }
-      ],
-      "query": "Präeklampsie"
-    },
-    {
-      "id": "de980dde5c33",
-      "title": "KI-Vorhersage von Schwangerschaftskomplikationen: Neue Studie im Check - Around Prague",
-      "published": "2026-12-04T01:52:26+00:00",
-      "summary": "KI-Vorhersage von Schwangerschaftskomplikationen: Neue Studie im Check&nbsp;&nbsp;Around Prague",
-      "sources": [
-        {
-          "name": "Around Prague",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDFiM0pQWmN3UWM2MmVhLXpMcnVpR1lMcVFUZXJCSXJmUEc2aXBOU1NRSTlnaGRHQmFQeDFMM0d2T2lJVm5tNzRYMjlXcXo4dXdYRmN2dk5RODM2UkZndnVkaHlCR0Vya3drQmdkUGRYeGlMZGJ6VGV2WUh3Q0R3RVBqZEtjU0lxMTdwVnBOU2w4TzRUY2ZhbHdhRWNjYnhKT2g1RHJn?oc=5"
-        }
-      ],
-      "query": "Präeklampsie"
-    },
-    {
-      "id": "bfb3f8b448f2",
-      "title": "MIT-Studie zeigt, wo KI-gestützte Vorhersagen von Schwangerschaftsrisiken helfen könnten - Unite.AI",
-      "published": "2026-12-03T22:32:04+00:00",
-      "summary": "MIT-Studie zeigt, wo KI-gestützte Vorhersagen von Schwangerschaftsrisiken helfen könnten&nbsp;&nbsp;Unite.AI",
-      "sources": [
-        {
-          "name": "Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVAwNE5nYWV3V29nNkpHZ3JSa21hWVJJT01HbEJqVlRrRTZyTXUtM2ZGQ09FbHh1d0hGc056RExJTUl4aVdmeFJUNEZ5ZHkwVUhwQVhvdDYtUUdzaWdNY1Q5T013eHZiQkZHaTQwd3FfWDhFZHI2Z044cW9NTE5kQnB5YWpmaFp1VUpHQlAtZ0VRTGRKVnc?oc=5"
-        }
-      ],
-      "query": "Präeklampsie"
-    },
-    {
-      "id": "214532eab3c7",
-      "title": "Studie in OÖ: Warum Kinder verhaltensauffällig werden - TV1 - Oberösterreich",
-      "published": "2026-12-07T11:36:02+00:00",
-      "summary": "Studie in OÖ: Warum Kinder verhaltensauffällig werden&nbsp;&nbsp;TV1 - Oberösterreich",
-      "sources": [
-        {
-          "name": "TV1 - Oberösterreich",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOby1EUGpEaTNmMTRETDN1aU1xME1od0pTc3JzYUhVYlZWSmlFWUVOakhXdmxfR3loUXNOcUVVaVFobGwzTGMwNkkwdWVFT0dXc2xrWDR1akRISnlYX00wUG9YRVU0RzladFZtS0tDTWxOWE1CRjVMOXNHQzAtcFhlbzZiZFBNcFNWMW9ZODdfZG5OWmtWeEE5WjRFUk8tX3dBU2FvLUMtUU5VS0duWllpbDNzeGMzc2NVWUt1VnVIVmNwU2NoeERoLWZPWQ?oc=5"
-        }
-      ],
-      "query": "Pseudokrupp"
-    },
-    {
-      "id": "44b982860701",
-      "title": "Sanofi plant 41-Milliarden-Dollar-Übernahme - Mesoblast erschließt neue Perspektive bei Lungenhochdruck - FinanzNachrichten.de",
-      "published": "2026-12-04T07:30:00+00:00",
-      "summary": "Sanofi plant 41-Milliarden-Dollar-Übernahme - Mesoblast erschließt neue Perspektive bei Lungenhochdruck&nbsp;&nbsp;FinanzNachrichten.de",
-      "sources": [
-        {
-          "name": "FinanzNachrichten.de",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPV1FYR2VjRldnOEcwV1c4b01STk5vemRfS2t5RUE2THd5ZlBuT3NMeS11RWk0Xzdqekx4WjhUVldZZnY0Rzlvd1hwTmZtVGFKd2VkZ20xOWhOcXFaOTdfckYya2xxdlNlNE0wLVVhbFFmT2hzZGpJU1FSU1lQTXllNFFBcnFwSlRiZDRWV1l6VFkxbFZrZ0VCOFV3Y3ZjVE82YndMajhUTW5DTndaREVVZWptbzU0V3NMVmp0T2JWMmdXZmFFd1YzZW9tVU5YRUw1Yjc5VmtNelc0RjRBc2pQM2t5cHlnd2R1MThRSC1vb3BXLXV1QURaeWMxNDh5Y0dJWDZJ?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    },
-    {
-      "id": "f17ce8d71fc9",
-      "title": "Merck auf der Citi Healthcare Conference: Pipeline-Diversifizierung jenseits von Keytruda nimmt Kontur an - Investing.com Deutsch",
-      "published": "2026-12-02T17:41:00+00:00",
-      "summary": "Merck auf der Citi Healthcare Conference: Pipeline-Diversifizierung jenseits von Keytruda nimmt Kontur an&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "0e615d294231",
+      "title": "Sight Sciences: CFO James Rodberg veräußert Aktien im Wert von rund 29.535 US-Dollar - Investing.com Deutsch",
+      "published": "2026-12-07T11:32:00+00:00",
+      "summary": "Sight Sciences: CFO James Rodberg veräußert Aktien im Wert von rund 29.535 US-Dollar&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
           "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOFg2ajBpM1BPM2ZreUNkN2I4UWNpYVZpTG5XaXlRYUREbnpBMnhjNGw4UGRCTFQwR2JSaEI4U1ZyWm02V1NlWDZPU1I3LTBMbWxUUmhCUXdKN3JqeUF0c3FxazBXTU1ZYktVQUp1ajVJcE9wbm1lWnBxdHJoOGdLdU5rQzF5N3ZOdjZWNHh3M2ZBSXQ0VTBIZE81dnVtNHlUcG9TaF9fekFERlBMRVVmSS1RakpUWXJpT1BHa2k1Z3Z4S3dMQzBxSXBDQTRBZ193Y2pWUmFFcUt1WUMxTWYtWXctbEVvR0RrUXBqUndfNA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZEdOYzN5RmJFSU1RT0lDM1ZnZzRreEtIQnpzN19nZXJNRkxtYVRabGh0b2R1SE45TFR3cmxIWmJTbDRhSzJwVU1GRkFnbnlJQlkwTTluWkpfR1hPMWlZTERzeGFWS1BwSWJkNTl2dXhkcndnRkhIOW1DS0J0OXZZb2lWMGhoUWtsRXJqODNweVU0cF9HcHJaaEs3ems3TlBlb2ExTV9QVm1VbEphX1FpUHFxSFFTZTF5QmJieDBkeTcwT3d6Z3RLN0pwOW9rRDhudEZNTHpKNFZpcnFSekE?oc=5"
         }
       ],
-      "query": "Pulmonale Hypertonie"
+      "query": "Trockenes Auge"
     },
     {
-      "id": "9c04eea25f39",
-      "title": "Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch",
-      "published": "2026-12-02T06:42:00+00:00",
-      "summary": "Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    },
-    {
-      "id": "6632a63c9909",
-      "title": "Räumungsklage kurz vor Weihachten: Lions Club will Schwabacher Familie helfen - NN.de",
-      "published": "2026-12-06T15:00:00+00:00",
-      "summary": "Räumungsklage kurz vor Weihachten: Lions Club will Schwabacher Familie helfen&nbsp;&nbsp;NN.de",
-      "sources": [
-        {
-          "name": "NN.de",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQTZaTm4tRlJMaldrVG1HV2kzMVVrbnktUWJUZ2NtWEE3NlFuYV9xZU44WjNZLUJicnZTNVhyRXQ1WVVtLVBiNTE4ZnhCcWg5cnhtT0dlTnVFWGtOWXN4cjBZUXBnbHZvSENESkJUN1NXNjh6Z3plem9IQmVNUm9lMExYSUhFeWd2cXRLX1JEV2xCVUpTcFlCc1pYQnE5X2NFMlhLNzNRMk9vdW5MaUpHOWMweEVwTkszbUtvTEVRcw?oc=5"
-        }
-      ],
-      "query": "Raynaud-Syndrom"
-    },
-    {
-      "id": "9a938341c4f1",
-      "title": "Program tv dla Hirschhausen und der Darm - Pilot WP",
-      "published": "2026-12-07T20:14:45+00:00",
-      "summary": "Program tv dla Hirschhausen und der Darm&nbsp;&nbsp;Pilot WP",
-      "sources": [
-        {
-          "name": "Pilot WP",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTm5qZkM4VVVWN3hSLV9xNmtWY3JRMHhGeXdBbVhhVHdKaTNkQnhmZHFJVUlrMm9JSDRSNWdQVUdPNGl6Y2xxZDZjQm9EOXpCQm9OeUExSUwwQi1hN2t1MExUOHdxSGJ3YWdvLWo2aEItTUE3ejZPdUZsQ29Sd01GYVdrcmc0SlNPY29kWl9nNXIyWTdMenFfNVlJNFJpZw?oc=5"
-        }
-      ],
-      "query": "Reizdarm"
-    },
-    {
-      "id": "23057a016fab",
-      "title": "Chronische Darmbeschwerden verstehen: Madeleine Bauch von der Privatpraxis Bauchgefühl verrät, warum eine individuelle Diagnostik so wichtig ist - Merkur",
-      "published": "2026-12-07T09:34:06+00:00",
-      "summary": "Chronische Darmbeschwerden verstehen: Madeleine Bauch von der Privatpraxis Bauchgefühl verrät, warum eine individuelle Diagnostik so wichtig ist&nbsp;&nbsp;Merkur",
-      "sources": [
-        {
-          "name": "Merkur",
-          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUTBLX05CTjktOWNKNVNueGJvMHR4aWk0cThhTVNsY3JMUjF6OG9saGVGR21BVmVzRVR2T08wM3VNdm9jcWtGS1ZLZDZQQ3RCMUplM1ZCbXdEUmFDNDd5OFpEcU1ySDBBbHVTZXNUcnZQVkszU1haU2h3QVY0NjRXVVhMbjhGQkt1aTZRY21tNWVrNk1EOFpzTjZGWUVCaklxR0R5WnJBcTZwNGJPdWlKVHgwdTlEbllPZVZxUnJNZ001MDg1dk1GNnNraU9tYUtYbEJvSmxjOFNCaFV1cFg5TkhlQ1g5SEVrVXdIaHhWc3ZEX19GZWpmUTFhX0k4dmdJR3FPd21YT2xRMTB0SWJhZ211Qjg0RVRsTUZrZG1qanZEYlI2SkE?oc=5"
-        }
-      ],
-      "query": "Reizdarm"
-    },
-    {
-      "id": "c874d056b78a",
-      "title": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau",
-      "published": "2026-12-07T09:22:00+00:00",
-      "summary": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5"
-        }
-      ],
-      "query": "Reizdarm"
-    },
-    {
-      "id": "fc0c4669ae2b",
-      "title": "Fördern Antibiotika die Entwicklung eines Reizdarms? - Apotheke Adhoc",
-      "published": "2026-12-05T10:28:36+00:00",
-      "summary": "Fördern Antibiotika die Entwicklung eines Reizdarms?&nbsp;&nbsp;Apotheke Adhoc",
+      "id": "43fa73f0e10a",
+      "title": "Schwabe steigt bei DiGA-Anbieter ein - Apotheke Adhoc",
+      "published": "2026-12-05T14:05:00+00:00",
+      "summary": "Schwabe steigt bei DiGA-Anbieter ein&nbsp;&nbsp;Apotheke Adhoc",
       "sources": [
         {
           "name": "Apotheke Adhoc",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGpPMDFqY0ZpSnhpVklPX1dmemYzTE1uVmEtVkZYNTBPaWthQlFGdFRsdGg2Zy1LdUhTT0tUOTAtVWVpWXZCRHFzMFEwak81S0loczZBZ0YwUUtWcF9xZlF1djVWellZamstZVlVTl9NS3ZITFptbk0xT2dSN0hEZTlVWGtsc085cS1BSTZlUUdYQm1LSmlDeER3V0Y3TlIySGVsUTV1b3o4UW9QWDBBVnp3V2I?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmhXRExHaHFIWGE1UGxTY0NqZVlnMENpOGRoYldJdXU4Z29wOWlLdkxERlNLVXctdjZfeUh5bE9jSGlkdHFabkRlMkh6c3pHU1FZRGhSVUltSVl2d1d4ODd3UUJ2OUgzUjdXdl9feVl5a290TUZhVjZsTF9LcTlLeEVzOTZfS1VMSGt0ODY2aFlnMmtVS2Nvb0VNUQ?oc=5"
         }
       ],
-      "query": "Reizdarm"
+      "query": "Trockenes Auge"
     },
     {
-      "id": "4f354344d88a",
-      "title": "Verstopfung: Zwei Kiwis können besser helfen als Flohsamen - Frankfurter Rundschau",
-      "published": "2026-12-06T14:12:00+00:00",
-      "summary": "Verstopfung: Zwei Kiwis können besser helfen als Flohsamen&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkN5bUxfQ1B2ODVjRFVCMHFwcGFxNUNPTFJPMlQ2LXdGTEhNSEFsS1kxRjBvbEJGdGdFR2owQ3NDcGd2bjFmelV0OHI1d1FCSm12aVNkQk0yTVBqdl9LM0JFVEZtclRMb3BMSzVtalNnZV9xbWFMdXZ6QVVVWFR6S1IwX0VNdXdrcG1MbFRpZ0ZvaHNsZzFMekFYN3B5bTAybEE?oc=5"
-        }
-      ],
-      "query": "Reizdarmsyndrom"
-    },
-    {
-      "id": "5160191d2fab",
-      "title": "Einem 34-jährigen Mann wurde Darmkrebs diagnostiziert, weil er Warnzeichen ignoriert hatte. - Vietnam.vn",
-      "published": "2026-12-05T23:42:07+00:00",
-      "summary": "Einem 34-jährigen Mann wurde Darmkrebs diagnostiziert, weil er Warnzeichen ignoriert hatte.&nbsp;&nbsp;Vietnam.vn",
+      "id": "07665f9dd508",
+      "title": "Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen. - Vietnam.vn",
+      "published": "2026-12-09T01:44:23+00:00",
+      "summary": "Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTXJiLVpaTHU2aU40OHJ0MlRVLXhRN0IxallEXzZzdDB6Wnh2UEhHa05iRUtrWjJvYVhFcGJ5aUd3U1drRVlqNFpzTmwxR25PSGo2aVZHTHQybTJmazRxWFNwWTZ3N1ZrV3FOZWF0aFk5R3M0cXVyazhybVZ5SmV5WlBDZlpPckc4NGhKN2VLcTBhQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5"
         }
       ],
-      "query": "Reizdarmsyndrom"
+      "query": "Tumor"
     },
     {
-      "id": "de6c40ed924f",
-      "title": "Aloe vera einnehmen: Welche Wirkung die Pflanze hat und warum Aloin gefährlich sein kann - Frankfurter Rundschau",
-      "published": "2026-12-04T14:30:00+00:00",
-      "summary": "Aloe vera einnehmen: Welche Wirkung die Pflanze hat und warum Aloin gefährlich sein kann&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "69e149829e5e",
+      "title": "Prostatakrebs: Seit mehr als zehn Jahren lebt er mit dem Tumor – „Damit kann ich gut leben“ - WELT",
+      "published": "2026-12-09T00:42:50+00:00",
+      "summary": "Prostatakrebs: Seit mehr als zehn Jahren lebt er mit dem Tumor – „Damit kann ich gut leben“&nbsp;&nbsp;WELT",
       "sources": [
         {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUpmNGlkVFpZRU9fWTZEQ1ZIVVphNWNzLWRxTUZoUFNmMkk2dVVrbHlJM081akNuTnpwTzFXYXNoQWlXTFpDZmc5X01Md2JIQ3ViNlJWSUJHcl9RVm0tU0lpZDRaZm9aM1NRZFIwN3VIUk0xUm1wTU9rMGRYY3BLMENMQ3hzY0wzNmEtQ1pTd3pWRFVTMzV4cnhISQ?oc=5"
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUZwZHBGdFpwUUgxcllINUNRTV8yVUdJSXFiaVV6Z3g3OG9va1JPM3Zwb2tXSWd0ODRXOU9NMjVFRkxiYnJuY2lxYm4xdjJnUnJ2LUN4VWJ6cG9fR3dUdEEyUWo4ZEtnNmRYQ1QwQXR1Q3RHbDRSby14WFpLTWUxV212eXVRSTl0R19nemFtWUVXbllQNHlsWXRfeGNMYjM4clFTbThGdVRlYVBPQkJuMzhNZm9mbXZLb21HaUc4Qm9qZ3piSjFfakIxUjM4SWtyVmpGZFAwMFVoRDZxQ2xEa0g2dmQ1QQ?oc=5"
         }
       ],
-      "query": "Reizdarmsyndroms"
+      "query": "Tumor"
     },
     {
-      "id": "3bb6b64b6a8c",
-      "title": "Eisenmangel: ASH hebt Ferritin-Grenze für Erwachsene auf 30 ng/ ml an - ad-hoc-news.de",
-      "published": "2026-12-07T11:30:16+00:00",
-      "summary": "Eisenmangel: ASH hebt Ferritin-Grenze für Erwachsene auf 30 ng/ ml an&nbsp;&nbsp;ad-hoc-news.de",
+      "id": "d7ff3ed2db67",
+      "title": "Busy Philipps Shares Positive Health Update 9 Months After Brain Tumor Surgery - IMDb",
+      "published": "2026-12-08T22:27:15+00:00",
+      "summary": "Busy Philipps Shares Positive Health Update 9 Months After Brain Tumor Surgery&nbsp;&nbsp;IMDb",
       "sources": [
         {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejdyLTA5MGFrVnIxYjNIZ3lpbVBLNXQ5WE9Ndk5CVURmU3VpZUk3eURGQ2RJNjFsVFN0cGppN3RXOHJlZEpEcmNEc0VnNjh5aDJGYllfbkdwVENGM2M2VFVKUVJJbE83eG1iMFBOdEhQUGlDd21LTlFHMmlXTVNrbGlwOThjV0F6RVdUMkdoaGdhR0N4MU1VbXhiRk95R3pJUVJnMmcwdjRBc21xOVliTU5SMm9mcVkt?oc=5"
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Hd3REeEs3dFU1d29PVG1icEUtS1Zmb0dZQ29hNEZGckRfU1h3X2dkb3Iwa1JkdGYyWlBoTXhtYUxtbFpwUFQ0emlqNGo5dmJwNUJZWGh1OXVsZkZreFdGZjA0MU82MW9wOEE?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Tumor"
     },
     {
-      "id": "4d20a9c013fe",
-      "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\" - openPR.de",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"&nbsp;&nbsp;openPR.de",
+      "id": "d227858fb0d6",
+      "title": "Krebs-Rückfall mit elf: Perücke gibt Melek ein Stück Normalität - OSTHESSEN|NEWS",
+      "published": "2026-12-08T18:00:00+00:00",
+      "summary": "Krebs-Rückfall mit elf: Perücke gibt Melek ein Stück Normalität&nbsp;&nbsp;OSTHESSEN|NEWS",
       "sources": [
         {
-          "name": "openPR.de",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5"
+          "name": "OSTHESSEN|NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3prR3BEd2swQWlmZ05yOUM3M0x1a1pkbUZndnJFTnNGb0lUZ3luU2xxU0MzckNQQVFOQkt0TndlVjNXODZtYXFaWElySVNJX0c4SUFOb09KanhIdFQ3LWxPdFJPaDJacjkydEt3QXg0bjZaTDByT2hDdnRuQXFKZ05TMFpobnZ6TVJGNWtyd1B3d01haG9URzVFQkJqd2RSME1BcEtMNWxjZw?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Tumor"
     },
     {
-      "id": "e3e5836dfb4e",
-      "title": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann - n-tv.de",
-      "published": "2026-12-06T19:00:41+00:00",
-      "summary": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann&nbsp;&nbsp;n-tv.de",
+      "id": "b9c8660d1ee2",
+      "title": "Zwei Krankenhäuser arbeiteten zusammen, um einen Tumor in der Nähe des Augenlids eines 18-jährigen Mädchens zu entfernen. - Vietnam.vn",
+      "published": "2026-12-08T13:30:05+00:00",
+      "summary": "Zwei Krankenhäuser arbeiteten zusammen, um einen Tumor in der Nähe des Augenlids eines 18-jährigen Mädchens zu entfernen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQURoMUY3NGRZZXRmMzRCZzFuZllTbjRiR2ZtNU1fOXNJSW1WZnBOMWx5QVhIa0lGdDI4TWZZbE9jNmp4TVNOLWJ4ZElIQU5CU3FxZWg5SW5tWGN3SWVHY3B3UFBaalhrWVZLOGZvdmJQNWRTNHFjQmxfeWlOeHJOMVgtdzNUQlEyN3FZRWdlb3Jidw?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Tumor"
     },
     {
-      "id": "5c00ae1553b3",
-      "title": "Schwarz Pharma halten - AktienCheck.de",
-      "published": "2026-12-05T20:55:02+00:00",
-      "summary": "Schwarz Pharma halten&nbsp;&nbsp;AktienCheck.de",
+      "id": "bacd88ed25e1",
+      "title": "Zwei laotische Patienten mit großen Tumoren wurden erfolgreich operiert. - Vietnam.vn",
+      "published": "2026-12-08T13:02:48+00:00",
+      "summary": "Zwei laotische Patienten mit großen Tumoren wurden erfolgreich operiert.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VeXVONHZCUVhkNldXZkpYcGlLX01RQ2d6WEhMMUhCOG1PNl8xRVlwUkl3MGpyS1FGLVJNa1hhY3NVcnVzWWZKMHFvZlc0TnBoN1FkLVdQckNmY1dFRmRqbHNEVy1qMmRIbEFpR1lGQ05XZl9GbkJR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FYzZFdmNsd1gta29Wek81d2ZDemw4VXdvdTZTTEhkcm1IeHNqXzI3Uk9FWFd6MUxnWmJ1ay1GSHprbW5aZmI4S0M0QVFwLWJ0Nm9nUFBPU3NSaUVialB4MDI3TkttTXBrR0VkaHRSN3h4ZHJOTVVGZHQwUlZxVGM?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Tumor"
     },
     {
-      "id": "d51adfd1ac3b",
-      "title": "Normbereich für Ferritin bei Frauen: Alter und Menstruation - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-05T08:00:00+00:00",
-      "summary": "Normbereich für Ferritin bei Frauen: Alter und Menstruation&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "b954efb89e7c",
+      "title": "Gesetzlich versichert: Lola Weippert hing wegen Tumor-Untersuchung „stundenlang in Warteschleife“ - Express",
+      "published": "2026-12-08T10:08:53+00:00",
+      "summary": "Gesetzlich versichert: Lola Weippert hing wegen Tumor-Untersuchung „stundenlang in Warteschleife“&nbsp;&nbsp;Express",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcFB4dHdRaVFJTFNUTmpzekZCMjJ0Sjl3T25vSjRTbF85b0MxZS1NcDRpRFJNeXZiR0RLSnJRX0MtbEs3TmVBXzM2WFUtdGpkb05Sc3RNNjdhZU9PSnhjSXkwMzJybWhiTUZBcVRuSDBDeDlUVlhTYlB5dHI4Y0Frbks4QQ?oc=5"
+          "name": "Express",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLWlWT19Vc1dvWno2WTNPdm5Ha3d3YUN3YmtiUFN0WjdQTzZiblRPcjFzUXlRLThkSDlJNzF2TmxyTjlJd3FlVHBHVG4xdDVwOTRSV2hHRl9ST0M5eERWU3o5cllIck5pTUdNVnpRLVVtZmVKTXgwWElTM1FXT0JZbFVKdnJWM0NMdzVTWDVWN0ViRUVSZUhMeXY2TUVOMGpzVjlrVmFfQmdJMnJuZnpMQ0VsbE1PWlpaR2R1QUNIUEdxbTRRLVFHclNGOWpZMW1lQjNQZHVPVkFabmc3?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Tumor"
     },
     {
-      "id": "dde9ee0673b6",
-      "title": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik - Aerzteblatt.de",
-      "published": "2026-12-05T01:15:28+00:00",
-      "summary": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik&nbsp;&nbsp;Aerzteblatt.de",
+      "id": "14c77176f410",
+      "title": "Interklinische Zusammenarbeit bei der Behandlung eines Tumors in der Nähe des Augenlids bei einem Patienten mit Leberzirrhose. - Vietnam.vn",
+      "published": "2026-12-08T10:04:28+00:00",
+      "summary": "Interklinische Zusammenarbeit bei der Behandlung eines Tumors in der Nähe des Augenlids bei einem Patienten mit Leberzirrhose.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0ZsR2lNcW4yMUZlc0tRSGFkbjJsV28tbEdWSmtRTXNDVExFVEhQVzhteGRNc2dUdHRaa3c3N0NRZGRLU1BtaG5aZzZJZjJhcmlCV1p4cjJkbEZDekhkSGhtdHNTa2RSUHREZVFTZzNpVHB0VGthZkFzaXJ0UEpROGRWc2tELU5ONmd4MmdXNXQteTF4cENhazJB?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "a24487885c25",
+      "title": "mRNA-Impfung gegen Hautkrebs: So funktioniert die neue Therapie - GMX",
+      "published": "2026-12-08T09:49:37+00:00",
+      "summary": "mRNA-Impfung gegen Hautkrebs: So funktioniert die neue Therapie&nbsp;&nbsp;GMX",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVlZbGFvbmR6OXEwQ1dQaXhRbTJYWVBqMHQ0TTJjM2FEVnlKOEtKSnB0RzVURV9WUklWMDhOb0tDWS1OR1M5V0gzMU1ULVdQWkY0QXI0XzFPVWFHYjZwVnRQRktHY3dzLUVuTWdSemswWTZOU3VjOGxRcmhCRnhtSW4wa1BYd2E1eEJiZm5ybkhZS2Z6TlFtdw?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "5c0f21b4fadf",
+      "title": "Krankenhausübergreifende Zusammenarbeit zur Entfernung eines Augentumors, der das Gesicht eines 18-jährigen Patienten entstellen könnte. - Vietnam.vn",
+      "published": "2026-12-08T08:46:23+00:00",
+      "summary": "Krankenhausübergreifende Zusammenarbeit zur Entfernung eines Augentumors, der das Gesicht eines 18-jährigen Patienten entstellen könnte.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFBXV2phSG15TjJUY2lZWlliemZUU1d6RmNRNFRRb3VJcWYyRkp5ZGJvZGlfNlNjMGFfVm5udFdwQ1NRYWJsdllSZjlVLXV4c1A5a3RZeVVRZ253T3pibEwxcFlic2NXd3lTZ1kyQmhpdTZQcUZISC1QVmNGVG4wcEduZGdUbzdQbGpyZlJsci1aMDRCa1NwTHhMNk1HMExtNHo1SDBjVVJUdw?oc=5"
+        }
+      ],
+      "query": "Tumor"
+    },
+    {
+      "id": "c8243de9a75c",
+      "title": "Novo Nordisk Aktie: Wegovy-Pille hat Starttermin in Schweden - Börse Express",
+      "published": "2026-12-02T04:49:07+00:00",
+      "summary": "Novo Nordisk Aktie: Wegovy-Pille hat Starttermin in Schweden&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVklkNXJQalNuVE9rWkJmaHJ4dFByUExPSHNIOG1DdlRRUG1leHhVV3VJdTRMdzFqY25VVVVmdEhTa1NiU2NZZGt2b2Y1OWQ0RGJ0eUJxbnVtUDBFZTBPelBfX3poTjFINGd6V016U2Y3VVNwMUp1bDhmWGZyZE5TbVhWTDVRWVBEOVdQbFBlWURfcWlEOEs2aFF2bEFGc2t0QlJrNVk1cXpydWV3QWc3aw?oc=5"
+        }
+      ],
+      "query": "Turner-Syndrom"
+    },
+    {
+      "id": "42658ef18c22",
+      "title": "Histologische Subtypen beim Urothelkarzinom der Harnblase und ihre Relevanz für die Therapiesteuerung - SpringerMedizin.de",
+      "published": "2026-12-08T10:56:47+00:00",
+      "summary": "Histologische Subtypen beim Urothelkarzinom der Harnblase und ihre Relevanz für die Therapiesteuerung&nbsp;&nbsp;SpringerMedizin.de",
+      "sources": [
+        {
+          "name": "SpringerMedizin.de",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUFkY0JGeDVFYVpwXzFQMENYNUp5UDJkN0xlUGpuUUV0TFNZVnF6SEViV2JJS2RqeGxneU9xdDRlWnBicTcybnRxcVFvYkZLVWhmUTBVd2xaczM0V1ZIcGoza2dJTGpCM2RKTHRERkx2ZjVzZi1ac0ZobjdmczZld29lU0lCNFNKbnVZb040WEVkdDdjMzhHRllmaDVaMVNDQmZiZjMxWXNIQmJteTZsQ3hYWTRQcWZyUURqaVpWdDZHVkxZWElsb29QbHJoRTBmSkJn?oc=5"
+        }
+      ],
+      "query": "Urothelkarzinom"
+    },
+    {
+      "id": "69d7b3388a7d",
+      "title": "Fortgeschrittenes Urothelkarzinom: Klassische platinbasierte Chemotherapie vor Ablösung - Aerzteblatt.de",
+      "published": "2026-12-04T19:42:18+00:00",
+      "summary": "Fortgeschrittenes Urothelkarzinom: Klassische platinbasierte Chemotherapie vor Ablösung&nbsp;&nbsp;Aerzteblatt.de",
       "sources": [
         {
           "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY0ZtTzVsckp4bkNRbXN1cmVGZ2kwNm9BVDhmbGZxMmNqQUF6N2ZZdkN2Q2ZoOFJ6TlRjeEo3RzRkWkVHdFVMUWFTbkxOWVVmWXhMTmRXR0ZRNzUweUx5ODBpd0xSOTFYbkJBUEVUVVVob1JZVmFpUmVubHdaclBEZFNIdzA3S3hZd3lUbDh6dk1uOTV6STFsOVd5cXpsb2h1SUVmX1V1WGxraS1VWlliMl90X2lnNnBZX0JFYXBfejZRazMzbTdscVhRLWl3ZVQ4bHEzYjlwY29fT2J6bUxiY1FRSFVJQTZyOC1xcktxWQ?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Urothelkarzinom"
     },
     {
-      "id": "a57a37f2bc80",
-      "title": "Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit - Aerzteblatt.de",
-      "published": "2026-12-05T00:06:26+00:00",
-      "summary": "Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit&nbsp;&nbsp;Aerzteblatt.de",
+      "id": "b8d818935e73",
+      "title": "Pascale-Institut in Neapel für patientenorientierte Versorgung ausgezeichnet - Il Mattino",
+      "published": "2026-12-03T14:06:03+00:00",
+      "summary": "Pascale-Institut in Neapel für patientenorientierte Versorgung ausgezeichnet&nbsp;&nbsp;Il Mattino",
       "sources": [
         {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5"
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXJXc2EtRTZUejJzOWw5T3hQdzlNVm81bzN6Q0VKVTlEbkdud2tpSVVWSmtpa09PT1A2VmZ0dy1mcVU0ODBPUnVXWDJJWmRKeU9tbzZoYmhtMVp0Yi01RVEycnRFTERzV1dBa2h0UmFnZVYwT2c0Uk56cjJVaG84UW1ub0lIekxZVnZLRnhoRkpTVGhoRVpneGh2SnltSUpJc1dRekwtcG9YbUFZdF9LMEFrTFpDNDBi0gG-AUFVX3lxTFBYOXJMaTRYOVFnbEdVSnVVVTUyTURTdTNOS0NNSVVlMmF0MXpGRFlkeExlUkg1LUNHdDFtRktna2pIR0xEaGYwNklHa09mMHF5SUFGY0E5Z2hFa3pQU2ROUzJTTjdtYzdZb2d6dFZtZXJxY0tZLXlGOWZTUjdzSGVRd2RNWHJhQ21CUndEOGdOeG5wR2NSMW5JVWxiZWx3ZW5qUFNJc1JUa0E5UWlkd2hwNktmZkFqSjhEM1RORWc?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Urothelkarzinom"
     },
     {
-      "id": "240abc879434",
-      "title": "Schlecht geschlafen? Diese 12 Beauty-Produkte lassen dich sofort wacher aussehen - BRIGITTE.de",
-      "published": "2026-12-04T21:50:19+00:00",
-      "summary": "Schlecht geschlafen? Diese 12 Beauty-Produkte lassen dich sofort wacher aussehen&nbsp;&nbsp;BRIGITTE.de",
+      "id": "7cd311cc273c",
+      "title": "Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen - Augsburger Allgemeine",
+      "published": "2026-12-05T04:05:43+00:00",
+      "summary": "Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen&nbsp;&nbsp;Augsburger Allgemeine",
       "sources": [
         {
-          "name": "BRIGITTE.de",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOellETWRqZGJxdkxxaDBkYlVsZ3hhVUx5WFhaRlFEUEpEX1hFNXBlS2QyUFRWSVhFa0VlWjVNaDVpeE5XRFNsMjQxYTZFQ25FV0VxZFZFV3c0MmFQTENnWHY4aHFyN1JoWVlOcjM1VzQ4RDIwRmJmQ2tnWEliTVppQV92S0VMbnJxUkgtWWF1ejNKZzdtcFgyem9TZjRWREFSTHlLWHBVbHlCVm16dENJYm9kaUk?oc=5"
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZWJNVkZfbHNJc3JkVHZKSVcxTDR5RXkwRTF4b3QydDh4b0xaREpMYnZ3M2x4elJQaUt3cGZ5NDZMR3Y0R203UzlMY3lZeWN0T1h2QS0xQnFXSnFFcnhTUlc5VDZOYU9hQWRjQ2dUR2NQdXNhTzBhSnZiakpnS183UlhOMEl0RmlRY29DMHJpQ04tRE9VWHQtak9TcXVaQzdPRVJwSU04dGN6V3BNLWdTLWs1LXFCeENOTFY1aEpneFlKeXAwUzlmVzNZMWJQb1NXbVZFOTVR?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Vitaminmangel"
     },
     {
-      "id": "a97d9fa1727b",
-      "title": "Krebstherapie: Neuer trifunktioneller Antikörper zugelassen - Aerzteblatt.de",
-      "published": "2026-12-04T15:41:04+00:00",
-      "summary": "Krebstherapie: Neuer trifunktioneller Antikörper zugelassen&nbsp;&nbsp;Aerzteblatt.de",
+      "id": "a419f618d56a",
+      "title": "Welches Vitamin fehlt bei Heißhunger auf Süßes? - Augsburger Allgemeine",
+      "published": "2026-12-05T04:01:43+00:00",
+      "summary": "Welches Vitamin fehlt bei Heißhunger auf Süßes?&nbsp;&nbsp;Augsburger Allgemeine",
       "sources": [
         {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHVHdnVZY2VkOTdWSFg5Tlk4RWhaTzZSbGV1QTRzSktPVVQtdnBUeXc4VUJhcmh6R0hid21FXzR5U1YtU0ZBaFZVaUo2VG1BT181ck1tel95M1B6MG9XX2g2c0daYjY1SlV4dTVaM2ZYc3JhdFdtUWJiSGFlQmo1dVZ1M3pRMU0xbkxEWnM3N2gtbmQ3VmxfV2M3Q1AwRGI1WGlxSUkyczhXSTJCYmEzX1FXanBmWmZ5SFd2RTV0a2hMaTU1YXpTdTNn?oc=5"
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTcweDNNR09UT291a2NBbGZCeV9ncDItbWFJV3VLQ2g5ZEdBUFBfbjQxb1ZvenItZnNXeHFkb0h6N20yLU1oYXU5VHZpWTh0eGNVeE53REYyTTdsMlN3bTlNeDAxY0oyS0k4V0hQbmhsTzN5RThKSV9HSmF3ZS1qbm9uLTA5bzJnS3dqcEd6UGluTlhEaFZxbnlIcWgxdVFvOF9MYU1IQlNac2cyVTVn?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Vitaminmangel"
     },
     {
-      "id": "ee9db85aa047",
-      "title": "Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick - Journalmed.de",
-      "published": "2026-12-03T00:06:12+00:00",
-      "summary": "Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick&nbsp;&nbsp;Journalmed.de",
+      "id": "b1780e790ece",
+      "title": "Mikronährstoffe getestet: Mit diesem Mangel habe ich gar nicht gerechnet - Berliner Morgenpost",
+      "published": "2026-12-02T14:08:00+00:00",
+      "summary": "Mikronährstoffe getestet: Mit diesem Mangel habe ich gar nicht gerechnet&nbsp;&nbsp;Berliner Morgenpost",
+      "sources": [
+        {
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYzRyYXZPUkFZeVgwMnRXa3BNQXNZU1ZLdW82amJ6TEdVWm9WcHJEb3hfbWJvbkZ2b3ZZbnlndWFHR2lSdm5fWHZ6dnBlbnlGX0VGNEtfMElicGw0eUJoNHB0M0hjYTV0ODB0RVMyR3MycTJpNlNqR1B3RFZXdF96UU5fNEVuOThiOS1xNzg0UGtaLXBMUHNYVC14cl9yMF9wVW40RWd0VHBYTGpueGZ6YjRKVUNXR25zS3M3cFVfcnJIODJmZGhYWlp6UnNaSGE2Tk1hVWF3?oc=5"
+        }
+      ],
+      "query": "Vitaminmangel"
+    },
+    {
+      "id": "fdd856bfe57d",
+      "title": "Phase-III-Studie ZOSTER-133: Gürtelrose-Impfstoff soll Herzinfarkt- und Schlaganfallrisiko senken - Journalmed.de",
+      "published": "2026-12-08T00:03:54+00:00",
+      "summary": "Phase-III-Studie ZOSTER-133: Gürtelrose-Impfstoff soll Herzinfarkt- und Schlaganfallrisiko senken&nbsp;&nbsp;Journalmed.de",
       "sources": [
         {
           "name": "Journalmed.de",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVVBbTRTM0RsZjllT3ZUNG9LMUgzbFR3M2ZiMk9pX20tWHZDSVlaX0NBTUh5d196bzFrNEd0Nl9WN1lPZVlZYUdQWjFvVFZTSUdDeXRLWmhTYXM0dWNFc0NxbXlIM2ZqQU1KX3lENWNPdGRfa09hMk9tOTBxR0M2bWZyd2pZdDRwbUxIVUV2U25fZWdvZHNid05ybS1vNnZJN2MxbQ?oc=5"
         }
       ],
-      "query": "Restless Legs"
+      "query": "Zoster ophthalmicus"
     },
     {
-      "id": "3be5a262d60c",
-      "title": "Zucken beim Einschlafen: Das Gehirn schläft schon, der Körper noch nicht - Apotheken Umschau",
-      "published": "2026-12-02T10:51:10+00:00",
-      "summary": "Zucken beim Einschlafen: Das Gehirn schläft schon, der Körper noch nicht&nbsp;&nbsp;Apotheken Umschau",
+      "id": "54b3f4b34bdc",
+      "title": "Loïc Meillard kämpft mit CMV – Millionen Menschen in der Schweiz haben es auch - 20 Minuten",
+      "published": "2026-12-03T13:29:16+00:00",
+      "summary": "Loïc Meillard kämpft mit CMV – Millionen Menschen in der Schweiz haben es auch&nbsp;&nbsp;20 Minuten",
       "sources": [
         {
-          "name": "Apotheken Umschau",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTVlfd0xyMHhiNUFibHVHSWZSYVdlVDNGbWFxUW90b0ozbXlDWXVVcU9ORjBRUnZtVi1xSENoSVRYTnB3V1k2eTBfenVNeUFEcnRER2NhbTNVeWZ1Y0hJMThVeEI2emExSjVKVzBvUGRGS2JESlQxUkY3Z2hfTmtuQ1VTTWZyOHJ5Tkc0aVFRd25CdVhjYTV2bGRad0Z3Q2gzalA2UUQ3TkR1RDdaSFhOclVIUEFKdlYyQ1RLWA?oc=5"
+          "name": "20 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWhVeXN0MmI3Z0JxenEzLW5ybzBDcmw5TXk5UGk5SVBnSFdfb1A4WXQ4YkgxWjQtbU44OUY1aS1OOWlVVk43WnFuWk5sR0Vobms3VlJzaTcwS0MybDRVOS1QSUo5SzlqN2tRUUVUdHhHTm41Yl9Rb2lLRjlZS3pIeGZxdVdkSGM2SzdfX1NiRXY2RURRUzUxM1gtNVVsdw?oc=5"
         }
       ],
-      "query": "Restless-Legs-Syndrom"
-    },
-    {
-      "id": "5cf95f6c2373",
-      "title": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - St. Galler Tagblatt",
-      "published": "2026-12-04T04:00:00+00:00",
-      "summary": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit&nbsp;&nbsp;St. Galler Tagblatt",
-      "sources": [
-        {
-          "name": "St. Galler Tagblatt",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEloVTVUOXc4SGRuUVJIWURBU2M2UTh5WEtnRl9BbTlsRHhtTDJMckl1SnpjM2tIaHZ4QTIzdktWaXEtTnJXWWtFRU9YaERqOVh6OVNvWEptSm41YmdZWkxwaWZGbkdBZDROd2ZJTGJ0QXpxUldHWGM1T1E4UVUxWXN2MWZ0WkI4dWxtdEZjU2Y0d3R6ZkhjdzMxd2tld2ZRME5SVmpOeXhiYTMtWDZVUFltcm5EODE2VnQzbVdtTHhpa041?oc=5"
-        }
-      ],
-      "query": "Rückenmarksentzündung"
-    },
-    {
-      "id": "2933bb51d55c",
-      "title": "MOLOGEN-Aktie: Positive Studienergebnisse - Kaufempfehlung bestätigt! Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-07T07:46:25+00:00",
-      "summary": "MOLOGEN-Aktie: Positive Studienergebnisse - Kaufempfehlung bestätigt! Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNy1ibVlFUHMwWVdoYlZ6Wlc5ZW5odE5IanhXSU51Z3ZNNkk5blZLNmdjR3lNT2V0X1ZIcm1FVmFQeml2U0VDd3h2SjNqMHV6RlphemRza0M3dnlBRjZiN1FFdXpUMmZodDMtSnJNdUE0OEl4amkydHRZM0pXcWNhdUFjM1RQdnZhUnhWQzg4aXBSdVRNWWlXaXRIU1dSRzRfdGJ0UVZ5amM4MWdqeTREWFhFdWtiQzBtdEhmR3pZVDdlNjlMWGNN?oc=5"
-        }
-      ],
-      "query": "SCLC"
-    },
-    {
-      "id": "577cd42b6711",
-      "title": "Roche: FDA bewilligt beschleunigtes Zulassungsverfahren für Tecentriq - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-06T18:44:03+00:00",
-      "summary": "Roche: FDA bewilligt beschleunigtes Zulassungsverfahren für Tecentriq - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdC03a1pFYm91TkVDYkxPR0R5MTVpa2tPQ2piR0p6STQwc0VrZzZEakhWejFDbWdudmJzNW9rREt6cmVSc3dZTFVVRGNRRUstV2FzNVo5THpoNUZVQTlMZV96MmpJZEd4RDRCekFzT29vZVFMSEk5ejc5Q3NhZ1FGbXpzZnZMa0htbDU4ejhydWtINXJ4TlVDb01xMlhYaW9wWjdnNEw1OFdGeTdqVjl0ZXBLRm9GVkp1SU9DTVBkRThBSEpaRGw1QU9DRQ?oc=5"
-        }
-      ],
-      "query": "SCLC"
-    },
-    {
-      "id": "2746987701f1",
-      "title": "Denali Therapeutics-Aktie: Studie erreicht primären Endpunkt - ad-hoc-news.de",
-      "published": "2026-12-07T21:30:56+00:00",
-      "summary": "Denali Therapeutics-Aktie: Studie erreicht primären Endpunkt&nbsp;&nbsp;ad-hoc-news.de",
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlpMZV9mOTVGdXByRTloaGNVanNiUDFKOUdRcS1INlA2eEFFLVZuWmYtUjdzdVdoXzh2Wll0bTgxWlAySVJPeVBoakxsSktGX082ZmhGU3dLc3dLMVBwMWlZM01meGRlY01nc2R5TE5lVzEtaUV4dnZoRExWbU9PLThjOWlyX1hLLVhvRnRyd05LdTZuODhNaXJfdkVmMjl1U1l1R29zT1Q2NEpHOWlQVDJBbTgxdFVfVU5vbzJta24?oc=5"
-        }
-      ],
-      "query": "Sanfilippo-Syndrom"
-    },
-    {
-      "id": "03c9beb38b8d",
-      "title": "«Julias Leben ist lebenswert» – Eltern kämpfen um Therapie - Beobachter",
-      "published": "2026-12-06T04:00:00+00:00",
-      "summary": "«Julias Leben ist lebenswert» – Eltern kämpfen um Therapie&nbsp;&nbsp;Beobachter",
-      "sources": [
-        {
-          "name": "Beobachter",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU054alRJb2NNZTlOSlE0REFTaV9CMlk5ZFVuOWEtOUg2Z3BMV2cwTzBlaWs1UFp4TFhXNWc0N2o0T1JzdGtvTEotUDBqbk9IMURUVEhfTFZlVG5kUWJpRlhpTm5QcTduYnpqSU9VN1djNWRRM2YwZ2JwSExJelJqd1hEWEwzMnZlZk5IQVIwU3gwcVA2U3pubHM0cHJFU3RHdlBFMDFfMW9jZXBKU293cGQ1OWQxN0U4eWd2VHhiRTlROFRjcjk3NFI1NjNadw?oc=5"
-        }
-      ],
-      "query": "Sanfilippo-Syndrom"
+      "query": "Zytomegalie"
     }
   ]
 }

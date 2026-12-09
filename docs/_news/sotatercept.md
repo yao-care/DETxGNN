@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sotatercept?">
-<strong>Sotatercept</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sotatercept</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sotatercept mit de
 <li>Medikamenteninduzierte Osteoporose (drug-induced osteoporosis)</li>
 <li>Diabetische Katarakt (diabetic cataract)</li>
 <li>HER2-positives Mammakarzinom (HER2 positive breast carcinoma)</li>
-<li>transitional cell carcinoma</li>
+<li class="indication-matched">transitional cell carcinoma<span class="indication-tag">📰 Urothelkarzinom</span></li>
 <li>Urothelkarzinom der prostatischen Harnröhre (prostatic urethra urothelial carcinoma)</li>
 <li>kidney pelvis sarcomatoid transitional cell carcinoma</li>
 <li>infiltrating bladder urothelial carcinoma sarcomatoid variant</li>
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sotatercept mit de
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### [Histologische Subtypen beim Urothelkarzinom der Harnblase und ihre Relevanz für die Therapiesteuerung](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUFkY0JGeDVFYVpwXzFQMENYNUp5UDJkN0xlUGpuUUV0TFNZVnF6SEViV2JJS2RqeGxneU9xdDRlWnBicTcybnRxcVFvYkZLVWhmUTBVd2xaczM0V1ZIcGoza2dJTGpCM2RKTHRERkx2ZjVzZi1ac0ZobjdmczZld29lU0lCNFNKbnVZb040WEVkdDdjMzhHRllmaDVaMVNDQmZiZjMxWXNIQmJteTZsQ3hYWTRQcWZyUURqaVpWdDZHVkxZWElsb29QbHJoRTBmSkJn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Urothelkarzinom</span>
+
+<span class="news-basis">Bezug: “Urothelkarzinom” → vorhergesagte Indikation „transitional cell carcinoma“ (L5)</span>
+
+Quelle: [SpringerMedizin.de](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUFkY0JGeDVFYVpwXzFQMENYNUp5UDJkN0xlUGpuUUV0TFNZVnF6SEViV2JJS2RqeGxneU9xdDRlWnBicTcybnRxcVFvYkZLVWhmUTBVd2xaczM0V1ZIcGoza2dJTGpCM2RKTHRERkx2ZjVzZi1ac0ZobjdmczZld29lU0lCNFNKbnVZb040WEVkdDdjMzhHRllmaDVaMVNDQmZiZjMxWXNIQmJteTZsQ3hYWTRQcWZyUURqaVpWdDZHVkxZWElsb29QbHJoRTBmSkJn?oc=5)
+
+---
+
+### [Fortgeschrittenes Urothelkarzinom: Klassische platinbasierte Chemotherapie vor Ablösung](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY0ZtTzVsckp4bkNRbXN1cmVGZ2kwNm9BVDhmbGZxMmNqQUF6N2ZZdkN2Q2ZoOFJ6TlRjeEo3RzRkWkVHdFVMUWFTbkxOWVVmWXhMTmRXR0ZRNzUweUx5ODBpd0xSOTFYbkJBUEVUVVVob1JZVmFpUmVubHdaclBEZFNIdzA3S3hZd3lUbDh6dk1uOTV6STFsOVd5cXpsb2h1SUVmX1V1WGxraS1VWlliMl90X2lnNnBZX0JFYXBfejZRazMzbTdscVhRLWl3ZVQ4bHEzYjlwY29fT2J6bUxiY1FRSFVJQTZyOC1xcktxWQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Urothelkarzinom</span>
+
+<span class="news-basis">Bezug: “Urothelkarzinom” → vorhergesagte Indikation „transitional cell carcinoma“ (L5)</span>
+
+Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY0ZtTzVsckp4bkNRbXN1cmVGZ2kwNm9BVDhmbGZxMmNqQUF6N2ZZdkN2Q2ZoOFJ6TlRjeEo3RzRkWkVHdFVMUWFTbkxOWVVmWXhMTmRXR0ZRNzUweUx5ODBpd0xSOTFYbkJBUEVUVVVob1JZVmFpUmVubHdaclBEZFNIdzA3S3hZd3lUbDh6dk1uOTV6STFsOVd5cXpsb2h1SUVmX1V1WGxraS1VWlliMl90X2lnNnBZX0JFYXBfejZRazMzbTdscVhRLWl3ZVQ4bHEzYjlwY29fT2J6bUxiY1FRSFVJQTZyOC1xcktxWQ?oc=5)
+
+---
 
 ### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
 

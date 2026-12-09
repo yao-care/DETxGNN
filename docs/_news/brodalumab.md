@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Brodalumab. 10 vorhergesagte Indikationen."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Brodalumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Brodalumab?">
-<strong>Brodalumab</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Brodalumab</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Brodalumab mit den
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZWJNVkZfbHNJc3JkVHZKSVcxTDR5RXkwRTF4b3QydDh4b0xaREpMYnZ3M2x4elJQaUt3cGZ5NDZMR3Y0R203UzlMY3lZeWN0T1h2QS0xQnFXSnFFcnhTUlc5VDZOYU9hQWRjQ2dUR2NQdXNhTzBhSnZiakpnS183UlhOMEl0RmlRY29DMHJpQ04tRE9VWHQtak9TcXVaQzdPRVJwSU04dGN6V3BNLWdTLWs1LXFCeENOTFY1aEpneFlKeXAwUzlmVzNZMWJQb1NXbVZFOTVR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Vitaminmangel</span>
+
+<span class="news-basis">Bezug: “Vitaminmangel” → vorhergesagte Indikation „vitamin deficiency disorder“ (L5)</span>
+
+Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZWJNVkZfbHNJc3JkVHZKSVcxTDR5RXkwRTF4b3QydDh4b0xaREpMYnZ3M2x4elJQaUt3cGZ5NDZMR3Y0R203UzlMY3lZeWN0T1h2QS0xQnFXSnFFcnhTUlc5VDZOYU9hQWRjQ2dUR2NQdXNhTzBhSnZiakpnS183UlhOMEl0RmlRY29DMHJpQ04tRE9VWHQtak9TcXVaQzdPRVJwSU04dGN6V3BNLWdTLWs1LXFCeENOTFY1aEpneFlKeXAwUzlmVzNZMWJQb1NXbVZFOTVR?oc=5)
+
+---
 
 ### [MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVJ0bkxfR0NDS0tZY0Q0Qy1Pdy1FbGtySFBVVUtsamo4S29rOEgwOWl3WHJodUhiYUdfTS1HNVVZczNhVC1lTDlxODdwdEhRM09Jei1KeEp2WFVKRDJ0VzlZY3hGeFZGLXVaRUQzQURrX2g3eVBFamV5b2xqTW1tWE5iUGh0TC02LUdUQ1BRVDVrZnZHZjlad0RCeE9nYjJFYkIxWVhENlhVS0EtbDZLMTM4d0hlWFBQb1RkbzBKbVUtMjNsd29PNHczTjFiUVFNX19NcVp3?oc=5)
 

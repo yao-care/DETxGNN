@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Regorafenib. 8 vorhergesagte Indikationen."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Regorafenib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Regorafenib?">
-<strong>Regorafenib</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Regorafenib</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Regorafenib mit de
 <p><a href="{{ '/drugs/regorafenib/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (25)
+
+### [Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
+
+---
+
+### [Prostatakrebs: Seit mehr als zehn Jahren lebt er mit dem Tumor – „Damit kann ich gut leben“](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUZwZHBGdFpwUUgxcllINUNRTV8yVUdJSXFiaVV6Z3g3OG9va1JPM3Zwb2tXSWd0ODRXOU9NMjVFRkxiYnJuY2lxYm4xdjJnUnJ2LUN4VWJ6cG9fR3dUdEEyUWo4ZEtnNmRYQ1QwQXR1Q3RHbDRSby14WFpLTWUxV212eXVRSTl0R19nemFtWUVXbllQNHlsWXRfeGNMYjM4clFTbThGdVRlYVBPQkJuMzhNZm9mbXZLb21HaUc4Qm9qZ3piSjFfakIxUjM4SWtyVmpGZFAwMFVoRDZxQ2xEa0g2dmQ1QQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [WELT](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUZwZHBGdFpwUUgxcllINUNRTV8yVUdJSXFiaVV6Z3g3OG9va1JPM3Zwb2tXSWd0ODRXOU9NMjVFRkxiYnJuY2lxYm4xdjJnUnJ2LUN4VWJ6cG9fR3dUdEEyUWo4ZEtnNmRYQ1QwQXR1Q3RHbDRSby14WFpLTWUxV212eXVRSTl0R19nemFtWUVXbllQNHlsWXRfeGNMYjM4clFTbThGdVRlYVBPQkJuMzhNZm9mbXZLb21HaUc4Qm9qZ3piSjFfakIxUjM4SWtyVmpGZFAwMFVoRDZxQ2xEa0g2dmQ1QQ?oc=5)
+
+---
+
+### [Busy Philipps Shares Positive Health Update 9 Months After Brain Tumor Surgery](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Hd3REeEs3dFU1d29PVG1icEUtS1Zmb0dZQ29hNEZGckRfU1h3X2dkb3Iwa1JkdGYyWlBoTXhtYUxtbFpwUFQ0emlqNGo5dmJwNUJZWGh1OXVsZkZreFdGZjA0MU82MW9wOEE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Hd3REeEs3dFU1d29PVG1icEUtS1Zmb0dZQ29hNEZGckRfU1h3X2dkb3Iwa1JkdGYyWlBoTXhtYUxtbFpwUFQ0emlqNGo5dmJwNUJZWGh1OXVsZkZreFdGZjA0MU82MW9wOEE?oc=5)
+
+---
+
+### [Krebs-Rückfall mit elf: Perücke gibt Melek ein Stück Normalität](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3prR3BEd2swQWlmZ05yOUM3M0x1a1pkbUZndnJFTnNGb0lUZ3luU2xxU0MzckNQQVFOQkt0TndlVjNXODZtYXFaWElySVNJX0c4SUFOb09KanhIdFQ3LWxPdFJPaDJacjkydEt3QXg0bjZaTDByT2hDdnRuQXFKZ05TMFpobnZ6TVJGNWtyd1B3d01haG9URzVFQkJqd2RSME1BcEtMNWxjZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [OSTHESSEN|NEWS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3prR3BEd2swQWlmZ05yOUM3M0x1a1pkbUZndnJFTnNGb0lUZ3luU2xxU0MzckNQQVFOQkt0TndlVjNXODZtYXFaWElySVNJX0c4SUFOb09KanhIdFQ3LWxPdFJPaDJacjkydEt3QXg0bjZaTDByT2hDdnRuQXFKZ05TMFpobnZ6TVJGNWtyd1B3d01haG9URzVFQkJqd2RSME1BcEtMNWxjZw?oc=5)
+
+---
+
+### [Zwei Krankenhäuser arbeiteten zusammen, um einen Tumor in der Nähe des Augenlids eines 18-jährigen Mädchens zu entfernen.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQURoMUY3NGRZZXRmMzRCZzFuZllTbjRiR2ZtNU1fOXNJSW1WZnBOMWx5QVhIa0lGdDI4TWZZbE9jNmp4TVNOLWJ4ZElIQU5CU3FxZWg5SW5tWGN3SWVHY3B3UFBaalhrWVZLOGZvdmJQNWRTNHFjQmxfeWlOeHJOMVgtdzNUQlEyN3FZRWdlb3Jidw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQURoMUY3NGRZZXRmMzRCZzFuZllTbjRiR2ZtNU1fOXNJSW1WZnBOMWx5QVhIa0lGdDI4TWZZbE9jNmp4TVNOLWJ4ZElIQU5CU3FxZWg5SW5tWGN3SWVHY3B3UFBaalhrWVZLOGZvdmJQNWRTNHFjQmxfeWlOeHJOMVgtdzNUQlEyN3FZRWdlb3Jidw?oc=5)
+
+---
+
+### [Gesetzlich versichert: Lola Weippert hing wegen Tumor-Untersuchung „stundenlang in Warteschleife“](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLWlWT19Vc1dvWno2WTNPdm5Ha3d3YUN3YmtiUFN0WjdQTzZiblRPcjFzUXlRLThkSDlJNzF2TmxyTjlJd3FlVHBHVG4xdDVwOTRSV2hHRl9ST0M5eERWU3o5cllIck5pTUdNVnpRLVVtZmVKTXgwWElTM1FXT0JZbFVKdnJWM0NMdzVTWDVWN0ViRUVSZUhMeXY2TUVOMGpzVjlrVmFfQmdJMnJuZnpMQ0VsbE1PWlpaR2R1QUNIUEdxbTRRLVFHclNGOWpZMW1lQjNQZHVPVkFabmc3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Express](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLWlWT19Vc1dvWno2WTNPdm5Ha3d3YUN3YmtiUFN0WjdQTzZiblRPcjFzUXlRLThkSDlJNzF2TmxyTjlJd3FlVHBHVG4xdDVwOTRSV2hHRl9ST0M5eERWU3o5cllIck5pTUdNVnpRLVVtZmVKTXgwWElTM1FXT0JZbFVKdnJWM0NMdzVTWDVWN0ViRUVSZUhMeXY2TUVOMGpzVjlrVmFfQmdJMnJuZnpMQ0VsbE1PWlpaR2R1QUNIUEdxbTRRLVFHclNGOWpZMW1lQjNQZHVPVkFabmc3?oc=5)
+
+---
 
 ### [Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
 

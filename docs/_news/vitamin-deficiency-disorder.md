@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Vitaminmangel (vitamin deficiency disorder). 2 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Vitaminmangel (vitamin deficiency disorder). 3 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/vitamin-deficiency-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Vitaminmangel (vitamin deficiency disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vitaminmangel (vitamin deficiency disorder)?">
-<strong>Vitaminmangel (vitamin deficiency disorder)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Vitaminmangel (vitamin deficiency disorder)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Vitaminmangel“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZWJNVkZfbHNJc3JkVHZKSVcxTDR5RXkwRTF4b3QydDh4b0xaREpMYnZ3M2x4elJQaUt3cGZ5NDZMR3Y0R203UzlMY3lZeWN0T1h2QS0xQnFXSnFFcnhTUlc5VDZOYU9hQWRjQ2dUR2NQdXNhTzBhSnZiakpnS183UlhOMEl0RmlRY29DMHJpQ04tRE9VWHQtak9TcXVaQzdPRVJwSU04dGN6V3BNLWdTLWs1LXFCeENOTFY1aEpneFlKeXAwUzlmVzNZMWJQb1NXbVZFOTVR?oc=5)
+
+2026-12-05
+
+Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZWJNVkZfbHNJc3JkVHZKSVcxTDR5RXkwRTF4b3QydDh4b0xaREpMYnZ3M2x4elJQaUt3cGZ5NDZMR3Y0R203UzlMY3lZeWN0T1h2QS0xQnFXSnFFcnhTUlc5VDZOYU9hQWRjQ2dUR2NQdXNhTzBhSnZiakpnS183UlhOMEl0RmlRY29DMHJpQ04tRE9VWHQtak9TcXVaQzdPRVJwSU04dGN6V3BNLWdTLWs1LXFCeENOTFY1aEpneFlKeXAwUzlmVzNZMWJQb1NXbVZFOTVR?oc=5)
+
+---
 
 ### [Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3ZRT0NURlJPcGhnZ1JYaG1sNUQ0eVpua1J4NFBrd0l0ZjRkVjV1Ylhfc0tnTFZDeXNXMGQ4dDF5NTVXQWpIUXF1TUpiLUw0SU1qXzdtVkwxSDNhazd2dkZzd3BIcV9XWkRza0pQTW0xb19LN0c2M0E1OTlXWEVFM1FFNDFVVlEyWnVGbXFvOA?oc=5)
 
