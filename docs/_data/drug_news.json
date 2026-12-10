@@ -468,12 +468,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nachrichten zu Dronedarone",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/stroke/",
       "title": "Nachrichten zu Schlaganfall (stroke)",
-      "count": 15
+      "count": 17
     }
   ],
   "/drugs/duvelisib/": [
@@ -533,6 +533,11 @@
     {
       "url": "/news/entacapone/",
       "title": "Nachrichten zu Entacapone",
+      "count": 2
+    },
+    {
+      "url": "/news/lewy-body-dementia/",
+      "title": "Nachrichten zu Lewy-Körper-Demenz (lewy body dementia)",
       "count": 1
     },
     {
@@ -888,12 +893,12 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nachrichten zu Lacosamide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -987,17 +992,17 @@
     {
       "url": "/news/linaclotide/",
       "title": "Nachrichten zu Linaclotide",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
       "count": 2
-    },
-    {
-      "url": "/news/insomnia/",
-      "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 1
     }
   ],
   "/drugs/loxapine/": [
@@ -1091,12 +1096,12 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 3
+      "title": "Nachrichten zu Demenz (alzheimer disease)",
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1195,12 +1200,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Nachrichten zu Midazolam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/miglustat/": [
@@ -1426,7 +1431,7 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1436,7 +1441,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/prasugrel/": [
@@ -1568,12 +1573,12 @@
     {
       "url": "/news/remimazolam/",
       "title": "Nachrichten zu Remimazolam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/risankizumab/": [
@@ -1633,12 +1638,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 3
+      "title": "Nachrichten zu Demenz (alzheimer disease)",
+      "count": 4
     }
   ],
   "/drugs/ropinirole/": [
@@ -1776,7 +1781,7 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1786,7 +1791,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sotatercept/": [
@@ -1834,12 +1839,12 @@
     {
       "url": "/news/tasimelteon/",
       "title": "Nachrichten zu Tasimelteon",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/telmisartan/": [
@@ -1923,6 +1928,11 @@
     {
       "url": "/news/tolcapone/",
       "title": "Nachrichten zu Tolcapone",
+      "count": 2
+    },
+    {
+      "url": "/news/lewy-body-dementia/",
+      "title": "Nachrichten zu Lewy-Körper-Demenz (lewy body dementia)",
       "count": 1
     },
     {
@@ -1976,7 +1986,7 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1986,7 +1996,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/upadacitinib/": [

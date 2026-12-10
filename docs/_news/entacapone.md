@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Entacapone. 10 vorhergesagte Indikationen."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Entacapone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Entacapone?">
-<strong>Entacapone</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Entacapone</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Entacapone mit den
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schlaganfall</span> <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">Lewy-Körper-Demenz</span>
+
+<span class="news-basis">Bezug: “Lewy-Körper-Demenz” → vorhergesagte Indikation „Lewy body dementia“ (L5)</span>
+
+Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5)
+
+---
 
 ### [Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - St. Galler Tagblatt](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEloVTVUOXc4SGRuUVJIWURBU2M2UTh5WEtnRl9BbTlsRHhtTDJMckl1SnpjM2tIaHZ4QTIzdktWaXEtTnJXWWtFRU9YaERqOVh6OVNvWEptSm41YmdZWkxwaWZGbkdBZDROd2ZJTGJ0QXpxUldHWGM1T1E4UVUxWXN2MWZ0WkI4dWxtdEZjU2Y0d3R6ZkhjdzMxd2tld2ZRME5SVmpOeXhiYTMtWDZVUFltcm5EODE2VnQzbVdtTHhpa041?oc=5)
 

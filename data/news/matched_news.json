@@ -1,8 +1,166 @@
 {
-  "last_updated": "2026-12-09T15:29:24.123518+00:00",
-  "total_count": 227,
-  "matched_count": 163,
+  "last_updated": "2026-12-10T05:57:28.148165+00:00",
+  "total_count": 228,
+  "matched_count": 166,
   "news": [
+    {
+      "id": "e7828e267e63",
+      "title": "BET to Premiere Micro-Budget Holiday Comedy ‘Naughty or Nice’ Starring 11-Year-Old King Moore",
+      "published": "2026-12-09T23:59:43+00:00",
+      "summary": "BET to Premiere Micro-Budget Holiday Comedy ‘Naughty or Nice’ Starring 11-Year-Old King Moore&nbsp;&nbsp;IMDb",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16TEFjMjRUYVFWbmFjSlkzcks0WG5JUEFpOEk5R2t6bG1KU1BYb2lWVkswNDNCVWxOMWhwUlJoYkpNSHFlYmlHQTNlRml6cjVNRzYxdDREQjN4YTIzRjFIdW5aM0xKX2MtM3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8780ca808edc",
+      "title": "CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an",
+      "published": "2026-12-09T21:15:00+00:00",
+      "summary": "CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall"
+        },
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz"
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "Lewy-Körper-Demenz"
+        }
+      ]
+    },
+    {
+      "id": "cb1d700e774e",
+      "title": "Kanton Luzern: Rassismusprävention, Tagung zu Geschlecht und Schule sowie Tipps für den Winter",
+      "published": "2026-12-09T20:11:45+00:00",
+      "summary": "Kanton Luzern: Rassismusprävention, Tagung zu Geschlecht und Schule sowie Tipps für den Winter&nbsp;&nbsp;Nau",
+      "sources": [
+        {
+          "name": "Nau",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2wwNVAtZWlrdEpxM1FyTlUzRVpMWHhtdWswbXVYSHFmMTc1d1VIVGRyTG5VRy1XMlJySHJaQmh1WUY1dG1iaE0tbExTV2ZMX3dUaU9keExHNmdjQ2N2TzVZQVhkNDBIMUc4dDhOYlpwOG4tVFZBeHhxQ0ZtLTJTWERId1pqWjVqbVVrRGlRT0h4NXFHVzNaWUZGcnJoYjRaVEZuR2VOb3pKUHNhNU91UFNjX01sUEg4YnJVN3JJbjRjZ1NmcmFsV0Ntcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "881daed9cbc8",
+      "title": "Céline Dion feiert emotionales Konzert-Comeback",
+      "published": "2026-12-09T19:25:28+00:00",
+      "summary": "Céline Dion feiert emotionales Konzert-Comeback&nbsp;&nbsp;fnp.de",
+      "sources": [
+        {
+          "name": "fnp.de",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmlyY19UMzVzWWx3cTRfVG80S0hueXJ6QUozZTBCVUk1UzRQOGJKZ1NMczhSQ1k3SEQ2UmZSWnlDcXd1bW96cUd1VjZqQ1RqZUlsRzM0TzVtZDBJcTZNLTlfOUZKUTlmbTA4SGd3YkpiQ2J0VjR3UThpZXFVa2JZTXh6c3NSam8wWDBEMDliRmpRSVJ6RDI1ZQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "23ce2a5b2030",
+      "title": "Medikamentenmissbrauch - Ministerium für Arbeit, Soziales Gesundheit und Gleichstellung",
+      "published": "2026-12-09T19:18:54+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Ministerium für Arbeit, Soziales Gesundheit und Gleichstellung",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTnZ6eURpWXVKTW9wR0o0VTVqSVF4TG1GOWZYV1lycEgwb1FSbzVsRklvSlFOUF9ORUR5SWhWYzg4ekRkbWJEeTdISzQxSUJ6eko0R08xZTJxcEttQkMtVUt6M1l4dFg5YmFKMmZrTFROTG9UZHN2OGFJQTNNaHhJTU40RXNCV0t3UHNVR2pZaHRET2pUU18zNURSQ3FGaWJ2RzJkMFBuOEFFVldNb0gwUW9VTG4tWVprT09fSXQ2NHI2Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cb80fb1a7909",
+      "title": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.",
+      "published": "2026-12-09T18:10:01+00:00",
+      "summary": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen"
+        }
+      ]
+    },
+    {
+      "id": "05deead14c4f",
+      "title": "Schlaganfall vor Geburt: Nela (13) erhält Preis für Aufklärungsarbeit - Lübecker Nachrichten",
+      "published": "2026-12-09T17:18:23+00:00",
+      "summary": "Schlaganfall vor Geburt: Nela (13) erhält Preis für Aufklärungsarbeit&nbsp;&nbsp;Lübecker Nachrichten",
+      "sources": [
+        {
+          "name": "Lübecker Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObzdFbWkybFhBX0k4U2U1dDZuaUFqazkzajlfZURnZm5wb3BkeGNJTXZ1V0F3aDlKa1p4bEdlWk5UN1Juc2tQZnNmal9iLXFuLUpKVWVxaWZfVWdnejF4Z2RYMnVwVVdsdnkzYVBkLXFfd0l3a185em1QM01nZFJ6aXEzWkFmZVdHMWZLVHNCdm5nSnJfel9XWUh4SkxkRHRtelU5ZjVVX3ZhWTVXNWVLQmpMa0xpXzlmbWtxXzZrNEVGbFhtNm9PQllqTlVrMTM3TFpmdjF0d3dEQ2VoVEhVek1tSjEtWF9QZXfSAYYCQVVfeXFMTk9ucE15djhvVXo0WWkwREs0N3llVFViZ3BJOUFBZk1WWDYtWHFraVJoU0xlMmwzeFJ2UHpjZl9zX0Fpd056ZkVBWi1ZRGlUcWhxYmF0NWdjY05mMzlDcFMwYk9LZ1gzVVVXSEhYcXBCU2N4YUFQQ01MZjNjVlcwbGRkbmxJdHBmVkVPWllBeEN5cHl6M3I1U3RUcGN0aDY3cGRUcV9GekhwQ1h4RkswcXhFanVPbkpZRUhUa055S3A0RWFsd24zbVREOEhTY3pkelZRSHN5VFpkd1JWTmt2RFhoREM4aXJxMWVCZU9ITFFxd3VjdjVSQm9Gdm53c0FNT0t6Z1hZZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall"
+        }
+      ]
+    },
+    {
+      "id": "6e7929d7f19d",
+      "title": "Wer hat’s gesagt? Persönliche Einblicke in das Leben von Schaffhauser Persönlichkeiten - Schaffhauser Nachrichten",
+      "published": "2026-12-09T17:00:00+00:00",
+      "summary": "Wer hat’s gesagt? Persönliche Einblicke in das Leben von Schaffhauser Persönlichkeiten&nbsp;&nbsp;Schaffhauser Nachrichten",
+      "sources": [
+        {
+          "name": "Schaffhauser Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnV1SGdJUXd6RzZvbTFRRHRabTEwWGRRZnp4WHJ3WkQ0N3pnTTNrNXZBNWVJbXJuU3E2NllTSFVyM0R6X1ZGOWlnRzdTLV92dUpMTFl6TDEzZlE1RTJtTWMwUUpuejFCVFJDVGZfUzdfcGZMRjlfR3JqMnptVE5VYTN2am9IUTA2QUhHMWNIOF9tTkJudnB3QjVWTkhybGtqTDU2Q0dqSG5qWFZ1djBWSzdR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "92cd70ce6486",
+      "title": "Bruno Mars: Todesursache seines Vaters Peter Hernandez",
+      "published": "2026-12-09T16:26:26+00:00",
+      "summary": "Bruno Mars: Todesursache seines Vaters Peter Hernandez&nbsp;&nbsp;KarloBag.eu",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkVRTHRhVmN1UWkyb3pObE1RZnVOQ1ZKNXVfbENYbng4RTAyZzRJdkY2YWVCNjNyM0tzdDFuZVNPdDcyM01ha3dSZkVhQktIWDYyZjhhNFBwdFhhdlJuSm91ZDJ1YndXUi1paUtuTXpDUExNYUhybjFWdmFOZTFrQ3l5Q1MtWjRxMnlyOGZMUXZaejRZZ3dmSFZmNFFWQ3paUzJBSG1zakhpSTVvUkdvSkdiVHk1TnM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e999e13342c7",
+      "title": "Urteil gibt dm recht: Drogeriekette darf Arzneimittel verkaufen – andere werden folgen",
+      "published": "2026-12-09T15:58:22+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0RRSFU4bmdiUUdwV05WYVB4WUtqM2xQTkc0YjNoZlZwWUQtVkFic2h4WHZZalptWEtrV2Y1cnA1N1FWY1M0bHc4S29GRFJCcUR5NU1uQS1MRUxIZW1TSnBodFBkRklkMnExZHNxWFhEbVRWVkFSQTNINGMxaFRWeDlSUjVmRGpXWDJHaU5pR0xWbHJSTWN5ZzhQVHRzYVFOSnZCUEE3dkUxVERScF9CdVloc3FpcklIRlhwdzlWVnk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "94b5eb6e53ac",
       "title": "Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost",
@@ -81,19 +239,6 @@
       "matched_keywords": []
     },
     {
-      "id": "37daf36a03ff",
-      "title": "Droht der Online-Apotheke dm-med das Aus? Worum es geht",
-      "published": "2026-12-09T09:49:59+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "ZDFheute",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHBvV1dIczZQNS12QlltOTI2RnJlZ0c5a1FFbUlFZ3U2WlUwRTQ4MUNkT1llRUNHVjYwVzN2eTBneUV5Z0xaWGxCOEN5M0h6Q1JhQktZdWVZaFUzSlQyTGpQR09RS3JSZHNIT2VZV1oxb2d2Y0lvc2VUWmdWQ2ZReC1xQV9uYVNzVFg3dUNINUdOa2ZSbXEwOGh6ZXA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f20c6c8f57fe",
       "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung",
       "published": "2026-12-09T09:30:00+00:00",
@@ -145,14 +290,14 @@
       ]
     },
     {
-      "id": "0198b35bc1ef",
-      "title": "Weihnachtliche Tragikomödie „Drei Männer für Vilma“ feiert Deutschlandpremiere im Heimkino",
-      "published": "2026-12-09T06:51:00+00:00",
-      "summary": "Weihnachtliche Tragikomödie „Drei Männer für Vilma“ feiert Deutschlandpremiere im Heimkino&nbsp;&nbsp;hitchecker",
+      "id": "e7c5a143a7ec",
+      "title": "Rezeptfreie Medikamente: Worum es beim Rechtsstreit um die dm-Online-Apotheke geht",
+      "published": "2026-12-09T06:26:18+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "hitchecker",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTU9ZZ2JSYkx2SzFJQzR1b0p3dWtCZDR1N2xDbXlFdlk1bUQ1RnpPQmRuVVVvNDhxaklYM2lKbnFQSWNxaWJLVURLaUNYaGMwN01tdk1tUk1yQTlDTVFNRlFSUkhnUDBlT0VlSUp6LUo5Rjk4NDhhenU4TXhseGxRUDluaXJkOERBNDZLU2lmOWx5VGxtN0JfQjg2U0FHMnUtN0p5dGZ4bw?oc=5"
+          "name": "Tagesspiegel",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUkxXY081TGVJQVpxRVdHcGRScE9qcEdrTEdkUU5GTU96d0tkWUpUcWtUWkZCd2NzU2RTRmhJeGhoUE4yQXRJd2tXZ2t0NFdNaGVGQ093c1lxQ0RMR0tfSGdERGVOYnFjY0VJaVQxakQxb0RMMHRNNjBEeV9PWFdyMnNDbDJsclZGRUdjbkZVdU9HTUdxZ0FPRjR3Mlc2TFVOME5FSVVWUURUTFFPX2toQ3pyeTdOcEVrNXkxTVFJSUhub3U4cHRnNWkyU0JwQmh4WW1OQw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -272,25 +417,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "6a9729d74820",
-      "title": "Schlaganfall mit 33, Koma, geplatzter Berufstraum: So geht es Bruno 23 Jahre nach seinem Schlaganfall",
-      "published": "2026-12-08T19:00:00+00:00",
-      "summary": "Schlaganfall mit 33, Koma, geplatzter Berufstraum: So geht es Bruno 23 Jahre nach seinem Schlaganfall&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnQ3djk0SlY3dUptLTdKdVM2RGg4XzhBRFpQSy1udTVzN2xIcHJzd0I0WTM0dEV3U2pMTzBPZGZIZDE2aW1nenVfLVZkM25KLXNvbE5IQkhrOFZMRTZHNzJxM3d1UDFOVVlucFV6Tmg4alJPVWFKM2RidzRmSkNWWlZ6S3RXc0M5WkxXeGtMRTIxSUpCN1BOSWRvWENKUmI1TFpuNTN6Y21UOUd2dTlVRjE0SEVYcms?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "Schlaganfall"
-        }
-      ]
     },
     {
       "id": "240da43421ad",
@@ -589,25 +715,6 @@
       "matched_keywords": []
     },
     {
-      "id": "b989c6d45770",
-      "title": "Der Mann erlitt beim Schwimmen im Meer vor Nha Trang einen Schlaganfall.",
-      "published": "2026-12-08T04:47:41+00:00",
-      "summary": "Der Mann erlitt beim Schwimmen im Meer vor Nha Trang einen Schlaganfall.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2M4RFpEaEltN0h0WXJDdmREWE1sQmpPdkFJRllBd1ZpSTR4VV9NbDBiMGNyNkRSU0NBamdIY0JIN3g5V0pCVEp5NGtyRDhhX1BOazk0QnNobDE2dmc2S3lLSXJUTVJZZEQ1NlE3RWUwUG42VUltaXNTU1RpTDZDaA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "Schlaganfall"
-        }
-      ]
-    },
-    {
       "id": "d04192819003",
       "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
       "published": "2026-12-08T04:00:00+00:00",
@@ -616,19 +723,6 @@
         {
           "name": "Schweiz heute",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1436e0ad9091",
-      "title": "Ist Vorhofflimmern gefährlich? Achten Sie auf das Schlaganfallrisiko.",
-      "published": "2026-12-08T03:35:30+00:00",
-      "summary": "Ist Vorhofflimmern gefährlich? Achten Sie auf das Schlaganfallrisiko.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkViaXVWQURjMURWQi04SzdKSGdwTjE5T2c4R2pVSHlyc2xaVktaazZsTnBJdzF3djYyOE1KZVZPWHFGbTVETkdnUHR4U3p4UUo3X1I0UHBUNjRQOXY1LTY4WWRTZExxZEJldmhmNklseTFwQmd6bTdCbXFGWXRINWFDZlpCZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -705,19 +799,6 @@
       ]
     },
     {
-      "id": "0517e76a5cf1",
-      "title": "Cochrane-Review zu Cannabis bei Insomnie: 9 Studien, kaum belastbarer Nutzen - Hanf Magazin",
-      "published": "2026-12-07T14:04:41+00:00",
-      "summary": "Cochrane-Review zu Cannabis bei Insomnie: 9 Studien, kaum belastbarer Nutzen&nbsp;&nbsp;Hanf Magazin",
-      "sources": [
-        {
-          "name": "Hanf Magazin",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUW16TkJEZ2cwV2laQ093NVA3d1hSWG90eEt0R3Jma0g5N1dDUWhfbkNXN3Jjbk12THUxUWhvd1g3MFMwZ2tvSGY0YUZrVjRSUnZBZUFHMTl5d2FDanA3Rk9qUjhsZ2hyXzNrcUFfdkJ6aU1hRW1GVnFvcWh1Z0NMckdIaG9ZaUlKQXFPanRVQjlOQ0FubUNDVHg0SC1fUEJzWkJEblBic2gtMzA4ckR1QnpBd214WG1JU0pjb2hvNXViNkk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f0bdffc45c85",
       "title": "Newron Aktie: 618 Patienten, ein Wirkstoff, ein Quartal – warum bei Evenamid jetzt alles auf dem Spiel steht",
       "published": "2026-12-07T13:09:35+00:00",
@@ -726,6 +807,19 @@
         {
           "name": "AktienCheck.de",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFlzZ2sxNENLVmw3RVYzS0dEekZSOEFyUVJvd0dpdVJNd1lkZklvdWJncmd2anFHUzlEV3M0aW5yaUJOX3R0Nm1QMjhObm4yVHB3VVJUU3hTaXZRc3NBY0NsVkZaWi15LWw5MkxVdktobU5Od2hGT2h3T0Frd1RtcE1NY0RyNnNHY09ycUZBZHUwdk1IanY3U1IwOS1mZlFtVlkyLWNNSWkzZmFs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "771e39721ce1",
+      "title": "Im Zwickauer Krankenhaus hängen Medikamente jetzt an Schlüsselringen - Freie Presse",
+      "published": "2026-12-07T13:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Freie Presse",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcUNaX3B4dHFmMUEtUnpLU240cHRUQUZPc2g1SWVkZ2REaWhjRDlUbWdqMThkNmM5djUzMmh4ckUzTXJsSkNlQVZkd2ZNVncwSThhNHhMTW9najNESTdFLWJDXzJPdmVaQml0Uk9RTDhNeWtvREVyb08wcTVzY0JjUk1MVE02TFR2YkNqZF9nLVY0d1B1YXhkRkxEc2VEcWM4MFBsRjhOR01aZGxIeVJLajd5Mlp6MHYyN0ExUmw1NnRYRkVWSklrbGlsLWlSQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -853,23 +947,17 @@
       "matched_keywords": []
     },
     {
-      "id": "b34b45985a5d",
-      "title": "Gregoritsch bricht Rekord: \"Wird Alaba schnupfen\"",
-      "published": "2026-12-06T09:15:58+00:00",
-      "summary": "Gregoritsch bricht Rekord: \"Wird Alaba schnupfen\"&nbsp;&nbsp;weekend.at",
+      "id": "a2c77c2c5ff1",
+      "title": "Urteil am Landgericht: Coswiger rammt Nachbarn Messer in den Bauch: Psychiatrie statt Knast - Mitteldeutsche Zeitung",
+      "published": "2026-12-06T13:00:00+00:00",
+      "summary": "Urteil am Landgericht: Coswiger rammt Nachbarn Messer in den Bauch: Psychiatrie statt Knast&nbsp;&nbsp;Mitteldeutsche Zeitung",
       "sources": [
         {
-          "name": "weekend.at",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10N3RfU01QZFFsNTFBTTVQQVFzaWNRbWpVZDgwWGFweFRQa2JMX0Jfb29UQmNVOFRlZTBxZnVVSFZzUnRHcFFVNm9Uc0dsX2k5UU9iaDdyX2RWa3k2STJmNU9UdEstR0YwcldDWWlDaE5iYWpoNXkzeVMwdjkwZw?oc=5"
+          "name": "Mitteldeutsche Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFNuOTVCUFE2UjZWTGhFVFBSVkhWWkRNY0RyNkROZzBTU3lORDQ0aVFHR2VHc1cxbHFaRGk4MEdaVTFIb2RneGNjV2Z3RnlJMzg0MThWOTR1Vm9aWnJlcjJzbWMyM29HZDJZclVQOUdhVjVYN2czeFhJY1BGMzRPNGQ0RkZjT2lYSUVVbHZ1UWVveXJGak05M19QQUktcWNlLWgyM09fR1dkcldhdDdr?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "Schnupfen"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "3bda06a71f89",
@@ -880,19 +968,6 @@
         {
           "name": "AktienCheck.de",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VYzN5VUk5d0NSX0M2UzNmc1ZJbmVGRUJmSGIxN3l6RWFsSnI1U0hTVGxYZFloVXhkQURGM0dpS2RfcTI4X0lDYzQ4X0RfTmQ3ZmpkMFJqWDNpMkFPTUJFUm5hNnF1d1F4eTJpV1NqQ2w?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3523df80cfde",
-      "title": "Anhaltende Kopfschmerzen bei jungen Menschen: Vorsicht vor Hirntumoren und gefährlichen Pilzinfektionen.",
-      "published": "2026-12-06T02:26:17+00:00",
-      "summary": "Anhaltende Kopfschmerzen bei jungen Menschen: Vorsicht vor Hirntumoren und gefährlichen Pilzinfektionen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlc0X0JYeE1PVDRhYlYwVDYtYWRla0hJdGhQRUQwRWE1TGNRNjRRdTBqRV81OFZHOEg3OUlsQWQ1Nk5hRXFWamR6NWM1VE9KVjVvbEZWOUg1OG1YUWU5YWRYcXFkbzB3VzdLQUs4ZlJKV1B1UVdBVEltM2pJV2pvc1R2c1I4RXFuUFhwOVdzYXhQQk0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -924,19 +999,6 @@
       "matched_keywords": []
     },
     {
-      "id": "2208d290a16f",
-      "title": "Zitat Müller-Vahl",
-      "published": "2026-12-04T22:26:42+00:00",
-      "summary": "Zitat Müller-Vahl&nbsp;&nbsp;Aerzteblatt.de",
-      "sources": [
-        {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWmdxSk0zV0xrWnU4T1pBN1I1YzNHc2dTTjJkQ1JhYXdOanowamduN3RvY2xTd0NMWHVuZjBMWG9URDRuMWFRVHo3YTRkYzdoaFU1eFJ3MlZUZXZPNnFjT3p6eXo3RlB0bHRMT3kwWkptek80SXVzQXZkY0VkV1BLZHBLQy15MUx1QzBvUXN6bE1JMDg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "5566b0eebdcd",
       "title": "Prozess am Landgericht Bonn: 29-Jähriger soll Autos beschädigt und Passanten angegriffen haben - General-Anzeiger Bonn",
       "published": "2026-12-04T15:00:00+00:00",
@@ -950,66 +1012,40 @@
       "matched_keywords": []
     },
     {
-      "id": "028030648270",
-      "title": "Céline Dion tritt 2027 zweimal beim BST Hyde Park auf - AD HOC NEWS",
+      "id": "6fbfcae0f124",
+      "title": "Céline Dion tritt 2027 zweimal beim BST Hyde Park auf",
       "published": "2026-12-04T14:36:17+00:00",
-      "summary": "Céline Dion tritt 2027 zweimal beim BST Hyde Park auf&nbsp;&nbsp;AD HOC NEWS",
+      "summary": "Céline Dion tritt 2027 zweimal beim BST Hyde Park auf&nbsp;&nbsp;ad-hoc-news.de",
       "sources": [
         {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2Z3QWs2WHVicmhMRDg3VTkxRFYtaHhnYkxPU1prZkQyRFlta3BKWmlicU9ZbDI3WGdxNTVrMzNvZ3BEWk5LOUx3c2NOeGhXTllzSS1JMjFzMHY2cmN0MWlreVF6UEFFOXlVWnJqbFo3RGdNSldfZmpYclN4UGVDdTZGLU10aXYwc2NxZEdtM3VCNklyOUVReWt6T1U3aVhDRTZfVENGaGZ0SUI1UVRULTVR?oc=5"
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR0huSFVLM2tmV1ByRldld2NtOThQNWlpaXRsYXozaWQ4MjM4X1JJX2Y1U2tjLWY5a29zU2RnTmhGVzhGZWdCdmVVbElmXzR0cWdWOVBERUpuVWVObGFwaVlVa3htSGRVR3NjOWpUT1A0a1FmaG9SSjFtTHZpVFFIdktKTFVfOG51amUxS20xOW5jUmk3RG4yZ1pXbzg2c0FucFUxU2NmdUpZcTlfaDF6UkFn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "87bf2772e41b",
-      "title": "„Das schönste Geschenk”: Céline Dion tritt in London auf - Neue Westfälische",
-      "published": "2026-12-04T14:26:36+00:00",
-      "summary": "„Das schönste Geschenk”: Céline Dion tritt in London auf&nbsp;&nbsp;Neue Westfälische",
+      "id": "e7da4eb375af",
+      "title": "„Das schönste Geschenk“: Céline Dion tritt in London auf",
+      "published": "2026-12-04T14:28:00+00:00",
+      "summary": "„Das schönste Geschenk“: Céline Dion tritt in London auf&nbsp;&nbsp;Onetz",
       "sources": [
         {
-          "name": "Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPajcwanJid2l1Q2VnakZ0Z1F5RkdHOFgwYzZjVWhPMm9SLWhscE9qMTBSN1hMc3RRZDRIM3daeUlReG9VWi05cUh2el9RQ3FEdy1RUGx2a2dweHMxT2lESEh4SnljaElsUUF2UTNzVndoUTZwSThXVTg3UG01N0NQdWh2a2hlQmlhUnR4Y1hJSHdNVGtBUkdLRVpCZXJBYnBVQ2gxalpselctQ00?oc=5"
+          "name": "Onetz",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPclFwM0NZV2JYeW5TbU5WcVFOZGdwcmdTN2ZpR21sMmdSbVZlaE8yWmpLWnpzQW8wN2JXejd1cVFSbjgtUE12akhORjFVeTltU0NjbjF0VEkwaldWSGZfdjlFN1R6MFFDTmc4ZGFoQml1QURwMzk4ZGpGU2xRY0RKVjFZcl91blpUX3J1Sy1GU01WOUl6dkF3S2VoNG0?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c5ef28e9c6ef",
-      "title": "Céline Dion tritt 2027 an zwei Tagen in London auf - AD HOC NEWS",
-      "published": "2026-12-04T14:26:36+00:00",
-      "summary": "Céline Dion tritt 2027 an zwei Tagen in London auf&nbsp;&nbsp;AD HOC NEWS",
+      "id": "018e2e95923e",
+      "title": "Céline Dion kehrt zurück - Zwei Sommernächte in London",
+      "published": "2026-12-04T13:00:00+00:00",
+      "summary": "Céline Dion kehrt zurück - Zwei Sommernächte in London&nbsp;&nbsp;SCHWULISSIMO.de",
       "sources": [
         {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlYxWU9jZmk5Y3pKeFFhWE0tSnlnZjlqR0lvemVoVTVnTnhDVTNBSG93bUtvZ2IySktxSHZ0NEpWMWRTenZmdVRfaFVvRXc4RWxfa3BlMTdXNGxKcTV6T05fdlRTclhETC11Wm5uMTlSOWNBRllzYUhPcDVVaWJqSDh4UU45TmdRbUozamJZd3N5QUlMTkxsczhoUzlZWmdoTEhuWHk3dmRTQTJ3RlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3c5f32a2fc0f",
-      "title": "Für nur 99 Cent bei Amazon Prime Video: Der größte Horror-Hype des Jahres, ein echter Action-Kracher und vieles mehr",
-      "published": "2026-12-04T10:00:00+00:00",
-      "summary": "Für nur 99 Cent bei Amazon Prime Video: Der größte Horror-Hype des Jahres, ein echter Action-Kracher und vieles mehr&nbsp;&nbsp;Filmstarts",
-      "sources": [
-        {
-          "name": "Filmstarts",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CLVNXQjZ4SkVQZkdQNzNXdmQ4NTRUaUVycVc1VjlrNUVOSklyMXdxSU5aZHpxRlpRNk1pWVFVVmNGdlFwdlpOM29PeVZfa0k4OExDZG9yVzB3NnQzeU51TVVTcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bd5723f5f299",
-      "title": "Ben Schafmeister",
-      "published": "2026-12-04T09:01:39+00:00",
-      "summary": "Ben Schafmeister&nbsp;&nbsp;Bielefeld.JETZT",
-      "sources": [
-        {
-          "name": "Bielefeld.JETZT",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92VmNOdXV2Y3B0VzNZY1Q3blBhS0Qxc0xjNVhyQ201a2g1WDdQdWJtRG8zaG9PaDJpR2JoNnQtLTNINDlKSGk1UFFTOUo0SWtOcmc?oc=5"
+          "name": "SCHWULISSIMO.de",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVl1bEQ5QlVyaWRuNWFCS1FpWWwwUDBsd1Z3NDBBekd0M0ZfbFBQeEItUWpWZjJYRUttbjVmb19aVzRpTTRnQU9iRjhHNVpFcXZIcjY1dndtSERTMHJKN2R6cnBMM2lqWEdjZ1JIV3pIdF93ekxPRndpSjRGUzY1dUVkYTk2TGdYMkVN?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1055,58 +1091,6 @@
         {
           "name": "STERN.de",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2Uxam02WmQzZkI0a21SN21NLVREVmFKWWxDVEt2TlpJcTdCR1dKUlpWQlZZNmx3NDZDckJhQmpZdUE5TGU2Tk5DSXNKMTd0OGNpcDdja0pmYUUtdnhXN25rZ080cTluU2RIdlIwTTBsa25saF9MNjFZeVFTVy13cUVUUkN1TlFxUjdBeGYtMGkzYjFQdC1VQVhtaDI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d591cd71ca7e",
-      "title": "Windpocken bei Erwachsenen: Unterschätzen Sie nicht das Risiko schwerwiegender Komplikationen.",
-      "published": "2026-12-03T15:43:06+00:00",
-      "summary": "Windpocken bei Erwachsenen: Unterschätzen Sie nicht das Risiko schwerwiegender Komplikationen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMnVibW1FMnNJaWdzWGY1MGRyRWdISjBXTnl4V1dKdWtzby05eXhwMWcyaUd1YmI0em81UDJGNWpFREcweUNXbnoxUEhxeXFGdi04M3ZCTS1FNWJhU3ZkbDZISm9nWnNibW5NTG5JaWpYVjdrZmZpa1NCTEJic05lblh3bUpiQjFrenVOSmtzeG1OSTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a0cec85ae240",
-      "title": "Hirnstudie findet gestörte Informationsverarbeitung bei fünf psychischen Störungen - Frankfurter Rundschau",
-      "published": "2026-12-03T13:50:37+00:00",
-      "summary": "Hirnstudie findet gestörte Informationsverarbeitung bei fünf psychischen Störungen&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM1Q2a01Vck9oVW1Mc0h6dW1nTTdVckFoeEo0YWthWHdOdklaQmFyQjZUSi1mRmJWRm1hS1NqalVyS2tjWm00VEpiZlgwbmxGeDd6T3MxU245dTJjWXQ3VjFJY01KUWtVMTNLRmlpczB3OTV4b3U2SE5BcDZOeFI3alBuWXBYalc0Ylhtb3B3TUQ4cnBsemxka2tDWDY3Z08zSVJMb3pCbjJtcnQzZzlpR1o0V0ZQc1ZqVHNPMmU0RkNRZjRjaHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bc2ac87bd989",
-      "title": "Webinar Healing Culture – Gesundheit als Gestaltungsraum",
-      "published": "2026-12-03T05:00:00+00:00",
-      "summary": "Webinar Healing Culture – Gesundheit als Gestaltungsraum&nbsp;&nbsp;openPR.de",
-      "sources": [
-        {
-          "name": "openPR.de",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVDJBZm82ODdZcEJ3ZFQ4N3RRSjRMTTJ0cVFESnQ3cTBkTU94VTFJVHIxa1ZjNlhRVENTYjV4WEFiTmFWMGtnZ3F6MXJxWDNYd0VHSXhFUHg3UVlBc1JBLXRjQUw3TVJTc3k1SDd2cDVZQ2V5RUVOdHdnYWhFYWkwb1piUWc0cEhhNkJrNHp0SHh5SEhnZWZLMzNR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4eb8de7e5aef",
-      "title": "Bei dem jungen Mann wurden im Alter von 28 Jahren gleichzeitig zwei Krankheiten diagnostiziert.",
-      "published": "2026-12-02T23:47:01+00:00",
-      "summary": "Bei dem jungen Mann wurden im Alter von 28 Jahren gleichzeitig zwei Krankheiten diagnostiziert.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1MVlnOHZLTjR1WGp2Z0VPWXVCZFh5NG03b1RGZ2VyX1A1emZkcFNOMWlwUlMyemExSkNLVk1TQkZnNGNBcF8zeERYUmtpUEFoLTcyMGwxelkwTUNvWmpOVWxUTklyYXdLZm1WNWItT0tFNklOM194THFoM2w?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1214,6 +1198,63 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "6a9729d74820",
+      "title": "Schlaganfall mit 33, Koma, geplatzter Berufstraum: So geht es Bruno 23 Jahre nach seinem Schlaganfall",
+      "published": "2026-12-08T19:00:00+00:00",
+      "summary": "Schlaganfall mit 33, Koma, geplatzter Berufstraum: So geht es Bruno 23 Jahre nach seinem Schlaganfall&nbsp;&nbsp;SWR",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnQ3djk0SlY3dUptLTdKdVM2RGg4XzhBRFpQSy1udTVzN2xIcHJzd0I0WTM0dEV3U2pMTzBPZGZIZDE2aW1nenVfLVZkM25KLXNvbE5IQkhrOFZMRTZHNzJxM3d1UDFOVVlucFV6Tmg4alJPVWFKM2RidzRmSkNWWlZ6S3RXc0M5WkxXeGtMRTIxSUpCN1BOSWRvWENKUmI1TFpuNTN6Y21UOUd2dTlVRjE0SEVYcms?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall"
+        }
+      ]
+    },
+    {
+      "id": "b989c6d45770",
+      "title": "Der Mann erlitt beim Schwimmen im Meer vor Nha Trang einen Schlaganfall.",
+      "published": "2026-12-08T04:47:41+00:00",
+      "summary": "Der Mann erlitt beim Schwimmen im Meer vor Nha Trang einen Schlaganfall.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2M4RFpEaEltN0h0WXJDdmREWE1sQmpPdkFJRllBd1ZpSTR4VV9NbDBiMGNyNkRSU0NBamdIY0JIN3g5V0pCVEp5NGtyRDhhX1BOazk0QnNobDE2dmc2S3lLSXJUTVJZZEQ1NlE3RWUwUG42VUltaXNTU1RpTDZDaA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall"
+        }
+      ]
+    },
+    {
+      "id": "b34b45985a5d",
+      "title": "Gregoritsch bricht Rekord: \"Wird Alaba schnupfen\"",
+      "published": "2026-12-06T09:15:58+00:00",
+      "summary": "Gregoritsch bricht Rekord: \"Wird Alaba schnupfen\"&nbsp;&nbsp;weekend.at",
+      "sources": [
+        {
+          "name": "weekend.at",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10N3RfU01QZFFsNTFBTTVQQVFzaWNRbWpVZDgwWGFweFRQa2JMX0Jfb29UQmNVOFRlZTBxZnVVSFZzUnRHcFFVNm9Uc0dsX2k5UU9iaDdyX2RWa3k2STJmNU9UdEstR0YwcldDWWlDaE5iYWpoNXkzeVMwdjkwZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "Schnupfen"
+        }
+      ]
     },
     {
       "id": "07665f9dd508",

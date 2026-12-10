@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dronedarone. 9 vorhergesagte Indikationen."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dronedarone?">
-<strong>Dronedarone</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dronedarone</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dronedarone mit de
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (17)
+
+### [CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schlaganfall</span> <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">Lewy-Körper-Demenz</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5)
+
+---
+
+### [Schlaganfall vor Geburt: Nela (13) erhält Preis für Aufklärungsarbeit - Lübecker Nachrichten](https://news.google.com/rss/articles/CBMi6gFBVV95cUxObzdFbWkybFhBX0k4U2U1dDZuaUFqazkzajlfZURnZm5wb3BkeGNJTXZ1V0F3aDlKa1p4bEdlWk5UN1Juc2tQZnNmal9iLXFuLUpKVWVxaWZfVWdnejF4Z2RYMnVwVVdsdnkzYVBkLXFfd0l3a185em1QM01nZFJ6aXEzWkFmZVdHMWZLVHNCdm5nSnJfel9XWUh4SkxkRHRtelU5ZjVVX3ZhWTVXNWVLQmpMa0xpXzlmbWtxXzZrNEVGbFhtNm9PQllqTlVrMTM3TFpmdjF0d3dEQ2VoVEhVek1tSjEtWF9QZXfSAYYCQVVfeXFMTk9ucE15djhvVXo0WWkwREs0N3llVFViZ3BJOUFBZk1WWDYtWHFraVJoU0xlMmwzeFJ2UHpjZl9zX0Fpd056ZkVBWi1ZRGlUcWhxYmF0NWdjY05mMzlDcFMwYk9LZ1gzVVVXSEhYcXBCU2N4YUFQQ01MZjNjVlcwbGRkbmxJdHBmVkVPWllBeEN5cHl6M3I1U3RUcGN0aDY3cGRUcV9GekhwQ1h4RkswcXhFanVPbkpZRUhUa055S3A0RWFsd24zbVREOEhTY3pkelZRSHN5VFpkd1JWTmt2RFhoREM4aXJxMWVCZU9ITFFxd3VjdjVSQm9Gdm53c0FNT0t6Z1hZZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Lübecker Nachrichten](https://news.google.com/rss/articles/CBMi6gFBVV95cUxObzdFbWkybFhBX0k4U2U1dDZuaUFqazkzajlfZURnZm5wb3BkeGNJTXZ1V0F3aDlKa1p4bEdlWk5UN1Juc2tQZnNmal9iLXFuLUpKVWVxaWZfVWdnejF4Z2RYMnVwVVdsdnkzYVBkLXFfd0l3a185em1QM01nZFJ6aXEzWkFmZVdHMWZLVHNCdm5nSnJfel9XWUh4SkxkRHRtelU5ZjVVX3ZhWTVXNWVLQmpMa0xpXzlmbWtxXzZrNEVGbFhtNm9PQllqTlVrMTM3TFpmdjF0d3dEQ2VoVEhVek1tSjEtWF9QZXfSAYYCQVVfeXFMTk9ucE15djhvVXo0WWkwREs0N3llVFViZ3BJOUFBZk1WWDYtWHFraVJoU0xlMmwzeFJ2UHpjZl9zX0Fpd056ZkVBWi1ZRGlUcWhxYmF0NWdjY05mMzlDcFMwYk9LZ1gzVVVXSEhYcXBCU2N4YUFQQ01MZjNjVlcwbGRkbmxJdHBmVkVPWllBeEN5cHl6M3I1U3RUcGN0aDY3cGRUcV9GekhwQ1h4RkswcXhFanVPbkpZRUhUa055S3A0RWFsd24zbVREOEhTY3pkelZRSHN5VFpkd1JWTmt2RFhoREM4aXJxMWVCZU9ITFFxd3VjdjVSQm9Gdm53c0FNT0t6Z1hZZw?oc=5)
+
+---
 
 ### [Bobpilotin Beierl: "Soll ich mich nach dem Schlaganfall eingraben?"](https://news.google.com/rss/articles/CBMirwFBVV95cUxQc05UTk9VQmlZa210NkVINHg1TW04Tl94VG5QZlJDbGVhazRVMzVHYTJ6VUthYzBiWFQyVTFEbUUwYThERWw4cUw4RkJxVTVPVG9ySWVxbENTS2tnbS1xekVKRWE5Mk9RbXItMTdrc0djWldrZERtNWpmdTFHbmZtMjJJbV9oYU53aXlCeHNza1lWQ0JPOGtFeWpldkFVV2k5ZkxhREdZS3U3LWVzcVhn?oc=5)
 
