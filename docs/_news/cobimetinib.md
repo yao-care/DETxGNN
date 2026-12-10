@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/cobimetinib/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Cobimetinib"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Cobimetinib. 9 vorhergesagte Indikationen."
+permalink: /news/cobimetinib/
+last_modified_at: 2026-12-10
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cobimetinib/">
-<meta http-equiv="refresh" content="0; url=/drugs/cobimetinib/">
-<script>location="/drugs/cobimetinib/"</script>
-<a href="/drugs/cobimetinib/">/drugs/cobimetinib/</a>
-</html>
+
+# Nachrichten zu Cobimetinib
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Cobimetinib?">
+<strong>Cobimetinib</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Cobimetinib mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (9)</strong>:<ul>
+<li>Amyotrophe Lateralsklerose (amyotrophic lateral sclerosis)</li>
+<li>bilateral parasagittal parieto-occipital polymicrogyria</li>
+<li>axiale spondylometaphysäre Dysplasie (axial spondylometaphyseal dysplasia)</li>
+<li>Mills syndrome</li>
+<li>lower motor neuron syndrome with late-adult onset</li>
+<li>trichomegaly-retina pigmentary degeneration-dwarfism syndrome</li>
+<li>lethal arthrogryposis-anterior horn cell disease syndrome</li>
+<li>amyotrohpic lateral sclerosis type 22</li>
+<li>monomelic amyotrophy</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pembrolizumab. 9 vorhergesagte Indikationen."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Pembrolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pembrolizumab?">
-<strong>Pembrolizumab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Pembrolizumab</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pembrolizumab mit 
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5)
+
+---
 
 ### [Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
 

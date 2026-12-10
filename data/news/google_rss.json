@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T05:56:18.734115+00:00",
+  "fetched_at": "2026-12-10T23:30:01.991277+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -14,23 +14,23 @@
       }
     },
     {
-      "id": "e999e13342c7",
-      "title": "Urteil gibt dm recht: Drogeriekette darf Arzneimittel verkaufen – andere werden folgen - T-Online",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0RRSFU4bmdiUUdwV05WYVB4WUtqM2xQTkc0YjNoZlZwWUQtVkFic2h4WHZZalptWEtrV2Y1cnA1N1FWY1M0bHc4S29GRFJCcUR5NU1uQS1MRUxIZW1TSnBodFBkRklkMnExZHNxWFhEbVRWVkFSQTNINGMxaFRWeDlSUjVmRGpXWDJHaU5pR0xWbHJSTWN5ZzhQVHRzYVFOSnZCUEE3dkUxVERScF9CdVloc3FpcklIRlhwdzlWVnk?oc=5",
-      "published": "2026-12-09T15:58:22+00:00",
+      "id": "dda308f1ca14",
+      "title": "Innovative Arzneimittel: Welchen volkswirtschaftlichen Nutzen haben moderne Therapien? - Boehringer Ingelheim",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3BCUHRzOVhFRV9TVnBYOGpEbGxKTzRtb3RHcXY1MC03WlJ1TWNmWmNKYXNjc0t5TnBMUExxdmxISzlLMlh1S3Bsc3djSHdYQUQ2NWlqMXlDRXl2WTN4YzR5STFQSnFMM1hycHFCUEhaNldLdEl4aVVfbVAzWnJ1d19jSFFMaG1aTzBtdE8yX0dHbG96ZWdrTFhRWFVTdjJwMjc3NlNnaTBPekNKOUpPMHF6UFNMS3BLUGFILVk4Q2JCaHFGS1pFX1lRek0?oc=5",
+      "published": "2026-12-10T08:51:43+00:00",
       "source": {
-        "name": "T-Online",
-        "url": "https://www.t-online.de"
+        "name": "Boehringer Ingelheim",
+        "url": "https://www.boehringer-ingelheim.com"
       }
     },
     {
-      "id": "ce74665fc15b",
-      "title": "Das Urteil ändert nichts: Arzneimittelsicherheit muss überall gelten - Presseportal",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VdktEY19nRndnbmszMUI2TlJQNWdaU2dQOGF0cTVXem5CN0RzRlFMN2Q1d3BmXzJLMGpTS3h5a29uYjdjcllkZXllWk5FanMzamY2d1BpRQ?oc=5",
-      "published": "2026-12-09T14:51:45+00:00",
+      "id": "75646f6e7bd2",
+      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise - T-Online",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5",
+      "published": "2026-12-10T12:44:35+00:00",
       "source": {
-        "name": "Presseportal",
-        "url": "https://www.presseportal.de"
+        "name": "T-Online",
+        "url": "https://www.t-online.de"
       }
     },
     {
@@ -44,6 +44,16 @@
       }
     },
     {
+      "id": "45d1e2d78f71",
+      "title": "GLP-1-Therapien: Forschungsbedarf zur Ernährungsbegleitung - food-monitor",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNG9TYnpQVDVfcFpIZV9EOGtFT0ZlSlRkRnFFZy1kbkIxclc4cEQ4cUVCeEFlS2dIOGZjN3NZcDUxdmM4UVhBd19CRUZ6dE1UaXRDQlhwWmRrejNhbm5pajUtVy1fRXFrcEMzS183SmVKOHRlOVlqNXZMYzZUMzg1cVFId2wta1M1dnhHaE1BY1Q2U2J6VzR2dE5Ldw?oc=5",
+      "published": "2026-12-10T20:26:28+00:00",
+      "source": {
+        "name": "food-monitor",
+        "url": "https://www.food-monitor.de"
+      }
+    },
+    {
       "id": "ff643d5cc409",
       "title": "Der DiGA-Fast-Track im BfArM – Bewertung, Erfahrungen und Weiterentwicklung - Springer Nature Link",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoLW93aURsSkU3S2xrSnBsUzc4NmdJSU1hejJpbnpiV2Fuc1NPVU5oUEtILXk1VTBiTkM2aFFJaVFRT1BXakE0QmpjNXMtbUwtY1l1bnA3cjl4clRwQnBnX1I5MkJ4VWJJaWdhZw?oc=5",
@@ -51,6 +61,26 @@
       "source": {
         "name": "Springer Nature Link",
         "url": "https://link.springer.com"
+      }
+    },
+    {
+      "id": "ce74665fc15b",
+      "title": "Das Urteil ändert nichts: Arzneimittelsicherheit muss überall gelten - Presseportal",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VdktEY19nRndnbmszMUI2TlJQNWdaU2dQOGF0cTVXem5CN0RzRlFMN2Q1d3BmXzJLMGpTS3h5a29uYjdjcllkZXllWk5FanMzamY2d1BpRQ?oc=5",
+      "published": "2026-12-09T14:51:45+00:00",
+      "source": {
+        "name": "Presseportal",
+        "url": "https://www.presseportal.de"
+      }
+    },
+    {
+      "id": "5b690d8182c4",
+      "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5",
+      "published": "2026-12-10T13:46:22+00:00",
+      "source": {
+        "name": "Nacionale",
+        "url": "https://www.nacionale.com"
       }
     },
     {
@@ -94,13 +124,33 @@
       }
     },
     {
-      "id": "ad3fbf74eae0",
-      "title": "Neue Studie warnt vor Melatonin-Präparaten - WEB.DE",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmQzamx3Nmd1ZGF0VV8xWTV5RzdUSzJuSjZoVnB4UjZYTmpJXzR6bloxYS1oNFNidEM3ekRDUDlQV1BXclBNc2dDVTM4VmoyWVNEcnhtNGxhRHhBMXVLbk00djRrdm9DTDVLdmtsNTNFTDJLVlowRlJpclNVajNhNlRNT2U?oc=5",
-      "published": "2026-12-09T03:41:56+00:00",
+      "id": "886e152677e4",
+      "title": "Medikamente, Zahnersatz, Klinik: Diese Gesundheitskosten steigen 2027 - Ihre Vorsorge",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNkRnbkJtTldmSU1KX2Nod2xkNm9RUE5ZVlRvakNCTDV6MzB3VHFPQTdETkF6dWZyZXNnVVRKWDB4VHRpdy1fbEdzQ3JjNzh0TGNiUFNhSDFzcjlLaXVhZ2wyNjU4OV9Ed0NKc0ZNbHBPU3ZzUjdENEVXLVowaU9UQnV4ZFR3SXhYSnA5SkZuWE54Sm5QTXkwYTl4NnZnaW41LVYwelZQeDV6NEVPcHctZ3V4Z2xWN08zSWc?oc=5",
+      "published": "2026-12-01T09:23:49+00:00",
       "source": {
-        "name": "WEB.DE",
-        "url": "https://web.de"
+        "name": "Ihre Vorsorge",
+        "url": "https://www.ihre-vorsorge.de"
+      }
+    },
+    {
+      "id": "47f7dbf20087",
+      "title": "Melatonin als Schlafhilfe: Wie riskant ist die langfristige Einnahme? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZkZNUVJYYWRkTWVnVEVKOUJTMzZrZEJlODJUZkdKbkdxYVAwR09ocVBpRVpwdkpGc2YwWDNmX1YzNmlEV1VxQWlLZUxsU3NHd05kd3BVZk5JOXFfVXRCazllN2dmRlF2S0wyaHJCeXdnTWk3MkxNSVdvSGItOGxWQTFodzN4XzN6akhIMTQ5ak93VGl2VHlpNzY1aUtNZ0JKdzBKZjZ5aFE1N0QyaVE?oc=5",
+      "published": "2026-12-10T13:01:37+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "e999e13342c7",
+      "title": "Urteil gibt dm recht: Drogeriekette darf Arzneimittel verkaufen – andere werden folgen - T-Online",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0RRSFU4bmdiUUdwV05WYVB4WUtqM2xQTkc0YjNoZlZwWUQtVkFic2h4WHZZalptWEtrV2Y1cnA1N1FWY1M0bHc4S29GRFJCcUR5NU1uQS1MRUxIZW1TSnBodFBkRklkMnExZHNxWFhEbVRWVkFSQTNINGMxaFRWeDlSUjVmRGpXWDJHaU5pR0xWbHJSTWN5ZzhQVHRzYVFOSnZCUEE3dkUxVERScF9CdVloc3FpcklIRlhwdzlWVnk?oc=5",
+      "published": "2026-12-09T15:58:22+00:00",
+      "source": {
+        "name": "T-Online",
+        "url": "https://www.t-online.de"
       }
     },
     {
@@ -121,36 +171,6 @@
       "source": {
         "name": "T-Online",
         "url": "https://www.t-online.de"
-      }
-    },
-    {
-      "id": "b807dc6bb667",
-      "title": "MFN: vfa-Faktencheck zur GKV-Studie über Arzneimittelpreise - vfa. Die forschenden Pharma-Unternehmen",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjF1VXdlRW5zRnA3SDIwRlBHcm5LWVdOZ05nWnIxWVJiQzhIZnhJOUc3SEJtd3BMNzV2Zm4tUGx0cjZpdDZZTGd3NnB3cmFPdUF1Qjl4bnpnWnV1YV82WXJadnJVcDh0UERPQ05mbmxVaDNuU3NVWTBIWHB0cVhHalBIWEZhYzZPOWxabGxob2pXTFVHdnNHR2RaTHdfTTRwRVpHcw?oc=5",
-      "published": "2026-11-11T08:00:00+00:00",
-      "source": {
-        "name": "vfa. Die forschenden Pharma-Unternehmen",
-        "url": "https://www.vfa.de"
-      }
-    },
-    {
-      "id": "8bdcf1280b52",
-      "title": "Zeit, die zählt: Wie lässt sich der Nutzen neuer Krebstherapien fair bewerten? - Presseportal",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLanhGcVQ5UDRHRmNOdHkzLUZBS1JlQlZ5RWF4VnhjbDd2eGsycjRyWEpmRF9UdUNUMU9NeF9PWjFvd1VrbmladzVuYUczU3MzVkhZV1pwcw?oc=5",
-      "published": "2026-12-08T11:13:45+00:00",
-      "source": {
-        "name": "Presseportal",
-        "url": "https://www.presseportal.de"
-      }
-    },
-    {
-      "id": "5a3253a84222",
-      "title": "Zuzahlung für Medikamente steigt 2027 auf 7,50 bis 15 Euro - Apotheken Umschau",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVkx4Si1tRnNsZGFsVXhUWXg3azRpX3pxb3JGYWt4dEcwYk9BdVp2Qm8xZml6YWdSSFFWWVF5cWpJTWJ2eUJJVjZKckFJU2pfa3ROR0pFVGZOb0lvRnVkV3ZvUEhDZnk0MngxdUlHdzlGelNEem1zSldLSnlkdmNnajNPT0xMYlREdmFjc0hVQ2Y2N1BrSVpXbmM0VzMtaUlmZWgzMU1YUzIySk5FclRCUEFiSQ?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": {
-        "name": "Apotheken Umschau",
-        "url": "https://www.apotheken-umschau.de"
       }
     },
     {
@@ -184,13 +204,13 @@
       }
     },
     {
-      "id": "6439a573de86",
-      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
-      "published": "2026-12-01T10:12:25+00:00",
+      "id": "ad3fbf74eae0",
+      "title": "Neue Studie warnt vor Melatonin-Präparaten - WEB.DE",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmQzamx3Nmd1ZGF0VV8xWTV5RzdUSzJuSjZoVnB4UjZYTmpJXzR6bloxYS1oNFNidEM3ekRDUDlQV1BXclBNc2dDVTM4VmoyWVNEcnhtNGxhRHhBMXVLbk00djRrdm9DTDVLdmtsNTNFTDJLVlowRlJpclNVajNhNlRNT2U?oc=5",
+      "published": "2026-12-09T03:41:56+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "WEB.DE",
+        "url": "https://web.de"
       }
     },
     {
@@ -201,6 +221,26 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "6439a573de86",
+      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "5a3253a84222",
+      "title": "Zuzahlung für Medikamente steigt 2027 auf 7,50 bis 15 Euro - Apotheken Umschau",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVkx4Si1tRnNsZGFsVXhUWXg3azRpX3pxb3JGYWt4dEcwYk9BdVp2Qm8xZml6YWdSSFFWWVF5cWpJTWJ2eUJJVjZKckFJU2pfa3ROR0pFVGZOb0lvRnVkV3ZvUEhDZnk0MngxdUlHdzlGelNEem1zSldLSnlkdmNnajNPT0xMYlREdmFjc0hVQ2Y2N1BrSVpXbmM0VzMtaUlmZWgzMU1YUzIySk5FclRCUEFiSQ?oc=5",
+      "published": "2026-11-18T08:00:00+00:00",
+      "source": {
+        "name": "Apotheken Umschau",
+        "url": "https://www.apotheken-umschau.de"
       }
     },
     {
@@ -221,6 +261,16 @@
       "source": {
         "name": "Sandoz",
         "url": "https://www.sandoz.com"
+      }
+    },
+    {
+      "id": "b807dc6bb667",
+      "title": "MFN: vfa-Faktencheck zur GKV-Studie über Arzneimittelpreise - vfa. Die forschenden Pharma-Unternehmen",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjF1VXdlRW5zRnA3SDIwRlBHcm5LWVdOZ05nWnIxWVJiQzhIZnhJOUc3SEJtd3BMNzV2Zm4tUGx0cjZpdDZZTGd3NnB3cmFPdUF1Qjl4bnpnWnV1YV82WXJadnJVcDh0UERPQ05mbmxVaDNuU3NVWTBIWHB0cVhHalBIWEZhYzZPOWxabGxob2pXTFVHdnNHR2RaTHdfTTRwRVpHcw?oc=5",
+      "published": "2026-11-11T08:00:00+00:00",
+      "source": {
+        "name": "vfa. Die forschenden Pharma-Unternehmen",
+        "url": "https://www.vfa.de"
       }
     },
     {
@@ -274,16 +324,6 @@
       }
     },
     {
-      "id": "20e66d1165d1",
-      "title": "Leberschäden stark gestiegen: Paracetamol besonders häufig beteiligt - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc01Jc3lndldQZGN6YW1pelRYRU5vQ1BiMW9MdExZOU5EQmFRYWk4ZUh1UHRON2tqTU1KQWV0TUNza01zWEhsczV3aFdyVHgzMTBVZnhBdzZxY2RCRUJXSk9tQWF4aDRqVXhwdmRHRFQ0OTlPcHlfMGJSY1JIR0tjbGhLMExoLUVKYjQ0OFh0Sk5RYU9mWHFnd2lTQkVJazJsdUIzWnlzT0w?oc=5",
-      "published": "2026-09-23T07:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "509cdaf5e738",
       "title": "Pharma-Brief 7/2026: Autismus-Medikament, Ebola und Arzneimittelzugang - BUKO Pharma-Kampagne",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNU5SREpfZFVPZFQyZDV2VVFxMFpadDhlNDVKakE0OVJPLURtQmJlcnJabTBaNzQ4Um9kUWd2UzZwWHIxQWp4OFlYNnhJaU1OdTFpSy1mMkV5alpfSk0zTEUyM0pVNUp5aXFXM3ZLNEs4VFBhaEEyRXd0c0JzXzNYUElvUlF1MVlDaVpmOUw1Z1pGWU9FeFhkTXlpZGZ0WVpnWGlUcXl3?oc=5",
@@ -301,6 +341,16 @@
       "source": {
         "name": "SZ.de",
         "url": "https://www.sueddeutsche.de"
+      }
+    },
+    {
+      "id": "20e66d1165d1",
+      "title": "Leberschäden stark gestiegen: Paracetamol besonders häufig beteiligt - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc01Jc3lndldQZGN6YW1pelRYRU5vQ1BiMW9MdExZOU5EQmFRYWk4ZUh1UHRON2tqTU1KQWV0TUNza01zWEhsczV3aFdyVHgzMTBVZnhBdzZxY2RCRUJXSk9tQWF4aDRqVXhwdmRHRFQ0OTlPcHlfMGJSY1JIR0tjbGhLMExoLUVKYjQ0OFh0Sk5RYU9mWHFnd2lTQkVJazJsdUIzWnlzT0w?oc=5",
+      "published": "2026-09-23T07:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -341,16 +391,6 @@
       "source": {
         "name": "MDR.de",
         "url": "https://www.mdr.de"
-      }
-    },
-    {
-      "id": "0f06b40fedaa",
-      "title": "Blutdrucksenker im hohen Alter reduzieren? Bei diesen Patienten könnte das möglich sein - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXdJQzdpN1hxUGhkSkg0c05VcGh6bXNPZWtOeE02dlAxMlk0bjN5MGpOMXlxdm5lZk84MzRQdWJTLWh4ZFJkY0Rya2RtWVBEWm5TWXZsYl9qRko5RkUxYVdPOXkwTzA5SUZvXzAyX1dYLUpfTjFrYXFnNHZ3UTdBWm9IWTBzMTg4emN3V3ZMOTRwU1Jrd1FJQWVDeDM5QmQ4SWRSS3FrdXJWZk91NEc4Qk5KTDdsOC1FU0VvVkplQ0lBdw?oc=5",
-      "published": "2026-09-09T07:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
       }
     },
     {
@@ -524,16 +564,6 @@
       }
     },
     {
-      "id": "27e3605168d6",
-      "title": "EU-Notifizierungsverfahren: Regierung verteidigt neue Versandvorgaben - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb1Jqa3hvckRiQ3MzTWF3RHRtd19DYl9aWTRMSmJrZDd4cGJOSjl6YkNxOFVQMDF1QW4tY3FKTnlZX3BZQUFVNzNLeGFxNDdfOTFGRkg3YUFERlo1TnV0MHd3UlNwdGtsRFVYSndiUHZfdXVXN2g1a0puQVFhNU1OQWh1MkNPb2FJbWFuLXN1N3FwTzdkc0I0THNGMkxlREtjWUtBSVFsa0t3ZWM5bjQ1bFgzLVdlVlRzNHkyT1BrQUtYMDZxcngzc3lSekRMckM1?oc=5",
-      "published": "2026-06-15T07:00:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "47afc2884d76",
       "title": "Hitzewelle: Medikamente wie die Pille verlieren ihre Wirkung - geo.de",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlBGMHYwcEltMnpsU3BxSjY5LTdwcEVsQ2pSeDJNd3pwTS1OZ3JCWmpMYmVnaTg4R01KS2FGeWN3QmJwYzg2dEphb24yVlRKbnFKUGtlN2tMdkswbXRnQ1VqRUItTUtzaWhGNjgtNDE0YjlBTENHeG9acmFaRk84Q0hnamZXU2JRbkxLYmtnN1NWeVZjVFkxS09uRWFzVEI3WUtxbm5BbTdPLW1pcVdjYw?oc=5",
@@ -551,6 +581,16 @@
       "source": {
         "name": "vfa. Die forschenden Pharma-Unternehmen",
         "url": "https://www.vfa.de"
+      }
+    },
+    {
+      "id": "27e3605168d6",
+      "title": "EU-Notifizierungsverfahren: Regierung verteidigt neue Versandvorgaben - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb1Jqa3hvckRiQ3MzTWF3RHRtd19DYl9aWTRMSmJrZDd4cGJOSjl6YkNxOFVQMDF1QW4tY3FKTnlZX3BZQUFVNzNLeGFxNDdfOTFGRkg3YUFERlo1TnV0MHd3UlNwdGtsRFVYSndiUHZfdXVXN2g1a0puQVFhNU1OQWh1MkNPb2FJbWFuLXN1N3FwTzdkc0I0THNGMkxlREtjWUtBSVFsa0t3ZWM5bjQ1bFgzLVdlVlRzNHkyT1BrQUtYMDZxcngzc3lSekRMckM1?oc=5",
+      "published": "2026-06-15T07:00:00+00:00",
+      "source": {
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -644,16 +684,6 @@
       }
     },
     {
-      "id": "cbd26157313c",
-      "title": "Haushaltspläne: Mehr Geld für Produktion kritischer Arzneimittel, keine Mittel für Gesundheit und Pflege - Aerzteblatt.de",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNa19XTmtzLWdGTUNhcTkyNVVMZnhDVnlNVkxETGwwVDZ1X3dFVExwZEpDZU0wREhkUk91WEgwV0lJSXEwNTJydG1TbjVRV0FVRy1rUDhwYWtBeVdkYVJuSXo2SmhPUHJ1cWRZYWc3YW5pN21mc18wZUp4Y2FSZG53QnJQZk1RZ2FFeXBxN2VkUDRFYy16ZjgxQkNSc3ppZ1ZPWGdNdG9SanVveHNHc2ZUQU5qV2JDQXpINnVVd2x5eXplUnBDZjJCdGJLRk9QemRtaEpvYlNrTjM0anBWaDRDbHBYY1d2NUtZY1N2Zmx1SWU?oc=5",
-      "published": "2025-11-11T08:00:00+00:00",
-      "source": {
-        "name": "Aerzteblatt.de",
-        "url": "https://www.aerzteblatt.de"
-      }
-    },
-    {
       "id": "f92665691e36",
       "title": "Gesundheit: So will die EU Engpässe bei Fiebersaft & Co. verhindern - Tagesspiegel",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcDl1WkpGU2VsQWhwUXd1WWxXSUhVN2Y3R2hTdl9GTHNxcDl2NFhUejhMXzhtOVUteVRjYmlZZDVNa0lETm9QSWNsWXB2c09CcTBqV3M2Wk5Fc0FVRlRaaDFzN1lDVTRFdl9IeXZvU2h3VjhJVGFUQ29lNmdqOUFld1dsd3ZNaVF5OFRETVFqckdoWk1udUFSQWdzMVdLQWxJd3A0eXdiVzhJR3pmY1FOeVQ0aUFxZ3BGdlpGazFn?oc=5",
@@ -714,6 +744,16 @@
       }
     },
     {
+      "id": "6ec9a640169a",
+      "title": "Intimgesundheit der Frau: Arzneimittel der Selbstmedikation richtig anwenden - Monitor Versorgungsforschung",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZy01dWVucjhyQ1RpaWpxTUF4YWlpcmNTU2NxWkdORVVfd2UtaXA0UkJvVTlKNEp6SE1aYUhPMmxhME5YYkVtbDJGSVcxQTUtWTg5TkM5VkR3TFktU1lXOGxTSlk0cWNUUmtjY1d1aFpndENHdk9aVk9HTi16VjFzbzBtYWhOb0FQdDNYMnNkV3pkX1Nwbk42V0Y2N2ZZX2FMOHdfV2Nna3gyNWlCblVmZFZCZ29pR0gxbzA0eUpINE5NcXc?oc=5",
+      "published": "2026-03-09T07:00:00+00:00",
+      "source": {
+        "name": "Monitor Versorgungsforschung",
+        "url": "https://www.monitor-versorgungsforschung.de"
+      }
+    },
+    {
       "id": "09e9d0a2ff53",
       "title": "Krebsmedikament: Meistverkauftes Krebsmittel wird offenbar viel zu teuer verkauft - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUdKR1hQcHVBS3JEX3dma19JcW5GTmlCcmxGRmpKbHFwZzduVkpReEh1RnFiOUM2amRvRGl4Z0tDellhTUc1bzU1cl82T3J0N1hnYnVDZF9ERlpxU3JobkphRmRjVk55cjRUZ0tkTlFTZmRSYm0tQVpYSzBtb2xNclVkelpWaTJ5UXQ4TVNoUVFoeVd5RkpqanJqMWpmdw?oc=5",
@@ -751,16 +791,6 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
-      "id": "6ec9a640169a",
-      "title": "Intimgesundheit der Frau: Arzneimittel der Selbstmedikation richtig anwenden - Monitor Versorgungsforschung",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZy01dWVucjhyQ1RpaWpxTUF4YWlpcmNTU2NxWkdORVVfd2UtaXA0UkJvVTlKNEp6SE1aYUhPMmxhME5YYkVtbDJGSVcxQTUtWTg5TkM5VkR3TFktU1lXOGxTSlk0cWNUUmtjY1d1aFpndENHdk9aVk9HTi16VjFzbzBtYWhOb0FQdDNYMnNkV3pkX1Nwbk42V0Y2N2ZZX2FMOHdfV2Nna3gyNWlCblVmZFZCZ29pR0gxbzA0eUpINE5NcXc?oc=5",
-      "published": "2026-03-09T07:00:00+00:00",
-      "source": {
-        "name": "Monitor Versorgungsforschung",
-        "url": "https://www.monitor-versorgungsforschung.de"
       }
     },
     {
@@ -854,6 +884,16 @@
       }
     },
     {
+      "id": "2be772648a56",
+      "title": "US-Zölle: „Gesundheit darf kein Kollateralschaden der Handelspolitik sein“ - Pharma Fakten",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGRnOWczZVozQzhnVXd4Ukl5U3Z1RXE1WG5ORFU2ZlVZRVpxRms0RkhiODY0WjJoMFQwRV9Kb2NpX2pVbU5fb3hqT3BzeG1lelN4cW1Mc29wei1OcGVOUWttTVpCaXhJMmswSFJ3U181S0kzc3lfel9OUDZzSXkzRXNFdVRfYXhubFQyV1g3U3lMTFhGc19aTmZNV3AwUTlyMVFUVGtR?oc=5",
+      "published": "2025-07-29T07:00:00+00:00",
+      "source": {
+        "name": "Pharma Fakten",
+        "url": "https://pharma-fakten.de"
+      }
+    },
+    {
       "id": "1f4441bb42a2",
       "title": "Medizinprodukte: US-Arzneibehörde will Auflagen für neue Medikamente lockern - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDQ4aUF0OUVjbTB5LXZPc1JjcGo2U2RMUHdCNlpmQXV3RHFQeHJfRHlGcUZxVDRjZEVZV21TRmRTalZTdU9WN1RWeFREc212am9oREtTNjNBU0o5dW51RHM3US1WOXdFbWtnZ1RwM2diM21uTkVRN25HTVc1ZjNiM2Vhc0FjYXlBd1FadUM2RGd0UkEyalBmUWNpcmxMNTV3dUswMGlQSQ?oc=5",
@@ -861,6 +901,16 @@
       "source": {
         "name": "DIE ZEIT",
         "url": "https://www.zeit.de"
+      }
+    },
+    {
+      "id": "cb759c517901",
+      "title": "Arzneimittelrisiken: Apotheken senden 11.000 Verdachtsmeldungen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUEp3aW42WGtadEhHTmFUVDIwN3RXbEhtVWh5ZVktdDRyN0Q1azB0N0NHbG5hSGViU2lDVG5VZ0xtbzRiTGZackpzdnlfUk1IZjQwZ0ticS1uV2xLcjJMbHZrTTdzUkFuSmh4c19BTkFFODJadGhlVjk0VUVDaXB6T0hJWERDMnRuX3R6ajA2OVVJZWZTT2k3WDk4TjJXdw?oc=5",
+      "published": "2026-03-03T08:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -894,16 +944,6 @@
       }
     },
     {
-      "id": "2be772648a56",
-      "title": "US-Zölle: „Gesundheit darf kein Kollateralschaden der Handelspolitik sein“ - Pharma Fakten",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGRnOWczZVozQzhnVXd4Ukl5U3Z1RXE1WG5ORFU2ZlVZRVpxRms0RkhiODY0WjJoMFQwRV9Kb2NpX2pVbU5fb3hqT3BzeG1lelN4cW1Mc29wei1OcGVOUWttTVpCaXhJMmswSFJ3U181S0kzc3lfel9OUDZzSXkzRXNFdVRfYXhubFQyV1g3U3lMTFhGc19aTmZNV3AwUTlyMVFUVGtR?oc=5",
-      "published": "2025-07-29T07:00:00+00:00",
-      "source": {
-        "name": "Pharma Fakten",
-        "url": "https://pharma-fakten.de"
-      }
-    },
-    {
       "id": "8d6c279774fa",
       "title": "Arzneimittelpreise im Fokus: Innovation statt Pauschale - vfa. Die forschenden Pharma-Unternehmen",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2NjMlpJU1NlMTBseFY5Z2h1aGMtdFo4YklYRDJEcEw1UnlLMlJ5WlQwSUdYVGg0clI0bm5NSUV5bmNoa1FzTi1oUUtBSFU4bElXODRQQ1JXZ1hQb09lMnBhNlI0TjRFWERYUUNVOFBXNHU3RzNpbGhSRE9CZFhaTnpFRC1mZTZ4YVpuTkJiVmtfd0FHUU9B?oc=5",
@@ -934,13 +974,13 @@
       }
     },
     {
-      "id": "87638cdfc417",
-      "title": "Schwangerschaft: Studie gibt Hinweise auf erhöhtes Autismus-Risiko durch bestimmte Medikamente - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG1raUF1aU1ZeFA1Mjk1UjhFWFNidE1nbHdvbXN6OWw3cXVIRU1nYmMyQXY5djR6LUdCeTd2NnVNWFYzSWZGWldyX3lwLW8yalh6WktoVWFoVmRBMGJ2US1uNHRfTUVwaFFvZHN4UjVJcUY3MWdvWVlIclJ1M3ozeWRpcHF0WVQ3b2FDcHl4VW1yQ1BNcU8yLU5TaFpGdHRhcUtzZHRmY1p6RlBnc0tXdXVjeUlvVTBUeTNfeEpiMkVxbVAyOVNyTTJB?oc=5",
-      "published": "2026-04-29T07:00:00+00:00",
+      "id": "864635e7ebdb",
+      "title": "Intransparenz auf Kassenkosten | Presse und Politik - AOK",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWtzZEpNZXhiWVJPekJyX0xENnQ1bFpNY1RsWVpoRDM5S2ptYnhzZGhzdVllTmNVXzQwZWtMVTBraGVodjk1S200QVlkc08tVEtWZ2hpS1RGY0J6aXRaRW1HR3VhVnNuazgzT1pwMEdVNk40X25ESkFXR21tVVNaRDJQQjd2dw?oc=5",
+      "published": "2024-01-22T08:00:00+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "AOK",
+        "url": "https://www.aok.de"
       }
     },
     {
@@ -954,53 +994,13 @@
       }
     },
     {
-      "id": "864635e7ebdb",
-      "title": "Intransparenz auf Kassenkosten | Presse und Politik - AOK",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWtzZEpNZXhiWVJPekJyX0xENnQ1bFpNY1RsWVpoRDM5S2ptYnhzZGhzdVllTmNVXzQwZWtMVTBraGVodjk1S200QVlkc08tVEtWZ2hpS1RGY0J6aXRaRW1HR3VhVnNuazgzT1pwMEdVNk40X25ESkFXR21tVVNaRDJQQjd2dw?oc=5",
-      "published": "2024-01-22T08:00:00+00:00",
+      "id": "aeb53cf02c6f",
+      "title": "Gesundheitspolitik: Worauf es jetzt ankommt - Pharma Fakten",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Od1V1Q1o3RkRYSVJ2OF81S0JXMTNqay0yaXROd1AxTHVXWGlwV1c1dmR4d09PVlVQR3NlTkhOeW1hR3h0SDQ4VzYwak1kMlJqWDh5bEdPZm5mVVhDWTZzMElIcnpCaTBlSUlLX3VyeENJanY1dlZqa3RvSGo1QQ?oc=5",
+      "published": "2025-05-27T07:00:00+00:00",
       "source": {
-        "name": "AOK",
-        "url": "https://www.aok.de"
-      }
-    },
-    {
-      "id": "62d3f46a88a8",
-      "title": "Maßnahmen der EU zur Verbesserung der öffentlichen Gesundheit - European Parliament",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzhCNzVfWlJpeVRpVnRlZDB1VDB6WVBfYzJsbk1qSVVTMEo0OWVjWEhFQTdyWHV4Ym1GemQtUHBkU3ZxVmI1R0lPVzE3SVN0Qzd2OW5JSVRKUjkyX3dadEVIb2pGdzRxOU01QVRQMXEzaTJ3VjVPTTN3MmN4TVdlUlZKTTdUZGM1R3hwT19HWVRKckhyeWVKYmxYSjJMSWZSZVhWSWc5dnBXcjBQdlk2TG5WcV9hOGpXX29fWm1tdTFVcmJPU1Jr?oc=5",
-      "published": "2023-10-17T07:00:00+00:00",
-      "source": {
-        "name": "European Parliament",
-        "url": "https://www.europarl.europa.eu"
-      }
-    },
-    {
-      "id": "e15111937791",
-      "title": "EU-Gesundheitsminister drängen auf unabhängige Arzneimittelproduktion - Aerzteblatt.de",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVd0ak5vc1MzMkdFUnN2QWVUWHp1aVl5TVBDdkVTTmFSX1k4LXJlNlVBOXJnenJ3V1NRQzVYQ25Od0I3Z3l1TGlTU1hBdHVtQjdDaXI3VzVKakwxSkNCN3dEMEZBNldDb3ppa3dMNTE3NnNOT1hWcElBanJUSVFZTXNMeFJuVDlROTQzS3RNWHJreFZIdk11cWR0NmxmdlkyVmlLcmRXUEU3d3JadW9XZE5fbFY1M0tLMWxBYXo4d1l5T1BMVTBNbnJ3VEhSWkFKQkpNdQ?oc=5",
-      "published": "2025-03-26T07:00:00+00:00",
-      "source": {
-        "name": "Aerzteblatt.de",
-        "url": "https://www.aerzteblatt.de"
-      }
-    },
-    {
-      "id": "132959ae824c",
-      "title": "Prostatakrebs: Neues Medikament könnte zukünftig Rückfallrisiko senken - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHA4UW9qc3JzMGNtWUlkSlFGWHZNVUZlWlBRellBckFvanZLUGdsTU9aVzMwMDVTT0hacktYZlBwUkRrZGs1eE1IYUtnRkJzM0tucHRqV05xaTJLVFY2bTlkS3JSTkZQZG9MRUFkYlVoeXBILXhXQ2oxa1U4Wnd0LVFoSUhaWXZiNGh5Y2drUHNtY3dGWjFSTXAtck5MZ056Y0lnX25LcFFqS0hY?oc=5",
-      "published": "2026-06-02T07:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "9b4ec0dc8566",
-      "title": "Arzneimittel-Kompass der AOK: Ein Faktencheck - vfa. Die forschenden Pharma-Unternehmen",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXNlN2NkNFZqd0ZfUHA2OE9YbG1zOGdGbGxhY0pDRENaX1RLYS1VNV9tRE1nN0tyTEhGOTZKQ21XTXhiQjdJb0FxTGI5V09qYXNWXy1GRkNLenBnVDRZbTA4NEhnX3gzcjZabTZBc1NOcTRtOVMtS1RIMU9GUkI0MjJsSUhVQk1BQVR0T2FnUW9ZYTI0clhjNGJMOEcwVnM?oc=5",
-      "published": "2025-12-10T08:00:00+00:00",
-      "source": {
-        "name": "vfa. Die forschenden Pharma-Unternehmen",
-        "url": "https://www.vfa.de"
+        "name": "Pharma Fakten",
+        "url": "https://pharma-fakten.de"
       }
     }
   ]

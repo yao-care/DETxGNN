@@ -141,6 +141,18 @@
       "count": 2
     }
   ],
+  "/drugs/benralizumab/": [
+    {
+      "url": "/news/benralizumab/",
+      "title": "Nachrichten zu Benralizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nachrichten zu dermatitis",
+      "count": 1
+    }
+  ],
   "/drugs/bezlotoxumab/": [
     {
       "url": "/news/bezlotoxumab/",
@@ -191,12 +203,12 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -225,12 +237,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 24
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 31
     },
     {
       "url": "/news/obesity/",
@@ -290,12 +302,17 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Nachrichten zu Carfilzomib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
       "count": 25
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
+      "count": 1
     }
   ],
   "/drugs/cilastatin/": [
@@ -338,16 +355,28 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nachrichten zu Clomipramine",
-      "count": 24
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 31
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nachrichten zu Angststörungen (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/cobimetinib/": [
+    {
+      "url": "/news/cobimetinib/",
+      "title": "Nachrichten zu Cobimetinib",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
       "count": 1
     }
   ],
@@ -474,6 +503,18 @@
       "url": "/news/stroke/",
       "title": "Nachrichten zu Schlaganfall (stroke)",
       "count": 17
+    }
+  ],
+  "/drugs/dupilumab/": [
+    {
+      "url": "/news/dupilumab/",
+      "title": "Nachrichten zu Dupilumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nachrichten zu dermatitis",
+      "count": 1
     }
   ],
   "/drugs/duvelisib/": [
@@ -608,12 +649,12 @@
     {
       "url": "/news/etanercept/",
       "title": "Nachrichten zu Etanercept",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
@@ -771,6 +812,13 @@
       "count": 1
     }
   ],
+  "/drugs/ibuprofen/": [
+    {
+      "url": "/news/ibuprofen/",
+      "title": "Nachrichten zu Ibuprofen",
+      "count": 2
+    }
+  ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
@@ -851,6 +899,18 @@
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
       "count": 3
+    }
+  ],
+  "/drugs/ipilimumab/": [
+    {
+      "url": "/news/ipilimumab/",
+      "title": "Nachrichten zu Ipilimumab",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
+      "count": 1
     }
   ],
   "/drugs/irbesartan/": [
@@ -1154,12 +1214,12 @@
     {
       "url": "/news/methotrexate/",
       "title": "Nachrichten zu Methotrexate",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -1224,12 +1284,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Nachrichten zu Natalizumab",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -1294,12 +1354,17 @@
     {
       "url": "/news/omalizumab/",
       "title": "Nachrichten zu Omalizumab",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
       "count": 4
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nachrichten zu dermatitis",
+      "count": 1
     }
   ],
   "/drugs/orbifloxacin/": [
@@ -1390,12 +1455,17 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Nachrichten zu Pembrolizumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
+      "count": 1
     }
   ],
   "/drugs/pemigatinib/": [
@@ -1431,12 +1501,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 25
+      "count": 33
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 31
     },
     {
       "url": "/news/insomnia/",
@@ -1585,17 +1655,22 @@
     {
       "url": "/news/risankizumab/",
       "title": "Nachrichten zu Risankizumab",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 2
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nachrichten zu dermatitis",
+      "count": 1
     }
   ],
   "/drugs/risdiplam/": [
@@ -1650,12 +1725,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 31
+      "count": 39
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 31
     },
     {
       "url": "/news/schizophrenia/",
@@ -1672,12 +1747,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 31
+      "count": 39
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 31
     },
     {
       "url": "/news/schizophrenia/",
@@ -1781,12 +1856,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 25
+      "count": 33
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 23
+      "count": 31
     },
     {
       "url": "/news/insomnia/",
@@ -1821,6 +1896,18 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
       "count": 25
+    }
+  ],
+  "/drugs/tacrolimus/": [
+    {
+      "url": "/news/tacrolimus/",
+      "title": "Nachrichten zu Tacrolimus",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nachrichten zu dermatitis",
+      "count": 1
     }
   ],
   "/drugs/tadalafil/": [
@@ -1892,12 +1979,12 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "Nachrichten zu Tildrakizumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tocilizumab/": [
@@ -1950,6 +2037,18 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/trametinib/": [
+    {
+      "url": "/news/trametinib/",
+      "title": "Nachrichten zu Trametinib",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
       "count": 1
     }
   ],
@@ -2015,17 +2114,22 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Nachrichten zu Ustekinumab",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 2
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nachrichten zu dermatitis",
+      "count": 1
     }
   ],
   "/drugs/valsartan/": [

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Etanercept. 3 vorhergesagte Indikationen."
 permalink: /news/etanercept/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Etanercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Etanercept?">
-<strong>Etanercept</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Etanercept</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Etanercept mit den
 <p><a href="{{ '/drugs/etanercept/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5)
 
@@ -74,6 +74,16 @@ Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSk
 <span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
 
 Quelle: [Oberpfalzecho](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0dmUWVxOG04NFY0MVpTY3U3cXhlOXBSQ1hZZGxZRTJXTEc2R1NGdXgzLUlzdzU0ZU5xcVN5bUFpVmJpSjR0cTdNUjVFVUxnbDhKNElxR25WQ0ZVWEpHcHQ5UnFaS2pRRmFkbEl1TzdoWm9OREhkNTU5NEE2a1FmRklyaXRHaVBvWHBqVEJramlxOGwzTFA3blpBZnNkZUVfOTFadUhIc1BUQ2MtZkxGU1gyVzd2dU5kclNRMTl4NkljNHhmLVdwSg?oc=5)
+
+---
+
+### [Online-Dialog: Ernährung – wo findet man verlässliche Informationen?](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnl2SXFzTkplYVUyYWJrdGlYWE5ITGdiNk05Z1hIODVrOENrX1R1TktZVEppeEZIbFZGWHk3bUdGeG5WYU5nWXA2RWk1NXFkNGFLbExzSlZDSGg0N2g0aVByUFpldzN2alFyRkNjTlFCekZUQ1ZIMjVQSjZXNXdZOWlQSzdyTW1jbE1DR1d4aEZ0OGE2bDRhdFVqZmJKcW94emJaUHFHOTNBNEZTSTJuR3FoZms5aFkySEVtQXQwcXI?oc=5)
+
+2026-12-05 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → ursprüngliche Indikation</span>
+
+Quelle: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnl2SXFzTkplYVUyYWJrdGlYWE5ITGdiNk05Z1hIODVrOENrX1R1TktZVEppeEZIbFZGWHk3bUdGeG5WYU5nWXA2RWk1NXFkNGFLbExzSlZDSGg0N2g0aVByUFpldzN2alFyRkNjTlFCekZUQ1ZIMjVQSjZXNXdZOWlQSzdyTW1jbE1DR1d4aEZ0OGE2bDRhdFVqZmJKcW94emJaUHFHOTNBNEZTSTJuR3FoZms5aFkySEVtQXQwcXI?oc=5)
 
 ---
 

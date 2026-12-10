@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/tacrolimus/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Tacrolimus"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Tacrolimus. 2 vorhergesagte Indikationen."
+permalink: /news/tacrolimus/
+last_modified_at: 2026-12-10
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tacrolimus/">
-<meta http-equiv="refresh" content="0; url=/drugs/tacrolimus/">
-<script>location="/drugs/tacrolimus/"</script>
-<a href="/drugs/tacrolimus/">/drugs/tacrolimus/</a>
-</html>
+
+# Nachrichten zu Tacrolimus
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Tacrolimus?">
+<strong>Tacrolimus</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Tacrolimus mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L1</li>
+<li><strong>Vorhergesagte Indikationen (2)</strong>:<ul>
+<li>seborrheic dermatitis</li>
+<li>parapsoriasis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Wie gut hilft Telemedizin bei einer atopischen Dermatitis? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Bezug: “dermatitis” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

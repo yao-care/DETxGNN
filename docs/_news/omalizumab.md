@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Omalizumab. 9 vorhergesagte Indikationen."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Omalizumab?">
-<strong>Omalizumab</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Omalizumab</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Omalizumab mit den
 <li><strong>Vorhergesagte Indikationen (9)</strong>:<ul>
 <li>bronchitis</li>
 <li>Atopisches Ekzem (atopic eczema)</li>
-<li>dermatitis</li>
+<li class="indication-matched">dermatitis<span class="indication-tag">📰 dermatitis</span></li>
 <li>bronchial neoplasm (disease)</li>
 <li>acne keloid</li>
 <li>acrodermatitis chronica atrophicans</li>
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Omalizumab mit den
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Verkühlt? Die besten Hausmittel gegen Husten, Schnupfen und Halsschmerzen](https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xSV2R4aHlxNVpIXzFRQWQzZDNlb2VOdmpFLV9LY2JpT3dOUTd6d09Uc1JXVUZhdEktd2RWVld2djlpalhUSXFJcW9MdHdnRW4waURiSzVmdTNSb1F4ZmZ1X1BDR2NzY0tsS0szWjFLTlJkcU9wY19rQWJLbXczX1JCbzF2ZWN2Q0g0N0d4b1Zzd0s0ZFVYU2R6TktENzFMZnVCaGRGTQ?oc=5)
 
@@ -50,6 +50,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Omalizumab mit den
 <span class="news-basis">Bezug: “Schnupfen” → ursprüngliche Indikation</span>
 
 Quelle: [looklive.at](https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xSV2R4aHlxNVpIXzFRQWQzZDNlb2VOdmpFLV9LY2JpT3dOUTd6d09Uc1JXVUZhdEktd2RWVld2djlpalhUSXFJcW9MdHdnRW4waURiSzVmdTNSb1F4ZmZ1X1BDR2NzY0tsS0szWjFLTlJkcU9wY19rQWJLbXczX1JCbzF2ZWN2Q0g0N0d4b1Zzd0s0ZFVYU2R6TktENzFMZnVCaGRGTQ?oc=5)
+
+---
+
+### [Wie gut hilft Telemedizin bei einer atopischen Dermatitis? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Bezug: “dermatitis” → vorhergesagte Indikation „dermatitis“ (L5)</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5)
 
 ---
 

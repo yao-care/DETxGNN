@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Natalizumab. 5 vorhergesagte Indikationen."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Natalizumab?">
-<strong>Natalizumab</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Natalizumab</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumab mit de
 <li><strong>Vorhergesagte Indikationen (5)</strong>:<ul>
 <li>bronchitis</li>
 <li>parapsoriasis</li>
-<li class="indication-matched">psoriasis<span class="indication-tag">📰 Schuppenflechte</span></li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriasis</span></li>
 <li>Schwere nichtproliferative diabetische Retinopathie (severe nonproliferative diabetic retinopathy)</li>
 <li>acute lichenoid pityriasis</li>
 </ul></li>
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumab mit de
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5)
 
@@ -76,6 +76,16 @@ Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSk
 <span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMivgFBVV95cUxOblo0aHphLTYtZ29uUGlscmNyZHZYaEh3eU0xbmw5X1VWR0E1UUk3clQ0VWpuQ2JFRGpQQlRBSS1kcXNQVXE3ZUJFbkdKbEF3dHhVZGd6M0Z6aFZreVhvSWtoYlVHclVpN2dvcnhCd3JzMTRRT0RGN2twQ045bTE4TFFibUJsWkN2QlVjbGhMdUtOc1hQZk5OVzBrVWJ3OWNBN045V2JfRWFhbVkzLWZ3Vl9QNXljN3gtWmdDMVpR?oc=5)
+
+---
+
+### [Online-Dialog: Ernährung – wo findet man verlässliche Informationen?](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnl2SXFzTkplYVUyYWJrdGlYWE5ITGdiNk05Z1hIODVrOENrX1R1TktZVEppeEZIbFZGWHk3bUdGeG5WYU5nWXA2RWk1NXFkNGFLbExzSlZDSGg0N2g0aVByUFpldzN2alFyRkNjTlFCekZUQ1ZIMjVQSjZXNXdZOWlQSzdyTW1jbE1DR1d4aEZ0OGE2bDRhdFVqZmJKcW94emJaUHFHOTNBNEZTSTJuR3FoZms5aFkySEVtQXQwcXI?oc=5)
+
+2026-12-05 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → vorhergesagte Indikation „psoriasis“ (L5)</span>
+
+Quelle: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnl2SXFzTkplYVUyYWJrdGlYWE5ITGdiNk05Z1hIODVrOENrX1R1TktZVEppeEZIbFZGWHk3bUdGeG5WYU5nWXA2RWk1NXFkNGFLbExzSlZDSGg0N2g0aVByUFpldzN2alFyRkNjTlFCekZUQ1ZIMjVQSjZXNXdZOWlQSzdyTW1jbE1DR1d4aEZ0OGE2bDRhdFVqZmJKcW94emJaUHFHOTNBNEZTSTJuR3FoZms5aFkySEVtQXQwcXI?oc=5)
 
 ---
 

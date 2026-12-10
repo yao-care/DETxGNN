@@ -1,7 +1,592 @@
 {
-  "generated": "2026-12-10T05:57:28.314361+00:00",
-  "count": 166,
+  "generated": "2026-12-10T23:31:10.861139+00:00",
+  "count": 179,
   "news": [
+    {
+      "id": "3e7a77319af9",
+      "title": "Neurodiversität: Autismus und ADHS bei Frauen - Deutschlandfunk Nova",
+      "published": "2026-12-10T17:05:25+00:00",
+      "sources": [
+        {
+          "name": "Deutschlandfunk Nova",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkptYTM1bnBJdlJtLUxRZFFwaHp6RTZDc1huQVV5S29rWUVTNnk5cW5PenQyWVdNZXdlSTZHZUdEOUIwMDdyX1BlSXlMT3YxamFjR1VjUXluUHYyY3RtZ0FmREJXUjdMVkh4UzhTWWhySHp3a1Y3c2ZTVnRzbmdMSm45b0FrSjU2VEZ5V29sazQzNWhvbDNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b690d8182c4",
+      "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln",
+      "published": "2026-12-10T13:46:22+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "75646f6e7bd2",
+      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
+      "published": "2026-12-10T12:44:35+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "8edf50a23126",
+      "title": "ADHS bei Kindern: Neue Sensoren könnten Diagnose erleichtern - KOSMO | Eine starke Verbindung!",
+      "published": "2026-12-10T12:18:23+00:00",
+      "sources": [
+        {
+          "name": "KOSMO | Eine starke Verbindung!",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUUJQOTZ2Z1Z0Y29UQk1mbDdrWDdnZWNTbEhFZlI3WnBGN2VRQVgzWTg5LVU5MDJhMjRTYXpVY3JVOVRtLWc4M1VZM1Boc2FtM3VtdFdCNDhVcTlKYkdKcm41ZURyU3FwYTBacXhLMXR4a0xGQXZ2cHFidG5kclZSU2t5YWt1bWU0Rnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "623603bab1b2",
+      "title": "Autismus und ADHS zugleich: Warum AuDHS bei Frauen oft unerkannt bleibt - Oberösterreichische Nachrichten",
+      "published": "2026-12-10T12:16:00+00:00",
+      "sources": [
+        {
+          "name": "Oberösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbFQxTHVNQkhXeVZNcmt5dDFIZ0Z1TkdUdnk1VlZzYUxBTC0wZ0NvSEpiMloydTlyN1NsYU9iR0NyWTk0U1ZxVV9jUkl5SDZ2dk5nb2tDRnVQd29JejE4ZVIyMmgyMFlwWDZ5eVNsSnczR0QzNko4elZNNHllSHBlVG15REtZT09LUWtzZGltTXlkeE94NnZLUjZLTnlHejVacXZF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2af86212ada9",
+      "title": "Neue Studie: Können Wearables ADHS-Symptome im Alltag erfassen?",
+      "published": "2026-12-10T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kurier",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3ZxUVVqUl9Mdkl3NEV2cTNBLUE3NmhvZXpLZXRHSVVBNTNzV1VYZ3JQWVdHRUxzMnlPeG85ekFOa05WbENwbjJHak56Unh0dTNiQjl3dWZoUUlsWm0waW13UENBRl9wVUdpZVhyQUoxanAzX3plLVQyTGJvbXJrVVM3RzJEUmZyelE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b62278b1db7",
+      "title": "Wo stehst du auf dem ADHS-Spektrum? Doctor Change veröffentlicht kostenlosen ADHS-Test für Erwachsene",
+      "published": "2026-12-10T08:51:00+00:00",
+      "sources": [
+        {
+          "name": "openPR.de",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlVOSTl6N0dLUWtvcW0zZzdEMEtCVkdrY0pPa1BlRWlKbVdid292dVFpblpBUDcyd0lfZmRLUzNSOUJyUUR6eG5pREVaM1doWUpJLUpBdXFzNnZvaTRkOC1WZktLMlkyaURWOXV3elJUeWhXOTRvVzAzLUVxb2d0dEl5c2U2YmxpVFd6bzZaaWE3ZE1wUjFRY04wbUphZzdIRG5paXVZZnd5U2hVZ0JGeWJmT0hmMGhQRTdlTTBLdng4cjNDbGtkalZzOVVldUVhelg4eE1WWGF6UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d26a89125dca",
+      "title": "Autismus und ADHS kommen oft gemeinsam vor - Thurgauer Zeitung",
+      "published": "2026-12-10T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Thurgauer Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdl9fc0ZGc2pvdzEzaURidlR4NUJSaWxlcmtzT1dOSGdyZHo1Q3ppWkJuX1NQUldHSl8zNTNXdGNFMFdualB4ZHpIVmRXNkN5cXB6bTAxVHRyaUtGZWtSUF9TdFVTRzJ3blg0YThOcWFsY3RCcjRma0FibTg4cmdrSGdNamlFelU4clczLUZHSkpwd3l2R3JoVkJFdDRrOWtNQ1ZTWHBQdzlfaThHRVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "340971cc939c",
+      "title": "Neuer Winterfahrplan für Nordsachsen + Fördermittel fürs Heide Spa + Selbsthilfegruppe für ADHS-Betroffene - LVZ - Leipziger Volkszeitung",
+      "published": "2026-12-10T03:56:07+00:00",
+      "sources": [
+        {
+          "name": "LVZ - Leipziger Volkszeitung",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRjY0VTNkclZrQ1NVYUFyM0JhTkNnaHRLTFc5bmVrNGRPdU9YSjdKdGh2a0ZZdHNsYXoxR2dJVmZFZW1IRTlwTm5vZW1UckRZRmh6Z0dFUnVfYkN1WHdBVU5uZDRMWHE4YlBuOGp6cjJTeVVQN2w4ZEl6bTQ0c3NWWTJjSzdncGZGclhFVnQ1UTBYVDFqN0doaXhQUFdSSnlTckwyeFBxR3dIQ1hrVmhDVFZSTHE1Nmt2ekVwb0h1WURfTEFUQ2h6V2hnODAwd0Y5RlgzZGhsQ01rbVhYUUdoTHlTWVJsTklycHktSmZUUDBFS0M3N3REaUx30gGWAkFVX3lxTE04cDJkcFp4X3ZEWXBnSTNTY2xRRGI4eXpOZmZ0YzFIT2lMRzNENDZQamg4VTJ3a3lQV1cyY1J0OElFYVdvVjRVTl81cXIzTlAxQXowUFhaSVd4VTZqYVpfNGpsOEtMMjkzV2tHQ1FxZEtaOU1uWkhOOVE1UllXX2RXZDFSZVNmTWQ5bnRKZ2pIRzlLZ0tyWmVrWHlDMDRTV1l1TXJsWVhHZEVDMXFGaWx1cmpSUGVBMDRZU3pGWVhsbWFGLVdqOWVzRWlxS3VOZnhUNVgtcTRrN2pfMEsxMHNadlV4NVpJWFl4Wm9zSUFRdk5DMFRFSVNCTFN6eWNGVEc1a0RMVENNV0h6SXhuUC1mWVFqVnln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a336e1caeda4",
+      "title": "ADHS haben oder daran leiden? Manuel Rubey und Simon Schwarz in der Stadthalle Cham - Mittelbayerische Zeitung",
+      "published": "2026-12-09T16:29:55+00:00",
+      "sources": [
+        {
+          "name": "Mittelbayerische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUlSSnBoZXU3RUNxZUZlOF9XS1hVSk0wUHZvTzlROGpUOFBUNy1GZHlyOFFkbF9HU2liRGt2anZiMzdPUkJmMlpDcUV1Yy1BWVNxdG1tLWl1LUFJMlVmbjBabDdUbUhoOUtCZ3N5cklfRmtVY2tKWG1HQjIxcVpvazNIdWNDM0s2LWVWLWFmYVZXSDltbEQ4TjAyUm43U19JZDZnT3hKVENHOGh2ajNGaGdRZTRNWDNtUW5CMWJ0bWpXUFUtWDB6UmtfUWxsWVFRNEJGMVBRSW9LeTR5Qmww?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5693268d2ef0",
+      "title": "Pickelsticker: Trend erobert auch Deutschland: Sichtbare Verletzlichkeit: Doch helfen sie wirklich gegen Akne?",
+      "published": "2026-12-08T08:38:21+00:00",
+      "sources": [
+        {
+          "name": "MarktSpiegel",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFo4SHJXaS1pdTlWbkY5QjI1SDhVTXlLRWpOMVpkWWpycml4UDJseS1raFNZM2tDb0ZFaFFxRFd0cGFoRjU1U0Z2LTMxY2F5R1V1Q052UXFxQ3BSbVpqS0tDM3BKR0NUWkV4R2VTaUR0SXJEYTBXelM3RDlFZXl4a2QtQW1EYzF0UmhOWEMwLTNLdGpXOTdHRlJIdkdfUjFUNUF6OXpMSW4tSmdsQlZxakxCZUFkdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "methionine",
+              "name": "Methionine",
+              "url": "/drugs/methionine/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            },
+            {
+              "slug": "tocofersolan",
+              "name": "Tocofersolan",
+              "url": "/drugs/tocofersolan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3a4b33f98c1",
+      "title": "Wie gut hilft Telemedizin bei einer atopischen Dermatitis? - Ärzte Zeitung",
+      "published": "2026-12-08T03:31:00+00:00",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4620be295e2c",
+      "title": "Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom - Ärzte Zeitung",
+      "published": "2026-12-08T03:09:22+00:00",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44b956cf38fd",
+      "title": "Online-Dialog: Ernährung – wo findet man verlässliche Informationen?",
+      "published": "2026-12-05T16:34:00+00:00",
+      "sources": [
+        {
+          "name": "Psoriasis-Netz",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnl2SXFzTkplYVUyYWJrdGlYWE5ITGdiNk05Z1hIODVrOENrX1R1TktZVEppeEZIbFZGWHk3bUdGeG5WYU5nWXA2RWk1NXFkNGFLbExzSlZDSGg0N2g0aVByUFpldzN2alFyRkNjTlFCekZUQ1ZIMjVQSjZXNXdZOWlQSzdyTW1jbE1DR1d4aEZ0OGE2bDRhdFVqZmJKcW94emJaUHFHOTNBNEZTSTJuR3FoZms5aFkySEVtQXQwcXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8780ca808edc",
       "title": "CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an",
@@ -1858,61 +2443,6 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5693268d2ef0",
-      "title": "Pickelsticker: Trend erobert auch Deutschland: Sichtbare Verletzlichkeit: Doch helfen sie wirklich gegen Akne?",
-      "published": "2026-12-08T08:38:21+00:00",
-      "sources": [
-        {
-          "name": "MarktSpiegel",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFo4SHJXaS1pdTlWbkY5QjI1SDhVTXlLRWpOMVpkWWpycml4UDJseS1raFNZM2tDb0ZFaFFxRFd0cGFoRjU1U0Z2LTMxY2F5R1V1Q052UXFxQ3BSbVpqS0tDM3BKR0NUWkV4R2VTaUR0SXJEYTBXelM3RDlFZXl4a2QtQW1EYzF0UmhOWEMwLTNLdGpXOTdHRlJIdkdfUjFUNUF6OXpMSW4tSmdsQlZxakxCZUFkdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne",
-          "related_drugs": [
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "methionine",
-              "name": "Methionine",
-              "url": "/drugs/methionine/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            },
-            {
-              "slug": "risdiplam",
-              "name": "Risdiplam",
-              "url": "/drugs/risdiplam/"
-            },
-            {
-              "slug": "tocofersolan",
-              "name": "Tocofersolan",
-              "url": "/drugs/tocofersolan/"
             }
           ]
         }
