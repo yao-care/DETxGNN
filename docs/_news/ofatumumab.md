@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumab. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Ofatumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ofatumumab?">
-<strong>Ofatumumab</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Ofatumumab</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ofatumumab mit den
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (26)
+## Verwandte Nachrichten (27)
 
 ### [Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
 
@@ -115,6 +115,16 @@ Quelle: [Infovaticana.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxP
 <span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMivgFBVV95cUxOblo0aHphLTYtZ29uUGlscmNyZHZYaEh3eU0xbmw5X1VWR0E1UUk3clQ0VWpuQ2JFRGpQQlRBSS1kcXNQVXE3ZUJFbkdKbEF3dHhVZGd6M0Z6aFZreVhvSWtoYlVHclVpN2dvcnhCd3JzMTRRT0RGN2twQ045bTE4TFFibUJsWkN2QlVjbGhMdUtOc1hQZk5OVzBrVWJ3OWNBN045V2JfRWFhbVkzLWZ3Vl9QNXljN3gtWmdDMVpR?oc=5)
+
+---
+
+### [Apollo Cancer Centres und Zydus Lifesciences bringen in Indien den blutbasierten Multi-Krebs-Nachweistest Shield auf den Markt - Apollo Hospitals](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1ZEUHZGV3oxQW5id0NGaVRzMzdEc2VleXpwX1o4RWRHSS1pTXBNWHZmUEdMZGZUQUpCcktvaWh2TWY0VjFMdDZaeWNYTUdwWDFCa09xdUlaQ2Q5dDVIQlYyaE9CMklGRVRjWnZPUHAza0ZNcTNJWXlCNWJOalJlZmlUVU4yNmN5M1VhUlNGSFFKbkhuenBZbXdZeDJtcDRFcUNaTmxjcTRyZ0NPTUgxamwxVEwyTWxvb2JoYUExRUpJTlVYUWI0RmRaNnh1OXFiaGt0dHV5QndJazlqMXFjS2MtM3BETjlub2VWTVFjMU1aNUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Apollo Hospitals](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1ZEUHZGV3oxQW5id0NGaVRzMzdEc2VleXpwX1o4RWRHSS1pTXBNWHZmUEdMZGZUQUpCcktvaWh2TWY0VjFMdDZaeWNYTUdwWDFCa09xdUlaQ2Q5dDVIQlYyaE9CMklGRVRjWnZPUHAza0ZNcTNJWXlCNWJOalJlZmlUVU4yNmN5M1VhUlNGSFFKbkhuenBZbXdZeDJtcDRFcUNaTmxjcTRyZ0NPTUgxamwxVEwyTWxvb2JoYUExRUpJTlVYUWI0RmRaNnh1OXFiaGt0dHV5QndJazlqMXFjS2MtM3BETjlub2VWTVFjMU1aNUE?oc=5)
 
 ---
 

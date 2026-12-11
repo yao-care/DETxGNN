@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bimatoprost. 10 vorhergesagte Indikationen."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Bimatoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bimatoprost?">
-<strong>Bimatoprost</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bimatoprost</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprost mit de
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Bezug: “Bluthochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
+
+---
 
 ### [Haare: Das Einzige, was wirklich gegen Haarausfall hilft, ist die Kastration](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFfd2s0OUswZ29saHVmczFMY3BuZ3dHOUdXQ2cxbUUyU0JnQXo0ZzRySWJFQVZvbm50UUs4WHRndkpycExYam53a2FwR002X0xoenpqVkVaSHljWTNjZ2FkbVBkQ3hsOUlpLXoyVU56T1FsRVNzb2NQUnJlNjRjcV85TDh4OU9ILXNmMzhlcGZDbEk0b2RQUTQ5cWdqb2ZEMDdYWmVlQ2JQT0hzUFpvM0t4Uk5xNDVFTUY3RFI0bks3N0drcUFjYnR6Uk5RSW8?oc=5)
 

@@ -1,7 +1,293 @@
 {
-  "generated": "2026-12-10T23:31:10.861139+00:00",
-  "count": 179,
+  "generated": "2026-12-11T12:19:59.011641+00:00",
+  "count": 185,
   "news": [
+    {
+      "id": "9dac175bb24e",
+      "title": "Wegen schwerwiegender Nebenwirkungen: Ibuprofen hat neue Warnhinweise im Beipackzettel",
+      "published": "2026-12-11T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVpEQzY3MEJRMTU2VmpLNWFnc054aEozWU5NOWc0Y0NfZHFkMnhvYUZBUTFhZXBKd1VVRVNEaVI2SHBJdGZZcjJHOG54TFpaZjhXR0hFU1gyRjFCSm9IbW9uMFhHYldkd0VCTkxzSElCWjJuMk1ERUN2OEdxcHc4ZWlCUGtqZkdtNkhZNVlVaThSOVdhV1l4Y1paclNOX3FfZWloR0FfcEVZTGlFSTczQ2xVS3NpOWwtLWtOcE1HVWg4bzNJaU54cm1VSFdKdXB0QjdPRFRhcUZIb0FsYVZrdEJ1VVM1bnZRZUJQMGd5YmhPQ05hVHlqQXI4VU5iUkxM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "1c020e654e8f",
+      "title": "Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern",
+      "published": "2026-12-11T06:11:06+00:00",
+      "sources": [
+        {
+          "name": "esanum",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b690d8182c4",
+      "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln",
+      "published": "2026-12-10T13:46:22+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "75646f6e7bd2",
+      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
+      "published": "2026-12-10T12:44:35+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "1db196edb3a9",
+      "title": "Evolocumab: Weniger erste Herz-Kreislauf-Ereignisse in einer Hochrisikogruppe",
+      "published": "2026-12-09T14:52:55+00:00",
+      "sources": [
+        {
+          "name": "food-monitor",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ0FnOWItVVgtMzRZSWt3YWRGMGhMY1J1TklYWHhQejlaWUZRUWMxbHhjcHJLcXo1TmFWS1lJXzdnbWNmVzZnaVRXSXNpSE96ZUJ6QlNnZkRoQXdPcjdMZ3l6NkpvR09xNkNtVjNtUXViZE5ndHpJR3dxNGxaeXoyWWJCRi1lczh6TW8xUmstZmFuTXh4QU9mMVNKWWNOWkhpRzFNbVVkWGFmRGUxUHIzSGNKdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "evolocumab",
+          "name": "Evolocumab",
+          "slug": "evolocumab",
+          "url": "/drugs/evolocumab/"
+        }
+      ]
+    },
+    {
+      "id": "886972f7e724",
+      "title": "Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.",
+      "published": "2026-12-08T04:47:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "Bluthochdruck",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f9d2626db39b",
+      "title": "Koronare Herzkrankheit (KHK): Symptome, Behandlung und Tipps",
+      "published": "2026-12-05T22:34:21+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdGUtNW04UU9xUHJiczNCMHpPM21ScUlFYnhCUUpHZ2dwZnV1OTlJTEdJSm5qcVhfV1k0TXRseVZnSlp1VmtpX3FVVmZZUUNtWW5ob2lNdDVyOF9jRXJhRURNay1HQ1Vza2k5UUJXWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "Herzkrankheit",
+          "related_drugs": [
+            {
+              "slug": "orbifloxacin",
+              "name": "Orbifloxacin",
+              "url": "/drugs/orbifloxacin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf986887d1bf",
+      "title": "Apollo Cancer Centres und Zydus Lifesciences bringen in Indien den blutbasierten Multi-Krebs-Nachweistest Shield auf den Markt - Apollo Hospitals",
+      "published": "2026-12-05T13:11:13+00:00",
+      "sources": [
+        {
+          "name": "Apollo Hospitals",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1ZEUHZGV3oxQW5id0NGaVRzMzdEc2VleXpwX1o4RWRHSS1pTXBNWHZmUEdMZGZUQUpCcktvaWh2TWY0VjFMdDZaeWNYTUdwWDFCa09xdUlaQ2Q5dDVIQlYyaE9CMklGRVRjWnZPUHAza0ZNcTNJWXlCNWJOalJlZmlUVU4yNmN5M1VhUlNGSFFKbkhuenBZbXdZeDJtcDRFcUNaTmxjcTRyZ0NPTUgxamwxVEwyTWxvb2JoYUExRUpJTlVYUWI0RmRaNnh1OXFiaGt0dHV5QndJazlqMXFjS2MtM3BETjlub2VWTVFjMU1aNUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3e7a77319af9",
       "title": "Neurodiversität: Autismus und ADHS bei Frauen - Deutschlandfunk Nova",
@@ -49,46 +335,6 @@
               "url": "/drugs/solriamfetol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "5b690d8182c4",
-      "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln",
-      "published": "2026-12-10T13:46:22+00:00",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
-        }
-      ]
-    },
-    {
-      "id": "75646f6e7bd2",
-      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
-      "published": "2026-12-10T12:44:35+00:00",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
         }
       ]
     },

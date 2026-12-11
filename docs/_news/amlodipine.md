@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Amlodipine. 9 vorhergesagte Indikationen."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Amlodipine?">
-<strong>Amlodipine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Amlodipine</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Amlodipine mit den
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Bezug: “Bluthochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
+
+---
 
 ### [Ski-Star Sarrazin – Hirnblutung, Koma – jetzt ging Comeback völlig daneben](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1AxTkNWTExWYlZ5VTR0QW5BeGJQUEV3UjNxSzBrZXhuYkZDdk5XYTFnNVpZNzFyd043SXliNU1kVm9EbEhLRDJVYlNZRUppcXBKLUQxOXdpX0d4QmlaRG5WTXVDVGZaVW1qWl9PM1J4cnZnc0hGNFhJc1VmTjZQM2REa0FMWDFPcFkxUV9R?oc=5)
 

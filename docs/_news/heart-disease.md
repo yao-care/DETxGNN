@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Herzschwäche (heart disease)"
+title: "Nachrichten zu Herzkrankheit (heart disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Herzschwäche (heart disease). 5 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Herzkrankheit (heart disease). 6 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
-# Nachrichten zu Herzschwäche (heart disease)
+# Nachrichten zu Herzkrankheit (heart disease)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzschwäche (heart disease)?">
-<strong>Herzschwäche (heart disease)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzkrankheit (heart disease)?">
+<strong>Herzkrankheit (heart disease)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzschwäche“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzkrankheit“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzschwäche“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Koronare Herzkrankheit (KHK): Symptome, Behandlung und Tipps](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdGUtNW04UU9xUHJiczNCMHpPM21ScUlFYnhCUUpHZ2dwZnV1OTlJTEdJSm5qcVhfV1k0TXRseVZnSlp1VmtpX3FVVmZZUUNtWW5ob2lNdDVyOF9jRXJhRURNay1HQ1Vza2k5UUJXWQ?oc=5)
+
+2026-12-05
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdGUtNW04UU9xUHJiczNCMHpPM21ScUlFYnhCUUpHZ2dwZnV1OTlJTEdJSm5qcVhfV1k0TXRseVZnSlp1VmtpX3FVVmZZUUNtWW5ob2lNdDVyOF9jRXJhRURNay1HQ1Vza2k5UUJXWQ?oc=5)
+
+---
 
 ### [Für ältere Menschen mit Herzschwäche kann Kälte riskant sein – so schützen sie sich](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFI2RE5ORGNYOGtUZnpqZ3dCM2JHU0x4MVM1TUhFMFZ2WVJma2NZUWxkc1lCZFNpRTJ4UEtVbndHZ05ST0tDSFFYX3haWmdyazR4Z2lsVTVibzFsc1YxMDE4aFhhWW5jeVYwSThJOGZaNFJKZWlXMXNzTmhmVG5zcE9oTUhESlpDQW85RVA1Zm15VV9udmZmZTdNZzhOWlE3cnFCWFlJeUtidVROcnk5d3FLWjhucDhJWlpKLUlWSjczaVc0UzVQQVRLcHZtZDA?oc=5)
 

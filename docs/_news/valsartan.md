@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Valsartan. 6 vorhergesagte Indikationen."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Valsartan?">
-<strong>Valsartan</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Valsartan</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Valsartan mit den 
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (8)
+
+### [Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Bezug: “Bluthochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
+
+---
+
+### [Koronare Herzkrankheit (KHK): Symptome, Behandlung und Tipps](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdGUtNW04UU9xUHJiczNCMHpPM21ScUlFYnhCUUpHZ2dwZnV1OTlJTEdJSm5qcVhfV1k0TXRseVZnSlp1VmtpX3FVVmZZUUNtWW5ob2lNdDVyOF9jRXJhRURNay1HQ1Vza2k5UUJXWQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Herzkrankheit</span>
+
+<span class="news-basis">Bezug: “Herzkrankheit” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdGUtNW04UU9xUHJiczNCMHpPM21ScUlFYnhCUUpHZ2dwZnV1OTlJTEdJSm5qcVhfV1k0TXRseVZnSlp1VmtpX3FVVmZZUUNtWW5ob2lNdDVyOF9jRXJhRURNay1HQ1Vza2k5UUJXWQ?oc=5)
+
+---
 
 ### [Für ältere Menschen mit Herzschwäche kann Kälte riskant sein – so schützen sie sich](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFI2RE5ORGNYOGtUZnpqZ3dCM2JHU0x4MVM1TUhFMFZ2WVJma2NZUWxkc1lCZFNpRTJ4UEtVbndHZ05ST0tDSFFYX3haWmdyazR4Z2lsVTVibzFsc1YxMDE4aFhhWW5jeVYwSThJOGZaNFJKZWlXMXNzTmhmVG5zcE9oTUhESlpDQW85RVA1Zm15VV9udmZmZTdNZzhOWlE3cnFCWFlJeUtidVROcnk5d3FLWjhucDhJWlpKLUlWSjczaVc0UzVQQVRLcHZtZDA?oc=5)
 

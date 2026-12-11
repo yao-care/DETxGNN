@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sotatercept. 10 vorhergesagte Indikationen."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sotatercept?">
-<strong>Sotatercept</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sotatercept</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sotatercept mit de
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
 
 ### [Histologische Subtypen beim Urothelkarzinom der Harnblase und ihre Relevanz für die Therapiesteuerung](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUFkY0JGeDVFYVpwXzFQMENYNUp5UDJkN0xlUGpuUUV0TFNZVnF6SEViV2JJS2RqeGxneU9xdDRlWnBicTcybnRxcVFvYkZLVWhmUTBVd2xaczM0V1ZIcGoza2dJTGpCM2RKTHRERkx2ZjVzZi1ac0ZobjdmczZld29lU0lCNFNKbnVZb040WEVkdDdjMzhHRllmaDVaMVNDQmZiZjMxWXNIQmJteTZsQ3hYWTRQcWZyUURqaVpWdDZHVkxZWElsb29QbHJoRTBmSkJn?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sotatercept mit de
 <span class="news-basis">Bezug: “Urothelkarzinom” → vorhergesagte Indikation „transitional cell carcinoma“ (L5)</span>
 
 Quelle: [SpringerMedizin.de](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUFkY0JGeDVFYVpwXzFQMENYNUp5UDJkN0xlUGpuUUV0TFNZVnF6SEViV2JJS2RqeGxneU9xdDRlWnBicTcybnRxcVFvYkZLVWhmUTBVd2xaczM0V1ZIcGoza2dJTGpCM2RKTHRERkx2ZjVzZi1ac0ZobjdmczZld29lU0lCNFNKbnVZb040WEVkdDdjMzhHRllmaDVaMVNDQmZiZjMxWXNIQmJteTZsQ3hYWTRQcWZyUURqaVpWdDZHVkxZWElsb29QbHJoRTBmSkJn?oc=5)
+
+---
+
+### [Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Bezug: “Bluthochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
 
 ---
 

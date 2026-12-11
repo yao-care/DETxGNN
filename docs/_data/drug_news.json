@@ -27,12 +27,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Nachrichten zu Aliskiren",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/alpelisib/": [
@@ -51,16 +51,16 @@
     {
       "url": "/news/ambrisentan/",
       "title": "Nachrichten zu Ambrisentan",
+      "count": 3
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
-      "count": 1
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 1
     }
   ],
@@ -68,7 +68,7 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nachrichten zu Amlodipine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -77,8 +77,8 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/anakinra/": [
@@ -169,7 +169,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
@@ -178,24 +178,24 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Nachrichten zu Bosentan",
+      "count": 3
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
-      "count": 1
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 1
     }
   ],
@@ -302,17 +302,17 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Nachrichten zu Carfilzomib",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cilastatin/": [
@@ -343,12 +343,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Nachrichten zu Clofarabine",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/clomipramine/": [
@@ -372,12 +372,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Nachrichten zu Cobimetinib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cyclosporine/": [
@@ -396,12 +396,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nachrichten zu Cytarabine",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/darolutamide/": [
@@ -420,24 +420,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nachrichten zu Dasatinib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nachrichten zu Daunorubicin",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -473,24 +473,24 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nachrichten zu Docetaxel",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nachrichten zu Doxorubicin",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/dronedarone/": [
@@ -568,6 +568,18 @@
       "url": "/news/hemophilia/",
       "title": "Nachrichten zu Hämophilie (hemophilia)",
       "count": 1
+    }
+  ],
+  "/drugs/empagliflozin/": [
+    {
+      "url": "/news/empagliflozin/",
+      "title": "Nachrichten zu Empagliflozin",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
+      "count": 2
     }
   ],
   "/drugs/entacapone/": [
@@ -666,12 +678,19 @@
     {
       "url": "/news/everolimus/",
       "title": "Nachrichten zu Everolimus",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
+    }
+  ],
+  "/drugs/evolocumab/": [
+    {
+      "url": "/news/evolocumab/",
+      "title": "Nachrichten zu Evolocumab",
+      "count": 1
     }
   ],
   "/drugs/fenbendazole/": [
@@ -737,10 +756,27 @@
       "count": 1
     }
   ],
+  "/drugs/glimepiride/": [
+    {
+      "url": "/news/glimepiride/",
+      "title": "Nachrichten zu Glimepiride",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
+      "count": 2
+    }
+  ],
   "/drugs/glucagon/": [
     {
       "url": "/news/glucagon/",
       "title": "Nachrichten zu Glucagon",
+      "count": 4
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
       "count": 2
     },
     {
@@ -816,19 +852,19 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Nachrichten zu Ibuprofen",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
       "title": "Nachrichten zu Idelalisib",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -852,16 +888,16 @@
     {
       "url": "/news/iloprost/",
       "title": "Nachrichten zu Iloprost",
+      "count": 3
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
-      "count": 1
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 1
     }
   ],
@@ -905,24 +941,24 @@
     {
       "url": "/news/ipilimumab/",
       "title": "Nachrichten zu Ipilimumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/irbesartan/": [
     {
       "url": "/news/irbesartan/",
       "title": "Nachrichten zu Irbesartan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/iron/": [
@@ -1028,24 +1064,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Nachrichten zu Lenalidomide",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nachrichten zu Lenvatinib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/linaclotide/": [
@@ -1110,12 +1146,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Nachrichten zu Maraviroc",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/acne/",
@@ -1173,12 +1209,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nachrichten zu Mercaptopurine",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -1196,6 +1232,18 @@
       "url": "/news/lyme-disease/",
       "title": "Nachrichten zu Borreliose (lyme disease)",
       "count": 6
+    }
+  ],
+  "/drugs/metformin/": [
+    {
+      "url": "/news/metformin/",
+      "title": "Nachrichten zu Metformin",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
+      "count": 2
     }
   ],
   "/drugs/methionine/": [
@@ -1325,12 +1373,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nachrichten zu Ofatumumab",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -1371,12 +1419,12 @@
     {
       "url": "/news/orbifloxacin/",
       "title": "Nachrichten zu Orbifloxacin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nachrichten zu Herzschwäche (heart disease)",
-      "count": 5
+      "title": "Nachrichten zu Herzkrankheit (heart disease)",
+      "count": 6
     }
   ],
   "/drugs/orlistat/": [
@@ -1419,24 +1467,24 @@
     {
       "url": "/news/panobinostat/",
       "title": "Nachrichten zu Panobinostat",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nachrichten zu Pazopanib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/pegaspargase/": [
@@ -1455,17 +1503,17 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Nachrichten zu Pembrolizumab",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
+      "count": 2
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
-    },
-    {
-      "url": "/news/melanoma/",
-      "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 1
     }
   ],
   "/drugs/pemigatinib/": [
@@ -1495,6 +1543,18 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
+    }
+  ],
+  "/drugs/pioglitazone/": [
+    {
+      "url": "/news/pioglitazone/",
+      "title": "Nachrichten zu Pioglitazone",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
+      "count": 2
     }
   ],
   "/drugs/pitolisant/": [
@@ -1619,12 +1679,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Nachrichten zu Regorafenib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/remdesivir/": [
@@ -1873,29 +1933,29 @@
     {
       "url": "/news/sotatercept/",
       "title": "Nachrichten zu Sotatercept",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     },
     {
       "url": "/news/transitional-cell-carcinoma/",
       "title": "Nachrichten zu Urothelkarzinom (transitional cell carcinoma)",
       "count": 2
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
     }
   ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
       "title": "Nachrichten zu Sunitinib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/tacrolimus/": [
@@ -1914,12 +1974,12 @@
     {
       "url": "/news/tadalafil/",
       "title": "Nachrichten zu Tadalafil",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/tasimelteon/": [
@@ -1938,7 +1998,7 @@
     {
       "url": "/news/telmisartan/",
       "title": "Nachrichten zu Telmisartan",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -1947,8 +2007,8 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/teprotumumab/": [
@@ -2044,40 +2104,40 @@
     {
       "url": "/news/trametinib/",
       "title": "Nachrichten zu Trametinib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/travoprost/": [
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/treprostinil/": [
     {
       "url": "/news/treprostinil/",
       "title": "Nachrichten zu Treprostinil",
+      "count": 3
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Nachrichten zu Lungenhochdruck (pulmonary hypertension)",
-      "count": 1
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 1
     }
   ],
@@ -2136,29 +2196,29 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nachrichten zu Herzschwäche (heart disease)",
-      "count": 5
+      "title": "Nachrichten zu Herzkrankheit (heart disease)",
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 1
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Nachrichten zu Vandetanib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/varenicline/": [
@@ -2204,16 +2264,28 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nachrichten zu Venetoclax",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
+      "count": 2
+    }
+  ],
+  "/drugs/vildagliptin/": [
+    {
+      "url": "/news/vildagliptin/",
+      "title": "Nachrichten zu Vildagliptin",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
       "count": 2
     }
   ],
