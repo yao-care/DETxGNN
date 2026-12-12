@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vortioxetine. 2 vorhergesagte Indikationen."
 permalink: /news/vortioxetine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu Vortioxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vortioxetine?">
-<strong>Vortioxetine</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Vortioxetine</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vortioxetine mit d
 <p><a href="{{ '/drugs/vortioxetine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie](https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Bezug: “depression” → ursprüngliche Indikation</span>
+
+Quelle: [medonline](https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5)
+
+---
 
 ### [Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5)
 

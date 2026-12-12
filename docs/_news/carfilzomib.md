@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Carfilzomib?">
-<strong>Carfilzomib</strong> hat derzeit <strong>28 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Carfilzomib</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carfilzomib mit de
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (28)
+## Verwandte Nachrichten (29)
+
+### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
+
+---
 
 ### [Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
 

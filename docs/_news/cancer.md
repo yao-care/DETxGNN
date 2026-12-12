@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Tumor (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Tumor (cancer). 26 Beiträge, 21 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Tumor (cancer). 27 Beiträge, 21 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu Tumor (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tumor (cancer)?">
-<strong>Tumor (cancer)</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
+<strong>Tumor (cancer)</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Tumor“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (26)
+## Verwandte Nachrichten (27)
+
+### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
+
+2026-12-11
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
+
+---
 
 ### [Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
 

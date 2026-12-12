@@ -1,512 +1,460 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-11T12:18:48.904366+00:00",
-  "count": 34,
+  "fetched_at": "2026-12-12T06:07:48.309217+00:00",
+  "count": 30,
   "queries": [
-    "intrakranieller Abszess",
-    "intrazerebrale Blutung",
-    "invertiertes Papillom",
-    "ischämischer Schlaganfall",
-    "junktionale Epidermolysis bullosa",
-    "juveniler systemischer Lupus erythematodes",
-    "kindlicher Lupus",
-    "klarzelliges Nierenzellkarzinom",
-    "klassischem Stiff-Person-Syndrom",
-    "kleinzelligem Lungenkarzinom",
-    "kleinzelliger Lungenkrebs",
-    "kleinzelliges Lungenkarzinom",
-    "kongenitale ichthyosiforme Erythrodermie",
-    "koronare Herzerkrankung",
-    "koronare Herzkrankheit",
-    "kreisrunder Haarausfall",
-    "lumbale Spinalkanalstenose",
-    "maligne Nephrosklerose",
-    "malignes Glaukom",
-    "malignes Melanom",
-    "mediane Halszyste",
-    "megaloblastic anemia",
-    "mitral valve prolapse",
-    "monoklonale Gammopathie",
-    "multifokale Choroiditis",
-    "muskelinvasiver Blasenkrebs",
-    "muskelinvasives Urothelkarzinom",
-    "mutierte CLL",
-    "myofasziales Schmerzsyndrom",
-    "neonatale Hämochromatose",
-    "nephrogenem Syndrom der inadäquaten Antidiurese",
-    "nephrogener Diabetes insipidus",
-    "nephrotisches Syndrom",
-    "neurotrophe Keratopathie",
-    "nicht-muskelinvasiver Blasenkrebs",
-    "niedriggradiges fibromyxoides Sarkom",
-    "oberflächlicher Blasenkrebs",
-    "obsolete hypertelorism",
-    "obsolete hyperuricemia",
-    "obsolete neurogenic bladder",
-    "odontogene Zyste",
-    "orale Candidose",
-    "papilläre Konjunktivitis",
-    "paranasal sinus neoplasm",
-    "paranoide Persönlichkeitsstörung",
-    "peptisches Ulkus",
-    "periodische Lähmung",
-    "persistierende fetale Zirkulation",
-    "persistierende pulmonale Hypertonie des Neugeborenen",
-    "phobische Störung",
-    "phototoxische Dermatitis",
-    "phototoxische Reaktion",
-    "postinfektiöse Vaskulitis",
-    "postinfektiöses Syndrom",
-    "posturales Tachykardiesyndrom",
-    "posturales orthostatisches Tachykardiesyndrom",
-    "primäre Amyloidose",
-    "primäre Hyperoxalurie",
-    "primärem kutanem B-Zell-Lymphom",
-    "primäres pulmonales Lymphom"
+    "Ein- und Durchschlafstörungen",
+    "Einschlusskörperchenmyositis",
+    "Einschlusskörpermyositis",
+    "Einwärtsschielen",
+    "Eisenspeicherkrankheit",
+    "Enchondrom",
+    "Endometriumpolyp",
+    "Endozervikales Karzinom",
+    "Engwinkelglaukom",
+    "Eosinophilie-Myalgie-Syndrom",
+    "Epiglottis-Neoplasma",
+    "Erhöhtes Plasmazink",
+    "Erkrankung der Nasenhöhle",
+    "Erregungsleitungsstörung",
+    "Erythroblastosis fetalis",
+    "Esotropie",
+    "Ewing-Sarkom",
+    "Exostose",
+    "Expositionskeratitis",
+    "Exposure-Keratitis",
+    "Extrakutanes Mastozytom",
+    "FAHN",
+    "FIV-Infektion",
+    "FNAIT",
+    "Faciodigitogenitales Syndrom",
+    "Faktor-V-Mangel",
+    "Faktor-XI-Mangel",
+    "Faktor-XIII-Mangel",
+    "Familiäre generalisierte Lentiginose",
+    "Familiäre horizontale Blickparese mit progressiver Skoliose",
+    "Familiäre viszerale Myopathie",
+    "Familiäres Mittelmeerfieber",
+    "Fasciolose",
+    "Fasziolose",
+    "Faziodigitogenitales Syndrom",
+    "Feline erworbene Immunschwäche",
+    "Felines Immunschwächevirus",
+    "Fettsucht",
+    "Fibroepithelialer Polyp",
+    "Fibroma pendulans",
+    "Fibromyalgie",
+    "Fibromyalgie-Syndrom",
+    "Folliculitis decalvans",
+    "Follikuläres Lymphom",
+    "GPI-Mangel",
+    "Galaktosämie",
+    "Gallereflux",
+    "Gastrin-Sekretionsstörung",
+    "Gastroparese",
+    "Gaucher-Krankheit",
+    "Gebärmutterband-Adenokarzinom",
+    "Gebärmutterpolyp",
+    "Gebärmutterpolypen",
+    "Gehirnblutung",
+    "Gehörgangsentzündung",
+    "Gehörgangspolyp",
+    "Gelenkempyem",
+    "Gelenkinfektion",
+    "Gelenkverschleiß",
+    "Gerstenkorn"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "c2d64c559524",
-      "title": "Vì sao mỡ máu cao có thể dẫn đến đột quỵ? - Vietnam.vn",
-      "published": "2026-12-11T02:35:44+00:00",
-      "summary": "Vì sao mỡ máu cao có thể dẫn đến đột quỵ?&nbsp;&nbsp;Vietnam.vn",
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie - medonline",
+      "published": "2026-12-10T15:25:00+00:00",
+      "summary": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie&nbsp;&nbsp;medonline",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "d098473096e7",
+      "title": "Habe ich eine Winterdepression? Experte aus OWL erklärt Symptome, Ursachen & Hilfe - Neue Westfälische",
+      "published": "2026-12-10T07:45:26+00:00",
+      "summary": "Habe ich eine Winterdepression? Experte aus OWL erklärt Symptome, Ursachen & Hilfe&nbsp;&nbsp;Neue Westfälische",
+      "sources": [
+        {
+          "name": "Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQajFBcWY3QjI2ZWdsdHc2VEFmcHRJbWIyOWpzUjQwLWdUUWRDdFpXYm1oNEE2R3lDU2twTm1XU1dwYUwzd3lKTWlud3BuVDdIOFlHalFHQ2FkTTdtLXl5Zy1BUEZBMTZ4ZURaSkw1TjZxNmFYc3E0VTduVG1qTFJMQ1RHRkdVaTlRdlNSUC03N1pOaG9ZN2pSNXBYSXVoUER5S3Z1MWNiMWptOGRaclh3dHlQaklFclo4Snd3SUc0aVpydFFmWjRPOC0wQUdTNVZDREtDUzk2MUdKQllYRzNhaEVHVVZ4eTQ?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "4bad22f11653",
+      "title": "Schadensminimierung oder neues Geschäftsmodell? - medonline",
+      "published": "2026-12-09T14:31:40+00:00",
+      "summary": "Schadensminimierung oder neues Geschäftsmodell?&nbsp;&nbsp;medonline",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXo5eHgxaGtyeUNzaWEyV3JfM1BCRHhnV3RvcmpPbFhjT0FKUXpHdjhkMVFKYkNfMmVoZzdkdC1LX3gtQXFJV3QtU3ZFX3dDbTI3eHFlT0RsYmdYYm03ZHdfeWFZVXl4dVQ2UjdvRmg2a1I4TlNGWWl4T2ZpMUd2RFNXb2JKMnhQRnJxaTZvQkI3c2swd1JROHVKNEtmeTBFUGc?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "f17174b280fa",
+      "title": "Nachtschichtarbeit: Warum fühle ich mich trotz 8 Stunden Schlaf tagsüber immer noch müde? - Vietnam.vn",
+      "published": "2026-12-08T01:57:15+00:00",
+      "summary": "Nachtschichtarbeit: Warum fühle ich mich trotz 8 Stunden Schlaf tagsüber immer noch müde?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aU3lob1VMWXRiYjNweHBkU1VrOXFUZ2hQSnBPYkV4U1gxdzVnZkdudDVxVnFUTTc5b0tma1hRRnA4V0JXN1E1MG9JRGEwZG9sNFpKaW1rZC1pdUlfR19Wa1YyREVZUlAwbTAzZUpaU2JpMzVy?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN25EZlVyckVWQktPTzQyRHFOR3dBUEhkWW11ckpIeHJlZjNDSFRHaDRwLTQ2Sk1FYVVpeGVZeFZONVQzVjFqYnBhQjR0SnE3M0prSHZzVy1TcG9FQUhuY2lVSVBSeXpBYXZOU2o4QkNuNy1ZVGp2czRGLTJTc0JhUHhn?oc=5"
         }
       ],
-      "query": "ischämischer Schlaganfall"
+      "query": "Ein- und Durchschlafstörungen"
     },
     {
-      "id": "92cd70ce6486",
-      "title": "Bruno Mars: Todesursache seines Vaters Peter Hernandez - KarloBag.eu",
-      "published": "2026-12-09T16:26:26+00:00",
-      "summary": "Bruno Mars: Todesursache seines Vaters Peter Hernandez&nbsp;&nbsp;KarloBag.eu",
+      "id": "a1357cfe3a61",
+      "title": "Kuriose Schlaftipps auf Social Media - das hält ein Schlafmediziner davon - Lausitzer Rundschau",
+      "published": "2026-12-05T10:03:11+00:00",
+      "summary": "Kuriose Schlaftipps auf Social Media - das hält ein Schlafmediziner davon&nbsp;&nbsp;Lausitzer Rundschau",
       "sources": [
         {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkVRTHRhVmN1UWkyb3pObE1RZnVOQ1ZKNXVfbENYbng4RTAyZzRJdkY2YWVCNjNyM0tzdDFuZVNPdDcyM01ha3dSZkVhQktIWDYyZjhhNFBwdFhhdlJuSm91ZDJ1YndXUi1paUtuTXpDUExNYUhybjFWdmFOZTFrQ3l5Q1MtWjRxMnlyOGZMUXZaejRZZ3dmSFZmNFFWQ3paUzJBSG1zakhpSTVvUkdvSkdiVHk1TnM?oc=5"
+          "name": "Lausitzer Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTzloZlFKLWNVbUtmYWFxT21rdmNMS2ZBNkhTeTJIZTVQSFcxV0NBeTVRQ1FvUHVQZ1hIWU1QcHlzci1oaGg1dzJTWGxQb2RwWTh0Y1RQYWFiUlQ0bVNLczkxU1hFekZTb0pBNkp6VXpqdEQtdjEtUXFpeGRxWmM2ZW40TkRlUGZmRExSdUlfRDFraGtldVgxc0RONE5wbGN3QXBrbkNQeVpxZ0c5MWxZN2NaSGF6SnV2VUw3elB1dFl3VjY2TDlpck1RODR6U2NyNmFoM1lnempmQnc?oc=5"
         }
       ],
-      "query": "ischämischer Schlaganfall"
+      "query": "Ein- und Durchschlafstörungen"
     },
     {
-      "id": "1db196edb3a9",
-      "title": "Evolocumab: Weniger erste Herz-Kreislauf-Ereignisse in einer Hochrisikogruppe - food-monitor",
-      "published": "2026-12-09T14:52:55+00:00",
-      "summary": "Evolocumab: Weniger erste Herz-Kreislauf-Ereignisse in einer Hochrisikogruppe&nbsp;&nbsp;food-monitor",
+      "id": "5f4ad9afe3dc",
+      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
+      "published": "2026-12-11T18:27:36+00:00",
+      "summary": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe&nbsp;&nbsp;Cancer Fighters",
       "sources": [
         {
-          "name": "food-monitor",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ0FnOWItVVgtMzRZSWt3YWRGMGhMY1J1TklYWHhQejlaWUZRUWMxbHhjcHJLcXo1TmFWS1lJXzdnbWNmVzZnaVRXSXNpSE96ZUJ6QlNnZkRoQXdPcjdMZ3l6NkpvR09xNkNtVjNtUXViZE5ndHpJR3dxNGxaeXoyWWJCRi1lczh6TW8xUmstZmFuTXh4QU9mMVNKWWNOWkhpRzFNbVVkWGFmRGUxUHIzSGNKdw?oc=5"
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
         }
       ],
-      "query": "ischämischer Schlaganfall"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "78158ee4303c",
-      "title": "Telix Pharmaceuticals: Hochspannende Story! Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-07T04:22:09+00:00",
-      "summary": "Telix Pharmaceuticals: Hochspannende Story! Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "56fa67d06f90",
+      "title": "Raiffeisen verdoppelt Spenden: Weihnachtskugeln für den guten Zweck - MeinBezirk.at",
+      "published": "2026-12-11T09:41:44+00:00",
+      "summary": "Raiffeisen verdoppelt Spenden: Weihnachtskugeln für den guten Zweck&nbsp;&nbsp;MeinBezirk.at",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmdqY1YyX2RYelBtMTZFSzV1dVBUaWlnZ1VqU3FmSHNqMFJMRHItNDdxa3d4dkVScnBwUFl6N3BocEkzSklhOENHVU94YUpxaXM5QWloNzhPQ3NtUDQ5eW9Db3BHazJZU3pleWF4SzVLZnZQenFOcmk3bVVZaUtmSjVzcnNiQ1RoaWVONUx5TW04ZExoQ2phemRKMFptNXJTekt2ekdDQQ?oc=5"
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlNkMndTR1A1dEpKS2FmNEpwX29PV1FfSE9qRTlwV2dyNVVoRDh3aFlMZmRqWlduMFhhQTZnS0lTdXJPMWh0ZDNtaUhEek1UUW5Zdkg3SEo4ZmJ1SDluUXp1dWVYTkNHNHFUX29Mc1BGUVpySnphTjNXeXc0VF9TamQ1LVJlem9Bc0l5Tmlna0Jqa2FlcTZOLXdobw?oc=5"
         }
       ],
-      "query": "klarzelliges Nierenzellkarzinom"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "3bb04cc122b4",
-      "title": "Taldroz von Nuvation Bio im Vereinigten Königreich für fortgeschrittenen ROS1-positiven NSCLC zugelassen - Securities.io",
-      "published": "2026-12-10T21:56:02+00:00",
-      "summary": "Taldroz von Nuvation Bio im Vereinigten Königreich für fortgeschrittenen ROS1-positiven NSCLC zugelassen&nbsp;&nbsp;Securities.io",
+      "id": "20d2d812c54c",
+      "title": "The Elder Scrolls 6: Schwer kranker Fan darf Sentinel schon jetzt anspielen - \"Es war fantastisch\" - Netzwelt",
+      "published": "2026-12-09T12:00:00+00:00",
+      "summary": "The Elder Scrolls 6: Schwer kranker Fan darf Sentinel schon jetzt anspielen - \"Es war fantastisch\"&nbsp;&nbsp;Netzwelt",
       "sources": [
         {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcUQzV0dfWnhRNzB2Z0pNdjVBZTBjOUtkYkVZcDJqNlotUG1sZ1NrU0t5aF9rT09mTHE5MFlLQ1FNb0lNOHI0YUZYU1NsVDRrVFZ5UTV1UUxIdU9pLVAwNWxoeUg1Skh0QlMwSFpUYUg4Qy1DdUI1cUxoUFpXTm1sQUo2WFIxZVd3NktSWWpfczFnOXlYWFQxcFVSQnhtYktW?oc=5"
+          "name": "Netzwelt",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFRjTmtRcXR2OGJiY1VOVnU0ZmRjRmM2dWp4RF9WZVJqbUNMdVRZSnU1NDJBWnlIeTNSVmU1SGg4N2J2UndqeHBfcGgwRmJGTHZsdzJXRlBRN29VWjcwaExpUHVOZUFlclZPeTc5cFJDUW43cGdWdHRKclNjQlVTOGw3MDhQaDJWSVdfUEdEZ2JvWDJHNDVySi1IazBTLXNnMUM3a053cUF5OWNTdEdqc2IwamRyM1VUeldr?oc=5"
         }
       ],
-      "query": "kleinzelligem Lungenkarzinom"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "9ea4b8069ab7",
-      "title": "Nach Studienfehlschlag: Piper Sandler senkt Kursziel für Acrivon Therapeutics auf $3 - Investing.com",
-      "published": "2026-12-10T14:26:00+00:00",
-      "summary": "Nach Studienfehlschlag: Piper Sandler senkt Kursziel für Acrivon Therapeutics auf $3&nbsp;&nbsp;Investing.com",
+      "id": "cfcfff13ba75",
+      "title": "Wie man in der Region helfen kann: Neun gute Taten in der Adventzeit - MeinBezirk.at",
+      "published": "2026-12-08T10:00:09+00:00",
+      "summary": "Wie man in der Region helfen kann: Neun gute Taten in der Adventzeit&nbsp;&nbsp;MeinBezirk.at",
       "sources": [
         {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcHBaTW01ZXdKVFRpNUdEYndia0loNXc4dUkxVTkxYXVTdzFndGNfbGVGbWtaZFhOUU0xMkhTSlVhMDhSQnduTWx5X2JnR1NiWEQ2MU1SXzNhdTRUbG5TbHhJbk5mQ0F4XzFHNUZVTnpjdXBOLXk3bm5yNUpSN1hRSVpLSDhqcHltdkp3T1VKRmNuY3VDaFZ1LUVPOWZ5U19rVGYtdENXQjNNdXdZY0dEUXNXVk9hcGEwTERIN1dmNVhRdnZvMTZacHlCN3hwNTJDbktrb1RHTVk?oc=5"
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2ZHbmNzRXR6QXFyR3F5cnVFaU1YcHdncGpXZmpoTnRQbTlwSFcwZFJLQUpnNHJ1LWdTR0VMeU84NTZSamlzTkxxYmVadVJvaUZJRDN1RjhBMUl3bGtkdDlYeHdlai02RTl1M0x4VmVqNU1FUk5fcmhSNjZNOFZoUWpNSDBVaWU4dDY5bkd3RC1yYUotNmdnV0Q2NA?oc=5"
         }
       ],
-      "query": "kleinzelligem Lungenkarzinom"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "2cabf8380ee4",
-      "title": "ALX Oncology meldet 42 % Ansprechrate in Phase-1-Studie zu ALX2004 - Investing.com",
-      "published": "2026-12-08T12:06:00+00:00",
-      "summary": "ALX Oncology meldet 42 % Ansprechrate in Phase-1-Studie zu ALX2004&nbsp;&nbsp;Investing.com",
+      "id": "998d2158cd75",
+      "title": "TES VI: Sentinel: Bethesda lässt todkranken Fan spielen - games.gg",
+      "published": "2026-12-07T13:52:10+00:00",
+      "summary": "TES VI: Sentinel: Bethesda lässt todkranken Fan spielen&nbsp;&nbsp;games.gg",
       "sources": [
         {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXZfcWdkeHctU1Q5UmJucUhHTkJSWlp2aVRuUlNQckhYaTZQYW9RSDNWXzgzNGFPanBkQVRWdUtmdUhPdDdGOGY4X2Q1RmhDUzlwVkdhbU5aelp0X2NmM2dSS3pJdndROHpDR01uRmNrN1BjVllCSGZRbDhkSnQwT3BMbEhwYVlSQXdESkM4UW1RUG56bFI1TEVIUUVFWHBwVVNIWDNjZU9oR3IzVWtaOFh1a0lzb0FhZWJz?oc=5"
+          "name": "games.gg",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTZmUW9oMUQxTGQzLTVkWjV1ejA1R2JBVE9SdGpIMHkyY2ZWaGw5NGRBZWszczZUd0p2Y1pKZHVwTERmZmdqNHVyeE9LYkFoS0s2VENYXy16RUNXZVNSdXJJaWtYbzZUZVFPTGtBdk9URDlDak9tN0RKY0ZGYVotZUZUTjVHUUEzdXBRRkNJaGhxM2tVU0MzemhpbEpCSFk?oc=5"
         }
       ],
-      "query": "kleinzelligem Lungenkarzinom"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "4e6fd7511893",
-      "title": "Roche-Aktie: Onartuzumab (MetMAb) bei 2/3L Lungenkrebs fehlgeschlagen - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-06T12:15:41+00:00",
-      "summary": "Roche-Aktie: Onartuzumab (MetMAb) bei 2/3L Lungenkrebs fehlgeschlagen - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "a5d8fd8e67f9",
+      "title": "Bethesda lässt totkranken Fan The Elder Scrolls 6: Sentinel vorzeitig spielen - IGN Deutschland",
+      "published": "2026-12-07T09:44:00+00:00",
+      "summary": "Bethesda lässt totkranken Fan The Elder Scrolls 6: Sentinel vorzeitig spielen&nbsp;&nbsp;IGN Deutschland",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb2d4cDFlX1ZfaGUxQXBmZnJrcllyQmgzSFgyb2k5T1pFeFhxSjRPQ3JEMWdPTGN4WXA1YTRYMDk0M3B4Yl90eFFHMjZrYjAwaXkxV3p4cVBHSkstYld0MHNwMkp0WTBtdTdJdmJuVlRJTS03Mjc4ZlBTclFNdy1zdkl2TER5Z0tsVE9ZQ29GaEtqZGZLbXRYZVhKdUMwamFxS2xJUDlueVRxRzRUS1ZaTG1MamRfbjZqUEY3dmxkSkxKUQ?oc=5"
+          "name": "IGN Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVpWY0REc3BxZUVoaUhJQzFtN2FvUFUwb1oxVmFWR2ktOFlSNFFvUDF0ODZnWGZCak9KUnIyMnc1OUhhdVZJeTJITnFaSzFsTzNXYlNiRlNOY1poMWhyS3Vnam1DNVQyMS0yd0JMOEZOS1hNLUJrZFAtZnpfZ292RGJqUXY3Ums5b2FNZWxfM0RvbkdLLW1QdEJzeUtzam1OejJCVHpFdktVeTlCLTM1VzNobDBNTFF0TFlWcDJpZWZwNTNOTFhSek5qNTg?oc=5"
         }
       ],
-      "query": "kleinzelligem Lungenkarzinom"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "d51bf7d90a88",
-      "title": "Evotec: Neue Partnerschaft mit Indivumed - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-05T19:03:24+00:00",
-      "summary": "Evotec: Neue Partnerschaft mit Indivumed - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "b26af9672079",
+      "title": "Ein letzter Herzenswunsch: Bethesda lässt todkranken Fan The Elder Scrolls VI spielen - ComputerBase",
+      "published": "2026-12-07T08:47:00+00:00",
+      "summary": "Ein letzter Herzenswunsch: Bethesda lässt todkranken Fan The Elder Scrolls VI spielen&nbsp;&nbsp;ComputerBase",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmMzTVlfRFlfdHZOWk8ydlFGaVdKSUxBYWNTNUFfbGgwNTQ2TFo3SkphOWZoQXpCVUN3ZkpoOVRGSWcwa2d2RUh6WDZHNkJkWnVra3NzZmNUdlRpcHg3T25mOGRiUHRMOUd4c0dfOVRoODkzX3FFSlJpOVRpSWprWmRMSG5meG44TU1maEdsSmw2LTdUeVcxTC1FRm1ZT3c?oc=5"
+          "name": "ComputerBase",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDF4aVlsd1hab29EYkM1amFRTVE2bF8xUEVLalM4MnU1aVhXR3FYWmcxc0tZNlUwZFRBNTd0Z1NNZ3VZaXhQb25hVjRUZDB6UWczcTNpNUxJZFExdkFSajdWTGI0ejg3LWhLemRMQmFULU5CUENoaV9SZEx2UmZSZ3ZYZEZKdUM5Q3pLbFF4enVYeUNfSnlhTHdUc05XQm43bHZpbmJ0Ry1VZlNpWFNqM3I1TTBpTzdmT21zcm0tcUlYaGtSdlY5UVI2SzJBMzhyeFJXazM1VDg2b3REdmVTUjRlSUlMUXgzcUE?oc=5"
         }
       ],
-      "query": "kleinzelligem Lungenkarzinom"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "40c9e00dba29",
-      "title": "Bayer \"buy\" - AktienCheck.de",
-      "published": "2026-12-05T17:46:24+00:00",
-      "summary": "Bayer \"buy\"&nbsp;&nbsp;AktienCheck.de",
+      "id": "f5540331dce4",
+      "title": "Elder Scrolls 6 Sentinel – Ein Fan hat es schon gespielt - Meteora Web",
+      "published": "2026-12-07T07:55:52+00:00",
+      "summary": "Elder Scrolls 6 Sentinel – Ein Fan hat es schon gespielt&nbsp;&nbsp;Meteora Web",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpcTAycUtrQldxdmJCb055RnpWNGlldnpyRkJJemJQOTU0N1pkX3hvcDJETWRpQXUtd05fRm9ac3hCQ2ExR2ZHdjg2cDdzV1BNV01nR0NsS3dJOVlOVVRpSUg0Z3Q2YnRV?oc=5"
+          "name": "Meteora Web",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUDhKTUVucjVuUC1oRkVaVGVjajdoTG44a1BJYzZod2dsYllJcUVkMVFsMWxkQkFsVUNjQ2FkVGcwMExIMTYwbjN2OHJsV05FYVZNUy1Ea1VXVlRobk45a1FxYmVFVHJLMlgtRU9iM2oxTHprYlc4V1U2TmwzSDBPUUhDRjl5UERrUFVHc3M2RUNVSHM?oc=5"
         }
       ],
-      "query": "kleinzelligem Lungenkarzinom"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "367f760284e7",
-      "title": "Immunocore präsentiert Phase-1-Daten zu Brenetafusp auf dem ESMO-IO 2026 - Investing.com",
-      "published": "2026-12-09T23:09:00+00:00",
-      "summary": "Immunocore präsentiert Phase-1-Daten zu Brenetafusp auf dem ESMO-IO 2026&nbsp;&nbsp;Investing.com",
+      "id": "4beb39d45692",
+      "title": "Bethesda lädt schwerkranken Fan ins Studio ein und lässt ihn The Elder Scrolls 6 vorab spielen - Eurogamer.de",
+      "published": "2026-12-07T06:25:00+00:00",
+      "summary": "Bethesda lädt schwerkranken Fan ins Studio ein und lässt ihn The Elder Scrolls 6 vorab spielen&nbsp;&nbsp;Eurogamer.de",
       "sources": [
         {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzhUTjMyT2xzR05pUUl3NkY3d2RHQ2JIcS1mWWV1eHVIRUlyanNMMjVUNXdKSmhIY2NBenUzd2d1bFZzV3Y3dHhRTTVNZFFPNEtoRVcyQ2pkUGFqeHhmbWhBTTNydTZ0bmVlYkdNMWh0SXg4Y0NjNm5VVDFKbWVHd2NGQVZ5cnZlLXNFNHItc2tiQ0FpMnJPU3l3MU1ZYzI1TTBqMDJpMmVFc3hQdmVSQXNzLXZ5OEMyMkNobEhpM1IxQ0U?oc=5"
+          "name": "Eurogamer.de",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13WUVoY1pyaVh5WklnQ1BoVUlZQTFmS1RyNUVSOHZUbi1OMzV2UXU5cWkxNS1ROEFzNThkUncwV1dXNzg4NmNrUjFLc0xaM1RpaXY2aXl1ZEdiVVZ2Um1leExLRXFNWHItTV9pYW5HUQ?oc=5"
         }
       ],
-      "query": "kleinzelliger Lungenkrebs"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "a04585b99534",
-      "title": "Agenus berichtet auf der ESMO Asia 2026 über langfristiges Überleben und breite klinische Wirksamkeit von BOT+BAL bei fünf Krebsarten, die bisher als immuntherapieresistent galten: Pressemeldung - News.de",
-      "published": "2026-12-07T20:52:02+00:00",
-      "summary": "Agenus berichtet auf der ESMO Asia 2026 über langfristiges Überleben und breite klinische Wirksamkeit von BOT+BAL bei fünf Krebsarten, die bisher als immuntherapieresistent galten: Pressemeldung&nbsp;&nbsp;News.de",
+      "id": "0d9843ebd962",
+      "title": "The Elder Scrolls VI: Sentinel : Bethesda erfüllt todkrankem Fan seinen Traum - XboxDynasty",
+      "published": "2026-12-07T06:00:00+00:00",
+      "summary": "The Elder Scrolls VI: Sentinel : Bethesda erfüllt todkrankem Fan seinen Traum&nbsp;&nbsp;XboxDynasty",
       "sources": [
         {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQbmMwSkZ3Z2JYbFBzLS1ReTZzeFNQSWNJNlFSY3IxUjBpU2RWZHl2YmFrZmhTRDRYXzBqdWR1WDIwRHdVWmU0NFM2U28tWjBETk5NSGtHS01oUmhBR2ZFeDBxS3dhRWZXNDdFMmVIdXJSQ3l0alJSaE1EQmpEZE4zbENERVc1Xy1YMFZTYUd1Rld6QWhGV3RsYVl2ZndKT09OSGtJMkN0WUYzZzI3dTJubE56ekxlNUhRTkx1Nkx5VV9rVElhczMwOHNpUi1CUWdzSDRNYTJWX2tmN3hCdm1UYzR1RmhOR2ZETEdHMFpUOVdpSjdvbTBrckp5aUlCdzFTNkNtbmptOEdBcnBkcGZvbGlCcHZEMVBSTXQxYloxVUNmMGgxODJ0b1BIUzBaanM1WmtDYU1zWEhGVTUzbWRnUG5EbDR0RGJPLTU5TWt4U1JUQTR3a1kxbEhKMDllLTdmU2c?oc=5"
+          "name": "XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzZ2RE1saExUS1pVY202V2tMZ0RfRTVBZEFtYzRjMVBpMWgzX3Z6U0xDM2FWRjQ0V3RlUko0QWhRelpwQ3pkbXRTU3VpbURIQW96TjV5Vks0cFNISllJVjdBNVBtN01SUzBVQ0g2YzYwNVhON1dUUUhtZFd0NXZ2ZUZxM2dxc3NHNE1vbEdFVHRJMndmdVJjZGtsbzdKRmttSS1SaERkdW9DUFlT?oc=5"
         }
       ],
-      "query": "kleinzelliger Lungenkrebs"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "be7e4fe160fd",
-      "title": "Incyte-Aktie: weiteres positives Signal! - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-05T17:40:18+00:00",
-      "summary": "Incyte-Aktie: weiteres positives Signal! - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "61d6fde4c9c7",
+      "title": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie - openPetition",
+      "published": "2026-12-12T04:02:48+00:00",
+      "summary": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie&nbsp;&nbsp;openPetition",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0toYjd0Y2lNUkJvaWUwdUZyMFVDSkk2NEdfU3FOVWM2cUdIaTR0UWJkUTZ0ZDg5b2FBaldQbk5ESmlyRXBULXFYY2ZUbmROckl3RWd6VWo1akszM2tBLTNqR2M0b2owT0twZDdYeG5SVVRuWE0zTURiY3R0U3h4eXczUW9fYnRhdHlVTFN3TzNobXhmeG1hVnZPV2R3Z3l1Unc?oc=5"
+          "name": "openPetition",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbi1pRlNiVU93VGxZX2llOEo2SHFfRXlhZmFiOU1tQkZaaDM0czlMaHhRSkZBR0xnWDMxTzZGTFQtOXJHWWYtbXZFZ2hJSk5EXzhzMnYxdk5OZFRIOEFWdUNReWVPU3NQTk42d1oyNnpPVHliMkxzSHR4eHZFbE5oQUl2dDlwTzlWSmtxUmdlelhEajdrNWNFaXNsN28?oc=5"
         }
       ],
-      "query": "kleinzelliger Lungenkrebs"
+      "query": "Fibromyalgie"
     },
     {
-      "id": "c006264f743e",
-      "title": "Actinium Pharmaceuticals: Wirkstoffkandidat ATNM-400 zeigt Aktivität in resistenten Brustkrebsmodellen - Investing.com Deutsch",
-      "published": "2026-12-10T13:14:00+00:00",
-      "summary": "Actinium Pharmaceuticals: Wirkstoffkandidat ATNM-400 zeigt Aktivität in resistenten Brustkrebsmodellen&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "15f5bc81404c",
+      "title": "Fibromyalgie: Zuzahlungsbefreiung greift erst ab einem FIQR-Wert über 82 - AD HOC NEWS",
+      "published": "2026-12-06T15:09:14+00:00",
+      "summary": "Fibromyalgie: Zuzahlungsbefreiung greift erst ab einem FIQR-Wert über 82&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOW9aeldqeDZhREZtZ0c3QkdRTVBLS0lRYzRVejBqbENwOE9KaVBnbVN2QjVzNmdiYlhENHl2Ukl5aFQwaTRhQVNPZFg5NVlMUEdZbDdCVWpMMG1pSXR3MTdYaE9GVjU4dzA1Umplem1yZWdXSGtqRmFON08xWFhWSkxFek91alNsZURtUi1hMHpGWVFFZ2tnR1FXSjBPVmFOODNOb3hrVlNsWXIyQ2lGLWJCM2JUZXhnRm5qZVJhaVdzc1MtMFk0UFJEQ01rODdReVpfeWx6eVh3UWlnTk8zT2d6czBINzNtR19ERA?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGVXbXhBLXIwcG9oS3NaZU9Zay01YUhEUzE2X0pCdE1DcUYtSEY1U1FHdjhzMEVvSW10Z3psTlAzenFnbkVXN1pVSmo4Y1pwd2o0SGVQVFRIM3FwaHNxRmZ6RFVucFFhdzV5eGRtY2xZTkVGbmJnMDFPem1EUUJneUpmRnRNMVN1X19vZlFLd2pBQnJwQlBCR2RLeEFHOWEwMFVoaHZya0JaMm11bVd3cWtfZEVRTWFwSWMyWUpn?oc=5"
         }
       ],
-      "query": "kleinzelliges Lungenkarzinom"
+      "query": "Fibromyalgie"
     },
     {
-      "id": "fae32281a3c9",
-      "title": "Galenus-von-Pergamon-Preis und Charity Award 2026 - Springer Nature Link",
-      "published": "2026-12-10T10:29:17+00:00",
-      "summary": "Galenus-von-Pergamon-Preis und Charity Award 2026&nbsp;&nbsp;Springer Nature Link",
-      "sources": [
-        {
-          "name": "Springer Nature Link",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41RWt3UDBfVGlvY2hmd1dmbVBUUjRtQlNkNXZUT2phZDN2NTViakNZRUhQT2FhUXFUUUVuN2p0c3lSMzJvUnYtQWp2bFNtUWZ5Sy15eGJOcWVzQnhzYzhNaE5tWTlVdDc3N01V?oc=5"
-        }
-      ],
-      "query": "kleinzelliges Lungenkarzinom"
-    },
-    {
-      "id": "8c29a4b3fc76",
-      "title": "Avenzo Therapeutics: Frühes Tumoransprechen bei ADC-Kandidat in Phase-1-Studie in China - Investing.com Deutsch",
-      "published": "2026-12-04T14:06:00+00:00",
-      "summary": "Avenzo Therapeutics: Frühes Tumoransprechen bei ADC-Kandidat in Phase-1-Studie in China&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb1lfSjZENHRyRTNCS3V4SllDNm5LU253SjJsYUh3bUlYTmVSZ3JXNkExdXIxQ1h3M2xHMzhsVEhEblZrZ1o3LW1LaXVxOWIxdHJFbGYzMlV3R0dPcEJjd3BjMEpqM2dsV3BnVlNvWUMyaTBjTnBCRF83ZkhtazNYclJ0UFdEekpUUVk4b0pjNVBIWGN1TzQ0NDR1MXA0WUxTYnBrZGFWWTU2dEtEV3M2U1BWeEFwbVNwanBOUDlVYTRYNjVmQ2JFTDAyQkJ6Q3p0dGJoN0R3?oc=5"
-        }
-      ],
-      "query": "kleinzelliges Lungenkarzinom"
-    },
-    {
-      "id": "cd3d70382a18",
-      "title": "Plötzlicher Herztod: Warum auch junge Menschen betroffen sind – Sechs häufige Ursachen - T-Online",
-      "published": "2026-12-08T05:17:43+00:00",
-      "summary": "Plötzlicher Herztod: Warum auch junge Menschen betroffen sind – Sechs häufige Ursachen&nbsp;&nbsp;T-Online",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc2tVWTdYemduMVVENHVSLWtFZzRsUE1Gc21sa2JjTnhSUUNEMHNUeHhucDFrVmIySGM5a2plWWNrZlJJbU5DUDFjb09EWUI1Wnc4bjVaczJHcTVObV9lU21TR1U4MlloZV81N21qNi1iQkR0ZHhPcnVCZWwtOEhHTzVHUTlhN1FtYXV4RUNBX2FNd1hvTGtNS1YxQm5hQ0UwemdlMlprN2dqVWZ5emdkalhMUHFoOVdOVVl5aXR3WExhNzVRNW1PN0liQUxGMzNWMXNwTXN3MDhpVWQ1XzF5ZlI2MjBpbXlhWWc?oc=5"
-        }
-      ],
-      "query": "koronare Herzerkrankung"
-    },
-    {
-      "id": "cd4d1d18c9c5",
-      "title": "Bad Driburg: Wenn die Chefärztin in der Klinik Berlin selbst beim Sport motiviert - Westfalen-Blatt",
-      "published": "2026-12-05T18:30:00+00:00",
-      "summary": "Bad Driburg: Wenn die Chefärztin in der Klinik Berlin selbst beim Sport motiviert&nbsp;&nbsp;Westfalen-Blatt",
-      "sources": [
-        {
-          "name": "Westfalen-Blatt",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORkpRZWMxSU9hU1BINlFIc1ZMcUMyRHJ1MmJYMkd3eEtPZUtEWUdEZlRNMndrNXk5MmEzMVBOaXZtYWkxQXNoY3dKQXZVNEkwVFZvcXFtdHpOY21xRHE5LUFDTExDUTJxeGJFUXFYeUU4amF5VHR4LWliX2gzeTU1Uzk3MGhrRnVZaFdLdUFjclJEYnJxWmh4UmRZWFhIbUFLQzhFa2R4M2VOblZ0V19sQTdNTVNfZw?oc=5"
-        }
-      ],
-      "query": "koronare Herzerkrankung"
-    },
-    {
-      "id": "aee96d7eb434",
-      "title": "Cholesterin: Jeder Fünfte hat ein höheres Risiko für Herzinfarkte und Schlaganfälle - WELT",
-      "published": "2026-12-11T10:55:42+00:00",
-      "summary": "Cholesterin: Jeder Fünfte hat ein höheres Risiko für Herzinfarkte und Schlaganfälle&nbsp;&nbsp;WELT",
-      "sources": [
-        {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYWR6OS1RcE9wc0ppZnU0Q1hkM2VtdWJ3cTRoWUNJZUJLNXBKSFhodVVGdGVyYjExcDh1TUJoaXZvWURuRllBdXFnbmFVRWJSdDhKc0V2SEk3VEdjYlRMQk1BUEtodTFMdTZ4bWQ1NFJoUXZXQVFwVnhNNlVLY3J4MUFPZEhVTGE0UzlFblh6RWpJYUQ5aFpoWUxmWXhnZnFoMjFtQm1lZlpJU1NScVNKVXNveHpFekhtXzVZUUluX0IyaFJYdGl3WVZ5a0JnWm95blF3T3VYVGFfckJlYXQ1aWtkVmRBQQ?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "69df540f59c1",
-      "title": "Längste Nachbeobachtung: Statin-Therapie langfristig sicher und wirksam - Ärzte Zeitung",
-      "published": "2026-12-09T16:01:00+00:00",
-      "summary": "Längste Nachbeobachtung: Statin-Therapie langfristig sicher und wirksam&nbsp;&nbsp;Ärzte Zeitung",
+      "id": "ec6bee0244ed",
+      "title": "Stetes Gehen hilft gegen chronische Schmerzen - Ärzte Zeitung",
+      "published": "2026-12-06T03:55:00+00:00",
+      "summary": "Stetes Gehen hilft gegen chronische Schmerzen&nbsp;&nbsp;Ärzte Zeitung",
       "sources": [
         {
           "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVZHYmlQYWtpejN4TEtuYUJ5UDFiYjVJMFRWMlhNb1piNERwVF9lcW8wU1BFUTBvZFRaM0RyYWFQY3l0RDBOcDFfLWlCUng4QzhvTVdGVWV6aUR0dXM2OG1LdUktSEZ3VjR5dVBPRDUtWEVqc3ptR2Z3WHZ6UEdfeDhybnB0d1ZqcUJYNnVGQTVock45SzRnVjNhNUVTbW1hRUJ6TjlUTFlkbXFhQ1N2NVdyMjc0RUF0UUJhTg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ09SaUdmaUlNYm13NXpyM3VRQ1VlZzk0OHNrbG40WFliX2FuaWt4d2RRVTJXcmtIRnBLbWNrVnNSdGJCazR4TkVsWms4Z1VPdEQ4bFRFSzUtbkY0TFJ1NE5CTnRHbE40Mm5ybUl3QzVFcnhJN3o0XzlZYTZkUllWTjJZbndURktvUHp0WFJFMTh5WmpEejhVdGx3?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Fibromyalgie"
     },
     {
-      "id": "d4e8096d3da8",
-      "title": "Blutdruckmedikamente einnehmen: 4 gefährliche Irrtümer - Vietnam.vn",
-      "published": "2026-12-09T10:46:32+00:00",
-      "summary": "Blutdruckmedikamente einnehmen: 4 gefährliche Irrtümer&nbsp;&nbsp;Vietnam.vn",
+      "id": "97d637bb0aef",
+      "title": "Solidarisches Weihnachtskonzert in La Mercè de Palma für Fibromyalgie - Foro3D",
+      "published": "2026-12-05T13:28:14+00:00",
+      "summary": "Solidarisches Weihnachtskonzert in La Mercè de Palma für Fibromyalgie&nbsp;&nbsp;Foro3D",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55RHI5MmJLVnpEdWxmMWEzdV80RFBYYTJEZjIyUGNoRTNhekNaYmRmUFdIWk92ZmN3Y0FXS3hyUE04SzJ1bU5rTEllamVQWThhYjdIRlE5NE9IUlJDSS1qMGw5bjJzRW05ZEFkMUh6M2x0RlNUTlE?oc=5"
+          "name": "Foro3D",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVpoSWVDaGI3bGFaU19fUWNidXhFZU5INWc3N2F1NDJDbWM4WUV5a2JramNjd0pSTHVQYlZxYW1IVHM2Wm5CWGhhNGtPc1EzbVlLVl9TNVcxMnFYaHJ3amtMcTkza3Y2bV9UYUxDZ2g5V2xhUEhfMGhDMmFkaVF0V1lsdER2LS01bzlNMnh1R1pfTnEtX1F5N2Vfdi1vWlh1RE1ibEJ0MGVZNFhJLVE2VWFR?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Fibromyalgie"
     },
     {
-      "id": "c21e04fd9831",
-      "title": "Forschungserfolg verpufft an der Börse: Amgen-Aktie startet vorbörslich als Dow Jones Verlierer - AktienCheck.de",
-      "published": "2026-12-08T09:43:06+00:00",
-      "summary": "Forschungserfolg verpufft an der Börse: Amgen-Aktie startet vorbörslich als Dow Jones Verlierer&nbsp;&nbsp;AktienCheck.de",
+      "id": "d25f8427beba",
+      "title": "Astrazeneca Aktie: Blutkrebs-Pipeline vor ASH - Börse Express",
+      "published": "2026-12-08T12:37:11+00:00",
+      "summary": "Astrazeneca Aktie: Blutkrebs-Pipeline vor ASH&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTBvNExieUdoUTB2cDB3bzI5RkwzRUpUSWlZRVIySjBTamE4YjdXMkxKR0JvTzZ1WGpnajhqZzBud3B3NlFjcnllcy13eW05N3RwTm5Hd19rY1YtbEJ4NGxPanRuTkhEMFlSU2l3bXJVZTluVFhQVUhQTVBSY2JzeVJDTmtZZEhmbzFjc2VzSEY2WUlzamROMU9fSUQ?oc=5"
+        }
+      ],
+      "query": "Follikuläres Lymphom"
+    },
+    {
+      "id": "44eda78d1c65",
+      "title": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung - aktien.news",
+      "published": "2026-12-09T15:22:21+00:00",
+      "summary": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung&nbsp;&nbsp;aktien.news",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWJhdEM3VmQ2NGRXNlJvS0E3OXlnOVdNby1hdGM0czZSMEVjTVJHSGhib0RmeXRobUlpNjYzR3h4cDREUktUc1hVSkJxTFBDYkNtSlpQelRBZWp1eXVVUU5kckRSVWZFTDU5cDU1dFlISko1WElld21lWTl5bUpNcG5yQjd4YVBqOEcyOEJFODZROXJxdHNiSWU3VmtnVFp6?oc=5"
+        }
+      ],
+      "query": "Galaktosämie"
+    },
+    {
+      "id": "7133fe943e67",
+      "title": "Evotec: Erweiterung der Zusammenarbeit mit Centogene - Aktienanalyse - AktienCheck.de",
+      "published": "2026-12-06T06:27:16+00:00",
+      "summary": "Evotec: Erweiterung der Zusammenarbeit mit Centogene - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjRJNWZoLV9ZN3R1UGtKODBhOEU5ZDZlaG91MmVwNGpYVWo3NFVJWW10eHZya3U4cFpqOWdNOWc5Wm92NWhfLUNhTEYtZXhlUHZoZjFHRjFXb29PZjdwNm9zNnFKQloxSU1qbldhZ2tsbGxDWDJhSWhDMTZKb3RCT2NEWUtyR2RqdUI5eVZWMnVvQmpFbXpxalBOa3hSQ0JSemJNM0JIN3A1UDN0NHl4VQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWG1fZ1JjY0F2RU42VU0yRmRRakZQMHd4elBxMjdNcEY2azNXZGtEcWRtVnBhYkpTSnFNcW1JMmJzLWhqREhhMGkyYXFsWXZsTHV4Ty0yaVRXY0oyaGo5SUQzd3B5WHFaNEhJdzg3cGlNaGZyWjNxc2N3cXlKRUJyc0lGZ1dSQlpkdWpHeUdmb3IzcUFEQU1kbmdhSV9WNXBjZGVRUUNCZEpFQQ?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Gaucher-Krankheit"
     },
     {
-      "id": "886972f7e724",
-      "title": "Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes. - Vietnam.vn",
-      "published": "2026-12-08T04:47:39+00:00",
-      "summary": "Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d658b8a5baaf",
+      "title": "Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte. - Allgemeine Zeitung",
+      "published": "2026-12-11T17:00:00+00:00",
+      "summary": "Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte.&nbsp;&nbsp;Allgemeine Zeitung",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5"
+          "name": "Allgemeine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Gehirnblutung"
     },
     {
-      "id": "e6c0844fe13f",
-      "title": "Kardiologe (49) vermeidet aufregendes Fernsehprogramm nach 19 Uhr: „Nervensystem weiß nicht, dass es nur eine Show ist“ - FOCUS online",
-      "published": "2026-12-06T15:10:00+00:00",
-      "summary": "Kardiologe (49) vermeidet aufregendes Fernsehprogramm nach 19 Uhr: „Nervensystem weiß nicht, dass es nur eine Show ist“&nbsp;&nbsp;FOCUS online",
+      "id": "5dadd1427595",
+      "title": "Dall'Igna würdigt Bagnaia: \"Grundpfeiler\" und \"eine der treibenden Kräfte\" bei Ducati - Motorcycle Sports",
+      "published": "2026-12-09T09:27:15+00:00",
+      "summary": "Dall'Igna würdigt Bagnaia: \"Grundpfeiler\" und \"eine der treibenden Kräfte\" bei Ducati&nbsp;&nbsp;Motorcycle Sports",
       "sources": [
         {
-          "name": "FOCUS online",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPN2xsX2xMNFZPWUdGdzdCSEFzSVZTMU9SU0kweW14S2JGMk80SW4yaGQ3TjB2d0FaVlIyQkx6VkN1NWZ3a3RNVVhZOWZZNW5LWUJMb1dfSHlZeVBjYzhrTkR6aDNMWUhTZjJibHNxY2s2SmM5NmVoSGJvekxGYlJkcHpoSi1pdXdNYXktYmVOb3hxcmlCVF9tdk5mX1VjT1lMSzAtVU82bldzeloxeVIwR1JpaUY4bmpKUWZMQzhBVy1ubVhWZnlqZlhLUFEtWFU3WDV6TGlLSmwtQnZCU1FoRFEtWEljalpFM2xuNkNTM2puSnN4SE1zc3pFcTE4cW1tMUtJenp0anA2UWFPOU5qbkhZdEE1YXBhT2ZidzB1d1FpV00?oc=5"
+          "name": "Motorcycle Sports",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjFZaUpDSzFteURGMWhpMUFBNnM0M1BOeWI1VGJYSkJuZ0hTOFRxRDNZbUxaVHBvcHlnX3FtM1FzUWtMTUxPQ0pNUWFIZjMwaUdRcDY1Umw1Qm5GdWZrUkJSalVEblI1MEN1aWFyVTZhdkdHcHh1REhiQ0tneTR5TkdwWkRmQ0t3SVlQOTlMLS1ERWVuemgxWkg1bkhqUQ?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Gehirnblutung"
     },
     {
-      "id": "f9d2626db39b",
-      "title": "Koronare Herzkrankheit (KHK): Symptome, Behandlung und Tipps - aponet.de",
-      "published": "2026-12-05T22:34:21+00:00",
-      "summary": "Koronare Herzkrankheit (KHK): Symptome, Behandlung und Tipps&nbsp;&nbsp;aponet.de",
+      "id": "76540ff695ae",
+      "title": "Moderne Ultraschalldiagnostik und schonende Behandlungsmethoden - Blick aktuell",
+      "published": "2026-12-09T06:52:00+00:00",
+      "summary": "Moderne Ultraschalldiagnostik und schonende Behandlungsmethoden&nbsp;&nbsp;Blick aktuell",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdGUtNW04UU9xUHJiczNCMHpPM21ScUlFYnhCUUpHZ2dwZnV1OTlJTEdJSm5qcVhfV1k0TXRseVZnSlp1VmtpX3FVVmZZUUNtWW5ob2lNdDVyOF9jRXJhRURNay1HQ1Vza2k5UUJXWQ?oc=5"
+          "name": "Blick aktuell",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHBBdzlwOFZ0c3NoeE5ha2Q5dGF5d3g0R3JhZmx5VUJsY1BiMzdZSldOSkc3LWtSWThleFh4b3V6T3gxS1Y3a1lxLUhJcDhabXFMRnFLN0RWWUNBNzJiRzNHVjg4REpsU3ZDMy1vQi03NURoVjA5Q0RzSXIwVFBQU2tIdGRrNm10bTRNN3c0TXFkcDNTRV95LU1wR3V0d196U0ZicmlsV1NCWlRLVVh4NU96Yy0wQQ?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Gelenkverschleiß"
     },
     {
-      "id": "cf986887d1bf",
-      "title": "Apollo Cancer Centres und Zydus Lifesciences bringen in Indien den blutbasierten Multi-Krebs-Nachweistest Shield auf den Markt - Apollo Hospitals",
-      "published": "2026-12-05T13:11:13+00:00",
-      "summary": "Apollo Cancer Centres und Zydus Lifesciences bringen in Indien den blutbasierten Multi-Krebs-Nachweistest Shield auf den Markt&nbsp;&nbsp;Apollo Hospitals",
+      "id": "1167b9e6f74d",
+      "title": "Wald - So geht es dem Wald in Rheinland-Pfalz - Wissen - SZ.de - SZ.de",
+      "published": "2026-12-09T02:30:04+00:00",
+      "summary": "Wald - So geht es dem Wald in Rheinland-Pfalz - Wissen - SZ.de&nbsp;&nbsp;SZ.de",
       "sources": [
         {
-          "name": "Apollo Hospitals",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1ZEUHZGV3oxQW5id0NGaVRzMzdEc2VleXpwX1o4RWRHSS1pTXBNWHZmUEdMZGZUQUpCcktvaWh2TWY0VjFMdDZaeWNYTUdwWDFCa09xdUlaQ2Q5dDVIQlYyaE9CMklGRVRjWnZPUHAza0ZNcTNJWXlCNWJOalJlZmlUVU4yNmN5M1VhUlNGSFFKbkhuenBZbXdZeDJtcDRFcUNaTmxjcTRyZ0NPTUgxamwxVEwyTWxvb2JoYUExRUpJTlVYUWI0RmRaNnh1OXFiaGt0dHV5QndJazlqMXFjS2MtM3BETjlub2VWTVFjMU1aNUE?oc=5"
+          "name": "SZ.de",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2FJZkNhUVFrYTkzME9zV19VZl90YW12RHRiTUowclpuaXNvWHJCTXdsXzFpZ3J6MDJmTnE2QlFJNmZiSFVOeGtxcFpMQjdXeGFKMHNaTnQ5ekNqTzBfYlVJRlFfWG9WWWo5VFU1ZGtYd2k2blJ1MWpqTWRQR08xaGdDak5aY09pRldkRVVPRndJS2hsTnRJbHR3YzdHQjQ3TGpsSEktdEsza1ZjZkwySmg1bHpKa1E4YXdsYzVTMjQtTGx6MHFN?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Gelenkverschleiß"
     },
     {
-      "id": "907d77475dc7",
-      "title": "Gesundheit in Korschenbroich: Handlungsbedarf, wenn das Herz aus dem Takt gerät - RP Online",
-      "published": "2026-12-05T03:49:00+00:00",
-      "summary": "Gesundheit in Korschenbroich: Handlungsbedarf, wenn das Herz aus dem Takt gerät&nbsp;&nbsp;RP Online",
+      "id": "418e8c303f83",
+      "title": "Biocare entwickelt biologischen Drahtwurmschutz Attracap+ weiter - top agrar",
+      "published": "2026-12-12T02:10:00+00:00",
+      "summary": "Biocare entwickelt biologischen Drahtwurmschutz Attracap+ weiter&nbsp;&nbsp;top agrar",
       "sources": [
         {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdWwwdnd3RVZRc0huaGdTTV9HYW44Vlo5a0pyS0NJY2ZTTGtWakltLXJPUUZtTFZXd2gzSWEzdVgxQzI0RTRqZ0R0WVp1R25aeUxYQm55U2dIRDFCelFHUjVxclBaYlVHbGVtTEhCc2NKTy1wajU2TmkwS251S01wczA3M2ZNMG4tUy1IZVJ3aGVfVldLUFZLcERWcjF1cmVnTndlTTlIbHlDTkhhNHFZWWxBVF9BSHFJeWttaw?oc=5"
+          "name": "top agrar",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXBUVUdMbGgwLTFLTnAyd0MxOWpURzRnWHAtYnBXVldBWThqSnVWajdhU2hKZTU4ZDhlYVNyVnJaV2R4TzhoQ1BFZHo4eDZ3TnpFYTh1WGFqd0tVRUtZMVExWS1QWkRWZG5PNVNmR040VlBTZEY1LXdNaW00Zlo2LVhQdmhVOVRzdDJMeTVVcHlBUjZEeHM2aWRURjJoSDl4TFpJeVZyRmctc1BqV0gyLXdiQQ?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Gerstenkorn"
     },
     {
-      "id": "e2d3f1ba689e",
-      "title": "Hautkrebs-Therapie: Wie eine neue Impfung Patienten helfen soll - WEB.DE",
-      "published": "2026-12-11T06:18:19+00:00",
-      "summary": "Hautkrebs-Therapie: Wie eine neue Impfung Patienten helfen soll&nbsp;&nbsp;WEB.DE",
+      "id": "7885b15f3310",
+      "title": "Frenkie de Jongs Sonnenbrille bei Nacht – das steckt hinter dem Auftritt während seiner Verletzungspause - Tribuna.com",
+      "published": "2026-12-10T09:58:01+00:00",
+      "summary": "Frenkie de Jongs Sonnenbrille bei Nacht – das steckt hinter dem Auftritt während seiner Verletzungspause&nbsp;&nbsp;Tribuna.com",
       "sources": [
         {
-          "name": "WEB.DE",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNnRHYXdGRzhSekp3TWU0bG0xSlFSdHpRNmpoa1dFZkZVRV9nOU5adWI3MEdSMFhGOUV4UEt2MXo1OEU1UjRXa1lhN2xVQmp5STJvQUkyeWMydGpUWWpxZ1lrWHRpMC1QQ1VaX1kwcmtWTzVUT1VIeHYxNUcwc3ItdUVwWXk2SENBTzJkaHVTVUg?oc=5"
+          "name": "Tribuna.com",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU2djSFEwRTAweFpOUjdhM2NsdV8zZ3N5OG4zQ1JEYlNIVXFSTWp3TGdOcHBFZ2N2b1NDdWhFaUVERnJIMVlDLUN3dXNSMEtOWVNRa0dCM0ZvdUtIWW9ZVW44a1lHb1JILWp4bVlrM3lOTXNtWkdFbk9UemYyS1RQQ2YzcHQzTmJGSjdZOWlETE5VclEyU05QLVZnRm1MU3FNb0x6aU1Gb3BqU1FzNzNNNzVySE5rc3VNVVR3d1J5eHNzQ3UxTzVfTEdkalBDZ9IBzgFBVV95cUxQU2djSFEwRTAweFpOUjdhM2NsdV8zZ3N5OG4zQ1JEYlNIVXFSTWp3TGdOcHBFZ2N2b1NDdWhFaUVERnJIMVlDLUN3dXNSMEtOWVNRa0dCM0ZvdUtIWW9ZVW44a1lHb1JILWp4bVlrM3lOTXNtWkdFbk9UemYyS1RQQ2YzcHQzTmJGSjdZOWlETE5VclEyU05QLVZnRm1MU3FNb0x6aU1Gb3BqU1FzNzNNNzVySE5rc3VNVVR3d1J5eHNzQ3UxTzVfTEdkalBDZw?oc=5"
         }
       ],
-      "query": "malignes Melanom"
+      "query": "Gerstenkorn"
     },
     {
-      "id": "1c020e654e8f",
-      "title": "Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern - esanum",
-      "published": "2026-12-11T06:11:06+00:00",
-      "summary": "Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern&nbsp;&nbsp;esanum",
+      "id": "ee2c669c512a",
+      "title": "Eine-Million-Euro-Hengst für Hemmoorer Hengststation Pape - Kreiszeitung Wesermarsch",
+      "published": "2026-12-09T10:18:57+00:00",
+      "summary": "Eine-Million-Euro-Hengst für Hemmoorer Hengststation Pape&nbsp;&nbsp;Kreiszeitung Wesermarsch",
       "sources": [
         {
-          "name": "esanum",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5"
+          "name": "Kreiszeitung Wesermarsch",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdm5NQjh5dkZPaGs5T2xWeEoteXpiMmplLUJzUVhCb1ZYa2oxVFlQT0pvWlJFdXdqZ3VubUx4enJSeTExaWo3QUJIQll6YWlqampRTkhLT3FhOUxsS21LRV9WRm9MWll0UEpSSTZhcDdDZXFCdWZqczc0WkduLXBfNHZYMzhtdDZaOUtBTnllR0dzcTZEVVl4Z1B1Z0NlR2ZiY3AwRUtNbVFfUlh1c3BPYTNOYnVJd3Q4bUVhbFJ5OA?oc=5"
         }
       ],
-      "query": "malignes Melanom"
+      "query": "Gerstenkorn"
     },
     {
-      "id": "220630608a75",
-      "title": "Keine von zehn Hautkrebs-Apps erkennt gefährliche Muttermale zuverlässig - Forschung und Wissen",
-      "published": "2026-12-10T06:56:28+00:00",
-      "summary": "Keine von zehn Hautkrebs-Apps erkennt gefährliche Muttermale zuverlässig&nbsp;&nbsp;Forschung und Wissen",
+      "id": "35cde3a6e6ac",
+      "title": "Ausstellung in Haßfurt zeigt neue Perspektiven auf das Wohnen - SW1.News",
+      "published": "2026-12-06T13:05:58+00:00",
+      "summary": "Ausstellung in Haßfurt zeigt neue Perspektiven auf das Wohnen&nbsp;&nbsp;SW1.News",
       "sources": [
         {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcVB5R2syUFVQcWlUdERVSVoyRmVEWjBhU1g5N1dtZ3VITGxfSUg0Ml9HVG50QWRiVlJTWjdJVV9Ud3g1NEozdC1LWXB0NXVPNlp6YzJQSlRGU21pR1p4OTZmd3UwZWdheWRpZkZaelJzRE5wYjI3YkpiRlFaSDFGaU50S2ZIc1pqeVZ4RDlEb0JQZlZJcFBHU0dmWjhEallZX1BLTjJreFE3bndZQ0xMWExwNDdmTWR1ZFphZzlndUROUWYwZzhCVUVpZmNSd2RXWTFDVmxCOA?oc=5"
+          "name": "SW1.News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmxSWThfYU10NlVFR0lwMVZXSHpZMWpQaS0zajRBVTJGdVM3RkZWY1AyeTZSS01vdXY1b05BVzcxemF6ZFVOcHg1RVVoT3hpMVZZVnpjaEFsRzE3dkhnY2p2UzZiV0dvQUNRSHA2UHhmR1Y5Y2Fhb0xtQmtiSWFBUjJjejE1QUNubE9PVFlIT000cEE?oc=5"
         }
       ],
-      "query": "malignes Melanom"
-    },
-    {
-      "id": "aeca9313cd5d",
-      "title": "Studie zu Hautkrebs-Scan mit dem Handy: Vorsicht vor diesen Apps - KOSMO | Eine starke Verbindung!",
-      "published": "2026-12-07T11:22:57+00:00",
-      "summary": "Studie zu Hautkrebs-Scan mit dem Handy: Vorsicht vor diesen Apps&nbsp;&nbsp;KOSMO | Eine starke Verbindung!",
-      "sources": [
-        {
-          "name": "KOSMO | Eine starke Verbindung!",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHkweFp0R1BFcmFDdmpCM3ozU1RmMzZOZXpWLVhRWktHMHg0WTdNcDJpSkxkYnIwVG9fR1BGTmNNZEM4czM0Y3U5NFJuTWtyNm9heDQweUJac013YVY2bThRa2dkT2xSakRqSmRtTU9KSU1NRlRjTTZuV3FGZDRuUDVaemNVYWljZHVNTHVR?oc=5"
-        }
-      ],
-      "query": "malignes Melanom"
-    },
-    {
-      "id": "0c378e0bd8e9",
-      "title": "Hautkrebs-Prävention: Experten empfehlen Verbot von Solarien - healthcare-in-europe.com",
-      "published": "2026-12-06T09:50:43+00:00",
-      "summary": "Hautkrebs-Prävention: Experten empfehlen Verbot von Solarien&nbsp;&nbsp;healthcare-in-europe.com",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWxpb0dnNEpVRWkwcHBGXzhtZWFRbnpjdFBFdS0tYlZiVlJpZ3dRamZTSGV4djhjLUFoVEJwTXplWWdEVGVJdmFLTC1FYzh6Tng3UlYzUkV6a1UwbkphaENock14UHhJQ3otaDZrbjZJRXJGOWlubWp1eWloN016NG9RaG41Q3Ni?oc=5"
-        }
-      ],
-      "query": "malignes Melanom"
-    },
-    {
-      "id": "045d93340933",
-      "title": "Der Traum eines 17-jährigen Jungen, der neben einer Dialysemaschine wohnt. - Vietnam.vn",
-      "published": "2026-12-08T08:46:21+00:00",
-      "summary": "Der Traum eines 17-jährigen Jungen, der neben einer Dialysemaschine wohnt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPREFLTTU1RWdfWXJSSHJSbWdtVFJ0OFhldkQ2V0tGWnFNLTNBMjMzOG1BZWVyWkItRWJtalZjdTlnSnduZHo3QVNIR3pxNGZIYlhsZGo5RkItQnlUeF94dktaTEFLRml6T2FiTUVHNUw5WC00REczaHlaYnBzRjFoZFVzSQ?oc=5"
-        }
-      ],
-      "query": "nephrotisches Syndrom"
-    },
-    {
-      "id": "2f0ce2fd9ede",
-      "title": "Schüsse auf Polizisten hinter Tür: Wie psychisch krank ist der Angeklagte? - WP | Westfalenpost",
-      "published": "2026-12-10T05:03:00+00:00",
-      "summary": "Schüsse auf Polizisten hinter Tür: Wie psychisch krank ist der Angeklagte?&nbsp;&nbsp;WP | Westfalenpost",
-      "sources": [
-        {
-          "name": "WP | Westfalenpost",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXAyNUotcWpmSW1FMENTVElCd2lHcGNwMDRhYUVnVllxWW5KMWhTS0lqaFpra1hkbngzNUM2bnNvOEN1WXVOTXhBTkwtaElPTVltLTh0dTBZUmcxNFAybE4xemh5bUtYTVg3NUVqUTVyS19ZUV81Wkh6cFF6clVpS0NjczhBcnV1Q1lHUmMwZXlqQTB3c05STTZ2M1FmTFhITHFyNHpNc3dCdExEcWNDTVpQZHlsWXpYUkZGaDFHU3hXQVEzZFpsWQ?oc=5"
-        }
-      ],
-      "query": "paranoide Persönlichkeitsstörung"
+      "query": "Gerstenkorn"
     }
   ]
 }

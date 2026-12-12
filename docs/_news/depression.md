@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu depression"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu depression. 2 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu depression. 3 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/depression/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu depression
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu depression?">
-<strong>depression</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>depression</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „depression“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie](https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5)
+
+2026-12-10
+
+Quelle: [medonline](https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5)
+
+---
 
 ### [Drei Tage Fasten löst Symptome wie bei einer Depression aus - Forschung und Wissen](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeHpRQXhIMkpyZElKQXozd2dlTUxxbUFYOW0tMk9mQV93Z1l6b0tIWjNHSVBFWVd4anVILVJLWGZxRGlmUTlsdnY5cnZOamlhaU9FUG8wenc3OGxqdVMzQnd1M1FCSEhuQjJ2TVVGR2RrV0VDTnJRTU5ZcnRCRGxpWnNWRmZaYmw1blU1RmJOeU1WZnhkbXNjb3NaZDRYQUh5QkwyR3cyd3pNOWFUdlhrbWlTcndZNDFibkx6c2JBVVE1eG1F?oc=5)
 

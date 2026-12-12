@@ -1,7 +1,187 @@
 {
-  "generated": "2026-12-11T12:19:59.011641+00:00",
-  "count": 185,
+  "generated": "2026-12-12T06:08:53.904131+00:00",
+  "count": 190,
   "news": [
+    {
+      "id": "61d6fde4c9c7",
+      "title": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie",
+      "published": "2026-12-12T04:02:48+00:00",
+      "sources": [
+        {
+          "name": "openPetition",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbi1pRlNiVU93VGxZX2llOEo2SHFfRXlhZmFiOU1tQkZaaDM0czlMaHhRSkZBR0xnWDMxTzZGTFQtOXJHWWYtbXZFZ2hJSk5EXzhzMnYxdk5OZFRIOEFWdUNReWVPU3NQTk42d1oyNnpPVHliMkxzSHR4eHZFbE5oQUl2dDlwTzlWSmtxUmdlelhEajdrNWNFaXNsN28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f4ad9afe3dc",
+      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
+      "published": "2026-12-11T18:27:36+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d658b8a5baaf",
+      "title": "Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte. - Allgemeine Zeitung",
+      "published": "2026-12-11T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Allgemeine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Gehirnblutung",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9dac175bb24e",
       "title": "Wegen schwerwiegender Nebenwirkungen: Ibuprofen hat neue Warnhinweise im Beipackzettel",
@@ -23,33 +203,21 @@
       ]
     },
     {
-      "id": "1c020e654e8f",
-      "title": "Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern",
-      "published": "2026-12-11T06:11:06+00:00",
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
+      "published": "2026-12-10T15:25:00+00:00",
       "sources": [
         {
-          "name": "esanum",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5"
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "Diabetes",
+          "name": "depression",
+          "keyword": "depression",
           "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "Melanom",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            }
-          ]
         }
       ]
     },
@@ -90,6 +258,122 @@
           "name": "Ibuprofen",
           "slug": "ibuprofen",
           "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "44eda78d1c65",
+      "title": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung",
+      "published": "2026-12-09T15:22:21+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWJhdEM3VmQ2NGRXNlJvS0E3OXlnOVdNby1hdGM0czZSMEVjTVJHSGhib0RmeXRobUlpNjYzR3h4cDREUktUc1hVSkJxTFBDYkNtSlpQelRBZWp1eXVVUU5kckRSVWZFTDU5cDU1dFlISko1WElld21lWTl5bUpNcG5yQjd4YVBqOEcyOEJFODZROXJxdHNiSWU3VmtnVFp6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "galactosemia",
+          "keyword": "Galaktosämie",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15f5bc81404c",
+      "title": "Fibromyalgie: Zuzahlungsbefreiung greift erst ab einem FIQR-Wert über 82 - AD HOC NEWS",
+      "published": "2026-12-06T15:09:14+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGVXbXhBLXIwcG9oS3NaZU9Zay01YUhEUzE2X0pCdE1DcUYtSEY1U1FHdjhzMEVvSW10Z3psTlAzenFnbkVXN1pVSmo4Y1pwd2o0SGVQVFRIM3FwaHNxRmZ6RFVucFFhdzV5eGRtY2xZTkVGbmJnMDFPem1EUUJneUpmRnRNMVN1X19vZlFLd2pBQnJwQlBCR2RLeEFHOWEwMFVoaHZya0JaMm11bVd3cWtfZEVRTWFwSWMyWUpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97d637bb0aef",
+      "title": "Solidarisches Weihnachtskonzert in La Mercè de Palma für Fibromyalgie",
+      "published": "2026-12-05T13:28:14+00:00",
+      "sources": [
+        {
+          "name": "Foro3D",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVpoSWVDaGI3bGFaU19fUWNidXhFZU5INWc3N2F1NDJDbWM4WUV5a2JramNjd0pSTHVQYlZxYW1IVHM2Wm5CWGhhNGtPc1EzbVlLVl9TNVcxMnFYaHJ3amtMcTkza3Y2bV9UYUxDZ2g5V2xhUEhfMGhDMmFkaVF0V1lsdER2LS01bzlNMnh1R1pfTnEtX1F5N2Vfdi1vWlh1RE1ibEJ0MGVZNFhJLVE2VWFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c020e654e8f",
+      "title": "Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern",
+      "published": "2026-12-11T06:11:06+00:00",
+      "sources": [
+        {
+          "name": "esanum",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
         }
       ]
     },
@@ -4115,36 +4399,6 @@
       ]
     },
     {
-      "id": "15f5bc81404c",
-      "title": "Fibromyalgie: Zuzahlungsbefreiung greift erst ab einem FIQR-Wert über 82 - AD HOC NEWS",
-      "published": "2026-12-06T15:09:14+00:00",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGVXbXhBLXIwcG9oS3NaZU9Zay01YUhEUzE2X0pCdE1DcUYtSEY1U1FHdjhzMEVvSW10Z3psTlAzenFnbkVXN1pVSmo4Y1pwd2o0SGVQVFRIM3FwaHNxRmZ6RFVucFFhdzV5eGRtY2xZTkVGbmJnMDFPem1EUUJneUpmRnRNMVN1X19vZlFLd2pBQnJwQlBCR2RLeEFHOWEwMFVoaHZya0JaMm11bVd3cWtfZEVRTWFwSWMyWUpn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "Fibromyalgie",
-          "related_drugs": [
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "261c6a9e0732",
       "title": "Weihnachtszauber mit Marcus Fahn - Gruselige Gesellen - hier anschauen - ARD Mediathek",
       "published": "2026-12-05T23:59:02+00:00",
@@ -4164,36 +4418,6 @@
               "slug": "miglustat",
               "name": "Miglustat",
               "url": "/drugs/miglustat/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "97d637bb0aef",
-      "title": "Solidarisches Weihnachtskonzert in La Mercè de Palma für Fibromyalgie",
-      "published": "2026-12-05T13:28:14+00:00",
-      "sources": [
-        {
-          "name": "Foro3D",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVpoSWVDaGI3bGFaU19fUWNidXhFZU5INWc3N2F1NDJDbWM4WUV5a2JramNjd0pSTHVQYlZxYW1IVHM2Wm5CWGhhNGtPc1EzbVlLVl9TNVcxMnFYaHJ3amtMcTkza3Y2bV9UYUxDZ2g5V2xhUEhfMGhDMmFkaVF0V1lsdER2LS01bzlNMnh1R1pfTnEtX1F5N2Vfdi1vWlh1RE1ibEJ0MGVZNFhJLVE2VWFR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "Fibromyalgie",
-          "related_drugs": [
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
             }
           ]
         }
