@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hepatitis B (hepatitis b virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 1 Beiträge, 12 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 3 Beiträge, 12 verwandte Arzneimittel."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu Hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis B (hepatitis b virus infection)?">
-<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
+<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis B“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### [Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5)
+
+2026-12-09
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5)
+
+---
+
+### [Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
+
+2026-12-08
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
+
+---
 
 ### [Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5)
 

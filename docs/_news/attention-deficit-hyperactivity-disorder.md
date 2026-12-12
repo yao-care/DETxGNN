@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 31 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 32 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>32 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (31)
+## Verwandte Nachrichten (32)
+
+### [ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5)
+
+2026-12-12
+
+Quelle: [DIE ZEIT](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5)
+
+---
 
 ### [Neurodiversität: Autismus und ADHS bei Frauen - Deutschlandfunk Nova](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkptYTM1bnBJdlJtLUxRZFFwaHp6RTZDc1huQVV5S29rWUVTNnk5cW5PenQyWVdNZXdlSTZHZUdEOUIwMDdyX1BlSXlMT3YxamFjR1VjUXluUHYyY3RtZ0FmREJXUjdMVkh4UzhTWWhySHp3a1Y3c2ZTVnRzbmdMSm45b0FrSjU2VEZ5V29sazQzNWhvbDNn?oc=5)
 

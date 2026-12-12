@@ -68,12 +68,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nachrichten zu Amlodipine",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -237,12 +237,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/obesity/",
@@ -355,12 +355,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nachrichten zu Clomipramine",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -533,12 +533,12 @@
     {
       "url": "/news/elbasvir/",
       "title": "Nachrichten zu Elbasvir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -574,12 +574,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Nachrichten zu Empagliflozin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/entacapone/": [
@@ -603,12 +603,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Nachrichten zu Entecavir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -738,12 +738,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -760,24 +760,24 @@
     {
       "url": "/news/glimepiride/",
       "title": "Nachrichten zu Glimepiride",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/glucagon/": [
     {
       "url": "/news/glucagon/",
       "title": "Nachrichten zu Glucagon",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -813,12 +813,12 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Nachrichten zu Grazoprevir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1006,12 +1006,12 @@
     {
       "url": "/news/lamivudine/",
       "title": "Nachrichten zu Lamivudine",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/laronidase/": [
@@ -1030,12 +1030,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Nachrichten zu Ledipasvir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1238,12 +1238,12 @@
     {
       "url": "/news/metformin/",
       "title": "Nachrichten zu Metformin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/methionine/": [
@@ -1431,12 +1431,12 @@
     {
       "url": "/news/orbifloxacin/",
       "title": "Nachrichten zu Orbifloxacin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nachrichten zu Herzkrankheit (heart disease)",
-      "count": 6
+      "title": "Nachrichten zu Herzschwäche (heart disease)",
+      "count": 7
     }
   ],
   "/drugs/orlistat/": [
@@ -1544,12 +1544,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1561,24 +1561,24 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Nachrichten zu Pioglitazone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/pitolisant/": [
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/insomnia/",
@@ -1797,12 +1797,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/schizophrenia/",
@@ -1819,12 +1819,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/schizophrenia/",
@@ -1906,12 +1906,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Nachrichten zu Sofosbuvir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1928,12 +1928,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/insomnia/",
@@ -2010,12 +2010,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Nachrichten zu Telmisartan",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -2208,12 +2208,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nachrichten zu Herzkrankheit (heart disease)",
-      "count": 6
+      "title": "Nachrichten zu Herzschwäche (heart disease)",
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -2254,12 +2254,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -2293,12 +2293,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Nachrichten zu Vildagliptin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/vortioxetine/": [
@@ -2317,12 +2317,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",

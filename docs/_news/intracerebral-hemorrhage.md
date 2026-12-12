@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Gehirnblutung (intracerebral hemorrhage). 5 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Gehirnblutung (intracerebral hemorrhage). 7 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Gehirnblutung (intracerebral hemorrhage)?">
-<strong>Gehirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Gehirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gehirnblutung“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (7)
 
 ### [Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte. - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5)
 
 2026-12-11
 
 Quelle: [Allgemeine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5)
+
+---
+
+### [Mönch mit Hirnblutung: Thai-Fahrer flieht vor „Gespenst“](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNaTGZqTGN4UjN3UUFKY3FmcmdSRVZnRHBZc2gtVUZ2Znh2b1RqUVZsZ05hSnRMaXNJRmR0ZVB5bUsyenBYazJ3aWZqWHRnZkRhZDZnN2xtamZfTjFCQjk2VGFQbnJzR1dYX2FHaHVWei14M0gzUWRzNVVqR2s0TXZZcEFxNTFDZ3BB?oc=5)
+
+2026-12-10
+
+Quelle: [Wochenblitz](https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNaTGZqTGN4UjN3UUFKY3FmcmdSRVZnRHBZc2gtVUZ2Znh2b1RqUVZsZ05hSnRMaXNJRmR0ZVB5bUsyenBYazJ3aWZqWHRnZkRhZDZnN2xtamZfTjFCQjk2VGFQbnJzR1dYX2FHaHVWei14M0gzUWRzNVVqR2s0TXZZcEFxNTFDZ3BB?oc=5)
+
+---
+
+### [Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - Ostfriesische Nachrichten](https://news.google.com/rss/articles/CBMingFBVV95cUxOYk1jZzBTYW1IOWdiSV9OT0pTNXM2elAwbERuZTc5YWExX05VeXFWNkxZdHd5MGlzOTZ0SG82WlZrWmpBS19XNTcyWVVqeGVETXdJZmVPOHhkMGJIMUJmNDFmZkdLdVRrRTdfXzhQVE9aVkZJNkRIRkZLc2FibVZqa3RrRnBsYlRGdVBYbzdCcE9tS2ttMGphSE5kT21Ddw?oc=5)
+
+2026-12-08
+
+Quelle: [Ostfriesische Nachrichten](https://news.google.com/rss/articles/CBMingFBVV95cUxOYk1jZzBTYW1IOWdiSV9OT0pTNXM2elAwbERuZTc5YWExX05VeXFWNkxZdHd5MGlzOTZ0SG82WlZrWmpBS19XNTcyWVVqeGVETXdJZmVPOHhkMGJIMUJmNDFmZkdLdVRrRTdfXzhQVE9aVkZJNkRIRkZLc2FibVZqa3RrRnBsYlRGdVBYbzdCcE9tS2ttMGphSE5kT21Ddw?oc=5)
 
 ---
 

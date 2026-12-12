@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Herzkrankheit (heart disease)"
+title: "Nachrichten zu Herzschwäche (heart disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Herzkrankheit (heart disease). 6 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Herzschwäche (heart disease). 7 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
-# Nachrichten zu Herzkrankheit (heart disease)
+# Nachrichten zu Herzschwäche (heart disease)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzkrankheit (heart disease)?">
-<strong>Herzkrankheit (heart disease)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzschwäche (heart disease)?">
+<strong>Herzschwäche (heart disease)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzkrankheit“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzschwäche“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzkrankheit“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5)
+
+2026-12-09
+
+Quelle: [Kurier](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5)
+
+---
 
 ### [Koronare Herzkrankheit (KHK): Symptome, Behandlung und Tipps](https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdGUtNW04UU9xUHJiczNCMHpPM21ScUlFYnhCUUpHZ2dwZnV1OTlJTEdJSm5qcVhfV1k0TXRseVZnSlp1VmtpX3FVVmZZUUNtWW5ob2lNdDVyOF9jRXJhRURNay1HQ1Vza2k5UUJXWQ?oc=5)
 
