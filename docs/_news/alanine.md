@@ -1,16 +1,92 @@
 ---
-layout: id_redirect
-permalink: /news/alanine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Alanine"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Alanine. 1 vorhergesagte Indikationen."
+permalink: /news/alanine/
+last_modified_at: 2026-12-13
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/alanine/">
-<meta http-equiv="refresh" content="0; url=/drugs/alanine/">
-<script>location="/drugs/alanine/"</script>
-<a href="/drugs/alanine/">/drugs/alanine/</a>
-</html>
+
+# Nachrichten zu Alanine
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Alanine?">
+<strong>Alanine</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Alanine mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (1)</strong>:<ul>
+<li>Gastroparese (gastroparesis (disease))</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/alanine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Laserakupunktur bei Gastroparese: Drainage sinkt von 1700 auf 140 ml](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU1LWi1wQVpIZHRXcnY0XzFySXlBZnppOW41R3BteDJBMmFxTjM3UGR4c1Eyejk2Y1pDOXluRlh6dlRIRjAxT0ZHdzdrV2M2REs5NFROUUg5ZmdJdVJ3QWVyR0FDSUhIWDA1TXV5SUpYUDI0S2NnRFdHUnBOc09ob01IQWpjek11NXlXbWxtN25tbTZzRUZWTXlkbEJ2OUhEU0FZMkZSN04tdUlUMlJFMURfRTJCcHM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gastroparese</span>
+
+<span class="news-basis">Bezug: “Gastroparese” → vorhergesagte Indikation „Gastroparese (gastroparesis (disease))“ (L5)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU1LWi1wQVpIZHRXcnY0XzFySXlBZnppOW41R3BteDJBMmFxTjM3UGR4c1Eyejk2Y1pDOXluRlh6dlRIRjAxT0ZHdzdrV2M2REs5NFROUUg5ZmdJdVJ3QWVyR0FDSUhIWDA1TXV5SUpYUDI0S2NnRFdHUnBOc09ob01IQWpjek11NXlXbWxtN25tbTZzRUZWTXlkbEJ2OUhEU0FZMkZSN04tdUlUMlJFMURfRTJCcHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -23,6 +23,18 @@
       "count": 2
     }
   ],
+  "/drugs/alanine/": [
+    {
+      "url": "/news/alanine/",
+      "title": "Nachrichten zu Alanine",
+      "count": 1
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Nachrichten zu Gastroparese (gastroparesis)",
+      "count": 1
+    }
+  ],
   "/drugs/aliskiren/": [
     {
       "url": "/news/aliskiren/",
@@ -237,12 +249,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/obesity/",
@@ -355,12 +367,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nachrichten zu Clomipramine",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -521,12 +533,17 @@
     {
       "url": "/news/duvelisib/",
       "title": "Nachrichten zu Duvelisib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
+    },
+    {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Nachrichten zu Mantelzell-Lymphom (mantle cell lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/elbasvir/": [
@@ -848,6 +865,18 @@
       "count": 1
     }
   ],
+  "/drugs/histidine/": [
+    {
+      "url": "/news/histidine/",
+      "title": "Nachrichten zu Histidine",
+      "count": 1
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Nachrichten zu Gastroparese (gastroparesis)",
+      "count": 1
+    }
+  ],
   "/drugs/ibuprofen/": [
     {
       "url": "/news/ibuprofen/",
@@ -859,7 +888,7 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nachrichten zu Idelalisib",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/cancer/",
@@ -870,6 +899,11 @@
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
+    },
+    {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Nachrichten zu Mantelzell-Lymphom (mantle cell lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/iloperidone/": [
@@ -1320,12 +1354,12 @@
     {
       "url": "/news/miglustat/",
       "title": "Nachrichten zu Miglustat",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
       "title": "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/natalizumab/": [
@@ -1573,12 +1607,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/insomnia/",
@@ -1797,12 +1831,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/schizophrenia/",
@@ -1819,12 +1853,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/schizophrenia/",
@@ -1865,12 +1899,12 @@
     {
       "url": "/news/sevoflurane/",
       "title": "Nachrichten zu Sevoflurane",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nachrichten zu Fibromyalgie (fibromyalgia)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1928,12 +1962,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/insomnia/",
@@ -2044,6 +2078,18 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/threonine/": [
+    {
+      "url": "/news/threonine/",
+      "title": "Nachrichten zu Threonine",
+      "count": 1
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Nachrichten zu Gastroparese (gastroparesis)",
       "count": 1
     }
   ],
@@ -2351,12 +2397,12 @@
     {
       "url": "/news/zonisamide/",
       "title": "Nachrichten zu Zonisamide",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nachrichten zu Fibromyalgie (fibromyalgia)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/tourette-syndrome/",

@@ -1,7 +1,117 @@
 {
-  "generated": "2026-12-12T22:44:09.422668+00:00",
-  "count": 197,
+  "generated": "2026-12-13T10:17:26.716093+00:00",
+  "count": 203,
   "news": [
+    {
+      "id": "a2a6ff1e8637",
+      "title": "ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus",
+      "published": "2026-12-13T09:28:04+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cdf8f282bfb",
+      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung",
+      "published": "2026-12-13T04:06:02+00:00",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelzell-Lymphom",
+          "related_drugs": [
+            {
+              "slug": "duvelisib",
+              "name": "Duvelisib",
+              "url": "/drugs/duvelisib/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "435487623cf7",
+      "title": "Fibromyalgie: Etwa 5 Prozent betroffen, schwere Formen von Zuzahlung befreit",
+      "published": "2026-12-12T17:30:59+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhkV01KWEdvdGp2S1RscXA2WWhIQVE3Wm1VSDZNbkN2d3ZseHgtYXRNOXVhS1ZBcmlFU1FxT0REVVRjUTZIdVRhd21zcVJVOWN6WkxBeVBBdU1xQXZtb2Vsb2NKMjhQcHZYZzR6VGNsMVNEMm95MXU1R0w2cDg1OFNWb1VKemlzSWZlUEVTMVRod0tlSFZTNmwxR1djblRHMU9RN3hQSDNReEV5aU1WcENDTWNfNlJ3d3VJRFVvTms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2fb76babd75a",
       "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
@@ -53,21 +163,212 @@
       ]
     },
     {
-      "id": "a54012d64d78",
-      "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
-      "published": "2026-12-12T08:24:45+00:00",
+      "id": "16e2d02ce7eb",
+      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
+      "published": "2026-12-12T09:44:16+00:00",
       "sources": [
         {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5"
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "Diabetes",
-          "related_drugs": []
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2016161a64c7",
+      "title": "Laserakupunktur bei Gastroparese: Drainage sinkt von 1700 auf 140 ml",
+      "published": "2026-12-12T07:18:20+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU1LWi1wQVpIZHRXcnY0XzFySXlBZnppOW41R3BteDJBMmFxTjM3UGR4c1Eyejk2Y1pDOXluRlh6dlRIRjAxT0ZHdzdrV2M2REs5NFROUUg5ZmdJdVJ3QWVyR0FDSUhIWDA1TXV5SUpYUDI0S2NnRFdHUnBOc09ob01IQWpjek11NXlXbWxtN25tbTZzRUZWTXlkbEJ2OUhEU0FZMkZSN04tdUlUMlJFMURfRTJCcHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gastroparesis",
+          "keyword": "Gastroparese",
+          "related_drugs": [
+            {
+              "slug": "alanine",
+              "name": "Alanine",
+              "url": "/drugs/alanine/"
+            },
+            {
+              "slug": "histidine",
+              "name": "Histidine",
+              "url": "/drugs/histidine/"
+            },
+            {
+              "slug": "threonine",
+              "name": "Threonine",
+              "url": "/drugs/threonine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61d6fde4c9c7",
+      "title": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie",
+      "published": "2026-12-12T04:02:48+00:00",
+      "sources": [
+        {
+          "name": "openPetition",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbi1pRlNiVU93VGxZX2llOEo2SHFfRXlhZmFiOU1tQkZaaDM0czlMaHhRSkZBR0xnWDMxTzZGTFQtOXJHWWYtbXZFZ2hJSk5EXzhzMnYxdk5OZFRIOEFWdUNReWVPU3NQTk42d1oyNnpPVHliMkxzSHR4eHZFbE5oQUl2dDlwTzlWSmtxUmdlelhEajdrNWNFaXNsN28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie",
+          "related_drugs": [
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f4ad9afe3dc",
+      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
+      "published": "2026-12-11T18:27:36+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
         }
       ]
     },
@@ -122,6 +423,114 @@
       ]
     },
     {
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
+      "published": "2026-12-10T15:25:00+00:00",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "75646f6e7bd2",
+      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
+      "published": "2026-12-10T12:44:35+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "44eda78d1c65",
+      "title": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung",
+      "published": "2026-12-09T15:22:21+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWJhdEM3VmQ2NGRXNlJvS0E3OXlnOVdNby1hdGM0czZSMEVjTVJHSGhib0RmeXRobUlpNjYzR3h4cDREUktUc1hVSkJxTFBDYkNtSlpQelRBZWp1eXVVUU5kckRSVWZFTDU5cDU1dFlISko1WElld21lWTl5bUpNcG5yQjd4YVBqOEcyOEJFODZROXJxdHNiSWU3VmtnVFp6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "galactosemia",
+          "keyword": "Galaktosämie",
+          "related_drugs": [
+            {
+              "slug": "nitisinone",
+              "name": "Nitisinone",
+              "url": "/drugs/nitisinone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ccdc33e2399",
+      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
+      "published": "2026-12-06T12:39:52+00:00",
+      "sources": [
+        {
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3FoYTlobThTVHZnaGhpaHB2c1JsMTRBXzFIbVY0ay1IVUVfR3l5QmI2MDdqOGtTMDh3NDZOaW9jWVhCT2U3NUtLMnlwdjBlNkhESGYwUHhMOTIyQk9idWl1VkowakR6V183Q2F2bW1qSElQM2xmUUVfc0ljaE1kS0YtX3hkZHpLR1poTXdqQUhzOEttQjBQU0JmWVNZTXdPRmNtd29XOEtvNm5sYUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustat",
+              "name": "Miglustat",
+              "url": "/drugs/miglustat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a54012d64d78",
+      "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
+      "published": "2026-12-12T08:24:45+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
       "id": "97fec1e66305",
       "title": "Mönch mit Hirnblutung: Thai-Fahrer flieht vor „Gespenst“",
       "published": "2026-12-10T23:40:00+00:00",
@@ -159,26 +568,6 @@
         {
           "name": "Nacionale",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
-        }
-      ]
-    },
-    {
-      "id": "75646f6e7bd2",
-      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
-      "published": "2026-12-10T12:44:35+00:00",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
         }
       ],
       "keywords": [
@@ -366,200 +755,6 @@
               "slug": "voxilaprevir",
               "name": "Voxilaprevir",
               "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "61d6fde4c9c7",
-      "title": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie",
-      "published": "2026-12-12T04:02:48+00:00",
-      "sources": [
-        {
-          "name": "openPetition",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbi1pRlNiVU93VGxZX2llOEo2SHFfRXlhZmFiOU1tQkZaaDM0czlMaHhRSkZBR0xnWDMxTzZGTFQtOXJHWWYtbXZFZ2hJSk5EXzhzMnYxdk5OZFRIOEFWdUNReWVPU3NQTk42d1oyNnpPVHliMkxzSHR4eHZFbE5oQUl2dDlwTzlWSmtxUmdlelhEajdrNWNFaXNsN28?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "Fibromyalgie",
-          "related_drugs": [
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5f4ad9afe3dc",
-      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
-      "published": "2026-12-11T18:27:36+00:00",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4fb5456746fb",
-      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
-      "published": "2026-12-10T15:25:00+00:00",
-      "sources": [
-        {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "44eda78d1c65",
-      "title": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung",
-      "published": "2026-12-09T15:22:21+00:00",
-      "sources": [
-        {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWJhdEM3VmQ2NGRXNlJvS0E3OXlnOVdNby1hdGM0czZSMEVjTVJHSGhib0RmeXRobUlpNjYzR3h4cDREUktUc1hVSkJxTFBDYkNtSlpQelRBZWp1eXVVUU5kckRSVWZFTDU5cDU1dFlISko1WElld21lWTl5bUpNcG5yQjd4YVBqOEcyOEJFODZROXJxdHNiSWU3VmtnVFp6?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "galactosemia",
-          "keyword": "Galaktosämie",
-          "related_drugs": [
-            {
-              "slug": "nitisinone",
-              "name": "Nitisinone",
-              "url": "/drugs/nitisinone/"
             }
           ]
         }

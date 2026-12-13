@@ -1,20 +1,77 @@
 {
-  "last_updated": "2026-12-12T22:44:09.275427+00:00",
-  "total_count": 274,
-  "matched_count": 197,
+  "last_updated": "2026-12-13T10:17:26.571190+00:00",
+  "total_count": 243,
+  "matched_count": 203,
   "news": [
     {
-      "id": "c5a55a38cf16",
-      "title": "Herz, Lunge, Gelenke: Die häufigsten Klinikdiagnosen der Region - Aachener Zeitung",
-      "published": "2026-12-12T16:00:00+00:00",
-      "summary": "Herz, Lunge, Gelenke: Die häufigsten Klinikdiagnosen der Region&nbsp;&nbsp;Aachener Zeitung",
+      "id": "a2a6ff1e8637",
+      "title": "ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus",
+      "published": "2026-12-13T09:28:04+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Aachener Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSzlTdHNoM1BKRExlYzJVSDZPUlNraTBWRnh5eldvWkhNamp6dW42d3VOQ1RERnpUYTNndDZJUW8za2hid2JQWjlwTjc5WTJrZHJaZWM1X211cEhVbVd6LWRJV3JLUzk3VFEyMG9QVjFOcndJbTZtWGZXRXFSTHRqQU9EWWE5Z2FILVp5TVJqSVZXelFnV1dydHlKTXFka2ZXeHZSU2lvck4tN2FSTmIzeEJZQ29sOHRtM0VjQ3VFVldKLVpWNklFa095cXNfQ21zaTFR?oc=5"
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "e61023d0a1f6",
+      "title": "Die vietnamesische Arzneimittelbehörde hat offizielle Informationen zur Qualität der Traphaco-Arzneimittelchargen veröffentlicht.",
+      "published": "2026-12-13T08:10:05+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV1ZFZ1hPOWZXQkJjVGxtejZlVkNpU2hKUm4zOTFwTTlFVU5pNEdlUkNWOXpyVXo5Z1pKWDBWQm84eW14WV9iMWd4bXJHQzhjMDgxdTBRMDR6Q2x1TmZlWVUzcUlQaGU0RENSczZXdlgxZ2NBdURmMThaQTJWTi1wcEwyeUUya2hDZEJLRldzWWJpTWVubkNoc3p4LXMtMzktWjRZd09yVk40R0QzelE?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "0cdf8f282bfb",
+      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung",
+      "published": "2026-12-13T04:06:02+00:00",
+      "summary": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelzell-Lymphom"
+        }
+      ]
+    },
+    {
+      "id": "435487623cf7",
+      "title": "Fibromyalgie: Etwa 5 Prozent betroffen, schwere Formen von Zuzahlung befreit",
+      "published": "2026-12-12T17:30:59+00:00",
+      "summary": "Fibromyalgie: Etwa 5 Prozent betroffen, schwere Formen von Zuzahlung befreit&nbsp;&nbsp;ad-hoc-news.de",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhkV01KWEdvdGp2S1RscXA2WWhIQVE3Wm1VSDZNbkN2d3ZseHgtYXRNOXVhS1ZBcmlFU1FxT0REVVRjUTZIdVRhd21zcVJVOWN6WkxBeVBBdU1xQXZtb2Vsb2NKMjhQcHZYZzR6VGNsMVNEMm95MXU1R0w2cDg1OFNWb1VKemlzSWZlUEVTMVRod0tlSFZTNmwxR1djblRHMU9RN3hQSDNReEV5aU1WcENDTWNfNlJ3d3VJRFVvTms?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie"
+        }
+      ]
     },
     {
       "id": "d4bf4b2c7163",
@@ -43,19 +100,6 @@
       "matched_keywords": []
     },
     {
-      "id": "ddf60e3dc265",
-      "title": "GC Biopharma reduziert Liefervertrag mit China auf 42,9 Milliarden Won",
-      "published": "2026-12-12T11:50:19+00:00",
-      "summary": "GC Biopharma reduziert Liefervertrag mit China auf 42,9 Milliarden Won&nbsp;&nbsp;재경일보",
-      "sources": [
-        {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Pc0l4WGpSSnZ1cVRFMVJOR0k0WDlhT2dVZEp6R2N1TFZVbmNSLVpKcHpMeWtiTWhSZTVvN3RwLUpCLTctWUxqSzgyQ1JhNmJaU1BZcVExa1RLa3NRTGFKVw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "2fb76babd75a",
       "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
       "published": "2026-12-12T11:48:55+00:00",
@@ -75,17 +119,23 @@
       ]
     },
     {
-      "id": "5fdf6b001caa",
-      "title": "Berlin: Dieter Nuhr rechnet mit Friedrich Merz ab: „Bin mir nicht sicher, ob er wirklich lebt“ - OZ online",
-      "published": "2026-12-12T10:20:39+00:00",
-      "summary": "Berlin: Dieter Nuhr rechnet mit Friedrich Merz ab: „Bin mir nicht sicher, ob er wirklich lebt“&nbsp;&nbsp;OZ online",
+      "id": "16e2d02ce7eb",
+      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
+      "published": "2026-12-12T09:44:16+00:00",
+      "summary": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen&nbsp;&nbsp;TV Spielfilm",
       "sources": [
         {
-          "name": "OZ online",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTElqN1ZjOVQ5RXBiaC1icHVZN28yVG96VVVBYjFoWERrZ0dPMGoyVVZLcWU5WUswUkdKQXZmS0JBYWE5Mlg5blVIUEtYWnRlcjdYYmdqOXM3aHYyRDEycVZIQ2Z2NDdnX0RuTnZiVmNZQjRHWldMcnoxR1lRZ1d6SFg0b3c3cUZtQ05PWjRjbFc0Mm1kekRPNmxfOWtOS2RNczFHSy1WT1FfVzlzR1h1cjFua3BvU21zeXVNZDJFWTg?oc=5"
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN"
+        }
+      ]
     },
     {
       "id": "dea575a7fceb",
@@ -101,49 +151,42 @@
       "matched_keywords": []
     },
     {
-      "id": "a54012d64d78",
-      "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
-      "published": "2026-12-12T08:24:45+00:00",
-      "summary": "",
+      "id": "2016161a64c7",
+      "title": "Laserakupunktur bei Gastroparese: Drainage sinkt von 1700 auf 140 ml",
+      "published": "2026-12-12T07:18:20+00:00",
+      "summary": "Laserakupunktur bei Gastroparese: Drainage sinkt von 1700 auf 140 ml&nbsp;&nbsp;ad-hoc-news.de",
       "sources": [
         {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5"
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU1LWi1wQVpIZHRXcnY0XzFySXlBZnppOW41R3BteDJBMmFxTjM3UGR4c1Eyejk2Y1pDOXluRlh6dlRIRjAxT0ZHdzdrV2M2REs5NFROUUg5ZmdJdVJ3QWVyR0FDSUhIWDA1TXV5SUpYUDI0S2NnRFdHUnBOc09ob01IQWpjek11NXlXbWxtN25tbTZzRUZWTXlkbEJ2OUhEU0FZMkZSN04tdUlUMlJFMURfRTJCcHM?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "Diabetes"
+          "name": "gastroparesis",
+          "keyword": "Gastroparese"
         }
       ]
     },
     {
-      "id": "825001c49db1",
-      "title": "Anhaltender trockener Husten, gefolgt von einer ärztlichen Untersuchung, die die gleichzeitige Diagnose von zwei Arten von Lungenkrebs ergab.",
-      "published": "2026-12-12T06:08:07+00:00",
-      "summary": "Anhaltender trockener Husten, gefolgt von einer ärztlichen Untersuchung, die die gleichzeitige Diagnose von zwei Arten von Lungenkrebs ergab.&nbsp;&nbsp;Vietnam.vn",
+      "id": "61d6fde4c9c7",
+      "title": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie",
+      "published": "2026-12-12T04:02:48+00:00",
+      "summary": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie&nbsp;&nbsp;openPetition",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHFwQy1wOTdYWXZVVVZXNF83djVZaUhsQ0g2eTNlZXJGRzhMQkw1aU9ERU1RSU9RU1FYNFlIWnpVV0t3S256MkxNN2loeEp1ZFZtd2tFOVZmSkM2VHBaT2NGWXZIZ080enp0bkF1OEJIODMtVEhxUEJIdjJ4NlZhdEkwdkhFQVk1Ujh4SUVlUXhRRDB0Rnp3?oc=5"
+          "name": "openPetition",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbi1pRlNiVU93VGxZX2llOEo2SHFfRXlhZmFiOU1tQkZaaDM0czlMaHhRSkZBR0xnWDMxTzZGTFQtOXJHWWYtbXZFZ2hJSk5EXzhzMnYxdk5OZFRIOEFWdUNReWVPU3NQTk42d1oyNnpPVHliMkxzSHR4eHZFbE5oQUl2dDlwTzlWSmtxUmdlelhEajdrNWNFaXNsN28?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5d8667fbfcb6",
-      "title": "Marco Köhler (36) spricht über Krebserkrankung Sein Testament hatte er schon geschrieben - Hellweger Anzeiger",
-      "published": "2026-12-12T05:00:00+00:00",
-      "summary": "Marco Köhler (36) spricht über Krebserkrankung Sein Testament hatte er schon geschrieben&nbsp;&nbsp;Hellweger Anzeiger",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Hellweger Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUF9RZnlsNWJXbmZ2YVNyWXczNUxXRFN0a1BMTU1oczdkczBzZGphV3JGRWIyM1J2UW11OUFOTjdoRnNhS3pSNk5OYzlGcHhkVmJaaUFOcVRkN3lIU2dlRjBsLTBLZzhoVHlYZ0kxcnpxZWNqQmhXdk5wNGxCR3BZS0lmcUcwamlhcW0xaWY5UjRtd2hzTDVObXVHbWNoRjFHNzJLNVhtWjhlU2hjX09NejF3SkV0TzJoRC11am93WmJMSzRBQXZ2MWxPZkNsRHZXNW4wV2I1TWRvRUlCUXJIVWh0ZUM1VHM?oc=5"
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "Fibromyalgie"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "9ff0fae11100",
@@ -157,6 +200,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "5f4ad9afe3dc",
+      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
+      "published": "2026-12-11T18:27:36+00:00",
+      "summary": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe&nbsp;&nbsp;Cancer Fighters",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
     },
     {
       "id": "d658b8a5baaf",
@@ -186,19 +248,6 @@
         {
           "name": "T-Online",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0VHQ0oyU2k1dnJjR0J5VG9qbndTUWxfazJ2dWdueW9OQ0x6TE9JV2Y2cUMwWWdPNzFxYTNWY2lRZU93aTYxdjdOV1R0V2FhZWxDa2dTY0EzQkdWUHlNZ1VNbGRGNXl6ZkhObGNacmpBX28wemZGcl9udHFVdWhFTUd3cW14SHBhQzdxWllEeEZtU2hrSUp1VUEzSGREbnFISUdfY3d2bmVmdE82N0g0QjJEanctVjhGNXVGOUYwZktjdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a18a7b36c6b2",
-      "title": "Kardinal Eijk nach schwerem Sturz in Rehabilitation - Katholisches - Magazin für Kirche und Kultur",
-      "published": "2026-12-11T11:41:10+00:00",
-      "summary": "Kardinal Eijk nach schwerem Sturz in Rehabilitation&nbsp;&nbsp;Katholisches - Magazin für Kirche und Kultur",
-      "sources": [
-        {
-          "name": "Katholisches - Magazin für Kirche und Kultur",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3VCUk80alZUakZsNkIybWlIX3VvN3p4eHVUSDZCN3dab3oxRnBVZzM3MXBXb21tSk9DV1lfT0VkbDJtLXBpQmxvRG5RNEhEamZfcEpNVXg5Zmtna2l4bDY3QXFQdEU1ejNWbFN2Si1PQV93U0ZUQXFTaEZxaVVLQWtJMGM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -251,19 +300,6 @@
       ]
     },
     {
-      "id": "1ed7576c5b5a",
-      "title": "Placebo-Tour: Brian Molko beschimpft Fans wegen Handys im Publikum",
-      "published": "2026-12-11T10:48:00+00:00",
-      "summary": "Placebo-Tour: Brian Molko beschimpft Fans wegen Handys im Publikum&nbsp;&nbsp;VISIONS.de",
-      "sources": [
-        {
-          "name": "VISIONS.de",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWjhtcnpvODFNaTQ2V3FSd3BIYVoxN1pkWXRMQjdRR2Z6dmZYVy01NXpuTEhueGpFMXVpbjB4REpwT3R4LWZLN0RlelU2TDVyWHpkZ1pWTktFWEYyUVVlVnZocXJ5anc3YlAxYjBEVExXbWNLTE5Ib29hR0F5dzNYTVp1M25keEhIM1N2NzZ3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "411999cdf5f6",
       "title": "Pille, Schwangerschaft, Wechseljahre können den Blutdruck erhöhen",
       "published": "2026-12-11T10:43:40+00:00",
@@ -290,40 +326,14 @@
       "matched_keywords": []
     },
     {
-      "id": "d8d982f9f122",
-      "title": "Magnesium: Neue Studien zeigen, wem Tabletten schaden könnten - Frankfurter Rundschau",
-      "published": "2026-12-11T09:30:00+00:00",
-      "summary": "Magnesium: Neue Studien zeigen, wem Tabletten schaden könnten&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "56fa67d06f90",
+      "title": "Raiffeisen verdoppelt Spenden: Weihnachtskugeln für den guten Zweck",
+      "published": "2026-12-11T09:41:44+00:00",
+      "summary": "Raiffeisen verdoppelt Spenden: Weihnachtskugeln für den guten Zweck&nbsp;&nbsp;MeinBezirk.at",
       "sources": [
         {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkVUOHoyREk0QVRlT2tienZiYTlERUgtc0dMTlIwRDVkdkptd0ZmZ1I3d2pia1ozYTF4OFBqTGxfcGV2NkdjbnFQUVlCOXFUaHZKb0FQdVp2VFFRM1p4VUZHbi1Db2RDMDQ2RGszeWFHOHR1Rk1qVVFSYTFDQVJiNmNnRElhblFEVlhLSzZvTV92d08zalpUVDFCT1pKQzRxYnVtXw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f7299147608",
-      "title": "Bye bye: \"American Pie\"-Singer-Songwriter Don McLean im Alter von 81 Jahren verstorben",
-      "published": "2026-12-11T08:40:06+00:00",
-      "summary": "Bye bye: \"American Pie\"-Singer-Songwriter Don McLean im Alter von 81 Jahren verstorben&nbsp;&nbsp;BRIGITTE.de",
-      "sources": [
-        {
-          "name": "BRIGITTE.de",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUW5ERm81TjlNR21ma2JKaTUybTZqNmt2WHNnRE04TnIteEs3YXI0RTdhd094M2FHa29hdjlwT3RoU3VpcXV5TjZPRjVkOFVRakQtcmlPNXJ2d1Y3QmhsVkwyUkpMaTZNSjZxUzVJLWFybEJsQk9OMUp0Tjk0QXU4LXZ5QXV0bE11dklOalN0RDYydDhFcExGaGtYRy1BN09MQXRTcEw4OUM0QnYtMXVUbw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d5cf57865576",
-      "title": "Kardiologie Kamp-Lintfort: Warum Luftnot nicht einfach zum Altern gehört - RP Online",
-      "published": "2026-12-11T08:38:00+00:00",
-      "summary": "Kardiologie Kamp-Lintfort: Warum Luftnot nicht einfach zum Altern gehört&nbsp;&nbsp;RP Online",
-      "sources": [
-        {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkE5R0tDQXFBalhOLTY3OWk0UDVlcHJDbDZST3lPcExVNnRjYldNdF9HWjdKWWhsTTlKbFIxdnFFVUYzbUVfVk93MlBSeGN0bU1ZUWsyY05iYllzQlpVcFlFVU9kSERPc1FGRE5sSTg4b1lUWVVTUU41TGpCVDdJTDVKdG5FT0hxS1JXWHJhREptREF5RVRUYWwyUXpfQTNXLVZZMjVDTFN3RXhlaERRYVl4RGVXSDhyV2xiMzJnUzZIQWlPNFNHUzJ4WUc?oc=5"
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlNkMndTR1A1dEpKS2FmNEpwX29PV1FfSE9qRTlwV2dyNVVoRDh3aFlMZmRqWlduMFhhQTZnS0lTdXJPMWh0ZDNtaUhEek1UUW5Zdkg3SEo4ZmJ1SDluUXp1dWVYTkNHNHFUX29Mc1BGUVpySnphTjNXeXc0VF9TamQ1LVJlem9Bc0l5Tmlna0Jqa2FlcTZOLXdobw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -342,68 +352,34 @@
       "matched_keywords": []
     },
     {
-      "id": "85109b8227ad",
-      "title": "Sollte man die Einnahme von Cholesterinmedikamenten abbrechen, nur weil die Blutwerte gut sind?",
-      "published": "2026-12-11T00:35:43+00:00",
-      "summary": "Sollte man die Einnahme von Cholesterinmedikamenten abbrechen, nur weil die Blutwerte gut sind?&nbsp;&nbsp;Vietnam.vn",
+      "id": "d098473096e7",
+      "title": "Habe ich eine Winterdepression? Experte aus OWL erklärt Symptome, Ursachen & Hilfe - Neue Westfälische",
+      "published": "2026-12-10T19:45:28+00:00",
+      "summary": "Habe ich eine Winterdepression? Experte aus OWL erklärt Symptome, Ursachen & Hilfe&nbsp;&nbsp;Neue Westfälische",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2U2S1BaRFpUSkduTzZRbERjRHJyZThoX1drQ0JtTWpxdlEyMGJRVzM0dWFrN2dtMTNnMFgwSFFTZTljUzNvMjNPdW93cjFjZEZET2VneGNxeHRSbUNIdDkteUhpWloySzFjS1hIQm1qc3FRRC1naHpRQjF1RFV5V05MQks2SWNjRUxPTg?oc=5"
+          "name": "Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQajFBcWY3QjI2ZWdsdHc2VEFmcHRJbWIyOWpzUjQwLWdUUWRDdFpXYm1oNEE2R3lDU2twTm1XU1dwYUwzd3lKTWlud3BuVDdIOFlHalFHQ2FkTTdtLXl5Zy1BUEZBMTZ4ZURaSkw1TjZxNmFYc3E0VTduVG1qTFJMQ1RHRkdVaTlRdlNSUC03N1pOaG9ZN2pSNXBYSXVoUER5S3Z1MWNiMWptOGRaclh3dHlQaklFclo4Snd3SUc0aVpydFFmWjRPOC0wQUdTNVZDREtDUzk2MUdKQllYRzNhaEVHVVZ4eTQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "97fec1e66305",
-      "title": "Mönch mit Hirnblutung: Thai-Fahrer flieht vor „Gespenst“",
-      "published": "2026-12-10T23:40:00+00:00",
-      "summary": "Mönch mit Hirnblutung: Thai-Fahrer flieht vor „Gespenst“&nbsp;&nbsp;Wochenblitz",
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
+      "published": "2026-12-10T15:25:00+00:00",
+      "summary": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie&nbsp;&nbsp;medonline",
       "sources": [
         {
-          "name": "Wochenblitz",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNaTGZqTGN4UjN3UUFKY3FmcmdSRVZnRHBZc2gtVUZ2Znh2b1RqUVZsZ05hSnRMaXNJRmR0ZVB5bUsyenBYazJ3aWZqWHRnZkRhZDZnN2xtamZfTjFCQjk2VGFQbnJzR1dYX2FHaHVWei14M0gzUWRzNVVqR2s0TXZZcEFxNTFDZ3BB?oc=5"
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Hirnblutung"
-        }
-      ]
-    },
-    {
-      "id": "cd7f2cc19497",
-      "title": "Mit 24 umgefallen: Herzpatient liest in der Kerckhoff-Klinik aus seinem Buch",
-      "published": "2026-12-10T14:00:00+00:00",
-      "summary": "Mit 24 umgefallen: Herzpatient liest in der Kerckhoff-Klinik aus seinem Buch&nbsp;&nbsp;fnp.de",
-      "sources": [
-        {
-          "name": "fnp.de",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ3pIRDZ3OFE5VmNXRjNiLVotOFhhcU5LZXV4d3FZUGJrZi0yTElJMHlaNlNmcWFrdXVjakZoTXhjeFdwVWttVzlkNF9WSFl6UE5LU0IxNDZPbnoyS0pxNlJHRTdXb3Itd0RLVTFCbW1aREp3WXgzYkR6MG9EYWpQRXVfRGNuY0w0dGpNLUJrX3YxZWtxREk5TWdXRldNYnFYZE94aDRTeUVYNl9DRE1idkoxb1dObzh1TllXblRFNEU0MnpCRF9qa3NqV2hUNlc2VTA2a0Z2ZFB1bkpJNExTNkRfNlZZZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5b690d8182c4",
-      "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln",
-      "published": "2026-12-10T13:46:22+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "drug",
-          "slug": "ibuprofen",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "url": "/drugs/ibuprofen/"
+          "name": "depression",
+          "keyword": "depression"
         }
       ]
     },
@@ -411,7 +387,7 @@
       "id": "47f7dbf20087",
       "title": "Melatonin als Schlafhilfe: Wie riskant ist die langfristige Einnahme?",
       "published": "2026-12-10T13:01:37+00:00",
-      "summary": "Melatonin als Schlafhilfe: Wie riskant ist die langfristige Einnahme?&nbsp;&nbsp;aponet.de",
+      "summary": "",
       "sources": [
         {
           "name": "aponet.de",
@@ -455,84 +431,6 @@
       ]
     },
     {
-      "id": "5c70bd4e3a06",
-      "title": "Drei ERC Consolidator Grants für UZH-Forschende - News | UZH",
-      "published": "2026-12-10T11:48:42+00:00",
-      "summary": "Drei ERC Consolidator Grants für UZH-Forschende&nbsp;&nbsp;News | UZH",
-      "sources": [
-        {
-          "name": "News | UZH",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJMTR2dHJSOUE1dnJ3MDhLeFUxdkh0T1cxTzZ0c2tDYWN4bGVCeFhxN1RQWG1UVVZWZXMxNjZLeDYxSVp4bUNvMHkxd0o2TjZCX2hiVE45bF85Ry1jVF8wN0JWc1REcXUzaEtScVJLdXctV2oxOWZCRWJVLXJpUXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cad0be7ffa20",
-      "title": "Weihnachtsmarkt für „Enniger hilft Kindern“: Wofür der Verein das Geld einsetzt - Die Glocke",
-      "published": "2026-12-10T10:29:00+00:00",
-      "summary": "Weihnachtsmarkt für „Enniger hilft Kindern“: Wofür der Verein das Geld einsetzt&nbsp;&nbsp;Die Glocke",
-      "sources": [
-        {
-          "name": "Die Glocke",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcTNUSzVyVDA5QmF2aXBnbzZTaHlDQl9NQjRDbGxvY1p0NDVvWXRkeGJvYVZWNkt0cVJjVDBNa0ZZYlJEaGFMM0ZxNWxpbDk0SEUtUUdIZDZ0cEljSjktNTlGMG5kOHd0dGNrWmZVcFcycElqSm1rVVFaVnhMck96eDhFMXlpT0R4WEhkcnBuaXg3TENwNEFLOHJicVZRenhvY3pWcmdrQkRacGhQQll1Qks0TmxneS1SMVFGSXVXWXNhVUp6ZXhiamN3WGxvdGdlMDhpUmg5R0VSbWY4c1NfaW5JLTU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "43064ab177c2",
-      "title": "Natron gegen Bauchfett: Warum der TikTok-Drink riskant sein kann - Frankfurter Rundschau",
-      "published": "2026-12-10T09:30:00+00:00",
-      "summary": "Natron gegen Bauchfett: Warum der TikTok-Drink riskant sein kann&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTktERzFRU0R3MlVPa0EyZjZla1lfVzBLcWlSdm9MMUc5cG1EaExNb29lekdBblVIbWZWaWdZTXd1ajd5MWVPNzNnT1NoU0dwX2Z6RFBvT0tpb2x4T2ttYzhzeVQ3U2JRVUFXSWxYcHoxN0lIdVlzenV1Y3Bza1MwajRSdl9UOW1lOTVwN1E5Sl9FRi04M2NSS3otYnhSQmlzOGdRZWhHWVI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dda308f1ca14",
-      "title": "Innovative Arzneimittel: Welchen volkswirtschaftlichen Nutzen haben moderne Therapien? - Boehringer Ingelheim",
-      "published": "2026-12-10T08:51:43+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Boehringer Ingelheim",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3BCUHRzOVhFRV9TVnBYOGpEbGxKTzRtb3RHcXY1MC03WlJ1TWNmWmNKYXNjc0t5TnBMUExxdmxISzlLMlh1S3Bsc3djSHdYQUQ2NWlqMXlDRXl2WTN4YzR5STFQSnFMM1hycHFCUEhaNldLdEl4aVVfbVAzWnJ1d19jSFFMaG1aTzBtdE8yX0dHbG96ZWdrTFhRWFVTdjJwMjc3NlNnaTBPekNKOUpPMHF6UFNMS3BLUGFILVk4Q2JCaHFGS1pFX1lRek0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ea69c932dbbf",
-      "title": "Rettung eines kambodschanischen Patienten, der aufgrund eines hämorrhagischen Hirntumors im Koma lag.",
-      "published": "2026-12-10T06:09:19+00:00",
-      "summary": "Rettung eines kambodschanischen Patienten, der aufgrund eines hämorrhagischen Hirntumors im Koma lag.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmptTEU3U3Z0LVd5dUdNZEpPRkYwNHZGX0p2OVhxdnBjS0ZNM0ZQTmpma3R0X2JBblJuNGtxa1JvSV9sQl9lSzg4a1dZZHViMUxPUmxrZTVMVGNiVWVuWHRvZFpCaEllQ2xlaU1USTlHOS1TZTUzbTMwRVpROXZudmtn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "708382931b6a",
-      "title": "Krank: Cheyenne Ochsenknecht und Sohn Matteo liegen flach",
-      "published": "2026-12-09T22:10:00+00:00",
-      "summary": "Krank: Cheyenne Ochsenknecht und Sohn Matteo liegen flach&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUhpbVlubkU4WjhGMHhKaHZ2Z3JyMUp2ME1KNlJ4SGZqV3BScGMtVERjNzJsRVdtaGNPeFFpOGctTlcwQlo2VTlyc1d4Mmp2cVpDSEpkZEc0cDlGYXVNbEY4cVN2SEVwZVZlV29FT0xlQzlJRGpEenkzclJ2R21YVVFjMFNmOEFfR2xZUkt3M0VEZDkxNW8zTzd3bnd0VXBtWXROMXdn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "23ce2a5b2030",
       "title": "Medikamentenmissbrauch - Ministerium für Arbeit, Soziales Gesundheit und Gleichstellung",
       "published": "2026-12-09T19:18:54+00:00",
@@ -546,221 +444,72 @@
       "matched_keywords": []
     },
     {
-      "id": "b6cb44449082",
-      "title": "Fribourg Gottéron meldet Fortschritte nach Kreüs Hirnoperation",
-      "published": "2026-12-09T16:00:14+00:00",
-      "summary": "Fribourg Gottéron meldet Fortschritte nach Kreüs Hirnoperation&nbsp;&nbsp;SuaraGarut.ID",
+      "id": "44eda78d1c65",
+      "title": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung",
+      "published": "2026-12-09T15:22:21+00:00",
+      "summary": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung&nbsp;&nbsp;aktien.news",
       "sources": [
         {
-          "name": "SuaraGarut.ID",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GNmdTeWY5U0xneGpCR2dFLWVVc2lTZWNhakVncXloUUZ1ZzJrU1Q1Zy11NUhaSGdHZmIzeVBOWi02RXc3YlpWUEItRmZadTVnV2h4MzZYSEpIblRQWlEyenlDTkJVZENvdlBNR0JDODlzMkNFSExj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e999e13342c7",
-      "title": "Urteil gibt dm recht: Drogeriekette darf Arzneimittel verkaufen – andere werden folgen",
-      "published": "2026-12-09T15:58:22+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0RRSFU4bmdiUUdwV05WYVB4WUtqM2xQTkc0YjNoZlZwWUQtVkFic2h4WHZZalptWEtrV2Y1cnA1N1FWY1M0bHc4S29GRFJCcUR5NU1uQS1MRUxIZW1TSnBodFBkRklkMnExZHNxWFhEbVRWVkFSQTNINGMxaFRWeDlSUjVmRGpXWDJHaU5pR0xWbHJSTWN5ZzhQVHRzYVFOSnZCUEE3dkUxVERScF9CdVloc3FpcklIRlhwdzlWVnk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ce74665fc15b",
-      "title": "Das Urteil ändert nichts: Arzneimittelsicherheit muss überall gelten",
-      "published": "2026-12-09T14:51:45+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Presseportal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VdktEY19nRndnbmszMUI2TlJQNWdaU2dQOGF0cTVXem5CN0RzRlFMN2Q1d3BmXzJLMGpTS3h5a29uYjdjcllkZXllWk5FanMzamY2d1BpRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9e262418e1bf",
-      "title": "Der kleine Junge hatte bereits bei seiner Geburt zwei Vorderzähne.",
-      "published": "2026-12-09T14:50:23+00:00",
-      "summary": "Der kleine Junge hatte bereits bei seiner Geburt zwei Vorderzähne.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN3gtb3dCTzZoWTR0LVR0Q2RiSHVoN2gxRTlFVkRDVjdZMVpqc2xZeEJNT1J5cWo3cGRwRXkwUXJra3g2Y0RmNnV3N2NfM3VOZGFPTjRRWl9VMEdiMzR6MDQ3S3A1YVowUWpZNndtVGtIWjNDY0JfX3BGeWdZNEo3OTFSdDFEaGlydmNoTlNUYVF4RmZD?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "750b246994b2",
-      "title": "„Ich fühle mich so stillgelegt“ – 26‑Jährige aus Biberach kämpft gegen Brustkrebs",
-      "published": "2026-12-09T14:00:00+00:00",
-      "summary": "„Ich fühle mich so stillgelegt“ – 26‑Jährige aus Biberach kämpft gegen Brustkrebs&nbsp;&nbsp;swp.de",
-      "sources": [
-        {
-          "name": "swp.de",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcDZfZllwNjJOZUdFSG5teGo0NEpLeW9selJ3M05Gd09zNmgxZkN6MC15SUxGY1U3ZnV2UHpKa1d3SG5sNGpBdGcxTUhjOGl4MG9NNGxJY0xTNVFnVXdQZjV6YXlNRGp6U2V2X2lMRzlaR3paTGxSNEN0ZVhSdDlFT01sMjNPaHZXNGxUSmxQTm1fa3daWXdTdzgySDNDZi1pb1phWlBDSlB3UGpzM2tzQ0ZMMWt0dHMyVVhhbWxvZUlhTURDOGJndmhIOXNCZVc0UHd1dER1MEtwV0l4RWtRVXEwTTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "91fd7a7e1494",
-      "title": "Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme",
-      "published": "2026-12-09T13:38:00+00:00",
-      "summary": "Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme&nbsp;&nbsp;Kurier",
-      "sources": [
-        {
-          "name": "Kurier",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5"
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWJhdEM3VmQ2NGRXNlJvS0E3OXlnOVdNby1hdGM0czZSMEVjTVJHSGhib0RmeXRobUlpNjYzR3h4cDREUktUc1hVSkJxTFBDYkNtSlpQelRBZWp1eXVVUU5kckRSVWZFTDU5cDU1dFlISko1WElld21lWTl5bUpNcG5yQjd4YVBqOEcyOEJFODZROXJxdHNiSWU3VmtnVFp6?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "heart disease",
-          "keyword": "Herzschwäche"
+          "name": "galactosemia",
+          "keyword": "Galaktosämie"
         }
       ]
     },
     {
-      "id": "d4e8096d3da8",
-      "title": "Blutdruckmedikamente einnehmen: 4 gefährliche Irrtümer",
-      "published": "2026-12-09T10:46:32+00:00",
-      "summary": "Blutdruckmedikamente einnehmen: 4 gefährliche Irrtümer&nbsp;&nbsp;Vietnam.vn",
+      "id": "4bad22f11653",
+      "title": "Schadensminimierung oder neues Geschäftsmodell?",
+      "published": "2026-12-09T14:31:40+00:00",
+      "summary": "Schadensminimierung oder neues Geschäftsmodell?&nbsp;&nbsp;medonline",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55RHI5MmJLVnpEdWxmMWEzdV80RFBYYTJEZjIyUGNoRTNhekNaYmRmUFdIWk92ZmN3Y0FXS3hyUE04SzJ1bU5rTEllamVQWThhYjdIRlE5NE9IUlJDSS1qMGw5bjJzRW05ZEFkMUh6M2x0RlNUTlE?oc=5"
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXo5eHgxaGtyeUNzaWEyV3JfM1BCRHhnV3RvcmpPbFhjT0FKUXpHdjhkMVFKYkNfMmVoZzdkdC1LX3gtQXFJV3QtU3ZFX3dDbTI3eHFlT0RsYmdYYm03ZHdfeWFZVXl4dVQ2UjdvRmg2a1I4TlNGWWl4T2ZpMUd2RFNXb2JKMnhQRnJxaTZvQkI3c2swd1JROHVKNEtmeTBFUGc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "779e7248e4aa",
-      "title": "Beeindruckendes Comeback: Der steinige Weg von Boxer Davide Lombardi zurück in den Ring - Augsburger Allgemeine",
-      "published": "2026-12-09T10:08:54+00:00",
-      "summary": "Beeindruckendes Comeback: Der steinige Weg von Boxer Davide Lombardi zurück in den Ring&nbsp;&nbsp;Augsburger Allgemeine",
+      "id": "20d2d812c54c",
+      "title": "The Elder Scrolls 6: Schwer kranker Fan darf Sentinel schon jetzt anspielen - \"Es war fantastisch\"",
+      "published": "2026-12-09T12:00:00+00:00",
+      "summary": "The Elder Scrolls 6: Schwer kranker Fan darf Sentinel schon jetzt anspielen - \"Es war fantastisch\"&nbsp;&nbsp;Netzwelt",
       "sources": [
         {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeWtPdVNLbXVVYmhBMUdlY3RtVDZ5aUlpZ2YwUVlNTnRmeV9jMzF6cUVzLUlqTzYtRWU2MU51OHNQS3cxck9kckQ1U1BUcmRzR3duUlpSRkRPdUtBMkpidTd6bk96MlJURm0weURWQzZXWmdYVzFtQlFQWWFFY3QzLUljTmw1dkdQZ3U2eFJoTHhCTm5SZU5ndkQ5OC1VZUFwbUZHcEZSRnl3MTVxclpJX1pXcWhkazNYWGowNzMzMmMtM1JrUmNLbGlEMlF0UmJaYk9QZVVKRURRd0pxazVzQklUeU91ZlgzRmxTLVk3b3BvaUhWbWc?oc=5"
+          "name": "Netzwelt",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFRjTmtRcXR2OGJiY1VOVnU0ZmRjRmM2dWp4RF9WZVJqbUNMdVRZSnU1NDJBWnlIeTNSVmU1SGg4N2J2UndqeHBfcGgwRmJGTHZsdzJXRlBRN29VWjcwaExpUHVOZUFlclZPeTc5cFJDUW43cGdWdHRKclNjQlVTOGw3MDhQaDJWSVdfUEdEZ2JvWDJHNDVySi1IazBTLXNnMUM3a053cUF5OWNTdEdqc2IwamRyM1VUeldr?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8e12da99e08c",
-      "title": "Bei einem 93-jährigen Mann, der über Bauchschmerzen und Erschöpfung klagte, wurde eine Infektion mit mehreren Parasitenarten festgestellt.",
-      "published": "2026-12-09T09:46:09+00:00",
-      "summary": "Bei einem 93-jährigen Mann, der über Bauchschmerzen und Erschöpfung klagte, wurde eine Infektion mit mehreren Parasitenarten festgestellt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5dadd1427595",
+      "title": "Dall'Igna würdigt Bagnaia: \"Grundpfeiler\" und \"eine der treibenden Kräfte\" bei Ducati - Motorcycle Sports",
+      "published": "2026-12-09T08:25:52+00:00",
+      "summary": "Dall'Igna würdigt Bagnaia: \"Grundpfeiler\" und \"eine der treibenden Kräfte\" bei Ducati&nbsp;&nbsp;Motorcycle Sports",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVh5RTdNMkJFVG9tSEgzc0Y0bENxT3pxZ1Q2VE0zNFl4bUgtZUpBU1F2TTR3bmtQNHlEZHFPaEZIMVZ4OE5Ud3oySVQxbzRKX0M5RGFkTGZFNHlDNElaRkx1WkV4d1JQQVh0TENzS0stSDZaeXctei12bkhjR3VpZDVTN3N4RmM0MzVoV2xfQ05TRmRTR2xyRkZmam9WODQ3?oc=5"
+          "name": "Motorcycle Sports",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjFZaUpDSzFteURGMWhpMUFBNnM0M1BOeWI1VGJYSkJuZ0hTOFRxRDNZbUxaVHBvcHlnX3FtM1FzUWtMTUxPQ0pNUWFIZjMwaUdRcDY1Umw1Qm5GdWZrUkJSalVEblI1MEN1aWFyVTZhdkdHcHh1REhiQ0tneTR5TkdwWkRmQ0t3SVlQOTlMLS1ERWVuemgxWkg1bkhqUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ca51cf18c961",
-      "title": "Rezeptfreie Medikamente - Worum es beim Rechtsstreit um die dm-Online-Apotheke geht - Panorama - SZ.de",
-      "published": "2026-12-09T06:25:10+00:00",
-      "summary": "",
+      "id": "c5413b5c9c64",
+      "title": "Geisterauto in Tiefgarage: Dieses fahrerlose Auto rangierte nachts 868 Mal um | BR.de",
+      "published": "2026-12-09T04:05:00+00:00",
+      "summary": "Geisterauto in Tiefgarage: Dieses fahrerlose Auto rangierte nachts 868 Mal um | BR.de&nbsp;&nbsp;BR",
       "sources": [
         {
-          "name": "SZ.de",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOX3Vla1lreVBIQU9BSnFJNE5CNU85ZVBiQW5BVEhhYnZKLWNnczZHT3BsWHFTbGI3UzV3eXpnQjZLOUtTMXRiS1dOaEU1dFVLTmFUek94MTVES2NsRkRWMGRHMlBPSWNnc1RHSjZ4MzZ4bElqcloyM28tODMzWG90UUVqSFp1V19zd1I4aWM5eDB2dUpOM3VkcDdtU20zUDlaMlNBZks1ZndheENadUFXNzBNVW5tblZhSmVOWmo1b3hIdGMyWmJ5Q0lpZFRnck1DbmdDT0hyUjhmVGpyaTdUVk9nOC10c2FXT0MxQnRYSE91aEoycUhGX3NOc2E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5d83e5a38786",
-      "title": "Der Autor von „Batman: The Dark Knight Returns“ ist verstorben.",
-      "published": "2026-12-09T05:46:56+00:00",
-      "summary": "Der Autor von „Batman: The Dark Knight Returns“ ist verstorben.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01bFU5X1l3a3dqN2IzbDlWNUVmc0JoQ0h2bjlkcnFKYXF1TjBDckJteU9LMEJjQm9NZ0ZaYnN5WFZkcEo2YTlMN2NoLU9PMWpoNjNscURSMWdOU1I1cThfRnZNMWcxcFpKaDlTR2RwTzA1Zld5eDEyWmJxZzQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b64a20b65b21",
-      "title": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.",
-      "published": "2026-12-09T03:57:36+00:00",
-      "summary": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B"
-        }
-      ]
-    },
-    {
-      "id": "ad3fbf74eae0",
-      "title": "Neue Studie warnt vor Melatonin-Präparaten",
-      "published": "2026-12-09T03:41:56+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "WEB.DE",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmQzamx3Nmd1ZGF0VV8xWTV5RzdUSzJuSjZoVnB4UjZYTmpJXzR6bloxYS1oNFNidEM3ekRDUDlQV1BXclBNc2dDVTM4VmoyWVNEcnhtNGxhRHhBMXVLbk00djRrdm9DTDVLdmtsNTNFTDJLVlowRlJpclNVajNhNlRNT2U?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0e4db2df05f2",
-      "title": "NT-proBNP übertrifft LVEF in der Prognose der HFrEF - Ärzte Zeitung",
-      "published": "2026-12-09T03:22:00+00:00",
-      "summary": "NT-proBNP übertrifft LVEF in der Prognose der HFrEF&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGFoYjFQYUQwd1JzUW5EeTY4WlFDNDZKaFRKajZHOERJbC14UWdhRU9PbEU1LTJ1QUlRZ1BfV2VZYWo2eXBKQ3lDcmRpalgyUFpYQzFqS1hUbm1ENENnRTBTVnVQSk1TU0NPbHJtU2pfOHEwWUVOY3lFWGFxMlBrWDQzVkVwY3dEMU4tbHMzSXV5SzVBbElydVY2ZFhTMFNoU1lj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ae50df3eccff",
-      "title": "Prostatakarzinom: Was aktuelle Studiendaten für die Therapie bedeuten - Ärzte Zeitung",
-      "published": "2026-12-09T03:10:00+00:00",
-      "summary": "Prostatakarzinom: Was aktuelle Studiendaten für die Therapie bedeuten&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRkZaSmRQMHlXMS1uVnQ4eG1GSkZjaFhGU0Z2Qi1zaGpnS0t3eExmMUJYOGRjUmV4dnhNZEtpSjVobUEzLTVTWDU4V0hlNU1aa0NWdng5aDhOSXdyNzAwUHBTTXR4ODRXLTF0N3QxSU9kTDVGeVNacF9tdjM3RDJPcHl5d18wT2l2TjVaV1NsSTdJUjFKZEozMHlDN2trRnVEd0dhYkdBMjM3LWVOSExMNHc1UmtCc3Uw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2db0c1024d34",
-      "title": "Prostatakrebs-Therapie erhöht Risiko für metabolisches Syndrom - Ärzte Zeitung",
-      "published": "2026-12-09T03:00:00+00:00",
-      "summary": "Prostatakrebs-Therapie erhöht Risiko für metabolisches Syndrom&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0dzcFh1MThTN0s0UUhhbHZCVU96U3NPMU9ONEh3TUxqaERXMzFhcWpURl90RUxRNWFrdm5VaTlpNkxhbU40b3VUYVliMGdaQV9tTElBOFFDcTVzaGozakxPSjIyV21ib2NfdDRTZDg2Z3lwTm5PSDlNLXk0djVWdlVVbVhZUTRoeDVjWUJ2NmZuVGtlNzJqdzU0RWw4aGpXV1BxYzRJMGRZSDBp?oc=5"
+          "name": "BR",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLZkQ3ckFoQTZzRTdSb0k5dndibkJadGpHVWNUejZCSVhfN1VaOEtyLVdNd2JPNXJxRExLOFdISGd0ZjBMUFdlQkxYU3RKcXgxVWZidUlHbk51VHFUbUJEbWx3WUV5bDVFampVUTBvc0JodWgtQlpRWg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -779,72 +528,14 @@
       "matched_keywords": []
     },
     {
-      "id": "0dab2dc50061",
-      "title": "Die Zeitungen sowie Radio und Fernsehen der Provinz Khanh Hoa spendeten gemeinsam 46 Millionen VND zur Unterstützung bedürftiger Kinderpatienten.",
-      "published": "2026-12-08T12:07:25+00:00",
-      "summary": "Die Zeitungen sowie Radio und Fernsehen der Provinz Khanh Hoa spendeten gemeinsam 46 Millionen VND zur Unterstützung bedürftiger Kinderpatienten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d25f8427beba",
+      "title": "Astrazeneca Aktie: Blutkrebs-Pipeline vor ASH - Börse Express",
+      "published": "2026-12-08T12:37:11+00:00",
+      "summary": "Astrazeneca Aktie: Blutkrebs-Pipeline vor ASH&nbsp;&nbsp;Börse Express",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTThVNEVMY1RSN0V3NXFxRHRudXFzYWYwbDZJVlJNcm5mMGxabUVMS0I1VldxLXVpRHZFenN3a09tTWRadkdjMnpJMlM2RWtUT1RIMG02RnNEczd6clduZlVZa1o5dFNGWVlaek5PM21QN2VyZEhMc3pNNmJWQS1sbFBBT3dCMC1xRTNNTk4tN1laYzk5TGtoQUVlNDhqSGV3MXRIUDFmd1hmSGhJM3BFMHkzT0ZuOFJ0SWMySUF1SjlpMWhkSzdFYUxJbw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "100e2cfe8d48",
-      "title": "Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - Ostfriesische Nachrichten",
-      "published": "2026-12-08T11:33:00+00:00",
-      "summary": "Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde&nbsp;&nbsp;Ostfriesische Nachrichten",
-      "sources": [
-        {
-          "name": "Ostfriesische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYk1jZzBTYW1IOWdiSV9OT0pTNXM2elAwbERuZTc5YWExX05VeXFWNkxZdHd5MGlzOTZ0SG82WlZrWmpBS19XNTcyWVVqeGVETXdJZmVPOHhkMGJIMUJmNDFmZkdLdVRrRTdfXzhQVE9aVkZJNkRIRkZLc2FibVZqa3RrRnBsYlRGdVBYbzdCcE9tS2ttMGphSE5kT21Ddw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Hirnblutung"
-        }
-      ]
-    },
-    {
-      "id": "8bdcf1280b52",
-      "title": "Zeit, die zählt: Wie lässt sich der Nutzen neuer Krebstherapien fair bewerten?",
-      "published": "2026-12-08T11:13:45+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Presseportal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLanhGcVQ5UDRHRmNOdHkzLUZBS1JlQlZ5RWF4VnhjbDd2eGsycjRyWEpmRF9UdUNUMU9NeF9PWjFvd1VrbmladzVuYUczU3MzVkhZV1pwcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5ebf0a33742b",
-      "title": "Ein 48-jähriger Mann erfuhr, dass er an Leberkrebs erkrankt war, weil er einen häufigen Fehler begangen hatte, der vielen Vietnamesen unterläuft.",
-      "published": "2026-12-08T11:05:13+00:00",
-      "summary": "Ein 48-jähriger Mann erfuhr, dass er an Leberkrebs erkrankt war, weil er einen häufigen Fehler begangen hatte, der vielen Vietnamesen unterläuft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmNQTjA2RjRZLU8xTUdJUVFMRXVlUXFwamVWVzJnTGN2dEs1RzVCLUZ6aFU4ZTRpLXg3Vk9VUEZ5N1haTHQ0S1MzMVdpUWlSSUx3ZVRDUDZUWU5abDNuSzZjbm5vWVdmRndzajFMdVVERy1wYlJHeFpYZWhfdHVaS2tzSVNoX3hvNFliUzZSNGhEeGswYTF5aE9rdjFEV2ZMWnhHQWpTdDJPZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "464ee0841180",
-      "title": "Novo-Nordisk-Aktie: Konzern kündigt ASH-Daten an",
-      "published": "2026-12-08T10:36:43+00:00",
-      "summary": "Novo-Nordisk-Aktie: Konzern kündigt ASH-Daten an&nbsp;&nbsp;ad-hoc-news.de",
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSjVET1pJc01DQXBHdVRFVHlGSDlxbm5JM3Nsdl9WN2hmTFd0dXBXWFpNWURSMzJZX3FEOHFldGtRR29GQmRmeUVxX1o4b05SRHVxeENScE9ZWWhVNXZJblFxeDhNeFBfMDBMdnQwekZ0cUFBWnE1YVJrc3FWaDF4dHR2QUdRMWMxRUVJX2lVUzJadUJ3MEpRdTNkSTE5SkNOT2JWQjJHXzJ3YWFBeGJfZg?oc=5"
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTBvNExieUdoUTB2cDB3bzI5RkwzRUpUSWlZRVIySjBTamE4YjdXMkxKR0JvTzZ1WGpnajhqZzBud3B3NlFjcnllcy13eW05N3RwTm5Hd19rY1YtbEJ4NGxPanRuTkhEMFlSU2l3bXJVZTluVFhQVUhQTVBSY2JzeVJDTmtZZEhmbzFjc2VzSEY2WUlzamROMU9fSUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -863,124 +554,66 @@
       "matched_keywords": []
     },
     {
-      "id": "c21e04fd9831",
-      "title": "Forschungserfolg verpufft an der Börse: Amgen-Aktie startet vorbörslich als Dow Jones Verlierer",
-      "published": "2026-12-08T09:43:06+00:00",
-      "summary": "Forschungserfolg verpufft an der Börse: Amgen-Aktie startet vorbörslich als Dow Jones Verlierer&nbsp;&nbsp;AktienCheck.de",
+      "id": "cfcfff13ba75",
+      "title": "Wie man in der Region helfen kann: Neun gute Taten in der Adventzeit",
+      "published": "2026-12-08T10:00:09+00:00",
+      "summary": "Wie man in der Region helfen kann: Neun gute Taten in der Adventzeit&nbsp;&nbsp;MeinBezirk.at",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjRJNWZoLV9ZN3R1UGtKODBhOEU5ZDZlaG91MmVwNGpYVWo3NFVJWW10eHZya3U4cFpqOWdNOWc5Wm92NWhfLUNhTEYtZXhlUHZoZjFHRjFXb29PZjdwNm9zNnFKQloxSU1qbldhZ2tsbGxDWDJhSWhDMTZKb3RCT2NEWUtyR2RqdUI5eVZWMnVvQmpFbXpxalBOa3hSQ0JSemJNM0JIN3A1UDN0NHl4VQ?oc=5"
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2ZHbmNzRXR6QXFyR3F5cnVFaU1YcHdncGpXZmpoTnRQbTlwSFcwZFJLQUpnNHJ1LWdTR0VMeU84NTZSamlzTkxxYmVadVJvaUZJRDN1RjhBMUl3bGtkdDlYeHdlai02RTl1M0x4VmVqNU1FUk5fcmhSNjZNOFZoUWpNSDBVaWU4dDY5bkd3RC1yYUotNmdnV0Q2NA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "17498ed06c78",
-      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
-      "published": "2026-12-08T07:46:12+00:00",
-      "summary": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f17174b280fa",
+      "title": "Nachtschichtarbeit: Warum fühle ich mich trotz 8 Stunden Schlaf tagsüber immer noch müde?",
+      "published": "2026-12-08T01:57:15+00:00",
+      "summary": "Nachtschichtarbeit: Warum fühle ich mich trotz 8 Stunden Schlaf tagsüber immer noch müde?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B"
-        }
-      ]
-    },
-    {
-      "id": "6106a1b9a2c3",
-      "title": "Iran: Mann nach Razzia bei Party offenbar von Polizei zu Tode geprügelt",
-      "published": "2026-12-08T01:09:00+00:00",
-      "summary": "Iran: Mann nach Razzia bei Party offenbar von Polizei zu Tode geprügelt&nbsp;&nbsp;Spiegel",
-      "sources": [
-        {
-          "name": "Spiegel",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEtpRU5tTGViNzdmMG15SllBX0w1Qk83QkpCSFdKakRydDh0b2JMTmR4RDRyUmcxbFppQ3ByU01CYk40VVJlcm0tVl9nMGlsdTdtdWsyV1I4ZmlSTGVGVUNXek0wbjdsYzhnTlowUl9RcFdWak1VWERianlQVjJPSjJNWm5GcFAzTG1OaFRBNks4cHNwWnpyU1IyRzdVb29hRkt4b09GM1E1SnYtM0JJMElSUXNSRmYwQlprbDlNWkpiWWdueHlCa3VBcGpVU3MwN2tucw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN25EZlVyckVWQktPTzQyRHFOR3dBUEhkWW11ckpIeHJlZjNDSFRHaDRwLTQ2Sk1FYVVpeGVZeFZONVQzVjFqYnBhQjR0SnE3M0prSHZzVy1TcG9FQUhuY2lVSVBSeXpBYXZOU2o4QkNuNy1ZVGp2czRGLTJTc0JhUHhn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a04585b99534",
-      "title": "Agenus berichtet auf der ESMO Asia 2026 über langfristiges Überleben und breite klinische Wirksamkeit von BOT+BAL bei fünf Krebsarten, die bisher als immuntherapieresistent galten: Pressemeldung",
-      "published": "2026-12-07T20:52:02+00:00",
-      "summary": "Agenus berichtet auf der ESMO Asia 2026 über langfristiges Überleben und breite klinische Wirksamkeit von BOT+BAL bei fünf Krebsarten, die bisher als immuntherapieresistent galten: Pressemeldung&nbsp;&nbsp;News.de",
+      "id": "998d2158cd75",
+      "title": "TES VI: Sentinel: Bethesda lässt todkranken Fan spielen",
+      "published": "2026-12-07T13:52:10+00:00",
+      "summary": "TES VI: Sentinel: Bethesda lässt todkranken Fan spielen&nbsp;&nbsp;games.gg",
       "sources": [
         {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQbmMwSkZ3Z2JYbFBzLS1ReTZzeFNQSWNJNlFSY3IxUjBpU2RWZHl2YmFrZmhTRDRYXzBqdWR1WDIwRHdVWmU0NFM2U28tWjBETk5NSGtHS01oUmhBR2ZFeDBxS3dhRWZXNDdFMmVIdXJSQ3l0alJSaE1EQmpEZE4zbENERVc1Xy1YMFZTYUd1Rld6QWhGV3RsYVl2ZndKT09OSGtJMkN0WUYzZzI3dTJubE56ekxlNUhRTkx1Nkx5VV9rVElhczMwOHNpUi1CUWdzSDRNYTJWX2tmN3hCdm1UYzR1RmhOR2ZETEdHMFpUOVdpSjdvbTBrckp5aUlCdzFTNkNtbmptOEdBcnBkcGZvbGlCcHZEMVBSTXQxYloxVUNmMGgxODJ0b1BIUzBaanM1WmtDYU1zWEhGVTUzbWRnUG5EbDR0RGJPLTU5TWt4U1JUQTR3a1kxbEhKMDllLTdmU2c?oc=5"
+          "name": "games.gg",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTZmUW9oMUQxTGQzLTVkWjV1ejA1R2JBVE9SdGpIMHkyY2ZWaGw5NGRBZWszczZUd0p2Y1pKZHVwTERmZmdqNHVyeE9LYkFoS0s2VENYXy16RUNXZVNSdXJJaWtYbzZUZVFPTGtBdk9URDlDak9tN0RKY0ZGYVotZUZUTjVHUUEzdXBRRkNJaGhxM2tVU0MzemhpbEpCSFk?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "47b5ed56dabb",
-      "title": "Glyphosatklagen: US-Gericht genehmigt Vergleich - Informationsdienst Gentechnik",
-      "published": "2026-12-07T12:43:38+00:00",
-      "summary": "Glyphosatklagen: US-Gericht genehmigt Vergleich&nbsp;&nbsp;Informationsdienst Gentechnik",
+      "id": "a5d8fd8e67f9",
+      "title": "Bethesda lässt totkranken Fan The Elder Scrolls 6: Sentinel vorzeitig spielen - IGN Deutschland",
+      "published": "2026-12-07T09:44:00+00:00",
+      "summary": "Bethesda lässt totkranken Fan The Elder Scrolls 6: Sentinel vorzeitig spielen&nbsp;&nbsp;IGN Deutschland",
       "sources": [
         {
-          "name": "Informationsdienst Gentechnik",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTgwSkxONktWREhnNFVnMkEtTWtIT0tNalBQQktfSnczeTJRSFo1dWk4aGFsS2ZGVVJkRHRLTklpVWN3eGF1ZzRobWduQTR6bTQ4UFQyTmd5NE9tNDY2QndJelFMX2NuZHRvZ0hUVEVPd2JHdENEWkpRb01tZVNFR19kSjA0azZVQVVrMWc1MHRNdw?oc=5"
+          "name": "IGN Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVpWY0REc3BxZUVoaUhJQzFtN2FvUFUwb1oxVmFWR2ktOFlSNFFvUDF0ODZnWGZCak9KUnIyMnc1OUhhdVZJeTJITnFaSzFsTzNXYlNiRlNOY1poMWhyS3Vnam1DNVQyMS0yd0JMOEZOS1hNLUJrZFAtZnpfZ292RGJqUXY3Ums5b2FNZWxfM0RvbkdLLW1QdEJzeUtzam1OejJCVHpFdktVeTlCLTM1VzNobDBNTFF0TFlWcDJpZWZwNTNOTFhSek5qNTg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "33dd3fb1fcb7",
-      "title": "Ärzte des Bach Mai Krankenhauses warnen vor gefährlichen Kopfschmerzsymptomen.",
-      "published": "2026-12-07T12:35:29+00:00",
-      "summary": "Ärzte des Bach Mai Krankenhauses warnen vor gefährlichen Kopfschmerzsymptomen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b26af9672079",
+      "title": "Ein letzter Herzenswunsch: Bethesda lässt todkranken Fan The Elder Scrolls VI spielen",
+      "published": "2026-12-07T08:47:00+00:00",
+      "summary": "Ein letzter Herzenswunsch: Bethesda lässt todkranken Fan The Elder Scrolls VI spielen&nbsp;&nbsp;ComputerBase",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbUN2ZGE1U0ZnLVNoY0s2aGtib2pUa0xYSEtFYnFmcFdEQkdFSFRRdnY5b2dLbFF0bF9TTFhmeko5T0d0N3dJamZrc19VVXcwWHlmOEgxVlNUVDdmRHY2X2wzS2VNSUNkNTlwX1k5bjBiWXc0TWZrU1o0ZDZNVjh0Z3JDaWRwNFJsa3VvVlJVVEI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d5d76e3d73cf",
-      "title": "Forscher entdecken ein biologisches Notstromsystem im Herzen – sein Treibstoff ist Laktat - Frankfurter Rundschau",
-      "published": "2026-12-07T12:10:00+00:00",
-      "summary": "Forscher entdecken ein biologisches Notstromsystem im Herzen – sein Treibstoff ist Laktat&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdG9iTG5FcUpGVGlwYm1Ud3RmWmREV1BBQ25XeXdTQmZiblUtSUV4OXpJYll1cEloaDliRHd6cHN0ZkxMWGo2bDJ5R0swR3RUdnBzX3FUdm9TY0ZvMk51bDZzRjhEVEdJMnBLOG4zQXdRak1PdWJBeTJOQjdoT0hiTWtzTmp1MmYtclFETEhNaTNuQTRRcXhQakdqRHVOMEloMGt3X0tpS3drM01sa1BCMTV3VWJaSkhvWVJ4UktTMnI1a3BxUW5ocg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bf0a213c5af2",
-      "title": "Börsen-Blog «Money»: Biotechnologiekonzern aus USA geht ab - Luzerner Zeitung",
-      "published": "2026-12-07T10:45:00+00:00",
-      "summary": "Börsen-Blog «Money»: Biotechnologiekonzern aus USA geht ab&nbsp;&nbsp;Luzerner Zeitung",
-      "sources": [
-        {
-          "name": "Luzerner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjBFamFud3RleFd3RGRndmxlNGxpLTRTQlgwWjRHMWVQR3BRVnpVNzRfdHRGVnY3UFpSX05aWUpoSE9vczlIVDZvdHNaS2I5V0VkcXE0T3B1aTV6ZTBseHRYM0Z6NkZ4RnpUVkdEaXpPeTBVV29QdFFyR243Qlo1ZUZOTGREOGFpR1ZfWS1CYThaVDE5dmJBVjEyOVVDZTc0dUk3eWVwRC1PRXo1bVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "50b4c69f525b",
-      "title": "Der Mann wurde zu Hause gleichzeitig von zwei großen Katastrophen heimgesucht.",
-      "published": "2026-12-07T08:03:10+00:00",
-      "summary": "Der Mann wurde zu Hause gleichzeitig von zwei großen Katastrophen heimgesucht.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVDZISkhNMzR4eFlxWlg2MzNnQlRRYkEtQkZJaE9YNnNMU1MyTDVVUXdLcWhFT0VLck15dDJoSHZ2Y2xwcnlIMkszV0pXcVpGVU5fc2ppMjBUOEtaclFZUUpYR3dQSHp0Z2YteV9sSF9zOEM1OGpveEFFem9VWDZmd2FRaHdlQQ?oc=5"
+          "name": "ComputerBase",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDF4aVlsd1hab29EYkM1amFRTVE2bF8xUEVLalM4MnU1aVhXR3FYWmcxc0tZNlUwZFRBNTd0Z1NNZ3VZaXhQb25hVjRUZDB6UWczcTNpNUxJZFExdkFSajdWTGI0ejg3LWhLemRMQmFULU5CUENoaV9SZEx2UmZSZ3ZYZEZKdUM5Q3pLbFF4enVYeUNfSnlhTHdUc05XQm43bHZpbmJ0Ry1VZlNpWFNqM3I1TTBpTzdmT21zcm0tcUlYaGtSdlY5UVI2SzJBMzhyeFJXazM1VDg2b3REdmVTUjRlSUlMUXgzcUE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -999,121 +632,62 @@
       "matched_keywords": []
     },
     {
-      "id": "752204593e01",
-      "title": "Bayer: UBS sieht großes Upside-Potenzial - Aktienanalyse",
-      "published": "2026-12-07T05:26:58+00:00",
-      "summary": "Bayer: UBS sieht großes Upside-Potenzial - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "f5540331dce4",
+      "title": "Elder Scrolls 6 Sentinel – Ein Fan hat es schon gespielt - Meteora Web",
+      "published": "2026-12-07T07:55:52+00:00",
+      "summary": "Elder Scrolls 6 Sentinel – Ein Fan hat es schon gespielt&nbsp;&nbsp;Meteora Web",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjA1TVhWdXVsMGJoQl84RXV5bU51ekdBOGh4bTU1aDBWeWdNMExncFRxWC1HM0Q3Ulk3Z0MwY1FQdlFwZW9XSDJoRFQ3Vy1ub2dyVElLb2xxbmpuRW5pQUVheXAxRzM4R25sTzVOWVk0ZWZGWjlQeTBlc2hCMmRyOS1KVm54Z3BJSmU5SmF0UXVkeHV3VnRsLTktWHNjSUJCZTV3V1Vn?oc=5"
+          "name": "Meteora Web",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUDhKTUVucjVuUC1oRkVaVGVjajdoTG44a1BJYzZod2dsYllJcUVkMVFsMWxkQkFsVUNjQ2FkVGcwMExIMTYwbjN2OHJsV05FYVZNUy1Ea1VXVlRobk45a1FxYmVFVHJLMlgtRU9iM2oxTHprYlc4V1U2TmwzSDBPUUhDRjl5UERrUFVHc3M2RUNVSHM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8145d2cf6693",
-      "title": "Eine Studentin leidet an einer zerebrovaskulären Fehlbildung, ihrer Familie geht das Geld für die Behandlung aus.",
-      "published": "2026-12-07T03:17:01+00:00",
-      "summary": "Eine Studentin leidet an einer zerebrovaskulären Fehlbildung, ihrer Familie geht das Geld für die Behandlung aus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4beb39d45692",
+      "title": "Bethesda lädt schwerkranken Fan ins Studio ein und lässt ihn The Elder Scrolls 6 vorab spielen",
+      "published": "2026-12-07T06:25:00+00:00",
+      "summary": "Bethesda lädt schwerkranken Fan ins Studio ein und lässt ihn The Elder Scrolls 6 vorab spielen&nbsp;&nbsp;Eurogamer.de",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONENiTnhUTFUzTjBtMzZJVHMyaTYwWW9qVDN4dmFwVU5VZUVyVlRoN0Rlc0s2YmFnZVk2TDZqU0dObUcwb2l5ZjBVZkw4ZS1WYVAzaXlqM0o1S081S3lkWmZXeFk5MHpEYVlQTEc3NS14OUp3Nk5CRUlGY1hrRFcxblNJSzVOcUdEN1FUQQ?oc=5"
+          "name": "Eurogamer.de",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13WUVoY1pyaVh5WklnQ1BoVUlZQTFmS1RyNUVSOHZUbi1OMzV2UXU5cWkxNS1ROEFzNThkUncwV1dXNzg4NmNrUjFLc0xaM1RpaXY2aXl1ZEdiVVZ2Um1leExLRXFNWHItTV9pYW5HUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7d07c7cd685a",
-      "title": "Wyeth hat Kurserholungspotenzial",
-      "published": "2026-12-07T01:47:35+00:00",
-      "summary": "Wyeth hat Kurserholungspotenzial&nbsp;&nbsp;AktienCheck.de",
+      "id": "0d9843ebd962",
+      "title": "The Elder Scrolls VI: Sentinel : Bethesda erfüllt todkrankem Fan seinen Traum",
+      "published": "2026-12-07T06:00:00+00:00",
+      "summary": "The Elder Scrolls VI: Sentinel : Bethesda erfüllt todkrankem Fan seinen Traum&nbsp;&nbsp;XboxDynasty",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaUo0NnJva3lBV3VBazlNeHhjQ3JjNUs4NU0zOThsMl93YVYtVDNTQThVemg5QWV1OFJxdEgzVEdLQXlRYU9yUFFQRy1hRG9KYlQzZm5iNVZlcTl4RUNsNVZfajZqMUtpaC1SQW0yUTQ0NjlrNzRsZm5rZW1IMWJDUkM0bWtFZw?oc=5"
+          "name": "XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzZ2RE1saExUS1pVY202V2tMZ0RfRTVBZEFtYzRjMVBpMWgzX3Z6U0xDM2FWRjQ0V3RlUko0QWhRelpwQ3pkbXRTU3VpbURIQW96TjV5Vks0cFNISllJVjdBNVBtN01SUzBVQ0g2YzYwNVhON1dUUUhtZFd0NXZ2ZUZxM2dxc3NHNE1vbEdFVHRJMndmdVJjZGtsbzdKRmttSS1SaERkdW9DUFlT?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "47fadfa2c8ce",
-      "title": "Schering akkumulieren",
-      "published": "2026-12-06T21:10:33+00:00",
-      "summary": "Schering akkumulieren&nbsp;&nbsp;AktienCheck.de",
+      "id": "1ccdc33e2399",
+      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
+      "published": "2026-12-06T12:39:52+00:00",
+      "summary": "Weihnachtszauber mit Marcus Fahn im TV - Sendung&nbsp;&nbsp;TV Spielfilm",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNzczRzFIVC1uS0Uzclp6SklZNGNTZ1BEaDg1M3JsaF9yOFJ6ZTljWEQ0ZWRlSEVwT1FRdnZYX2s5aWlIUFI4bzZiYnhWclVvQ3c5V0NMUXFSUnJSdFFCMzRFQTNSZk1XNld6WUM3cGJqV0g0R3Iw?oc=5"
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3FoYTlobThTVHZnaGhpaHB2c1JsMTRBXzFIbVY0ay1IVUVfR3l5QmI2MDdqOGtTMDh3NDZOaW9jWVhCT2U3NUtLMnlwdjBlNkhESGYwUHhMOTIyQk9idWl1VkowakR6V183Q2F2bW1qSElQM2xmUUVfc0ljaE1kS0YtX3hkZHpLR1poTXdqQUhzOEttQjBQU0JmWVNZTXdPRmNtd29XOEtvNm5sYUE?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e6c0844fe13f",
-      "title": "Kardiologe (49) vermeidet aufregendes Fernsehprogramm nach 19 Uhr: „Nervensystem weiß nicht, dass es nur eine Show ist“ - FOCUS online",
-      "published": "2026-12-06T15:10:00+00:00",
-      "summary": "Kardiologe (49) vermeidet aufregendes Fernsehprogramm nach 19 Uhr: „Nervensystem weiß nicht, dass es nur eine Show ist“&nbsp;&nbsp;FOCUS online",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "FOCUS online",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPN2xsX2xMNFZPWUdGdzdCSEFzSVZTMU9SU0kweW14S2JGMk80SW4yaGQ3TjB2d0FaVlIyQkx6VkN1NWZ3a3RNVVhZOWZZNW5LWUJMb1dfSHlZeVBjYzhrTkR6aDNMWUhTZjJibHNxY2s2SmM5NmVoSGJvekxGYlJkcHpoSi1pdXdNYXktYmVOb3hxcmlCVF9tdk5mX1VjT1lMSzAtVU82bldzeloxeVIwR1JpaUY4bmpKUWZMQzhBVy1ubVhWZnlqZlhLUFEtWFU3WDV6TGlLSmwtQnZCU1FoRFEtWEljalpFM2xuNkNTM2puSnN4SE1zc3pFcTE4cW1tMUtJenp0anA2UWFPOU5qbkhZdEE1YXBhT2ZidzB1d1FpV00?oc=5"
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN"
         }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0ea9c7b1047d",
-      "title": "Tour der Hoffnung verteilt 1,4 Millionen Euro an krebskranke Kinder - Gießener Anzeiger",
-      "published": "2026-12-06T13:30:00+00:00",
-      "summary": "Tour der Hoffnung verteilt 1,4 Millionen Euro an krebskranke Kinder&nbsp;&nbsp;Gießener Anzeiger",
-      "sources": [
-        {
-          "name": "Gießener Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYUJPbUQ2X1dlRVZFM09pOHRkNDBLck9FOWFaT1pjMV9XMlMzOTljNnpVVjNuOF9DQWZyZHE4ampLdmlDUXV3enFxeXhVemllNUQzaVh4TDR3a3ZmR0l0V0pVU1hOcDUzRF9MaTRyRWVNSGJLRzlEaFJwMzBxaTV3S0lodEdaSDJROUZwUURLTmRET0J1TVVRbHNRZ1JfNkZReE1JeXVFRW9iOE51d0NlOXZhalJEVm43blhlY2ZjUWhxbTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "036bbe748ea4",
-      "title": "4SC fährt Verlust zurück",
-      "published": "2026-12-06T12:55:15+00:00",
-      "summary": "4SC fährt Verlust zurück&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JSU1nOWNTd1E0bHRpMnI4YWtvbTdhLTRzYWQ4NVJsaW96VmVtWjdxRExBaTk2X1lJX0hvNlptTHQ5c2RBdHdEaTAtUEhIbWlrNkY3eDlGWnJSVkZXc3FYMGVXSmZhZGMxY2k1TG1Kem1WOGFNX3J5UGRB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8b2ba3d35adc",
-      "title": "Roche-Genussschein: Positive Studienergebnisse beflügeln - Kaufempfehlung bestätigt - Aktienanalyse",
-      "published": "2026-12-06T12:51:45+00:00",
-      "summary": "Roche-Genussschein: Positive Studienergebnisse beflügeln - Kaufempfehlung bestätigt - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRTNGN1Q3R01td3NSSWZOa0lKQThTei1TM3Y4bGE1YmFZWEl5bExhTzY4TTBLMnp0dDJxdkViQTczczh0MXdYanpycnlFWTgtNWFTRzdkYkZyOFU1SFAxT0ZfcW4zbS0zMVM4bHYxc253SzlMUS0tcGJFNm1zTG9ONUFYVFNRVlVFUmtjU2k0Z2tWVHNCMUl4UFdpaW81ODVLbzBIcHg1dk9xOHQ2dXhEdVBaYng1Z2VCNS1XMklyWHdXc3ZfZXEyQ3VUTUFfaUc3MnBzNjNac2phSDhw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "02d24a0ca795",
-      "title": "Novo Nordisk: 450 oder 223 DKK? Kursziele und Ratings der Analysten vor Q3-Zahlen auf einen Blick - Aktiennews",
-      "published": "2026-12-06T07:47:23+00:00",
-      "summary": "Novo Nordisk: 450 oder 223 DKK? Kursziele und Ratings der Analysten vor Q3-Zahlen auf einen Blick - Aktiennews&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc0hpb1FQYUNQbXY4aGo2bk5RWllsRVJ4SHRvRUtTeFhFSmdrX2syallSMHpYdjdEd2ktcTNKTExua2xTUkdDUXBNVDJucm1QWGc0RHVwd0NMd000MXhuWmFTdkU5MVZjU2tpb0hsTWtFekJvXzhoelRsSGdkdEZlM25fZTJuRTZJNEZLS1VNcFJkWktIT2hUM0xMWjZmSm1xRFRKTGRrLXFWNmZabTNhWlBCa0s5eDh3ZWpPTGFTcHRzSVhhbDR3OWlmTEFGenY0Unk4cUNLejRSRDlwN0I5Vg?oc=5"
-        }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "8e87ed6701ec",
@@ -1220,78 +794,137 @@
       "matched_keywords": []
     },
     {
-      "id": "61d6fde4c9c7",
-      "title": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie",
-      "published": "2026-12-12T04:02:48+00:00",
-      "summary": "Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie&nbsp;&nbsp;openPetition",
-      "sources": [
-        {
-          "name": "openPetition",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbi1pRlNiVU93VGxZX2llOEo2SHFfRXlhZmFiOU1tQkZaaDM0czlMaHhRSkZBR0xnWDMxTzZGTFQtOXJHWWYtbXZFZ2hJSk5EXzhzMnYxdk5OZFRIOEFWdUNReWVPU3NQTk42d1oyNnpPVHliMkxzSHR4eHZFbE5oQUl2dDlwTzlWSmtxUmdlelhEajdrNWNFaXNsN28?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "Fibromyalgie"
-        }
-      ]
-    },
-    {
-      "id": "5f4ad9afe3dc",
-      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
-      "published": "2026-12-11T18:27:36+00:00",
-      "summary": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
-        }
-      ]
-    },
-    {
-      "id": "4fb5456746fb",
-      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
-      "published": "2026-12-10T15:25:00+00:00",
-      "summary": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie&nbsp;&nbsp;medonline",
-      "sources": [
-        {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression"
-        }
-      ]
-    },
-    {
-      "id": "44eda78d1c65",
-      "title": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung",
-      "published": "2026-12-09T15:22:21+00:00",
-      "summary": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung&nbsp;&nbsp;aktien.news",
+      "id": "a54012d64d78",
+      "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
+      "published": "2026-12-12T08:24:45+00:00",
+      "summary": "",
       "sources": [
         {
           "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWJhdEM3VmQ2NGRXNlJvS0E3OXlnOVdNby1hdGM0czZSMEVjTVJHSGhib0RmeXRobUlpNjYzR3h4cDREUktUc1hVSkJxTFBDYkNtSlpQelRBZWp1eXVVUU5kckRSVWZFTDU5cDU1dFlISko1WElld21lWTl5bUpNcG5yQjd4YVBqOEcyOEJFODZROXJxdHNiSWU3VmtnVFp6?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "galactosemia",
-          "keyword": "Galaktosämie"
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes"
+        }
+      ]
+    },
+    {
+      "id": "97fec1e66305",
+      "title": "Mönch mit Hirnblutung: Thai-Fahrer flieht vor „Gespenst“",
+      "published": "2026-12-10T23:40:00+00:00",
+      "summary": "Mönch mit Hirnblutung: Thai-Fahrer flieht vor „Gespenst“&nbsp;&nbsp;Wochenblitz",
+      "sources": [
+        {
+          "name": "Wochenblitz",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNaTGZqTGN4UjN3UUFKY3FmcmdSRVZnRHBZc2gtVUZ2Znh2b1RqUVZsZ05hSnRMaXNJRmR0ZVB5bUsyenBYazJ3aWZqWHRnZkRhZDZnN2xtamZfTjFCQjk2VGFQbnJzR1dYX2FHaHVWei14M0gzUWRzNVVqR2s0TXZZcEFxNTFDZ3BB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Hirnblutung"
+        }
+      ]
+    },
+    {
+      "id": "5b690d8182c4",
+      "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln",
+      "published": "2026-12-10T13:46:22+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "drug",
+          "slug": "ibuprofen",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "91fd7a7e1494",
+      "title": "Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme",
+      "published": "2026-12-09T13:38:00+00:00",
+      "summary": "Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme&nbsp;&nbsp;Kurier",
+      "sources": [
+        {
+          "name": "Kurier",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "Herzschwäche"
+        }
+      ]
+    },
+    {
+      "id": "b64a20b65b21",
+      "title": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.",
+      "published": "2026-12-09T03:57:36+00:00",
+      "summary": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B"
+        }
+      ]
+    },
+    {
+      "id": "100e2cfe8d48",
+      "title": "Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - Ostfriesische Nachrichten",
+      "published": "2026-12-08T11:33:00+00:00",
+      "summary": "Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde&nbsp;&nbsp;Ostfriesische Nachrichten",
+      "sources": [
+        {
+          "name": "Ostfriesische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYk1jZzBTYW1IOWdiSV9OT0pTNXM2elAwbERuZTc5YWExX05VeXFWNkxZdHd5MGlzOTZ0SG82WlZrWmpBS19XNTcyWVVqeGVETXdJZmVPOHhkMGJIMUJmNDFmZkdLdVRrRTdfXzhQVE9aVkZJNkRIRkZLc2FibVZqa3RrRnBsYlRGdVBYbzdCcE9tS2ttMGphSE5kT21Ddw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Hirnblutung"
+        }
+      ]
+    },
+    {
+      "id": "17498ed06c78",
+      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
+      "published": "2026-12-08T07:46:12+00:00",
+      "summary": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B"
         }
       ]
     },

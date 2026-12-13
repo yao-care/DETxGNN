@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sevoflurane. 10 vorhergesagte Indikationen."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sevoflurane?">
-<strong>Sevoflurane</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sevoflurane</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sevoflurane mit de
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Fibromyalgie: Etwa 5 Prozent betroffen, schwere Formen von Zuzahlung befreit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhkV01KWEdvdGp2S1RscXA2WWhIQVE3Wm1VSDZNbkN2d3ZseHgtYXRNOXVhS1ZBcmlFU1FxT0REVVRjUTZIdVRhd21zcVJVOWN6WkxBeVBBdU1xQXZtb2Vsb2NKMjhQcHZYZzR6VGNsMVNEMm95MXU1R0w2cDg1OFNWb1VKemlzSWZlUEVTMVRod0tlSFZTNmwxR1djblRHMU9RN3hQSDNReEV5aU1WcENDTWNfNlJ3d3VJRFVvTms?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Fibromyalgie</span>
+
+<span class="news-basis">Bezug: “Fibromyalgie” → vorhergesagte Indikation „fibromyalgia“ (L5)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhkV01KWEdvdGp2S1RscXA2WWhIQVE3Wm1VSDZNbkN2d3ZseHgtYXRNOXVhS1ZBcmlFU1FxT0REVVRjUTZIdVRhd21zcVJVOWN6WkxBeVBBdU1xQXZtb2Vsb2NKMjhQcHZYZzR6VGNsMVNEMm95MXU1R0w2cDg1OFNWb1VKemlzSWZlUEVTMVRod0tlSFZTNmwxR1djblRHMU9RN3hQSDNReEV5aU1WcENDTWNfNlJ3d3VJRFVvTms?oc=5)
+
+---
 
 ### [Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbi1pRlNiVU93VGxZX2llOEo2SHFfRXlhZmFiOU1tQkZaaDM0czlMaHhRSkZBR0xnWDMxTzZGTFQtOXJHWWYtbXZFZ2hJSk5EXzhzMnYxdk5OZFRIOEFWdUNReWVPU3NQTk42d1oyNnpPVHliMkxzSHR4eHZFbE5oQUl2dDlwTzlWSmtxUmdlelhEajdrNWNFaXNsN28?oc=5)
 

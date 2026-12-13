@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Fibromyalgie (fibromyalgia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Fibromyalgie (fibromyalgia). 5 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Fibromyalgie (fibromyalgia). 6 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Fibromyalgie (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fibromyalgie (fibromyalgia)?">
-<strong>Fibromyalgie (fibromyalgia)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Fibromyalgie (fibromyalgia)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Fibromyalgie“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Fibromyalgie: Etwa 5 Prozent betroffen, schwere Formen von Zuzahlung befreit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhkV01KWEdvdGp2S1RscXA2WWhIQVE3Wm1VSDZNbkN2d3ZseHgtYXRNOXVhS1ZBcmlFU1FxT0REVVRjUTZIdVRhd21zcVJVOWN6WkxBeVBBdU1xQXZtb2Vsb2NKMjhQcHZYZzR6VGNsMVNEMm95MXU1R0w2cDg1OFNWb1VKemlzSWZlUEVTMVRod0tlSFZTNmwxR1djblRHMU9RN3hQSDNReEV5aU1WcENDTWNfNlJ3d3VJRFVvTms?oc=5)
+
+2026-12-12
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhkV01KWEdvdGp2S1RscXA2WWhIQVE3Wm1VSDZNbkN2d3ZseHgtYXRNOXVhS1ZBcmlFU1FxT0REVVRjUTZIdVRhd21zcVJVOWN6WkxBeVBBdU1xQXZtb2Vsb2NKMjhQcHZYZzR6VGNsMVNEMm95MXU1R0w2cDg1OFNWb1VKemlzSWZlUEVTMVRod0tlSFZTNmwxR1djblRHMU9RN3hQSDNReEV5aU1WcENDTWNfNlJ3d3VJRFVvTms?oc=5)
+
+---
 
 ### [Statistik & Karten: Bessere Versorgung für Menschen mit Fibromyalgie](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbi1pRlNiVU93VGxZX2llOEo2SHFfRXlhZmFiOU1tQkZaaDM0czlMaHhRSkZBR0xnWDMxTzZGTFQtOXJHWWYtbXZFZ2hJSk5EXzhzMnYxdk5OZFRIOEFWdUNReWVPU3NQTk42d1oyNnpPVHliMkxzSHR4eHZFbE5oQUl2dDlwTzlWSmtxUmdlelhEajdrNWNFaXNsN28?oc=5)
 

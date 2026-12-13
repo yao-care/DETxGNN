@@ -1,0 +1,48 @@
+---
+layout: default
+title: "Nachrichten zu Gastroparese (gastroparesis)"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Gastroparese (gastroparesis). 1 Beiträge, 4 verwandte Arzneimittel."
+permalink: /news/gastroparesis/
+last_modified_at: 2026-12-13
+---
+
+# Nachrichten zu Gastroparese (gastroparesis)
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Gastroparese (gastroparesis)?">
+<strong>Gastroparese (gastroparesis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
+</p>
+
+<div class="key-takeaway">
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gastroparese“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
+<p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
+<ul>
+<li><a href="{{ '/drugs/alanine/' | relative_url }}">Alanine</a></li>
+<li><a href="{{ '/drugs/histidine/' | relative_url }}">Histidine</a></li>
+<li><a href="{{ '/drugs/threonine/' | relative_url }}">Threonine</a></li>
+</ul>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Laserakupunktur bei Gastroparese: Drainage sinkt von 1700 auf 140 ml](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU1LWi1wQVpIZHRXcnY0XzFySXlBZnppOW41R3BteDJBMmFxTjM3UGR4c1Eyejk2Y1pDOXluRlh6dlRIRjAxT0ZHdzdrV2M2REs5NFROUUg5ZmdJdVJ3QWVyR0FDSUhIWDA1TXV5SUpYUDI0S2NnRFdHUnBOc09ob01IQWpjek11NXlXbWxtN25tbTZzRUZWTXlkbEJ2OUhEU0FZMkZSN04tdUlUMlJFMURfRTJCcHM?oc=5)
+
+2026-12-12
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU1LWi1wQVpIZHRXcnY0XzFySXlBZnppOW41R3BteDJBMmFxTjM3UGR4c1Eyejk2Y1pDOXluRlh6dlRIRjAxT0ZHdzdrV2M2REs5NFROUUg5ZmdJdVJ3QWVyR0FDSUhIWDA1TXV5SUpYUDI0S2NnRFdHUnBOc09ob01IQWpjek11NXlXbWxtN25tbTZzRUZWTXlkbEJ2OUhEU0FZMkZSN04tdUlUMlJFMURfRTJCcHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
