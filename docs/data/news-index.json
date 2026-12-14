@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T10:17:26.716093+00:00",
-  "count": 203,
+  "generated": "2026-12-14T02:12:08.246176+00:00",
+  "count": 208,
   "news": [
     {
       "id": "a2a6ff1e8637",
@@ -47,6 +47,580 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a82838b86435",
+      "title": "Nach nur zwei Tagen mit Fieber und Husten entwickelte die Frau eine schwere Herzinsuffizienz mit schlechter Prognose.",
+      "published": "2026-12-13T09:24:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDZoOFhXbUswWS1Bd19BZUl3SUZSazV1MVJtTzVoVFoteVVVZFROYTNKVGpVVUROOVQ4U21IbG00RW9MaUxKYnZYSVJrdGxBaWxFMk1VWDR6b0hHZ05zRDZaR01meWg5VklHeHBYLVN5N0JzS1BqRXNsZ2k2aWo5SXNCdy1JMkdjN2VSelFlc1MyeG42S2lJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "Herzinsuffizienz",
+          "related_drugs": [
+            {
+              "slug": "orbifloxacin",
+              "name": "Orbifloxacin",
+              "url": "/drugs/orbifloxacin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T11:48:55+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a54012d64d78",
+      "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
+      "published": "2026-12-12T08:24:45+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0d7e8a4d3056",
+      "title": "Pfizer, Sangamo: Nachfolge-Ergebnisse der Phase 1/2 der Hämophilie-A-Gentherapie zeigen anhaltende Blutungskontrolle - MarketScreener Schweiz",
+      "published": "2026-12-11T21:01:23+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbEp5V1NaMEpud0J6VEN6a0NlbmE3TFVfX2J4TU51am1GM1kteFVLV05hd19KVFQwRHM3TldFZjg1MW1wRjFjczNOZ2NOZWNtemlwZzdBLVZJSHM2WTZ6aXpsTEMtMzBjaXo5M3JyS1FidG1McEVWUm9BTWZDT3Ztdlo0ZlRaTVIzWEN1QW5IX3NFd2lSakpLalNJUnY5ck5VbEFINkprTVlwVDFBcUh3NjBxZnRobzJjOGdoSkxJeURXSWNPREVmVDNIaDM5aG1ZMGtQRTBEQmVlc2RjaTdVMk9QVXY0TFFVaVNkNTd0YkJISmlRN3psYk5iXzg0SklyRlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "Hämophilie",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de990382b698",
+      "title": "Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte - Allgemeine Zeitung",
+      "published": "2026-12-11T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Allgemeine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Gehirnblutung",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9dac175bb24e",
+      "title": "Wegen schwerwiegender Nebenwirkungen: Ibuprofen hat neue Warnhinweise im Beipackzettel",
+      "published": "2026-12-11T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVpEQzY3MEJRMTU2VmpLNWFnc054aEozWU5NOWc0Y0NfZHFkMnhvYUZBUTFhZXBKd1VVRVNEaVI2SHBJdGZZcjJHOG54TFpaZjhXR0hFU1gyRjFCSm9IbW9uMFhHYldkd0VCTkxzSElCWjJuMk1ERUN2OEdxcHc4ZWlCUGtqZkdtNkhZNVlVaThSOVdhV1l4Y1paclNOX3FfZWloR0FfcEVZTGlFSTczQ2xVS3NpOWwtLWtOcE1HVWg4bzNJaU54cm1VSFdKdXB0QjdPRFRhcUZIb0FsYVZrdEJ1VVM1bnZRZUJQMGd5YmhPQ05hVHlqQXI4VU5iUkxM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "5b690d8182c4",
+      "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln",
+      "published": "2026-12-10T13:46:22+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "75646f6e7bd2",
+      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
+      "published": "2026-12-10T12:44:35+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "a9f202fd06f6",
+      "title": "Wenn das Leben mutiert: Alltag mit Krebs",
+      "published": "2026-12-10T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "SR.de",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk4NTAxZVM1MGh3eXp2R2R5emFwZG5lVVh0YktPWlNOM3JCQzNITkplb3cza25BMWcwRmo2RU8tRFNhZVNoZ0hQN3ZweGdNOTFQQnZtYXpoYS1mT1Vxb1lrWDRhYm9nWDFtSEhPNDBSUzB5MlFveHNYRW9wMW9YSnFPRUJHTmN4VG5WTXRwVTdGNHBaM1l1ZDdHNUdkY3JKTjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "354cd069169b",
+      "title": "Oura und Herzinsuffizienz-KI: Was das ARPA-H-Projekt CONDUIT-HF plant",
+      "published": "2026-12-09T17:48:34+00:00",
+      "sources": [
+        {
+          "name": "NeoTeo",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHlZMlVnX28wXzZHRUJnWXc3Ri1uVzFBdGJBdlQwcXBDbkxxZ2U4ZC1xVjMzSE0yMXNEV1lTUExOUG9FVl9lWHBEM3pjNjJKd3ptYXVyQkh3N3B6bm1oUlJCLUhvVzl5OGllS3NvRm80UWVBU0VDRkRKYW9XendnSDFwdlZ3SmZET0FsMG9xUFk4Mkx1bGlkTmVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "Herzinsuffizienz",
+          "related_drugs": [
+            {
+              "slug": "orbifloxacin",
+              "name": "Orbifloxacin",
+              "url": "/drugs/orbifloxacin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91fd7a7e1494",
+      "title": "Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme",
+      "published": "2026-12-09T13:38:00+00:00",
+      "sources": [
+        {
+          "name": "Kurier",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "Herzschwäche",
+          "related_drugs": [
+            {
+              "slug": "orbifloxacin",
+              "name": "Orbifloxacin",
+              "url": "/drugs/orbifloxacin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1225b512645b",
+      "title": "Herzinsuffizienz: ESC-Leitlinie streicht HFmrEF als eigene Kategorie",
+      "published": "2026-12-09T06:00:55+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkl5My1ISUswLWlxZ1gzZ1Z3VGFPWGlyeDVyaTFpVzBxQXBPenVua1F1djMwNzhkU0t3NUhPNmhHM2p6NHJHRWJEdF83U1EtRGtmMWcwb0Y0M25pdGNCdS1vV3hOU1ZoQzdQaEFEb2tHYWt0VW5jTVdJZEdPTzFiMVNxOGF3UktVMWg4emdBRm5XVE5reS14azBlMnE2UEN6cTVyM25tdXJKbF9fTlFVaWRzTEgtVUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "Herzinsuffizienz",
+          "related_drugs": [
+            {
+              "slug": "orbifloxacin",
+              "name": "Orbifloxacin",
+              "url": "/drugs/orbifloxacin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b64a20b65b21",
+      "title": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.",
+      "published": "2026-12-09T03:57:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "100e2cfe8d48",
+      "title": "Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - Ostfriesische Nachrichten",
+      "published": "2026-12-08T11:33:00+00:00",
+      "sources": [
+        {
+          "name": "Ostfriesische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYk1jZzBTYW1IOWdiSV9OT0pTNXM2elAwbERuZTc5YWExX05VeXFWNkxZdHd5MGlzOTZ0SG82WlZrWmpBS19XNTcyWVVqeGVETXdJZmVPOHhkMGJIMUJmNDFmZkdLdVRrRTdfXzhQVE9aVkZJNkRIRkZLc2FibVZqa3RrRnBsYlRGdVBYbzdCcE9tS2ttMGphSE5kT21Ddw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Hirnblutung",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17498ed06c78",
+      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
+      "published": "2026-12-08T07:46:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
             }
           ]
         }
@@ -107,56 +681,6 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T11:48:55+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -373,56 +897,6 @@
       ]
     },
     {
-      "id": "d658b8a5baaf",
-      "title": "Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte. - Allgemeine Zeitung",
-      "published": "2026-12-11T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "Allgemeine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Gehirnblutung",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9dac175bb24e",
-      "title": "Wegen schwerwiegender Nebenwirkungen: Ibuprofen hat neue Warnhinweise im Beipackzettel",
-      "published": "2026-12-11T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVpEQzY3MEJRMTU2VmpLNWFnc054aEozWU5NOWc0Y0NfZHFkMnhvYUZBUTFhZXBKd1VVRVNEaVI2SHBJdGZZcjJHOG54TFpaZjhXR0hFU1gyRjFCSm9IbW9uMFhHYldkd0VCTkxzSElCWjJuMk1ERUN2OEdxcHc4ZWlCUGtqZkdtNkhZNVlVaThSOVdhV1l4Y1paclNOX3FfZWloR0FfcEVZTGlFSTczQ2xVS3NpOWwtLWtOcE1HVWg4bzNJaU54cm1VSFdKdXB0QjdPRFRhcUZIb0FsYVZrdEJ1VVM1bnZRZUJQMGd5YmhPQ05hVHlqQXI4VU5iUkxM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
-        }
-      ]
-    },
-    {
       "id": "4fb5456746fb",
       "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
       "published": "2026-12-10T15:25:00+00:00",
@@ -438,26 +912,6 @@
           "name": "depression",
           "keyword": "depression",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "75646f6e7bd2",
-      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
-      "published": "2026-12-10T12:44:35+00:00",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
         }
       ]
     },
@@ -512,25 +966,6 @@
       ]
     },
     {
-      "id": "a54012d64d78",
-      "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
-      "published": "2026-12-12T08:24:45+00:00",
-      "sources": [
-        {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "Diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "97fec1e66305",
       "title": "Mönch mit Hirnblutung: Thai-Fahrer flieht vor „Gespenst“",
       "published": "2026-12-10T23:40:00+00:00",
@@ -555,206 +990,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5b690d8182c4",
-      "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln",
-      "published": "2026-12-10T13:46:22+00:00",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
-        }
-      ]
-    },
-    {
-      "id": "91fd7a7e1494",
-      "title": "Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme",
-      "published": "2026-12-09T13:38:00+00:00",
-      "sources": [
-        {
-          "name": "Kurier",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "Herzschwäche",
-          "related_drugs": [
-            {
-              "slug": "orbifloxacin",
-              "name": "Orbifloxacin",
-              "url": "/drugs/orbifloxacin/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b64a20b65b21",
-      "title": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.",
-      "published": "2026-12-09T03:57:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "100e2cfe8d48",
-      "title": "Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - Ostfriesische Nachrichten",
-      "published": "2026-12-08T11:33:00+00:00",
-      "sources": [
-        {
-          "name": "Ostfriesische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYk1jZzBTYW1IOWdiSV9OT0pTNXM2elAwbERuZTc5YWExX05VeXFWNkxZdHd5MGlzOTZ0SG82WlZrWmpBS19XNTcyWVVqeGVETXdJZmVPOHhkMGJIMUJmNDFmZkdLdVRrRTdfXzhQVE9aVkZJNkRIRkZLc2FibVZqa3RrRnBsYlRGdVBYbzdCcE9tS2ttMGphSE5kT21Ddw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Hirnblutung",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17498ed06c78",
-      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
-      "published": "2026-12-08T07:46:12+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
             }
           ]
         }

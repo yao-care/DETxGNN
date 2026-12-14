@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Herzschwäche (heart disease)"
+title: "Nachrichten zu Herzinsuffizienz (heart disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Herzschwäche (heart disease). 7 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 10 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
-# Nachrichten zu Herzschwäche (heart disease)
+# Nachrichten zu Herzinsuffizienz (heart disease)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzschwäche (heart disease)?">
-<strong>Herzschwäche (heart disease)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzinsuffizienz (heart disease)?">
+<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzschwäche“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzinsuffizienz“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,37 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzschwäche“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (10)
+
+### [Nach nur zwei Tagen mit Fieber und Husten entwickelte die Frau eine schwere Herzinsuffizienz mit schlechter Prognose.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDZoOFhXbUswWS1Bd19BZUl3SUZSazV1MVJtTzVoVFoteVVVZFROYTNKVGpVVUROOVQ4U21IbG00RW9MaUxKYnZYSVJrdGxBaWxFMk1VWDR6b0hHZ05zRDZaR01meWg5VklHeHBYLVN5N0JzS1BqRXNsZ2k2aWo5SXNCdy1JMkdjN2VSelFlc1MyeG42S2lJ?oc=5)
+
+2026-12-13
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDZoOFhXbUswWS1Bd19BZUl3SUZSazV1MVJtTzVoVFoteVVVZFROYTNKVGpVVUROOVQ4U21IbG00RW9MaUxKYnZYSVJrdGxBaWxFMk1VWDR6b0hHZ05zRDZaR01meWg5VklHeHBYLVN5N0JzS1BqRXNsZ2k2aWo5SXNCdy1JMkdjN2VSelFlc1MyeG42S2lJ?oc=5)
+
+---
+
+### [Oura und Herzinsuffizienz-KI: Was das ARPA-H-Projekt CONDUIT-HF plant](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHlZMlVnX28wXzZHRUJnWXc3Ri1uVzFBdGJBdlQwcXBDbkxxZ2U4ZC1xVjMzSE0yMXNEV1lTUExOUG9FVl9lWHBEM3pjNjJKd3ptYXVyQkh3N3B6bm1oUlJCLUhvVzl5OGllS3NvRm80UWVBU0VDRkRKYW9XendnSDFwdlZ3SmZET0FsMG9xUFk4Mkx1bGlkTmVB?oc=5)
+
+2026-12-09
+
+Quelle: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHlZMlVnX28wXzZHRUJnWXc3Ri1uVzFBdGJBdlQwcXBDbkxxZ2U4ZC1xVjMzSE0yMXNEV1lTUExOUG9FVl9lWHBEM3pjNjJKd3ptYXVyQkh3N3B6bm1oUlJCLUhvVzl5OGllS3NvRm80UWVBU0VDRkRKYW9XendnSDFwdlZ3SmZET0FsMG9xUFk4Mkx1bGlkTmVB?oc=5)
+
+---
 
 ### [Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5)
 
 2026-12-09
 
 Quelle: [Kurier](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5)
+
+---
+
+### [Herzinsuffizienz: ESC-Leitlinie streicht HFmrEF als eigene Kategorie](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkl5My1ISUswLWlxZ1gzZ1Z3VGFPWGlyeDVyaTFpVzBxQXBPenVua1F1djMwNzhkU0t3NUhPNmhHM2p6NHJHRWJEdF83U1EtRGtmMWcwb0Y0M25pdGNCdS1vV3hOU1ZoQzdQaEFEb2tHYWt0VW5jTVdJZEdPTzFiMVNxOGF3UktVMWg4emdBRm5XVE5reS14azBlMnE2UEN6cTVyM25tdXJKbF9fTlFVaWRzTEgtVUU?oc=5)
+
+2026-12-09
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkl5My1ISUswLWlxZ1gzZ1Z3VGFPWGlyeDVyaTFpVzBxQXBPenVua1F1djMwNzhkU0t3NUhPNmhHM2p6NHJHRWJEdF83U1EtRGtmMWcwb0Y0M25pdGNCdS1vV3hOU1ZoQzdQaEFEb2tHYWt0VW5jTVdJZEdPTzFiMVNxOGF3UktVMWg4emdBRm5XVE5reS14azBlMnE2UEN6cTVyM25tdXJKbF9fTlFVaWRzTEgtVUU?oc=5)
 
 ---
 

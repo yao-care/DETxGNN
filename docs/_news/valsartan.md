@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Valsartan. 6 vorhergesagte Indikationen."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Nachrichten zu Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Valsartan?">
-<strong>Valsartan</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Valsartan</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Valsartan mit den 
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (12)
+
+### [Nach nur zwei Tagen mit Fieber und Husten entwickelte die Frau eine schwere Herzinsuffizienz mit schlechter Prognose.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDZoOFhXbUswWS1Bd19BZUl3SUZSazV1MVJtTzVoVFoteVVVZFROYTNKVGpVVUROOVQ4U21IbG00RW9MaUxKYnZYSVJrdGxBaWxFMk1VWDR6b0hHZ05zRDZaR01meWg5VklHeHBYLVN5N0JzS1BqRXNsZ2k2aWo5SXNCdy1JMkdjN2VSelFlc1MyeG42S2lJ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Herzinsuffizienz</span>
+
+<span class="news-basis">Bezug: “Herzinsuffizienz” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDZoOFhXbUswWS1Bd19BZUl3SUZSazV1MVJtTzVoVFoteVVVZFROYTNKVGpVVUROOVQ4U21IbG00RW9MaUxKYnZYSVJrdGxBaWxFMk1VWDR6b0hHZ05zRDZaR01meWg5VklHeHBYLVN5N0JzS1BqRXNsZ2k2aWo5SXNCdy1JMkdjN2VSelFlc1MyeG42S2lJ?oc=5)
+
+---
+
+### [Oura und Herzinsuffizienz-KI: Was das ARPA-H-Projekt CONDUIT-HF plant](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHlZMlVnX28wXzZHRUJnWXc3Ri1uVzFBdGJBdlQwcXBDbkxxZ2U4ZC1xVjMzSE0yMXNEV1lTUExOUG9FVl9lWHBEM3pjNjJKd3ptYXVyQkh3N3B6bm1oUlJCLUhvVzl5OGllS3NvRm80UWVBU0VDRkRKYW9XendnSDFwdlZ3SmZET0FsMG9xUFk4Mkx1bGlkTmVB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Herzinsuffizienz</span>
+
+<span class="news-basis">Bezug: “Herzinsuffizienz” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
+
+Quelle: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHlZMlVnX28wXzZHRUJnWXc3Ri1uVzFBdGJBdlQwcXBDbkxxZ2U4ZC1xVjMzSE0yMXNEV1lTUExOUG9FVl9lWHBEM3pjNjJKd3ptYXVyQkh3N3B6bm1oUlJCLUhvVzl5OGllS3NvRm80UWVBU0VDRkRKYW9XendnSDFwdlZ3SmZET0FsMG9xUFk4Mkx1bGlkTmVB?oc=5)
+
+---
 
 ### [Herzschwäche: Kälte erhöht das Risiko für eine Spitalsaufnahme](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5)
 
@@ -47,6 +67,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Valsartan mit den 
 <span class="news-basis">Bezug: “Herzschwäche” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
 
 Quelle: [Kurier](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWtQWk9PWmMtT19tQU1wVUVPZDcxTEFtQS0wMVJQSktWVS1uYkR5cFdibXkxcVBKTmJIazdPRHQtcWtqbVNnQXl5cWpUY1JXeEp2dXVHQVBDX1JZMmU0bm1LMzBpOWNFSXQ4LXdLeUhNYVI3OGtWYzdrYzVwQU4xLTgycm5uVzd0YlUtZHpMSDJJUQ?oc=5)
+
+---
+
+### [Herzinsuffizienz: ESC-Leitlinie streicht HFmrEF als eigene Kategorie](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkl5My1ISUswLWlxZ1gzZ1Z3VGFPWGlyeDVyaTFpVzBxQXBPenVua1F1djMwNzhkU0t3NUhPNmhHM2p6NHJHRWJEdF83U1EtRGtmMWcwb0Y0M25pdGNCdS1vV3hOU1ZoQzdQaEFEb2tHYWt0VW5jTVdJZEdPTzFiMVNxOGF3UktVMWg4emdBRm5XVE5reS14azBlMnE2UEN6cTVyM25tdXJKbF9fTlFVaWRzTEgtVUU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Herzinsuffizienz</span>
+
+<span class="news-basis">Bezug: “Herzinsuffizienz” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkl5My1ISUswLWlxZ1gzZ1Z3VGFPWGlyeDVyaTFpVzBxQXBPenVua1F1djMwNzhkU0t3NUhPNmhHM2p6NHJHRWJEdF83U1EtRGtmMWcwb0Y0M25pdGNCdS1vV3hOU1ZoQzdQaEFEb2tHYWt0VW5jTVdJZEdPTzFiMVNxOGF3UktVMWg4emdBRm5XVE5reS14azBlMnE2UEN6cTVyM25tdXJKbF9fTlFVaWRzTEgtVUU?oc=5)
 
 ---
 
