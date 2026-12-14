@@ -923,6 +923,17 @@
     "x": 0
    },
    {
+    "t": "Ranibizumab",
+    "u": "/drugs/ranibizumab/",
+    "l": "L5",
+    "i": "tetanic cataract",
+    "lt": 11,
+    "lv": 11,
+    "r": 4,
+    "rs": "„das Arzneimittel ist in Deutschland im Verkehr“ → Verweis auf die Kurzübersicht",
+    "x": 0
+   },
+   {
     "t": "Trastuzumab",
     "u": "/drugs/trastuzumab/",
     "l": "L5",
@@ -938,7 +949,7 @@
     "u": "/drugs/bevacizumab/",
     "l": "L5",
     "i": "Epiglottis-Neoplasma",
-    "lt": 10,
+    "lt": 11,
     "lv": 10,
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
@@ -964,17 +975,6 @@
     "lv": 10,
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": 0
-   },
-   {
-    "t": "Ranibizumab",
-    "u": "/drugs/ranibizumab/",
-    "l": "L5",
-    "i": "tetanic cataract",
-    "lt": 11,
-    "lv": 10,
-    "r": 4,
-    "rs": "„das Arzneimittel ist in Deutschland im Verkehr“ → Verweis auf die Kurzübersicht",
     "x": 0
    },
    {
@@ -1976,6 +1976,17 @@
     "lv": 2,
     "r": 4,
     "rs": "„Klärung …, da 2 von 2 gültig und im Handel“ → nur „Klärung der Darreichungsform und Verfügbarkeit“",
+    "x": 0
+   },
+   {
+    "t": "Ezetimibe",
+    "u": "/drugs/ezetimibe/",
+    "l": "L5",
+    "i": "cholesterol-ester transfer protein deficiency",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
    },
    {
@@ -3109,17 +3120,6 @@
     "lv": 1,
     "r": 2,
     "rs": "Entfernt: „Zudem ist die einzige in Deutschland erfasste Zulassung erloschen“",
-    "x": 0
-   },
-   {
-    "t": "Ezetimibe",
-    "u": "/drugs/ezetimibe/",
-    "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
-    "lt": 2,
-    "lv": 1,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
    },
    {

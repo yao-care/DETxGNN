@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "BEVACIZUMAB"
 predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tumor of testis and paratestis", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "cystic neoplasm", "nasal cavity inverting papilloma", "mesenchymoma", "schwannoma of jugular foramen"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Bevacizumab: vorhergesagte neue Indikation Epiglottis-Neoplasma (epiglottis neoplasm) (Evidenzstufe L5). Ursprüngliche Indikation: Colorectal Neoplasms"
 ---
 
@@ -48,8 +48,8 @@ Bevacizumab ist ein monoklonaler Antikörper, der den vaskulären endothelialen 
 | Vorhergesagte neue Indikation | Epiglottis-Neoplasma (epiglottis neoplasm) |
 | TxGNN-Vorhersagewert | 0,9990 |
 | Evidenzstufe | L5 |
-| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 10 von 10) |
-| Anzahl der Zulassungen | 10 (gültig: 10) |
+| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 10 von 11) |
+| Anzahl der Zulassungen | 11 (gültig: 10) |
 | Empfohlene Entscheidung | Hold |
 
 ## Warum ist diese Vorhersage plausibel?
@@ -82,6 +82,7 @@ Derzeit ist keine Literatur zu dieser Indikation verfügbar.
 | EMEA/H/C/005556 | Oyavas | bevacizumab | Colorectal Neoplasms; Breast Neoplasms; Ovarian Neoplasms; Fallopian Tube Neoplasms; Peritoneal Neoplasms; Ca… | Gültig |
 | EMEA/H/C/005574 | Avzivi | bevacizumab | Colorectal Neoplasms; Carcinoma, Non-Small-Cell Lung; Carcinoma, Renal Cell; Ovarian Neoplasms; Fallopian Tub… | Gültig |
 | EMEA/H/C/005723 | Lytenava | bevacizumab | Wet Macular Degeneration | Gültig |
+| EMEA/H/C/005995 | Bevqolva | bevacizumab | Colorectal Neoplasms; Breast Neoplasms; Carcinoma, Non-Small-Cell Lung; Carcinoma, Renal Cell; Ovarian Neopla… | Noch nicht zugelassen (positives CHMP-Gutachten) |
 
 Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produktname, Wirkstoffe und therapeutisches Gebiet im englischen Original. Nationale Zulassungen (BfArM) und Tierarzneimittel sind in diesen Daten nicht enthalten.
 

@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 381
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-15
 monitor_inn: "RANIBIZUMAB"
 predicted_indications: ["tetanic cataract", "diabetes mellitus type 2 associated cataract", "immature cataract", "mature cataract", "craniostenosis cataract", "cortical cataract", "nuclear senile cataract", "senile cataract", "hemorrhagic disease of newborn"]
 description: "Ranibizumab: vorhergesagte neue Indikation Tetanic cataract (Evidenzstufe L5). Ursprüngliche Indikation: Wet Macular Degeneration"
@@ -52,8 +52,8 @@ Dafür liegen in den zusammengestellten Daten **keine registrierten klinischen S
 | Vorhergesagte neue Indikation | Tetanic cataract |
 | TxGNN-Vorhersagewert | 0.9999 |
 | Evidenzstufe | L5 (mit Einschränkung, siehe unten) |
-| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 10 von 11) |
-| Anzahl der Zulassungen | 11 (gültig: 10) |
+| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 11 von 11) |
+| Anzahl der Zulassungen | 11 (gültig: 11) |
 | Empfohlene Entscheidung | Proceed with Guardrails (Fortfahren mit Schutzmaßnahmen) |
 
 ---
@@ -109,7 +109,7 @@ Hinweis zur Evidenzstufe: Die Einstufung L1 beruht allein auf Literaturtiteln. D
 | EMEA/H/C/006528 | Epruvy (previously Ranibizumab Midas) | ranibizumab | Wet Macular Degeneration; Macular Edema; Choroidal Neovascularization; Diabetes Complications | Gültig |
 | EMEA/H/C/006634 | Rexatilux | ranibizumab | Wet Macular Degeneration | Gültig |
 | EMEA/H/C/006926 | Vislyfa | ranibizumab | Wet Macular Degeneration; Macular Edema; Diabetes Complications; Retinal Vein Occlusion; Choroidal Neovascula… | Gültig |
-| EMEA/H/C/006940 | Fovlussea | ranibizumab | Wet Macular Degeneration; Macular Edema; Diabetes Complications; Choroidal Neovascularization | Noch nicht zugelassen (positives CHMP-Gutachten) |
+| EMEA/H/C/006940 | Fovlussea | ranibizumab | Wet Macular Degeneration; Macular Edema; Diabetes Complications; Choroidal Neovascularization | Gültig |
 
 Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produktname, Wirkstoffe und therapeutisches Gebiet im englischen Original. Nationale Zulassungen (BfArM) und Tierarzneimittel sind in diesen Daten nicht enthalten.
 
