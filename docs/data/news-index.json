@@ -1,7 +1,786 @@
 {
-  "generated": "2026-12-14T02:12:08.246176+00:00",
-  "count": 208,
+  "generated": "2026-12-14T17:59:11.179649+00:00",
+  "count": 219,
   "news": [
+    {
+      "id": "f663354d5d32",
+      "title": ":newstime - Lindsey Vonn meldet sich nach Krebs-OP",
+      "published": "2026-12-14T16:39:48+00:00",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5"
+        },
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkl3TWw1WG1hODVqUFVMTmlZc1RYdFBqdEhKMXZ4RXpEb2Y0R3JNWEFKYW9RVy1UOEpzdUFXQm9hZVFoQUJaZmY4elRCRnhVSXMydmdXT3lkRmpYc3BwYTB3a19raFRIRE1oNmI0NVJVRHdCa1FkenRaNzJEVlZ6RzBiTE5xV2lUVW1XRVhobkZ4dTVFNUpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5d9ecfd9236",
+      "title": "Viermal Krebs und zwölf Operationen: Mindenerin kämpft sich mit pinkem Crêpes-Mobil zurück ins Leben - Mindener Tageblatt",
+      "published": "2026-12-14T16:30:00+00:00",
+      "sources": [
+        {
+          "name": "Mindener Tageblatt",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVDFQejZOTGM4Yy1zVWtwdVIyTGZTLUw2SkVsNmlOeUdaWE4xcWo1Yldvd1VkQWFkRHBlNVcwaHJLTXlSYTlkNnlwRnFjUzAwWHV4ek16UXhiZllQSV9paFZVWnExeU5OZjFQVTVrZW9wdHFCazNTMklGRDZERmoxME4wOGp3UXU3eXZLX1pHWUQ2S1lhRmFnT04yc1czRTFIdmVHcGZ3TGlNVGZoaUJMcUVzbWQ4cVc2Q3FDNGNnQ1JaakN4WVVIVUtIc3B3UmVMZlZLZ2FLVHNWeFRIbEowQm53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f488c8c2edde",
+      "title": "Tageshoroskop Krebs für den 14.12.2026 - Siegener Zeitung",
+      "published": "2026-12-14T15:23:13+00:00",
+      "sources": [
+        {
+          "name": "Siegener Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObURJbk02RzBBSnRrZzlnYlV5RGo1dkQyU2owVnhacDRiU1JiUzdqNjBjeEl1dERBbWJQX0lIZDdtaVJNeng3Qng4QU8yX3dNdVp6OWx3TlBRanJ6RWdMNDAwOEhpdzhMUTJ3RUJHMWVlWXZ1NEtWRzVrbW1jQXVtWmR1STJrcElaNnp3UjlSRGxDMklWelNLU1VYYkFzV0hEd1dpc3Z3bFpsbkRHN3hSNmp0TdIBzwFBVV95cUxQc2JsWTdsaUhESDFUc1duZklycUxxYVdNcG5qck5oVUhtU1hEblZlWGZPX1VWT2ZtVl9YT3owRnpIRDRmOEdadXJOWGFRWFRXdG5ObVZLclhhOVpBTHA5djFiQ2pIYUZja0ZWdnZaS2cxSEVmcTNlSDN4UWExaG9FSGtKeE8tTnh5QTBFbk4wVXZiSEVBZklfNUc3M0Yta2JFRFZHeDdyQVFUU19XSVNfM3dhYXZVcFp0XzNVNC1fTDJpWXhQWjljUTZrMkdUNjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f24ac235caf4",
+      "title": "Vitamin D und Krebs: Was eine neue DKFZ-Studie zum Sterberisiko zeigt",
+      "published": "2026-12-14T14:45:52+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDNQSlZJVFpkb1kwMGt0UWFMLUZJTm1qckpMMjFzdkVWSndaTHlCa3F2VmxsSWxQMWNsaHV2YzFxQ2dyOEotdTI0M1BxUHZrUUo5UzZlcGh3U00zWXhCNUpQZ25SdDNEWjRSM0JQeWtvUm10SHFyX0ZUZ0ItRTd4b2xzRE5RTE53TmcwVWE5VXQ1NHFVMlNWQkVXWFVJVWpPdUN0T195UEF4Mnh5QVhTa3dfVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e2cf485ab8e",
+      "title": "5-Jährige leidet unter Verstopfung: Dahinter steckt seltener Krebs - Discover SWNS",
+      "published": "2026-12-14T14:31:34+00:00",
+      "sources": [
+        {
+          "name": "Discover SWNS",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3F3UVowWDAySWoxWGROUkVBT1FYbmNvYTF1eGZsYWMzMGpaQU1kRExBYUlZYUxCT2s1QVNUQXVjdzhWdmhPTXZjNEZDNS10SkF0SnkwRFFERXJLZ0dHZVU0Z2tXaUpLVS1vNDkyZ1VTekw0dmpyWXUxTmhnZlVycDhpcUl4Nks1eXQ3S0pXVmVxRUpqSnVpMWhCY0V0RDllSXRVeEtOUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17df78ee4961",
+      "title": "Zehn Jahre als Hotelchef: Diese Promis gingen bei Krebs im Sheraton am Pelikanplatz ein und aus - Neue Presse",
+      "published": "2026-12-14T14:06:30+00:00",
+      "sources": [
+        {
+          "name": "Neue Presse",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSTBNN19GYTgxN1ozT3lXTVI2NTFuMGtvWTB6LTJzNkhiVnBxMk9FVTZGWkVnWnJPbDJMVW54QWZscmplSXBtQ3ZGY21ETjAzWEx0cjNOaHV3NDRjSjJYdFRpWDZtUmM5ZzVMSC1UQ01yUW5hQzFJR19XV1gxNjhzeHB2cEQ2ZEw3UTJRZmtIZW4tcW82bFFCbWJ6eXhtODVTWWh4U2JmQ08xZmNVNmJOSEZzT0w3OEVqR3JXNE5EUWRhQ1hiSE1HUkNVM0c3V3oyWnpqdFNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6aae0cc25d7",
+      "title": "Krampfadern: Eine stille Krankheit mit hohem Risiko für gefährliche Komplikationen.",
+      "published": "2026-12-14T12:21:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJsVWZuRm1xZ1pSbzFFVm9DUGltSGpSWm5xaTl4bXdaYTZlc1FkZmFabTNPd09CZi1Gb05SNFpEMjllS3BZWkpWY0ZHc1p6RU1fUVltQlRFWEFUdTJseGpzUzNOdmx5OVd5ZlpxMUJvUloxZUNtMXFoMlU0em4xaThRRnRrbHdUS052aUpEYlJOck1W?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "varicose disease",
+          "keyword": "Krampfadern",
+          "related_drugs": [
+            {
+              "slug": "etelcalcetide",
+              "name": "Etelcalcetide",
+              "url": "/drugs/etelcalcetide/"
+            },
+            {
+              "slug": "teprotumumab",
+              "name": "Teprotumumab",
+              "url": "/drugs/teprotumumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1692359a035f",
+      "title": "Jan Josef Liefers: Besuch bei Hektor mit Kinderdemenz",
+      "published": "2026-12-14T09:54:29+00:00",
+      "sources": [
+        {
+          "name": "BILD",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa21HTlhfRU4tRi1oUXNIOEl6WUhkNm5wdHJibGVPd1BQSU00NTlRX29WWmVreDM4ZTVSbVlBVzFuOHdOcWxJdWxfcC01YUd2dk1Fa1JUYXNLQjM5dlVpaXk4TUpWU0FMYjdXOWxJZkRxWHR5akFNekVFR2ZObFRkeS04My1RT1NkOVRkSkZmUDBneWhIY3hjRTM2aHRYWXl1ejlUbC1vR0RHdmZ4dlRZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sanfilippo syndrome",
+          "keyword": "Kinderdemenz",
+          "related_drugs": [
+            {
+              "slug": "laronidase",
+              "name": "Laronidase",
+              "url": "/drugs/laronidase/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a2a6ff1e8637",
       "title": "ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus",
@@ -53,30 +832,25 @@
       ]
     },
     {
-      "id": "a82838b86435",
-      "title": "Nach nur zwei Tagen mit Fieber und Husten entwickelte die Frau eine schwere Herzinsuffizienz mit schlechter Prognose.",
-      "published": "2026-12-13T09:24:46+00:00",
+      "id": "ffa89937b48c",
+      "title": "CLN2-Kinderdemenz: „Wir saugen jeden Moment mit ihnen auf“",
+      "published": "2026-12-12T19:52:17+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDZoOFhXbUswWS1Bd19BZUl3SUZSazV1MVJtTzVoVFoteVVVZFROYTNKVGpVVUROOVQ4U21IbG00RW9MaUxKYnZYSVJrdGxBaWxFMk1VWDR6b0hHZ05zRDZaR01meWg5VklHeHBYLVN5N0JzS1BqRXNsZ2k2aWo5SXNCdy1JMkdjN2VSelFlc1MyeG42S2lJ?oc=5"
+          "name": "BILD",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPczlCa21WenRzSDdIZnlkMU1OU19KMlpYYTd3dHRER3hhbkJBdGJKYzR2YWVqdnRjdUw3WXUzS3FDa185b09ibGJ0Mjk1VnF4cllrTllJdEd2TV9NOGctY3hZajlsUE55U2V6a1JDeWRjb2RtcVhvLVcxLUpNTW9wcGhEaWtIQTNjVHNJTmFmREpCb19MN0E5cDV6Yy1QV2hJZ3hfNm1Ec1NvU3hrRE45bTF1NHJPR1hPbXpOUnNzX251SlJV?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "heart disease",
-          "keyword": "Herzinsuffizienz",
+          "name": "sanfilippo syndrome",
+          "keyword": "Kinderdemenz",
           "related_drugs": [
             {
-              "slug": "orbifloxacin",
-              "name": "Orbifloxacin",
-              "url": "/drugs/orbifloxacin/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "laronidase",
+              "name": "Laronidase",
+              "url": "/drugs/laronidase/"
             }
           ]
         }
@@ -133,6 +907,31 @@
       ]
     },
     {
+      "id": "297ddf2b9d8b",
+      "title": "„Tatort“-Star Jan Josef Liefers: Er kämpft gegen Kinderdemenz! „Bricht einem das Herz“",
+      "published": "2026-12-12T11:01:36+00:00",
+      "sources": [
+        {
+          "name": "BILD",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWHZFYzdQaG5ER1NVNE5hdF9JdS1sQThXcFNCeXBfXzF1S3RIcy1uRDJnN2lOVzlCTWNsUS1TLW1GNUJsUFdXVHVtODZKdzBSZGl0TEN3NTh1TnR6Qk9qcDNtdi1rc0RNUUtWclJ0QWRfemdFQmZhZEhnOXFzbzQteFRtQ2dldVNDY0VQQTdHcF9rUUItS1NJd0l6NmNRU3pGY0pmaDJRTno2d1I2YU1zZzh1WHphbF9hT3ZDdmRjVms1UFRwQW9ZemJJbXFROURCYlNPRnZzQnRZcWhpQXNQOWs4bWhaVV9RQnNj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sanfilippo syndrome",
+          "keyword": "Kinderdemenz",
+          "related_drugs": [
+            {
+              "slug": "laronidase",
+              "name": "Laronidase",
+              "url": "/drugs/laronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "a54012d64d78",
       "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
       "published": "2026-12-12T08:24:45+00:00",
@@ -148,6 +947,120 @@
           "name": "diabetes mellitus",
           "keyword": "Diabetes",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9dac175bb24e",
+      "title": "Wegen schwerwiegender Nebenwirkungen: Ibuprofen hat neue Warnhinweise im Beipackzettel",
+      "published": "2026-12-11T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVpEQzY3MEJRMTU2VmpLNWFnc054aEozWU5NOWc0Y0NfZHFkMnhvYUZBUTFhZXBKd1VVRVNEaVI2SHBJdGZZcjJHOG54TFpaZjhXR0hFU1gyRjFCSm9IbW9uMFhHYldkd0VCTkxzSElCWjJuMk1ERUN2OEdxcHc4ZWlCUGtqZkdtNkhZNVlVaThSOVdhV1l4Y1paclNOX3FfZWloR0FfcEVZTGlFSTczQ2xVS3NpOWwtLWtOcE1HVWg4bzNJaU54cm1VSFdKdXB0QjdPRFRhcUZIb0FsYVZrdEJ1VVM1bnZRZUJQMGd5YmhPQ05hVHlqQXI4VU5iUkxM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "ed1ab4986744",
+      "title": "Gesundheit: Wie wird eine Demenz-Diagnose gestellt?",
+      "published": "2026-12-11T02:22:04+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "75646f6e7bd2",
+      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
+      "published": "2026-12-10T12:44:35+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "698734e6ad41",
+      "title": "„Nochmal mehr im Gehirn kaputtgegangen“: Wie die Kinderdemenz Elias (8) ausbremst",
+      "published": "2026-12-08T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "WAZ",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX3ZsTUZZSHM4bXZmVXhKZ0xpSHJGSmNWbFhwUGtQeG1aWHk0VFlnLWN4elNxSXNhQVUtR2g1RTJLSDd4RXVQWnJLNXNHWkVYVUxXS2Ytdy1aOVNvMFFxS09qaXk5aWI2ZDhKRmNDTXctck9heFJZTlhTUlMwZnMtWkJJeEprR1Z0YU9zellmei1IQ3NsYmJRTU84aV9tSEVzYW80cHJ3eTVyc2F3MzJ4ZGxlYUdUdEJxcnlQc2VVSHBteVEzX1VKQkphVElfRG1vM1l4ZDZOeExySFpu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sanfilippo syndrome",
+          "keyword": "Kinderdemenz",
+          "related_drugs": [
+            {
+              "slug": "laronidase",
+              "name": "Laronidase",
+              "url": "/drugs/laronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a82838b86435",
+      "title": "Nach nur zwei Tagen mit Fieber und Husten entwickelte die Frau eine schwere Herzinsuffizienz mit schlechter Prognose.",
+      "published": "2026-12-13T09:24:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDZoOFhXbUswWS1Bd19BZUl3SUZSazV1MVJtTzVoVFoteVVVZFROYTNKVGpVVUROOVQ4U21IbG00RW9MaUxKYnZYSVJrdGxBaWxFMk1VWDR6b0hHZ05zRDZaR01meWg5VklHeHBYLVN5N0JzS1BqRXNsZ2k2aWo5SXNCdy1JMkdjN2VSelFlc1MyeG42S2lJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "Herzinsuffizienz",
+          "related_drugs": [
+            {
+              "slug": "orbifloxacin",
+              "name": "Orbifloxacin",
+              "url": "/drugs/orbifloxacin/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
         }
       ]
     },
@@ -207,26 +1120,6 @@
       ]
     },
     {
-      "id": "9dac175bb24e",
-      "title": "Wegen schwerwiegender Nebenwirkungen: Ibuprofen hat neue Warnhinweise im Beipackzettel",
-      "published": "2026-12-11T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVpEQzY3MEJRMTU2VmpLNWFnc054aEozWU5NOWc0Y0NfZHFkMnhvYUZBUTFhZXBKd1VVRVNEaVI2SHBJdGZZcjJHOG54TFpaZjhXR0hFU1gyRjFCSm9IbW9uMFhHYldkd0VCTkxzSElCWjJuMk1ERUN2OEdxcHc4ZWlCUGtqZkdtNkhZNVlVaThSOVdhV1l4Y1paclNOX3FfZWloR0FfcEVZTGlFSTczQ2xVS3NpOWwtLWtOcE1HVWg4bzNJaU54cm1VSFdKdXB0QjdPRFRhcUZIb0FsYVZrdEJ1VVM1bnZRZUJQMGd5YmhPQ05hVHlqQXI4VU5iUkxM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
-        }
-      ]
-    },
-    {
       "id": "5b690d8182c4",
       "title": "Neue Warnhinweise für Ibuprofen: Wann muss man es sofort absetzen? Kein Rückruf, aber neue Regeln",
       "published": "2026-12-10T13:46:22+00:00",
@@ -234,26 +1127,6 @@
         {
           "name": "Nacionale",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGxTc192U09CRnY4WWJ1aWl4R3dLX2htVVk5aGVQY3kxaE5GSi1QSU1PeDNrRWdnY2dmaEYxQU1ZQnlDaUJrZkRfWnlicXZWTHRud1dTTXhMTkZ2WFhhQXVJQy11RnVHc21BMVM2M2R2OFZlZWpqbFQ4ZDdObnRhTHlPWFJod204Z28xOWpNOWJuNFpUTDFnLV9acUExaFB3NkhpNHpuSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
-        }
-      ]
-    },
-    {
-      "id": "75646f6e7bd2",
-      "title": "Medikamente: Ibuprofen bekommt neue Warnhinweise",
-      "published": "2026-12-10T12:44:35+00:00",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9uU2Z6ZTMyOE00TU9SQ1dXOEFybWxLMXgtQVc4a1NSYnRWRkxhOV9HTDBEeTRRdWRSYTR0M1JwLWZWaVFRUGk5dVFTVEdBN0pCeDdqMDBWNHowVkFNdF8xa3kxdXBPXzZYamZvY3VIdHQwd0U0TlM3cDhEXzkxc3NLRHJSOXRkWVFpaHFRQmlJVkxTVnhKMS1lc1ZTd2hXQVRxNHR5Z283VTB1RF8xMQ?oc=5"
         }
       ],
       "keywords": [
@@ -5634,31 +6507,6 @@
               "slug": "venetoclax",
               "name": "Venetoclax",
               "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ffa89937b48c",
-      "title": "CLN2-Kinderdemenz: „Wir saugen jeden Moment mit ihnen auf“",
-      "published": "2026-11-30T17:49:51+00:00",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPczlCa21WenRzSDdIZnlkMU1OU19KMlpYYTd3dHRER3hhbkJBdGJKYzR2YWVqdnRjdUw3WXUzS3FDa185b09ibGJ0Mjk1VnF4cllrTllJdEd2TV9NOGctY3hZajlsUE55U2V6a1JDeWRjb2RtcVhvLVcxLUpNTW9wcGhEaWtIQTNjVHNJTmFmREpCb19MN0E5cDV6Yy1QV2hJZ3hfNm1Ec1NvU3hrRE45bTF1NHJPR1hPbXpOUnNzX251SlJV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sanfilippo syndrome",
-          "keyword": "Kinderdemenz",
-          "related_drugs": [
-            {
-              "slug": "laronidase",
-              "name": "Laronidase",
-              "url": "/drugs/laronidase/"
             }
           ]
         }

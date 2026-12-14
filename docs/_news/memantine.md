@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Memantine. 4 vorhergesagte Indikationen."
 permalink: /news/memantine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Nachrichten zu Memantine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantine?">
-<strong>Memantine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantine</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantine mit den 
 <p><a href="{{ '/drugs/memantine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Gesundheit: Wie wird eine Demenz-Diagnose gestellt?](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
+
+---
 
 ### [CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5)
 

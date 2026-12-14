@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 4 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 5 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Nachrichten zu Demenz (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Gesundheit: Wie wird eine Demenz-Diagnose gestellt?](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
+
+2026-12-11
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
+
+---
 
 ### [CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5)
 

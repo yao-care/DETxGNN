@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Teprotumumab. 10 vorhergesagte Indikationen."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-14
 ---
 
 # Nachrichten zu Teprotumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Teprotumumab?">
-<strong>Teprotumumab</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Teprotumumab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Teprotumumab mit d
 <li>Turner syndrome due to structural X chromosome anomalies</li>
 <li>mosaic monosomy X</li>
 <li>sex chromosome disorder of sex development</li>
-<li>varicose disease</li>
+<li class="indication-matched">varicose disease<span class="indication-tag">📰 Krampfadern</span></li>
 <li>X chromosome number anomaly</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Krampfadern: Eine stille Krankheit mit hohem Risiko für gefährliche Komplikationen.](https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJsVWZuRm1xZ1pSbzFFVm9DUGltSGpSWm5xaTl4bXdaYTZlc1FkZmFabTNPd09CZi1Gb05SNFpEMjllS3BZWkpWY0ZHc1p6RU1fUVltQlRFWEFUdTJseGpzUzNOdmx5OVd5ZlpxMUJvUloxZUNtMXFoMlU0em4xaThRRnRrbHdUS052aUpEYlJOck1W?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Krampfadern</span>
+
+<span class="news-basis">Bezug: “Krampfadern” → vorhergesagte Indikation „varicose disease“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJsVWZuRm1xZ1pSbzFFVm9DUGltSGpSWm5xaTl4bXdaYTZlc1FkZmFabTNPd09CZi1Gb05SNFpEMjllS3BZWkpWY0ZHc1p6RU1fUVltQlRFWEFUdTJseGpzUzNOdmx5OVd5ZlpxMUJvUloxZUNtMXFoMlU0em4xaThRRnRrbHdUS052aUpEYlJOck1W?oc=5)
+
+---
 
 ### [Novo Nordisk Aktie: FDA winkt Sogroya bei Turner-Syndrom durch](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHlhTFJoVFhVZmM5Slo4SGtQU2Z2XzU5eVdyek1nZS03TFRUNnJlSkdVeFQydDI0Ry1KMjRLckNwd3VLLUJqWTBIdkJkU3hTRHoyNFBPZTJGRkVWY2hlQUhrbk9aR3pDS1FXa1pka2h5WHY3aHJBMzdTSWpDc0Q4MUxUa3ZWbTRGZjdxOFVQSEIwSlgwUThpUnBkSQ?oc=5)
 
