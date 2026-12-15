@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Demenz (alzheimer disease)"
+title: "Nachrichten zu Alzheimer (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 5 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Alzheimer (alzheimer disease). 6 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
-# Nachrichten zu Demenz (alzheimer disease)
+# Nachrichten zu Alzheimer (alzheimer disease)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Alzheimer (alzheimer disease)?">
+<strong>Alzheimer (alzheimer disease)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Alzheimer“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Big Pharma im Alzheimer-Wettlauf: Leqembi verzögert, aber heilt nicht](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzRCVUs0T1oxa2pPanpsQ2FQTXlyekNaWG43RGk3Qkc2MUx4SkNxVmduZzlVUXMzS0ZldWotRGZfN2s1eXQ2ckttN1d4NFVTUFllYlNlRVNCUl9valp3aGRXQnAtYTN6dmNPSGN1dUxkSWU1VVFiSXRNQU1yRVpveldyc3lkQkZrdFYtaEN0a2UxRGhKd1E?oc=5)
+
+2026-12-15
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzRCVUs0T1oxa2pPanpsQ2FQTXlyekNaWG43RGk3Qkc2MUx4SkNxVmduZzlVUXMzS0ZldWotRGZfN2s1eXQ2ckttN1d4NFVTUFllYlNlRVNCUl9valp3aGRXQnAtYTN6dmNPSGN1dUxkSWU1VVFiSXRNQU1yRVpveldyc3lkQkZrdFYtaEN0a2UxRGhKd1E?oc=5)
+
+---
 
 ### [Gesundheit: Wie wird eine Demenz-Diagnose gestellt?](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
 

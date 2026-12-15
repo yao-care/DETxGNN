@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Telmisartan. 9 vorhergesagte Indikationen."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Telmisartan?">
-<strong>Telmisartan</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Telmisartan</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Telmisartan mit de
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (10)
+
+### [Spontane intrazerebrale Blutung: Blutdruck unabhängig vom Ausgangsdruck senken - Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1lubVd4dnVmdUlQX3p5a0NJUFlVV2F4SjZ1M1lRMUJNd1pDOGRaRjFRbkEzVzhjcmNLeDF3TGkxMWlBUFVhV3NmRkJSX0N4XzcyZXlWODJ2eWVOSVZGbklzVlNrbWhGZ3hSOFdQYUxlTzlNSkhvY1hkdEFoaFJiVEhNUldrWVRHWXJaVDZrNmpBU3hIVWJGMW41UFh0YkxGN1dCNlhfTExjM281OTJJM0lYWU52OXc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">intrazerebrale Blutung</span>
+
+<span class="news-basis">Bezug: “intrazerebrale Blutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1lubVd4dnVmdUlQX3p5a0NJUFlVV2F4SjZ1M1lRMUJNd1pDOGRaRjFRbkEzVzhjcmNLeDF3TGkxMWlBUFVhV3NmRkJSX0N4XzcyZXlWODJ2eWVOSVZGbklzVlNrbWhGZ3hSOFdQYUxlTzlNSkhvY1hkdEFoaFJiVEhNUldrWVRHWXJaVDZrNmpBU3hIVWJGMW41UFh0YkxGN1dCNlhfTExjM281OTJJM0lYWU52OXc?oc=5)
+
+---
 
 ### [Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5)
 

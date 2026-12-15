@@ -92,12 +92,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nachrichten zu Amlodipine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
-      "count": 7
+      "title": "Nachrichten zu intrazerebrale Blutung (intracerebral hemorrhage)",
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
@@ -526,12 +526,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nachrichten zu Dronedarone",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/stroke/",
       "title": "Nachrichten zu Schlaganfall (stroke)",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/duloxetine/": [
@@ -927,7 +927,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Nachrichten zu Ibuprofen",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/idelalisib/": [
@@ -1272,12 +1272,12 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 5
+      "title": "Nachrichten zu Alzheimer (alzheimer disease)",
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1870,12 +1870,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 5
+      "title": "Nachrichten zu Alzheimer (alzheimer disease)",
+      "count": 6
     }
   ],
   "/drugs/ropinirole/": [
@@ -2095,12 +2095,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Nachrichten zu Telmisartan",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
-      "count": 7
+      "title": "Nachrichten zu intrazerebrale Blutung (intracerebral hemorrhage)",
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
@@ -2327,12 +2327,17 @@
     {
       "url": "/news/vandetanib/",
       "title": "Nachrichten zu Vandetanib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
       "count": 34
+    },
+    {
+      "url": "/news/renal-carcinoma/",
+      "title": "Nachrichten zu Nierenkrebs (renal carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/varenicline/": [
