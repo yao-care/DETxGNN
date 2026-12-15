@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Olanzapine. 2 vorhergesagte Indikationen."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Olanzapine?">
-<strong>Olanzapine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Olanzapine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Olanzapine mit den
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5)
 
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Olanzapine mit den
 <span class="news-basis">Bezug: “Schizophrenie” → ursprüngliche Indikation</span>
 
 Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5)
+
+---
+
+### [Agoraphobie: Wer der Angst ausweicht, macht sie auf Dauer stärker - Apotheken Umschau](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVZMNXNFZE5rRVJPdS1XZTFmUGJRRTZWRnhFMFZhWENBd1AwQlYwMVphaGN6SlNTdGVpRnAzVTFuR2J1aXkyNEV1TjBrSGxHLVIyeEhkUFZDMFlkLXZpdHFvQjh0MHV6b0tvYnNOR0tqODBDSTk0YVE3dWF5QUpmMU1vdjBqRUk4TWZ0TzQtQmJsZXQwTnhXMFlKNzlOZjJRVGt5T3NuZTBOVjN3MVVnSUg1WVBGWS1pcmh4dDZIN1BzYUxiNGlJcVh5RENNZzBSWGw4aHJ6UHp4Ukp1cnZCam5XOA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Agoraphobie</span>
+
+<span class="news-basis">Bezug: “Agoraphobie” → vorhergesagte Indikation „Agoraphobie (agoraphobia)“ (L5)</span>
+
+Quelle: [Apotheken Umschau](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVZMNXNFZE5rRVJPdS1XZTFmUGJRRTZWRnhFMFZhWENBd1AwQlYwMVphaGN6SlNTdGVpRnAzVTFuR2J1aXkyNEV1TjBrSGxHLVIyeEhkUFZDMFlkLXZpdHFvQjh0MHV6b0tvYnNOR0tqODBDSTk0YVE3dWF5QUpmMU1vdjBqRUk4TWZ0TzQtQmJsZXQwTnhXMFlKNzlOZjJRVGt5T3NuZTBOVjN3MVVnSUg1WVBGWS1pcmh4dDZIN1BzYUxiNGlJcVh5RENNZzBSWGw4aHJ6UHp4Ukp1cnZCam5XOA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Brodalumab. 10 vorhergesagte Indikationen."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Brodalumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Brodalumab?">
-<strong>Brodalumab</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Brodalumab</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Brodalumab mit den
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (10)
 
 ### [Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Brodalumab mit den
 <span class="news-basis">Bezug: “Schuppenflechte” → ursprüngliche Indikation</span>
 
 Quelle: [WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5)
+
+---
+
+### [Aldeyra Therapeutics, Inc. informiert über den Antrag auf formelle Streitbeilegung für Reproxalap zur Behandlung der trockenen Augenerkrankung - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdzNreFBjWUFtOVhTSVJWTEZBU3lZcFpnRkNaLW9LcXhzV0NRU3M2bERhQVE5aTBLbDJISzIzUkpqa3QxMkNBWG1IUGlQMUFNMlZxN0RSWXZZSTVTcUxYOXQ1R01JNS14TWszcldQdUdGQ3VkUkJ3Zlp6ZWtCMWFrbGZkM1l6Z1NoSnBza0FvaGlCQ0ZTY1MyNGFHOXdRZmI0Nk9ObzkxQUE4dkFONnYwa1V1LXUwSHlwc2ZqekQzTkJLSG5TUk1kZDBJUnRLMl9UVG5nM2xmNlI0QVpwT00tTFVlT0I3ck05SWFMbG90Zzh2Smc2aE9nMEd3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Augenerkrankung</span>
+
+<span class="news-basis">Bezug: “Augenerkrankung” → vorhergesagte Indikation „Augenerkrankung (eye disease)“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdzNreFBjWUFtOVhTSVJWTEZBU3lZcFpnRkNaLW9LcXhzV0NRU3M2bERhQVE5aTBLbDJISzIzUkpqa3QxMkNBWG1IUGlQMUFNMlZxN0RSWXZZSTVTcUxYOXQ1R01JNS14TWszcldQdUdGQ3VkUkJ3Zlp6ZWtCMWFrbGZkM1l6Z1NoSnBza0FvaGlCQ0ZTY1MyNGFHOXdRZmI0Nk9ObzkxQUE4dkFONnYwa1V1LXUwSHlwc2ZqekQzTkJLSG5TUk1kZDBJUnRLMl9UVG5nM2xmNlI0QVpwT00tTFVlT0I3ck05SWFMbG90Zzh2Smc2aE9nMEd3?oc=5)
 
 ---
 

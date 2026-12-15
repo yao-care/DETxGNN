@@ -23,6 +23,18 @@
       "count": 2
     }
   ],
+  "/drugs/agomelatine/": [
+    {
+      "url": "/news/agomelatine/",
+      "title": "Nachrichten zu Agomelatine",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
+    }
+  ],
   "/drugs/alanine/": [
     {
       "url": "/news/alanine/",
@@ -215,7 +227,7 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/psoriasis/",
@@ -223,14 +235,14 @@
       "count": 4
     },
     {
-      "url": "/news/vitamin-deficiency-disorder/",
-      "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
+      "url": "/news/eye-disease/",
+      "title": "Nachrichten zu Augenerkrankung (eye disease)",
       "count": 3
     },
     {
-      "url": "/news/eye-disease/",
-      "title": "Nachrichten zu Augenerkrankung (eye disease)",
-      "count": 2
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
+      "count": 3
     }
   ],
   "/drugs/buprenorphine/": [
@@ -249,7 +261,7 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -258,8 +270,8 @@
     },
     {
       "url": "/news/obesity/",
-      "title": "Nachrichten zu Übergewicht (obesity)",
-      "count": 1
+      "title": "Nachrichten zu Adipositas (obesity)",
+      "count": 2
     }
   ],
   "/drugs/busulfan/": [
@@ -367,7 +379,7 @@
     {
       "url": "/news/clomipramine/",
       "title": "Nachrichten zu Clomipramine",
-      "count": 34
+      "count": 38
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -377,6 +389,11 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nachrichten zu Angststörungen (anxiety disorder)",
+      "count": 4
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
       "count": 1
     }
   ],
@@ -515,6 +532,18 @@
       "url": "/news/stroke/",
       "title": "Nachrichten zu Schlaganfall (stroke)",
       "count": 17
+    }
+  ],
+  "/drugs/duloxetine/": [
+    {
+      "url": "/news/duloxetine/",
+      "title": "Nachrichten zu Duloxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/dupilumab/": [
@@ -666,12 +695,17 @@
     {
       "url": "/news/esketamine/",
       "title": "Nachrichten zu Esketamine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/depression/",
       "title": "Nachrichten zu depression",
       "count": 3
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/etanercept/": [
@@ -1395,12 +1429,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nachrichten zu Nepafenac",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/eye-disease/",
       "title": "Nachrichten zu Augenerkrankung (eye disease)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/nitisinone/": [
@@ -1448,12 +1482,17 @@
     {
       "url": "/news/olanzapine/",
       "title": "Nachrichten zu Olanzapine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
       "count": 4
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/omalizumab/": [
@@ -1489,12 +1528,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Nachrichten zu Orlistat",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/obesity/",
-      "title": "Nachrichten zu Übergewicht (obesity)",
-      "count": 1
+      "title": "Nachrichten zu Adipositas (obesity)",
+      "count": 2
     }
   ],
   "/drugs/oxybutynin/": [
@@ -1660,12 +1699,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nachrichten zu Pregabalin",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nachrichten zu Angststörungen (anxiety disorder)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/prilocaine/": [

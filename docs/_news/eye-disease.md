@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Augenerkrankung (eye disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Augenerkrankung (eye disease). 2 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Augenerkrankung (eye disease). 3 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Augenerkrankung (eye disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Augenerkrankung (eye disease)?">
-<strong>Augenerkrankung (eye disease)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Augenerkrankung (eye disease)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Augenerkrankung�
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Aldeyra Therapeutics, Inc. informiert über den Antrag auf formelle Streitbeilegung für Reproxalap zur Behandlung der trockenen Augenerkrankung - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdzNreFBjWUFtOVhTSVJWTEZBU3lZcFpnRkNaLW9LcXhzV0NRU3M2bERhQVE5aTBLbDJISzIzUkpqa3QxMkNBWG1IUGlQMUFNMlZxN0RSWXZZSTVTcUxYOXQ1R01JNS14TWszcldQdUdGQ3VkUkJ3Zlp6ZWtCMWFrbGZkM1l6Z1NoSnBza0FvaGlCQ0ZTY1MyNGFHOXdRZmI0Nk9ObzkxQUE4dkFONnYwa1V1LXUwSHlwc2ZqekQzTkJLSG5TUk1kZDBJUnRLMl9UVG5nM2xmNlI0QVpwT00tTFVlT0I3ck05SWFMbG90Zzh2Smc2aE9nMEd3?oc=5)
+
+2026-12-09
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdzNreFBjWUFtOVhTSVJWTEZBU3lZcFpnRkNaLW9LcXhzV0NRU3M2bERhQVE5aTBLbDJISzIzUkpqa3QxMkNBWG1IUGlQMUFNMlZxN0RSWXZZSTVTcUxYOXQ1R01JNS14TWszcldQdUdGQ3VkUkJ3Zlp6ZWtCMWFrbGZkM1l6Z1NoSnBza0FvaGlCQ0ZTY1MyNGFHOXdRZmI0Nk9ObzkxQUE4dkFONnYwa1V1LXUwSHlwc2ZqekQzTkJLSG5TUk1kZDBJUnRLMl9UVG5nM2xmNlI0QVpwT00tTFVlT0I3ck05SWFMbG90Zzh2Smc2aE9nMEd3?oc=5)
+
+---
 
 ### [MeiraGTx-Aktie legt nach EU-Zulassungsantrag für Gentherapie gegen Augenerkrankung zu - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVJ0bkxfR0NDS0tZY0Q0Qy1Pdy1FbGtySFBVVUtsamo4S29rOEgwOWl3WHJodUhiYUdfTS1HNVVZczNhVC1lTDlxODdwdEhRM09Jei1KeEp2WFVKRDJ0VzlZY3hGeFZGLXVaRUQzQURrX2g3eVBFamV5b2xqTW1tWE5iUGh0TC02LUdUQ1BRVDVrZnZHZjlad0RCeE9nYjJFYkIxWVhENlhVS0EtbDZLMTM4d0hlWFBQb1RkbzBKbVUtMjNsd29PNHczTjFiUVFNX19NcVp3?oc=5)
 
