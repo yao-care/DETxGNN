@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Krebs (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krebs (cancer). 34 Beiträge, 21 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Krebs (cancer). 36 Beiträge, 21 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Krebs (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
-<strong>Krebs (cancer)</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
+<strong>Krebs (cancer)</strong> hat derzeit <strong>36 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (34)
+## Verwandte Nachrichten (36)
 
 ### [:newstime - Lindsey Vonn meldet sich nach Krebs-OP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5)
 
@@ -99,6 +99,14 @@ Quelle: [Neue Presse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSTBNN
 
 ---
 
+### [Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
+
+2026-12-11
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
+
+---
+
 ### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
 
 2026-12-11
@@ -112,6 +120,14 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GO
 2026-12-10
 
 Quelle: [SR.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk4NTAxZVM1MGh3eXp2R2R5emFwZG5lVVh0YktPWlNOM3JCQzNITkplb3cza25BMWcwRmo2RU8tRFNhZVNoZ0hQN3ZweGdNOTFQQnZtYXpoYS1mT1Vxb1lrWDRhYm9nWDFtSEhPNDBSUzB5MlFveHNYRW9wMW9YSnFPRUJHTmN4VG5WTXRwVTdGNHBaM1l1ZDdHNUdkY3JKTjA?oc=5)
+
+---
+
+### [Die Skin Cancer Foundation reagiert auf den aktualisierten Leistungsstandard der FDA für Solarien. - The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
+
+2026-12-09
+
+Quelle: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
 
 ---
 

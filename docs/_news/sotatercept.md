@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sotatercept. 10 vorhergesagte Indikationen."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sotatercept?">
-<strong>Sotatercept</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sotatercept</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sotatercept mit de
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Sotatercept erhält starke Empfehlung in ERS-Leitlinie - Springer Nature Link](https://news.google.com/rss/articles/CBMia0FVX3lxTE5nWkp4b1QyVS11U0pOQUFheGRORFNDcWhhd3F5ZnlEMVNGRXRVblJTOXI4S1UtOERIc2hXcFBaZjlrNUVGaWIzVE9BY0MtSHJsc0wzSE5vbVA2MXgtVV9pUFFGN2xvdU04cC1n?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Sotatercept</span>
+
+<span class="news-basis">Bezug: “sotatercept” → die Meldung nennt dieses Arzneimittel</span>
+
+Quelle: [Springer Nature Link](https://news.google.com/rss/articles/CBMia0FVX3lxTE5nWkp4b1QyVS11U0pOQUFheGRORFNDcWhhd3F5ZnlEMVNGRXRVblJTOXI4S1UtOERIc2hXcFBaZjlrNUVGaWIzVE9BY0MtSHJsc0wzSE5vbVA2MXgtVV9pUFFGN2xvdU04cC1n?oc=5)
+
+---
 
 ### [Histologische Subtypen beim Urothelkarzinom der Harnblase und ihre Relevanz für die Therapiesteuerung](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUFkY0JGeDVFYVpwXzFQMENYNUp5UDJkN0xlUGpuUUV0TFNZVnF6SEViV2JJS2RqeGxneU9xdDRlWnBicTcybnRxcVFvYkZLVWhmUTBVd2xaczM0V1ZIcGoza2dJTGpCM2RKTHRERkx2ZjVzZi1ac0ZobjdmczZld29lU0lCNFNKbnVZb040WEVkdDdjMzhHRllmaDVaMVNDQmZiZjMxWXNIQmJteTZsQ3hYWTRQcWZyUURqaVpWdDZHVkxZWElsb29QbHJoRTBmSkJn?oc=5)
 
