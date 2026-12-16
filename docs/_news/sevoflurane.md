@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sevoflurane. 10 vorhergesagte Indikationen."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sevoflurane?">
-<strong>Sevoflurane</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sevoflurane</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sevoflurane mit de
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [Migräne während der Periode: Medikament könnte Attacken vorbeugen](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
 
 ### [Fibromyalgie: Etwa 5 Prozent betroffen, schwere Formen von Zuzahlung befreit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhkV01KWEdvdGp2S1RscXA2WWhIQVE3Wm1VSDZNbkN2d3ZseHgtYXRNOXVhS1ZBcmlFU1FxT0REVVRjUTZIdVRhd21zcVJVOWN6WkxBeVBBdU1xQXZtb2Vsb2NKMjhQcHZYZzR6VGNsMVNEMm95MXU1R0w2cDg1OFNWb1VKemlzSWZlUEVTMVRod0tlSFZTNmwxR1djblRHMU9RN3hQSDNReEV5aU1WcENDTWNfNlJ3d3VJRFVvTms?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Prasugrel. 9 vorhergesagte Indikationen."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Prasugrel?">
-<strong>Prasugrel</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Prasugrel</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prasugrel mit den 
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Migräne während der Periode: Medikament könnte Attacken vorbeugen](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
 
 ### [Sanofi plant 41-Milliarden-Dollar-Übernahme - Mesoblast erschließt neue Perspektive bei Lungenhochdruck](https://news.google.com/rss/articles/CBMigwJBVV95cUxPV1FYR2VjRldnOEcwV1c4b01STk5vemRfS2t5RUE2THd5ZlBuT3NMeS11RWk0Xzdqekx4WjhUVldZZnY0Rzlvd1hwTmZtVGFKd2VkZ20xOWhOcXFaOTdfckYya2xxdlNlNE0wLVVhbFFmT2hzZGpJU1FSU1lQTXllNFFBcnFwSlRiZDRWV1l6VFkxbFZrZ0VCOFV3Y3ZjVE82YndMajhUTW5DTndaREVVZWptbzU0V3NMVmp0T2JWMmdXZmFFd1YzZW9tVU5YRUw1Yjc5VmtNelc0RjRBc2pQM2t5cHlnd2R1MThRSC1vb3BXLXV1QURaeWMxNDh5Y0dJWDZJ?oc=5)
 

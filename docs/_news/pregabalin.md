@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pregabalin. 6 vorhergesagte Indikationen."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pregabalin?">
-<strong>Pregabalin</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Pregabalin</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pregabalin mit den
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Migräne während der Periode: Medikament könnte Attacken vorbeugen](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
 
 ### [Wenn Panik das Leben bestimmt: Immer mehr Hessen leiden an Angststörungen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUVMeTdPLTE2N2ZMSVRibl9RS3drS1YxN21BeDhZcXpYOXZwLVl3a01BVHhZRWltS1l0RlpKeFVqOENfX2JDclFGSVNFMmZldFZnTlZSODRLMDdSUVNCeDFzRHNzOWE3bW5MYkhBMXZWekpzUFVYV1pxZnF1dk1LLUw5cGpWTElzSGo3R2Qtb2llTHM5NWpRd1VMYU5RaHZ1bnc?oc=5)
 

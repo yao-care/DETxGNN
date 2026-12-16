@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Prilocaine. 10 vorhergesagte Indikationen."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Prilocaine?">
-<strong>Prilocaine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Prilocaine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prilocaine mit den
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Migräne während der Periode: Medikament könnte Attacken vorbeugen](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
 
 ### [Verkühlt? Die besten Hausmittel gegen Husten, Schnupfen und Halsschmerzen](https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xSV2R4aHlxNVpIXzFRQWQzZDNlb2VOdmpFLV9LY2JpT3dOUTd6d09Uc1JXVUZhdEktd2RWVld2djlpalhUSXFJcW9MdHdnRW4waURiSzVmdTNSb1F4ZmZ1X1BDR2NzY0tsS0szWjFLTlJkcU9wY19rQWJLbXczX1JCbzF2ZWN2Q0g0N0d4b1Zzd0s0ZFVYU2R6TktENzFMZnVCaGRGTQ?oc=5)
 

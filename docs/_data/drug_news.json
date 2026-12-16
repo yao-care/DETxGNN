@@ -117,6 +117,18 @@
       "count": 2
     }
   ],
+  "/drugs/apixaban/": [
+    {
+      "url": "/news/apixaban/",
+      "title": "Nachrichten zu Apixaban",
+      "count": 1
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/aprepitant/": [
     {
       "url": "/news/aprepitant/",
@@ -326,12 +338,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Nachrichten zu Carfilzomib",
-      "count": 38
+      "count": 46
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     },
     {
       "url": "/news/melanoma/",
@@ -355,24 +367,24 @@
     {
       "url": "/news/cladribine/",
       "title": "Nachrichten zu Cladribine",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Nachrichten zu Clofarabine",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/clomipramine/": [
@@ -394,6 +406,18 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/clopidogrel/": [
+    {
+      "url": "/news/clopidogrel/",
+      "title": "Nachrichten zu Clopidogrel",
+      "count": 1
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 1
     }
   ],
@@ -425,12 +449,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nachrichten zu Cytarabine",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/darolutamide/": [
@@ -449,24 +473,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nachrichten zu Dasatinib",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nachrichten zu Daunorubicin",
-      "count": 38
+      "count": 46
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -502,24 +526,24 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nachrichten zu Docetaxel",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nachrichten zu Doxorubicin",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/dronedarone/": [
@@ -632,7 +656,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nachrichten zu Entacapone",
-      "count": 2
+      "count": 12
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
+      "count": 10
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -741,12 +770,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nachrichten zu Everolimus",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/evolocumab/": [
@@ -780,6 +809,18 @@
       "count": 1
     }
   ],
+  "/drugs/fremanezumab/": [
+    {
+      "url": "/news/fremanezumab/",
+      "title": "Nachrichten zu Fremanezumab",
+      "count": 1
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/fulvestrant/": [
     {
       "url": "/news/fulvestrant/",
@@ -794,6 +835,25 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/galcanezumab/": [
+    {
+      "url": "/news/galcanezumab/",
+      "title": "Nachrichten zu Galcanezumab",
+      "count": 1
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/gilteritinib/": [
+    {
+      "url": "/news/gilteritinib/",
+      "title": "Nachrichten zu Gilteritinib",
       "count": 1
     }
   ],
@@ -934,12 +994,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nachrichten zu Idelalisib",
-      "count": 39
+      "count": 47
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -1002,6 +1062,18 @@
     {
       "url": "/news/sinusitis/",
       "title": "Nachrichten zu sinusitis",
+      "count": 1
+    }
+  ],
+  "/drugs/inclisiran/": [
+    {
+      "url": "/news/inclisiran/",
+      "title": "Nachrichten zu Inclisiran",
+      "count": 1
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 1
     }
   ],
@@ -1069,12 +1141,17 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nachrichten zu Lacosamide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
       "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1092,6 +1169,18 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 3
+    }
+  ],
+  "/drugs/lanadelumab/": [
+    {
+      "url": "/news/lanadelumab/",
+      "title": "Nachrichten zu Lanadelumab",
+      "count": 1
+    },
+    {
+      "url": "/news/pancreatitis/",
+      "title": "Nachrichten zu Pankreatitis (pancreatitis)",
+      "count": 1
     }
   ],
   "/drugs/laronidase/": [
@@ -1144,24 +1233,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Nachrichten zu Lenalidomide",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nachrichten zu Lenvatinib",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/linaclotide/": [
@@ -1226,12 +1315,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Nachrichten zu Maraviroc",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     },
     {
       "url": "/news/acne/",
@@ -1272,12 +1361,17 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 6
+      "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1285,16 +1379,23 @@
       "count": 1
     }
   ],
+  "/drugs/mepolizumab/": [
+    {
+      "url": "/news/mepolizumab/",
+      "title": "Nachrichten zu Mepolizumab",
+      "count": 1
+    }
+  ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
       "title": "Nachrichten zu Mercaptopurine",
-      "count": 38
+      "count": 46
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -1364,12 +1465,12 @@
     {
       "url": "/news/micafungin/",
       "title": "Nachrichten zu Micafungin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Nachrichten zu Blasenentzündung (urinary tract infection)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/miconazole/": [
@@ -1412,7 +1513,7 @@
     {
       "url": "/news/natalizumab/",
       "title": "Nachrichten zu Natalizumab",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/psoriasis/",
@@ -1422,7 +1523,7 @@
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/nepafenac/": [
@@ -1453,29 +1554,29 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "Nachrichten zu Ocrelizumab",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
       "title": "Nachrichten zu Ofatumumab",
-      "count": 37
+      "count": 47
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/olanzapine/": [
@@ -1560,28 +1661,40 @@
       "count": 4
     }
   ],
+  "/drugs/palonosetron/": [
+    {
+      "url": "/news/palonosetron/",
+      "title": "Nachrichten zu Palonosetron",
+      "count": 1
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/panobinostat/": [
     {
       "url": "/news/panobinostat/",
       "title": "Nachrichten zu Panobinostat",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nachrichten zu Pazopanib",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/pegaspargase/": [
@@ -1675,6 +1788,11 @@
     {
       "url": "/news/prasugrel/",
       "title": "Nachrichten zu Prasugrel",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 1
     },
     {
@@ -1699,24 +1817,34 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nachrichten zu Pregabalin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "Nachrichten zu Angststörungen (anxiety disorder)",
       "count": 4
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
     }
   ],
   "/drugs/prilocaine/": [
     {
       "url": "/news/prilocaine/",
       "title": "Nachrichten zu Prilocaine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
       "count": 4
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
     }
   ],
   "/drugs/prucalopride/": [
@@ -1752,7 +1880,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Nachrichten zu Rasagiline",
-      "count": 1
+      "count": 11
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
+      "count": 10
     },
     {
       "url": "/news/myelitis/",
@@ -1776,12 +1909,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Nachrichten zu Regorafenib",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/remdesivir/": [
@@ -1870,12 +2003,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/ropinirole/": [
@@ -1926,7 +2059,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Nachrichten zu Safinamide",
-      "count": 1
+      "count": 11
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
+      "count": 10
     },
     {
       "url": "/news/myelitis/",
@@ -1938,6 +2076,11 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Nachrichten zu Selpercatinib",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 1
     },
     {
@@ -1950,12 +2093,17 @@
     {
       "url": "/news/sevoflurane/",
       "title": "Nachrichten zu Sevoflurane",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nachrichten zu Fibromyalgie (fibromyalgia)",
       "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2013,12 +2161,17 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 35
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 33
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
+      "count": 2
     },
     {
       "url": "/news/insomnia/",
@@ -2047,12 +2200,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nachrichten zu Sunitinib",
-      "count": 36
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     }
   ],
   "/drugs/tacrolimus/": [
@@ -2189,7 +2342,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Nachrichten zu Tolcapone",
-      "count": 2
+      "count": 12
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
+      "count": 10
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -2272,6 +2430,18 @@
       "count": 2
     }
   ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Nachrichten zu Tyrosine",
+      "count": 2
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/upadacitinib/": [
     {
       "url": "/news/upadacitinib/",
@@ -2327,29 +2497,34 @@
     {
       "url": "/news/vandetanib/",
       "title": "Nachrichten zu Vandetanib",
-      "count": 37
+      "count": 48
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "Nachrichten zu Nierenkrebs (renal carcinoma)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/varenicline/": [
     {
       "url": "/news/varenicline/",
       "title": "Nachrichten zu Varenicline",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2383,12 +2558,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nachrichten zu Venetoclax",
-      "count": 38
+      "count": 46
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 36
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 44
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2439,6 +2614,30 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/zanamivir/": [
+    {
+      "url": "/news/zanamivir/",
+      "title": "Nachrichten zu Zanamivir",
+      "count": 1
+    },
+    {
+      "url": "/news/pyelonephritis/",
+      "title": "Nachrichten zu Nierenbeckenentzündung (pyelonephritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ziconotide/": [
+    {
+      "url": "/news/ziconotide/",
+      "title": "Nachrichten zu Ziconotide",
+      "count": 1
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 1
     }
   ],

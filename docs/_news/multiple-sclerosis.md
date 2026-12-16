@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Multiple Sklerose (multiple sclerosis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Multiple Sklerose (multiple sclerosis). 1 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Multiple Sklerose (multiple sclerosis). 3 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Multiple Sklerose (multiple sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Multiple Sklerose (multiple sclerosis)?">
-<strong>Multiple Sklerose (multiple sclerosis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Multiple Sklerose (multiple sclerosis)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Multiple Sklerose
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### [Multiple Sklerose - Sturz mit E-Rollstuhl: Polizei forderte Alkotest - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lM0JJa29FeGhFU0FQdzdXdTI2b2NacExmZzVGZTFQWTRrUnpSaXhsSU1CMTNNelBtVzZYdUw4UGNJdw?oc=5)
+
+2026-12-15
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lM0JJa29FeGhFU0FQdzdXdTI2b2NacExmZzVGZTFQWTRrUnpSaXhsSU1CMTNNelBtVzZYdUw4UGNJdw?oc=5)
+
+---
+
+### [Gene verbinden Kussvirus und Multiple Sklerose in infizierten B-Zellen - Forschung und Wissen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0lnTXRoNWdxeGJKSnBwb09IWHd0RDRYdmphZWVLLU81LU52TWx4WVBfLUlaUlBkeG1Va3FnbUdkMWZuOTc2Y1p2QXlDV1ZwY0gxN0JqNWpZOFVUcWRIYWRzQWdtOFhSclFhU2lyUV81X3NfQUEtLUdmUDNmaGx2ZEF1cEhxTXpBQzR2aUIxVTBsYl8tMnJ2VVJDU2t1VEU0bGUza2FKSms5ZEtuNktiU1pKd1QwX2ROZ0RyZEF4eXVCTW1VTzJ5RFFWamxGUWEyV2c?oc=5)
+
+2026-12-12
+
+Quelle: [Forschung und Wissen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0lnTXRoNWdxeGJKSnBwb09IWHd0RDRYdmphZWVLLU81LU52TWx4WVBfLUlaUlBkeG1Va3FnbUdkMWZuOTc2Y1p2QXlDV1ZwY0gxN0JqNWpZOFVUcWRIYWRzQWdtOFhSclFhU2lyUV81X3NfQUEtLUdmUDNmaGx2ZEF1cEhxTXpBQzR2aUIxVTBsYl8tMnJ2VVJDU2t1VEU0bGUza2FKSms5ZEtuNktiU1pKd1QwX2ROZ0RyZEF4eXVCTW1VTzJ5RFFWamxGUWEyV2c?oc=5)
+
+---
 
 ### [Biogen-Aktie: gemischte Ergebnisse im Multiple Sklerose-Segment? - Aktienanalyse](https://news.google.com/rss/articles/CBMivgFBVV95cUxOblo0aHphLTYtZ29uUGlscmNyZHZYaEh3eU0xbmw5X1VWR0E1UUk3clQ0VWpuQ2JFRGpQQlRBSS1kcXNQVXE3ZUJFbkdKbEF3dHhVZGd6M0Z6aFZreVhvSWtoYlVHclVpN2dvcnhCd3JzMTRRT0RGN2twQ045bTE4TFFibUJsWkN2QlVjbGhMdUtOc1hQZk5OVzBrVWJ3OWNBN045V2JfRWFhbVkzLWZ3Vl9QNXljN3gtWmdDMVpR?oc=5)
 
