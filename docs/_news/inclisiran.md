@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Inclisiran?">
-<strong>Inclisiran</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Inclisiran</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,25 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Inclisiran mit den
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
 
-### [Migräne während der Periode: Medikament könnte Attacken vorbeugen](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+### [Migräne während der Periode: Medikament beugt Attacken vor](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Migräne</span>
 
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
+
+### [ORION-4: Inclisiran senkt Herz-Kreislauf-Risiken bei über 16.000 Patienten - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXd6UTIyRXREVEpQTUpXRzdNOTIyZktvRENPaEpXcmhXY3p2eHozcm5aUUpQWDVDalZUQTVQR2tJVTlfN3d4Mk1lUUJXZm1lcUJOSDdjQnhCdVBmaEZ1aXhMREVhVUpQaWI2UE1fUjAyQ2xaRGF5RW1IdXk4UWgyalhXOGhHaVZoX0dQTG9YZmpOMU5ncVZGWnhWa3h4NEM0OGk4cWRMOVk2YllYRWNTdmxrOWt5alVhai0tdGlYWXA?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Inclisiran</span>
+
+<span class="news-basis">Bezug: “inclisiran” → die Meldung nennt dieses Arzneimittel</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXd6UTIyRXREVEpQTUpXRzdNOTIyZktvRENPaEpXcmhXY3p2eHozcm5aUUpQWDVDalZUQTVQR2tJVTlfN3d4Mk1lUUJXZm1lcUJOSDdjQnhCdVBmaEZ1aXhMREVhVUpQaWI2UE1fUjAyQ2xaRGF5RW1IdXk4UWgyalhXOGhHaVZoX0dQTG9YZmpOMU5ncVZGWnhWa3h4NEM0OGk4cWRMOVk2YllYRWNTdmxrOWt5alVhai0tdGlYWXA?oc=5)
 
 ---
 
