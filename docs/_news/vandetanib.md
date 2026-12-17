@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanib. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Vandetanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vandetanib?">
-<strong>Vandetanib</strong> hat derzeit <strong>48 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Vandetanib</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanib mit den
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (48)
+## Verwandte Nachrichten (50)
 
 ### [RRMM: BCMA-Therapien im ambulanten Einsatz - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjRGelJKNkxPeXlCNG1kcGlNMnlYYUlGS0d3cGpLak8zeTZIYWxmWG83czZRS3FhUW1MMUo3QVI5dkFxM3VsNTBGai12aUM3Sk1weVViSWppMHppbGUwUXpaUW9kMlE1WWFiMVdCZ2FPVThxczRjM0oyLTVMbzdnZFVXY18tdnJldUVmZXJLNGk?oc=5)
 
@@ -111,6 +111,16 @@ Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi8AFBVV
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
+
+---
+
+### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Hodgkin-Lymphom</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
 
 ---
 
@@ -191,6 +201,26 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 <span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOdlJRdS1EeUY5WWVvN1BoblgtSEF4WE44WS1UdkRCOFB0a0N5cW9vb3JrdHVjMG0tSUFTUlNUQlduQlM2Y1VSZVQ2M0hxc1lRb0hocGVaY2dlRmR5clJzVENqZ2liTHdYWTJSeVhuREVZNjBJX2RDUi1yQWFXLU5NU29ldTBuNzNEU0FPbzNWVjlRVEU3VFpST0ZrMGREQQ?oc=5)
+
+---
+
+### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
+
+---
+
+### [Krebs: Sarah Kuttner zeigt ihre Chemotherapie öffentlich - AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
 
 ---
 
@@ -511,16 +541,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Joyn](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
-
----
-
-### [Fortschritte in der urologischen Onkologie: Kongress am San Raffaele - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0t4Zll0OEp5RnlOVTRUY1VxZEZiNUdnTDhqb2lMaXdZeGpaUzJGNmVydF9HNjJrcWVrVkxLcWVlV1FzWGVZTHFUX3NESGJDb3lHZ0xieVBid1h1clk3V3JjYjd6S3VsV0ZEUGpwSkxMeEsxc3JkeGF1OFlBcS00anNDQkpTeVFMWEJrczFFcDRQS3g4cFBSV1AwTjlrY1pVYlJnRnZpSzNQNWs50gGyAUFVX3lxTE9LeUFzRFR0NmpaTWVPTlFaTzd1d0w1WUtPZ2wxZzZwMUJST2h3UFJFZkF5WS13aFdyaXRwRHI4Mm9TeDRBUmVoaHM0RUZSU1ZxbG84Y1RhbmlaLWlFS2tyTzg0Q291SzZQM182UHE4RTI2RzFQRG93N1VHcWZfcjAxcDl2OWtUa19ZS2NCUFhGVFNscE4wYmROX1VDSHVXOWJGb2FsamN3ZG9Zb19ZUmRyZ1E?oc=5)
-
-2026-11-26 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0t4Zll0OEp5RnlOVTRUY1VxZEZiNUdnTDhqb2lMaXdZeGpaUzJGNmVydF9HNjJrcWVrVkxLcWVlV1FzWGVZTHFUX3NESGJDb3lHZ0xieVBid1h1clk3V3JjYjd6S3VsV0ZEUGpwSkxMeEsxc3JkeGF1OFlBcS00anNDQkpTeVFMWEJrczFFcDRQS3g4cFBSV1AwTjlrY1pVYlJnRnZpSzNQNWs50gGyAUFVX3lxTE9LeUFzRFR0NmpaTWVPTlFaTzd1d0w1WUtPZ2wxZzZwMUJST2h3UFJFZkF5WS13aFdyaXRwRHI4Mm9TeDRBUmVoaHM0RUZSU1ZxbG84Y1RhbmlaLWlFS2tyTzg0Q291SzZQM182UHE4RTI2RzFQRG93N1VHcWZfcjAxcDl2OWtUa19ZS2NCUFhGVFNscE4wYmROX1VDSHVXOWJGb2FsamN3ZG9Zb19ZUmRyZ1E?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schlaganfall (stroke)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schlaganfall (stroke). 18 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schlaganfall (stroke). 23 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Schlaganfall (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Schlaganfall (stroke)</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schlaganfall“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (23)
+
+### [Entzündungen: Der unterschätzte Auslöser von Herzinfarkt und Schlaganfall - Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEJKT0Jkd21RNGlCeXZ0V3VKSmI2UENyN0RoV1A0MkVMTmpHZHlld280aC1NSjUzR0pBNmphenZZQzZkQmp1WFYyaGwwT2Q5RFRmRVVReDJqTWRCTFZUNU1YejU5RFc0VWZOS1ozWllObWlHc1hlU2Q0QWY1RUJKWXFGZXBoRE5nMHAzeXdIaDRsdU9MRXc?oc=5)
+
+2026-12-15
+
+Quelle: [Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEJKT0Jkd21RNGlCeXZ0V3VKSmI2UENyN0RoV1A0MkVMTmpHZHlld280aC1NSjUzR0pBNmphenZZQzZkQmp1WFYyaGwwT2Q5RFRmRVVReDJqTWRCTFZUNU1YejU5RFc0VWZOS1ozWllObWlHc1hlU2Q0QWY1RUJKWXFGZXBoRE5nMHAzeXdIaDRsdU9MRXc?oc=5)
+
+---
+
+### [Onkel von Kaiser Naruhito in Klinik: Prinz Hitachi erlitt Hirninfarkt](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUdlamo0dkVWd1c2dWhZMmhyUTVWV3F5QmdIal9aOHYyVzBDa04tR0ZHb0NObUlNWmxvckZqbzJUcWM0VXVrekYtd0JrRzRPbGdOVjhJUktSWG5xSXkzZTZNejJJZXd3NExVOUNpWEdCQ2h1ZUJoUEtXanZvMXJpRnFmUkRpMEwxRUVOZ0l4SS1xdUprRm1remlWZHVEM2VmR2JYNlZDWmtCRnBUd1d2UEQyYmxYYWFQMFNtaQ?oc=5)
+
+2026-12-14
+
+Quelle: [GALA.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUdlamo0dkVWd1c2dWhZMmhyUTVWV3F5QmdIal9aOHYyVzBDa04tR0ZHb0NObUlNWmxvckZqbzJUcWM0VXVrekYtd0JrRzRPbGdOVjhJUktSWG5xSXkzZTZNejJJZXd3NExVOUNpWEdCQ2h1ZUJoUEtXanZvMXJpRnFmUkRpMEwxRUVOZ0l4SS1xdUprRm1remlWZHVEM2VmR2JYNlZDWmtCRnBUd1d2UEQyYmxYYWFQMFNtaQ?oc=5)
+
+---
+
+### [Königshaus in Sorge: Japanischer Prinz Hitachi befindet sich nach Schlaganfall im Krankenhaus](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUt3T29MQkw3Snp3SEhNcmpkOHdwVjBLcmF0aVM2aFV5Tkx1MG9VaHRkMUFIRkZnVHlsR2hKcFhJay1fMlJRbUttS2g5a3pFR1pjSkdyckJCQ2M4VjYteG1Kam9qWmstNGxMbWc5XzNlSTdYRlZUQjVYZW5oVFlFMlhsSENOcUt5ZEhocnVB?oc=5)
+
+2026-12-14
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUt3T29MQkw3Snp3SEhNcmpkOHdwVjBLcmF0aVM2aFV5Tkx1MG9VaHRkMUFIRkZnVHlsR2hKcFhJay1fMlJRbUttS2g5a3pFR1pjSkdyckJCQ2M4VjYteG1Kam9qWmstNGxMbWc5XzNlSTdYRlZUQjVYZW5oVFlFMlhsSENOcUt5ZEhocnVB?oc=5)
+
+---
+
+### [Sorge in Japan - Prinz Hitachi nach Hirninfarkt im Krankenhaus! - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5HYUU5dHloZmZzamFnVUJvcURSbzBlUExna0QwRnE5TXlkeEk3VzJtQjgwdERaWlA1Vnh1dzZ0QTBiZw?oc=5)
+
+2026-12-14
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5HYUU5dHloZmZzamFnVUJvcURSbzBlUExna0QwRnE5TXlkeEk3VzJtQjgwdERaWlA1Vnh1dzZ0QTBiZw?oc=5)
+
+---
+
+### [Schlaganfall: Japans Prinz Hitachi im Krankenhaus](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3NOeVJoaEdGUmNGSEJ5aVpLY1VRQUhKbUhPNnNybzFITUQ2YkkyS2xlekxJM1dDc2NWTzkxeEpRYm9hQ0VFLWVxMVdlX1ZYaWtOWVhjZU44SFU2NjhiYVpBc1kza0JIMmlUU1I5Z3dnbUhuV3N1S1BRb1U3SFJyU0VsQmdMOGN2SnRSZzB6TTZsMmVnREd3QjRjb1M?oc=5)
+
+2026-12-14
+
+Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3NOeVJoaEdGUmNGSEJ5aVpLY1VRQUhKbUhPNnNybzFITUQ2YkkyS2xlekxJM1dDc2NWTzkxeEpRYm9hQ0VFLWVxMVdlX1ZYaWtOWVhjZU44SFU2NjhiYVpBc1kza0JIMmlUU1I5Z3dnbUhuV3N1S1BRb1U3SFJyU0VsQmdMOGN2SnRSZzB6TTZsMmVnREd3QjRjb1M?oc=5)
+
+---
 
 ### [Selbst nach der entscheidenden „goldenen Stunde“ für die Genesung nach einem Schlaganfall besteht für Patienten noch die Chance, ihr Gehirn zu retten.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1dxam1jUjNaelB1blJjYmozWXR3ckltbGhSZ1FHVk1FS29sZTZKVmEteFNIWmk4ZDFPd2RwNVVaSzNFNmt2SFRhdTBldlItcFBXcF90ZWV6RjhnaWF5VjdRaGRxR3pzUS15TnBtVXVMd3E0VURaSXBmdkhiZDFiMGpfWmg0YU1sOXg0?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Onkologie (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Onkologie (cancer). 44 Beiträge, 21 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Onkologie (cancer). 47 Beiträge, 21 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Onkologie (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Onkologie (cancer)?">
-<strong>Onkologie (cancer)</strong> hat derzeit <strong>44 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
+<strong>Onkologie (cancer)</strong> hat derzeit <strong>47 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und 
 </ul>
 </div>
 
-## Verwandte Nachrichten (44)
+## Verwandte Nachrichten (47)
 
 ### [RRMM: BCMA-Therapien im ambulanten Einsatz - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjRGelJKNkxPeXlCNG1kcGlNMnlYYUlGS0d3cGpLak8zeTZIYWxmWG83czZRS3FhUW1MMUo3QVI5dkFxM3VsNTBGai12aUM3Sk1weVViSWppMHppbGUwUXpaUW9kMlE1WWFiMVdCZ2FPVThxczRjM0oyLTVMbzdnZFVXY18tdnJldUVmZXJLNGk?oc=5)
 
@@ -88,6 +88,14 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aH
 2026-12-15
 
 Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
+
+---
+
+### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
+
+2026-12-15
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
 
 ---
 
@@ -144,6 +152,22 @@ Quelle: [Neue Presse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSTBNN
 2026-12-14
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUxOR0pyalJPU1BXRlFtdlN3cDRxYS1WUHNKY1ZCdTNBaUNXZ0lpVXJzcWhaNVpvM1lWaUN2RndHXzlKUTg2Q0hoOV9BU2xKZGpOMXVaS3hxdDRDVFdFRmF3UTc1MWR2RmltbWwzLTlOMllfb1Qyc0lVSDVmWko0MVdkRTgzMkVHQksxU0RmaGpfZmEzUVVrOGc2X1RFRHljYzV3YVlXNDBueEhaLWtUMVNqbDlpQ0ZXV3pha0pxZzQtSQ?oc=5)
+
+---
+
+### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
+
+2026-12-14
+
+Quelle: [Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
+
+---
+
+### [Krebs: Sarah Kuttner zeigt ihre Chemotherapie öffentlich - AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
+
+2026-12-14
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
 
 ---
 

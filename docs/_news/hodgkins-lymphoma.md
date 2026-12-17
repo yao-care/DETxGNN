@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hodgkin-Lymphom (hodgkins lymphoma). 2 Beiträge, 9 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hodgkin-Lymphom (hodgkins lymphoma). 3 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hodgkin-Lymphom (hodgkins lymphoma)?">
-<strong>Hodgkin-Lymphom (hodgkins lymphoma)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+<strong>Hodgkin-Lymphom (hodgkins lymphoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hodgkin-Lymphom�
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
+
+2026-12-15
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
+
+---
 
 ### [Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
 
