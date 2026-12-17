@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Travoprost. 10 vorhergesagte Indikationen."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Travoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Travoprost?">
-<strong>Travoprost</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Travoprost</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Travoprost mit den
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li>lymphangiectasis</li>
-<li>idiopathic spontaneous coronary artery dissection</li>
+<li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 <li>hemangioendothelioma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen](https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Bezug: “SCAD” → vorhergesagte Indikation „idiopathic spontaneous coronary artery dissection“ (L5)</span>
+
+Quelle: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5)
+
+---
 
 ### [Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
 

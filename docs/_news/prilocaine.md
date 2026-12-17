@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Prilocaine. 10 vorhergesagte Indikationen."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Prilocaine?">
-<strong>Prilocaine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Prilocaine</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prilocaine mit den
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (8)
+
+### [„Mit Schnupfen sollte man sich von geschwächten Menschen fernhalten“ - NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTG9DQzBYYmhXM2x2WkR2bVJrOHExaV9OVmF2WHc1ZWhGZkdfaFpOVmc4bXB5ZWdFdDlidjM5T3ZJRFRCUnk3SWhJVUl6YlI1eklZUXkxVWRvWWp6d1ZzdDA1SDBPVzZvS3lVX290bWtEalNsaFlNdG5MZ3pjOTU3LVRwS0dnV3VXeEpxTkZ0TzlJZnpQWlRiSGlWY0F4TGRqYkRWUnl0OGtYRDl2TnMzanZkRFJCNlVhNEpoQVdka2l0MzhISVdGSG5sbHJvR21iQUpST3NHTDl0WndSN1Zz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → vorhergesagte Indikation „rhinitis“ (L5)</span>
+
+Quelle: [NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTG9DQzBYYmhXM2x2WkR2bVJrOHExaV9OVmF2WHc1ZWhGZkdfaFpOVmc4bXB5ZWdFdDlidjM5T3ZJRFRCUnk3SWhJVUl6YlI1eklZUXkxVWRvWWp6d1ZzdDA1SDBPVzZvS3lVX290bWtEalNsaFlNdG5MZ3pjOTU3LVRwS0dnV3VXeEpxTkZ0TzlJZnpQWlRiSGlWY0F4TGRqYkRWUnl0OGtYRDl2TnMzanZkRFJCNlVhNEpoQVdka2l0MzhISVdGSG5sbHJvR21iQUpST3NHTDl0WndSN1Zz?oc=5)
+
+---
+
+### [Husten, Schnupfen, Fieber: Darum sind gerade viele Menschen in Pforzheim krank](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWTg3WFRkNDlCU3k3bVFoTkN6UDctR0xSSnA5ZUhXV01mTzZVTzN1bUs4SnpIWnk1ZHVIY3hSbGRpU0dVTWtTcDRncm9TZVltTXhQZ3NHN0kzZjJfMl82RnBhYUNNODVIWWllV1JsWjlqemNjQ28zcDh2bm50YjUzaGhNb012MFR5UmNMYmZVaHN5RHF2UE40Yk9MdUd1RFdpbVpsYmRwZmtMVFZUYkVGUTFzTkx6VnZJRU14cjFmc1JWb3BhYWVFSElhejE4LVlGTkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → vorhergesagte Indikation „rhinitis“ (L5)</span>
+
+Quelle: [PZ-news.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWTg3WFRkNDlCU3k3bVFoTkN6UDctR0xSSnA5ZUhXV01mTzZVTzN1bUs4SnpIWnk1ZHVIY3hSbGRpU0dVTWtTcDRncm9TZVltTXhQZ3NHN0kzZjJfMl82RnBhYUNNODVIWWllV1JsWjlqemNjQ28zcDh2bm50YjUzaGhNb012MFR5UmNMYmZVaHN5RHF2UE40Yk9MdUd1RFdpbVpsYmRwZmtMVFZUYkVGUTFzTkx6VnZJRU14cjFmc1JWb3BhYWVFSElhejE4LVlGTkE?oc=5)
+
+---
 
 ### [Migräne während der Periode: Medikament beugt Attacken vor](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
 
@@ -51,6 +71,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prilocaine mit den
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
+
+### [Vom Schnupfen zum Attest: Krankenkassen-Apps ersparen den Weg zur Praxis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHo2aDZ3emRJNFpFM0VIUUJvcl9ObGNpRE1VTVNUWTQzSlM3UDBCUDhDS3dQaTcwdGNzSUNjdFYzTS1hZ3oxUVdJRGxwSnNmQ2lrNnhpQ1d0OFVfVHRvdmkwU0VRVjdRV2t4am5RYmdodm5NMmFpb0RqcWpPLVQtcEZkTGp0a2tETDhQYW11TGhyU1ZzcTMtenQ2dVFrTUNCRVNNVWFsT1U4UkJj?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → vorhergesagte Indikation „rhinitis“ (L5)</span>
+
+Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHo2aDZ3emRJNFpFM0VIUUJvcl9ObGNpRE1VTVNUWTQzSlM3UDBCUDhDS3dQaTcwdGNzSUNjdFYzTS1hZ3oxUVdJRGxwSnNmQ2lrNnhpQ1d0OFVfVHRvdmkwU0VRVjdRV2t4am5RYmdodm5NMmFpb0RqcWpPLVQtcEZkTGp0a2tETDhQYW11TGhyU1ZzcTMtenQ2dVFrTUNCRVNNVWFsT1U4UkJj?oc=5)
 
 ---
 

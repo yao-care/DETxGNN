@@ -3,24 +3,24 @@
     {
       "url": "/news/abatacept/",
       "title": "Nachrichten zu Abatacept",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/adalimumab/": [
     {
       "url": "/news/adalimumab/",
       "title": "Nachrichten zu Adalimumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/agomelatine/": [
@@ -109,12 +109,12 @@
     {
       "url": "/news/anakinra/",
       "title": "Nachrichten zu Anakinra",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/apixaban/": [
@@ -145,12 +145,12 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Nachrichten zu Aripiprazole",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/atosiban/": [
@@ -169,12 +169,12 @@
     {
       "url": "/news/baricitinib/",
       "title": "Nachrichten zu Baricitinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/benralizumab/": [
@@ -222,12 +222,17 @@
     {
       "url": "/news/bosentan/",
       "title": "Nachrichten zu Bosentan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -239,12 +244,12 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/eye-disease/",
@@ -349,6 +354,18 @@
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
       "count": 2
+    }
+  ],
+  "/drugs/carprofen/": [
+    {
+      "url": "/news/carprofen/",
+      "title": "Nachrichten zu Carprofen",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 1
     }
   ],
   "/drugs/cilastatin/": [
@@ -457,6 +474,18 @@
       "count": 50
     }
   ],
+  "/drugs/daptomycin/": [
+    {
+      "url": "/news/daptomycin/",
+      "title": "Nachrichten zu Daptomycin",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 1
+    }
+  ],
   "/drugs/darolutamide/": [
     {
       "url": "/news/darolutamide/",
@@ -514,12 +543,12 @@
     {
       "url": "/news/desloratadine/",
       "title": "Nachrichten zu Desloratadine",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/docetaxel/": [
@@ -550,12 +579,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nachrichten zu Dronedarone",
-      "count": 23
+      "count": 28
     },
     {
       "url": "/news/stroke/",
       "title": "Nachrichten zu Schlaganfall (stroke)",
-      "count": 23
+      "count": 28
     }
   ],
   "/drugs/duloxetine/": [
@@ -741,17 +770,17 @@
     {
       "url": "/news/etanercept/",
       "title": "Nachrichten zu Etanercept",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -782,6 +811,18 @@
     {
       "url": "/news/evolocumab/",
       "title": "Nachrichten zu Evolocumab",
+      "count": 1
+    }
+  ],
+  "/drugs/febuxostat/": [
+    {
+      "url": "/news/febuxostat/",
+      "title": "Nachrichten zu Febuxostat",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
       "count": 1
     }
   ],
@@ -912,12 +953,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Nachrichten zu Golimumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/granisetron/": [
@@ -1016,12 +1057,12 @@
     {
       "url": "/news/iloperidone/",
       "title": "Nachrichten zu Iloperidone",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/iloprost/": [
@@ -1141,16 +1182,16 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nachrichten zu Lacosamide",
-      "count": 5
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Nachrichten zu Tourette (tourette syndrome)",
-      "count": 2
+      "count": 10
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 7
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
       "count": 2
     },
     {
@@ -1221,12 +1262,12 @@
     {
       "url": "/news/leflunomide/",
       "title": "Nachrichten zu Leflunomide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/lenalidomide/": [
@@ -1257,41 +1298,41 @@
     {
       "url": "/news/linaclotide/",
       "title": "Nachrichten zu Linaclotide",
-      "count": 5
+      "count": 10
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
       "count": 3
-    },
-    {
-      "url": "/news/insomnia/",
-      "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 2
     }
   ],
   "/drugs/loxapine/": [
     {
       "url": "/news/loxapine/",
       "title": "Nachrichten zu Loxapine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/lurasidone/": [
     {
       "url": "/news/lurasidone/",
       "title": "Nachrichten zu Lurasidone",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/lurbinectedin/": [
@@ -1349,12 +1390,12 @@
     {
       "url": "/news/meloxicam/",
       "title": "Nachrichten zu Meloxicam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/memantine/": [
@@ -1443,22 +1484,22 @@
     {
       "url": "/news/methotrexate/",
       "title": "Nachrichten zu Methotrexate",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 4
+      "count": 7
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 3
-    },
-    {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
     }
   ],
   "/drugs/micafungin/": [
@@ -1489,12 +1530,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Nachrichten zu Midazolam",
-      "count": 3
+      "count": 8
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 2
+      "count": 7
     }
   ],
   "/drugs/miglustat/": [
@@ -1513,12 +1554,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Nachrichten zu Natalizumab",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -1583,12 +1624,12 @@
     {
       "url": "/news/olanzapine/",
       "title": "Nachrichten zu Olanzapine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
@@ -1600,12 +1641,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Nachrichten zu Omalizumab",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/dermatitis/",
@@ -1617,12 +1658,12 @@
     {
       "url": "/news/orbifloxacin/",
       "title": "Nachrichten zu Orbifloxacin",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nachrichten zu Herzerkrankung (heart disease)",
-      "count": 13
+      "title": "Nachrichten zu Herzinsuffizienz (heart disease)",
+      "count": 14
     }
   ],
   "/drugs/orlistat/": [
@@ -1653,12 +1694,12 @@
     {
       "url": "/news/paliperidone/",
       "title": "Nachrichten zu Paliperidone",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/palonosetron/": [
@@ -1771,7 +1812,7 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nachrichten zu Pitolisant",
-      "count": 35
+      "count": 40
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1781,7 +1822,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 2
+      "count": 7
     }
   ],
   "/drugs/prasugrel/": [
@@ -1834,12 +1875,12 @@
     {
       "url": "/news/prilocaine/",
       "title": "Nachrichten zu Prilocaine",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1868,12 +1909,12 @@
     {
       "url": "/news/pseudoephedrine/",
       "title": "Nachrichten zu Pseudoephedrine",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/rasagiline/": [
@@ -1933,29 +1974,29 @@
     {
       "url": "/news/remimazolam/",
       "title": "Nachrichten zu Remimazolam",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 2
+      "count": 7
     }
   ],
   "/drugs/risankizumab/": [
     {
       "url": "/news/risankizumab/",
       "title": "Nachrichten zu Risankizumab",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/dermatitis/",
@@ -1979,18 +2020,23 @@
     {
       "url": "/news/risperidone/",
       "title": "Nachrichten zu Risperidone",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/rivaroxaban/": [
     {
       "url": "/news/rivaroxaban/",
       "title": "Nachrichten zu Rivaroxaban",
+      "count": 2
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
       "count": 1
     },
     {
@@ -2015,7 +2061,7 @@
     {
       "url": "/news/ropinirole/",
       "title": "Nachrichten zu Ropinirole",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2023,21 +2069,21 @@
       "count": 33
     },
     {
+      "url": "/news/schizophrenia/",
+      "title": "Nachrichten zu Schizophrenie (schizophrenia)",
+      "count": 6
+    },
+    {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 5
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Nachrichten zu Rotigotine",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2045,14 +2091,14 @@
       "count": 33
     },
     {
+      "url": "/news/schizophrenia/",
+      "title": "Nachrichten zu Schizophrenie (schizophrenia)",
+      "count": 6
+    },
+    {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 5
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 4
     }
   ],
   "/drugs/safinamide/": [
@@ -2161,7 +2207,7 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nachrichten zu Solriamfetol",
-      "count": 37
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2169,13 +2215,13 @@
       "count": 33
     },
     {
-      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
-      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
-      "count": 2
-    },
-    {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 7
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
       "count": 2
     }
   ],
@@ -2236,12 +2282,12 @@
     {
       "url": "/news/tasimelteon/",
       "title": "Nachrichten zu Tasimelteon",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 2
+      "count": 7
     }
   ],
   "/drugs/telmisartan/": [
@@ -2306,24 +2352,24 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "Nachrichten zu Tildrakizumab",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/tocilizumab/": [
     {
       "url": "/news/tocilizumab/",
       "title": "Nachrichten zu Tocilizumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tocofersolan/": [
@@ -2388,12 +2434,17 @@
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
+    },
+    {
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "Nachrichten zu SCAD (idiopathic spontaneous coronary artery dissection)",
+      "count": 1
     }
   ],
   "/drugs/treprostinil/": [
@@ -2417,17 +2468,17 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
+      "count": 12
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
       "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 5
-    },
-    {
-      "url": "/news/insomnia/",
-      "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 2
     }
   ],
   "/drugs/tyrosine/": [
@@ -2446,29 +2497,29 @@
     {
       "url": "/news/upadacitinib/",
       "title": "Nachrichten zu Upadacitinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ustekinumab/": [
     {
       "url": "/news/ustekinumab/",
       "title": "Nachrichten zu Ustekinumab",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/dermatitis/",
@@ -2480,12 +2531,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nachrichten zu Herzerkrankung (heart disease)",
-      "count": 13
+      "title": "Nachrichten zu Herzinsuffizienz (heart disease)",
+      "count": 14
     },
     {
       "url": "/news/hypertension/",

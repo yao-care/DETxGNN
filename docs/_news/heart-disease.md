@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Herzerkrankung (heart disease)"
+title: "Nachrichten zu Herzinsuffizienz (heart disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Herzerkrankung (heart disease). 13 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 14 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-17
 ---
 
-# Nachrichten zu Herzerkrankung (heart disease)
+# Nachrichten zu Herzinsuffizienz (heart disease)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzerkrankung (heart disease)?">
-<strong>Herzerkrankung (heart disease)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzinsuffizienz (heart disease)?">
+<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzerkrankung“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzinsuffizienz“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzerkrankung“
 </ul>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (14)
+
+### [Langfristige Melatonin-Einnahme ist mit einem höheren Risiko für Herzinsuffizienz verbunden. - Gazeta Express](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0hLY3JwY0VVOVRaM3NHYUdXdHhpdTBzY09fZVo1T2FuZm50OWpkMWI5YXE2N1RWRjBNYUtXenpKRUpSVlYxRi1wcDdPT2ZCNmd0T3pyNFJlOExCa1dLOU81UUhtUzlXREdqa1JhZEZHcVdXVTR6Z0Qwby1uLXNZY2wxc0FVNjh4TWpPVmZId1NDVVJtekVnNkRxTHJHZjBnV0FBeXJsZ0VZNFZJQ08xYS1GQW1TcXNsWnBLZ2VnWDZBdzl5NHkzdUgzeWpwZGJqRE9HcUpSQQ?oc=5)
+
+2026-12-16
+
+Quelle: [Gazeta Express](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0hLY3JwY0VVOVRaM3NHYUdXdHhpdTBzY09fZVo1T2FuZm50OWpkMWI5YXE2N1RWRjBNYUtXenpKRUpSVlYxRi1wcDdPT2ZCNmd0T3pyNFJlOExCa1dLOU81UUhtUzlXREdqa1JhZEZHcVdXVTR6Z0Qwby1uLXNZY2wxc0FVNjh4TWpPVmZId1NDVVJtekVnNkRxTHJHZjBnV0FBeXJsZ0VZNFZJQ08xYS1GQW1TcXNsWnBLZ2VnWDZBdzl5NHkzdUgzeWpwZGJqRE9HcUpSQQ?oc=5)
+
+---
 
 ### [Wiener Neustadt: Neue Diagnostik für seltene Herzerkrankung - WN24 Wiener Neustadt News](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkk5ekRCZWU2VlMwZFFwdnJDR3J3bGtKclNWZlpYUnZMWWFzYnE1X0IwQnd1NFphaHEyZEJ6enUxUUpQcnQwMEpsU0FUY3YzVzZFZmtPUkRldzlkelVfbWpZS2s3RGY2Y3lpT3dFajVMSlo0dnFNUjJZWlk1MWRWNDZJTXN1LTR1UmM0WjNIRFFPVHdNVllvWmkxbEY2dw?oc=5)
 

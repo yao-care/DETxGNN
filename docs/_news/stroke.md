@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Schlaganfall (stroke)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schlaganfall (stroke). 23 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schlaganfall (stroke). 28 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/stroke/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Schlaganfall (stroke)</strong> hat derzeit <strong>28 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schlaganfall“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (28)
+
+### [Ein Mann aus Jerusalem verwechselte Buchstaben, als er bei einem Computerproblem um Hilfe bat – „Chatzipiti“ enthüllte, dass er einen Schlaganfall hatte. - Слободен печат](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYjRMalA1MXlIbnVXUkh2YjFyUmloM0piTml0alRqUEZrOGZBXy1HajRDd1QyWnEwNER1NTZOc3YxRXE0dk81MENEQ2hxYWJRdFZ5ei00bFlFWThIRXpyX0FHdHhzTlJVSkkzUW16c3pid2F3Tmk5dFl1cVJ6VzRhQ0lNS0tGaWhrY1VhZmJKUGF4UjRkODhoQ0VhM3A4WUx6LXYtNWtEYWN6eS1vbFB5OEM5UkhkTEpSSmZsNGJpVGNhaDRPNS1Xd0Z6azdEZXJ3em5SdzRsaGRyTjJ4QlF0WTIxVktSaGFCb2F1SmNn?oc=5)
+
+2026-12-17
+
+Quelle: [Слободен печат](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYjRMalA1MXlIbnVXUkh2YjFyUmloM0piTml0alRqUEZrOGZBXy1HajRDd1QyWnEwNER1NTZOc3YxRXE0dk81MENEQ2hxYWJRdFZ5ei00bFlFWThIRXpyX0FHdHhzTlJVSkkzUW16c3pid2F3Tmk5dFl1cVJ6VzRhQ0lNS0tGaWhrY1VhZmJKUGF4UjRkODhoQ0VhM3A4WUx6LXYtNWtEYWN6eS1vbFB5OEM5UkhkTEpSSmZsNGJpVGNhaDRPNS1Xd0Z6azdEZXJ3em5SdzRsaGRyTjJ4QlF0WTIxVktSaGFCb2F1SmNn?oc=5)
+
+---
+
+### [Die Kombination von traditioneller und moderner Medizin bei der Behandlung von Gicht und Schlaganfall.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
+
+2026-12-17
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
+
+---
+
+### [Mini-Schlaganfall erkannt: ChatGPT rettet 60-Jährigem wohl das Leben](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQU9na2F3bTN3M0llb1AtZTVnV1BQTjFSanpSZ0dPOVpqRUJ5U0c0TmVHdGxxdVd4eEp6cWdPRUJZWGd6OE94WlFiWFRYd1R6WXdDek04WnoxeW5JZ0I2RkdHZXZUWnZ3ZGdGZ1R6OA?oc=5)
+
+2026-12-16
+
+Quelle: [t3n](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQU9na2F3bTN3M0llb1AtZTVnV1BQTjFSanpSZ0dPOVpqRUJ5U0c0TmVHdGxxdVd4eEp6cWdPRUJZWGd6OE94WlFiWFRYd1R6WXdDek04WnoxeW5JZ0I2RkdHZXZUWnZ3ZGdGZ1R6OA?oc=5)
+
+---
+
+### [ChatGPT erkennt Mini-Schlaganfall bei 60-jährigem Nutzer - Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdzNneDR6dEtqdnFMUXNyeHJ2U2p2SG1nY0M0bFlOemN5YXZBVzNfc0tQRmZRcHBzV1ZiS05ESjNPU2Fkd1JOYmhJTl9mXzFucndTbjBSTHJDTWMwdnJMQWVnLU1xRGhJY2VVVHZwbFU5VlpJSWkyQ2FCRHJGOUNaUThPSkVydk9CMW5XMjJoelNjUXJqQnc2RXdQVi1VeGxrV3c?oc=5)
+
+2026-12-16
+
+Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdzNneDR6dEtqdnFMUXNyeHJ2U2p2SG1nY0M0bFlOemN5YXZBVzNfc0tQRmZRcHBzV1ZiS05ESjNPU2Fkd1JOYmhJTl9mXzFucndTbjBSTHJDTWMwdnJMQWVnLU1xRGhJY2VVVHZwbFU5VlpJSWkyQ2FCRHJGOUNaUThPSkVydk9CMW5XMjJoelNjUXJqQnc2RXdQVi1VeGxrV3c?oc=5)
+
+---
+
+### [Ein Schlaganfall veränderte das Leben von Bruno Pfeifer](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3d4LXpPUjBlUGlheWtwWTAzYWllbVZWbFhxdzNfc1p3c0MteTY4a214M3ZVMGV5dWR0UV8xcVQxUHhkbm5reXh5a1c2Z0dPQl94RzNILWJhUzdKWnM0LWt2OUIzdG1MVk9sbFJyMVhHaGYzUUNXZ3hvVjh0TUg2OHkxMUNuQ3RwN0F5cnI2eHFJUnRpdTQyMGI1cDVaZ2NjTFdhOTRNTVh1UEQ0?oc=5)
+
+2026-12-16
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3d4LXpPUjBlUGlheWtwWTAzYWllbVZWbFhxdzNfc1p3c0MteTY4a214M3ZVMGV5dWR0UV8xcVQxUHhkbm5reXh5a1c2Z0dPQl94RzNILWJhUzdKWnM0LWt2OUIzdG1MVk9sbFJyMVhHaGYzUUNXZ3hvVjh0TUg2OHkxMUNuQ3RwN0F5cnI2eHFJUnRpdTQyMGI1cDVaZ2NjTFdhOTRNTVh1UEQ0?oc=5)
+
+---
 
 ### [Entzündungen: Der unterschätzte Auslöser von Herzinfarkt und Schlaganfall - Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEJKT0Jkd21RNGlCeXZ0V3VKSmI2UENyN0RoV1A0MkVMTmpHZHlld280aC1NSjUzR0pBNmphenZZQzZkQmp1WFYyaGwwT2Q5RFRmRVVReDJqTWRCTFZUNU1YejU5RFc0VWZOS1ozWllObWlHc1hlU2Q0QWY1RUJKWXFGZXBoRE5nMHAzeXdIaDRsdU9MRXc?oc=5)
 

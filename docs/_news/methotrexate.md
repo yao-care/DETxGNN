@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methotrexate?">
-<strong>Methotrexate</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Methotrexate</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methotrexate mit d
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (12)
 
 ### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
 
@@ -48,6 +48,36 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methotrexate mit d
 <span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L5)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
+
+---
+
+### [Oruka Therapeutics Aktie springt um 22 Prozent: Eine Psoriasis-Spritze, die nur einmal im Jahr nötig sein könnte](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTZrQzlmelRSaFNFdGJHNVlKQXFYT05PcFpYZTJraDFnQ01NR0Frd29jZUIzblM3MDRWbzMxTHNwWDVDWktFajA2aVRmaFZEYTFUeWI4SFFVTTJWcDZkcTl6MlZmc19oUFFoeGxFMDNNYXppNVpVZHFERWdMWGpMQWQ1d0lxRmdhNEMzYmswVjBnNHhUR21vVnVfRmdxSXZfaHQxb3FlTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → ursprüngliche Indikation</span>
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTZrQzlmelRSaFNFdGJHNVlKQXFYT05PcFpYZTJraDFnQ01NR0Frd29jZUIzblM3MDRWbzMxTHNwWDVDWktFajA2aVRmaFZEYTFUeWI4SFFVTTJWcDZkcTl6MlZmc19oUFFoeGxFMDNNYXppNVpVZHFERWdMWGpMQWQ1d0lxRmdhNEMzYmswVjBnNHhUR21vVnVfRmdxSXZfaHQxb3FlTQ?oc=5)
+
+---
+
+### [Was die "Ernährungs-Docs" bei Schuppenflechte und Psoriasis arthritis raten](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaTlVRWJiZzhIVV91LXQ3N2NzcWxjeHg5bE4xMUFEa3BEdFBHSk5lM3BpbTRDMEFYdjAyYXVzdkt4d2Fad2FfNDBxRDczNnZNYnFYNXpweFEwNUo5enNFUl9sZ05faTQwUUFCSDBZWW10UWxrN21CQklqcTc1UEhuTlAyRzNBRmN1YnUzTXB3bDRZNktyU1hsYVBFaU4tTE84WjU4NQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation; “psoriasis” → ursprüngliche Indikation</span>
+
+Quelle: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaTlVRWJiZzhIVV91LXQ3N2NzcWxjeHg5bE4xMUFEa3BEdFBHSk5lM3BpbTRDMEFYdjAyYXVzdkt4d2Fad2FfNDBxRDczNnZNYnFYNXpweFEwNUo5enNFUl9sZ05faTQwUUFCSDBZWW10UWxrN21CQklqcTc1UEhuTlAyRzNBRmN1YnUzTXB3bDRZNktyU1hsYVBFaU4tTE84WjU4NQ?oc=5)
+
+---
+
+### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Schuppenflechte</span>
+
+<span class="news-basis">Bezug: “Schuppenflechte” → ursprüngliche Indikation</span>
+
+Quelle: [WELT](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
 
 ---
 

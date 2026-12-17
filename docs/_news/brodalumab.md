@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Brodalumab. 10 vorhergesagte Indikationen."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Brodalumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Brodalumab?">
-<strong>Brodalumab</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Brodalumab</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Brodalumab mit den
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (13)
+
+### [Oruka Therapeutics Aktie springt um 22 Prozent: Eine Psoriasis-Spritze, die nur einmal im Jahr nötig sein könnte](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTZrQzlmelRSaFNFdGJHNVlKQXFYT05PcFpYZTJraDFnQ01NR0Frd29jZUIzblM3MDRWbzMxTHNwWDVDWktFajA2aVRmaFZEYTFUeWI4SFFVTTJWcDZkcTl6MlZmc19oUFFoeGxFMDNNYXppNVpVZHFERWdMWGpMQWQ1d0lxRmdhNEMzYmswVjBnNHhUR21vVnVfRmdxSXZfaHQxb3FlTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → ursprüngliche Indikation</span>
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTZrQzlmelRSaFNFdGJHNVlKQXFYT05PcFpYZTJraDFnQ01NR0Frd29jZUIzblM3MDRWbzMxTHNwWDVDWktFajA2aVRmaFZEYTFUeWI4SFFVTTJWcDZkcTl6MlZmc19oUFFoeGxFMDNNYXppNVpVZHFERWdMWGpMQWQ1d0lxRmdhNEMzYmswVjBnNHhUR21vVnVfRmdxSXZfaHQxb3FlTQ?oc=5)
+
+---
+
+### [Was die "Ernährungs-Docs" bei Schuppenflechte und Psoriasis arthritis raten](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaTlVRWJiZzhIVV91LXQ3N2NzcWxjeHg5bE4xMUFEa3BEdFBHSk5lM3BpbTRDMEFYdjAyYXVzdkt4d2Fad2FfNDBxRDczNnZNYnFYNXpweFEwNUo5enNFUl9sZ05faTQwUUFCSDBZWW10UWxrN21CQklqcTc1UEhuTlAyRzNBRmN1YnUzTXB3bDRZNktyU1hsYVBFaU4tTE84WjU4NQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → ursprüngliche Indikation</span>
+
+Quelle: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaTlVRWJiZzhIVV91LXQ3N2NzcWxjeHg5bE4xMUFEa3BEdFBHSk5lM3BpbTRDMEFYdjAyYXVzdkt4d2Fad2FfNDBxRDczNnZNYnFYNXpweFEwNUo5enNFUl9sZ05faTQwUUFCSDBZWW10UWxrN21CQklqcTc1UEhuTlAyRzNBRmN1YnUzTXB3bDRZNktyU1hsYVBFaU4tTE84WjU4NQ?oc=5)
+
+---
+
+### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Schuppenflechte</span>
+
+<span class="news-basis">Bezug: “Schuppenflechte” → ursprüngliche Indikation</span>
+
+Quelle: [WELT](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
+
+---
 
 ### [Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5)
 
