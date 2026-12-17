@@ -1,486 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-17T06:36:12.964130+00:00",
-  "count": 32,
+  "fetched_at": "2026-12-17T13:46:20.484499+00:00",
+  "count": 0,
   "queries": [
-    "Steißbeinhypermobilität",
-    "Steißbeinschmerzen",
-    "Stielwarze",
-    "Stiff-Man-Syndrom",
-    "Stiff-Person-Syndrom",
-    "Stimmbandpolyp",
-    "Stimmlippenpolyp",
-    "Stirnhöhlenpolyp",
-    "Storage-Pool-Defekt",
-    "Storage-Pool-Erkrankung",
-    "Strongyloidose",
-    "Syndrom der unruhigen Beine",
-    "Syringom",
-    "TFE3-Nierenzellkarzinom",
-    "TNF-Rezeptor-assoziiertes periodisches Syndrom",
-    "TRAPS",
-    "Tay-Sachs-Krankheit",
-    "Tay-Sachs-Syndrom",
-    "Tendinosis calcarea",
-    "Testotoxikose",
-    "Thrombopenie",
-    "Thrombophilie",
-    "Thrombozytopenie",
-    "Thrombozytopenie durch Immunzerstörung",
-    "Tourette",
-    "Tourette-Syndrom",
-    "Trachealstenose",
-    "Transaldolase-Mangel",
-    "Translokationsnierenzellkarzinom",
-    "Trichotillomanie",
-    "Trigeminusneurinom",
-    "Trigeminusschwannom",
-    "Trockenes Auge",
-    "Trockenes-Auge-Syndrom",
-    "Truncus-coeliacus-Kompressionssyndrom",
-    "Tränendrüsenprolaps",
-    "Tubargravidität",
-    "Tumor",
-    "Turner-Syndrom",
-    "Typhus",
-    "Typhus abdominalis",
-    "Ulcus duodeni",
-    "Ulerythema ophryogenes",
-    "Ulkuskrankheit",
-    "Ullrich-Turner-Syndrom",
-    "Ureaplasma-Urethritis",
-    "Ureter-Tuberkulose",
-    "Urogenitaltuberkulose",
-    "Urothelkarzinom",
-    "Urothelkarzinom der prostatischen Harnröhre",
-    "Vaginalmykose",
-    "Varikose",
-    "Varizen",
-    "Varizenblutung",
-    "Venookklusive Lebererkrankung",
-    "Ventrikelseptumaneurysma",
-    "Ventrikelseptumdefekt",
-    "Vibrio-Infektion",
-    "Vibrionen-Infektion",
-    "Viszerale Kalziphylaxie"
+    "Folliculitis decalvans",
+    "Follikuläres Lymphom",
+    "GPI-Mangel",
+    "Galaktosämie",
+    "Gallereflux",
+    "Gastrin-Sekretionsstörung",
+    "Gastroparese",
+    "Gaucher-Krankheit",
+    "Gebärmutterband-Adenokarzinom",
+    "Gebärmutterpolyp",
+    "Gebärmutterpolypen",
+    "Gehirnblutung",
+    "Gehörgangsentzündung",
+    "Gehörgangspolyp",
+    "Gelenkempyem",
+    "Gelenkinfektion",
+    "Gelenkverschleiß",
+    "Gerstenkorn",
+    "Gestose",
+    "Gicht",
+    "Gingivafibromatose",
+    "Gingivale Fibromatose",
+    "Glanzmann-Thrombasthenie",
+    "Glaskörperabhebung",
+    "Glaskörperablösung",
+    "Glaukom",
+    "Glaukomanfall",
+    "Globoidzell-Leukodystrophie",
+    "Glossodynie",
+    "Glottis-Plattenepithelkarzinom",
+    "Glucosephosphatisomerase-Mangel",
+    "Glykogenose",
+    "Glykogenose Typ 1",
+    "Glykogenspeicherkrankheit",
+    "Grauer Star im Alter",
+    "Grindflechte",
+    "Griscelli-Syndrom",
+    "Grüner Star",
+    "Gürtelrose am Auge",
+    "HER2-positiver Brustkrebs",
+    "HER2-positives Mammakarzinom",
+    "HIV-Infektion",
+    "Haarausfall",
+    "Haarzellleukämie",
+    "Harnblasenkarzinom",
+    "Harnblasenkrebs",
+    "Harnblasentumor",
+    "Harnleitertuberkulose",
+    "Harnstoffzyklusdefekt",
+    "Harnstoffzyklusstörung",
+    "Harnwegsinfekt",
+    "Harnwegsinfektion",
+    "Hautentzündung",
+    "HbSC-Krankheit",
+    "Heiner-Syndrom",
+    "Heparin-Cofaktor-2-Mangel",
+    "Hepatische Porphyrie",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C"
   ],
-  "failed": 2,
-  "news": [
-    {
-      "id": "369d53fd0c23",
-      "title": "Musik-Ikone: Dokumentarfilm über Céline Dion bekommt Fortsetzung - inSüdthüringen",
-      "published": "2026-12-16T21:00:33+00:00",
-      "summary": "Musik-Ikone: Dokumentarfilm über Céline Dion bekommt Fortsetzung&nbsp;&nbsp;inSüdthüringen",
-      "sources": [
-        {
-          "name": "inSüdthüringen",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZklrUGtRQ3E0c3N5MmVMLVpiTzhWZkdWSzdMZkxhbmZraHkzTmNiWGw5Y3EwWDl5N1ZEVTNtSWRfdUVTQlR2YmpfanRsRjJhd1NTeWF0RENEeXJIdDBlTXBUTkk0amJ1NTJKRWZNT1YwMC1mdWJDd3oydFRKRUQ3SmlBQURCdS0yU2ZDRENkSUJNYmpxQU5uTVdaVzFiejlTek9vekR2VTNDN0tveGUzUjFuTGVDckowYnRadVZTZFZqLTE0cHVkV0RVX1J2ZVJGMFRGaERYWWhCMVdMLXc?oc=5"
-        }
-      ],
-      "query": "Stiff-Person-Syndrom"
-    },
-    {
-      "id": "955c5111df93",
-      "title": "Dokumentarfilm über Céline Dion bekommt Fortsetzung - Radio Essen",
-      "published": "2026-12-16T20:56:00+00:00",
-      "summary": "Dokumentarfilm über Céline Dion bekommt Fortsetzung&nbsp;&nbsp;Radio Essen",
-      "sources": [
-        {
-          "name": "Radio Essen",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUJPeTQ4SnZiSUZMVlJHYUtGbTdxQlFxaUpsVkQ2d2cyYTNpN3RnYThzRWFTRjJOMDVxandCTTk0cVVKR21fSUltV3hjN3hwQ21jZ3Fad2ZvdHJzM3RpR1VqMW5mS0xaZUl2WUUzOEtyYjFnQTRab1RqUDZYWjJUV1dkbDdXOGhaU0l2aWc1cUpGVW83dk5MN2JaNA?oc=5"
-        }
-      ],
-      "query": "Stiff-Person-Syndrom"
-    },
-    {
-      "id": "0b7083fbf8a1",
-      "title": "Kyverna Therapeutics: Aktie legt nach FDA-Annahme des Zulassungsantrags für Stiff-Person-Syndrom zu - Investing.com",
-      "published": "2026-12-15T16:51:00+00:00",
-      "summary": "Kyverna Therapeutics: Aktie legt nach FDA-Annahme des Zulassungsantrags für Stiff-Person-Syndrom zu&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWW1kXy1MMUZlYXBnMDNYU3cyT3kyLUp2cWVUNmlvTEdUdDNqU0tBd3cyWks5bFZkcjVrMUVaQ1k4R1hYLXM4ZFFSLWhDM2VKenJpRU80VDVqNnRQcmhnNTNId0EwaURVOEcya0hPbEJpcjV4NGp4TC03SER0dVpoY1JKS0JKNXJ0YlZqbG1XUTVQdmVRZ0I5Q0E1X01Sd2FNM3BGWEE3VlFhaHhOMmtWMEFqLWtoMG1UU09aZnpBcXBCVmZ0UDM1X2EwZ0RHSmc5ZHlkZ2dFSllidGJ4Z0todnREWEtWQQ?oc=5"
-        }
-      ],
-      "query": "Stiff-Person-Syndrom"
-    },
-    {
-      "id": "05bffb34d83c",
-      "title": "Path of Exile 2 kündigt erste große Anpassungen nach dem 1.0 Release an - Cerealkillerz",
-      "published": "2026-12-16T15:23:04+00:00",
-      "summary": "Path of Exile 2 kündigt erste große Anpassungen nach dem 1.0 Release an&nbsp;&nbsp;Cerealkillerz",
-      "sources": [
-        {
-          "name": "Cerealkillerz",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTFjaHg5OEJPOUUxYnpBSUpZRElIdEdVTHRLOHRUVF9JRDhWNXJGT0Vrcm85RzFrTVJkQlN1SjdYY2VYclpEbmQ5T2dGRXE0b0k2aWxCRzhjeU52X2p3XzRFNmpCSXpEZWxNbUFKNmZiNGNBMVBtMDVreF9pamNfOUVJMjBjZ2xUTTRpQlhvVnBJbUtuYVdmUy04VVpnNTYtSHc?oc=5"
-        }
-      ],
-      "query": "TRAPS"
-    },
-    {
-      "id": "7d10dccaade8",
-      "title": "Adobe Crash: JETZT kaufen oder Falle? + 5 Tipps gegen Value-Traps - Investing.com Deutsch",
-      "published": "2026-12-14T06:11:00+00:00",
-      "summary": "Adobe Crash: JETZT kaufen oder Falle? + 5 Tipps gegen Value-Traps&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGdoUUhpdmNqSWdMWWh6aUNtbWdTanFEWWtOaXV5cTFqWTczTTM4MmRCcTJ6OXNCN1MxLXlMczdwb1YzQzZfd0p5NlNpVFRnLURJX09EbnRkZkdWX0toU24xai1VMXFwaEtOM1FNby0zQnZEY3V3YW1vSlVHSDdvMmlXUTVsNGpzRUpZZ2c1aEEtM1ZWWU1mY2JxbFQ0TmF2YURiOGczRkU?oc=5"
-        }
-      ],
-      "query": "TRAPS"
-    },
-    {
-      "id": "2931a70bf5cd",
-      "title": "Medizinische Genetik - Liv Hospital",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Medizinische Genetik&nbsp;&nbsp;Liv Hospital",
-      "sources": [
-        {
-          "name": "Liv Hospital",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56LXNZbnJaU0RBYkNYMm10aUo2Sm93ZGxlazNBNXZCMHA0RlpydHhSNW5ETS1NdjE4Ql9jdWlOU0JFNWdhb1luUlE0SWxSS1d3dzh1Ml91S3lsRFU?oc=5"
-        }
-      ],
-      "query": "Tay-Sachs-Krankheit"
-    },
-    {
-      "id": "3cfcdef19d88",
-      "title": "Novartis – Pelabresib zeigt Langzeitnutzen - Nau",
-      "published": "2026-12-14T14:50:33+00:00",
-      "summary": "Novartis – Pelabresib zeigt Langzeitnutzen&nbsp;&nbsp;Nau",
-      "sources": [
-        {
-          "name": "Nau",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObDB5bDdfWGd3NC04Y1JEWFJ3ZEtMTkZybUlEUExJMDZEQ1NpZjNOSnFqLWJ3WTloQWRRaXRibGlpSjYyWVFoNE9xNzNVSVBzc01MQ2NnWHJKczRQM01FbFpvaFNfWXZUWlNybDFOTm9sb3d0YWx3WkF2aDdLTnJBcUtpNE5KblYteTV2Wg?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "cacb4daa02ce",
-      "title": "Novartis Aktie: EMA hat den Pelabresib-Antrag auf dem Tisch - Börse Express",
-      "published": "2026-12-14T04:04:06+00:00",
-      "summary": "Novartis Aktie: EMA hat den Pelabresib-Antrag auf dem Tisch&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHdnaDZsaDhKYmY4Z0VWTjltMlBjcmFaSEtZUE5SQUwwX2JxWmw5X1RtTkVyeHV2d3dsS0ZScnZod0tmZ2g3dDc3UUZGb0hvRGVEMGpRYjU0WHR1MEdZbHJjQ1ZTQmRxOE9SYzlCOXM0SkxuUEhESnRaMTByVUF3OHI3MUZGOXNubkpsTERlOGZVcjhuc3JKR1U3alNBRVJSVE1wYWJTbzE3MVl1MmVz?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "bac8e11d3336",
-      "title": "Über 33 Millionen VND wurden zur Unterstützung einer Mutter und ihres Neugeborenen in schwierigen Lebenslagen bereitgestellt. - Vietnam.vn",
-      "published": "2026-12-14T03:05:15+00:00",
-      "summary": "Über 33 Millionen VND wurden zur Unterstützung einer Mutter und ihres Neugeborenen in schwierigen Lebenslagen bereitgestellt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGZoSWZyY2hnREl2VVdGMk9TNUtZOFJmQ1pvZThyTDByazV1MUdsTWI1WTNJQ2lQSjA4VGEzS0NQcHZqOWJydThDdzlLYUJpT29jbEh2NjdENmFYbV9LMDVfdEdQcEpxOS1QMXctYXBNTmVEb1dLQk1LWXVYZFQwdzFHYnR5dlVoRU1UYUpJN1U1dw?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "a9d0f7ffc45d",
-      "title": "Cristiano Ronaldo: Ich lasse mich nicht tätowieren, weil ich regelmäßig Blut spende - 懂球帝",
-      "published": "2026-12-11T22:59:00+00:00",
-      "summary": "Cristiano Ronaldo: Ich lasse mich nicht tätowieren, weil ich regelmäßig Blut spende&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MUXdrTjdXMm4xTmtQcVJSNG1IbWx6VnZTbjRtUEtVc2FjS0hVSFg3WUFzXy1aRmdsOXh4Vlc2eHlscWdUNGp3NUtUTnd2UTdiblJEZlhaaw?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "8ccf83d93c22",
-      "title": "Vincent will Meer (Tragikomödie): Dienstag, 22.12., 12:15, Silverline - tele.at",
-      "published": "2026-12-16T10:46:16+00:00",
-      "summary": "Vincent will Meer (Tragikomödie): Dienstag, 22.12., 12:15, Silverline&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15RDNpMzFwdUFGN0tyU2hST2FFSGpvMkx2dWhsakZpSFhKRVJOSWt0WUNsbEZjeVBubTZjUHpQZjlZTlh3NG1YNEZDbGowRXQzNWFRVlRmM1Z6cDk5QTFlbllSNEtWc0xiS2Y0WGkwRnVtUjB5?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "a6c9b1cf1cd6",
-      "title": "Verflucht normal im Dietrich-Theater Neu-Ulm - www.cineplex.de",
-      "published": "2026-12-16T07:41:54+00:00",
-      "summary": "Verflucht normal im Dietrich-Theater Neu-Ulm&nbsp;&nbsp;www.cineplex.de",
-      "sources": [
-        {
-          "name": "www.cineplex.de",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43V3EyVVZrSHJJSkE3VlRlbTVqOVhlWkI4eFpxa0dGcnBsQ3dqaV9pcXR2aEwyOW5DQTNGVlU3NWRIUXFZbWlJQWp6SVFHS2FpbHk5OF9XLWZOQ3VtejhfS3ItSWdleDk3Mk5PcjlHZWhOUG9aUnNfMFN4Vi0?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "890634a08487",
-      "title": "30 Pro­zent der Groß­el­tern be­treu­en re­gel­mä­ßig En­kel­kin­der - Die Rheinpfalz",
-      "published": "2026-12-15T09:51:00+00:00",
-      "summary": "30 Pro­zent der Groß­el­tern be­treu­en re­gel­mä­ßig En­kel­kin­der&nbsp;&nbsp;Die Rheinpfalz",
-      "sources": [
-        {
-          "name": "Die Rheinpfalz",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3JxQnBKMWxFVHZVem1ZSzF5RUU5VEZPMzdNOFAzVlBWUzNLVkNVZEtIcmZZQXktY3prR3BxSVVTa2hIMDl3Zy1RWTJMV2t4UUNJZVhXY3JQYlVBN21yWE5GazRtQ1lPVkFGMnVZN2pNUEZOZWdMTm5iN1ZvQk95UzlNQXgwby03a0hmZFZ0aVZOMmwwNWZ6TV9COFM0OE1TbFQwQ1VKZEdpSFlMVy1fZ2xCdVMzbUl2TW9mQXJYbFdxLWNVaWFEb0h6aTV6cDdR?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "69721086515b",
-      "title": "Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“ - Die Rheinpfalz",
-      "published": "2026-12-15T04:00:00+00:00",
-      "summary": "Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“&nbsp;&nbsp;Die Rheinpfalz",
-      "sources": [
-        {
-          "name": "Die Rheinpfalz",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "30d22870539b",
-      "title": "Früherer Celtics-Reporter Greg Dickerson mit 55 Jahren gestorben - 懂球帝",
-      "published": "2026-12-10T19:07:00+00:00",
-      "summary": "Früherer Celtics-Reporter Greg Dickerson mit 55 Jahren gestorben&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oaWV0aTdvc1lCYTNkcm5UUFRHcWNHRG94dFQ1cVNuVFZEdGpQc1ZjWUZCaGQtNzg5djRJN2RPVUItNXZsdHJ3eFk4YktGeDg?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "b3b328d9b865",
-      "title": "Früherer Celtics-Reporter Greg Dickerson mit 55 Jahren gestorben - 懂球帝",
-      "published": "2026-12-10T19:07:00+00:00",
-      "summary": "Früherer Celtics-Reporter Greg Dickerson mit 55 Jahren gestorben&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80cGZxUUJwVFJ4SU9NQWFmUHBudFotYTMyWVlQX2taODhkRVpCMWVKV3hyZ0VYVTN1OEhZbnlVamhLWUtuZEJKMVlrazllUlE?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "d8126f3d2183",
-      "title": "Die Sängerin Phuong My Chi wurde bei den Vietnam iContent Awards 2026 geehrt. - Vietnam.vn",
-      "published": "2026-12-12T05:58:09+00:00",
-      "summary": "Die Sängerin Phuong My Chi wurde bei den Vietnam iContent Awards 2026 geehrt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNkpkU3BrTWNDYU5SMWVDbTBNMDhmYVB1WnNNZ0JQSDBKYlhGeU1TRS1hWmR6cmplZ1laQktXeUVULWsxLWZTWXB5TFRNUnpTZXFvb3JKb053c2FHeVRweG93LTdKQWJVQ29kWm1IcTB2TnpxR21ja3pKeWRLcXZqYldtTkFTT1VpVjBTOE0yTGdGVS10TFpIYg?oc=5"
-        }
-      ],
-      "query": "Tourette-Syndrom"
-    },
-    {
-      "id": "f42f217508ad",
-      "title": "Früherer Celtics-Reporter Greg Dickerson mit 55 Jahren gestorben - 懂球帝",
-      "published": "2026-12-10T19:07:00+00:00",
-      "summary": "Früherer Celtics-Reporter Greg Dickerson mit 55 Jahren gestorben&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TaXBBa2hHWkR1c1hhXzdjTU1oaW0xNC1FVEpFTXFQNGtUaVhMSEt0MjhlS0gtRVdWdnR5LWc3UzcxM0VGakpScnJwLVlsb1E?oc=5"
-        }
-      ],
-      "query": "Tourette-Syndrom"
-    },
-    {
-      "id": "14045d5b06b4",
-      "title": "Rettung eines 6 Monate alten Kindes mit einem geplatzten Lebertumor. - Vietnam.vn",
-      "published": "2026-12-17T05:01:31+00:00",
-      "summary": "Rettung eines 6 Monate alten Kindes mit einem geplatzten Lebertumor.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2eXZ3QS1mTEJhYlppSFBmN3JudXpSZnlhYnFxNlI5MmdQV183UjRDRHY5SDZlQVVUSXpFbHJRa2VVYWRrUFhXamQ2YkMxTlV6dS1ycG5FNFd1VEd6ZWNkeGlldDgxZG5nOFZqSTlDSzVVOXNKTHRJ?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "1c0183d8c5f4",
-      "title": "Ein fast 10 cm großer Lebertumor platzte im Bauchraum und rettete so einen 6 Monate alten Jungen vor dem sicheren Tod. - Vietnam.vn",
-      "published": "2026-12-17T01:55:48+00:00",
-      "summary": "Ein fast 10 cm großer Lebertumor platzte im Bauchraum und rettete so einen 6 Monate alten Jungen vor dem sicheren Tod.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3BHcEN5Q1d0aGxvVXBBUVN4LXZnYlZaM1Rxc3BUc0R3OFNXeUhyRVZwV043OHFUSUI5NzZhMmJPWkRsbkI0REVBZFIyaWtYZWRybzNLcFEwOUlJamFBd0pjT3ByMW0zbVRYc0hNOHQ1ajlOeDMyNFhfbTdEa2ZuOGVmRDJFUVUzOG94bFk0MVk5VDZ1UjVfag?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "a2a6e2653342",
-      "title": "Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND. - Vietnam.vn",
-      "published": "2026-12-16T23:00:37+00:00",
-      "summary": "Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "93f031e18648",
-      "title": "Doskozils Arzt über Krebs: „Schreckliche Gewissheit“ - weekend.at",
-      "published": "2026-12-16T14:38:20+00:00",
-      "summary": "Doskozils Arzt über Krebs: „Schreckliche Gewissheit“&nbsp;&nbsp;weekend.at",
-      "sources": [
-        {
-          "name": "weekend.at",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHZvZHZLTkFocnlTTnhoOVkwdFI3WUZBOExuWWdwMTRIb1diVXc1OVpTVGJwZVpMM0REVVlKaV9ZZ0FTR25RcVJrR0JHVHZPUGhMM1ZtZzUyUnBoOXc4QXMtNUp1Zk5hczk0eXhmMzdjRVlJc3lRY1h3bllaU0ZGRjAzTFN0aWNQcnlR?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "6a4854d593d7",
-      "title": "Doskozils Krebs: Tumor offenbar binnen drei Monaten aggressiver geworden - exxpress",
-      "published": "2026-12-16T14:18:50+00:00",
-      "summary": "Doskozils Krebs: Tumor offenbar binnen drei Monaten aggressiver geworden&nbsp;&nbsp;exxpress",
-      "sources": [
-        {
-          "name": "exxpress",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "e0e19cff6862",
-      "title": "Roch kämpft seit mehreren Jahren gegen einen seltenen Tumor! HILF MIT! - Cancer Fighters",
-      "published": "2026-12-16T14:17:57+00:00",
-      "summary": "Roch kämpft seit mehreren Jahren gegen einen seltenen Tumor! HILF MIT!&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcDZXNnNLbXJ5a1BtblV3VzAxMUNzRUtNWWFGU0FGSUkzc2tjbzRuSkpQR0d4TV9xTWlKOEdpSHFQTC1XZkZEcmVLZzhZTTRaUkUyT3N2dmFQeTBNaWRTLXBfMlBrVVk?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "da0b782884e6",
-      "title": "Krebserkrankung im Rachenraum: Doskozil bekommt Strahlentherapie - Der Standard",
-      "published": "2026-12-16T14:13:00+00:00",
-      "summary": "Krebserkrankung im Rachenraum: Doskozil bekommt Strahlentherapie&nbsp;&nbsp;Der Standard",
-      "sources": [
-        {
-          "name": "Der Standard",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVTQ2bFNPZzRYM1dmTFpORDJybW5NOFdNcV82a1MxMHJwZXhzaGxRWERMcmZaak1oaHBZWnJHV1dSbC0wSldZVnJJVFVjN2FxbEJvVlUzR3RvaHFaSGJUeUNfTkZLbHVjTmZEMW9ncFlPV0c0R3laVENXOTJaVjRoUVhPQjFYNWVQUDlQbWR3YWRjRnUzTThtWnJfRl9aYlNWTGM4dmstbkN2ZUJralFzOQ?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "5660125b9881",
-      "title": "Unerwarteter Rückschlag: Hans Peter Doskozil benötigt Strahlentherapie - Kleine Zeitung",
-      "published": "2026-12-16T14:05:01+00:00",
-      "summary": "Unerwarteter Rückschlag: Hans Peter Doskozil benötigt Strahlentherapie&nbsp;&nbsp;Kleine Zeitung",
-      "sources": [
-        {
-          "name": "Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOREoyOFVERm1rbjgtN1A1YXIwM0ozOWpVNWpSSkRTbEJheVhjeVVNOEhXZmg1Z2ZWdjB3YUUyb1RLckphX0NtNVlrRTFkV0czSDVZTjg5ZTVVZXp0VTRrN21odGpnUy1SaGxrZldRWExpZlhhXzBTcXYxeldZSHJXazFFM2NRZkdlS1M4SFJOUzlQbXBxbGR3RFk0ODc0YTllRGpRdlNBY2VoZ2l6XzN2S3lfclBNNXFw?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "03fd1872f525",
-      "title": "Neue Therapie gegen weißen Hautkrebs: Wie vielversprechend sind diese Medikamente? - SWR",
-      "published": "2026-12-16T13:57:53+00:00",
-      "summary": "Neue Therapie gegen weißen Hautkrebs: Wie vielversprechend sind diese Medikamente?&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRVdiZEJaZWMwQ1V2TlZzSFNEbGt4Tms2NDVvdDFMLUJIUFhtR0xoQXNhemlmbjJ6aWtLeUxIZG1SY01ORjFPRUgycG5LSVB1MnRPdEtldTRKMWg3LVlQLUhtb01vdkhzU3VRVnpLd2pJWEpoNkVWMC1BNDFvXzZRckVuMVdLQWx3WXk4SFR6NXlqVVF5M081VjFHN1JNRWc0UmMyM1JQMWdPeW9Pdmk3SGxOT09mMU1UOUw3MTcxNndra2xKQWdiaVdTWUF2UFBObktz?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "76b303b1d097",
-      "title": "Vinmec nutzt 3D-Positionierungstechnologie und „Radar“, um Patienten mit Hirntumoren zu helfen, ihre Stimme wiederzuerlangen. - Vietnam.vn",
-      "published": "2026-12-16T13:43:40+00:00",
-      "summary": "Vinmec nutzt 3D-Positionierungstechnologie und „Radar“, um Patienten mit Hirntumoren zu helfen, ihre Stimme wiederzuerlangen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaW0xb2hUZzJaNzltZml6WXRMOWZCWXR3U0N2RlBLaFQzNEthdHV0T0J6cXcwQ21feF9tWmlXQ3hxSXFCa3JabVdkOWxGZU8xY0xiNG5weXdlc19icmVPN0tuQXdNVlZWcVJXeVI5cmhobzhJbkl0aDc1UzlFbzJYNy1XSGJyTkh6SFp2XzdlSW5zOXVnaDI2MFpZX2dXWUYzZllFSTdaRmlDdzFWdkxr?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "e725e364d9d1",
-      "title": "Kulturgeschichte der Medizin: Stadtmuseum Andernach zeigt neue Sonderausstellung - Blick aktuell",
-      "published": "2026-12-16T07:34:00+00:00",
-      "summary": "Kulturgeschichte der Medizin: Stadtmuseum Andernach zeigt neue Sonderausstellung&nbsp;&nbsp;Blick aktuell",
-      "sources": [
-        {
-          "name": "Blick aktuell",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHE4TnpkYWYtWTUwOXRtSkMxVm5sWTJVeFdEWTRYQ2dheUFyNXNoVXRwRnFpQWNSRE1xWXVVVmFPbzJ1X3FzVmZkNmhSbHVHbHZWQWVYSDBMemV0c2huVEJtVkUtNVhOM3pxVlRPM2hNemtiRk1GQzNLY1I2X2VsbnVaNE1NbERfMktPam1nWUx4NjZfbmdqQzV0eWxacWc2M0ZLSHlGNWRIVHVkdHRraTlMY21GanEzR3VIT1NMVzhkOE1TOENHQ2J3?oc=5"
-        }
-      ],
-      "query": "Typhus"
-    },
-    {
-      "id": "06142acecfdc",
-      "title": "Von Typhus-Not zum Klinikverbund: Wie sich das Ludmillenstift Meppen in 175 Jahren entwickelt hat - noz.de",
-      "published": "2026-12-15T17:11:00+00:00",
-      "summary": "Von Typhus-Not zum Klinikverbund: Wie sich das Ludmillenstift Meppen in 175 Jahren entwickelt hat&nbsp;&nbsp;noz.de",
-      "sources": [
-        {
-          "name": "noz.de",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVRyYXVnbXNfbUpXV2dTU1k5QXN3c2hCVW5GUnF0WlpwWmhScnNKM2VWUGlrUlFmLTBRX01iUnJkX3RDMl9IN0dOdGFmZnhYemtOZ0NvLTJab1FCSzBjZkVyOHRhQUlReDdsdlBUaktrU001dEtFVE1oc1JqQWMtYWR2b09ySnVUN2ZhQ1ZaWGtyUUg0Znd6MllEUHZyODVNUy1SSEJiYl93VEpM?oc=5"
-        }
-      ],
-      "query": "Typhus"
-    },
-    {
-      "id": "2e750c2e902b",
-      "title": "Tsutsugamushi-Fieber: Fälle bei Reiserückkehrern - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-15T05:00:00+00:00",
-      "summary": "Tsutsugamushi-Fieber: Fälle bei Reiserückkehrern&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
-      "sources": [
-        {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSnN5cndLX2I5NUNJVjg4bk9ZemluaGlhaTBTX2RPVWNMNjhRa3gtTjY5eUNsNGRJdV9RQ3o0Um9UWklaQ0ctX0ZSWEhtMVgxWlE2eTMxemZ4ZnZ6Y19fdFg5UFF1QmRDVm1nZlIyb1dSX2NQQUtiSVoySWcwUWg1bE1RTHBfa1BrdFM2ZUJ2R1IxZ1hMcW1lV2VB?oc=5"
-        }
-      ],
-      "query": "Typhus"
-    },
-    {
-      "id": "f27509be7719",
-      "title": "Neues Verfahren zur Varizenbehandlung in M-V. | Die Techniker - Presse & Politik - Techniker Krankenkasse",
-      "published": "2026-12-15T23:00:00+00:00",
-      "summary": "Neues Verfahren zur Varizenbehandlung in M-V. | Die Techniker - Presse & Politik&nbsp;&nbsp;Techniker Krankenkasse",
-      "sources": [
-        {
-          "name": "Techniker Krankenkasse",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2ZHZVhRNk9La1JldU8yLThKMUZuUmVxZGYxSWJ4c0ZxMW9DMzljNXBySlI5bHNqYkEtdlctZjR5S0NRcjE4c2RCa05qYjMtNkI4Wl96WlVBT3hhWGs3Y3oxd1VEUzJkek9JbEZhcXZMeHUySWpOX20wUVYwQ04wbkpoeGtNbmt2cTUwR2pZbHZ4YWNuNTZJNUVfaHh1WFpVd1l0M2szeGVnM1BUVVlyQ1ItSG12cGRUSXNHY1ZweC1LUlNZYkVPWTRodHE?oc=5"
-        }
-      ],
-      "query": "Varizen"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }
