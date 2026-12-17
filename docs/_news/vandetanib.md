@@ -44,6 +44,46 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanib mit den
 
 ## Verwandte Nachrichten (50)
 
+### [Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
+
+---
+
+### [Doskozils Arzt über Krebs: „Schreckliche Gewissheit“](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHZvZHZLTkFocnlTTnhoOVkwdFI3WUZBOExuWWdwMTRIb1diVXc1OVpTVGJwZVpMM0REVVlKaV9ZZ0FTR25RcVJrR0JHVHZPUGhMM1ZtZzUyUnBoOXc4QXMtNUp1Zk5hczk0eXhmMzdjRVlJc3lRY1h3bllaU0ZGRjAzTFN0aWNQcnlR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHZvZHZLTkFocnlTTnhoOVkwdFI3WUZBOExuWWdwMTRIb1diVXc1OVpTVGJwZVpMM0REVVlKaV9ZZ0FTR25RcVJrR0JHVHZPUGhMM1ZtZzUyUnBoOXc4QXMtNUp1Zk5hczk0eXhmMzdjRVlJc3lRY1h3bllaU0ZGRjAzTFN0aWNQcnlR?oc=5)
+
+---
+
+### [Doskozils Krebs: Tumor offenbar binnen drei Monaten aggressiver geworden](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [exxpress](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5)
+
+---
+
+### [Roch kämpft seit mehreren Jahren gegen einen seltenen Tumor! HILF MIT! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcDZXNnNLbXJ5a1BtblV3VzAxMUNzRUtNWWFGU0FGSUkzc2tjbzRuSkpQR0d4TV9xTWlKOEdpSHFQTC1XZkZEcmVLZzhZTTRaUkUyT3N2dmFQeTBNaWRTLXBfMlBrVVk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcDZXNnNLbXJ5a1BtblV3VzAxMUNzRUtNWWFGU0FGSUkzc2tjbzRuSkpQR0d4TV9xTWlKOEdpSHFQTC1XZkZEcmVLZzhZTTRaUkUyT3N2dmFQeTBNaWRTLXBfMlBrVVk?oc=5)
+
+---
+
 ### [RRMM: BCMA-Therapien im ambulanten Einsatz - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjRGelJKNkxPeXlCNG1kcGlNMnlYYUlGS0d3cGpLak8zeTZIYWxmWG83czZRS3FhUW1MMUo3QVI5dkFxM3VsNTBGai12aUM3Sk1weVViSWppMHppbGUwUXpaUW9kMlE1WWFiMVdCZ2FPVThxczRjM0oyLTVMbzdnZFVXY18tdnJldUVmZXJLNGk?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Onkologie</span>
@@ -501,46 +541,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
-
----
-
-### ["Glück im Unglück": Ex-Bayern-Profi Manfred Bender an Krebs erkrankt](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGhRam03NkFXTXg2b1lkZk1fNlhtYi1vUjB6TS11XzZHSWpuQ0s0T2xmU0hwc05nX1BsRi1EeG5wTjE5YWZjY1RWSGoxTnViUl8zVW9KWG41RlNhanNndkdqR084TDFUVWxfb1QyeDBBVUloQzZ1S0VfbjU4SlRBN0FpVEh5R0hNX0JERGJTckJINTZRTW55QzNsaG0wSW81c2RCYksza3hucGRqMXAyVmoxU3RwWUdNQUsteVpHa0pXUDBFb1E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [T-Online](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGhRam03NkFXTXg2b1lkZk1fNlhtYi1vUjB6TS11XzZHSWpuQ0s0T2xmU0hwc05nX1BsRi1EeG5wTjE5YWZjY1RWSGoxTnViUl8zVW9KWG41RlNhanNndkdqR084TDFUVWxfb1QyeDBBVUloQzZ1S0VfbjU4SlRBN0FpVEh5R0hNX0JERGJTckJINTZRTW55QzNsaG0wSW81c2RCYksza3hucGRqMXAyVmoxU3RwWUdNQUsteVpHa0pXUDBFb1E?oc=5)
-
----
-
-### [Krebs durch Infektionen auf Zypern: Diese sechs Erreger stehen damit in Verbindung](https://news.google.com/rss/articles/CBMifkFVX3lxTFAydjRsdUY4QUIwTXVfU1gxVE9qdnJoYkxvNDVmT19VSTNqMksxYzMtYUtKRXVpWmFkSXdxeG1JdG1zN2JGcFE3X2FZOEJkejM2eG5BZ0xXU1lpLWNVR0hxU1U2QW8wRG5Mc3lwaGZaekN3RllWOWFGUkJEM3ZwUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [GRland](https://news.google.com/rss/articles/CBMifkFVX3lxTFAydjRsdUY4QUIwTXVfU1gxVE9qdnJoYkxvNDVmT19VSTNqMksxYzMtYUtKRXVpWmFkSXdxeG1JdG1zN2JGcFE3X2FZOEJkejM2eG5BZ0xXU1lpLWNVR0hxU1U2QW8wRG5Mc3lwaGZaekN3RllWOWFGUkJEM3ZwUQ?oc=5)
-
----
-
-### [Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5)
-
----
-
-### [Reaktion nach schwerer Krebs-Diagnose von Dieter Nuhr: ARD streicht den angesetzten Jahresrückblick](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
 
 ---
 

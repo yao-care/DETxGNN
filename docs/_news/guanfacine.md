@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Guanfacine. 7 vorhergesagte Indikationen."
 permalink: /news/guanfacine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Guanfacine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Guanfacine?">
-<strong>Guanfacine</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Guanfacine</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Guanfacine mit den
 <p><a href="{{ '/drugs/guanfacine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“ - Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
+
+Quelle: [Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
+
+---
 
 ### [Restless Legs: Warum der Eisenwert wichtig ist](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
 

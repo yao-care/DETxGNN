@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Venetoclax?">
-<strong>Venetoclax</strong> hat derzeit <strong>49 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Venetoclax</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Venetoclax mit den
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (49)
+## Verwandte Nachrichten (50)
+
+### [Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
+
+---
+
+### [Doskozils Arzt über Krebs: „Schreckliche Gewissheit“](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHZvZHZLTkFocnlTTnhoOVkwdFI3WUZBOExuWWdwMTRIb1diVXc1OVpTVGJwZVpMM0REVVlKaV9ZZ0FTR25RcVJrR0JHVHZPUGhMM1ZtZzUyUnBoOXc4QXMtNUp1Zk5hczk0eXhmMzdjRVlJc3lRY1h3bllaU0ZGRjAzTFN0aWNQcnlR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHZvZHZLTkFocnlTTnhoOVkwdFI3WUZBOExuWWdwMTRIb1diVXc1OVpTVGJwZVpMM0REVVlKaV9ZZ0FTR25RcVJrR0JHVHZPUGhMM1ZtZzUyUnBoOXc4QXMtNUp1Zk5hczk0eXhmMzdjRVlJc3lRY1h3bllaU0ZGRjAzTFN0aWNQcnlR?oc=5)
+
+---
+
+### [Doskozils Krebs: Tumor offenbar binnen drei Monaten aggressiver geworden](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [exxpress](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5)
+
+---
+
+### [Roch kämpft seit mehreren Jahren gegen einen seltenen Tumor! HILF MIT! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcDZXNnNLbXJ5a1BtblV3VzAxMUNzRUtNWWFGU0FGSUkzc2tjbzRuSkpQR0d4TV9xTWlKOEdpSHFQTC1XZkZEcmVLZzhZTTRaUkUyT3N2dmFQeTBNaWRTLXBfMlBrVVk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcDZXNnNLbXJ5a1BtblV3VzAxMUNzRUtNWWFGU0FGSUkzc2tjbzRuSkpQR0d4TV9xTWlKOEdpSHFQTC1XZkZEcmVLZzhZTTRaUkUyT3N2dmFQeTBNaWRTLXBfMlBrVVk?oc=5)
+
+---
 
 ### [RRMM: BCMA-Therapien im ambulanten Einsatz - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjRGelJKNkxPeXlCNG1kcGlNMnlYYUlGS0d3cGpLak8zeTZIYWxmWG83czZRS3FhUW1MMUo3QVI5dkFxM3VsNTBGai12aUM3Sk1weVViSWppMHppbGUwUXpaUW9kMlE1WWFiMVdCZ2FPVThxczRjM0oyLTVMbzdnZFVXY18tdnJldUVmZXJLNGk?oc=5)
 
@@ -497,36 +537,6 @@ Quelle: [GRland](https://news.google.com/rss/articles/CBMifkFVX3lxTFAydjRsdUY4QU
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5)
-
----
-
-### [Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Hodgkin-Lymphom</span>
-
-<span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L5)</span>
-
-Quelle: [RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
-
----
-
-### [Reaktion nach schwerer Krebs-Diagnose von Dieter Nuhr: ARD streicht den angesetzten Jahresrückblick](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
-
----
-
-### [Fortschritte in der urologischen Onkologie: Kongress am San Raffaele - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0t4Zll0OEp5RnlOVTRUY1VxZEZiNUdnTDhqb2lMaXdZeGpaUzJGNmVydF9HNjJrcWVrVkxLcWVlV1FzWGVZTHFUX3NESGJDb3lHZ0xieVBid1h1clk3V3JjYjd6S3VsV0ZEUGpwSkxMeEsxc3JkeGF1OFlBcS00anNDQkpTeVFMWEJrczFFcDRQS3g4cFBSV1AwTjlrY1pVYlJnRnZpSzNQNWs50gGyAUFVX3lxTE9LeUFzRFR0NmpaTWVPTlFaTzd1d0w1WUtPZ2wxZzZwMUJST2h3UFJFZkF5WS13aFdyaXRwRHI4Mm9TeDRBUmVoaHM0RUZSU1ZxbG84Y1RhbmlaLWlFS2tyTzg0Q291SzZQM182UHE4RTI2RzFQRG93N1VHcWZfcjAxcDl2OWtUa19ZS2NCUFhGVFNscE4wYmROX1VDSHVXOWJGb2FsamN3ZG9Zb19ZUmRyZ1E?oc=5)
-
-2026-11-26 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0t4Zll0OEp5RnlOVTRUY1VxZEZiNUdnTDhqb2lMaXdZeGpaUzJGNmVydF9HNjJrcWVrVkxLcWVlV1FzWGVZTHFUX3NESGJDb3lHZ0xieVBid1h1clk3V3JjYjd6S3VsV0ZEUGpwSkxMeEsxc3JkeGF1OFlBcS00anNDQkpTeVFMWEJrczFFcDRQS3g4cFBSV1AwTjlrY1pVYlJnRnZpSzNQNWs50gGyAUFVX3lxTE9LeUFzRFR0NmpaTWVPTlFaTzd1d0w1WUtPZ2wxZzZwMUJST2h3UFJFZkF5WS13aFdyaXRwRHI4Mm9TeDRBUmVoaHM0RUZSU1ZxbG84Y1RhbmlaLWlFS2tyTzg0Q291SzZQM182UHE4RTI2RzFQRG93N1VHcWZfcjAxcDl2OWtUa19ZS2NCUFhGVFNscE4wYmROX1VDSHVXOWJGb2FsamN3ZG9Zb19ZUmRyZ1E?oc=5)
 
 ---
 

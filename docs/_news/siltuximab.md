@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Siltuximab. 8 vorhergesagte Indikationen."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Siltuximab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Siltuximab?">
-<strong>Siltuximab</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Siltuximab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Siltuximab mit den
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Adobe Crash: JETZT kaufen oder Falle? + 5 Tipps gegen Value-Traps - Investing.com Deutsch](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGdoUUhpdmNqSWdMWWh6aUNtbWdTanFEWWtOaXV5cTFqWTczTTM4MmRCcTJ6OXNCN1MxLXlMczdwb1YzQzZfd0p5NlNpVFRnLURJX09EbnRkZkdWX0toU24xai1VMXFwaEtOM1FNby0zQnZEY3V3YW1vSlVHSDdvMmlXUTVsNGpzRUpZZ2c1aEEtM1ZWWU1mY2JxbFQ0TmF2YURiOGczRkU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Bezug: “TRAPS” → vorhergesagte Indikation „autosomal dominant familial periodic fever“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGdoUUhpdmNqSWdMWWh6aUNtbWdTanFEWWtOaXV5cTFqWTczTTM4MmRCcTJ6OXNCN1MxLXlMczdwb1YzQzZfd0p5NlNpVFRnLURJX09EbnRkZkdWX0toU24xai1VMXFwaEtOM1FNby0zQnZEY3V3YW1vSlVHSDdvMmlXUTVsNGpzRUpZZ2c1aEEtM1ZWWU1mY2JxbFQ0TmF2YURiOGczRkU?oc=5)
+
+---
 
 ### [5 Traps Ryan Murphy's Glee Reboot Has To Avoid](https://news.google.com/rss/articles/CBMiakFVX3lxTE5CWnNDTkthZDBtSC1DOUVSYmxYV2dTelRDdEY2WE4yektLRFNJVVhVamkzSGxpdUxfODlGbzBUSUR1WkhITFJGZkFUXzdsOS1aYVVycllvMXZ1UXppS1EtTlVhN283eVVZQkE?oc=5)
 
