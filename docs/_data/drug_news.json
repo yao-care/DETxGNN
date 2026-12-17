@@ -88,6 +88,18 @@
       "count": 1
     }
   ],
+  "/drugs/amifampridine/": [
+    {
+      "url": "/news/amifampridine/",
+      "title": "Nachrichten zu Amifampridine",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 1
+    }
+  ],
   "/drugs/amlodipine/": [
     {
       "url": "/news/amlodipine/",
@@ -205,7 +217,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
@@ -216,6 +228,11 @@
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 1
     }
   ],
   "/drugs/bosentan/": [
@@ -1236,6 +1253,18 @@
       "count": 4
     }
   ],
+  "/drugs/latanoprost/": [
+    {
+      "url": "/news/latanoprost/",
+      "title": "Nachrichten zu Latanoprost",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 1
+    }
+  ],
   "/drugs/ledipasvir/": [
     {
       "url": "/news/ledipasvir/",
@@ -2049,12 +2078,17 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
       "count": 7
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 1
     }
   ],
   "/drugs/ropinirole/": [
@@ -2434,7 +2468,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
@@ -2444,6 +2478,11 @@
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
       "title": "Nachrichten zu SCAD (idiopathic spontaneous coronary artery dissection)",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 1
     }
   ],

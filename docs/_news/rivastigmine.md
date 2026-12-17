@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigmine. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigmine?">
-<strong>Rivastigmine</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigmine</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
 
 ### [Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5)
 
@@ -52,6 +52,16 @@ Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDN
 <span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
 
 Quelle: [aktien.news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzRCVUs0T1oxa2pPanpsQ2FQTXlyekNaWG43RGk3Qkc2MUx4SkNxVmduZzlVUXMzS0ZldWotRGZfN2s1eXQ2ckttN1d4NFVTUFllYlNlRVNCUl9valp3aGRXQnAtYTN6dmNPSGN1dUxkSWU1VVFiSXRNQU1yRVpveldyc3lkQkZrdFYtaEN0a2UxRGhKd1E?oc=5)
+
+---
+
+### [Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
 
 ---
 
