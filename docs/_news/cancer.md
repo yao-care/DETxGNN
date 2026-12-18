@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 21 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Krebs (cancer)
@@ -50,6 +50,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+2026-12-17
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+---
 
 ### [Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
 
@@ -203,19 +211,19 @@ Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEU
 
 ---
 
-### [Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
-2026-12-11
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
----
-
 ### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
 
 2026-12-11
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
+
+---
+
+### [Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
+
+2026-12-11
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
 
 ---
 
@@ -440,14 +448,6 @@ Quelle: [GRland](https://news.google.com/rss/articles/CBMifkFVX3lxTFAydjRsdUY4QU
 2026-11-30
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5)
-
----
-
-### [Reaktion nach schwerer Krebs-Diagnose von Dieter Nuhr: ARD streicht den angesetzten Jahresrückblick](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
-
-2026-11-29
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMiswFBVV95cUxObHNJWDltMG45OTJGdm5ZN0xKUGxINTNJbWl6RmVUNnZwazg0WHJCNUlXRnd2UGlWTlVMZE5sdUlRZ0U0UjlPUzdNMVlsZDVqdGcyNk1LdmZVVFdCRXhtWnZxRDhXcEU3WmRKeWJOMGl3SkJzcktxOXRfX2NqbzBMUTRWR2Q1d0hPVmhmSW5pbDZhY3lkd05hUWxwVnJUUS1mREZFeXM1dlpibjg0ZkxoaU1vZw?oc=5)
 
 ---
 

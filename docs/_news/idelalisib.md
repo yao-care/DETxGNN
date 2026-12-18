@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Idelalisib. 6 vorhergesagte Indikationen."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Idelalisib
@@ -39,6 +39,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Idelalisib mit den
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+---
 
 ### [Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
 
@@ -240,16 +250,6 @@ Quelle: [News.de](https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaV
 
 ---
 
-### [Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
----
-
 ### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cancer</span>
@@ -257,6 +257,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfL
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
+
+---
+
+### [Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [T-Online](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGhRam03NkFXTXg2b1lkZk1fNlhtYi1vUjB6TS11XzZHSWpuQ0s0T2xmU0hwc05nX1BsRi1EeG5wTjE5YWZjY1RWSGoxTnViUl8zVW9KWG41RlNhanNndkdqR084TDFUVWxfb1QyeDBBVUloQzZ1S0VfbjU4SlRBN0FpVEh5R0hNX0JERGJTckJINTZRTW55QzNsaG0wSW81c2RCYksza3hucGRqMXAyVmoxU3RwWUdNQUsteVpHa0pXUDBFb1E?oc=5)
-
----
-
-### [Krebs durch Infektionen auf Zypern: Diese sechs Erreger stehen damit in Verbindung](https://news.google.com/rss/articles/CBMifkFVX3lxTFAydjRsdUY4QUIwTXVfU1gxVE9qdnJoYkxvNDVmT19VSTNqMksxYzMtYUtKRXVpWmFkSXdxeG1JdG1zN2JGcFE3X2FZOEJkejM2eG5BZ0xXU1lpLWNVR0hxU1U2QW8wRG5Mc3lwaGZaekN3RllWOWFGUkJEM3ZwUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [GRland](https://news.google.com/rss/articles/CBMifkFVX3lxTFAydjRsdUY4QUIwTXVfU1gxVE9qdnJoYkxvNDVmT19VSTNqMksxYzMtYUtKRXVpWmFkSXdxeG1JdG1zN2JGcFE3X2FZOEJkejM2eG5BZ0xXU1lpLWNVR0hxU1U2QW8wRG5Mc3lwaGZaekN3RllWOWFGUkJEM3ZwUQ?oc=5)
 
 ---
 

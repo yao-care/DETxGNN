@@ -525,6 +525,11 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/daunorubicin/": [
@@ -578,6 +583,11 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/doxorubicin/": [
@@ -590,6 +600,11 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/dronedarone/": [
@@ -632,12 +647,17 @@
     {
       "url": "/news/duvelisib/",
       "title": "Nachrichten zu Duvelisib",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 3
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -1571,12 +1591,12 @@
     {
       "url": "/news/miglustat/",
       "title": "Nachrichten zu Miglustat",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
       "title": "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/natalizumab/": [
@@ -2169,6 +2189,18 @@
       "count": 1
     }
   ],
+  "/drugs/serine/": [
+    {
+      "url": "/news/serine/",
+      "title": "Nachrichten zu Serine",
+      "count": 1
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "Nachrichten zu Darmverschluss (intestinal obstruction)",
+      "count": 1
+    }
+  ],
   "/drugs/sevoflurane/": [
     {
       "url": "/news/sevoflurane/",
@@ -2659,6 +2691,11 @@
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 3
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/vildagliptin/": [
@@ -2717,6 +2754,18 @@
       "url": "/news/pyelonephritis/",
       "title": "Nachrichten zu Nierenbeckenentzündung (pyelonephritis)",
       "count": 1
+    }
+  ],
+  "/drugs/zanubrutinib/": [
+    {
+      "url": "/news/zanubrutinib/",
+      "title": "Nachrichten zu Zanubrutinib",
+      "count": 2
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/ziconotide/": [
