@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ibuprofen. 7 vorhergesagte Indikationen."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Ibuprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ibuprofen?">
-<strong>Ibuprofen</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Ibuprofen</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ibuprofen mit den 
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Wer Ibuprofen einnimmt, sollte diese neuen Warnhinweise im Beipackzettel kennen](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTVlDS2lMSndoYkRHU2hPSHdKOThKVzEyazF2bW01RHczRk5RNEFVRmY1YW43dlhYNXNuOWdzeFN6S3ZjSXdKRE9HVEoxY1FiS0JtOHBoT3VULVlnb1UtMElDWkJOb3RHQmpTeXo2LUZ4UXViSmlZeWVTR201dzBzYTJlYjJnTk1hU1FlNlBhZjV1dk1FYzBnR3pwei1RdHdLWno3X29qRktPcUl3V1BhXzhWZEVwVnVvRUZ5emlFMHZHVGpMQ0NiVXVYTS1GMnBKQjZ4MXE0OHN2c1d3Qklqd2FNVUtiaFJxSDJVZDJUcEVSa19ST1M4?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ibuprofen</span>
+
+<span class="news-basis">Bezug: “ibuprofen” → die Meldung nennt dieses Arzneimittel</span>
+
+Quelle: [CHIP](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTVlDS2lMSndoYkRHU2hPSHdKOThKVzEyazF2bW01RHczRk5RNEFVRmY1YW43dlhYNXNuOWdzeFN6S3ZjSXdKRE9HVEoxY1FiS0JtOHBoT3VULVlnb1UtMElDWkJOb3RHQmpTeXo2LUZ4UXViSmlZeWVTR201dzBzYTJlYjJnTk1hU1FlNlBhZjV1dk1FYzBnR3pwei1RdHdLWno3X29qRktPcUl3V1BhXzhWZEVwVnVvRUZ5emlFMHZHVGpMQ0NiVXVYTS1GMnBKQjZ4MXE0OHN2c1d3Qklqd2FNVUtiaFJxSDJVZDJUcEVSa19ST1M4?oc=5)
+
+---
 
 ### [Wegen schwerwiegender Nebenwirkungen: Ibuprofen muss neue Warnhinweise im Beipackzettel aufführen](https://news.google.com/rss/articles/CBMikAJBVV95cUxNUUVkbXBBekR0cVppa3JjYkN1a21KaWJ4Qm5WQmxFZ1Y1NUoycFRsdWV5TDVSS3d5Q3RNOFBhcTBJM2ZTbXdNWHJvVDhiUzZwUjNnN1pGVFhoOTNDZEZEOVAtVzluTDFJVG8zM3Iyd3lOczdyaE5KUktpUTk0LW5qdWhjaFh5Vkh3UWFBWHhEV1lKbC12OTh1NGlyVVFMQzBpMDZ6Tk9SWjRyXzFZQUtHcTd1YUNYSk5CZEM1UXl3b09XaHlIQ0tESXRCOFNwLV9zZEdrQWpxYzJNcVFrYXBDVTFQV1IxSkR4QXU5Z2lrX3VIYXloZC1rNjh6MkVYNFVTcHBhc0FCTl9tdWVsTW8xdQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pembrolizumab. 9 vorhergesagte Indikationen."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Pembrolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pembrolizumab?">
-<strong>Pembrolizumab</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Pembrolizumab</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pembrolizumab mit 
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Krebsüberlebensrate in Italien verbessert sich: Warum trotzdem mehr Melanom-Fälle auftreten - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → ursprüngliche Indikation</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5)
+
+---
 
 ### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
 

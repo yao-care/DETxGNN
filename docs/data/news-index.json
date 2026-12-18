@@ -1,32 +1,287 @@
 {
-  "generated": "2026-12-18T08:46:43.167497+00:00",
-  "count": 315,
+  "generated": "2026-12-18T10:01:51.236048+00:00",
+  "count": 319,
   "news": [
     {
-      "id": "e5f2098a9383",
-      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
-      "published": "2026-12-16T19:25:10+00:00",
+      "id": "680cec942063",
+      "title": "Torsten Sträter über Krebserkrankung: \"Deine Wünsche werden kleiner, wenn du schlimm Krebs hast\"",
+      "published": "2026-12-18T08:16:28+00:00",
       "sources": [
         {
-          "name": "Tages-Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5"
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "Reizdarm",
+          "name": "cancer",
+          "keyword": "Krebs",
           "related_drugs": [
             {
-              "slug": "glucagon",
-              "name": "Glucagon",
-              "url": "/drugs/glucagon/"
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
             },
             {
-              "slug": "imidacloprid",
-              "name": "Imidacloprid",
-              "url": "/drugs/imidacloprid/"
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ac84ee8de67",
+      "title": "Wer Ibuprofen einnimmt, sollte diese neuen Warnhinweise im Beipackzettel kennen",
+      "published": "2026-12-18T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTVlDS2lMSndoYkRHU2hPSHdKOThKVzEyazF2bW01RHczRk5RNEFVRmY1YW43dlhYNXNuOWdzeFN6S3ZjSXdKRE9HVEoxY1FiS0JtOHBoT3VULVlnb1UtMElDWkJOb3RHQmpTeXo2LUZ4UXViSmlZeWVTR201dzBzYTJlYjJnTk1hU1FlNlBhZjV1dk1FYzBnR3pwei1RdHdLWno3X29qRktPcUl3V1BhXzhWZEVwVnVvRUZ5emlFMHZHVGpMQ0NiVXVYTS1GMnBKQjZ4MXE0OHN2c1d3Qklqd2FNVUtiaFJxSDJVZDJUcEVSa19ST1M4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "9fb17e20d203",
+      "title": "Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau",
+      "published": "2026-12-17T14:35:00+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd9420243398",
+      "title": "Krebsüberlebensrate in Italien verbessert sich: Warum trotzdem mehr Melanom-Fälle auftreten - Frankfurter Rundschau",
+      "published": "2026-12-17T14:19:13+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
             }
           ]
         }
@@ -118,45 +373,75 @@
       ]
     },
     {
-      "id": "f28c5212b9e2",
-      "title": "Wegen schwerwiegender Nebenwirkungen: Ibuprofen muss neue Warnhinweise im Beipackzettel aufführen",
-      "published": "2026-12-15T11:15:00+00:00",
+      "id": "69721086515b",
+      "title": "Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“ - Die Rheinpfalz",
+      "published": "2026-12-15T04:00:00+00:00",
       "sources": [
         {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUUVkbXBBekR0cVppa3JjYkN1a21KaWJ4Qm5WQmxFZ1Y1NUoycFRsdWV5TDVSS3d5Q3RNOFBhcTBJM2ZTbXdNWHJvVDhiUzZwUjNnN1pGVFhoOTNDZEZEOVAtVzluTDFJVG8zM3Iyd3lOczdyaE5KUktpUTk0LW5qdWhjaFh5Vkh3UWFBWHhEV1lKbC12OTh1NGlyVVFMQzBpMDZ6Tk9SWjRyXzFZQUtHcTd1YUNYSk5CZEM1UXl3b09XaHlIQ0tESXRCOFNwLV9zZEdrQWpxYzJNcVFrYXBDVTFQV1IxSkR4QXU5Z2lrX3VIYXloZC1rNjh6MkVYNFVTcHBhc0FCTl9tdWVsTW8xdQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ibuprofen",
-          "name": "Ibuprofen",
-          "slug": "ibuprofen",
-          "url": "/drugs/ibuprofen/"
-        }
-      ]
-    },
-    {
-      "id": "9c42cd1eb2cb",
-      "title": "Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt.",
-      "published": "2026-12-14T08:02:30+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDgwZF94S2I1cTNST0lCdGRWYTFuSGZabjFGRTFtbkZWRTJLY1puMEZmTDBMVk1TMzUtMmx1ZXNHQkVPb0UwUVVHVTlzWWVCdGF5YU5XczRfMHpRMVBOX0JfMVE1SGY1SU9WMUpoUzR0TExMOVFuZlBUVWlrWnFhT0RlWWhGRnEyMnEwLWwyTndJLWozVTlKNDFR?oc=5"
+          "name": "Die Rheinpfalz",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "Pankreatitis",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
           "related_drugs": [
             {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d10dccaade8",
+      "title": "Adobe Crash: JETZT kaufen oder Falle? + 5 Tipps gegen Value-Traps - Investing.com Deutsch",
+      "published": "2026-12-14T06:11:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGdoUUhpdmNqSWdMWWh6aUNtbWdTanFEWWtOaXV5cTFqWTczTTM4MmRCcTJ6OXNCN1MxLXlMczdwb1YzQzZfd0p5NlNpVFRnLURJX09EbnRkZkdWX0toU24xai1VMXFwaEtOM1FNby0zQnZEY3V3YW1vSlVHSDdvMmlXUTVsNGpzRUpZZ2c1aEEtM1ZWWU1mY2JxbFQ0TmF2YURiOGczRkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant familial periodic fever",
+          "keyword": "TRAPS",
+          "related_drugs": [
+            {
+              "slug": "siltuximab",
+              "name": "Siltuximab",
+              "url": "/drugs/siltuximab/"
             }
           ]
         }
@@ -207,6 +492,81 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5f2098a9383",
+      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
+      "published": "2026-12-16T19:25:10+00:00",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm",
+          "related_drugs": [
+            {
+              "slug": "glucagon",
+              "name": "Glucagon",
+              "url": "/drugs/glucagon/"
+            },
+            {
+              "slug": "imidacloprid",
+              "name": "Imidacloprid",
+              "url": "/drugs/imidacloprid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f28c5212b9e2",
+      "title": "Wegen schwerwiegender Nebenwirkungen: Ibuprofen muss neue Warnhinweise im Beipackzettel aufführen",
+      "published": "2026-12-15T11:15:00+00:00",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUUVkbXBBekR0cVppa3JjYkN1a21KaWJ4Qm5WQmxFZ1Y1NUoycFRsdWV5TDVSS3d5Q3RNOFBhcTBJM2ZTbXdNWHJvVDhiUzZwUjNnN1pGVFhoOTNDZEZEOVAtVzluTDFJVG8zM3Iyd3lOczdyaE5KUktpUTk0LW5qdWhjaFh5Vkh3UWFBWHhEV1lKbC12OTh1NGlyVVFMQzBpMDZ6Tk9SWjRyXzFZQUtHcTd1YUNYSk5CZEM1UXl3b09XaHlIQ0tESXRCOFNwLV9zZEdrQWpxYzJNcVFrYXBDVTFQV1IxSkR4QXU5Z2lrX3VIYXloZC1rNjh6MkVYNFVTcHBhc0FCTl9tdWVsTW8xdQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "9c42cd1eb2cb",
+      "title": "Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt.",
+      "published": "2026-12-14T08:02:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDgwZF94S2I1cTNST0lCdGRWYTFuSGZabjFGRTFtbkZWRTJLY1puMEZmTDBMVk1TMzUtMmx1ZXNHQkVPb0UwUVVHVTlzWWVCdGF5YU5XczRfMHpRMVBOX0JfMVE1SGY1SU9WMUpoUzR0TExMOVFuZlBUVWlrWnFhT0RlWWhGRnEyMnEwLWwyTndJLWozVTlKNDFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "Pankreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
             }
           ]
         }
@@ -1968,56 +2328,6 @@
       ]
     },
     {
-      "id": "69721086515b",
-      "title": "Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“ - Die Rheinpfalz",
-      "published": "2026-12-15T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "Die Rheinpfalz",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "71dd9b745e25",
       "title": "Alkoholabhängigkeit: Semaglutid senkt Konsum bei Adipositas",
       "published": "2026-12-14T18:42:21+00:00",
@@ -2033,31 +2343,6 @@
           "name": "obesity",
           "keyword": "Adipositas",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "7d10dccaade8",
-      "title": "Adobe Crash: JETZT kaufen oder Falle? + 5 Tipps gegen Value-Traps - Investing.com Deutsch",
-      "published": "2026-12-14T06:11:00+00:00",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGdoUUhpdmNqSWdMWWh6aUNtbWdTanFEWWtOaXV5cTFqWTczTTM4MmRCcTJ6OXNCN1MxLXlMczdwb1YzQzZfd0p5NlNpVFRnLURJX09EbnRkZkdWX0toU24xai1VMXFwaEtOM1FNby0zQnZEY3V3YW1vSlVHSDdvMmlXUTVsNGpzRUpZZ2c1aEEtM1ZWWU1mY2JxbFQ0TmF2YURiOGczRkU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "autosomal dominant familial periodic fever",
-          "keyword": "TRAPS",
-          "related_drugs": [
-            {
-              "slug": "siltuximab",
-              "name": "Siltuximab",
-              "url": "/drugs/siltuximab/"
-            }
-          ]
         }
       ]
     },

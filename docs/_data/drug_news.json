@@ -370,7 +370,7 @@
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/carprofen/": [
@@ -459,12 +459,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Nachrichten zu Cobimetinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/cyclosporine/": [
@@ -1065,7 +1065,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Nachrichten zu Ibuprofen",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/idelalisib/": [
@@ -1171,12 +1171,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "Nachrichten zu Ipilimumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/irbesartan/": [
@@ -1803,17 +1803,17 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Nachrichten zu Pembrolizumab",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 3
-    },
-    {
-      "url": "/news/melanoma/",
-      "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
     }
   ],
   "/drugs/pemigatinib/": [
@@ -2488,12 +2488,12 @@
     {
       "url": "/news/trametinib/",
       "title": "Nachrichten zu Trametinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/travoprost/": [
