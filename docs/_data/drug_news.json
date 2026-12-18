@@ -193,6 +193,11 @@
     {
       "url": "/news/benralizumab/",
       "title": "Nachrichten zu Benralizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
       "count": 1
     },
     {
@@ -1159,12 +1164,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Nachrichten zu Indacaterol",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
       "count": 3
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
+      "count": 1
     }
   ],
   "/drugs/ipilimumab/": [
@@ -1473,6 +1483,11 @@
     {
       "url": "/news/mepolizumab/",
       "title": "Nachrichten zu Mepolizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
       "count": 1
     }
   ],
@@ -1599,6 +1614,18 @@
       "count": 8
     }
   ],
+  "/drugs/mometasone/": [
+    {
+      "url": "/news/mometasone/",
+      "title": "Nachrichten zu Mometasone",
+      "count": 1
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
+      "count": 1
+    }
+  ],
   "/drugs/natalizumab/": [
     {
       "url": "/news/natalizumab/",
@@ -1690,12 +1717,17 @@
     {
       "url": "/news/omalizumab/",
       "title": "Nachrichten zu Omalizumab",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
       "count": 7
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
+      "count": 1
     },
     {
       "url": "/news/dermatitis/",
@@ -2029,6 +2061,18 @@
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
       "count": 7
+    }
+  ],
+  "/drugs/reslizumab/": [
+    {
+      "url": "/news/reslizumab/",
+      "title": "Nachrichten zu Reslizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
+      "count": 1
     }
   ],
   "/drugs/risankizumab/": [

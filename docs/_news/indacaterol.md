@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Indacaterol. 10 vorhergesagte Indikationen."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Indacaterol?">
-<strong>Indacaterol</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Indacaterol</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Indacaterol mit de
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [US-Studie zeigt: Cannabis-Legalisierung senkt Asthma-Rezepte ohne mehr Diagnosen](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3FCR0ZQQTJ2VUNjbXF3TmlMenVKUE9JWklzWkZVNjhMQXJPSGhPLWNNSHFaU3J5dVV0VEhNWFItNDhNMUNEX19pT2JfelZMeFdvZy1oOVByUVNjUWJoTjNjZFBnNUptcGxOUG1sNUxGLTJ1ZlltbmdPUUJ6Zm9Gd0FWaUZ2VHBOUEVRTkNaQjdqNFJ3NHE0d3lvNUxOQXI4NXFaR2NB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Bezug: “asthma” → ursprüngliche Indikation</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3FCR0ZQQTJ2VUNjbXF3TmlMenVKUE9JWklzWkZVNjhMQXJPSGhPLWNNSHFaU3J5dVV0VEhNWFItNDhNMUNEX19pT2JfelZMeFdvZy1oOVByUVNjUWJoTjNjZFBnNUptcGxOUG1sNUxGLTJ1ZlltbmdPUUJ6Zm9Gd0FWaUZ2VHBOUEVRTkNaQjdqNFJ3NHE0d3lvNUxOQXI4NXFaR2NB?oc=5)
+
+---
 
 ### [Orexo AB startet zulassungsrelevante klinische Studie zu OX640 zur Behandlung der Anaphylaxie - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN0RDclNSajRGd2R2dnVLZjFJMDQ3ZDJTSEVOajJFMEdvM3ZwRU5ZRDlqZUdEamJUYUthRExKTkdoN291UHN4RFNpZ2R1V3pnNUhZeV9sQm5iWUNReklrMDNhckxoWURBbW13S0JlUVFtdFp6NzR0NmdwUXRCZVhHbUhTMXJVdmdlbGVZa0RnRzdfcndUTEdYQ09wUk12cGU4UzJHR2xJR2t3ZmpDNUZ3T0lQQWVzODVkQ0dTUzhTR18xNmRhWllTeWh0NUxLZkZPelk5YTZKSWV0WHBlajB3NGtwRVFpTHBJRDJTZU4yZWo?oc=5)
 

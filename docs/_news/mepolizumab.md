@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Mepolizumab. 5 vorhergesagte Indikationen."
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Mepolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Mepolizumab?">
-<strong>Mepolizumab</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Mepolizumab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Mepolizumab mit de
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [US-Studie zeigt: Cannabis-Legalisierung senkt Asthma-Rezepte ohne mehr Diagnosen](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3FCR0ZQQTJ2VUNjbXF3TmlMenVKUE9JWklzWkZVNjhMQXJPSGhPLWNNSHFaU3J5dVV0VEhNWFItNDhNMUNEX19pT2JfelZMeFdvZy1oOVByUVNjUWJoTjNjZFBnNUptcGxOUG1sNUxGLTJ1ZlltbmdPUUJ6Zm9Gd0FWaUZ2VHBOUEVRTkNaQjdqNFJ3NHE0d3lvNUxOQXI4NXFaR2NB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Bezug: “asthma” → ursprüngliche Indikation</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3FCR0ZQQTJ2VUNjbXF3TmlMenVKUE9JWklzWkZVNjhMQXJPSGhPLWNNSHFaU3J5dVV0VEhNWFItNDhNMUNEX19pT2JfelZMeFdvZy1oOVByUVNjUWJoTjNjZFBnNUptcGxOUG1sNUxGLTJ1ZlltbmdPUUJ6Zm9Gd0FWaUZ2VHBOUEVRTkNaQjdqNFJ3NHE0d3lvNUxOQXI4NXFaR2NB?oc=5)
+
+---
 
 ### [Mepolizumab | Anti-IL-5-Antikörper bereits ab GOLD 2](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVzIyQ2JKTzBQSzdiaFZ3cjNKcjJEVEgtNFVUNEdBTzFESjBKVWtNM3hGUFlrTFZaWGVLcjlFWEdPb0E2Tld3X2ZqU1Viby1hUmRHVnNPcGR1cVVwTmZZSC1CREN4QTQzdzNwN3AtWlpIbFZyNEVVZ1JDT0haaV9zRE4zVHdWUFVJd3JQOGd5cUlNLTlnSmhYLVMzM0M?oc=5)
 

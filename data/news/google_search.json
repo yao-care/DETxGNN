@@ -1,421 +1,304 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T10:00:41.525563+00:00",
-  "count": 27,
+  "fetched_at": "2026-12-18T16:29:19.826790+00:00",
+  "count": 18,
   "queries": [
-    "Spondylitis ankylosans",
-    "Staphylococcus-aureus-Infektion",
-    "Staphylokokken-Infektion",
-    "Staphylokokken-Pneumonie",
-    "Steißbeinhypermobilität",
-    "Steißbeinschmerzen",
-    "Stielwarze",
-    "Stiff-Man-Syndrom",
-    "Stiff-Person-Syndrom",
-    "Stimmbandpolyp",
-    "Stimmlippenpolyp",
-    "Stirnhöhlenpolyp",
-    "Storage-Pool-Defekt",
-    "Storage-Pool-Erkrankung",
-    "Strongyloidose",
-    "Syndrom der unruhigen Beine",
-    "Syringom",
-    "TFE3-Nierenzellkarzinom",
-    "TNF-Rezeptor-assoziiertes periodisches Syndrom",
-    "TRAPS",
-    "Tay-Sachs-Krankheit",
-    "Tay-Sachs-Syndrom",
-    "Tendinosis calcarea",
-    "Testotoxikose",
-    "Thrombopenie",
-    "Thrombophilie",
-    "Thrombozytopenie",
-    "Thrombozytopenie durch Immunzerstörung",
-    "Tourette",
-    "Tourette-Syndrom",
-    "Trachealstenose",
-    "Transaldolase-Mangel",
-    "Translokationsnierenzellkarzinom",
-    "Trichotillomanie",
-    "Trigeminusneurinom",
-    "Trigeminusschwannom",
-    "Trockenes Auge",
-    "Trockenes-Auge-Syndrom",
-    "Truncus-coeliacus-Kompressionssyndrom",
-    "Tränendrüsenprolaps",
-    "Tubargravidität",
-    "Tumor",
-    "Turner-Syndrom",
-    "Typhus",
-    "Typhus abdominalis",
-    "Ulcus duodeni",
-    "Ulerythema ophryogenes",
-    "Ulkuskrankheit",
-    "Ullrich-Turner-Syndrom",
-    "Ureaplasma-Urethritis",
-    "Ureter-Tuberkulose",
-    "Urogenitaltuberkulose",
-    "Urothelkarzinom",
-    "Urothelkarzinom der prostatischen Harnröhre",
-    "Vaginalmykose",
-    "Varikose",
-    "Varizen",
-    "Varizenblutung",
-    "Venookklusive Lebererkrankung",
-    "Ventrikelseptumaneurysma"
+    "Choroideremie",
+    "Chronische Hepatitis-C-Virusinfektion",
+    "Chronische Polyarthritis",
+    "Conjunctivitis lignosa",
+    "Cystinose",
+    "Cytomegalie",
+    "Da-Costa-Syndrom",
+    "Darmverschluss",
+    "Dauererektion",
+    "Delirium tremens",
+    "Diabetische Katarakt",
+    "Diabetische Retinopathie",
+    "Diffuse Sklerodermie",
+    "Diffuse kutane Leishmaniose",
+    "Ductus-thyreoglossus-Zyste",
+    "Dunbar-Syndrom",
+    "Duodenalatresie",
+    "Duodenalobstruktion",
+    "Duodenalstenose",
+    "Duodenalulkus",
+    "Dysthymie",
+    "Eileiterschwangerschaft",
+    "Ein- und Durchschlafstörungen",
+    "Einschlusskörperchenmyositis",
+    "Einschlusskörpermyositis",
+    "Einwärtsschielen",
+    "Eisenspeicherkrankheit",
+    "Enchondrom",
+    "Endometriumpolyp",
+    "Endozervikales Karzinom",
+    "Engwinkelglaukom",
+    "Eosinophilie-Myalgie-Syndrom",
+    "Epiglottis-Neoplasma",
+    "Erhöhtes Plasmazink",
+    "Erkrankung der Nasenhöhle",
+    "Erregungsleitungsstörung",
+    "Erythroblastosis fetalis",
+    "Esotropie",
+    "Ewing-Sarkom",
+    "Exostose",
+    "Expositionskeratitis",
+    "Exposure-Keratitis",
+    "Extrakutanes Mastozytom",
+    "FAHN",
+    "FIV-Infektion",
+    "FNAIT",
+    "Faciodigitogenitales Syndrom",
+    "Faktor-V-Mangel",
+    "Faktor-XI-Mangel",
+    "Faktor-XIII-Mangel",
+    "Familiäre generalisierte Lentiginose",
+    "Familiäre horizontale Blickparese mit progressiver Skoliose",
+    "Familiäre viszerale Myopathie",
+    "Familiäres Mittelmeerfieber",
+    "Fasciolose",
+    "Fasziolose",
+    "Faziodigitogenitales Syndrom",
+    "Feline erworbene Immunschwäche",
+    "Felines Immunschwächevirus",
+    "Fettsucht"
   ],
-  "failed": 14,
+  "failed": 0,
   "news": [
     {
-      "id": "369d53fd0c23",
-      "title": "Musik-Ikone: Dokumentarfilm über Céline Dion bekommt Fortsetzung - inSüdthüringen",
-      "published": "2026-12-16T21:00:33+00:00",
-      "summary": "Musik-Ikone: Dokumentarfilm über Céline Dion bekommt Fortsetzung&nbsp;&nbsp;inSüdthüringen",
+      "id": "ceff66107ecf",
+      "title": "Herz-Kreislauf-Erkrankungen - Vorbeugung schon vor der Geburt - Sarganserländer",
+      "published": "2026-12-18T07:25:29+00:00",
+      "summary": "Herz-Kreislauf-Erkrankungen - Vorbeugung schon vor der Geburt&nbsp;&nbsp;Sarganserländer",
       "sources": [
         {
-          "name": "inSüdthüringen",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZklrUGtRQ3E0c3N5MmVMLVpiTzhWZkdWSzdMZkxhbmZraHkzTmNiWGw5Y3EwWDl5N1ZEVTNtSWRfdUVTQlR2YmpfanRsRjJhd1NTeWF0RENEeXJIdDBlTXBUTkk0amJ1NTJKRWZNT1YwMC1mdWJDd3oydFRKRUQ3SmlBQURCdS0yU2ZDRENkSUJNYmpxQU5uTVdaVzFiejlTek9vekR2VTNDN0tveGUzUjFuTGVDckowYnRadVZTZFZqLTE0cHVkV0RVX1J2ZVJGMFRGaERYWWhCMVdMLXc?oc=5"
+          "name": "Sarganserländer",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYThCdzZoWGZmd3ZDNFlaMkRBdVNOVTFkMjMyYTZpMHYwMURuQWZUZGk5MzJHaXYwWGVqZ3JlMzBDVWppcVJ4NXU1RTRvLUdOMGVfMXpOYmxfS0thVVU2UzY3cDdFSm5tWkE0SU5JSHJsZzJ4XzBIUU9KeTV6MlFXcmNpOFdoVjRITWJpRDlRbk5KbXlsM1FJcmZ0bnZLb2dzeDRJ?oc=5"
         }
       ],
-      "query": "Stiff-Person-Syndrom"
+      "query": "Chronische Polyarthritis"
     },
     {
-      "id": "9cf130555d5b",
-      "title": "Stiff-Person-Syndrom: 43-Jährige aus Zehdenick auf Rollator angewiesen - Märkische Allgemeine Zeitung",
-      "published": "2026-12-16T11:57:41+00:00",
-      "summary": "Stiff-Person-Syndrom: 43-Jährige aus Zehdenick auf Rollator angewiesen&nbsp;&nbsp;Märkische Allgemeine Zeitung",
+      "id": "168a4465a73c",
+      "title": "Die 42-jährige Frau verlor während eines fast 6-stündigen Kaiserschnitts 3 Liter Blut. - Vietnam.vn",
+      "published": "2026-12-18T11:07:05+00:00",
+      "summary": "Die 42-jährige Frau verlor während eines fast 6-stündigen Kaiserschnitts 3 Liter Blut.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Märkische Allgemeine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORG5kVzhTOXVCM2R2WFpPaVVrc3hfTE51OGd2QXJvTXRWZDZHaUIyQjVpWTNGcWRvMGtlaXNiX0NSRENmT2FNVTBEdkZnMGRsaHNRVWpqOE5mSXVhaXBjZFVLOVVRZmMxblVRUFR6QXVXRGc5TkN0RmFOcFFtUE5zQ2N0d1l3cUNQMW1BUUtwdmd6Vjc4SWpkWEdteWFEeHZxa0pxU3ZfVGFnOUVXQ3o4M2lMNWNIOGoxelI0dmtNNnFObEY1THg3TG9zdHZVOVRxWUNDOTFDWE8xZEc1dW9ybnhiS0t2bFpTOHhHRtIBiAJBVV95cUxQSXFWN01wczRuamducTY3Qnc3a2RjWVdfUkt1N0JWVnI4dE1mUnNtcXJtU0ExeS1qelJadzczOGh3a19VSHA5cFE4eXdZdkNzNzdxZUQ2VDA5YzB0Ym9ydXNkUDVlWEl2Wlc1clRpME1IdEp3eEx6dkdBRjFrSkpMRVJNektINWEtZENseEk1dzF6V2dtb3FFRGdXdXluc1BFQUtDaWNKUzM3bVBhZjEzamgxLUpfWlJHOHJnRDZjTU4wQXBkbGN0MzlYRTVicVlSSTBTcVd3VG9ydzlLQzEteGppbWE2TjUwYTlYRTZpaTY3OGxNcDhNdmVZXzRQUDZITWJzV3ZxcjQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmFfSUx4NEpuV18tYXotN0h0MGNqMmR6TVJYNHFsVUo2MGF3SmJmbzFPSVlqVVp0alNRRkk1U2Y2OVBLRm9oX3dJVlVoRW5oOUVaSU1Ma0JfU0xjRmdRZ09NREUtcXpxZlRRUVRtVWNCdm1KeUYyVzh1NHl2dW9zb1ZBRTJVX1BUNVlrWkQ5OHlGSWVBNGZ1bGV3?oc=5"
         }
       ],
-      "query": "Stiff-Person-Syndrom"
+      "query": "Darmverschluss"
     },
     {
-      "id": "0b7083fbf8a1",
-      "title": "Kyverna Therapeutics: Aktie legt nach FDA-Annahme des Zulassungsantrags für Stiff-Person-Syndrom zu - Investing.com",
-      "published": "2026-12-15T16:51:00+00:00",
-      "summary": "Kyverna Therapeutics: Aktie legt nach FDA-Annahme des Zulassungsantrags für Stiff-Person-Syndrom zu&nbsp;&nbsp;Investing.com",
+      "id": "9e4dc841c0bf",
+      "title": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen - PETA Deutschland e.V.",
+      "published": "2026-12-16T14:12:35+00:00",
+      "summary": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen&nbsp;&nbsp;PETA Deutschland e.V.",
       "sources": [
         {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWW1kXy1MMUZlYXBnMDNYU3cyT3kyLUp2cWVUNmlvTEdUdDNqU0tBd3cyWks5bFZkcjVrMUVaQ1k4R1hYLXM4ZFFSLWhDM2VKenJpRU80VDVqNnRQcmhnNTNId0EwaURVOEcya0hPbEJpcjV4NGp4TC03SER0dVpoY1JKS0JKNXJ0YlZqbG1XUTVQdmVRZ0I5Q0E1X01Sd2FNM3BGWEE3VlFhaHhOMmtWMEFqLWtoMG1UU09aZnpBcXBCVmZ0UDM1X2EwZ0RHSmc5ZHlkZ2dFSllidGJ4Z0todnREWEtWQQ?oc=5"
+          "name": "PETA Deutschland e.V.",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTFWU2J0Mlh0R3VpeWRXRmZKTDY4M1lzQVlyWlJxR3ozN1dORndSQVVGRGsybmVLRzVlR05JSEtEcjV4dmx3LTZNZmVhSmVJQ0VmdGFfb01tcWJvZzFNOEhSbUp2RjRneFVBaFlFUnp3NmRNblV2c3ozVDgtZE1ZZ3ppb1RDM1JNQ1JxdVJvMmVUM3AzQ043akVQOTdHTncteTJGZkdwQW5ibmNUcUY1dWplUGV0T3lfS1l6UG5vNHJmY2J1UWFjTWNZQUpoR2NYTmU3bmdra2Y1NXo2aW5ZeFZVSS1aVGpBejhZZTlVY1dHcEU?oc=5"
         }
       ],
-      "query": "Stiff-Person-Syndrom"
+      "query": "Darmverschluss"
     },
     {
-      "id": "05bffb34d83c",
-      "title": "Path of Exile 2 kündigt erste große Anpassungen nach dem 1.0 Release an - Cerealkillerz",
-      "published": "2026-12-16T15:23:04+00:00",
-      "summary": "Path of Exile 2 kündigt erste große Anpassungen nach dem 1.0 Release an&nbsp;&nbsp;Cerealkillerz",
+      "id": "f6df035e4f21",
+      "title": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben - Die Glocke",
+      "published": "2026-12-14T18:30:00+00:00",
+      "summary": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben&nbsp;&nbsp;Die Glocke",
       "sources": [
         {
-          "name": "Cerealkillerz",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTFjaHg5OEJPOUUxYnpBSUpZRElIdEdVTHRLOHRUVF9JRDhWNXJGT0Vrcm85RzFrTVJkQlN1SjdYY2VYclpEbmQ5T2dGRXE0b0k2aWxCRzhjeU52X2p3XzRFNmpCSXpEZWxNbUFKNmZiNGNBMVBtMDVreF9pamNfOUVJMjBjZ2xUTTRpQlhvVnBJbUtuYVdmUy04VVpnNTYtSHc?oc=5"
+          "name": "Die Glocke",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYld5dEREVDZtVUZ1YURkVkI4WFZFeDlUcHItQ0tTX2RIY0lnMG1TYVFrUmpsaU14X0VYbFVkY3Rrb0pJMmNPOGd1LUNtN2xUclZJdlNBV2FsMWZIR2x1LXJUXzVqbl9UMExzWmVoWXN1UFd2bDlnNmFLdHFGeE51VkNqMktQWVlKYjJHWHN1V2R4cU1lVEZLeWNXdlA3RWN6dFN3VzJCMV9oS1FIcy1PWmdaVWwyLXQ5VVh2WkVQa3lBbG1fU1JZSE5Hemc2NTV3MEQtblQxa2dhQ0hmeEpYMF9FOHJ0OGlVQktfbEVtMTNOUQ?oc=5"
         }
       ],
-      "query": "TRAPS"
+      "query": "Darmverschluss"
     },
     {
-      "id": "7d10dccaade8",
-      "title": "Adobe Crash: JETZT kaufen oder Falle? + 5 Tipps gegen Value-Traps - Investing.com Deutsch",
-      "published": "2026-12-14T06:11:00+00:00",
-      "summary": "Adobe Crash: JETZT kaufen oder Falle? + 5 Tipps gegen Value-Traps&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "348ee7ebcb1a",
+      "title": "Mehr als nur Brillen: Fielmann wendet sich mit neuem Angebot an Diabetiker - Hamburger Abendblatt",
+      "published": "2026-12-16T04:59:00+00:00",
+      "summary": "Mehr als nur Brillen: Fielmann wendet sich mit neuem Angebot an Diabetiker&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXpseGVYSHFEaGtkVmJRN0M1SDdGWTV0Uml6X2dxVTZ5TnR6NndyR0F4Y2RkTllZTlpYVHlmVTBrTzRyZlFPVkRKWEVZalZMdi1kTFZyQlozWjVkczdzNXpaYkNONU8wV0dMSjlFS0xKTmwxeEkyRUh5ZWRVQXlhbzZfRmFwQkJfODg5d0xNVHZaYWtCZTJuMHBZR1JBU25JMVVseG03RlFDU2gzMzduM2lJMnVXMVQ3U2VxRHlTX1ZER2VneDgxNm85WkR0bU41OWJRdUFHcw?oc=5"
+        }
+      ],
+      "query": "Diabetische Retinopathie"
+    },
+    {
+      "id": "0978e1297bdf",
+      "title": "REGENXBIO-Aktie: Christine Mikail zieht in Verwaltungsrat ein - AD HOC NEWS",
+      "published": "2026-12-16T02:43:11+00:00",
+      "summary": "REGENXBIO-Aktie: Christine Mikail zieht in Verwaltungsrat ein&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODB5ODREaXQzMUJfaktzdk5rbW5zVUp4dTI2UHQ5c2hvMHh6TU1CT2tIVVZXVEcxNnZDakd4NEZUTUY3dVgxZU9vNVQ4T3c1TmhBd3ppVzlrYkxQREE5dVljaWIxN3U3OGtGRHcyRGJYV3B0bjlDVXFWdjZDZzVBMm1FRkpsTGdhWWVoVUQ2RFJQTmNXZW55cTgyY1djUnhxTGtva0FkcFVmcV9FUzJyNkhWQ3FTSTViaDhN?oc=5"
+        }
+      ],
+      "query": "Diabetische Retinopathie"
+    },
+    {
+      "id": "1fa97f454b14",
+      "title": "Fielmann erweitert medizinische Augenvorsorge - Presseportal",
+      "published": "2026-12-15T13:00:30+00:00",
+      "summary": "Fielmann erweitert medizinische Augenvorsorge&nbsp;&nbsp;Presseportal",
+      "sources": [
+        {
+          "name": "Presseportal",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnWVVuWjFxMXJITmtwWEp1UGV0OVE3NjBRVkIzOUFVUWhjS291R0Y3aGI1LXJLcVBuWHV6a3lfclhicVRxR0E3NFdiLTNZQXZ6YUlKY2Z0WQ?oc=5"
+        }
+      ],
+      "query": "Diabetische Retinopathie"
+    },
+    {
+      "id": "0a21f053873c",
+      "title": "Stifel stuft Ocular Therapeutix mit „Buy“ ein – Potenzial von Axpaxli rückt in den Fokus - Investing.com Deutsch",
+      "published": "2026-12-14T21:18:00+00:00",
+      "summary": "Stifel stuft Ocular Therapeutix mit „Buy“ ein – Potenzial von Axpaxli rückt in den Fokus&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
           "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGdoUUhpdmNqSWdMWWh6aUNtbWdTanFEWWtOaXV5cTFqWTczTTM4MmRCcTJ6OXNCN1MxLXlMczdwb1YzQzZfd0p5NlNpVFRnLURJX09EbnRkZkdWX0toU24xai1VMXFwaEtOM1FNby0zQnZEY3V3YW1vSlVHSDdvMmlXUTVsNGpzRUpZZ2c1aEEtM1ZWWU1mY2JxbFQ0TmF2YURiOGczRkU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS0lNTmdXeVdoOUNLQnVZdkcwWDJNaF92RDdvREVxVTRqRndMUmpZSWh0dm9yR0pTeHQwRlpJNXBxVlFJd3FwN0ZOZndOa2FTbXpqVkZ6elVFM2g4Y3BMdzk1SVpIOGxjeGRPWDhmRThGak9RY3RrVHZ2My13SVgwbmtIT016a2c2WGFzUzhGdkJCd2pqb2x0bWJBRVRNX3pyU2lHVklDOGVuNXh1cjFEdzh1b3dfTXg4a3BFd0UyaWE4TW16WG1fMzBrWmE5OEV0TGxOZ0pLV1A3dUZN?oc=5"
         }
       ],
-      "query": "TRAPS"
+      "query": "Diabetische Retinopathie"
     },
     {
-      "id": "2a6f7457fcfb",
-      "title": "[1.0] Chayula-Fallen-Leveling imexile - Mobalytics",
-      "published": "2026-12-13T02:42:45+00:00",
-      "summary": "[1.0] Chayula-Fallen-Leveling imexile&nbsp;&nbsp;Mobalytics",
+      "id": "db5a0ce7e9e1",
+      "title": "Warum sind Melatonin-Gummibärchen für Kinder gefährlich, Professor Lücke? - Ärzte Zeitung",
+      "published": "2026-12-15T11:27:49+00:00",
+      "summary": "Warum sind Melatonin-Gummibärchen für Kinder gefährlich, Professor Lücke?&nbsp;&nbsp;Ärzte Zeitung",
       "sources": [
         {
-          "name": "Mobalytics",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84b29mS1FkUnRsbzFZVHg1bllhUDNhUkhvdllGREh2N0V2SVI3NEFTSjM2al9EVzVZODV6M00yd1BvM2NCR052clVnT1l6TGR0aGFncTdVeU1jWWRReHQxNEtYNllJWnhxbkluelNvM3Y?oc=5"
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLXVfQ19LeE13YkJWZ0VScUQyY0c4QmNsaVhoUEpwR3I3Y1pPaGVtQUxfdUZTMWE1VG5YZmo2cjRkaHdsYUZOblRGY0VCSF9QWnlEenB3azQtSWRycUFiU3JnNTdhVUp2WDFUeEl3eGlaNExtWU5NYkpOMDlmamxpYW42S3ZlMkxlTGlKWUxTSDNQcDZUMnk3YkNXSlE5UUZYRjJyTjhhZGZ3MFJYdUNzTUZqU3Rlb1FhdEt3aDI0UXFRUXc?oc=5"
         }
       ],
-      "query": "TRAPS"
+      "query": "Ein- und Durchschlafstörungen"
     },
     {
-      "id": "9acf4fa0d3c6",
-      "title": "Verflucht normal (Drama) – Stream: wo läuft der Film? - tele.at",
-      "published": "2026-12-17T16:19:22+00:00",
-      "summary": "Verflucht normal (Drama) – Stream: wo läuft der Film?&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNMmRiSTVEVS04YzliWmJJbDBDcU9YQ3lqWU5oaUV1emgzeUdSRWhINkc4MVFTOHYzcHhjY015X3ZSejl0Z3NyX29PRlRtMGJuZXpTb2prWWxpMlBWU0JkeGN3?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "8ccf83d93c22",
-      "title": "Vincent will Meer (Tragikomödie): Dienstag, 22.12., 12:15, Silverline - tele.at",
-      "published": "2026-12-16T10:46:16+00:00",
-      "summary": "Vincent will Meer (Tragikomödie): Dienstag, 22.12., 12:15, Silverline&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15RDNpMzFwdUFGN0tyU2hST2FFSGpvMkx2dWhsakZpSFhKRVJOSWt0WUNsbEZjeVBubTZjUHpQZjlZTlh3NG1YNEZDbGowRXQzNWFRVlRmM1Z6cDk5QTFlbllSNEtWc0xiS2Y0WGkwRnVtUjB5?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "a6c9b1cf1cd6",
-      "title": "Verflucht normal im Dietrich-Theater Neu-Ulm - www.cineplex.de",
-      "published": "2026-12-16T07:41:54+00:00",
-      "summary": "Verflucht normal im Dietrich-Theater Neu-Ulm&nbsp;&nbsp;www.cineplex.de",
-      "sources": [
-        {
-          "name": "www.cineplex.de",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43V3EyVVZrSHJJSkE3VlRlbTVqOVhlWkI4eFpxa0dGcnBsQ3dqaV9pcXR2aEwyOW5DQTNGVlU3NWRIUXFZbWlJQWp6SVFHS2FpbHk5OF9XLWZOQ3VtejhfS3ItSWdleDk3Mk5PcjlHZWhOUG9aUnNfMFN4Vi0?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "890634a08487",
-      "title": "30 Pro­zent der Groß­el­tern be­treu­en re­gel­mä­ßig En­kel­kin­der - Die Rheinpfalz",
-      "published": "2026-12-15T09:51:00+00:00",
-      "summary": "30 Pro­zent der Groß­el­tern be­treu­en re­gel­mä­ßig En­kel­kin­der&nbsp;&nbsp;Die Rheinpfalz",
-      "sources": [
-        {
-          "name": "Die Rheinpfalz",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3JxQnBKMWxFVHZVem1ZSzF5RUU5VEZPMzdNOFAzVlBWUzNLVkNVZEtIcmZZQXktY3prR3BxSVVTa2hIMDl3Zy1RWTJMV2t4UUNJZVhXY3JQYlVBN21yWE5GazRtQ1lPVkFGMnVZN2pNUEZOZWdMTm5iN1ZvQk95UzlNQXgwby03a0hmZFZ0aVZOMmwwNWZ6TV9COFM0OE1TbFQwQ1VKZEdpSFlMVy1fZ2xCdVMzbUl2TW9mQXJYbFdxLWNVaWFEb0h6aTV6cDdR?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "69721086515b",
-      "title": "Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“ - Die Rheinpfalz",
-      "published": "2026-12-15T04:00:00+00:00",
-      "summary": "Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“&nbsp;&nbsp;Die Rheinpfalz",
-      "sources": [
-        {
-          "name": "Die Rheinpfalz",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "680cec942063",
-      "title": "Torsten Sträter über Krebserkrankung: \"Deine Wünsche werden kleiner, wenn du schlimm Krebs hast\" - Joyn",
-      "published": "2026-12-18T08:16:28+00:00",
-      "summary": "Torsten Sträter über Krebserkrankung: \"Deine Wünsche werden kleiner, wenn du schlimm Krebs hast\"&nbsp;&nbsp;Joyn",
-      "sources": [
-        {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "bf53665cf37c",
-      "title": "„Direkt nach der Hirnoperation konnte ich nur noch Türkisch sprechen“ - RP Online",
-      "published": "2026-12-18T07:01:00+00:00",
-      "summary": "„Direkt nach der Hirnoperation konnte ich nur noch Türkisch sprechen“&nbsp;&nbsp;RP Online",
-      "sources": [
-        {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMUNlcmNXUkUzYkFWTXVzcUFlX0lLRGpkZ0FfQW1acEtJM1k1c3hLb3VaT2NLRVJIcmtVY3RSVUozbVdSMHgxOUJjeUtuU2lxbF9wREdLbU9hdXQtc1dJRlVSd2hYVTVhUnJpbDBrMzdpVHdoNHpRSTcxaTNLb3M3TDdXWlJkRkJuVmhqMzRMMVMwS011OUUteTUzSjYyV0l6OTBNMmxyN3AtSllHU3ctbl9qWG00RFNrb2hzdFR2VmJZVWhwV3lqNFpKdk9TclVPVGFIYXlva1F2cGlYSlFCNTNkbTJlZENBemlj?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "3523d146cbb8",
-      "title": "Chirurgische Entfernung eines bösartigen Lebertumors bei einem 6 Monate alten Kind. - Vietnam.vn",
-      "published": "2026-12-18T06:26:23+00:00",
-      "summary": "Chirurgische Entfernung eines bösartigen Lebertumors bei einem 6 Monate alten Kind.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a84e03c5c1a0",
+      "title": "Warnung vor Schlafwandel-Episoden, die durch Stress ausgelöst werden und selbstverletzend sein können. - Vietnam.vn",
+      "published": "2026-12-14T12:11:22+00:00",
+      "summary": "Warnung vor Schlafwandel-Episoden, die durch Stress ausgelöst werden und selbstverletzend sein können.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEV0VoUFBSakg5VUdQMmdHWnFrVHhrTXU2dXpRUzl0cUJ4WjlsT0xnYm9iLS1MX2FsdU80c2xpMVNWYkNseHhXOVdfYVkwZy1ESU92MzBMZmJOSWhKSGpUWXJZMl9Pb1gwTTlNRDlhMUxyMk1oVlljYUk1Zzg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNajNCQkJIdW5fY1pZS3ZpYURCbXJVVEc2dERlMU11b3JMT1hDS2JZRkFScThSVmI2YzhkcGljWDQ0MUNja3dERmZHR3dJTnhUUkJ4NTFQaXVjWS1KTFVILTBKa1lLeV9ldF9EYUFsT0ZZVEdGZnhsQlZzbTVpY0d0bmRfeTNaUHdJMmw4MndOWmhPZWxmOHF4eEtSYmhWMkk?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Ein- und Durchschlafstörungen"
     },
     {
-      "id": "ba540ea01d25",
-      "title": "Operation zur Entfernung eines 11 cm großen Tumors, der fest mit dem Beckenknochen verwachsen war und „hart wie Beton“ war. - Vietnam.vn",
-      "published": "2026-12-18T04:18:53+00:00",
-      "summary": "Operation zur Entfernung eines 11 cm großen Tumors, der fest mit dem Beckenknochen verwachsen war und „hart wie Beton“ war.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4ecbaf25adb5",
+      "title": "Die Frau litt unter lang anhaltender Schlaflosigkeit und erlebte wiederholt Episoden von Schlafwandeln. - Vietnam.vn",
+      "published": "2026-12-14T10:41:15+00:00",
+      "summary": "Die Frau litt unter lang anhaltender Schlaflosigkeit und erlebte wiederholt Episoden von Schlafwandeln.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNak93MWlNazJhRHU1RHhjWlVrWlVFYWVPNUgxUVFGdjZhN25ULVJYUXZ0QzR3M2N4Z0Z1NEY0NXl4ZUNGclNEb3A3WGVJUWxGZjMzRHN0TUR1TTJDa25EN2FwM1h6a0FVOTZNRUZYb2RjRWZaaUpUS0RYcXVwb0Z5NFJPcVdCSHltYUxHb0xSeWJNNjBGREVWODZWVQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNKQXFFdzVjWER5WF9qT1NLRHBhaW9Eajdjc0dKYUdpc2kzOEZrdk8waW4tNkZpaWNNeV91TDN6d3B3ZlJZR0wtXzkyNUdTWUNoN29fOVpFM0V3WDFNZ1RlSC03Z1Y3Q25leHhTQklsaUhZY1FPUEw4MkVUZERCYmxKZ1M4aEU?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Ein- und Durchschlafstörungen"
     },
     {
-      "id": "371ac9e275c2",
-      "title": "Seltener Mediastinaltumor bei jungem Mann im Rahmen einer routinemäßigen Gesundheitsuntersuchung entdeckt. - Vietnam.vn",
-      "published": "2026-12-18T04:00:48+00:00",
-      "summary": "Seltener Mediastinaltumor bei jungem Mann im Rahmen einer routinemäßigen Gesundheitsuntersuchung entdeckt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "bf47269780e3",
+      "title": "Schlaf – die Grundlage für Gesundheit und Lebensqualität. - Vietnam.vn",
+      "published": "2026-12-13T11:34:49+00:00",
+      "summary": "Schlaf – die Grundlage für Gesundheit und Lebensqualität.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZldWNDlfd3Btd2RodEpSakROak00YzJNYjFRX1F0YmNHUzNZMXV0eVZ4aFV1MHZORVF0QWltbnQ1b0xwY0dGUXpMaEFxQ1JtbnBGbVFpMXh2LUZEY3NaTTQ4RGhDdVc0Tzd5ZUJadUZMaWRVYk1ydmJnMEdxY05Oc2Zwbk1ZakVMSWYtZXJjVXNNOXFNUnFhbjNEOA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkJDVEpFVEhqakx6QlBIeUhQYjlZWTBHYjd0d0ZlZW1SYVJMQnBUUTdoUUVXM0VybHNucXhzOTVDWl9BSVVEbXMtZFBjc2oxMXc3akNiYTcxRnk3SlA5ZklibzR3bUNxSmp3LTJ1d0FFMEE4a1o4c0F3YVYzRnNkaA?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Ein- und Durchschlafstörungen"
     },
     {
-      "id": "9fb17e20d203",
-      "title": "Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau",
-      "published": "2026-12-17T14:35:00+00:00",
-      "summary": "Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "37f4f19ba153",
+      "title": "Mit 29 Jahren Witwer: Vater kämpft nach Krebstod seiner Frau um die Zukunft seines Sohnes - Nordkurier",
+      "published": "2026-12-18T15:00:00+00:00",
+      "summary": "Mit 29 Jahren Witwer: Vater kämpft nach Krebstod seiner Frau um die Zukunft seines Sohnes&nbsp;&nbsp;Nordkurier",
       "sources": [
         {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5"
+          "name": "Nordkurier",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRmZPMmNVSjYxVm55cWVYbHdLSkhoT1p6WmI0enRNM2xzWkVtek0yeE1PZjNvTFA3cUw3a0Qwc3dNS3NUMVl1T2hKeHJTRm45TFJSSm5JNWh4cEdXSUxYTGhSOEtlc3RsVDI1SXZ5YTJoRlM5SVdySXlFaVVvUFR0Y2ZFR0pwdWg1UFdxNkRCQmJDcGV3SV81Sk4tVFlYYWp1Mmd3TF9CcERCcEVENGduOXFNSGN1STRRa0NiZFN6S0xyT0wxYmg0N0lFNWFyWkpGRTlFZXluRGtGd0FWTC1kZ0Vjel9UdkRtVDJYeDhJbHN2YXh0?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "dd9420243398",
-      "title": "Krebsüberlebensrate in Italien verbessert sich: Warum trotzdem mehr Melanom-Fälle auftreten - Frankfurter Rundschau",
-      "published": "2026-12-17T14:19:13+00:00",
-      "summary": "Krebsüberlebensrate in Italien verbessert sich: Warum trotzdem mehr Melanom-Fälle auftreten&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "c1fceecdba9c",
+      "title": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters",
+      "published": "2026-12-17T18:35:09+00:00",
+      "summary": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit!&nbsp;&nbsp;Cancer Fighters",
       "sources": [
         {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5"
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "0649a4c6a2d2",
-      "title": "Doskozil bekommt Strahlentherapie wegen Erkrankung im Rachen - trend.at",
-      "published": "2026-12-17T14:12:00+00:00",
-      "summary": "Doskozil bekommt Strahlentherapie wegen Erkrankung im Rachen&nbsp;&nbsp;trend.at",
+      "id": "55886aea4d61",
+      "title": "Ana Obregón und Alessandro Lequio wieder gemeinsam in Madrid - KarloBag.eu",
+      "published": "2026-12-17T15:27:06+00:00",
+      "summary": "Ana Obregón und Alessandro Lequio wieder gemeinsam in Madrid&nbsp;&nbsp;KarloBag.eu",
       "sources": [
         {
-          "name": "trend.at",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFVmdlliLXVkR3M5ZGhwQlhOdVVEYnc3cU1EOGhHNWhieU5jT2pET1VFd3hTOTUtZzk2ZzJJQ2QzbTF0MVNiMGpnbk5VanllZXA2aWRQeTdGM2dTRnpRdEFaOW40bFlUcnprODk3T21NVVNHeVpuUUt2N3ZGQS1QSk4wVlhQZng3OXJ4WlVkcw?oc=5"
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObDRwblRENl9PbmVHVkdUdFlGQVQwMFlsM3hNRTh2UF95SmZxWDlCUTFIVWY2SmM2WTJ2UFFRMjNyTnVIcUhZN0w0cVpxd2ZuNjFhYjlNRzFRbU9DYXVlelhkVmFsNHdnTXAwa1JUd1VKYmYwdmMwUmxSN1RaYUxjUVNHLVIyZXdlNTdYWGNXV2E1eUlpQ2NQbnR6QnB1Y2Y4UjBKaHpvbXZyd1Q3VGFnVlhJanJWUmc3M3huRE9fVkk?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "8806843c28a7",
-      "title": "Die laparoskopische linke Hepatektomie verlief erfolgreich. - Vietnam.vn",
-      "published": "2026-12-17T13:20:54+00:00",
-      "summary": "Die laparoskopische linke Hepatektomie verlief erfolgreich.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5f4ad9afe3dc",
+      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
+      "published": "2026-12-11T18:27:36+00:00",
+      "summary": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe&nbsp;&nbsp;Cancer Fighters",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43MXV2cW9TbENvQ184UFpnUUVFREVBOGZsQ2VNY0lFWk5TQlZIajZxT0tkVjFQNG9TQkwxcFNiSDQ5WjBFbGUxR1IwaUE5WnlpMHQ2dEI4a0VqbEFjM2c5QlBReUpwWTRDUzJCRjc5Njg3UWxBOU5v?oc=5"
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "d0208a4de76e",
-      "title": "Doskozil und Co: Wie krank darf man als Politiker sein? - DiePresse.com",
-      "published": "2026-12-17T11:16:14+00:00",
-      "summary": "Doskozil und Co: Wie krank darf man als Politiker sein?&nbsp;&nbsp;DiePresse.com",
+      "id": "16e2d02ce7eb",
+      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
+      "published": "2026-12-16T02:21:19+00:00",
+      "summary": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen&nbsp;&nbsp;TV Spielfilm",
       "sources": [
         {
-          "name": "DiePresse.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGNnVFJKVHNtRThYS2pQSmpMQnV1cXdxa3Zfc1dmZ0RvMmZYd3ZPUE5pSDZWRXFhZTlyZkhMTlZpbmZfb1RKbEM2ZmpmU2MyZHNQcTNHUUVXMGY3dWJfaUtvVTJBWkZJXzBCRmZwTnhic3l2ZXJpT1hsWl9zcXZ5X05fTXZhNnhXeHQtYUM1S050Zw?oc=5"
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "FAHN"
     },
     {
-      "id": "8347551f1a72",
-      "title": "Novo Nordisk Aktie: FDA gibt grünes Licht für Glemway - Börse Global",
-      "published": "2026-12-18T03:47:20+00:00",
-      "summary": "Novo Nordisk Aktie: FDA gibt grünes Licht für Glemway&nbsp;&nbsp;Börse Global",
+      "id": "8a01bb44720a",
+      "title": "Omas größter Wunsch geht in Erfüllung: Und der Enkel darf mietfrei wohnen - dank dieser einen Tasse | BR.de - BR",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Omas größter Wunsch geht in Erfüllung: Und der Enkel darf mietfrei wohnen - dank dieser einen Tasse | BR.de&nbsp;&nbsp;BR",
       "sources": [
         {
-          "name": "Börse Global",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnZxR1pMNjZqTzY0Vm9tQ3Q4UjVNLWpNdmQwQUhCOGxibl9qTWI0OVNwV0U0RmNZZHlwVVEtcGk0RUZKbFEtbk9sRTMtNGIxUHZrN3VDenVUa0k3VjhZSXEtLUItVk1mOVlsenU5QVlFNlliWWlyalJkbndJblY1aGRUNlRVVXAtbXpGQkx2dlJoWnhU?oc=5"
+          "name": "BR",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNTExhUmt0ejlhTG1lYmwtUjZuWUQ3TkZsLTdSaVBnbXAwN3lYOFZROHZMQms5RGhrRzdkWTQ1ZzZ1Yng3XzdzaDNPNk9DU1lDclhOX1M0WFBNQUVuOFY4LXl3ZVhTVF9Bd29tU0pRbGlDZTg?oc=5"
         }
       ],
-      "query": "Turner-Syndrom"
-    },
-    {
-      "id": "e725e364d9d1",
-      "title": "Kulturgeschichte der Medizin: Stadtmuseum Andernach zeigt neue Sonderausstellung - Blick aktuell",
-      "published": "2026-12-16T07:34:00+00:00",
-      "summary": "Kulturgeschichte der Medizin: Stadtmuseum Andernach zeigt neue Sonderausstellung&nbsp;&nbsp;Blick aktuell",
-      "sources": [
-        {
-          "name": "Blick aktuell",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHE4TnpkYWYtWTUwOXRtSkMxVm5sWTJVeFdEWTRYQ2dheUFyNXNoVXRwRnFpQWNSRE1xWXVVVmFPbzJ1X3FzVmZkNmhSbHVHbHZWQWVYSDBMemV0c2huVEJtVkUtNVhOM3pxVlRPM2hNemtiRk1GQzNLY1I2X2VsbnVaNE1NbERfMktPam1nWUx4NjZfbmdqQzV0eWxacWc2M0ZLSHlGNWRIVHVkdHRraTlMY21GanEzR3VIT1NMVzhkOE1TOENHQ2J3?oc=5"
-        }
-      ],
-      "query": "Typhus"
-    },
-    {
-      "id": "2e750c2e902b",
-      "title": "Tsutsugamushi-Fieber: Fälle bei Reiserückkehrern - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-15T05:00:00+00:00",
-      "summary": "Tsutsugamushi-Fieber: Fälle bei Reiserückkehrern&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
-      "sources": [
-        {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSnN5cndLX2I5NUNJVjg4bk9ZemluaGlhaTBTX2RPVWNMNjhRa3gtTjY5eUNsNGRJdV9RQ3o0Um9UWklaQ0ctX0ZSWEhtMVgxWlE2eTMxemZ4ZnZ6Y19fdFg5UFF1QmRDVm1nZlIyb1dSX2NQQUtiSVoySWcwUWg1bE1RTHBfa1BrdFM2ZUJ2R1IxZ1hMcW1lV2VB?oc=5"
-        }
-      ],
-      "query": "Typhus"
-    },
-    {
-      "id": "4602e8b2aed1",
-      "title": "Moderna-Aktie mit Kursfeuerwerk – doch es gibt Fragen - Der Aktionär",
-      "published": "2026-12-18T09:23:10+00:00",
-      "summary": "Moderna-Aktie mit Kursfeuerwerk – doch es gibt Fragen&nbsp;&nbsp;Der Aktionär",
-      "sources": [
-        {
-          "name": "Der Aktionär",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzh4N0NIU2N3TTB4Q0ZLeTlMaXJEQzNDMnNhOHdJT21mZVJqM05MTlJUQ2pEYUl2X0pwVnRNME51VDR5ZE9SZlBLdlFQd1ZWZTdSQ3l2eW1hM0twWXU4MjZDdDRBeGdIZ1JWT0UzeTlYeVdTbDNmb2xaNUFkeEJaRXd1ZHowWkFBZDBXQTZKcGRPUGU2WE9fSUVrcjY1NmhEOXVWVklmZGx3eTRQa0JBRll2VXRDR2M?oc=5"
-        }
-      ],
-      "query": "Urothelkarzinom"
-    },
-    {
-      "id": "bf02316eff73",
-      "title": "Fallbericht: Unklare rektale Blutung bei Leberzirrhose - Medical Tribune",
-      "published": "2026-12-17T12:46:12+00:00",
-      "summary": "Fallbericht: Unklare rektale Blutung bei Leberzirrhose&nbsp;&nbsp;Medical Tribune",
-      "sources": [
-        {
-          "name": "Medical Tribune",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnh0OUNNb3E5S3p5aUxjTEFLdjlPeTZwQTlleGx2QlBJdjlxQ3hiYkk0Ymt2alpRX0hvU0RONGs2TkVyZW5ET2FUR1B1dHE3cFQxVVJ1THlWUC1fczh0cDJvVnN0cDVYOTBOSFpidC13Q3pJdm15cTNmTGlTdGljV3Q4MG9kR1VkMXVlLXpad3NpaXVUcEpGQUk5Zl9vQmhHNlBiZGNFNUFJOXdGOXpGaTlhWWNuTDdOUm5tLWs2dXZodDNTdDVjb1lORjh3RW42c2kyblVaSzFrSTJo?oc=5"
-        }
-      ],
-      "query": "Varizen"
-    },
-    {
-      "id": "f27509be7719",
-      "title": "Neues Verfahren zur Varizenbehandlung in M-V. | Die Techniker - Presse & Politik - Techniker Krankenkasse",
-      "published": "2026-12-15T23:00:00+00:00",
-      "summary": "Neues Verfahren zur Varizenbehandlung in M-V. | Die Techniker - Presse & Politik&nbsp;&nbsp;Techniker Krankenkasse",
-      "sources": [
-        {
-          "name": "Techniker Krankenkasse",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2ZHZVhRNk9La1JldU8yLThKMUZuUmVxZGYxSWJ4c0ZxMW9DMzljNXBySlI5bHNqYkEtdlctZjR5S0NRcjE4c2RCa05qYjMtNkI4Wl96WlVBT3hhWGs3Y3oxd1VEUzJkek9JbEZhcXZMeHUySWpOX20wUVYwQ04wbkpoeGtNbmt2cTUwR2pZbHZ4YWNuNTZJNUVfaHh1WFpVd1l0M2szeGVnM1BUVVlyQ1ItSG12cGRUSXNHY1ZweC1LUlNZYkVPWTRodHE?oc=5"
-        }
-      ],
-      "query": "Varizen"
+      "query": "FAHN"
     }
   ]
 }
