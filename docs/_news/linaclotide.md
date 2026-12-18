@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Linaclotide. 3 vorhergesagte Indikationen."
 permalink: /news/linaclotide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Linaclotide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Linaclotide?">
-<strong>Linaclotide</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Linaclotide</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Linaclotide mit de
 <p><a href="{{ '/drugs/linaclotide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (11)
 
 ### [Schlafstörungen bei anhaltenden verletzungsbedingten Schmerzen - Biermann Medizin](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGFGbXk4OWJ5d3M4eEFIRDcxZm4wc1RpWUZWYUc3al9qa2dYRG14SGYyakIydmhUSDNTRXp6YWdqdkl1NmwwVXczX0cxV0RlSWVHdFdBdjMyLUg1UzZHR0FVNnBSSTlEcE94T19rQVcybEZXbTc4eUk0aUVoNEtueVN1MDhQb2hzSkRONGExY0hsU1RLYnZr?oc=5)
 
@@ -64,6 +64,16 @@ Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WZn
 <span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Insomnie (insomnia (disease))“ (L5)</span>
 
 Quelle: [Deutschlandfunk](https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnZ1WlNRenlyS3hqOTJTY212S2tJR2RjdmJTNDNtZjNVNlpZd2dZRk45MXdDeVBvTW9SZEVzWkZDM1JaQUp1Q09NeVlqRVB2MC1VZ1YzZUZjWklyeUZxWm9XdDFWVFh3MnZ4U0FIMmtfYnRUdmZsMHpTNVNxNnBUV01XUmZTRkgzSDZ0a1ZmWU94NXhBYVJuYUN2eEJwMnlBNXl6TU5WR2dRLVF6MHR0eV9mQ2w1LUVsSWdCdTVKYTJLelBXUWx3?oc=5)
+
+---
+
+### [Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Reizdarm</span>
+
+<span class="news-basis">Bezug: “Reizdarm” → ursprüngliche Indikation</span>
+
+Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5)
 
 ---
 

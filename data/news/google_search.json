@@ -1,356 +1,421 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T02:42:07.730233+00:00",
-  "count": 22,
+  "fetched_at": "2026-12-18T08:45:30.476824+00:00",
+  "count": 27,
   "queries": [
-    "Chronische Polyarthritis",
-    "Conjunctivitis lignosa",
-    "Cystinose",
-    "Cytomegalie",
-    "Da-Costa-Syndrom",
-    "Darmverschluss",
-    "Dauererektion",
-    "Delirium tremens",
-    "Diabetische Katarakt",
-    "Diabetische Retinopathie",
-    "Diffuse Sklerodermie",
-    "Diffuse kutane Leishmaniose",
-    "Ductus-thyreoglossus-Zyste",
-    "Dunbar-Syndrom",
-    "Duodenalatresie",
-    "Duodenalobstruktion",
-    "Duodenalstenose",
-    "Duodenalulkus",
-    "Dysthymie",
-    "Eileiterschwangerschaft",
-    "Ein- und Durchschlafstörungen",
-    "Einschlusskörperchenmyositis",
-    "Einschlusskörpermyositis",
-    "Einwärtsschielen",
-    "Eisenspeicherkrankheit",
-    "Enchondrom",
-    "Endometriumpolyp",
-    "Endozervikales Karzinom",
-    "Engwinkelglaukom",
-    "Eosinophilie-Myalgie-Syndrom",
-    "Epiglottis-Neoplasma",
-    "Erhöhtes Plasmazink",
-    "Erkrankung der Nasenhöhle",
-    "Erregungsleitungsstörung",
-    "Erythroblastosis fetalis",
-    "Esotropie",
-    "Ewing-Sarkom",
-    "Exostose",
-    "Expositionskeratitis",
-    "Exposure-Keratitis",
-    "Extrakutanes Mastozytom",
-    "FAHN",
-    "FIV-Infektion",
-    "FNAIT",
-    "Faciodigitogenitales Syndrom",
-    "Faktor-V-Mangel",
-    "Faktor-XI-Mangel",
-    "Faktor-XIII-Mangel",
-    "Familiäre generalisierte Lentiginose",
-    "Familiäre horizontale Blickparese mit progressiver Skoliose",
-    "Familiäre viszerale Myopathie",
-    "Familiäres Mittelmeerfieber",
-    "Fasciolose",
-    "Fasziolose",
-    "Faziodigitogenitales Syndrom",
-    "Feline erworbene Immunschwäche",
-    "Felines Immunschwächevirus",
-    "Fettsucht",
-    "Fibroepithelialer Polyp",
-    "Fibroma pendulans"
+    "Pancoast-Tumor",
+    "Pankreasagenesie",
+    "Pankreatitis",
+    "Papillitis",
+    "Parameningeales embryonales Rhabdomyosarkom",
+    "Paratyphus",
+    "Pelveoperitonitis",
+    "Perikardtumor",
+    "Peritonealmesotheliom",
+    "Pfeiffer-Drüsenfieber",
+    "Pfeiffersches Drüsenfieber",
+    "Pferdeanämie",
+    "Pfortaderthrombose",
+    "Phelan-McDermid-Syndrom",
+    "Philadelphia-positive CML",
+    "Phobie",
+    "Pityriasis lichenoides et varioliformis acuta",
+    "Plattenepithelkarzinom",
+    "Platzangst",
+    "Pleurakarzinom",
+    "Pleuramesotheliom",
+    "Pleuropulmonales Blastom",
+    "Pneumocystis-Pneumonie",
+    "Pneumocystose",
+    "Postmenopausale Osteoporose",
+    "Priapismus",
+    "Primäre Pfortaderthrombose",
+    "Primäre Thrombozytenfreisetzungsstörung",
+    "Primäres hereditäres Glaukom",
+    "Primäres kutanes B-Zell-Lymphom",
+    "Primäres kutanes T-Zell-Lymphom",
+    "Prinzmetal-Angina",
+    "Progesteronrezeptor-negativer Brustkrebs",
+    "Progesteronrezeptor-positiver Brustkrebs",
+    "Prostata-Leiomyom",
+    "Prothrombinmangel",
+    "Proximales 16p11.2-Mikrodeletionssyndrom",
+    "Präeklampsie",
+    "Präkanzerose",
+    "Prämalignes Neoplasma",
+    "Pseudo-von-Willebrand-Krankheit",
+    "Pseudo-von-Willebrand-Syndrom",
+    "Pseudoachondroplasie",
+    "Pseudoallergie",
+    "Pseudokrupp",
+    "Pulmonale Hypertonie",
+    "Pulmonale arteriovenöse Malformation",
+    "Pulmonales Blastom",
+    "Pulmonalklappenerkrankung",
+    "Punktförmige epitheliale Keratokonjunktivitis",
+    "Pyruvatkinasemangel",
+    "Quincke-Ödem",
+    "RRMS",
+    "Rasmussen-Enzephalitis",
+    "Raynaud-Syndrom",
+    "Reaktive Thrombozytose",
+    "Refraktäre Zytopenie des Kindesalters",
+    "Reizdarm",
+    "Reizdarmsyndrom",
+    "Reizdarmsyndroms"
   ],
   "failed": 1,
   "news": [
     {
-      "id": "9e4dc841c0bf",
-      "title": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen - PETA Deutschland e.V.",
-      "published": "2026-12-16T14:12:35+00:00",
-      "summary": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen&nbsp;&nbsp;PETA Deutschland e.V.",
+      "id": "3fa04cb9dce5",
+      "title": "Lipämische Blutprobe: Bedeutung und Nachuntersuchungszeitpunkt - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Lipämische Blutprobe: Bedeutung und Nachuntersuchungszeitpunkt&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "PETA Deutschland e.V.",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTFWU2J0Mlh0R3VpeWRXRmZKTDY4M1lzQVlyWlJxR3ozN1dORndSQVVGRGsybmVLRzVlR05JSEtEcjV4dmx3LTZNZmVhSmVJQ0VmdGFfb01tcWJvZzFNOEhSbUp2RjRneFVBaFlFUnp3NmRNblV2c3ozVDgtZE1ZZ3ppb1RDM1JNQ1JxdVJvMmVUM3AzQ043akVQOTdHTncteTJGZkdwQW5ibmNUcUY1dWplUGV0T3lfS1l6UG5vNHJmY2J1UWFjTWNZQUpoR2NYTmU3bmdra2Y1NXo2aW5ZeFZVSS1aVGpBejhZZTlVY1dHcEU?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR2pPNEpKSGNvdHhsbDBRdVZJaHdLdVUtXzlGZFdFOS1HbWM0ZUFDa2xVd3o0bkhDV1oxWmExbG95SjNDTm0wSEVhZ3N1bjZqeHRYQmR4eFBvTzRwQnVfX3BmT2N6aEk5NHAySjBSYm9JdTRtWGdjd0tCVmw1WTNCbGU4THJ4dw?oc=5"
         }
       ],
-      "query": "Darmverschluss"
+      "query": "Pankreatitis"
     },
     {
-      "id": "f6df035e4f21",
-      "title": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben - Die Glocke",
-      "published": "2026-12-14T18:30:00+00:00",
-      "summary": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben&nbsp;&nbsp;Die Glocke",
-      "sources": [
-        {
-          "name": "Die Glocke",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYld5dEREVDZtVUZ1YURkVkI4WFZFeDlUcHItQ0tTX2RIY0lnMG1TYVFrUmpsaU14X0VYbFVkY3Rrb0pJMmNPOGd1LUNtN2xUclZJdlNBV2FsMWZIR2x1LXJUXzVqbl9UMExzWmVoWXN1UFd2bDlnNmFLdHFGeE51VkNqMktQWVlKYjJHWHN1V2R4cU1lVEZLeWNXdlA3RWN6dFN3VzJCMV9oS1FIcy1PWmdaVWwyLXQ5VVh2WkVQa3lBbG1fU1JZSE5Hemc2NTV3MEQtblQxa2dhQ0hmeEpYMF9FOHJ0OGlVQktfbEVtMTNOUQ?oc=5"
-        }
-      ],
-      "query": "Darmverschluss"
-    },
-    {
-      "id": "348ee7ebcb1a",
-      "title": "Mehr als nur Brillen: Fielmann wendet sich mit neuem Angebot an Diabetiker - Hamburger Abendblatt",
-      "published": "2026-12-16T04:59:00+00:00",
-      "summary": "Mehr als nur Brillen: Fielmann wendet sich mit neuem Angebot an Diabetiker&nbsp;&nbsp;Hamburger Abendblatt",
-      "sources": [
-        {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXpseGVYSHFEaGtkVmJRN0M1SDdGWTV0Uml6X2dxVTZ5TnR6NndyR0F4Y2RkTllZTlpYVHlmVTBrTzRyZlFPVkRKWEVZalZMdi1kTFZyQlozWjVkczdzNXpaYkNONU8wV0dMSjlFS0xKTmwxeEkyRUh5ZWRVQXlhbzZfRmFwQkJfODg5d0xNVHZaYWtCZTJuMHBZR1JBU25JMVVseG03RlFDU2gzMzduM2lJMnVXMVQ3U2VxRHlTX1ZER2VneDgxNm85WkR0bU41OWJRdUFHcw?oc=5"
-        }
-      ],
-      "query": "Diabetische Retinopathie"
-    },
-    {
-      "id": "0978e1297bdf",
-      "title": "REGENXBIO-Aktie: Christine Mikail zieht in Verwaltungsrat ein - AD HOC NEWS",
-      "published": "2026-12-16T02:43:11+00:00",
-      "summary": "REGENXBIO-Aktie: Christine Mikail zieht in Verwaltungsrat ein&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODB5ODREaXQzMUJfaktzdk5rbW5zVUp4dTI2UHQ5c2hvMHh6TU1CT2tIVVZXVEcxNnZDakd4NEZUTUY3dVgxZU9vNVQ4T3c1TmhBd3ppVzlrYkxQREE5dVljaWIxN3U3OGtGRHcyRGJYV3B0bjlDVXFWdjZDZzVBMm1FRkpsTGdhWWVoVUQ2RFJQTmNXZW55cTgyY1djUnhxTGtva0FkcFVmcV9FUzJyNkhWQ3FTSTViaDhN?oc=5"
-        }
-      ],
-      "query": "Diabetische Retinopathie"
-    },
-    {
-      "id": "1fa97f454b14",
-      "title": "Fielmann erweitert medizinische Augenvorsorge - Presseportal",
-      "published": "2026-12-15T13:00:30+00:00",
-      "summary": "Fielmann erweitert medizinische Augenvorsorge&nbsp;&nbsp;Presseportal",
-      "sources": [
-        {
-          "name": "Presseportal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnWVVuWjFxMXJITmtwWEp1UGV0OVE3NjBRVkIzOUFVUWhjS291R0Y3aGI1LXJLcVBuWHV6a3lfclhicVRxR0E3NFdiLTNZQXZ6YUlKY2Z0WQ?oc=5"
-        }
-      ],
-      "query": "Diabetische Retinopathie"
-    },
-    {
-      "id": "0a21f053873c",
-      "title": "Stifel stuft Ocular Therapeutix mit „Buy“ ein – Potenzial von Axpaxli rückt in den Fokus - Investing.com Deutsch",
-      "published": "2026-12-14T21:18:00+00:00",
-      "summary": "Stifel stuft Ocular Therapeutix mit „Buy“ ein – Potenzial von Axpaxli rückt in den Fokus&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS0lNTmdXeVdoOUNLQnVZdkcwWDJNaF92RDdvREVxVTRqRndMUmpZSWh0dm9yR0pTeHQwRlpJNXBxVlFJd3FwN0ZOZndOa2FTbXpqVkZ6elVFM2g4Y3BMdzk1SVpIOGxjeGRPWDhmRThGak9RY3RrVHZ2My13SVgwbmtIT016a2c2WGFzUzhGdkJCd2pqb2x0bWJBRVRNX3pyU2lHVklDOGVuNXh1cjFEdzh1b3dfTXg4a3BFd0UyaWE4TW16WG1fMzBrWmE5OEV0TGxOZ0pLV1A3dUZN?oc=5"
-        }
-      ],
-      "query": "Diabetische Retinopathie"
-    },
-    {
-      "id": "b7e454976086",
-      "title": "Ca Mau Augen- und Dermatologieklinik: Erhält modernste Fundusfotografie-Ausrüstung. - Vietnam.vn",
-      "published": "2026-12-14T01:27:04+00:00",
-      "summary": "Ca Mau Augen- und Dermatologieklinik: Erhält modernste Fundusfotografie-Ausrüstung.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9c42cd1eb2cb",
+      "title": "Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt. - Vietnam.vn",
+      "published": "2026-12-14T08:02:30+00:00",
+      "summary": "Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjFQSnRtamlaTnNadWM3NWlwRVhfZC1BSnRrclVKeUNySHBRVW5BUzFOX0JYRkNHVkFJVXRScFhKWmItYnc5by1NYVpFUUN3T3daWUtFUVlyUnpjV1B0T2lXS1FYNGJiLWl6LVBLUVVOeWZEbUg2cm1aMnZaOFFJZnB4bmFIWi13MzZQRWNPNmF6blBpMzkzN1doNExMQmMw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDgwZF94S2I1cTNST0lCdGRWYTFuSGZabjFGRTFtbkZWRTJLY1puMEZmTDBMVk1TMzUtMmx1ZXNHQkVPb0UwUVVHVTlzWWVCdGF5YU5XczRfMHpRMVBOX0JfMVE1SGY1SU9WMUpoUzR0TExMOVFuZlBUVWlrWnFhT0RlWWhGRnEyMnEwLWwyTndJLWozVTlKNDFR?oc=5"
         }
       ],
-      "query": "Diabetische Retinopathie"
+      "query": "Pankreatitis"
     },
     {
-      "id": "8bc47819335b",
-      "title": "Diese schweren Augenerkrankungen sollten Sie kennen - BILD",
-      "published": "2026-12-11T14:41:12+00:00",
-      "summary": "Diese schweren Augenerkrankungen sollten Sie kennen&nbsp;&nbsp;BILD",
+      "id": "c6158ac80891",
+      "title": "Timati (Berlin) - Rassekatzen aus dem Tierheim / Tierschutz - Deine Tierwelt",
+      "published": "2026-12-14T07:08:09+00:00",
+      "summary": "Timati (Berlin) - Rassekatzen aus dem Tierheim / Tierschutz&nbsp;&nbsp;Deine Tierwelt",
       "sources": [
         {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGFJNVhFckkyalZsZjVTOVd2b2JLX0QtdjNoOWgzelBsS254MzdQRkFNQWFIRVZBc01NUnAyaXJmMks4bXl5MUZlZUl3SWVnZ0hMMTAtVDBUM3h0TE9UVzNUR3ZuU2FCVmtFSnZzQi13eXN2UkExZkl2d0JSdU9BU3F4bkxpenpDZ3ZxbWpCOUItZnZQZnF4eEVSNnVDWGxieTQ3N0YyTk1WU2lFeGZqbXNDS0RPM25W?oc=5"
+          "name": "Deine Tierwelt",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hRHhzYXFCQTZvZGs1X2NVNi04eF9DbDFMUElkVjlEdVh3QjJ4SG5QNHBaY2R6bGZlcGpYOTgzdGFZMHRaN0pBdk1ROXptWnF1S3BNRnhCamdhODhfekR5alh5SzJjOEpQQTBMQWpR?oc=5"
         }
       ],
-      "query": "Diabetische Retinopathie"
+      "query": "Pankreatitis"
     },
     {
-      "id": "5d6cbc6388d8",
-      "title": "Das Ca Mau Augen- und Dermatologiekrankenhaus erhält das konfokale Fundusbildgebungssystem DRS Plus. - Vietnam.vn",
-      "published": "2026-12-11T11:23:27+00:00",
-      "summary": "Das Ca Mau Augen- und Dermatologiekrankenhaus erhält das konfokale Fundusbildgebungssystem DRS Plus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3f4022b644bb",
+      "title": "Nach Gesichts-OP: Brandi Glanville setzt jetzt auf Laser - Promiflash",
+      "published": "2026-12-13T06:12:00+00:00",
+      "summary": "Nach Gesichts-OP: Brandi Glanville setzt jetzt auf Laser&nbsp;&nbsp;Promiflash",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGpyU1h1MXJCSUo2S2NzV3NCaU1qVUxPVXJfVEpwbXNZekdWOEp0dWlQWE54TzUxdXFSZmMzMy10Tnkwa0VGWmJGanlnMUhPMldYR19FdjNrTFZTUFJSSWhHQlQtSnctR25pSmZqc25BNDloWnNmbWNibzE1YUNyeXNENnVNUnVDbXJLTldfR3ZFMkF5R3UxMGFOazZwZ0paZFp5cWZIcTBkeHlqemc?oc=5"
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2N5X2plNTJ5SFFQOUdTWXpCaW0xUDVWUzZMYkgtU21qcTdRam5ZUTJpMkxRRGZOUWZGTzhDaFZHOS1rc1Uzc0RJX0h2SUp0MWh4TkRqMnlFc205ek84Qy1Ka19vVWlGX1hYemhqMFBCSU9ybDZzN1ZkcGZIS0R1Snk2YUR2YUpheDJaRGdiZklSWEZEUUowQnkyQXBGdVZPb3N6Ug?oc=5"
         }
       ],
-      "query": "Diabetische Retinopathie"
+      "query": "Pfeiffersches Drüsenfieber"
     },
     {
-      "id": "db5a0ce7e9e1",
-      "title": "Warum sind Melatonin-Gummibärchen für Kinder gefährlich, Professor Lücke? - Ärzte Zeitung",
-      "published": "2026-12-15T11:27:49+00:00",
-      "summary": "Warum sind Melatonin-Gummibärchen für Kinder gefährlich, Professor Lücke?&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLXVfQ19LeE13YkJWZ0VScUQyY0c4QmNsaVhoUEpwR3I3Y1pPaGVtQUxfdUZTMWE1VG5YZmo2cjRkaHdsYUZOblRGY0VCSF9QWnlEenB3azQtSWRycUFiU3JnNTdhVUp2WDFUeEl3eGlaNExtWU5NYkpOMDlmamxpYW42S3ZlMkxlTGlKWUxTSDNQcDZUMnk3YkNXSlE5UUZYRjJyTjhhZGZ3MFJYdUNzTUZqU3Rlb1FhdEt3aDI0UXFRUXc?oc=5"
-        }
-      ],
-      "query": "Ein- und Durchschlafstörungen"
-    },
-    {
-      "id": "a84e03c5c1a0",
-      "title": "Warnung vor Schlafwandel-Episoden, die durch Stress ausgelöst werden und selbstverletzend sein können. - Vietnam.vn",
-      "published": "2026-12-14T12:11:22+00:00",
-      "summary": "Warnung vor Schlafwandel-Episoden, die durch Stress ausgelöst werden und selbstverletzend sein können.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNajNCQkJIdW5fY1pZS3ZpYURCbXJVVEc2dERlMU11b3JMT1hDS2JZRkFScThSVmI2YzhkcGljWDQ0MUNja3dERmZHR3dJTnhUUkJ4NTFQaXVjWS1KTFVILTBKa1lLeV9ldF9EYUFsT0ZZVEdGZnhsQlZzbTVpY0d0bmRfeTNaUHdJMmw4MndOWmhPZWxmOHF4eEtSYmhWMkk?oc=5"
-        }
-      ],
-      "query": "Ein- und Durchschlafstörungen"
-    },
-    {
-      "id": "4ecbaf25adb5",
-      "title": "Die Frau litt unter lang anhaltender Schlaflosigkeit und erlebte wiederholt Episoden von Schlafwandeln. - Vietnam.vn",
-      "published": "2026-12-14T10:41:15+00:00",
-      "summary": "Die Frau litt unter lang anhaltender Schlaflosigkeit und erlebte wiederholt Episoden von Schlafwandeln.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNKQXFFdzVjWER5WF9qT1NLRHBhaW9Eajdjc0dKYUdpc2kzOEZrdk8waW4tNkZpaWNNeV91TDN6d3B3ZlJZR0wtXzkyNUdTWUNoN29fOVpFM0V3WDFNZ1RlSC03Z1Y3Q25leHhTQklsaUhZY1FPUEw4MkVUZERCYmxKZ1M4aEU?oc=5"
-        }
-      ],
-      "query": "Ein- und Durchschlafstörungen"
-    },
-    {
-      "id": "bf47269780e3",
-      "title": "Schlaf – die Grundlage für Gesundheit und Lebensqualität. - Vietnam.vn",
-      "published": "2026-12-13T11:34:49+00:00",
-      "summary": "Schlaf – die Grundlage für Gesundheit und Lebensqualität.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkJDVEpFVEhqakx6QlBIeUhQYjlZWTBHYjd0d0ZlZW1SYVJMQnBUUTdoUUVXM0VybHNucXhzOTVDWl9BSVVEbXMtZFBjc2oxMXc3akNiYTcxRnk3SlA5ZklibzR3bUNxSmp3LTJ1d0FFMEE4a1o4c0F3YVYzRnNkaA?oc=5"
-        }
-      ],
-      "query": "Ein- und Durchschlafstörungen"
-    },
-    {
-      "id": "c1fceecdba9c",
-      "title": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters",
-      "published": "2026-12-17T18:35:09+00:00",
-      "summary": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit!&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5"
-        }
-      ],
-      "query": "Ewing-Sarkom"
-    },
-    {
-      "id": "55886aea4d61",
-      "title": "Ana Obregón und Alessandro Lequio wieder gemeinsam in Madrid - KarloBag.eu",
-      "published": "2026-12-17T15:27:06+00:00",
-      "summary": "Ana Obregón und Alessandro Lequio wieder gemeinsam in Madrid&nbsp;&nbsp;KarloBag.eu",
-      "sources": [
-        {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObDRwblRENl9PbmVHVkdUdFlGQVQwMFlsM3hNRTh2UF95SmZxWDlCUTFIVWY2SmM2WTJ2UFFRMjNyTnVIcUhZN0w0cVpxd2ZuNjFhYjlNRzFRbU9DYXVlelhkVmFsNHdnTXAwa1JUd1VKYmYwdmMwUmxSN1RaYUxjUVNHLVIyZXdlNTdYWGNXV2E1eUlpQ2NQbnR6QnB1Y2Y4UjBKaHpvbXZyd1Q3VGFnVlhJanJWUmc3M3huRE9fVkk?oc=5"
-        }
-      ],
-      "query": "Ewing-Sarkom"
-    },
-    {
-      "id": "b80e929fd693",
-      "title": "Ewing-Sarkom: Krebszellen nutzen ihren Stoffwechsel, um dem Immunsystem zu entkommen - Biermann Medizin",
-      "published": "2026-12-16T06:49:36+00:00",
-      "summary": "Ewing-Sarkom: Krebszellen nutzen ihren Stoffwechsel, um dem Immunsystem zu entkommen&nbsp;&nbsp;Biermann Medizin",
-      "sources": [
-        {
-          "name": "Biermann Medizin",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzAtUDFMYjMtQTl4OG9Ec1JsRXJERThyYWpLbmtYaDVoZ1B4Z19LTkRIYXQ4NFp0M3Z2TjFDUUdHdHhQN042Z0dUYnZTbkQtdjc3Qmc5WWp5eExGQzNUb0F2aEZ0VmVubmNwSWZ1T0JGNkktSnd4VE9GTGpGTGVZcTVQcmJCMmZYbXNXM1NGczR4ZWEzUzRLZDI2TFl1VkRvbkhHUUFsN2Nnc05HRnRmVw?oc=5"
-        }
-      ],
-      "query": "Ewing-Sarkom"
-    },
-    {
-      "id": "5f4ad9afe3dc",
-      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
-      "published": "2026-12-11T18:27:36+00:00",
-      "summary": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
-        }
-      ],
-      "query": "Ewing-Sarkom"
-    },
-    {
-      "id": "56fa67d06f90",
-      "title": "Raiffeisen verdoppelt Spenden: Weihnachtskugeln für den guten Zweck - MeinBezirk.at",
-      "published": "2026-12-11T09:41:44+00:00",
-      "summary": "Raiffeisen verdoppelt Spenden: Weihnachtskugeln für den guten Zweck&nbsp;&nbsp;MeinBezirk.at",
+      "id": "613d4faff93e",
+      "title": "Radsport: Paul Viehböck hat ehrgeizige Ziele - MeinBezirk.at",
+      "published": "2026-12-12T15:46:33+00:00",
+      "summary": "Radsport: Paul Viehböck hat ehrgeizige Ziele&nbsp;&nbsp;MeinBezirk.at",
       "sources": [
         {
           "name": "MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlNkMndTR1A1dEpKS2FmNEpwX29PV1FfSE9qRTlwV2dyNVVoRDh3aFlMZmRqWlduMFhhQTZnS0lTdXJPMWh0ZDNtaUhEek1UUW5Zdkg3SEo4ZmJ1SDluUXp1dWVYTkNHNHFUX29Mc1BGUVpySnphTjNXeXc0VF9TamQ1LVJlem9Bc0l5Tmlna0Jqa2FlcTZOLXdobw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFdkc1BZWFNaX3hNVFdPc0tzd1JmMWlXR1hPakZmQnNPZ0xqTzlHNUxFNkVwSjRPRXhiNzVsSldzelNEYXVwbG9lV0Jta08zNkNxdUtGWXZ6VUFQd3Nlb1VrLVA1NzZNSXJEOGNuUWpCXzBXM2VrWkpvc3V6djRWRzBNdXJRSDk1a3NLUzZtT0VlaWljaFpBYW1n?oc=5"
         }
       ],
-      "query": "Ewing-Sarkom"
+      "query": "Pfeiffersches Drüsenfieber"
     },
     {
-      "id": "16e2d02ce7eb",
-      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
-      "published": "2026-12-16T02:21:19+00:00",
-      "summary": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen&nbsp;&nbsp;TV Spielfilm",
+      "id": "1d9ee653b6b9",
+      "title": "Da hilft nur noch Glitzer: Zwei Bastel-Muffel trotzen kreativem Chaos in der Zwickauer Wichtelwerkstatt - Freie Presse",
+      "published": "2026-12-16T19:30:00+00:00",
+      "summary": "Da hilft nur noch Glitzer: Zwei Bastel-Muffel trotzen kreativem Chaos in der Zwickauer Wichtelwerkstatt&nbsp;&nbsp;Freie Presse",
       "sources": [
         {
-          "name": "TV Spielfilm",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5"
+          "name": "Freie Presse",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWHptb2VfVHVqdFFXYktmVENZUVp6bDNOaXd5OXhGNlVzcS1QTHBTUzBDMVI1R3Nqc3g1QzZRYnlnTzU3NzZ5NVJ2WU50MnFDdnM4WlNqTkxjRHZHQll3WDYtQXdLNWNDY3ZnT2Q0NG9QUDM0dk15VEotU0VxZjdnYzE4N1FnUmRtT0YzV2U3ZFl4ZGpzSXowWHlVSEtoZG04cnBjbV8yblN1cGNxUTg2UE01MVY3M3A1alhnUHhyUVUwRDMyQlFXX2FZeVpmTVVoSmpRWVpsNE1zN2FxQ0lnbG81ZVlLdHBDTkV3UGpVeXZueWM?oc=5"
         }
       ],
-      "query": "FAHN"
+      "query": "Phobie"
     },
     {
-      "id": "8a01bb44720a",
-      "title": "Omas größter Wunsch geht in Erfüllung: Und der Enkel darf mietfrei wohnen - dank dieser einen Tasse | BR.de - BR",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Omas größter Wunsch geht in Erfüllung: Und der Enkel darf mietfrei wohnen - dank dieser einen Tasse | BR.de&nbsp;&nbsp;BR",
+      "id": "4bec4eb3331d",
+      "title": "Autismus und Phobien: Angst, Schreck oder Reizüberflutung? - Steady",
+      "published": "2026-12-16T12:52:05+00:00",
+      "summary": "Autismus und Phobien: Angst, Schreck oder Reizüberflutung?&nbsp;&nbsp;Steady",
       "sources": [
         {
-          "name": "BR",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNTExhUmt0ejlhTG1lYmwtUjZuWUQ3TkZsLTdSaVBnbXAwN3lYOFZROHZMQms5RGhrRzdkWTQ1ZzZ1Yng3XzdzaDNPNk9DU1lDclhOX1M0WFBNQUVuOFY4LXl3ZVhTVF9Bd29tU0pRbGlDZTg?oc=5"
+          "name": "Steady",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNczJwNG5qbVFva0xKS2htMktsY3BvYmtIdUpET3FSZzZGN2d6eEEzMC1kVkdIUDZ4REc0cGVMcE8wbDl2Wmp1enRXWUQ3RWdDSWk5SVBVUXBpMmk5Y3R5STNCTmV2a0JJNERWMUNRTHF6U2xBZF9xdnVaWXVBREk4YUpKSG0?oc=5"
         }
       ],
-      "query": "FAHN"
+      "query": "Phobie"
     },
     {
-      "id": "4bdf2e264e70",
-      "title": "BR Fernsehen Süd - ARD Mediathek",
-      "published": "2026-12-13T12:15:00+00:00",
-      "summary": "BR Fernsehen Süd&nbsp;&nbsp;ARD Mediathek",
+      "id": "9643c4a37e80",
+      "title": "Murdoch Mysteries - Auf den Spuren mysteriöser Mordfälle - tele.at",
+      "published": "2026-12-16T00:11:16+00:00",
+      "summary": "Murdoch Mysteries - Auf den Spuren mysteriöser Mordfälle&nbsp;&nbsp;tele.at",
       "sources": [
         {
-          "name": "ARD Mediathek",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkRLb1JYc1ZLdmdNeVoxQU50OVptTmhWbFhGNmFoX3JDeE9oZFB0VlNieU9kbFkyZDRWYU96bXJTUnRrWl9lejVvNWpMOGdKUDc2blp0QW1wMkIwVU96M0ZKeVJXNmR0OERzdkdESkhQcTB3NUN2Ri12dkY1azNzbmtsNlJfVFp2dDE4WllEZFRQVW8?oc=5"
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0R5S0MwV3BBOHA3QnFfWnh4eVFmNFhPNVIycVVydHJrall6SzhaSnB5ZWVYbW1ZSk9XMXoyYkV3bXdfekR1dVZNdk9mRlZqVVg1U1BTTVdIVGhTeEpuY0RrNzlJVldMQVVaYnFmTkNwd1EzdlhFZzNVbUhQX0JLbWZBXzdFZVF5ejRjZzZ1eHdXLWdWeXNjNGJRTXRualp2WHpqWkNrSTk0R1pfaDhEQXhFa1k3R0YzT2c?oc=5"
         }
       ],
-      "query": "FAHN"
+      "query": "Phobie"
     },
     {
-      "id": "f9318ba8b07e",
-      "title": "Sternstunden - Marcus Fahn in der Spendenzentrale - hier anschauen - ARD Mediathek",
-      "published": "2026-12-11T15:36:37+00:00",
-      "summary": "Sternstunden - Marcus Fahn in der Spendenzentrale - hier anschauen&nbsp;&nbsp;ARD Mediathek",
+      "id": "76b11930f9be",
+      "title": "EINLADUNG zur großen kath.net-Novene zur Muttergottes von Guadalupe - 4. bis 12. Dezember 2026 - kath.net",
+      "published": "2026-12-11T10:11:26+00:00",
+      "summary": "EINLADUNG zur großen kath.net-Novene zur Muttergottes von Guadalupe - 4. bis 12. Dezember 2026&nbsp;&nbsp;kath.net",
       "sources": [
         {
-          "name": "ARD Mediathek",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2ttTTZkR1A0NTdxVWhVb3pJTG9hYXZwc1NMTGNxMmFSNDQ3UV9ISlJnM3lBRmhJRV9JVW13N3NpVzNwYnNkbzZYaUZvZjJuV3pQLWtpNFFDS1FLVVlLWU1ZVmp0LVVyazAxTkd1czlnUjRBWFd3dHBCXzZPaWZJTTFSNE5HeXZiNlY4WTRRTXk4Y3RjMlZHdGVuZWhTbHlqMzVUN1VxSlQ2TGRVX2JpLU0zOWRiSl80UHpRQmU5RjYtYVZoYzAxRjNHQkR5X2dGa0E?oc=5"
+          "name": "kath.net",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9MdTdwS25SU2k1bExIR3dhZXlFLVF3cGlZZG1ZWFdCSkVsenhQLVpPd0JIdVEteFY1Vm50Q0hjcVU?oc=5"
         }
       ],
-      "query": "FAHN"
+      "query": "Phobie"
+    },
+    {
+      "id": "8aae7a13e99c",
+      "title": "Speiseröhrenkrebs: Warum er oft so spät erkannt wird - Ihre Vorsorge",
+      "published": "2026-12-17T10:17:50+00:00",
+      "summary": "Speiseröhrenkrebs: Warum er oft so spät erkannt wird&nbsp;&nbsp;Ihre Vorsorge",
+      "sources": [
+        {
+          "name": "Ihre Vorsorge",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWF9YQlBPbXN4cVlBdVNydUhaaTRZUFE4bTZqT2RPMHRxWXMwR2VONHdFWnNxX3BsUHZHR1phdDU0Z3VvSnRCLTljZnF3SkFFdUE5OFBEN3RlNDBhbVpvZko4emk0UHNVRGZFRFUtYW9YLURwWWN6UGtNeXM1SjlNSEVhMjBUNnJiQ0k1ZDU5RFNOXzd3NlIySjNYU0VBMVhrelRGc3RnNjc?oc=5"
+        }
+      ],
+      "query": "Plattenepithelkarzinom"
+    },
+    {
+      "id": "a672fa849852",
+      "title": "Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters",
+      "published": "2026-12-11T18:27:36+00:00",
+      "summary": "Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren&nbsp;&nbsp;Cancer Fighters",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5"
+        }
+      ],
+      "query": "Plattenepithelkarzinom"
+    },
+    {
+      "id": "b95568a38f78",
+      "title": "Beziehungssache: \"Prange 2 - Man ist ja jetzt Paar\" in der ARD - FAZ",
+      "published": "2026-12-15T16:33:01+00:00",
+      "summary": "Beziehungssache: \"Prange 2 - Man ist ja jetzt Paar\" in der ARD&nbsp;&nbsp;FAZ",
+      "sources": [
+        {
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjRXd2ZLZk40a0huX2NRTkxyMW9HaU5LZ2VRcGs3dVYyaXJzSUU5dkFuVFZveUJGX1E3aFFGN1dwOG1rOFRnaFp3em9Xb2c2UzRBbWZWQ0U1ckJHMFZxLWJRaDZCREJWQ3B3RDRIQzBuTUFZZzdyeFlHUUdnUU5wZUdJWDAtSm9OOTBsQU1BNDBBQWdsRExxR0VpcUVJc1JHS3E2N0hNR3ZkeHp2UW9Tc1ZTNVJSeXRGQ25OUkkxMEM2WHpQOFV5aDZYWE8za0k1RGEzZG53?oc=5"
+        }
+      ],
+      "query": "Platzangst"
+    },
+    {
+      "id": "51fa6cdcb42b",
+      "title": "Dr. House - tele.at",
+      "published": "2026-12-14T18:08:18+00:00",
+      "summary": "Dr. House&nbsp;&nbsp;tele.at",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRW5TRzUtTlJmei1JTTBleEdQQVl5MnBjSzYxQ0JsUjZMWlF0ZXhDQnU2Wmtabnp5V2xJV1ZSbGhVaHZMdmRRUk95S3dmeE9XS1hTZEhKYUZJMDYxRUN1M1NUbWVwcnRyZFVsMHZ5WHJXTGROWnI2dzVPUGw3OFZfUlRn?oc=5"
+        }
+      ],
+      "query": "Platzangst"
+    },
+    {
+      "id": "b1464935643d",
+      "title": "Survival-Guide für Dresdens Striezelmarkt: Tipps zu Stoßzeiten, Toiletten und Orientierung - Sächsische Zeitung",
+      "published": "2026-12-11T13:35:42+00:00",
+      "summary": "Survival-Guide für Dresdens Striezelmarkt: Tipps zu Stoßzeiten, Toiletten und Orientierung&nbsp;&nbsp;Sächsische Zeitung",
+      "sources": [
+        {
+          "name": "Sächsische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZFdqdnc3MlRqWkw1bU0xMzAzY3YwNHozbWxfWWo4NmpvTDR5aUJINUh6bkVmSDNOZzBTS05UbDl2Z2hJaHAxUk0tSTVlZWU3X0tSWGc4N0h0VnA4TlV6ODljUXNJc3dqcTA3MWpRU3JTUXAzQkRXOVhhX0g5anZzMTlwc2I3cGtSdV9sMUtWQUVMSUd6cVlWbDdnTVZlbTgyNG9LUHUwdjdlS0d6OWF3QkstZXRUbHl4MGtWTXN6MVhMQWo3cTJVT2p0MENrNEYzWXMwYkxKU2dEVTdyV24tOVpoQmZXeEV5bUpPZVY4LTRDTXhVYlpsZdIBlAJBVV95cUxNbHpoRzNqM1d2NS1HdlFZNXF3ekVvZmczRXpnTEdjU2FHa3RBQktuZWt3ZmlpVWJkTmY5NjRKMHZvZTROLWRJRnRjczR4OTgzYnpQMzFQOVJLOGI4a2Z1emp5dmppbERxQ3pmQUZKOThyYnc2MmdwV1NGVU95NXBfSkwydlZKeHcxbk9sVTBFY0pwNzI4anh6MXZFYWxoUTJpVGc3cGVPdjRZMnZnOHpleFVqaHdYSmQ1aHU0R2tVakpCTXV4emFLTXlkYnNuOENKVTQtdFIwSkw2TUxzMG1icmtKd2JSSV9EbVdLZ3p2MTZtLV9IVjlQSHlDdnNQMjUwc1VKS1NxU1Jzb0dhZUFyVGJRMXM?oc=5"
+        }
+      ],
+      "query": "Platzangst"
+    },
+    {
+      "id": "9f89874ee53f",
+      "title": "Schwangere Frau erleidet kurz vor dem errechneten Geburtstermin Krampfanfälle und fällt ins Koma: Rettungskräfte retten Mutter und Kind das Leben. - Vietnam.vn",
+      "published": "2026-12-18T05:53:49+00:00",
+      "summary": "Schwangere Frau erleidet kurz vor dem errechneten Geburtstermin Krampfanfälle und fällt ins Koma: Rettungskräfte retten Mutter und Kind das Leben.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFSRTdmVHN4SXFvSE93Yk4tTGpYeWxMcUlRTWk5X1lHb0tuWmVGYkZiR2tOQjRlbjV4eFlqRzM2MVU1TXROM1RxQWlNRlZNUzJJeThPQk1yMXZENWt5bmRKRnB0U01QSGlZaVNUNmNjVnRKWU40V1lGQXdUWUd3b0t6Y2tNZGRsOVlUaHROMzhMX3RhZXRJQnJ2d3R6bG8?oc=5"
+        }
+      ],
+      "query": "Präeklampsie"
+    },
+    {
+      "id": "bbce080d3fa0",
+      "title": "Erhöhte mütterliche Glukosespiegel können über verstärktes Plazentawachstum das Präeklampsierisiko erhöhen - Biermann Medizin",
+      "published": "2026-12-17T11:01:04+00:00",
+      "summary": "Erhöhte mütterliche Glukosespiegel können über verstärktes Plazentawachstum das Präeklampsierisiko erhöhen&nbsp;&nbsp;Biermann Medizin",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDMtS1VRc3ZjcmRhbHJUSTY4YUg2WUkxMWV2aXp3N2d1R1pFS1VBcEJDQU95b2FyYmZyM2dfa1ZOcWFEZXhQbUtTVUpMcGNyLWFOY2N3dU4zdXFFUmcxbXJhLUxjaVR2VU1Ha1FPYnhwcXdLYTZHVWZjOUpGam9Jbl9ndGZBWGZTOEM4eTFYbzJRX3pBOHU1QU1DV0Z0SGxEekNGcHVzcnFkclNwUWZRcXVVeGZmWk9HSlNB?oc=5"
+        }
+      ],
+      "query": "Präeklampsie"
+    },
+    {
+      "id": "ddd34a5e7260",
+      "title": "Lenalidomid: Warnhinweise werden erweitert - TARA24",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Lenalidomid: Warnhinweise werden erweitert&nbsp;&nbsp;TARA24",
+      "sources": [
+        {
+          "name": "TARA24",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWm5ETmJVeTNCeFR3NE5FRm8yX2dUakdYMFlOU3FVdHY3LS1DZlBGN2JIZVM5dUNFcERBbnVPU2pCM2xIVFk5aWlHMFY0N2YtbTNMcVBnbW5VNmQ5VDhCMGVseVl2YkVnTE1iQ3FacjFWbUYxNThBLVJuQkRId1cxdWo2NFFFSXc?oc=5"
+        }
+      ],
+      "query": "Pulmonale Hypertonie"
+    },
+    {
+      "id": "4d7e940efb46",
+      "title": "Was zunächst für eine gewöhnliche Grippe gehalten wurde, entwickelte sich für einen 6-jährigen Jungen zu einer 38-tägigen ECMO-Behandlung. - Vietnam.vn",
+      "published": "2026-12-16T11:47:04+00:00",
+      "summary": "Was zunächst für eine gewöhnliche Grippe gehalten wurde, entwickelte sich für einen 6-jährigen Jungen zu einer 38-tägigen ECMO-Behandlung.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWNSZFdKWnA3bVlpMU83QldhcU1TT0pyRkxrMThjU0NvQnQ4TnBOY21ueWVOQUlZdFd4em9ENXFEVk1aVzJCMDFvRlFzS2JlUjU5N3o1cUtaUm5zQTdzZkMxUVUwaXIwNGZKaDdqMFQ4bU9IdS1idlJIamZVbE1uQ0ZXeVdTaGRwQjg3RzZQUURaNDViaElQeHZ3?oc=5"
+        }
+      ],
+      "query": "Pulmonale Hypertonie"
+    },
+    {
+      "id": "07a1ef7371ca",
+      "title": "Anti-Zentromer-Antikörper: Sklerodermie-Testwerte - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T09:56:09+00:00",
+      "summary": "Anti-Zentromer-Antikörper: Sklerodermie-Testwerte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFUwbDdXSmZXcXFtaExMeHotLWtfYWthOFpja2JqcFhhYTZISTdaeTNpeDVHVE1rTElMdGVIVEtmME1TdW5zMGlqY3VmM3BfMDhGZ1hMY2xXUEtHcFVROWpRVUJkeTRMSzMyNlFkVkw0SEJpc0ZnNndsNnRtVHlkOW9fdXB2Ymlib0Rz?oc=5"
+        }
+      ],
+      "query": "Pulmonale Hypertonie"
+    },
+    {
+      "id": "0c6c5d0e593f",
+      "title": "BofA stuft United Therapeutics auf „Buy“ hoch – Tyvaso-IPF-Markteinführung und Ausblick auf 2027 überzeugen - Investing.com",
+      "published": "2026-12-14T11:40:00+00:00",
+      "summary": "BofA stuft United Therapeutics auf „Buy“ hoch – Tyvaso-IPF-Markteinführung und Ausblick auf 2027 überzeugen&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdy1UQ3MzWTZZWV9NTEE4NzFBTFFiWHJkck10S0w0ZFFyb3dNWVQwTXZlZVBhVG9xSXRyNldtdlVVdFFhT3JpTUVOb2hRVWZtaWNGcC1KY0F0RmYwYmNNNlFIOTNtMk9EYmhCWHRrLTBpdnJONVNHQy12YmR1SW82VHhMdEtLUlJjVzBmQWctcUdhRl83dEliMFdYaVBCLVZ5NlJRUXQyYXlxMjFIbUpLbk5pd0dDSTNhUUQwU0VjckJZUVlfQ1JZbkhuSXRBS2JIcndRaUJjWThRT0JmQ2puZWwzUk9Jd2kxSVNKTTd2aVBnWUk?oc=5"
+        }
+      ],
+      "query": "Pulmonale Hypertonie"
+    },
+    {
+      "id": "8a9995d1b60e",
+      "title": "Warum frieren manche Menschen ständig? Mit fünf einfachen Methoden härten Sie den Körper ab - Merkur.de",
+      "published": "2026-12-15T13:05:40+00:00",
+      "summary": "Warum frieren manche Menschen ständig? Mit fünf einfachen Methoden härten Sie den Körper ab&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRHZ2Uy04ZHZ3V1lJaW56NlVneEtXZk56OC1lRHpPbTh2eFlhOVBHN0pndmFlbTA2am5fUnplTXliQ1pETUNqdlFEOURtaGZPT1FDWFIxa3JieU9MYzV5d01IdVh4SG5xYVljaUFQbHdYdi1GbDNsODM3S1g1Z3ljZlZLbU9oQ0xzSkFiY28zanRSbW5fM091OHRaMXdSNWZTbTZEZ2pB?oc=5"
+        }
+      ],
+      "query": "Raynaud-Syndrom"
+    },
+    {
+      "id": "a12c7add616f",
+      "title": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar? - GMX",
+      "published": "2026-12-15T10:59:08+00:00",
+      "summary": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?&nbsp;&nbsp;GMX",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5"
+        }
+      ],
+      "query": "Raynaud-Syndrom"
+    },
+    {
+      "id": "d52ef73300f6",
+      "title": "Frieren Sie? Mit diesen Tipps wird Ihnen im Winter schnell wieder warm - CHIP",
+      "published": "2026-12-14T08:38:00+00:00",
+      "summary": "Frieren Sie? Mit diesen Tipps wird Ihnen im Winter schnell wieder warm&nbsp;&nbsp;CHIP",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUI3QlVubnJrMkE2WWpjQkdSUFRxaWRlb0gxbUlrNGNJRF8tUGFFRzd4RTdHbG9fdWNWaHJQYjFBTFZ1dmo0LVlSbjdxZTBqZF8tSVhST3NTVnItMUZnbWxrRkw5ay0xc2tNWGJFblVpdWtQbDZnTHp6d3dJeExMc3BZLUpSd1VsODV5UEhrZ0NaWGxhWVphQm00RnZHNG5jY2p0SmZyaXgxYkhfUms1U2o4dWZzaGlUS2pPMWlUUjZYUnhYdmQwcXFrZjV2QW5YUmFqSy14WmRGQXdlU0cwT2xHWDNKRENRTTFz?oc=5"
+        }
+      ],
+      "query": "Raynaud-Syndrom"
+    },
+    {
+      "id": "e5f2098a9383",
+      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft - Tages-Anzeiger",
+      "published": "2026-12-16T19:25:10+00:00",
+      "summary": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft&nbsp;&nbsp;Tages-Anzeiger",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5"
+        }
+      ],
+      "query": "Reizdarm"
+    },
+    {
+      "id": "f1ba1fe5b00a",
+      "title": "Wie die Abnehmspritze das Verlangen nach Alkohol dämpft und gegen Fettleber hilft - Spiegel",
+      "published": "2026-12-16T14:03:00+00:00",
+      "summary": "Wie die Abnehmspritze das Verlangen nach Alkohol dämpft und gegen Fettleber hilft&nbsp;&nbsp;Spiegel",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWs2RmlJVmg4Zjd1NUw1OU9VTnc3X0kzeWVyUjUwS0d6eENYbVktckhNLVE0ekh1dmJkS0hZNHktSEx1MjhucnZVWlE5TjdlTWRRNFB3cXo4TDlBSklYWEt3R2JoNFZxRHFJcVBzdGRKWVVIVWFYbFdndUZBaHlEb0o3c2VoWnZIaEtXcjd6VEFIMzJJUUc3bnBR?oc=5"
+        }
+      ],
+      "query": "Reizdarm"
+    },
+    {
+      "id": "9484c842e010",
+      "title": "Am besten ein Implantat: Die ungewöhnliche Studie „Patient Beethoven“ - Merkur.de",
+      "published": "2026-12-15T13:37:37+00:00",
+      "summary": "Am besten ein Implantat: Die ungewöhnliche Studie „Patient Beethoven“&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWEtSZG1kR3dLeTFLR3Jja1NjeUtMRTVGdG1JY29IZlk1aE5JWThLRDdmWDZ3b2Vlam52X1BESlpwY1pDeWM4UkpJQXZfUk1nSTBfTWdxQ0c0MjlTVzFUSWVCTzBYQ3JrU0Y0UWZ2R29DNnh2d1doRi1WWUY0ZDlpbFUtMkNBeW1kZWpOd3BhNlV5bzZpRHE0cWNpbFVfUmxXTjh2U1hKazRFemFFQ1pCTEFGaXM4azVXUzJNTG81RUlqc0czWmc?oc=5"
+        }
+      ],
+      "query": "Reizdarm"
+    },
+    {
+      "id": "68adad8f0bee",
+      "title": "L-Glutamin – Wirkung, Anwendung und Risiken im Überblick - FITBOOK",
+      "published": "2026-12-11T13:18:27+00:00",
+      "summary": "L-Glutamin – Wirkung, Anwendung und Risiken im Überblick&nbsp;&nbsp;FITBOOK",
+      "sources": [
+        {
+          "name": "FITBOOK",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXZYRUl6Nzg5V3k3cVllYURMcW9UNmxxUUpucE51MXVfZXVXZFB0eXdYd0dwSXJuS29KX0pWbEM3RlFwaDNycU1QU0xtZ1FPLXgwU3B2QUgwVHdGWUtTdkUxdVdUZFNhNnQ2UWZwYXpjX0FQZUR0aVlFT1R4V0lfRS1ZUEsyZ0RDczh3WHUxUUotZk16QXhNdUlyMWRWRmdnWndTdE9VTXF2QlB2aFBTeU9VU2p6dkFSbE41R0pB?oc=5"
+        }
+      ],
+      "query": "Reizdarm"
     }
   ]
 }

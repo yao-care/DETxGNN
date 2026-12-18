@@ -973,16 +973,16 @@
     {
       "url": "/news/glucagon/",
       "title": "Nachrichten zu Glucagon",
-      "count": 6
-    },
-    {
-      "url": "/news/diabetes-mellitus/",
-      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 4
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
       "count": 3
     }
   ],
@@ -1123,12 +1123,12 @@
     {
       "url": "/news/imidacloprid/",
       "title": "Nachrichten zu Imidacloprid",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/imipenem/": [
@@ -1347,7 +1347,7 @@
     {
       "url": "/news/linaclotide/",
       "title": "Nachrichten zu Linaclotide",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/insomnia/",
@@ -1357,7 +1357,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/loxapine/": [
