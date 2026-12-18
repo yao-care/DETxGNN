@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Memantine. 4 vorhergesagte Indikationen."
 permalink: /news/memantine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Memantine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantine?">
-<strong>Memantine</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantine</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantine mit den 
 <p><a href="{{ '/drugs/memantine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (16)
+
+### [Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
+
+---
+
+### [„Migräne ist von außen nicht sichtbar“: Experte über teure Tabus und Folgen für Firmen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
+
+---
+
+### [Neue Therapien bei Migräne](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZemtGLTlGVnZPcnF1bTlodnpwdGM5RUlzaWo3QjZXdmtLMkE3S1liajNnc3U1Ry1IVWtNbGxBNmhVTEZHV09sTkI1N1d3OUZrYXV4eExR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [noe.ORF.at](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZemtGLTlGVnZPcnF1bTlodnpwdGM5RUlzaWo3QjZXdmtLMkE3S1liajNnc3U1Ry1IVWtNbGxBNmhVTEZHV09sTkI1N1d3OUZrYXV4eExR?oc=5)
+
+---
 
 ### [Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5)
 
@@ -55,6 +85,46 @@ Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDN
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
+
+### [Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [Geo.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5)
+
+---
+
+### [Migräne ist weit mehr als ein pochender Schädel: Sie kann den Alltag massiv beeinträchtigen und wird noch immer häufig nicht richtig erkannt oder behandelt. 🫩 Im Interview mit rbb|24 erklärt der Neurologe Lars Neeb, was sich in der Migräneforschung getan](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTFVkeTUwY1pKd0Utc2pZZXluTUZ3QW5OYVd1OVJUNVRjY2EyZk5vdG00dmFCalMyM2dudEhEMWdnZ0g3bTRRSGVTUlY0UlJaV1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTFVkeTUwY1pKd0Utc2pZZXluTUZ3QW5OYVd1OVJUNVRjY2EyZk5vdG00dmFCalMyM2dudEhEMWdnZ0g3bTRRSGVTUlY0UlJaV1E?oc=5)
+
+---
+
+### [Weniger Migränetage: Atogepant bei menstrueller Migräne wirksam - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSWxuZDdoVHhHNk1QSmR2TUMwQ2gwSVkzSmZ4V1pVbHhSdXc4enBQLVg3Qkt2NjktaW0yTnNNX0swc2pYaXBFNmN3WXdVbFZ3TVFnd2VJNmhfMEhyR19EVHB6cEdXdkZXS1JoZllQbHhSbDFRN0puYnd2RW9LUHhXbjdCd1BjUHQ1NFl5S0VKWHZ4MU1UZmdVOWlacmFHSm1adG5PZXBUNGUzWXlpU3JFRG5Pa1dBQXB1SG5wX3g1QUY2a2lZN0JSbGhFQ0ZVbi14S2VXMXFubw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSWxuZDdoVHhHNk1QSmR2TUMwQ2gwSVkzSmZ4V1pVbHhSdXc4enBQLVg3Qkt2NjktaW0yTnNNX0swc2pYaXBFNmN3WXdVbFZ3TVFnd2VJNmhfMEhyR19EVHB6cEdXdkZXS1JoZllQbHhSbDFRN0puYnd2RW9LUHhXbjdCd1BjUHQ1NFl5S0VKWHZ4MU1UZmdVOWlacmFHSm1adG5PZXBUNGUzWXlpU3JFRG5Pa1dBQXB1SG5wX3g1QUY2a2lZN0JSbGhFQ0ZVbi14S2VXMXFubw?oc=5)
+
+---
+
+### [Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">Lewy-Body-Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
 
 ---
 

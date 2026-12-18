@@ -40,6 +40,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Venetoclax mit den
 
 ## Verwandte Nachrichten (50)
 
+### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
+
+---
+
 ### [Torsten Sträter über Krebserkrankung: "Deine Wünsche werden kleiner, wenn du schlimm Krebs hast"](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Krebs</span>
@@ -527,16 +537,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pd
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
-
----
-
-### [Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
 
 ---
 

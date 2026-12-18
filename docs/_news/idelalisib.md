@@ -40,6 +40,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Idelalisib mit den
 
 ## Verwandte Nachrichten (50)
 
+### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
+
+---
+
 ### [Torsten Sträter über Krebserkrankung: "Deine Wünsche werden kleiner, wenn du schlimm Krebs hast"](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Krebs</span>
@@ -240,6 +250,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 
 ---
 
+### [Sonrotoclax: Neuer Ansatz beim Mantelzell-Lymphom - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmdHRmFtTkU1QnpYbnhfc2I2QW53YnF6UDhBdFBMdjZXZXhTaDRpQzM0LUhGa2JOSkJMN256WXV1LVBGeWU2ZUdSSDE1S1dyQzFkellsZGlJNmhWLUlrRU9rVTJLS19CUlJ0WU5CNFRYV3RvdzNCZ1RkS0E2MnhDcUVWMTRLb2dLb284?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Mantelzell-Lymphom</span>
+
+<span class="news-basis">Bezug: “Mantelzell-Lymphom” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmdHRmFtTkU1QnpYbnhfc2I2QW53YnF6UDhBdFBMdjZXZXhTaDRpQzM0LUhGa2JOSkJMN256WXV1LVBGeWU2ZUdSSDE1S1dyQzFkellsZGlJNmhWLUlrRU9rVTJLS19CUlJ0WU5CNFRYV3RvdzNCZ1RkS0E2MnhDcUVWMTRLb2dLb284?oc=5)
+
+---
+
 ### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Krebs</span>
@@ -266,7 +286,27 @@ Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEU
 
 <span class="news-basis">Bezug: “Mantelzell-Lymphom” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
 
-Quelle: [News.de](https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5)
+Quelle: [News.de](https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5) · [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWTY0cy0tLUoxMWhxbVB2SDV1VW0telF4NVRVWkpqdWJEdEJja3dFREVBUzl1cXlhXzNpSk42Z3h0RHRZc0ZnbDhlNEZlMWw3M21ObzhsZlRVN3BRMUxsekhCUWY5bFlzYllhcHRrSTQxcFVWRVdvc1dyc0pQbTNYa0NWUFFmTHY2MU9WdDlZTlpHTHRTT3lQRGJHQkpjekloV3JKUnFRY3NLTExFZDltNVNMRzkyQjNlbzBDdURZTVg4c1JDMkJnaXFfQ2I2akVncThhSHZQM1VZVlRpUFJocWdMajgzb1F3YlNubmQ2MU42b0ZJWVE?oc=5)
+
+---
+
+### [BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdzAtNmFpTHRVNWVLbWRfSUF2Z3NqNllrVDdfbWROQkd6dE5IMDJrMVE5S2lfNUhfVl9wYVliLW9jZ0R5OUg0QTA5WF9CV3Qtd1VVT05HLTcwTHVjU3ZkaGVxbHBLTzd5V19nbkhtQzM0ekNKcTQ5a1pyT3dJS1pxREhGQjJuMHVqeF8yY0cyQmpDY1RHSnFLaFVTc3JSXzBEVFI5MS1MdHlKZTBQQTYyZzRBRXF5V0J5Znc1LWxFY3NSN29QNElQZ0NueUdLUmJXZmtBelN3WXNxVWVjMEZ4bTJYRmZXMFVyOGotSG8xUmcwczhEeXhWNQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Mantelzelllymphom</span>
+
+<span class="news-basis">Bezug: “Mantelzelllymphom” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdzAtNmFpTHRVNWVLbWRfSUF2Z3NqNllrVDdfbWROQkd6dE5IMDJrMVE5S2lfNUhfVl9wYVliLW9jZ0R5OUg0QTA5WF9CV3Qtd1VVT05HLTcwTHVjU3ZkaGVxbHBLTzd5V19nbkhtQzM0ekNKcTQ5a1pyT3dJS1pxREhGQjJuMHVqeF8yY0cyQmpDY1RHSnFLaFVTc3JSXzBEVFI5MS1MdHlKZTBQQTYyZzRBRXF5V0J5Znc1LWxFY3NSN29QNElQZ0NueUdLUmJXZmtBelN3WXNxVWVjMEZ4bTJYRmZXMFVyOGotSG8xUmcwczhEeXhWNQ?oc=5)
+
+---
+
+### [BeOne Medicines: Brukinsa schlägt Chemotherapie bei seltenem Mantelzelllymphom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYbnU2M2RkQ01JSG4zdkhmWm9HRF9PYkpOSmdWbnRKSVZhWU51N1FUa3BYcGFTczZYNmFadGxIeERuVDVWeVo2YnFTRHp3QlpCZnctQUNreXVkaXRxZVlnU2Z0TTExWlE5QnEweHZReWVHRGhOVE1TM0FSOXdrbzNJZHRTUG9xQXpxU0EtQUNPM1VKT2ttYkJfMEdJNGo1TXJR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Mantelzelllymphom</span>
+
+<span class="news-basis">Bezug: “Mantelzelllymphom” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYbnU2M2RkQ01JSG4zdkhmWm9HRF9PYkpOSmdWbnRKSVZhWU51N1FUa3BYcGFTczZYNmFadGxIeERuVDVWeVo2YnFTRHp3QlpCZnctQUNreXVkaXRxZVlnU2Z0TTExWlE5QnEweHZReWVHRGhOVE1TM0FSOXdrbzNJZHRTUG9xQXpxU0EtQUNPM1VKT2ttYkJfMEdJNGo1TXJR?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMi1AFB
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
----
-
-### [Sarah Kuttners Tumor ist nach Chemotherapie geschrumpft](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
-
----
-
-### [Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
-
----
-
-### [Gute Nachrichten von Sarah Kuttner: Ihr Tumor ist geschrumpft](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
-
----
-
-### [Während eines Krankenhausaufenthalts wegen Rückenschmerzen wurde bei einem jungen Mann unerwartet ein seltener Tumor in seinem Dünndarm festgestellt.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG5ZY1dNOXc2MWpENWxyRjE3bEJ0SkxuejVnWS1na2g4cmJqSXBRT3JXUjczY0diRlBOS0g4dXVQZUw4VkN2MUlhOUwxRGh1enZwQUpEMmFuaUR1UGo5endHYldGeHNHQURCdWdBQm5odkd2d2dudk1LWG9mZmNtTEgwVUdRakQ1eHNCNE5HdlJiOWxKRF9GQlJhVEl5ODdEZEQycTNZOXJIenc?oc=5)
 
 ---
 

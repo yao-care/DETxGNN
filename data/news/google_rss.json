@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2026-12-18T16:29:17.268854+00:00",
+  "fetched_at": "2026-12-18T20:47:01.611105+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
     {
-      "id": "182a14e84730",
-      "title": "Erhöhte Arzneimittelzuzahlung ab 2027: Shop Apotheke übernimmt weiterhin die ... - Presseportal",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yT0JDblVHZWdoNWdiZEszQ3BGaEZweFlEYmQ1eGJLNThMQnV5ZjdOMThZSy1HMW93SHNWcEpZS3hjUm5rWGJmeVR2UjJRWTNDUk5Td0xyeV8?oc=5",
-      "published": "2026-12-18T10:26:26+00:00",
+      "id": "e6b31c2878f0",
+      "title": "Größer werden um jeden Preis: Warum Teenager plötzlich ein Krebsmedikament einnehmen - CHIP",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbEE2bnY2VFh2djRBdzZtcFdibFpwaF9BQmVZWm85VXRuZG5VUEdUV29ZOEticHZxUzZybGdSUzFHbElnb3h3MWJ3NEFpRXRPdGdTcGwyNnNpei05VU5FY0FBNThCUHlsUjhrMmVra2dKMEk0a29ReEg0ZkNocjluMnJpc0tYOThja0FPbC1PMTVhLU1maWlxeHhwU0RWWG43SWx1clFrU3h2dDFNUjFnUU1uWnZ6UklDdmxlWGh4UVNHc3ZTY1FLYXpwSG9DN0NKclRYczVKQUh4Uk5adlNwanpuQktHZG1GbzZxemYwdVRNSWpMb0p0SEM1UlkzRWxMYlE?oc=5",
+      "published": "2026-12-18T18:50:00+00:00",
       "source": {
-        "name": "Presseportal",
-        "url": "https://www.presseportal.de"
+        "name": "CHIP",
+        "url": "https://www.chip.de"
       }
     },
     {
@@ -24,23 +24,13 @@
       }
     },
     {
-      "id": "8ac84ee8de67",
-      "title": "Wer Ibuprofen einnimmt, sollte diese neuen Warnhinweise im Beipackzettel kennen - CHIP",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTVlDS2lMSndoYkRHU2hPSHdKOThKVzEyazF2bW01RHczRk5RNEFVRmY1YW43dlhYNXNuOWdzeFN6S3ZjSXdKRE9HVEoxY1FiS0JtOHBoT3VULVlnb1UtMElDWkJOb3RHQmpTeXo2LUZ4UXViSmlZeWVTR201dzBzYTJlYjJnTk1hU1FlNlBhZjV1dk1FYzBnR3pwei1RdHdLWno3X29qRktPcUl3V1BhXzhWZEVwVnVvRUZ5emlFMHZHVGpMQ0NiVXVYTS1GMnBKQjZ4MXE0OHN2c1d3Qklqd2FNVUtiaFJxSDJVZDJUcEVSa19ST1M4?oc=5",
-      "published": "2026-12-18T05:00:00+00:00",
+      "id": "60746e76cc55",
+      "title": "Life-Sciences-Standort Schweiz: Besserer Zugang zu innovativen Therapien gefordert - healthcare-innovation.ch",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1lsQXp1b2tjM3ZHZks0T3NwUDVwUUFoQS10VDFHRklydnFwam16OTJRbGVLUzdNTHBuVjlhbDNWanctZjg0NXFhbml1Tm43eDM3bXItaDRjY3FoT2VpTDVLV1kwSlR0ZVMzMVNmSVM2NDRKaTNQdnhoVEdGWnhKRFZ4WnRhWlp4SWNUUXlmQWZBTEgzSHlpMkRDcmM1VUd1MmRCVktxdnUxN0Q1a0MxV0VUdlA4MFg3dks0TU5pN0lPd1h0SjN2bg?oc=5",
+      "published": "2026-12-18T19:16:57+00:00",
       "source": {
-        "name": "CHIP",
-        "url": "https://www.chip.de"
-      }
-    },
-    {
-      "id": "53c4106293fc",
-      "title": "Apotheken aus Dinslaken, Voerde, Hünxe: Diese Medikamente sollte man Weihnachten zu Hause haben - NRZ",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbDVsay11eTdwOHlmTXdXbWFuV0lleGZqcnNBcThWR1BxQjhPbEI3UHFVTTJuUFhROEVHLVg4MkZQaW5tUGdUNFlXYVNuN1JmamJNSHVtYzBxUjhUaDFndEFjeVdxeGtnTmVBNGthZEo5d1hkbWhPV053UUxHOGh3clVZWXNleDJUamVTV1l0cTNGOXYzMWo1RTJRaXRmQ0lpc3NaMi1yZm1EOXRrYVN6dTZ3MWFLVnZacDVOenFPYjBKQmtCSXpVWlcySEtOYmQwenJwOHdWbDRBaTFlX25XUGNR?oc=5",
-      "published": "2026-12-18T12:46:31+00:00",
-      "source": {
-        "name": "NRZ",
-        "url": "https://www.nrz.de"
+        "name": "healthcare-innovation.ch",
+        "url": "https://www.healthcare-innovation.ch"
       }
     },
     {
@@ -54,70 +44,20 @@
       }
     },
     {
+      "id": "53c4106293fc",
+      "title": "Apotheken aus Dinslaken, Voerde, Hünxe: Diese Medikamente sollte man Weihnachten zu Hause haben - NRZ",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbDVsay11eTdwOHlmTXdXbWFuV0lleGZqcnNBcThWR1BxQjhPbEI3UHFVTTJuUFhROEVHLVg4MkZQaW5tUGdUNFlXYVNuN1JmamJNSHVtYzBxUjhUaDFndEFjeVdxeGtnTmVBNGthZEo5d1hkbWhPV053UUxHOGh3clVZWXNleDJUamVTV1l0cTNGOXYzMWo1RTJRaXRmQ0lpc3NaMi1yZm1EOXRrYVN6dTZ3MWFLVnZacDVOenFPYjBKQmtCSXpVWlcySEtOYmQwenJwOHdWbDRBaTFlX25XUGNR?oc=5",
+      "published": "2026-12-18T12:46:31+00:00",
+      "source": {
+        "name": "NRZ",
+        "url": "https://www.nrz.de"
+      }
+    },
+    {
       "id": "a11370bed06c",
       "title": "Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEZ6RGxiRzdjSzVaeUFIX0dNd1l6Q3NuREN3YzFvUVBiRm5BNWFMT1lVamk2UTlDeUJ1cUlLcGpjRExSRGhqUVUtY1NZeVB2b2VpQzNSOXZ6Q3JScjZERm1SejVoUnpnU0MwcUtXeWhKc1ZHUXNmc1RnMTlubmtlTTF4NmJabkc5TVVlMHZNUDlDanBRX0FTdVhhYw?oc=5",
       "published": "2026-12-14T15:36:33+00:00",
-      "source": {
-        "name": "DIE ZEIT",
-        "url": "https://www.zeit.de"
-      }
-    },
-    {
-      "id": "f3e32e951ccf",
-      "title": "Nach der Fiebersaft-Krise droht der nächste Mangel: Arzneimittel werden knapper - T-Online",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTUtZlowN3I4MG1rcGxOSVpEcmZNLWtFRkYxX3IxTmhkX2lEd1RsOUpramtFODNDZjRIUnI5NUZEY3pJZ1FSaUw3VGtWNDJzbFV4aGdFS0Z0SjNXYlpHVmd3QWIwbHpnYXEteHNtTmFQbDdSY2Zjbkprd1lIOTBvY0RydmlFSi1XR0c3ek1PRVhsa3FsalAyZGVSM3pJWDdDdDRqaFM1clB2eHlLd1JIZk9NWXJLTmJDVU5Ya2w4ekFCMVEybkYyQk13?oc=5",
-      "published": "2026-12-16T15:31:31+00:00",
-      "source": {
-        "name": "T-Online",
-        "url": "https://www.t-online.de"
-      }
-    },
-    {
-      "id": "1cf8c3a73702",
-      "title": "Europäische Arzneimittel-Agentur: Maria Lamas soll Direktorin werden - Deutsche Apotheker Zeitung, DAZ",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUU5oRzZ4UzlOTUcxY0hNYWp3Sll6MzBQc1dpbmdqcHpqLWxHYXlFU0dwUlJrQ3lVaHczcFBicEo4VGdRd2JpYzhERzRndURaQkx0dXV3UDVpX1lGR29MWk1falRpN2FzcXVvRWhGU0NfQzZZdGFSV1pWT2hkdU1lRkdFby1XZUlvTzM1YlB5MlpydDM1ZlNqUUNnb0tyWE95MTh4OWp5M0Y0LXg1WFk0c2xrY0sxdXNFcE1GWUJ1d3RNTEM5WlZaMWFSMFpTUQ?oc=5",
-      "published": "2026-12-16T07:44:00+00:00",
-      "source": {
-        "name": "Deutsche Apotheker Zeitung, DAZ",
-        "url": "https://www.deutsche-apotheker-zeitung.de"
-      }
-    },
-    {
-      "id": "8f17974bc158",
-      "title": "Elektronische Beipackzettel : Einführung der ePI beginnt mit Impfstoffen - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX0FLbE0wUHRxb01lRlR0VW9TNjBVQkdzYnNJLWFmNHpyYVVoWk5pY0YxbFlXX1BPNktXdnRvTHJLT213ZUFJZzRzcWlXWHUyS2pMWG1WRGpnblM3bEZxdUh4NEktOHh2RHRlcUkwVjlMM2NQa0xvcnNYZDM5U1RIcXBrYlRJWlZQQ19ockdGMXlESTRO?oc=5",
-      "published": "2026-12-16T16:30:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
-      "id": "013a361d2310",
-      "title": "Gürpinar: Rx-Rabattschlacht hilft niemandem - Apotheke Adhoc",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0xpNVVpR0tJRHo1MENVWmJrN1pGM2JnZ1NWOVBabElJUFRRM0hpMHg1UEhHblV3b2hCNGI3ZmRmQTU5b1JqZjZoZmdMQTQwRW1TQWRqX3JFUzZYWDVzR0J2REpiZUt4emwyXzhxay1aNWVDd1FsLTQtODBaTlNFZTNKVnNPVG1JYjZ1YzNOeW5LT1ZRTnpFWTV4NmRoTTdubEZB?oc=5",
-      "published": "2026-12-17T15:54:00+00:00",
-      "source": {
-        "name": "Apotheke Adhoc",
-        "url": "https://www.apotheke-adhoc.de"
-      }
-    },
-    {
-      "id": "94764ffc30cf",
-      "title": "Bluttest auf 100 Krebsarten in den USA zugelassen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTER2ZXJtaXFhbm9pSWNNUEM4N3RIWlhPQzkzNXhiZmlqZkpORmZ6ZmppWWJYTUQzOUNJS0RMSjBLd2tFMmlHVnIyMk9peWpQZDlfcnpZS2xWanFpS0lDbnFvY0tpX3VaN2ZNWE5xRkxZY2dGbzhRZmVxa0dmY1dYMUFOamxzcVFkQlF0bmZR?oc=5",
-      "published": "2026-12-18T10:23:18+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5",
-      "published": "2026-12-12T11:48:55+00:00",
       "source": {
         "name": "DIE ZEIT",
         "url": "https://www.zeit.de"
@@ -134,6 +74,56 @@
       }
     },
     {
+      "id": "1cf8c3a73702",
+      "title": "Europäische Arzneimittel-Agentur: Maria Lamas soll Direktorin werden - Deutsche Apotheker Zeitung, DAZ",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUU5oRzZ4UzlOTUcxY0hNYWp3Sll6MzBQc1dpbmdqcHpqLWxHYXlFU0dwUlJrQ3lVaHczcFBicEo4VGdRd2JpYzhERzRndURaQkx0dXV3UDVpX1lGR29MWk1falRpN2FzcXVvRWhGU0NfQzZZdGFSV1pWT2hkdU1lRkdFby1XZUlvTzM1YlB5MlpydDM1ZlNqUUNnb0tyWE95MTh4OWp5M0Y0LXg1WFk0c2xrY0sxdXNFcE1GWUJ1d3RNTEM5WlZaMWFSMFpTUQ?oc=5",
+      "published": "2026-12-16T07:44:00+00:00",
+      "source": {
+        "name": "Deutsche Apotheker Zeitung, DAZ",
+        "url": "https://www.deutsche-apotheker-zeitung.de"
+      }
+    },
+    {
+      "id": "f3e32e951ccf",
+      "title": "Nach der Fiebersaft-Krise droht der nächste Mangel: Arzneimittel werden knapper - T-Online",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTUtZlowN3I4MG1rcGxOSVpEcmZNLWtFRkYxX3IxTmhkX2lEd1RsOUpramtFODNDZjRIUnI5NUZEY3pJZ1FSaUw3VGtWNDJzbFV4aGdFS0Z0SjNXYlpHVmd3QWIwbHpnYXEteHNtTmFQbDdSY2Zjbkprd1lIOTBvY0RydmlFSi1XR0c3ek1PRVhsa3FsalAyZGVSM3pJWDdDdDRqaFM1clB2eHlLd1JIZk9NWXJLTmJDVU5Ya2w4ekFCMVEybkYyQk13?oc=5",
+      "published": "2026-12-16T15:31:31+00:00",
+      "source": {
+        "name": "T-Online",
+        "url": "https://www.t-online.de"
+      }
+    },
+    {
+      "id": "94764ffc30cf",
+      "title": "Bluttest auf 100 Krebsarten in den USA zugelassen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTER2ZXJtaXFhbm9pSWNNUEM4N3RIWlhPQzkzNXhiZmlqZkpORmZ6ZmppWWJYTUQzOUNJS0RMSjBLd2tFMmlHVnIyMk9peWpQZDlfcnpZS2xWanFpS0lDbnFvY0tpX3VaN2ZNWE5xRkxZY2dGbzhRZmVxa0dmY1dYMUFOamxzcVFkQlF0bmZR?oc=5",
+      "published": "2026-12-18T10:23:18+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "8ac84ee8de67",
+      "title": "Wer Ibuprofen einnimmt, sollte diese neuen Warnhinweise im Beipackzettel kennen - CHIP",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTVlDS2lMSndoYkRHU2hPSHdKOThKVzEyazF2bW01RHczRk5RNEFVRmY1YW43dlhYNXNuOWdzeFN6S3ZjSXdKRE9HVEoxY1FiS0JtOHBoT3VULVlnb1UtMElDWkJOb3RHQmpTeXo2LUZ4UXViSmlZeWVTR201dzBzYTJlYjJnTk1hU1FlNlBhZjV1dk1FYzBnR3pwei1RdHdLWno3X29qRktPcUl3V1BhXzhWZEVwVnVvRUZ5emlFMHZHVGpMQ0NiVXVYTS1GMnBKQjZ4MXE0OHN2c1d3Qklqd2FNVUtiaFJxSDJVZDJUcEVSa19ST1M4?oc=5",
+      "published": "2026-12-18T05:00:00+00:00",
+      "source": {
+        "name": "CHIP",
+        "url": "https://www.chip.de"
+      }
+    },
+    {
+      "id": "a07ac6d6398a",
+      "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - DIE ZEIT",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVDNJckRnb1pMVG1ISktQNnd3VDg1NXpfVkVETEhsdThuR0ZPdE52UnRyak9qSEVtQVBwQ0EwQzhWc09VczdUWHNOSFM2OG1GUEZ6MmZMSFp4MWhBbWg3eF9idklSUmpwaXNsVkozbDFUTGNxcnYxWmhzSEFVVUdwTEhxTGpGYW5RZWRYS0NfWFVtQQ?oc=5",
+      "published": "2026-12-16T01:14:05+00:00",
+      "source": {
+        "name": "DIE ZEIT",
+        "url": "https://www.zeit.de"
+      }
+    },
+    {
       "id": "51a04d8bcb8b",
       "title": "Strukturreform der GKV: Experten legen 76 Empfehlungen für stabile Beiträge vor - T-Online",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN01BZXBCaDU5ZkVKM05EV2xXcFcySmhZNE9UQWhTZ1VPc2dKbzliODgxRUE3bGdNR2RpaUJQVFA3S3dGaWhjMHpFNnczZXdHVEU3Yktxc0xySGZnRHdRTXdYbkptaVNIamhhQ0VXc04wZkl1ZEhVV01kdjd6SXlLTE9TUlZsbHFYT01mbVc4U3k4S1QtYTRGaVZFdmJ0Z29aZWM3eGdQSExKb0lRVVMtMVFvSXhudVk4Qnd6THFXQQ?oc=5",
@@ -141,16 +131,6 @@
       "source": {
         "name": "T-Online",
         "url": "https://www.t-online.de"
-      }
-    },
-    {
-      "id": "d3af73966602",
-      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
-      "published": "2026-12-14T08:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
       }
     },
     {
@@ -164,13 +144,23 @@
       }
     },
     {
-      "id": "a79f0fd1fb9e",
-      "title": "Beliebte Aminosäure: Leben Männer mit hohen Tyrosinwerten kürzer? - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlFNZmNKMDgzSzVpdjhXSkhIdUx6elJ5N216eVh3RVZabHJ2V3dBMXpMQy1mUENLRk5xdXZPRG9qZVhJZjNtYS1UeWVnek1RRVJHbnpxcVdBT0twNDRDbGZ5a1F4aV8zZzhvbndrUkFlRDI1NGc5aEp2bGd5V2RvSUNBZWp3bmdmUmRBaHZMZXIxODYwVnhFcnJMVlpOcmxxR25UMw?oc=5",
-      "published": "2026-12-18T09:08:00+00:00",
+      "id": "d3af73966602",
+      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5",
+      "published": "2026-12-12T11:48:55+00:00",
+      "source": {
+        "name": "DIE ZEIT",
+        "url": "https://www.zeit.de"
       }
     },
     {
@@ -194,6 +184,16 @@
       }
     },
     {
+      "id": "a79f0fd1fb9e",
+      "title": "Beliebte Aminosäure: Leben Männer mit hohen Tyrosinwerten kürzer? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlFNZmNKMDgzSzVpdjhXSkhIdUx6elJ5N216eVh3RVZabHJ2V3dBMXpMQy1mUENLRk5xdXZPRG9qZVhJZjNtYS1UeWVnek1RRVJHbnpxcVdBT0twNDRDbGZ5a1F4aV8zZzhvbndrUkFlRDI1NGc5aEp2bGd5V2RvSUNBZWp3bmdmUmRBaHZMZXIxODYwVnhFcnJMVlpOcmxxR25UMw?oc=5",
+      "published": "2026-12-18T09:08:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
       "id": "bca92ba8c84b",
       "title": "Cholesterinsenker: Frühe Therapie zahlt sich jahrzehntelang aus - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmJkMUpMWXZNSzdQYW9mSXo5LW1QbHJUYW0zM1BFbFFWWU83a3FNbDVGZFZkZDhadWd1N29DSDdqOUtrQXJJeUhoTVY2dHBJWFFJMy1lQ0Q3bm9VeUJRT012SjdNOEo5M3NCNktZRkxxZy1hOFV6N2Rlc2dOWWF4TTF1aVg5a3VJakVXaUFwa1h2dEhWdE5sZmktb2cyRExQ?oc=5",
@@ -204,13 +204,23 @@
       }
     },
     {
-      "id": "fc220bff44cb",
-      "title": "Was wir aus 3.000 Jahren Schlafgeschichte lernen können - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlZWSFhJTVlNdkY5a2Q4WWo5ZlBMRHBtbnJYQjZnS1ozcGFwNjNsaHpTbjctQVcxOVJsb1JMSU5PZ3JLQ0FwUExqQk1XTVVwY1lSNF9rOEJQREdSVXNtVzJBOW9GTjF2cERud1VHWGQ2cm5KNS15ZWtPVmpzRXA1ellVSzVjWmtGTk54UWx0VVV4VVNvdlE?oc=5",
-      "published": "2026-12-17T09:35:00+00:00",
+      "id": "8f17974bc158",
+      "title": "Elektronische Beipackzettel : Einführung der ePI beginnt mit Impfstoffen - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX0FLbE0wUHRxb01lRlR0VW9TNjBVQkdzYnNJLWFmNHpyYVVoWk5pY0YxbFlXX1BPNktXdnRvTHJLT213ZUFJZzRzcWlXWHUyS2pMWG1WRGpnblM3bEZxdUh4NEktOHh2RHRlcUkwVjlMM2NQa0xvcnNYZDM5U1RIcXBrYlRJWlZQQ19ockdGMXlESTRO?oc=5",
+      "published": "2026-12-16T16:30:00+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
+      }
+    },
+    {
+      "id": "013a361d2310",
+      "title": "Gürpinar: Rx-Rabattschlacht hilft niemandem - Apotheke Adhoc",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0xpNVVpR0tJRHo1MENVWmJrN1pGM2JnZ1NWOVBabElJUFRRM0hpMHg1UEhHblV3b2hCNGI3ZmRmQTU5b1JqZjZoZmdMQTQwRW1TQWRqX3JFUzZYWDVzR0J2REpiZUt4emwyXzhxay1aNWVDd1FsLTQtODBaTlNFZTNKVnNPVG1JYjZ1YzNOeW5LT1ZRTnpFWTV4NmRoTTdubEZB?oc=5",
+      "published": "2026-12-17T15:54:00+00:00",
+      "source": {
+        "name": "Apotheke Adhoc",
+        "url": "https://www.apotheke-adhoc.de"
       }
     },
     {
@@ -304,16 +314,6 @@
       }
     },
     {
-      "id": "dfd12f7dcbf5",
-      "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Tagesspiegel",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY2hrWEw3bnZDYlVISHJGWHdkS0IwOHViWmJaR0hoQ2dxUFRqSVgtQmNScERkMmVnMkRtNjdyT0JSd1NDTmxBY0hjVlpQOENyYk1DTDFuNG5GY2xSM2VnWmF3dFJEUUVMNGJkOHIwZVhXMkk5REtNcThUZzBTRnVBd0pNZkJTUHZWSzlhYTV3UnhHdS1DeWh5T3FPUWo2bTRzMEI4QXBlSnB2S1hvS1hmSE9uVTZ5bE0tcGlrRlFR?oc=5",
-      "published": "2026-12-16T01:15:11+00:00",
-      "source": {
-        "name": "Tagesspiegel",
-        "url": "https://www.tagesspiegel.de"
-      }
-    },
-    {
       "id": "8e87ed6701ec",
       "title": "Medikamente über Weihnachten: Was für Patienten dieses Jahr neu ist - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2RqX1FyMHdWZ0VpXzR6WnRYb0xHcFdjQm5xUzBYVm5jSVAyUXlUdXJ4YnBCWU9ZLXE4UGlXbmxGUTRWSmprb1JKNjhFcXlGY0lzRkppVnB2aU8xWkkwcFJVYWJIWEhaLUlTVFVjbnYxMHB2VkV6MThqVDlEWUhrcWJzSkdFY1JTdHh1UVBlSDl4bGlsR1ZPdGt0REJUY21TNlRWcUxyTQ?oc=5",
@@ -321,6 +321,16 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "c59a29a3b096",
+      "title": "Hoffnung für Millionen: Neues Medikament für Volkskrankheit steht vor Zulassung - T-Online",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaEMyY2NselAyY2NHR2JUOHlPdlAwN2UzcU9hN0hGYTBnWERaVTVfQTNsSXRLTWxQejczanNzb0U2bUY1NE1OS09jTENscEVoNHN2SUN2YTIwbjA0NUx6RjNuOFFzcXRvUUI4enMtYkJuN3ZKNWpQb3hNQXNhUlRaSG1KcFY4REZ4UmtpVFB2bFo2cldHd1A3NFhDMU5kV29XUTEtRTN4RGFnNVo4NVRiQ25kN0RfYnlNQUVRbjVDS19OMDVXUzNIczQ5ZmVLaFVo?oc=5",
+      "published": "2026-12-14T09:55:42+00:00",
+      "source": {
+        "name": "T-Online",
+        "url": "https://www.t-online.de"
       }
     },
     {
@@ -374,16 +384,6 @@
       }
     },
     {
-      "id": "9f01ef8dffc4",
-      "title": "Langfristig gesund mit HIV - Empfehlungen zur Therapie - schwulissimo",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHZ2WWpqSHQ3UENBNVU1TldHRzJFcHcxeE1MZ05FbllZekNCcGVlREZzMVdiY1lEWWFleUhFbmJTV3lfOHVJT0hRWF85cXBQWUNkUWNiWnlyMlEwMWxzcWJmcnVYYUItRW9kU3dYc1hvZWhFQk1hd3VoZ3RXUFJ3c18wVjRwZkppWlVzRXhHZjFLQ3JkWjVjYU1IM0dRN0h3SGxR?oc=5",
-      "published": "2026-12-17T17:07:44+00:00",
-      "source": {
-        "name": "schwulissimo",
-        "url": "https://schwulissimo.de"
-      }
-    },
-    {
       "id": "36e0e7f86c92",
       "title": "Rezeptgebühr 2027 sparen: Jetzt Zuzahlungsbefreiung beantragen - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUxLUU5OamVFUXM0OFg0RGNFQVFnZkljMHRBMUNxclR3X3JDZWlWUzUxZTF3SV9ja25CNFQtYmZ5Q3FvNzZySllmVHlwdHl6RDhEa0VLTnlUUlg3MWJQcGp6RDlua1JPY0stUzI2MzRVRmlsZHVGWFB6Mm85eE0zYkloU2lDTzNZNmlUQ2FCekNndGotWUN5NndmVjk5bFk?oc=5",
@@ -391,16 +391,6 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "6eb49d61841d",
-      "title": "US-Studie zeigt: Cannabis-Legalisierung senkt Asthma-Rezepte ohne mehr Diagnosen - aktien.news",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3FCR0ZQQTJ2VUNjbXF3TmlMenVKUE9JWklzWkZVNjhMQXJPSGhPLWNNSHFaU3J5dVV0VEhNWFItNDhNMUNEX19pT2JfelZMeFdvZy1oOVByUVNjUWJoTjNjZFBnNUptcGxOUG1sNUxGLTJ1ZlltbmdPUUJ6Zm9Gd0FWaUZ2VHBOUEVRTkNaQjdqNFJ3NHE0d3lvNUxOQXI4NXFaR2NB?oc=5",
-      "published": "2026-12-18T08:18:29+00:00",
-      "source": {
-        "name": "aktien.news",
-        "url": "https://www.aktien.news"
       }
     },
     {
@@ -424,6 +414,16 @@
       }
     },
     {
+      "id": "9f01ef8dffc4",
+      "title": "Langfristig gesund mit HIV - Empfehlungen zur Therapie - schwulissimo",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHZ2WWpqSHQ3UENBNVU1TldHRzJFcHcxeE1MZ05FbllZekNCcGVlREZzMVdiY1lEWWFleUhFbmJTV3lfOHVJT0hRWF85cXBQWUNkUWNiWnlyMlEwMWxzcWJmcnVYYUItRW9kU3dYc1hvZWhFQk1hd3VoZ3RXUFJ3c18wVjRwZkppWlVzRXhHZjFLQ3JkWjVjYU1IM0dRN0h3SGxR?oc=5",
+      "published": "2026-12-17T17:07:44+00:00",
+      "source": {
+        "name": "schwulissimo",
+        "url": "https://schwulissimo.de"
+      }
+    },
+    {
       "id": "a08e5bca6e2a",
       "title": "EU-Parlament beschließt neue Arzneimittelregeln: mehr Versorgungssicherheit und Innovationsanreize - Euronews.com",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEtGRFMwTUlWVDhiZU5iR3ZxaUdacU9lUGJTMHltNUtEWF9Cbm9OaGNzaWlWMTFKX2FjZnlzektUVW9JRDluTldEU2p2Z1B4NlJpS2pDYWQ1eUNaM1Z4LW44bmFIOXhDZjEwUGNCVmwxT1NUbXBiMFpPUFk3Rk51U3Z4Sm9SVHNmWV9PZnJWcmU4TjBxckxkRXFfZ3hELUJxWnFuNld2M0J2VC1qNi15UF9qX3I0WVJhbmw3dnBjTmV5RnM?oc=5",
@@ -431,16 +431,6 @@
       "source": {
         "name": "Euronews.com",
         "url": "https://de.euronews.com"
-      }
-    },
-    {
-      "id": "c1f5975f61ef",
-      "title": "Medikamente am Steuer: Diese Risiken sollten Sie kennen - ADAC",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmpja0wzXzlUT1pGUElueXYxaHZfZ0RPOGpYTmFRN003aUVadXJFaEVxNGcyQXBVMFl5V0QxeDBPLTlvNXF6WHVBdmZxWU5qaWU5c1FlMVdKcnJ3eGFXWHdET3VzV0FVXzBUeV83dG9TTnIyVldUN2FfMExpMWdqek5jSG5VUTl0QmdTaw?oc=5",
-      "published": "2026-07-03T07:00:00+00:00",
-      "source": {
-        "name": "ADAC",
-        "url": "https://www.adac.de"
       }
     },
     {
@@ -454,6 +444,16 @@
       }
     },
     {
+      "id": "c1f5975f61ef",
+      "title": "Medikamente am Steuer: Diese Risiken sollten Sie kennen - ADAC",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmpja0wzXzlUT1pGUElueXYxaHZfZ0RPOGpYTmFRN003aUVadXJFaEVxNGcyQXBVMFl5V0QxeDBPLTlvNXF6WHVBdmZxWU5qaWU5c1FlMVdKcnJ3eGFXWHdET3VzV0FVXzBUeV83dG9TTnIyVldUN2FfMExpMWdqek5jSG5VUTl0QmdTaw?oc=5",
+      "published": "2026-07-03T07:00:00+00:00",
+      "source": {
+        "name": "ADAC",
+        "url": "https://www.adac.de"
+      }
+    },
+    {
       "id": "2a4cd6eb6d1d",
       "title": "Arzneimittelengpässe in Europa – so reagiert die EU - European Parliament",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUFLam5JQVMtSlNuNWlqSTJrRUNDN215RDlRU2hOMEE0Rkp3cHBodVhSbXRsSUhvTTRhMTVLWEE5QmM0dXJRNGlPSkwyZ2doMHhlaEpHbW5DZl8tazhQc3lPcEN4SmtLaEdGMk9IZjF5MGZvNEd3a2tXSnJXT1ItanFsV2gtRGpMYjlUbHV2OURrMkM5OXA3emh5OERlMlpXc1J1UlNVYUp1UlBUd1gzREtLUkZRZw?oc=5",
@@ -461,6 +461,16 @@
       "source": {
         "name": "European Parliament",
         "url": "https://www.europarl.europa.eu"
+      }
+    },
+    {
+      "id": "6eb49d61841d",
+      "title": "US-Studie zeigt: Cannabis-Legalisierung senkt Asthma-Rezepte ohne mehr Diagnosen - aktien.news",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3FCR0ZQQTJ2VUNjbXF3TmlMenVKUE9JWklzWkZVNjhMQXJPSGhPLWNNSHFaU3J5dVV0VEhNWFItNDhNMUNEX19pT2JfelZMeFdvZy1oOVByUVNjUWJoTjNjZFBnNUptcGxOUG1sNUxGLTJ1ZlltbmdPUUJ6Zm9Gd0FWaUZ2VHBOUEVRTkNaQjdqNFJ3NHE0d3lvNUxOQXI4NXFaR2NB?oc=5",
+      "published": "2026-12-18T08:18:29+00:00",
+      "source": {
+        "name": "aktien.news",
+        "url": "https://www.aktien.news"
       }
     },
     {
@@ -574,16 +584,6 @@
       }
     },
     {
-      "id": "67e4e08a7431",
-      "title": "Bundesverwaltungsgericht: Die feinen Unterschiede zwischen Fertig- und Rezepturarzneimitteln - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeTl1Y01rWHNTMC14UVB3aVFNMmVGTkxHdHlpaHNSc3pmZE5SZjVTRlhhbjVCdC01T0wzMkRJbzBvU0pYY3o0eXlrNEJjaEFkZ3ZXa3BhV3pycGZMN1lOc1EzcFBUNkN0bVFuVWR2aUtHaThDb0hPR3NOMTVBVEZrNVdORXJmbzA0QUpMbFJDTTJ0bi16aDR3aFlQeFR4VUo3SDJXZEtHdGc3NWI3TElkV0dB?oc=5",
-      "published": "2026-07-28T07:00:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "5884e15d5baf",
       "title": "Der Körper als Verbündeter: Was Immuntherapien gegen Krebs heute leisten können - NDR.de",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV1JxUU1URkVYQ0QydEZnaU5kUlVzTkpkeS1oM0hURmc3T3J0V1ZmT1NMdThVQUdnTG9kVUNsckt3QkdzSTJ3YWZZUUdEbHYxcV8yUmRUbEt5RnlPcVVKLXFkSmFpWWpRLW9hUHBnSURlR2MybmtJY0xkWDdCZ0s0TG9hamhpMDJNaWgyQm9yOHhTaEhxWlV6bTRkbW0tNDVxanBMc0pDOEZDVWFLMjlBTVlJTjBSd1A0a0hMRWEyNA?oc=5",
@@ -591,6 +591,16 @@
       "source": {
         "name": "NDR.de",
         "url": "https://www.ndr.de"
+      }
+    },
+    {
+      "id": "50becde39478",
+      "title": "Essen und Gesundheit – die engen Beziehungen zwischen Lebensmitteln und Arzneimitteln in der Chinesischen Medizin - Springer Nature Link",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YR0F5TlNMd0lDSmh2cnF2M2d3WHlTRVFaNURNUDRjcXhQN2xIUERaUUpncDJNNGIzbjkwT3pSR3g5U0NIYzE1NUg2OERVekRNMWVaYTJDSWxwQ1NhZHFXYUotSnNiQVFqRlhaOQ?oc=5",
+      "published": "2026-10-23T07:00:00+00:00",
+      "source": {
+        "name": "Springer Nature Link",
+        "url": "https://link.springer.com"
       }
     },
     {
@@ -621,16 +631,6 @@
       "source": {
         "name": "ARD Mediathek",
         "url": "https://www.ardmediathek.de"
-      }
-    },
-    {
-      "id": "50becde39478",
-      "title": "Essen und Gesundheit – die engen Beziehungen zwischen Lebensmitteln und Arzneimitteln in der Chinesischen Medizin - Springer Nature Link",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YR0F5TlNMd0lDSmh2cnF2M2d3WHlTRVFaNURNUDRjcXhQN2xIUERaUUpncDJNNGIzbjkwT3pSR3g5U0NIYzE1NUg2OERVekRNMWVaYTJDSWxwQ1NhZHFXYUotSnNiQVFqRlhaOQ?oc=5",
-      "published": "2026-10-23T07:00:00+00:00",
-      "source": {
-        "name": "Springer Nature Link",
-        "url": "https://link.springer.com"
       }
     },
     {
@@ -904,13 +904,23 @@
       }
     },
     {
-      "id": "09e9d0a2ff53",
-      "title": "Krebsmedikament: Meistverkauftes Krebsmittel wird offenbar viel zu teuer verkauft - DIE ZEIT",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUdKR1hQcHVBS3JEX3dma19JcW5GTmlCcmxGRmpKbHFwZzduVkpReEh1RnFiOUM2amRvRGl4Z0tDellhTUc1bzU1cl82T3J0N1hnYnVDZF9ERlpxU3JobkphRmRjVk55cjRUZ0tkTlFTZmRSYm0tQVpYSzBtb2xNclVkelpWaTJ5UXQ4TVNoUVFoeVd5RkpqanJqMWpmdw?oc=5",
-      "published": "2026-04-13T07:00:00+00:00",
+      "id": "5d8c89f1b6f0",
+      "title": "Gesundheitsökonom Kugler: \"Wir bezahlen nur wirklich nützliche Medikamente\" - MDR.de",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDlDNjhEYjgwOHl4R3NZUWFqaEo4Qkd4OUZISDllZG9TcVJubHF1MnUwRVRPY2pZLWZFdlQzdktxelU5SktXdlBaSkIxcFJjN2dJUXJTYklvSFpOckcxSjdvRkxRM0RjRy0yUEtIRWVPWF9JZmNMc1d1NXFMWHFVajJ0LWY1cDh6Ql9aYmFUQnE4LVlGNUFIZW5IR0E5TU5nak5ESlB0d2hSU2U0UWJQeWRfZllHVkcyeGdMVi1uRlFFU25OV0dv?oc=5",
+      "published": "2026-04-26T07:00:00+00:00",
       "source": {
-        "name": "DIE ZEIT",
-        "url": "https://www.zeit.de"
+        "name": "MDR.de",
+        "url": "https://www.mdr.de"
+      }
+    },
+    {
+      "id": "238d627fd5b2",
+      "title": "Mounjaro zum Abnehmen: Expertin warnt vor Risiken für Gesundheit, Haut und Haare - Frankfurter Rundschau",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekhkdTRkanJIdWVpUWJha2UtdnE1SzFSMGVVeXR2YXBzcVNRMEFVWkdWQm1rWVVNSXZLQVZ3c3VYMjhJdmV4bGtDUklPZlZ1Rno4X1hhbXhUdDFWdHVTcUw0bUxtZTl4UzFKM1FUdGFpNGZVYjBfZklpU2xZTFluUXRXZXhLVU43cXRxUkdTaHJUcFJKVXFwTXdRYW4zWE1KaUMwUU82dkFtODJuLTBnZVJIWGJSZXZtbWwxTS1B?oc=5",
+      "published": "2026-09-17T07:00:00+00:00",
+      "source": {
+        "name": "Frankfurter Rundschau",
+        "url": "https://www.fr.de"
       }
     },
     {
@@ -944,6 +954,16 @@
       }
     },
     {
+      "id": "09e9d0a2ff53",
+      "title": "Krebsmedikament: Meistverkauftes Krebsmittel wird offenbar viel zu teuer verkauft - DIE ZEIT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUdKR1hQcHVBS3JEX3dma19JcW5GTmlCcmxGRmpKbHFwZzduVkpReEh1RnFiOUM2amRvRGl4Z0tDellhTUc1bzU1cl82T3J0N1hnYnVDZF9ERlpxU3JobkphRmRjVk55cjRUZ0tkTlFTZmRSYm0tQVpYSzBtb2xNclVkelpWaTJ5UXQ4TVNoUVFoeVd5RkpqanJqMWpmdw?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
+      "source": {
+        "name": "DIE ZEIT",
+        "url": "https://www.zeit.de"
+      }
+    },
+    {
       "id": "f626825233d2",
       "title": "Medikamenten-Lieferengpässe: Wo die Ursachen liegen und was Patienten tun können - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0xRSk5YQXRHbVdsaTVXdzc0UlFJS0lLNkMtOHhMUm5qX3kwQ0E2U3VORXY4NXllT2puSkYyWUFRaTF3Z2RLWDd0WXNsaGpMODg2c1h2cXYtdWtOdFdfRjc2R1hUV3NHTUNlZ0RNX3k0cjVlVnUwRUJ3VXhmbUVjQll3UVhtT3B5ZGhjc2QzckpYdTJzM25iMFYyeThnWmJaLXNMRUJzMzU0cXA3ZWtScmYwRjNjQjBM?oc=5",
@@ -964,16 +984,6 @@
       }
     },
     {
-      "id": "da21f4fd3179",
-      "title": "Die \"Stille Sucht\" | Medikamentensucht – wie man hineingeraten kann und welche Auswege es gibt - SWR",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWHVqQVhaMlhmYnVnNUNPTkFISXVnMU9sRmp6WjJOTDZYdjBOelBodGtsZzZvcklYc2UwTTZ0RnNsZmlHd0tCTzVYRVdiRlU1Y0lGanFWWmhwLVVjcFNwODdIMFRZWEVSeTZyRS1od2tyejFCeElmVHhreXEtRU9EQ2w5VExsall6WG9OSjd2dzQ2VEpScDNHREJ3X0xpbzk0VGNZbDdHZ3pxZ1lXTzRPVUpPWkRWZWI2RjBlc1owUVBRbHpoc2tFYjlWZktTajlIcnhOZGxYWQ?oc=5",
-      "published": "2026-05-04T16:17:06+00:00",
-      "source": {
-        "name": "SWR",
-        "url": "https://www.swr.de"
-      }
-    },
-    {
       "id": "9d83d0e91268",
       "title": "Gutachten: PFAS in Arzneimitteln sind oft ersetzbar - oekotest.de",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmFwTWtsWWNqb3BaNFc3UFNBT0VDcmRFbC1falEyOVlfNGlwT0FTVklPc2lKRWpFeTRVbmVrT2FkbW95SHFNeGZxdHQ1RzdicGxuNmQzTDNXb2FETWlVd3lIbU43Z2tFdThxYVJEb3RKdXJqT3NSYXQ5ZzRuNlZVRUw2RlNEZkRhRlVfLUpBWGx5cnBPRkJXNThjTk5wcjIyUFJqR0o0NFBRcEkwWUE1RQ?oc=5",
@@ -984,23 +994,13 @@
       }
     },
     {
-      "id": "31f941c898ac",
-      "title": "Zoll: 3,9 Millionen gefälschte Arzneimittel im Umlauf - Rechtsdepesche | Für das Gesundheitswesen",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpa0dEb3VsQ1BBQUJ5UXlRQkxGLWE1aDBabTA1Q2pGc2s1RUQ1bUNXbGlvUGpuVEZEcklpb2lRWjZxekkyQlpET2hvMmRJaElTdDlMbkliN0xpb1JWR3J0MmRFOFRPeTVGMGplOWFfMnlkSGw2V0t4YTE2MDRXZw?oc=5",
-      "published": "2026-02-17T08:00:00+00:00",
+      "id": "da21f4fd3179",
+      "title": "Die \"Stille Sucht\" | Medikamentensucht – wie man hineingeraten kann und welche Auswege es gibt - SWR",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWHVqQVhaMlhmYnVnNUNPTkFISXVnMU9sRmp6WjJOTDZYdjBOelBodGtsZzZvcklYc2UwTTZ0RnNsZmlHd0tCTzVYRVdiRlU1Y0lGanFWWmhwLVVjcFNwODdIMFRZWEVSeTZyRS1od2tyejFCeElmVHhreXEtRU9EQ2w5VExsall6WG9OSjd2dzQ2VEpScDNHREJ3X0xpbzk0VGNZbDdHZ3pxZ1lXTzRPVUpPWkRWZWI2RjBlc1owUVBRbHpoc2tFYjlWZktTajlIcnhOZGxYWQ?oc=5",
+      "published": "2026-05-04T16:17:06+00:00",
       "source": {
-        "name": "Rechtsdepesche | Für das Gesundheitswesen",
-        "url": "https://www.rechtsdepesche.de"
-      }
-    },
-    {
-      "id": "87638cdfc417",
-      "title": "Schwangerschaft: Studie gibt Hinweise auf erhöhtes Autismus-Risiko durch bestimmte Medikamente - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG1raUF1aU1ZeFA1Mjk1UjhFWFNidE1nbHdvbXN6OWw3cXVIRU1nYmMyQXY5djR6LUdCeTd2NnVNWFYzSWZGWldyX3lwLW8yalh6WktoVWFoVmRBMGJ2US1uNHRfTUVwaFFvZHN4UjVJcUY3MWdvWVlIclJ1M3ozeWRpcHF0WVQ3b2FDcHl4VW1yQ1BNcU8yLU5TaFpGdHRhcUtzZHRmY1p6RlBnc0tXdXVjeUlvVTBUeTNfeEpiMkVxbVAyOVNyTTJB?oc=5",
-      "published": "2026-04-29T07:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "SWR",
+        "url": "https://www.swr.de"
       }
     }
   ]

@@ -39,6 +39,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sunitinib mit den 
 
 ## Verwandte Nachrichten (50)
 
+### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
+
+---
+
 ### [Torsten Sträter über Krebserkrankung: "Deine Wünsche werden kleiner, wenn du schlimm Krebs hast"](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Krebs</span>
@@ -526,16 +536,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1RuTG
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
-
----
-
-### ["Glück im Unglück": Ex-Bayern-Profi Manfred Bender an Krebs erkrankt](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGhRam03NkFXTXg2b1lkZk1fNlhtYi1vUjB6TS11XzZHSWpuQ0s0T2xmU0hwc05nX1BsRi1EeG5wTjE5YWZjY1RWSGoxTnViUl8zVW9KWG41RlNhanNndkdqR084TDFUVWxfb1QyeDBBVUloQzZ1S0VfbjU4SlRBN0FpVEh5R0hNX0JERGJTckJINTZRTW55QzNsaG0wSW81c2RCYksza3hucGRqMXAyVmoxU3RwWUdNQUsteVpHa0pXUDBFb1E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [T-Online](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGhRam03NkFXTXg2b1lkZk1fNlhtYi1vUjB6TS11XzZHSWpuQ0s0T2xmU0hwc05nX1BsRi1EeG5wTjE5YWZjY1RWSGoxTnViUl8zVW9KWG41RlNhanNndkdqR084TDFUVWxfb1QyeDBBVUloQzZ1S0VfbjU4SlRBN0FpVEh5R0hNX0JERGJTckJINTZRTW55QzNsaG0wSW81c2RCYksza3hucGRqMXAyVmoxU3RwWUdNQUsteVpHa0pXUDBFb1E?oc=5)
 
 ---
 

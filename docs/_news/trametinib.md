@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Trametinib?">
-<strong>Trametinib</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Trametinib</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Trametinib mit den
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → ursprüngliche Indikation</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5)
+
+---
 
 ### [Krebsüberlebensrate in Italien verbessert sich: Warum trotzdem mehr Melanom-Fälle auftreten - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5)
 

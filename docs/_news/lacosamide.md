@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Lacosamide. 10 vorhergesagte Indikationen."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lacosamide?">
-<strong>Lacosamide</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Lacosamide</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lacosamide mit den
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (14)
+
+### [„Migräne ist von außen nicht sichtbar“: Experte über teure Tabus und Folgen für Firmen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
+
+---
 
 ### [Schlafstörungen bei anhaltenden verletzungsbedingten Schmerzen - Biermann Medizin](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGFGbXk4OWJ5d3M4eEFIRDcxZm4wc1RpWUZWYUc3al9qa2dYRG14SGYyakIydmhUSDNTRXp6YWdqdkl1NmwwVXczX0cxV0RlSWVHdFdBdjMyLUg1UzZHR0FVNnBSSTlEcE94T19rQVcybEZXbTc4eUk0aUVoNEtueVN1MDhQb2hzSkRONGExY0hsU1RLYnZr?oc=5)
 
@@ -84,6 +94,16 @@ Quelle: [Heilpraxis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXEyY3
 
 ---
 
+### [Neue Therapien bei Migräne](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZemtGLTlGVnZPcnF1bTlodnpwdGM5RUlzaWo3QjZXdmtLMkE3S1liajNnc3U1Ry1IVWtNbGxBNmhVTEZHV09sTkI1N1d3OUZrYXV4eExR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [noe.ORF.at](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZemtGLTlGVnZPcnF1bTlodnpwdGM5RUlzaWo3QjZXdmtLMkE3S1liajNnc3U1Ry1IVWtNbGxBNmhVTEZHV09sTkI1N1d3OUZrYXV4eExR?oc=5)
+
+---
+
 ### [Alkermes-Aktie klettert nach positiven Phase-2-Daten bei Schlafstörungen um 12 % - Investing.com Deutsch](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMnlvUXgwbkFJRWlIV0liTzVLZjF5SHFQNVZmcC0tNXA5RW92QVlSdC1iR0VlVTdvZ2tNUE5PU0xXd2x4bVd6c0F3aGF6WlQ5WVpQTnJIeUFkWGdvNmhHeTVFdlkybF9VV2FrdUxGSEpVY3BFTHdPV0xYT0YyN3J3OHFUN0g2RzNRQUdqdUlVYTlSVWlsZS1nakZBeGp5TUVKNVJWT0xVWGZhNzU5QU95T0VwemJmaWlBS1dXNTE3c09rVUQtN2liTWJmSC0?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Schlafstörungen</span>
@@ -101,6 +121,26 @@ Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMizAFBVV9
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
+
+### [Migräne ist weit mehr als ein pochender Schädel: Sie kann den Alltag massiv beeinträchtigen und wird noch immer häufig nicht richtig erkannt oder behandelt. 🫩 Im Interview mit rbb|24 erklärt der Neurologe Lars Neeb, was sich in der Migräneforschung getan](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTFVkeTUwY1pKd0Utc2pZZXluTUZ3QW5OYVd1OVJUNVRjY2EyZk5vdG00dmFCalMyM2dudEhEMWdnZ0g3bTRRSGVTUlY0UlJaV1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTFVkeTUwY1pKd0Utc2pZZXluTUZ3QW5OYVd1OVJUNVRjY2EyZk5vdG00dmFCalMyM2dudEhEMWdnZ0g3bTRRSGVTUlY0UlJaV1E?oc=5)
+
+---
+
+### [Weniger Migränetage: Atogepant bei menstrueller Migräne wirksam - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSWxuZDdoVHhHNk1QSmR2TUMwQ2gwSVkzSmZ4V1pVbHhSdXc4enBQLVg3Qkt2NjktaW0yTnNNX0swc2pYaXBFNmN3WXdVbFZ3TVFnd2VJNmhfMEhyR19EVHB6cEdXdkZXS1JoZllQbHhSbDFRN0puYnd2RW9LUHhXbjdCd1BjUHQ1NFl5S0VKWHZ4MU1UZmdVOWlacmFHSm1adG5PZXBUNGUzWXlpU3JFRG5Pa1dBQXB1SG5wX3g1QUY2a2lZN0JSbGhFQ0ZVbi14S2VXMXFubw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSWxuZDdoVHhHNk1QSmR2TUMwQ2gwSVkzSmZ4V1pVbHhSdXc4enBQLVg3Qkt2NjktaW0yTnNNX0swc2pYaXBFNmN3WXdVbFZ3TVFnd2VJNmhfMEhyR19EVHB6cEdXdkZXS1JoZllQbHhSbDFRN0puYnd2RW9LUHhXbjdCd1BjUHQ1NFl5S0VKWHZ4MU1UZmdVOWlacmFHSm1adG5PZXBUNGUzWXlpU3JFRG5Pa1dBQXB1SG5wX3g1QUY2a2lZN0JSbGhFQ0ZVbi14S2VXMXFubw?oc=5)
 
 ---
 

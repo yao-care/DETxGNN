@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Entacapone. 10 vorhergesagte Indikationen."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Entacapone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Entacapone?">
-<strong>Entacapone</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Entacapone</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Entacapone mit den
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
 
 ### [K+S: Ein neuer Plan - Der Aktionär](https://news.google.com/rss/articles/CBMif0FVX3lxTE90czFGdVBob2cxMk9waGNpdlRQVnVCMXVIeTJfMzJCOERqelpleGl6VWxidGJsb210WHdValA2bjlRMExvYlc1akZBZjJ2ZzU5cGhJallmMHJHeHdINWZ1UFRKeWYzRWh5cUw1N2htMWxpNEZVYTdtdXljX3JlOVE?oc=5)
 
@@ -141,6 +141,16 @@ Quelle: [Jüdische Allgemeine](https://news.google.com/rss/articles/CBMipgFBVV95
 <span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
 
 Quelle: [www.cineplex.de](https://news.google.com/rss/articles/CBMicEFVX3lxTE14LWlqdE1md0ZxODZpLUdqZHV2MjdlX2d0bkl0VzdVUE1jTmZaN3ppQ3YwVE4xcG8zcmI3WW5TQkk2ajZLWlloSXJKYXpkRzljVnkyVTBpcHJZSFRXRDBERlZQNFFhdlhzUUFZYmhDaWw?oc=5)
+
+---
+
+### [Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">Lewy-Body-Demenz</span>
+
+<span class="news-basis">Bezug: “Lewy-Body-Demenz” → vorhergesagte Indikation „Lewy body dementia“ (L5)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
 
 ---
 

@@ -1,135 +1,395 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T16:29:19.826790+00:00",
-  "count": 18,
+  "fetched_at": "2026-12-18T20:47:04.620834+00:00",
+  "count": 60,
   "queries": [
-    "Choroideremie",
-    "Chronische Hepatitis-C-Virusinfektion",
-    "Chronische Polyarthritis",
-    "Conjunctivitis lignosa",
-    "Cystinose",
-    "Cytomegalie",
-    "Da-Costa-Syndrom",
-    "Darmverschluss",
-    "Dauererektion",
-    "Delirium tremens",
-    "Diabetische Katarakt",
-    "Diabetische Retinopathie",
-    "Diffuse Sklerodermie",
-    "Diffuse kutane Leishmaniose",
-    "Ductus-thyreoglossus-Zyste",
-    "Dunbar-Syndrom",
-    "Duodenalatresie",
-    "Duodenalobstruktion",
-    "Duodenalstenose",
-    "Duodenalulkus",
-    "Dysthymie",
-    "Eileiterschwangerschaft",
-    "Ein- und Durchschlafstörungen",
-    "Einschlusskörperchenmyositis",
-    "Einschlusskörpermyositis",
-    "Einwärtsschielen",
-    "Eisenspeicherkrankheit",
-    "Enchondrom",
-    "Endometriumpolyp",
-    "Endozervikales Karzinom",
-    "Engwinkelglaukom",
-    "Eosinophilie-Myalgie-Syndrom",
-    "Epiglottis-Neoplasma",
-    "Erhöhtes Plasmazink",
-    "Erkrankung der Nasenhöhle",
-    "Erregungsleitungsstörung",
-    "Erythroblastosis fetalis",
-    "Esotropie",
-    "Ewing-Sarkom",
-    "Exostose",
-    "Expositionskeratitis",
-    "Exposure-Keratitis",
-    "Extrakutanes Mastozytom",
-    "FAHN",
-    "FIV-Infektion",
-    "FNAIT",
-    "Faciodigitogenitales Syndrom",
-    "Faktor-V-Mangel",
-    "Faktor-XI-Mangel",
-    "Faktor-XIII-Mangel",
-    "Familiäre generalisierte Lentiginose",
-    "Familiäre horizontale Blickparese mit progressiver Skoliose",
-    "Familiäre viszerale Myopathie",
-    "Familiäres Mittelmeerfieber",
-    "Fasciolose",
-    "Fasziolose",
-    "Faziodigitogenitales Syndrom",
-    "Feline erworbene Immunschwäche",
-    "Felines Immunschwächevirus",
-    "Fettsucht"
+    "Lebersarkom",
+    "Leichtketten-Amyloidose",
+    "Lepra",
+    "Lesch-Nyhan-Syndrom",
+    "Lewy-Body-Demenz",
+    "Lewy-Körper-Demenz",
+    "Lewy-Körperchen-Demenz",
+    "Liposarkom",
+    "Luftröhrenverengung",
+    "Luminal-A-Brustkrebs",
+    "Luminal-B-Brustkrebs",
+    "Luminaler Brusttumor Typ A oder B",
+    "Lungen-AV-Malformation",
+    "Lungenhamartom",
+    "Lungenhochdruck",
+    "Lyme-Borreliose",
+    "Lyme-Krankheit",
+    "Lymphangiektasie",
+    "Lymphangioleiomyomatose",
+    "Lymphangiomyom",
+    "Lymphosarkom",
+    "Lysosomale Speicherkrankheit mit Skelettbeteiligung",
+    "MALS",
+    "MEN-Syndrom",
+    "MGUS",
+    "MPS I",
+    "Magenadenokarzinom und proximale Polyposis des Magens",
+    "Magengeschwür",
+    "Magenlähmung",
+    "Malan-Syndrom",
+    "Malaria tropica",
+    "Maligne hypertensive Nierenerkrankung",
+    "Mammakarzinom der Frau",
+    "Manische bipolare affektive Störung",
+    "Mantelzell-Lymphom",
+    "Mantelzelllymphom",
+    "Marcothrombozytopenie mit Mitralklappeninsuffizienz",
+    "May-Thurner-Syndrom",
+    "Mediasklerose",
+    "Medikamenteninduzierte Osteoporose",
+    "Medulloblastom mit ausgeprägter Nodularität",
+    "Melanom",
+    "Meningokokken-Sepsis",
+    "Meningokokkensepsis",
+    "Mesenchymom",
+    "Metachromatische Leukodystrophie",
+    "Methämoglobinreduktase-Mangel",
+    "Methämoglobinämie",
+    "Migräne",
+    "Migräne mit Hirnstammaura",
+    "Miller-Dieker-Syndrom",
+    "Mitralklappenerkrankung",
+    "Mittelohrpolyp",
+    "Mondscheinkrankheit",
+    "Mononukleose",
+    "Monosomie X",
+    "Monozytenleukämie",
+    "Morbus Bechterew",
+    "Morbus Gaucher",
+    "Morbus Hodgkin"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "ceff66107ecf",
-      "title": "Herz-Kreislauf-Erkrankungen - Vorbeugung schon vor der Geburt - Sarganserländer",
-      "published": "2026-12-18T07:25:29+00:00",
-      "summary": "Herz-Kreislauf-Erkrankungen - Vorbeugung schon vor der Geburt&nbsp;&nbsp;Sarganserländer",
+      "id": "073ca608ea15",
+      "title": "Monk - Mr. Monk und der Lepramann (Krimiserie): Donnerstag, 17.12., 08:25, kabel eins - tele.at",
+      "published": "2026-12-18T03:00:33+00:00",
+      "summary": "Monk - Mr. Monk und der Lepramann (Krimiserie): Donnerstag, 17.12., 08:25, kabel eins&nbsp;&nbsp;tele.at",
       "sources": [
         {
-          "name": "Sarganserländer",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYThCdzZoWGZmd3ZDNFlaMkRBdVNOVTFkMjMyYTZpMHYwMURuQWZUZGk5MzJHaXYwWGVqZ3JlMzBDVWppcVJ4NXU1RTRvLUdOMGVfMXpOYmxfS0thVVU2UzY3cDdFSm5tWkE0SU5JSHJsZzJ4XzBIUU9KeTV6MlFXcmNpOFdoVjRITWJpRDlRbk5KbXlsM1FJcmZ0bnZLb2dzeDRJ?oc=5"
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUW1NT0FUSzZ4bmtnU3JUaW1SMEVWLVZGSDhveThlbTJpQTlHRnhVUUxwNl9Ua0FiUElrenRmc2YxaVRnZUJNUTRRTGxLeWg0bUVtcVdhLUVGaDFqSkMybGJrQjNUM3FwanNScHBkb0xudzN1eDdBNkJHSmw2OE5KU1phYXVQZw?oc=5"
         }
       ],
-      "query": "Chronische Polyarthritis"
+      "query": "Lepra"
     },
     {
-      "id": "168a4465a73c",
-      "title": "Die 42-jährige Frau verlor während eines fast 6-stündigen Kaiserschnitts 3 Liter Blut. - Vietnam.vn",
-      "published": "2026-12-18T11:07:05+00:00",
-      "summary": "Die 42-jährige Frau verlor während eines fast 6-stündigen Kaiserschnitts 3 Liter Blut.&nbsp;&nbsp;Vietnam.vn",
+      "id": "57a898dd2c0b",
+      "title": "Kanton Thurgau: 200'000 Franken für humanitäre Hilfsprojekte - Nau.ch",
+      "published": "2026-12-17T13:07:54+00:00",
+      "summary": "Kanton Thurgau: 200'000 Franken für humanitäre Hilfsprojekte&nbsp;&nbsp;Nau.ch",
+      "sources": [
+        {
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHJxemI0bnc4NG9McnRZZl9RZU96TEtjbzZIS2dFRUNFV2JRQTdFTFROVGM4YTJxcjJGZGI0N29jRm5zNHNiV1cwYTgyR1Bva3JwWE9tUkJ3a1RnV3BiTzhycUV3akpuMFN0NjN5OTk5SUNneTRRSVRNREp6TXUxWDRCT1hOaTlFNWRLZlg4dTlyTDBkdVZfbWhsd2RDa2tnRlY1eGpOSC1Ic0Nq?oc=5"
+        }
+      ],
+      "query": "Lepra"
+    },
+    {
+      "id": "60db389f22dc",
+      "title": "Das Bach Mai Krankenhaus bietet in Lao Cai spezialisierte pädiatrische Schulungen für Ärzte und Pflegekräfte in Gesundheitseinrichtungen an. - Vietnam.vn",
+      "published": "2026-12-17T09:21:17+00:00",
+      "summary": "Das Bach Mai Krankenhaus bietet in Lao Cai spezialisierte pädiatrische Schulungen für Ärzte und Pflegekräfte in Gesundheitseinrichtungen an.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmFfSUx4NEpuV18tYXotN0h0MGNqMmR6TVJYNHFsVUo2MGF3SmJmbzFPSVlqVVp0alNRRkk1U2Y2OVBLRm9oX3dJVlVoRW5oOUVaSU1Ma0JfU0xjRmdRZ09NREUtcXpxZlRRUVRtVWNCdm1KeUYyVzh1NHl2dW9zb1ZBRTJVX1BUNVlrWkQ5OHlGSWVBNGZ1bGV3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2hXSGQ1UVhwY3BNZEEzRFNZOG1GdnRnZnlPaFUzWVFFMWpiVUd2VnJUSm5wdzVEUXJxci1nV2FNZm5GLWJCM3pvb3ZZWnFoVVpFY29raDE4OWJCX1JUbUFCYlNHVEtHd3NGVFBCTmIwNFVFNFVCVk9mNkJHMDBqSElwX250WXByQ3U5N2pSYm14dHVrUTVzd2tNb2JvWWFObzI2dUJEa2hzX3QwUnRCb2w3VHJPU3M0aXBhVEFJVQ?oc=5"
         }
       ],
-      "query": "Darmverschluss"
+      "query": "Lepra"
     },
     {
-      "id": "9e4dc841c0bf",
-      "title": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen - PETA Deutschland e.V.",
-      "published": "2026-12-16T14:12:35+00:00",
-      "summary": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen&nbsp;&nbsp;PETA Deutschland e.V.",
+      "id": "19760692e464",
+      "title": "Gesundheitsversorgung, Fonds für Privatpersonen gegen Wartelisten. Bartolazzi gegen Progressive - L'Unione Sarda",
+      "published": "2026-12-17T00:10:58+00:00",
+      "summary": "Gesundheitsversorgung, Fonds für Privatpersonen gegen Wartelisten. Bartolazzi gegen Progressive&nbsp;&nbsp;L'Unione Sarda",
       "sources": [
         {
-          "name": "PETA Deutschland e.V.",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTFWU2J0Mlh0R3VpeWRXRmZKTDY4M1lzQVlyWlJxR3ozN1dORndSQVVGRGsybmVLRzVlR05JSEtEcjV4dmx3LTZNZmVhSmVJQ0VmdGFfb01tcWJvZzFNOEhSbUp2RjRneFVBaFlFUnp3NmRNblV2c3ozVDgtZE1ZZ3ppb1RDM1JNQ1JxdVJvMmVUM3AzQ043akVQOTdHTncteTJGZkdwQW5ibmNUcUY1dWplUGV0T3lfS1l6UG5vNHJmY2J1UWFjTWNZQUpoR2NYTmU3bmdra2Y1NXo2aW5ZeFZVSS1aVGpBejhZZTlVY1dHcEU?oc=5"
+          "name": "L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeE1kODExNzFYRnFSUmFPWHlWV2ltYVF3dGZiVVV0TlFnTTRQVTRMUDNrelBhVzdtdG9zU2xlQWtZaXNYbVNieWo3SVZTY2R6LWZGa21Rb3phRGRST2dmR1kzQjRKRk1TTTZPdEN2SmJfbWFjZlJ5bXludFpyOTJRbHFKQXNBRmpZSy1kMGtXRFBWeUE1M0RaWk9RbFg2MDVXX1Bhcl9QWHNJZEpKd3JOVTNVZWhFZTVjQ1BmaEpDUmlyc3ZETTFsWEY2Yjc1eE1DR1BWV0xqWW93UU5hX2RkOUhMREFjb1Z6YUNuUWQyU2o0X2V6S3h6VEZPejFDWDFJcWfSAYICQVVfeXFMTXhNZDgxMTcxWEZxUlJhT1h5VldpbWFRd3RmYlVVdE5RZ000UFU0TFAza3pQYVc3bXRvc1NsZUFrWWlzWG1TYnlqN0lWU2Nkei1mRmttUW96YURkUk9nZkdZM0I0SkZNU002T3RDdkpiX21hY2ZSeW15bnRacjkyUWxxSkFzQUZqWUstZDBrV0RQVnlBNTNEWlpPUWxYNjA1V19QYXJfUFhzSWRKSndyTlUzVWVoRWU1Y0NQZmhKQ1JpcnN2RE0xbFhGNmI3NXhNQ0dQVldMallvd1FOYV9kZDlITERBY29WemFDblFkMlNqNF9lekt4elRGT3oxQ1gxSXFn?oc=5"
         }
       ],
-      "query": "Darmverschluss"
+      "query": "Lepra"
     },
     {
-      "id": "f6df035e4f21",
-      "title": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben - Die Glocke",
-      "published": "2026-12-14T18:30:00+00:00",
-      "summary": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben&nbsp;&nbsp;Die Glocke",
+      "id": "e725e364d9d1",
+      "title": "Kulturgeschichte der Medizin: Stadtmuseum Andernach zeigt neue Sonderausstellung - Blick aktuell",
+      "published": "2026-12-16T07:34:00+00:00",
+      "summary": "Kulturgeschichte der Medizin: Stadtmuseum Andernach zeigt neue Sonderausstellung&nbsp;&nbsp;Blick aktuell",
       "sources": [
         {
-          "name": "Die Glocke",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYld5dEREVDZtVUZ1YURkVkI4WFZFeDlUcHItQ0tTX2RIY0lnMG1TYVFrUmpsaU14X0VYbFVkY3Rrb0pJMmNPOGd1LUNtN2xUclZJdlNBV2FsMWZIR2x1LXJUXzVqbl9UMExzWmVoWXN1UFd2bDlnNmFLdHFGeE51VkNqMktQWVlKYjJHWHN1V2R4cU1lVEZLeWNXdlA3RWN6dFN3VzJCMV9oS1FIcy1PWmdaVWwyLXQ5VVh2WkVQa3lBbG1fU1JZSE5Hemc2NTV3MEQtblQxa2dhQ0hmeEpYMF9FOHJ0OGlVQktfbEVtMTNOUQ?oc=5"
+          "name": "Blick aktuell",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHE4TnpkYWYtWTUwOXRtSkMxVm5sWTJVeFdEWTRYQ2dheUFyNXNoVXRwRnFpQWNSRE1xWXVVVmFPbzJ1X3FzVmZkNmhSbHVHbHZWQWVYSDBMemV0c2huVEJtVkUtNVhOM3pxVlRPM2hNemtiRk1GQzNLY1I2X2VsbnVaNE1NbERfMktPam1nWUx4NjZfbmdqQzV0eWxacWc2M0ZLSHlGNWRIVHVkdHRraTlMY21GanEzR3VIT1NMVzhkOE1TOENHQ2J3?oc=5"
         }
       ],
-      "query": "Darmverschluss"
+      "query": "Lepra"
     },
     {
-      "id": "348ee7ebcb1a",
-      "title": "Mehr als nur Brillen: Fielmann wendet sich mit neuem Angebot an Diabetiker - Hamburger Abendblatt",
-      "published": "2026-12-16T04:59:00+00:00",
-      "summary": "Mehr als nur Brillen: Fielmann wendet sich mit neuem Angebot an Diabetiker&nbsp;&nbsp;Hamburger Abendblatt",
+      "id": "cbfd6378f2f1",
+      "title": "Zell: Neue Mitte in Zell wird Hermann-Kober-Platz: Ein Zeichen für Jahrzehnte gelebte Hilfe - Main-Post",
+      "published": "2026-12-15T16:00:00+00:00",
+      "summary": "Zell: Neue Mitte in Zell wird Hermann-Kober-Platz: Ein Zeichen für Jahrzehnte gelebte Hilfe&nbsp;&nbsp;Main-Post",
       "sources": [
         {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXpseGVYSHFEaGtkVmJRN0M1SDdGWTV0Uml6X2dxVTZ5TnR6NndyR0F4Y2RkTllZTlpYVHlmVTBrTzRyZlFPVkRKWEVZalZMdi1kTFZyQlozWjVkczdzNXpaYkNONU8wV0dMSjlFS0xKTmwxeEkyRUh5ZWRVQXlhbzZfRmFwQkJfODg5d0xNVHZaYWtCZTJuMHBZR1JBU25JMVVseG03RlFDU2gzMzduM2lJMnVXMVQ3U2VxRHlTX1ZER2VneDgxNm85WkR0bU41OWJRdUFHcw?oc=5"
+          "name": "Main-Post",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYWM3azJDb1RtSXlxa18yOUczX05VMEp2aV9ZZGFvNHRzNmN5ZE9saG42d3U3NXVEc3pBbWc4TjdrbnNQTnZId0dzbHN1cUNsdkx1TDJkaTF1bzFfcGdiZDVCeC1qQ1RrRHZXRWVwWlEwTnBEQ2o4Mi10cjE3Snc0TzRUaEVlcFdsLWk2QXdnVkVmN3I4SU9yWS1FdUNVT2RDSWswR0UyWlpYVmNZdzVqZ2xuNmhlWUQwRW0zT1RkbWpHb0lzVm1Yb2hZMjlOS0ZNcWlPVUVqb3B6WmZQU01Zb3dUck42ZlpX?oc=5"
         }
       ],
-      "query": "Diabetische Retinopathie"
+      "query": "Lepra"
+    },
+    {
+      "id": "9f0c2192a332",
+      "title": "Dr. Quinn - Ärztin aus Leidenschaft - tele.at",
+      "published": "2026-12-12T10:54:08+00:00",
+      "summary": "Dr. Quinn - Ärztin aus Leidenschaft&nbsp;&nbsp;tele.at",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck1GNVpjdHloY2thWklzaXVrbURkUGpXYmJOWG45OU9FazZ2amlBT0hBZk9pWE0wTHdIbDNHVGpwRWV2cGZqbXJMbkJOeWxmRE5nV1Bqa2FORmNhRGViQXFtV2sxTE5OYmFLQUhUYW5fay1FUkx2TVl1U3dJTHpkSUFWZnNMTENiaXZpd2s5Uk12cERGRlZUcWRn?oc=5"
+        }
+      ],
+      "query": "Lepra"
+    },
+    {
+      "id": "53ca2a6c71cc",
+      "title": "Donald Trump krank?: Beunruhigende Beobachtung - diese Symptome sind alarmierend - News.de",
+      "published": "2026-12-17T05:45:00+00:00",
+      "summary": "Donald Trump krank?: Beunruhigende Beobachtung - diese Symptome sind alarmierend&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNnVXQ2VRMUpyRkZiRGxYYVd0SkVzbE9HY3cwSHQ1YnUzZkRLc2dkQ0JEdnRPZXhCZXhjY0FOSVRSUENyRnZYYU5fZDR2VWlyTmpfTTZWN1J1QU9wR0N2OGI5OU8yTkNwbjY2TmRaNFg5MTg4S3ZRLUlHS1pBNDJSNVNqQndtT0lqa1pNUXN0NEFsYlF5czNzak1JWHR5N2tVVHJ3ZHVybjYtWHc5SHZTOGQwd2V6NjFLS1lxbEZKQnV2SVU5dzVFZi1yenZJVXVXVnhyb3Vqb2ZsU1RuX3UwaGpRQnBIV3dzaVQ1YUtIU2ZkMXlkZ3U5cUEybw?oc=5"
+        }
+      ],
+      "query": "Lewy-Body-Demenz"
+    },
+    {
+      "id": "f173cef3bc2e",
+      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten - Geo.de",
+      "published": "2026-12-16T09:12:00+00:00",
+      "summary": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten&nbsp;&nbsp;Geo.de",
+      "sources": [
+        {
+          "name": "Geo.de",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5"
+        }
+      ],
+      "query": "Lewy-Body-Demenz"
+    },
+    {
+      "id": "1889c67f2789",
+      "title": "Marvel würdigt Patrick Stewart vor Kinostart von „Avengers: Doomsday“ - Euronews.com",
+      "published": "2026-12-15T12:20:43+00:00",
+      "summary": "Marvel würdigt Patrick Stewart vor Kinostart von „Avengers: Doomsday“&nbsp;&nbsp;Euronews.com",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDBCT3JfM3NWTkxFczloU2EyZ1k1aTB6RlBmMmRHYlF0eE5WWXRKQkpIS0NZbGhUNVZkWldPdGRrVGJwLUszbnRsRklRYXN4ZkxWaWJRN2RHZEpRbXBZYi1NYjRPSVhDR1UxZmwzQXlhbGE4U0hCTG82Q0xrUU9xQWpSVGRqZDNVd3NHbkZKR2FyR3piS0s4Tm1fVTNicmpkMVBJ?oc=5"
+        }
+      ],
+      "query": "Lewy-Body-Demenz"
+    },
+    {
+      "id": "10524540051a",
+      "title": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung",
+      "published": "2026-12-15T09:00:00+00:00",
+      "summary": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt&nbsp;&nbsp;Kronen Zeitung",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5"
+        }
+      ],
+      "query": "Lewy-Body-Demenz"
+    },
+    {
+      "id": "6f46008f8667",
+      "title": "Der kleine Lord: Was wurde aus den Schauspielern? Ricky Schroder heute und die Besetzung von 1980 - Nacionale",
+      "published": "2026-12-18T19:20:20+00:00",
+      "summary": "Der kleine Lord: Was wurde aus den Schauspielern? Ricky Schroder heute und die Besetzung von 1980&nbsp;&nbsp;Nacionale",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzJkNThHYUR4b2JVTFFWRmdGRklYUmNJWmlWRFVFSm5wRms3Zk51NXY2VWZFbkpuZVFOb2otMWlqeVhqR2xMVE00dE1aeXVLSnczTG9RSThobUpXakJpWWgxOFpLdnNqLTl6T1dJS1ZOanNTOEpCNnE0dm01S05iTVpUZVd6UTgyVzN4Zm5hdld3dVJpU08ySm9yUVJzeWVTc1lBRzhKOXBCS0RaWHFVeg?oc=5"
+        }
+      ],
+      "query": "Lewy-Körper-Demenz"
+    },
+    {
+      "id": "49e2cead0165",
+      "title": "Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben - WEB.DE",
+      "published": "2026-12-18T15:31:23+00:00",
+      "summary": "Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben&nbsp;&nbsp;WEB.DE",
+      "sources": [
+        {
+          "name": "WEB.DE",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5"
+        }
+      ],
+      "query": "Lewy-Körper-Demenz"
+    },
+    {
+      "id": "0ae84373d708",
+      "title": "Was ist das Charles-Bonnet-Syndrom, über das Isolde Barth sprach? Trugbilder nach Sehverlust - Nacionale",
+      "published": "2026-12-16T00:28:22+00:00",
+      "summary": "Was ist das Charles-Bonnet-Syndrom, über das Isolde Barth sprach? Trugbilder nach Sehverlust&nbsp;&nbsp;Nacionale",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0Q2MU52OVMtcjNFZHRCdjQyaEU0M2NBdWFneGtjZGo5R3o3Z0xkUFNxeEt2QXBJQ2ZySmttcWhESFhSNm5UVzhpLVRzbUUzS01WelJjSnV2TTRST2RuZGtxTmhPYzFqUnk1U3c0a0ZkTmh3Z3Buc3ZuMzBiUVJQUy1ncUVVbWE2?oc=5"
+        }
+      ],
+      "query": "Lewy-Körper-Demenz"
+    },
+    {
+      "id": "617cc37a8c51",
+      "title": "Bei „Avengers: Doomsday\"-Premiere: Marvel widmet Film Patrick Stewart - STERN.de",
+      "published": "2026-12-15T11:40:00+00:00",
+      "summary": "Bei „Avengers: Doomsday\"-Premiere: Marvel widmet Film Patrick Stewart&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWtXcmI4ZlRic1FiS1R0TUlLeEFaYi1mblZsemNyc0ctLUplclYtVWhxMFFiTWFtMEl0Z1BLMGJRdWZLR2dYTUNIdUtzNFZjY3NWYV9fOFo4RVg1TnRNTXVOQTBWMDhHWTNZZ3pKamcyQWJFM29lNHZKeGdQdzl6RDdnNHE0dlZIMEVxTWdaYkplU3hvaGloanBSVklNM25PMHBHWWs0dVpSRmVZQjNZc3JSWFNTVnZsWkEwag?oc=5"
+        }
+      ],
+      "query": "Lewy-Körper-Demenz"
+    },
+    {
+      "id": "99cef8bd4ac2",
+      "title": "\"Avengers: Doomsday\": Marvel veröffentlicht emotionales Abschiedsvideo für \"X-Men\"-Ikone Patrick Stewart vor dem Start seines letzten Kinofilms - Filmstarts",
+      "published": "2026-12-15T07:40:00+00:00",
+      "summary": "\"Avengers: Doomsday\": Marvel veröffentlicht emotionales Abschiedsvideo für \"X-Men\"-Ikone Patrick Stewart vor dem Start seines letzten Kinofilms&nbsp;&nbsp;Filmstarts",
+      "sources": [
+        {
+          "name": "Filmstarts",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wdmdYamdLUWhOZzFfV3NXVC00TWFMbVk0bzRFeUo3UG9FOC1SWm5kRnR5TU1FblA0Y3FVb2lCLWhGNWhZRHBKRWk1WjBJWGRzMHg4UWZVMXNPMW1oVzV1M1hNOA?oc=5"
+        }
+      ],
+      "query": "Lewy-Körper-Demenz"
+    },
+    {
+      "id": "71dd9b745e25",
+      "title": "Alkoholabhängigkeit: Semaglutid senkt Konsum bei Adipositas - esanum",
+      "published": "2026-12-14T18:42:21+00:00",
+      "summary": "Alkoholabhängigkeit: Semaglutid senkt Konsum bei Adipositas&nbsp;&nbsp;esanum",
+      "sources": [
+        {
+          "name": "esanum",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFlqZ3hLd2xhSUNfVG9HOG1fbzdXbEkxWEFLdWVZTWlvM05LS1k5V1NQbGtRTTA0YThqMUlQWW8teWp5dURwYTFocmxzLWNEWUtkQXFuMllseVlSSzZWdnpEdGstNHVJaEQ4UUphTGY1WVVJZnZXV19qYXFmc0NFcE0yRnl1ZGFVQU9MWGkwTERlclpTWjZwOFZMWlNEX2FKTzZOU0QzTEpZU1hWbmMzTldIMXZTM3U4MHc?oc=5"
+        }
+      ],
+      "query": "Lungenhochdruck"
+    },
+    {
+      "id": "162478d8b628",
+      "title": "Große Sorge um Christina Applegate: Rollator & Schmerzen - oe24",
+      "published": "2026-12-17T08:03:49+00:00",
+      "summary": "Große Sorge um Christina Applegate: Rollator & Schmerzen&nbsp;&nbsp;oe24",
+      "sources": [
+        {
+          "name": "oe24",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFwZy1yeVRZemh1ektma2VTRW15QjJzcDQ4eE11ZWFkeGVlazdCVGdlZUpqeVRUczJqXzlHOHFKbXlTNGFMRzFHS3BkRWdzNGRuLXNRbzE0azNZdmE4bFdLVmVybVRKZmVXeTFCZWdVX2RNN3pUQnlzLUl4RGRkOHdmS1k0MVZrN2hSejBld9IBlAFBVV95cUxQeWw5aVUzSUQ1ak1yRXBGTkNWYW10bGtZQjlHTFhUTkJmbHVKa211SVNGRUFNVXpOQlYtM0p6U19fNWo2aThvZDRhZ29jeE9iWEFHRFVsT0ZhWm9oTmN3V0t6UmlOR3U3bzZRUWZ2UWRFeGlqNVl5Yi1qNXBZQWthcG53N0pmUnNQWU02ckNtNXlhdjV3?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "861769b05219",
+      "title": "Christina Applegate 'schreit mehrmals täglich vor Schmerzen' – Ärzte suchen nach Antworten - klatsch-tratsch.de",
+      "published": "2026-12-16T09:00:00+00:00",
+      "summary": "Christina Applegate 'schreit mehrmals täglich vor Schmerzen' – Ärzte suchen nach Antworten&nbsp;&nbsp;klatsch-tratsch.de",
+      "sources": [
+        {
+          "name": "klatsch-tratsch.de",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVp1UWFKY1dXX3V1QzJ4WWRaeVc0V0haSWxhY3FEeEVJY1RRNEU3eWkycUpCLVRnbWNMQzJlZzZWaW9IdXFuajhfN1BadDdiQmYxanBGM3lXeGljSjI5T2djQ3Buem1yWmR2UE5QanpSRlJ2T2g1SW1kUTVuS1VKRkxGWFl5R0hvVk1wUDVFc01sQTFWd0NBWTRHOTJKakJUbVYyWnliTUJ5V0lkeF9NWWJELWlmdUdzRUNqX09pdW15XzBCY0FmNmh5M3pNbjY3ZEZZRQ?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "ee191f3b8c27",
+      "title": "Thema - In Erinnerung an Karl Plattner - der Vinschger",
+      "published": "2026-12-15T11:20:00+00:00",
+      "summary": "Thema - In Erinnerung an Karl Plattner&nbsp;&nbsp;der Vinschger",
+      "sources": [
+        {
+          "name": "der Vinschger",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMSkZrY1pCbmV0WGlkXzUwd2YwYWNBcXl1bG1QVU9JNFdXZkZyMUJDX0p0WGxrc0JXSkYxZFl3cDhRRVhqblNDbUZ3cUJmbFVoZnI4clNOaldteWVKX3N1N2hGQXVWLTdsbEVudVA3VFI5aEIzRzFSNFZwNndlUQ?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "40ee1b788880",
+      "title": "Gesellschaft - Neuerungen bei Bahn und bei Buslinien - der Vinschger",
+      "published": "2026-12-15T11:20:00+00:00",
+      "summary": "Gesellschaft - Neuerungen bei Bahn und bei Buslinien&nbsp;&nbsp;der Vinschger",
+      "sources": [
+        {
+          "name": "der Vinschger",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmZKdlJFUDJHcm9IUnFrcFFENWFaazBxb0xxMVpucVZqb1MxVWtvMzdmVnRGVTFEMXBYNjFraFRnZDJBbXM2bzJTLXN6eXRtZGdVVHpxVVZ3OEw2ektZZzVtZlFQQWpucW1KMUhPUWp3YUFMdHVyd2FQQ1NoU25uSkdxVXZ4aFljR3BKYnl2WW0?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "dd8935a5dcd9",
+      "title": "Gesellschaft - Gut besuchter „SOGYM-Tag“ - der Vinschger",
+      "published": "2026-12-15T11:20:00+00:00",
+      "summary": "Gesellschaft - Gut besuchter „SOGYM-Tag“&nbsp;&nbsp;der Vinschger",
+      "sources": [
+        {
+          "name": "der Vinschger",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mbzhOdFBwM2t4S1c1eXY0RkhYaHE5NkV1ZkxodThNOU9BQzhMcnNqcDJSVFlpZTlfZU54WnZuQUw1WDBtRW1CVXN2a3Q3QllQamN0d0dOQjVpWk00UGdKemN1Rlp4RFROaWdFcXUzTTZwRjF3NUY0d2diTEFjUQ?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "c95b7eadd493",
+      "title": "Hamrun Spartans - Transfermarkt",
+      "published": "2026-12-15T05:23:48+00:00",
+      "summary": "Hamrun Spartans&nbsp;&nbsp;Transfermarkt",
+      "sources": [
+        {
+          "name": "Transfermarkt",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLURXVHVZb2J3TXVMM0tiYUU5TzY1a0pSN1VVb2tiQl91UUZ3cDhzWU81S2pscEg5M0tYNkM1VzV2ekxoRHZ3UVdDQkVLVlhOdWJnbWlsU2E5TS1jSW9CT1RaQUx0U1hMSXR2UG0zS1J6WlI1aVlheGVwTFljMVFVX1RKSjBaRGtWcVJtcVNLZ2FMcU9OX2dNT3RVb2cxQQ?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "58f6abbca254",
+      "title": "Weihnachtsmarkt in Schlanders (12. & 13. Dezember 2026); Fotos: Sepp - der Vinschger",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Weihnachtsmarkt in Schlanders (12. & 13. Dezember 2026); Fotos: Sepp&nbsp;&nbsp;der Vinschger",
+      "sources": [
+        {
+          "name": "der Vinschger",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlhjMkFyVFVqS0d6V0JRbmtHSWdIaU5MX0hYQWlaYzJVc3BTSzZSb2thM211RTEzbVBLZzZ2SERSelR5d2NCR1MzU0NyV3RYdk40cVN1Zi1qZFlnaVJDb1YzWU1SUmpSZENVU2kzMUdOSmJ6R0ZjTDZ2eU5wM21JVHZKemFXb1lnYXRPLUJobzF2MHhxNW43U0huOWRnT0JyVmdRWjlPUnFVd3lXZ2c?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "b40ef4fae9d6",
+      "title": "Was bedeutet ein hoher IgG-Wert? Ursachen und nächste Schritte - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-18T10:57:22+00:00",
+      "summary": "Was bedeutet ein hoher IgG-Wert? Ursachen und nächste Schritte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEdfYkhLazJVTXhTdmZzU3N5a3NhMlhLcUpPbjBmbXJvS0tNZ292VVRRcHlZcEt2aEtRTV9jNFpwcExScGZ3Um9TOFdpQ3ZpNXNqUTNVTFRJWi1WbzB1blJ2SWJxRGdxZ19tYU5GSU5pYkgyTkREMFdWcWlwdkd2YkRIN3BhbzJ1SDRQY2xMMmdmTUtTSnlKZHJRSjBycmQ2c0JQUExLVQ?oc=5"
+        }
+      ],
+      "query": "MGUS"
     },
     {
       "id": "0978e1297bdf",
@@ -142,163 +402,449 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODB5ODREaXQzMUJfaktzdk5rbW5zVUp4dTI2UHQ5c2hvMHh6TU1CT2tIVVZXVEcxNnZDakd4NEZUTUY3dVgxZU9vNVQ4T3c1TmhBd3ppVzlrYkxQREE5dVljaWIxN3U3OGtGRHcyRGJYV3B0bjlDVXFWdjZDZzVBMm1FRkpsTGdhWWVoVUQ2RFJQTmNXZW55cTgyY1djUnhxTGtva0FkcFVmcV9FUzJyNkhWQ3FTSTViaDhN?oc=5"
         }
       ],
-      "query": "Diabetische Retinopathie"
+      "query": "MPS I"
     },
     {
-      "id": "1fa97f454b14",
-      "title": "Fielmann erweitert medizinische Augenvorsorge - Presseportal",
-      "published": "2026-12-15T13:00:30+00:00",
-      "summary": "Fielmann erweitert medizinische Augenvorsorge&nbsp;&nbsp;Presseportal",
+      "id": "5003fd633dea",
+      "title": "Chemotherapiefreie Behandlung übertrifft Chemotherapie bei Mantelzell-Lymphomen - mgo medizin",
+      "published": "2026-12-18T09:05:02+00:00",
+      "summary": "Chemotherapiefreie Behandlung übertrifft Chemotherapie bei Mantelzell-Lymphomen&nbsp;&nbsp;mgo medizin",
+      "sources": [
+        {
+          "name": "mgo medizin",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWt0dGFsRERaMHRheHZKcWlKdzBsYlgzT2FkMlQxbWNYd1pmZGZvV3B1MWtBWWJ1bVB2WU1mM2g2dTFxd0FqQTM1RUFSMm1vbmFsY2k1UlRucFQ0aHZvN01KZ2NrZUNXOVdVZlFwUkJDVEowXzA1am9WWVlZVXpDakd4Z2ZtdHdQeDRDdmhZa0M1d1diV29xMmM0SXptMG1UMTB2emNZSWVCTmtWMG1md0dHc0o?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "56f6a930dc6d",
+      "title": "Wegen Partikeln: Bortezomib von Stada nur subkutan verabreichen - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-15T06:30:00+00:00",
+      "summary": "Wegen Partikeln: Bortezomib von Stada nur subkutan verabreichen&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
+      "sources": [
+        {
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZjNZWXRyR1pORDd4S2M2cjdId2ZyVFdqVG1qendSZHM1QVJOY2VJdkpiMFdZWWJET1J3TktJX3BMbkxjZ1VuenFJR0ZKU0xUTW9ZZXV5NEZMNFgwQVJqdjBGSjBHX3RzNWtuSFdjVGJfN3oyWF9heC1pZS1nY1JWTEJPWlFmTXhxdFczWE5Zbl9uQ3FUUHZVcDV5M0g1RkdmZTBIYlg3MVZjejlUTjlUWXI3ajFnVXVDZmppOTZn?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "7cd0b636c143",
+      "title": "Sonrotoclax: Neuer Ansatz beim Mantelzell-Lymphom - Pharmazeutische Zeitung",
+      "published": "2026-12-14T13:30:09+00:00",
+      "summary": "Sonrotoclax: Neuer Ansatz beim Mantelzell-Lymphom&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmdHRmFtTkU1QnpYbnhfc2I2QW53YnF6UDhBdFBMdjZXZXhTaDRpQzM0LUhGa2JOSkJMN256WXV1LVBGeWU2ZUdSSDE1S1dyQzFkellsZGlJNmhWLUlrRU9rVTJLS19CUlJ0WU5CNFRYV3RvdzNCZ1RkS0E2MnhDcUVWMTRLb2dLb284?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "502b3625d8a6",
+      "title": "BeOne präsentiert auf der ASH 2026 beispiellose Daten, die eine dauerhafte Krankheitskontrolle und tiefgreifende Ansprechraten über das gesamte Behandlungsspektrum der CLL hinweg belegen: Pressemeldung - News.de",
+      "published": "2026-12-13T21:02:02+00:00",
+      "summary": "BeOne präsentiert auf der ASH 2026 beispiellose Daten, die eine dauerhafte Krankheitskontrolle und tiefgreifende Ansprechraten über das gesamte Behandlungsspektrum der CLL hinweg belegen: Pressemeldung&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPeDAxeG5Pd01YajJDRWhFVktpdnp4MVRkTzE5dTZjWTdaWV9PYndXRGIxR3YxNFM3ZmNuSnlMblBTUUFMbUY5Y3V1V1A0cmdwamR2RHN4VUZWMTlyTVlzRE9qYXI3eGowX2k1ZW91cEpIT0tnVHBoZVBKNFZMY2ExQV9jOUpvSUtIc0R2ZWhlLUh4WWZ6cFZaQTZSOXdaUmc5THkteVRXaEVNOWM5UzVUMWpIaTBaNjczNUhEUmtES0N0enRfM0xJdEFZakZOTmJmbnRjNUNUMXNlVUpNRE5hY3c0bkxMSTd3U05ySzZZWGdDemdycjdQb1d6Y0ZzMzJ1c3cyTVNQMUI2d3U0MmJxcGxBaVZVRjVDbUF0MUQyMmRka1dhcWRZcFRTd0h6ZEFFSmV6TlE2a0U5OEVFTzFWLUNvWWdsbE56emhJNUxfcXRhcVVONzZuTFB2cnVDYmZEdkVYMzQwbVFndw?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "0cdf8f282bfb",
+      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung - News.de",
+      "published": "2026-12-13T04:06:02+00:00",
+      "summary": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "0572166ef337",
+      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom - MarketScreener Schweiz",
+      "published": "2026-12-13T04:01:03+00:00",
+      "summary": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom&nbsp;&nbsp;MarketScreener Schweiz",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWTY0cy0tLUoxMWhxbVB2SDV1VW0telF4NVRVWkpqdWJEdEJja3dFREVBUzl1cXlhXzNpSk42Z3h0RHRZc0ZnbDhlNEZlMWw3M21ObzhsZlRVN3BRMUxsekhCUWY5bFlzYllhcHRrSTQxcFVWRVdvc1dyc0pQbTNYa0NWUFFmTHY2MU9WdDlZTlpHTHRTT3lQRGJHQkpjekloV3JKUnFRY3NLTExFZDltNVNMRzkyQjNlbzBDdURZTVg4c1JDMkJnaXFfQ2I2akVncThhSHZQM1VZVlRpUFJocWdMajgzb1F3YlNubmQ2MU42b0ZJWVE?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "ae5874987dfc",
+      "title": "BeOne Medicines: Zanubrutinib-Kombination senkt Progressionsrisiko bei MCL um 43 % - Investing.com",
+      "published": "2026-12-12T13:06:00+00:00",
+      "summary": "BeOne Medicines: Zanubrutinib-Kombination senkt Progressionsrisiko bei MCL um 43 %&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd09udWFXb3dOa2NzU2tVTG5HWjRmZVZBY0oxc3ZCVVlnRDdaOTJGMlM1WkprZDlDUmJmMmY2QUx3eUU1M1BIOE9iaTEyWXd5WXdDOFpjUnBlTnpCdVluZi1nTU1DRnZWNlpoWGJ6NHlXVFgzUFl0MVctd2NPalYycWhGRE15alNMTE1wU1BDNW1LN0tqa0NSbFRrU3NEZUt1ZDVlcmJjQ0d5YzgxUHR1LUtseWNSM01GT2FJeDFpSi1ESlB3LU92Zy0yeE14QTc5?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "fe9a54403c9f",
+      "title": "Perimeter Acquisition obtiene de su patrocinador un pagaré de $225,000 sin intereses para capital de trabajo - TradingView",
+      "published": "2026-12-11T21:33:00+00:00",
+      "summary": "Perimeter Acquisition obtiene de su patrocinador un pagaré de $225,000 sin intereses para capital de trabajo&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QV3N5ZnZJQ0lYaklzTG1LbF9oR2FZWnc4TkxpaEVFbGpKVHdPOG12Y2tvcmxud2hRRmpNOWVRaFFhR0VCanlrdS1nTmRycVRMaGlhUlhUUmRxTk5sYkNueUx2WmZLdkdPZGcySQ?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "92a336fbad13",
+      "title": "BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt - MarketScreener Schweiz",
+      "published": "2026-12-12T17:05:57+00:00",
+      "summary": "BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt&nbsp;&nbsp;MarketScreener Schweiz",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdzAtNmFpTHRVNWVLbWRfSUF2Z3NqNllrVDdfbWROQkd6dE5IMDJrMVE5S2lfNUhfVl9wYVliLW9jZ0R5OUg0QTA5WF9CV3Qtd1VVT05HLTcwTHVjU3ZkaGVxbHBLTzd5V19nbkhtQzM0ekNKcTQ5a1pyT3dJS1pxREhGQjJuMHVqeF8yY0cyQmpDY1RHSnFLaFVTc3JSXzBEVFI5MS1MdHlKZTBQQTYyZzRBRXF5V0J5Znc1LWxFY3NSN29QNElQZ0NueUdLUmJXZmtBelN3WXNxVWVjMEZ4bTJYRmZXMFVyOGotSG8xUmcwczhEeXhWNQ?oc=5"
+        }
+      ],
+      "query": "Mantelzelllymphom"
+    },
+    {
+      "id": "9a6988187303",
+      "title": "BeOne Medicines: Brukinsa schlägt Chemotherapie bei seltenem Mantelzelllymphom - aktien.news",
+      "published": "2026-12-12T14:44:27+00:00",
+      "summary": "BeOne Medicines: Brukinsa schlägt Chemotherapie bei seltenem Mantelzelllymphom&nbsp;&nbsp;aktien.news",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYbnU2M2RkQ01JSG4zdkhmWm9HRF9PYkpOSmdWbnRKSVZhWU51N1FUa3BYcGFTczZYNmFadGxIeERuVDVWeVo2YnFTRHp3QlpCZnctQUNreXVkaXRxZVlnU2Z0TTExWlE5QnEweHZReWVHRGhOVE1TM0FSOXdrbzNJZHRTUG9xQXpxU0EtQUNPM1VKT2ttYkJfMEdJNGo1TXJR?oc=5"
+        }
+      ],
+      "query": "Mantelzelllymphom"
+    },
+    {
+      "id": "c72ba783ee8d",
+      "title": "Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom - Frankfurter Rundschau",
+      "published": "2026-12-18T13:57:26+00:00",
+      "summary": "Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "dee68565c797",
+      "title": "„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung",
+      "published": "2026-12-18T12:42:00+00:00",
+      "summary": "„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt&nbsp;&nbsp;Kronen Zeitung",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "aacbf170e666",
+      "title": "Vonn über ihre Hautkrebs-Diagnose und mögliches Comeback - blue News",
+      "published": "2026-12-18T10:51:34+00:00",
+      "summary": "Vonn über ihre Hautkrebs-Diagnose und mögliches Comeback&nbsp;&nbsp;blue News",
+      "sources": [
+        {
+          "name": "blue News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDlNeWlyRElpV3JJVUpoUUp6UjNDNEpNcUZCUUhUZW4zR2dOQXFaY0NYMklNY3pyb182QVJXUzB1V1BScFF4bUZ5cFppMDhNbjFSVmJmaWg2TVVYQUhRZ0o3WS1ldVFoR3UtS3UtaUtJdnlFaWxSQ1lWY2dOYWdQMkNvbVFPaURlZ2htWXV0TmNuVjk1WkVrUVFFMFpIcXFfWXU0?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "3583ae2141da",
+      "title": "Moderna Aktie: Zwei Häuser bleiben bei Halten! - Finanztrends",
+      "published": "2026-12-18T10:04:07+00:00",
+      "summary": "Moderna Aktie: Zwei Häuser bleiben bei Halten!&nbsp;&nbsp;Finanztrends",
+      "sources": [
+        {
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORDFMa2tUODhIM2c1S3dTNDFuWFhPd1k3T20wYzJZVHdxTVJWV3E0VTRnQUdKNGZVYWRJSG5CWVBGRjczMkxGWWtqbXBscEtablc3NlR6bVNfOUVZb0QzdUNzcU9YcHYyVE9hVWV2NzhRcVpJOFQwdlhUNFBCN1h0Sy11dmVzUQ?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "89b65e2e8e67",
+      "title": "Vonn über ihre Hautkrebs-Diagnose und mögliches Comeback - Radio Central",
+      "published": "2026-12-18T01:51:00+00:00",
+      "summary": "Vonn über ihre Hautkrebs-Diagnose und mögliches Comeback&nbsp;&nbsp;Radio Central",
+      "sources": [
+        {
+          "name": "Radio Central",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVlNqYjhJaVVtSy05OE5IYTRzeXNmUnRqc0JhaElkZUpMU3E1NUR2VS1ERldjNm5hTG95ZUpxbHR0TUozSWZucWF6TF8xcXh5a29iWnFlQUF0d1NGTVh1SUVSeUFPZU5lT1dzWGI0bzFVQ0dNVWM2VFFuS1kySFktRUd4MHRQME5SUTN2V2JJVzVaNXg1ekVqOHRZYzNqdFVXQVZHeHJQODlLTEE?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "3397468ed23d",
+      "title": "Moderna Aktie: Sprung auf Fünf-Jahres-Hoch - AktienCheck.de",
+      "published": "2026-12-18T00:44:06+00:00",
+      "summary": "Moderna Aktie: Sprung auf Fünf-Jahres-Hoch&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5TGhaUjlqQ0tZYjBsejdlZkxQMFliY3NrX1RUY2o3ZXdZOGNGX0h4bUh1NHNsZlcxZHNIdHo5TlNPVWstaWo5TXlMUXBLZkZYcjFxYlUxWlREZFlLRG9UaGhseXRHX20xaHRWMWJ6ZmRiLWJRWGZDZktzcHhiZw?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "48b298a504fb",
+      "title": "Moderna Aktie: Krebsvakzin zeigt erstes Signal auch jenseits von Hautkrebs - AD HOC NEWS",
+      "published": "2026-12-17T18:21:21+00:00",
+      "summary": "Moderna Aktie: Krebsvakzin zeigt erstes Signal auch jenseits von Hautkrebs&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVM4M3p0Rk1CUHIzQ1p2MXo5VS1JTVRtTWlRQ0Q3MWY4SGY0TzdzRFZxMHRIRDRXc2syUTVDSE5mMUNJOW0xVGtrYmhzTWF6aW9OSzZUZlZRbkZBUjRWcnlQQ01VTzM3Y19oZjJXVVZRNjl6ek00TjhURldsX0hxMEN6WGp1SWs3N1pBbGpYNDBMZGpvMVNrRzFYbmIzV2lSclpwbmpvRzQ1TUVoNzlfWWVNbUNiUUZjVlUtd1VQQmZzRFFVcFlRai1HUU9hSlQ0OFM4cDhfZloyUjlxbFE?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "ff97ee86fa3f",
+      "title": "Moderna Inc.-Aktie: Krebsimpfstoff zeigt Signal bei Blasenkrebs - AD HOC NEWS",
+      "published": "2026-12-17T17:22:26+00:00",
+      "summary": "Moderna Inc.-Aktie: Krebsimpfstoff zeigt Signal bei Blasenkrebs&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnh3b254dk5JRXE0VWl3anI1eHNiSzhZVjdGSGdjTmJqWnRJaXdqLXd1TllYbUpTZkhNdWZmZVAtZE1XWmpwNG5IMUlPazRmbmZWOEdUN2RhQlpEWkdwRnBHMzYtQ3otcFZKVEdTWEJHYkpFQ3BnSDVsU1dmTTJ6Z184cHk2cjMyRThJSTZwNGllTkFXVWRGVDExQ1g0T2k3SlVRS2ozQ0Zyb2pPcWpzTlBvSGE2WlVJTTloMmw1d1FKQQ?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "1cea879e26b1",
+      "title": "Merck & Co.-Aktie: Merck und Moderna melden Blasenkrebs-Signal - AD HOC NEWS",
+      "published": "2026-12-17T17:05:11+00:00",
+      "summary": "Merck & Co.-Aktie: Merck und Moderna melden Blasenkrebs-Signal&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXlNbXVudVJfWEw3ZzVaM2p2RDBpb1NoTXRzakJrRFgxS3ZHZy1DUFFjV1VSaDZlbGtqeTdsSmpSblNhVWRlMGtDOE53NU9jYWR1VGdvNHo2bEhPRURWamlCQ0lQMTY0OEJoTFFoSmdZRUl3YWJnZzdmQkF5RzQ3RC1hb29fdEZqaWJtSEdONHRObVZxMkVMLW1GQlRJcWVRLW5JeG9qQTFzbHQ2eHBnSDNqT0FSUVpKTVEtZ2h3Y0dRdWs?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "02b844240ee3",
+      "title": "Moderna Aktie: Blasenkrebs-Signal für Krebsvakzin - AktienCheck.de",
+      "published": "2026-12-17T15:43:06+00:00",
+      "summary": "Moderna Aktie: Blasenkrebs-Signal für Krebsvakzin&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkVIWkpQQWZWS2F2QUF1aks3NFY3YktONUZteUVCSWRKZ3FIWjg0bjVweHJuSjhwNFRTNjdqRUZCbXpsa1Fmekpxa3MxYU13NjVtMkotQ1hWcDJMUlItcHBaUnJlczNkMVpyQzA2OGFJblNiLTFuQ2QyY3gzbldwU05jd2NmYjg?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "9914c95ce940",
+      "title": "Spannungskopfschmerz: Große Studie sieht Minzöl auf Augenhöhe mit Medikamenten - AD HOC NEWS",
+      "published": "2026-12-18T19:09:38+00:00",
+      "summary": "Spannungskopfschmerz: Große Studie sieht Minzöl auf Augenhöhe mit Medikamenten&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV2hseUIybGNvRE1lUEJpc2FtemZNLTlmRHRFZGx2WWlpdmhTYmd5QjN3RnpHUHVnUUY3XzR4TW02dDdhSER1VzgwZEJYaklucWh0d2RON0dvTVRVU0JiTkc2eDl0WFRTTkJxNC1xd09RSkpscXNoUFVZVklGekVnVnVkbXBUazRKb2dHWTM0cnBKVWFSQzQzNXdOeTE3eXBjTWlZU0JLbHhXTG5RSHZGMmVOYUFmTVd6Vkk4QkVIQ3RMaktpNWs3Vw?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "5276afca6fd8",
+      "title": "„Migräne ist von außen nicht sichtbar“: Experte über teure Tabus und Folgen für Firmen - Frankfurter Rundschau",
+      "published": "2026-12-18T05:10:18+00:00",
+      "summary": "„Migräne ist von außen nicht sichtbar“: Experte über teure Tabus und Folgen für Firmen&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "861b1c5c36d5",
+      "title": "Neue Therapien bei Migräne - noe.ORF.at",
+      "published": "2026-12-16T13:44:18+00:00",
+      "summary": "Neue Therapien bei Migräne&nbsp;&nbsp;noe.ORF.at",
+      "sources": [
+        {
+          "name": "noe.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZemtGLTlGVnZPcnF1bTlodnpwdGM5RUlzaWo3QjZXdmtLMkE3S1liajNnc3U1Ry1IVWtNbGxBNmhVTEZHV09sTkI1N1d3OUZrYXV4eExR?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "17741eb014fc",
+      "title": "Migräne während der Periode: Medikament beugt Attacken vor - aponet.de",
+      "published": "2026-12-16T09:27:39+00:00",
+      "summary": "Migräne während der Periode: Medikament beugt Attacken vor&nbsp;&nbsp;aponet.de",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "67d94275b627",
+      "title": "Kopfschmerzen beim oder nach dem Sex – nur eine Ausrede? Was dahinterstecken kann - T-Online",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Kopfschmerzen beim oder nach dem Sex – nur eine Ausrede? Was dahinterstecken kann&nbsp;&nbsp;T-Online",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUldTZ2Q3TlpFNGdJYU9kSDFvcnM0UENCX2hZQU5ZZUpBUlkyaVk4MDM2bEFNc0dBZDcxOU1JQzl5amdVa1hVYnc5d051TGpDRG4xai1CdXViejY4RWQybWhocDRicHpmLUxlalRackFIZXdtRXlFbEVmVWZkVnpGQW5kb1A2b0h6NDZaV0dPVjR0UWxIR25WazRXaTRZR2hkRXh0YWpSbm1GdnBUdE9yOXhZT2VILWd4VExXU1h1eThwWFZHTWtpZ1BjMXd6bWtoSU1XUXZlSXIzcGlWNFp3Y3ViU20?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "02e8be3de86e",
+      "title": "Migräne ist weit mehr als ein pochender Schädel: Sie kann den Alltag massiv beeinträchtigen und wird noch immer häufig nicht richtig erkannt oder behandelt. 🫩 Im Interview mit rbb|24 erklärt der Neurologe Lars Neeb, was sich in der Migräneforschung getan - Instagram",
+      "published": "2026-12-15T18:07:22+00:00",
+      "summary": "Migräne ist weit mehr als ein pochender Schädel: Sie kann den Alltag massiv beeinträchtigen und wird noch immer häufig nicht richtig erkannt oder behandelt. 🫩 Im Interview mit rbb|24 erklärt der Neurologe Lars Neeb, was sich in der Migräneforschung getan&nbsp;&nbsp;Instagram",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTFVkeTUwY1pKd0Utc2pZZXluTUZ3QW5OYVd1OVJUNVRjY2EyZk5vdG00dmFCalMyM2dudEhEMWdnZ0g3bTRRSGVTUlY0UlJaV1E?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "21400187afe4",
+      "title": "Weniger Migränetage: Atogepant bei menstrueller Migräne wirksam - Pharmazeutische Zeitung",
+      "published": "2026-12-15T14:00:10+00:00",
+      "summary": "Weniger Migränetage: Atogepant bei menstrueller Migräne wirksam&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSWxuZDdoVHhHNk1QSmR2TUMwQ2gwSVkzSmZ4V1pVbHhSdXc4enBQLVg3Qkt2NjktaW0yTnNNX0swc2pYaXBFNmN3WXdVbFZ3TVFnd2VJNmhfMEhyR19EVHB6cEdXdkZXS1JoZllQbHhSbDFRN0puYnd2RW9LUHhXbjdCd1BjUHQ1NFl5S0VKWHZ4MU1UZmdVOWlacmFHSm1adG5PZXBUNGUzWXlpU3JFRG5Pa1dBQXB1SG5wX3g1QUY2a2lZN0JSbGhFQ0ZVbi14S2VXMXFubw?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "aaa9d6d09b4b",
+      "title": "Wegen Schwindel: Maren Wolf erhält Spritzen ins Trommelfell - Promiflash",
+      "published": "2026-12-15T13:12:00+00:00",
+      "summary": "Wegen Schwindel: Maren Wolf erhält Spritzen ins Trommelfell&nbsp;&nbsp;Promiflash",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFNVZGJWM0xVN0wzOXpGYnoyazU5NHNENk1DSzQ2czBPSExvNmEwaHRBRi03ejI2UGM2YkhHOHNaVnEyMHA3ZENLa2lXM3RTa242UnNPZlVKYWhnQ1BRWGZnLTFoeUp0RjIyVGtnVVYzTWl4c291dGotLWhHT0Q0YmZnSE9CVmVIOEhVRThrN21oTUVqTlZ3dWtvaGFxUGdkVkcxVms2RlpFQQ?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "08b3f5374f33",
+      "title": "18 Stunden am Handy: Wie ein Mülheimer Arzt Kindern gegen Kopfschmerzen hilft - WAZ",
+      "published": "2026-12-15T11:09:25+00:00",
+      "summary": "18 Stunden am Handy: Wie ein Mülheimer Arzt Kindern gegen Kopfschmerzen hilft&nbsp;&nbsp;WAZ",
+      "sources": [
+        {
+          "name": "WAZ",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDhNZk5vMGV4TTR4eWxaUGJDY0VZRXktcGZyYk51c1JRc21WT2Y1b25IR3hFV3l4MG9GbzNteVJMSmpCaFhReEphLUxGQXprOHp1LUpSOW5iTGVwMDYyZWphUkRMTlF6dS03bW9CNG9xb3FtUm1jSGNhdnRvX3E0M2lzQkUyWlpFWUxVaFRjd1otaFM1MFFrNGtJZDA3SzhNU2pSWjVEMGlzUzJXWC1pczh3dTlKSEdGVEhPVHJvWjdYNmZaNjk1VDZMRWNCeVNYakM2V2J3?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "c6c75ffd906f",
+      "title": "Millionen leiden: Warum es kein Kopfschmerz-Heilmittel gibt - T-Online",
+      "published": "2026-12-15T06:14:00+00:00",
+      "summary": "Millionen leiden: Warum es kein Kopfschmerz-Heilmittel gibt&nbsp;&nbsp;T-Online",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc0VGRnNOOTNVNzdWVGp4czNJNGJSd1BhNC1kRmJPcERfeHM1X3FDV2txdUo4T2poS1M5MjdmaU5aV2tzdTA0eHotUkdJQXNfRmwxLTRGdUVSNHVNSWxCV0JfdFVrc3UwODdGbEItZ3NXTzBCRldGSmNCYmxMLUxFM0lITlNOQ3dZOXo1U2JCY2xyc1pwVXdGMEtza0E2RnNmY250cFBROHJWcnF4UnBMLThJc1RXU053WkdVY0M4elpiSHpRSGMzNVVHYnlGWW5xQUVJb1dlUHZwZzQxZUhmNVYxVmxkZ2s?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "7647c3af7dba",
+      "title": "Neues Leitungsteam der Selbsthilfegruppe - Fränkischer Tag",
+      "published": "2026-12-18T16:56:09+00:00",
+      "summary": "Neues Leitungsteam der Selbsthilfegruppe&nbsp;&nbsp;Fränkischer Tag",
+      "sources": [
+        {
+          "name": "Fränkischer Tag",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQW1Ydm1oSXNlVm5aeGdmeWlUZDV3cjZZMWJpbWt4b0F5QlZfYlNGQ3RZVjY1RGdaM1FuNXJfTUhNNVJ2dWQxZXpLQ3Qya2ZGak9pSVdvZG9PeDg4eDBNSjNmUXJ2eUNuR0dwTmVFa0hydDk0MnZ2MGsyNHM1aUtfSE9ieHNOS29rU2pRbmRYcEdUOG9zV0lBMWpDN240N0JuT2hsaVZQSGJMZ1RaWVJN?oc=5"
+        }
+      ],
+      "query": "Morbus Bechterew"
+    },
+    {
+      "id": "8db777ba62cb",
+      "title": "Rheuma-Liga begrüßt Anpassung der Rheumatologenquote/ Mehr Rheumatologinnen und ... - Presseportal",
+      "published": "2026-12-18T10:18:21+00:00",
+      "summary": "Rheuma-Liga begrüßt Anpassung der Rheumatologenquote/ Mehr Rheumatologinnen und ...&nbsp;&nbsp;Presseportal",
       "sources": [
         {
           "name": "Presseportal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnWVVuWjFxMXJITmtwWEp1UGV0OVE3NjBRVkIzOUFVUWhjS291R0Y3aGI1LXJLcVBuWHV6a3lfclhicVRxR0E3NFdiLTNZQXZ6YUlKY2Z0WQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUTFc1b3FsUlIxempVWHNvbGZfSEl6ZFJhRnhkd3ZSQ1g1dHhfOEpLX2tyZ0dMOTZLUmttRjNBdXV5VHl5ZEM0OXRJck1fMnRxVENvcl8zNA?oc=5"
         }
       ],
-      "query": "Diabetische Retinopathie"
+      "query": "Morbus Bechterew"
     },
     {
-      "id": "0a21f053873c",
-      "title": "Stifel stuft Ocular Therapeutix mit „Buy“ ein – Potenzial von Axpaxli rückt in den Fokus - Investing.com Deutsch",
-      "published": "2026-12-14T21:18:00+00:00",
-      "summary": "Stifel stuft Ocular Therapeutix mit „Buy“ ein – Potenzial von Axpaxli rückt in den Fokus&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "2fdfa6a31518",
+      "title": "Novartis Aktie: Cosentyx erhält EU-Zulassung für Jugendliche - Börse Global",
+      "published": "2026-12-17T15:22:23+00:00",
+      "summary": "Novartis Aktie: Cosentyx erhält EU-Zulassung für Jugendliche&nbsp;&nbsp;Börse Global",
       "sources": [
         {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS0lNTmdXeVdoOUNLQnVZdkcwWDJNaF92RDdvREVxVTRqRndMUmpZSWh0dm9yR0pTeHQwRlpJNXBxVlFJd3FwN0ZOZndOa2FTbXpqVkZ6elVFM2g4Y3BMdzk1SVpIOGxjeGRPWDhmRThGak9RY3RrVHZ2My13SVgwbmtIT016a2c2WGFzUzhGdkJCd2pqb2x0bWJBRVRNX3pyU2lHVklDOGVuNXh1cjFEdzh1b3dfTXg4a3BFd0UyaWE4TW16WG1fMzBrWmE5OEV0TGxOZ0pLV1A3dUZN?oc=5"
+          "name": "Börse Global",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOE9GSXY2VHQ0dFo3VGNxUkhGaFJyRjJIdlgtZXF1MUNrZERYWWhxTi05N25QTncxaHJXUVJwblh0Y1pSUFlmdlliRnBneGJSVXlnd1NsdVRKVEhFN1A3U1BSX2JVOUIxcWo5Rl8xU3JSbzYyZlZLRmNGMGVtNzc0SFdSU0RiN3BFY1F3TmhqWXo1VzZMcldPVFJldGJsdw?oc=5"
         }
       ],
-      "query": "Diabetische Retinopathie"
+      "query": "Morbus Bechterew"
     },
     {
-      "id": "db5a0ce7e9e1",
-      "title": "Warum sind Melatonin-Gummibärchen für Kinder gefährlich, Professor Lücke? - Ärzte Zeitung",
-      "published": "2026-12-15T11:27:49+00:00",
-      "summary": "Warum sind Melatonin-Gummibärchen für Kinder gefährlich, Professor Lücke?&nbsp;&nbsp;Ärzte Zeitung",
+      "id": "cd07e34bf0c2",
+      "title": "E-Book-Shop: Medizin-Bibliothek - Deutsches Ärzteblatt",
+      "published": "2026-12-13T10:22:19+00:00",
+      "summary": "E-Book-Shop: Medizin-Bibliothek&nbsp;&nbsp;Deutsches Ärzteblatt",
       "sources": [
         {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLXVfQ19LeE13YkJWZ0VScUQyY0c4QmNsaVhoUEpwR3I3Y1pPaGVtQUxfdUZTMWE1VG5YZmo2cjRkaHdsYUZOblRGY0VCSF9QWnlEenB3azQtSWRycUFiU3JnNTdhVUp2WDFUeEl3eGlaNExtWU5NYkpOMDlmamxpYW42S3ZlMkxlTGlKWUxTSDNQcDZUMnk3YkNXSlE5UUZYRjJyTjhhZGZ3MFJYdUNzTUZqU3Rlb1FhdEt3aDI0UXFRUXc?oc=5"
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenlrRWl0ZWdVUlZHZUtXakQxT2VFZDU1SmVGVXZZN2N4OFFRTVIzNk1WVWVzZzQxWFAtUkNaNXpUZDBEd3V6WGNocUJYaWhGQ1VsRENVM0JWOExTbk13b19URnFxQWRLT1pSazNNcVBzdTcwcGlOZWR1RmNwdjRxSmtGR0dYWmJwZWNQNnJETGlsSTlob08yU2U0czQ2U3ZmdXhr?oc=5"
         }
       ],
-      "query": "Ein- und Durchschlafstörungen"
-    },
-    {
-      "id": "a84e03c5c1a0",
-      "title": "Warnung vor Schlafwandel-Episoden, die durch Stress ausgelöst werden und selbstverletzend sein können. - Vietnam.vn",
-      "published": "2026-12-14T12:11:22+00:00",
-      "summary": "Warnung vor Schlafwandel-Episoden, die durch Stress ausgelöst werden und selbstverletzend sein können.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNajNCQkJIdW5fY1pZS3ZpYURCbXJVVEc2dERlMU11b3JMT1hDS2JZRkFScThSVmI2YzhkcGljWDQ0MUNja3dERmZHR3dJTnhUUkJ4NTFQaXVjWS1KTFVILTBKa1lLeV9ldF9EYUFsT0ZZVEdGZnhsQlZzbTVpY0d0bmRfeTNaUHdJMmw4MndOWmhPZWxmOHF4eEtSYmhWMkk?oc=5"
-        }
-      ],
-      "query": "Ein- und Durchschlafstörungen"
-    },
-    {
-      "id": "4ecbaf25adb5",
-      "title": "Die Frau litt unter lang anhaltender Schlaflosigkeit und erlebte wiederholt Episoden von Schlafwandeln. - Vietnam.vn",
-      "published": "2026-12-14T10:41:15+00:00",
-      "summary": "Die Frau litt unter lang anhaltender Schlaflosigkeit und erlebte wiederholt Episoden von Schlafwandeln.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNKQXFFdzVjWER5WF9qT1NLRHBhaW9Eajdjc0dKYUdpc2kzOEZrdk8waW4tNkZpaWNNeV91TDN6d3B3ZlJZR0wtXzkyNUdTWUNoN29fOVpFM0V3WDFNZ1RlSC03Z1Y3Q25leHhTQklsaUhZY1FPUEw4MkVUZERCYmxKZ1M4aEU?oc=5"
-        }
-      ],
-      "query": "Ein- und Durchschlafstörungen"
-    },
-    {
-      "id": "bf47269780e3",
-      "title": "Schlaf – die Grundlage für Gesundheit und Lebensqualität. - Vietnam.vn",
-      "published": "2026-12-13T11:34:49+00:00",
-      "summary": "Schlaf – die Grundlage für Gesundheit und Lebensqualität.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkJDVEpFVEhqakx6QlBIeUhQYjlZWTBHYjd0d0ZlZW1SYVJMQnBUUTdoUUVXM0VybHNucXhzOTVDWl9BSVVEbXMtZFBjc2oxMXc3akNiYTcxRnk3SlA5ZklibzR3bUNxSmp3LTJ1d0FFMEE4a1o4c0F3YVYzRnNkaA?oc=5"
-        }
-      ],
-      "query": "Ein- und Durchschlafstörungen"
-    },
-    {
-      "id": "37f4f19ba153",
-      "title": "Mit 29 Jahren Witwer: Vater kämpft nach Krebstod seiner Frau um die Zukunft seines Sohnes - Nordkurier",
-      "published": "2026-12-18T15:00:00+00:00",
-      "summary": "Mit 29 Jahren Witwer: Vater kämpft nach Krebstod seiner Frau um die Zukunft seines Sohnes&nbsp;&nbsp;Nordkurier",
-      "sources": [
-        {
-          "name": "Nordkurier",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRmZPMmNVSjYxVm55cWVYbHdLSkhoT1p6WmI0enRNM2xzWkVtek0yeE1PZjNvTFA3cUw3a0Qwc3dNS3NUMVl1T2hKeHJTRm45TFJSSm5JNWh4cEdXSUxYTGhSOEtlc3RsVDI1SXZ5YTJoRlM5SVdySXlFaVVvUFR0Y2ZFR0pwdWg1UFdxNkRCQmJDcGV3SV81Sk4tVFlYYWp1Mmd3TF9CcERCcEVENGduOXFNSGN1STRRa0NiZFN6S0xyT0wxYmg0N0lFNWFyWkpGRTlFZXluRGtGd0FWTC1kZ0Vjel9UdkRtVDJYeDhJbHN2YXh0?oc=5"
-        }
-      ],
-      "query": "Ewing-Sarkom"
-    },
-    {
-      "id": "c1fceecdba9c",
-      "title": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters",
-      "published": "2026-12-17T18:35:09+00:00",
-      "summary": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit!&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5"
-        }
-      ],
-      "query": "Ewing-Sarkom"
-    },
-    {
-      "id": "55886aea4d61",
-      "title": "Ana Obregón und Alessandro Lequio wieder gemeinsam in Madrid - KarloBag.eu",
-      "published": "2026-12-17T15:27:06+00:00",
-      "summary": "Ana Obregón und Alessandro Lequio wieder gemeinsam in Madrid&nbsp;&nbsp;KarloBag.eu",
-      "sources": [
-        {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObDRwblRENl9PbmVHVkdUdFlGQVQwMFlsM3hNRTh2UF95SmZxWDlCUTFIVWY2SmM2WTJ2UFFRMjNyTnVIcUhZN0w0cVpxd2ZuNjFhYjlNRzFRbU9DYXVlelhkVmFsNHdnTXAwa1JUd1VKYmYwdmMwUmxSN1RaYUxjUVNHLVIyZXdlNTdYWGNXV2E1eUlpQ2NQbnR6QnB1Y2Y4UjBKaHpvbXZyd1Q3VGFnVlhJanJWUmc3M3huRE9fVkk?oc=5"
-        }
-      ],
-      "query": "Ewing-Sarkom"
-    },
-    {
-      "id": "5f4ad9afe3dc",
-      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
-      "published": "2026-12-11T18:27:36+00:00",
-      "summary": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
-        }
-      ],
-      "query": "Ewing-Sarkom"
-    },
-    {
-      "id": "16e2d02ce7eb",
-      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
-      "published": "2026-12-16T02:21:19+00:00",
-      "summary": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen&nbsp;&nbsp;TV Spielfilm",
-      "sources": [
-        {
-          "name": "TV Spielfilm",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5"
-        }
-      ],
-      "query": "FAHN"
-    },
-    {
-      "id": "8a01bb44720a",
-      "title": "Omas größter Wunsch geht in Erfüllung: Und der Enkel darf mietfrei wohnen - dank dieser einen Tasse | BR.de - BR",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Omas größter Wunsch geht in Erfüllung: Und der Enkel darf mietfrei wohnen - dank dieser einen Tasse | BR.de&nbsp;&nbsp;BR",
-      "sources": [
-        {
-          "name": "BR",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNTExhUmt0ejlhTG1lYmwtUjZuWUQ3TkZsLTdSaVBnbXAwN3lYOFZROHZMQms5RGhrRzdkWTQ1ZzZ1Yng3XzdzaDNPNk9DU1lDclhOX1M0WFBNQUVuOFY4LXl3ZVhTVF9Bd29tU0pRbGlDZTg?oc=5"
-        }
-      ],
-      "query": "FAHN"
+      "query": "Morbus Bechterew"
     }
   ]
 }
