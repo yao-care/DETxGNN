@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 13 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 14 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Blasenkrebs (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (14)
+
+### [Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse](https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5)
+
+2026-12-18
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5)
+
+---
 
 ### [Moderna Inc.-Aktie: Krebsimpfstoff zeigt Signal bei Blasenkrebs - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnh3b254dk5JRXE0VWl3anI1eHNiSzhZVjdGSGdjTmJqWnRJaXdqLXd1TllYbUpTZkhNdWZmZVAtZE1XWmpwNG5IMUlPazRmbmZWOEdUN2RhQlpEWkdwRnBHMzYtQ3otcFZKVEdTWEJHYkpFQ3BnSDVsU1dmTTJ6Z184cHk2cjMyRThJSTZwNGllTkFXVWRGVDExQ1g0T2k3SlVRS2ozQ0Zyb2pPcWpzTlBvSGE2WlVJTTloMmw1d1FKQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanib. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Vandetanib
@@ -54,6 +54,26 @@ Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0
 
 ---
 
+### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1FaZlZsUW5OTHBIZXEyR3hZeHotWHBVWVNYUDQ1Sm9LR0FzeVJ0TTVqbTgtOHpYbzNlbVhCbDRHWVZuRzdFelQ2XzVSUXExWG9oUUNlbG5RUW5CWDQ2Vzc3Z2hJVW8ydUN0QUk2akJfWXRSWU9aYVVjLUU1cmhpWkh3T3ZYMzF3cnk0dml4eGw3cTN1TVJtQjZGZk9rbEJHOWpCWmpuTERuRGwxRmMtY1pOZFdoZmxuQjRxOF9H?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1FaZlZsUW5OTHBIZXEyR3hZeHotWHBVWVNYUDQ1Sm9LR0FzeVJ0TTVqbTgtOHpYbzNlbVhCbDRHWVZuRzdFelQ2XzVSUXExWG9oUUNlbG5RUW5CWDQ2Vzc3Z2hJVW8ydUN0QUk2akJfWXRSWU9aYVVjLUU1cmhpWkh3T3ZYMzF3cnk0dml4eGw3cTN1TVJtQjZGZk9rbEJHOWpCWmpuTERuRGwxRmMtY1pOZFdoZmxuQjRxOF9H?oc=5)
+
+---
+
+### [Sarah Engels sagt Auftritt ab: Angst vor Tumor - Sängerin plötzlich im Krankenhaus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON0prRXdGV1hWWHNjbDN0VEJHQWVQbjhjWm1KRzBRVlJob1VTMms2Sm1mdnFCODI0anE3aEt2TzBHWEdUcWQ5bTZNWWFnT2ticEE3cURMeGY4ZmpiRkJuU0NqWks0NG5MLVhVUjRYSXZfNmN0M0Q5Q2lKR2gyQ1BYR0xhMjAwemYwRjZqMi0ySi1rd2ZQMFB3X2k0WDdWUEJrX1dFTUowVGctMkVTTTVIbF9Na0JjUV9ORl9tTHhVZm5RRE1iNmJHVk5lVXNfRm9BLUJIUzB5VjVfRFc0Y3VSRk9oSENhY01tZjJrRlJnNEhhd3hxWXN3S2xVMWEtcm8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [News.de](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON0prRXdGV1hWWHNjbDN0VEJHQWVQbjhjWm1KRzBRVlJob1VTMms2Sm1mdnFCODI0anE3aEt2TzBHWEdUcWQ5bTZNWWFnT2ticEE3cURMeGY4ZmpiRkJuU0NqWks0NG5MLVhVUjRYSXZfNmN0M0Q5Q2lKR2gyQ1BYR0xhMjAwemYwRjZqMi0ySi1rd2ZQMFB3X2k0WDdWUEJrX1dFTUowVGctMkVTTTVIbF9Na0JjUV9ORl9tTHhVZm5RRE1iNmJHVk5lVXNfRm9BLUJIUzB5VjVfRFc0Y3VSRk9oSENhY01tZjJrRlJnNEhhd3hxWXN3S2xVMWEtcm8?oc=5)
+
+---
+
 ### [Torsten Sträter über Krebserkrankung: "Deine Wünsche werden kleiner, wenn du schlimm Krebs hast"](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Krebs</span>
@@ -61,6 +81,16 @@ Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Joyn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
+
+---
+
+### [Aplastische Anämie bei CAYAs: alloSCT vs. Immunsuppression - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
-
----
-
-### [Türchen 4: Wie ein Detmolder und sein Zwillingsbruder gemeinsam gegen den Krebs kämpfen - Lippische Landes](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5)
-
----
-
-### [Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
----
-
-### [Sarah Kuttners Tumor ist nach Chemotherapie geschrumpft](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Venetoclax. 6 vorhergesagte Indikationen."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Venetoclax
@@ -50,6 +50,26 @@ Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0
 
 ---
 
+### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1FaZlZsUW5OTHBIZXEyR3hZeHotWHBVWVNYUDQ1Sm9LR0FzeVJ0TTVqbTgtOHpYbzNlbVhCbDRHWVZuRzdFelQ2XzVSUXExWG9oUUNlbG5RUW5CWDQ2Vzc3Z2hJVW8ydUN0QUk2akJfWXRSWU9aYVVjLUU1cmhpWkh3T3ZYMzF3cnk0dml4eGw3cTN1TVJtQjZGZk9rbEJHOWpCWmpuTERuRGwxRmMtY1pOZFdoZmxuQjRxOF9H?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1FaZlZsUW5OTHBIZXEyR3hZeHotWHBVWVNYUDQ1Sm9LR0FzeVJ0TTVqbTgtOHpYbzNlbVhCbDRHWVZuRzdFelQ2XzVSUXExWG9oUUNlbG5RUW5CWDQ2Vzc3Z2hJVW8ydUN0QUk2akJfWXRSWU9aYVVjLUU1cmhpWkh3T3ZYMzF3cnk0dml4eGw3cTN1TVJtQjZGZk9rbEJHOWpCWmpuTERuRGwxRmMtY1pOZFdoZmxuQjRxOF9H?oc=5)
+
+---
+
+### [Sarah Engels sagt Auftritt ab: Angst vor Tumor - Sängerin plötzlich im Krankenhaus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON0prRXdGV1hWWHNjbDN0VEJHQWVQbjhjWm1KRzBRVlJob1VTMms2Sm1mdnFCODI0anE3aEt2TzBHWEdUcWQ5bTZNWWFnT2ticEE3cURMeGY4ZmpiRkJuU0NqWks0NG5MLVhVUjRYSXZfNmN0M0Q5Q2lKR2gyQ1BYR0xhMjAwemYwRjZqMi0ySi1rd2ZQMFB3X2k0WDdWUEJrX1dFTUowVGctMkVTTTVIbF9Na0JjUV9ORl9tTHhVZm5RRE1iNmJHVk5lVXNfRm9BLUJIUzB5VjVfRFc0Y3VSRk9oSENhY01tZjJrRlJnNEhhd3hxWXN3S2xVMWEtcm8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [News.de](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON0prRXdGV1hWWHNjbDN0VEJHQWVQbjhjWm1KRzBRVlJob1VTMms2Sm1mdnFCODI0anE3aEt2TzBHWEdUcWQ5bTZNWWFnT2ticEE3cURMeGY4ZmpiRkJuU0NqWks0NG5MLVhVUjRYSXZfNmN0M0Q5Q2lKR2gyQ1BYR0xhMjAwemYwRjZqMi0ySi1rd2ZQMFB3X2k0WDdWUEJrX1dFTUowVGctMkVTTTVIbF9Na0JjUV9ORl9tTHhVZm5RRE1iNmJHVk5lVXNfRm9BLUJIUzB5VjVfRFc0Y3VSRk9oSENhY01tZjJrRlJnNEhhd3hxWXN3S2xVMWEtcm8?oc=5)
+
+---
+
 ### [Torsten Sträter über Krebserkrankung: "Deine Wünsche werden kleiner, wenn du schlimm Krebs hast"](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Krebs</span>
@@ -57,6 +77,16 @@ Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Joyn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
+
+---
+
+### [Aplastische Anämie bei CAYAs: alloSCT vs. Immunsuppression - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMi1AFB
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
----
-
-### [Sarah Kuttners Tumor ist nach Chemotherapie geschrumpft](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
-
----
-
-### [Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
-
----
-
-### [Gute Nachrichten von Sarah Kuttner: Ihr Tumor ist geschrumpft](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
 
 ---
 
