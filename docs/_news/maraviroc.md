@@ -94,6 +94,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUx
 
 ---
 
+### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [HNA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
+
+---
+
 ### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
@@ -531,16 +541,6 @@ Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
 
 Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
-
----
-
-### [Türchen 4: Wie ein Detmolder und sein Zwillingsbruder gemeinsam gegen den Krebs kämpfen - Lippische Landes](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
-
-Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5)
 
 ---
 
