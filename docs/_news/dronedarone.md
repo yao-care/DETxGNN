@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dronedarone. 9 vorhergesagte Indikationen."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dronedarone?">
-<strong>Dronedarone</strong> hat derzeit <strong>28 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dronedarone</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dronedarone mit de
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (28)
+## Verwandte Nachrichten (34)
+
+### [Verdacht auf Schlaganfall – Junger Villacher in Not: Sanitäterin hat mich verhöhnt](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkIzLVp5ZFpBQzM2UmFlby14eHI5WXJaZUtiZ3hPMEYtbmJiNTg4QnFKY3J4eE8tN2pESjcwbXVJQm9wM0dTSl91Uy1OdmE5c1BQU2otN2podTlLclU2T3FqWnFrMXFKcjFWc2k4c2NONWZxSkxxWFBxZ1MxZkIwWkFzVnQzalVMUGg2eHMzV1J4QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkIzLVp5ZFpBQzM2UmFlby14eHI5WXJaZUtiZ3hPMEYtbmJiNTg4QnFKY3J4eE8tN2pESjcwbXVJQm9wM0dTSl91Uy1OdmE5c1BQU2otN2podTlLclU2T3FqWnFrMXFKcjFWc2k4c2NONWZxSkxxWFBxZ1MxZkIwWkFzVnQzalVMUGg2eHMzV1J4QQ?oc=5)
+
+---
+
+### [Zu jung für Schlaganfall? Villacher fühlt sich von Rettung verhöhnt - Kleine Zeitung](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVBTQUVwZG04YzRRRS02WU9IeUNkczR0QnpPZVo2MjZRbEN4N3QwdzJuSGVMZ0NKUlAwU0hSc0dHcFROQ3pMOEVtY2J5Rm1FMG9XazdkZUZ0UUlvQzhwM0d5RkZjV0sxUG1wQ2JyTUh1aUpvNkJ4bnFia0ZqNTM3b3Y5YlBNaWk1UGtkMm5LOVJjRmJEVGNnSElkR2FlOWwyN082ajlrRVNfQzYwS0lQWERrbm1MZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Kleine Zeitung](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVBTQUVwZG04YzRRRS02WU9IeUNkczR0QnpPZVo2MjZRbEN4N3QwdzJuSGVMZ0NKUlAwU0hSc0dHcFROQ3pMOEVtY2J5Rm1FMG9XazdkZUZ0UUlvQzhwM0d5RkZjV0sxUG1wQ2JyTUh1aUpvNkJ4bnFia0ZqNTM3b3Y5YlBNaWk1UGtkMm5LOVJjRmJEVGNnSElkR2FlOWwyN082ajlrRVNfQzYwS0lQWERrbm1MZw?oc=5)
+
+---
+
+### [Nach Schlaganfall - Bodybuilding-Star stirbt mit nur 28 Jahren - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5BSzhnYWZFZjlBelFiTHliNDRPMXBlSEZ6VGp1NWR4VEV0bEJsdzRNaFp5OGEtYUVvWDh2TVFMN21wQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5BSzhnYWZFZjlBelFiTHliNDRPMXBlSEZ6VGp1NWR4VEV0bEJsdzRNaFp5OGEtYUVvWDh2TVFMN21wQQ?oc=5)
+
+---
+
+### [Nach Schlaganfall im Koma: Bodybuilding-Star „Gorila Albino“ stirbt mit 28 - Sport Bild](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0pJSlBtMXpTQUdBeEUzMzZsRTZoUDhLd1Z2aGQtaWVZTDhON3ZVaVE0M0lQd1RYRlZGTEpUMDlzcE1IMFBYM1pSUlo2SHc4ZDJCMm5HNUhZZ3hIR2o4VXc4X18wb3lfcXNGbFBSb2VKeWhQcFFDOWh1dWxxVkp4ejRCOEJXRXZGbFhUYlAzRU5nZThlQzBnb2ozdG9wVnZDZW1VRW5CS1NqYkZqSXZhNUlOMDF5VlVaNUJKLVFONlFCNDZxN2d0M0pWLXBLUXg5SjBrMHk1UFpNY2M?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Sport Bild](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0pJSlBtMXpTQUdBeEUzMzZsRTZoUDhLd1Z2aGQtaWVZTDhON3ZVaVE0M0lQd1RYRlZGTEpUMDlzcE1IMFBYM1pSUlo2SHc4ZDJCMm5HNUhZZ3hIR2o4VXc4X18wb3lfcXNGbFBSb2VKeWhQcFFDOWh1dWxxVkp4ejRCOEJXRXZGbFhUYlAzRU5nZThlQzBnb2ozdG9wVnZDZW1VRW5CS1NqYkZqSXZhNUlOMDF5VlVaNUJKLVFONlFCNDZxN2d0M0pWLXBLUXg5SjBrMHk1UFpNY2M?oc=5)
+
+---
+
+### [Nach Schlaganfall: Beierl rast allen um die Ohren](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM09rVG5keVByVkhEXzI1dWIySmctZTFoeGhyRXExQU1vcUp0bGhYeVZ3b09JNWxGa2FVT2FBRGYwcV90Xy1PZTVqcEtIT1hsR3FnSWNwVDVqbGp1RlRfNHROVXljcDZKdWhfVWQwUFNNb2NnTXlMZVNQcHFuMm1MUDVyeW9lZzjSAYwBQVVfeXFMT1FXVFc5V1dMV1lMNXZtMnZfSXJVMjYwa3d0dmNRSjVCb09PeXBUQ2ZNMUdfYTU2RzhzcTNLNUM4N1FhWC1JVXk1SnZJT0dUelVCUXgxUTRoeWVLODl4S1BFNkNDRWVmMk1uMk5SYV9MTEFscXI2ZWxYMWRSS1haLU5OWUlUcDdwYUZ5VDc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [oe24](https://news.google.com/rss/articles/CBMihwFBVV95cUxQM09rVG5keVByVkhEXzI1dWIySmctZTFoeGhyRXExQU1vcUp0bGhYeVZ3b09JNWxGa2FVT2FBRGYwcV90Xy1PZTVqcEtIT1hsR3FnSWNwVDVqbGp1RlRfNHROVXljcDZKdWhfVWQwUFNNb2NnTXlMZVNQcHFuMm1MUDVyeW9lZzjSAYwBQVVfeXFMT1FXVFc5V1dMV1lMNXZtMnZfSXJVMjYwa3d0dmNRSjVCb09PeXBUQ2ZNMUdfYTU2RzhzcTNLNUM4N1FhWC1JVXk1SnZJT0dUelVCUXgxUTRoeWVLODl4S1BFNkNDRWVmMk1uMk5SYV9MTEFscXI2ZWxYMWRSS1haLU5OWUlUcDdwYUZ5VDc?oc=5)
+
+---
+
+### [Nach Schlaganfall: Schauspiel-Star kehrt wohl nicht mehr an die Burg zurück - Tiroler Tageszeitung](https://news.google.com/rss/articles/CBMisAFBVV95cUxONUtJakVCMEgwcGcwdnczUXNQSFREdk5oa1Q1RVVDeXZ4eW1sTmNqVFhwb0QtRzhldEpaRU5YWUVBczEzS1dJdGV6dzM2dUtLVkp2SzFCcm9JM1ZGdGRCTFNuZlREM0FoSXFna1o5WTdWNHhRRk1nZXpxZHFGOUdHbGhJUkdaMkJlRENTejR5TXRPTlBHd1FVTXpxcFB4MTVkYmUyUTNCdTBfVzU3bVFqUA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Tiroler Tageszeitung](https://news.google.com/rss/articles/CBMisAFBVV95cUxONUtJakVCMEgwcGcwdnczUXNQSFREdk5oa1Q1RVVDeXZ4eW1sTmNqVFhwb0QtRzhldEpaRU5YWUVBczEzS1dJdGV6dzM2dUtLVkp2SzFCcm9JM1ZGdGRCTFNuZlREM0FoSXFna1o5WTdWNHhRRk1nZXpxZHFGOUdHbGhJUkdaMkJlRENTejR5TXRPTlBHd1FVTXpxcFB4MTVkYmUyUTNCdTBfVzU3bVFqUA?oc=5)
+
+---
 
 ### [Ein Mann aus Jerusalem verwechselte Buchstaben, als er bei einem Computerproblem um Hilfe bat – „Chatzipiti“ enthüllte, dass er einen Schlaganfall hatte. - Слободен печат](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYjRMalA1MXlIbnVXUkh2YjFyUmloM0piTml0alRqUEZrOGZBXy1HajRDd1QyWnEwNER1NTZOc3YxRXE0dk81MENEQ2hxYWJRdFZ5ei00bFlFWThIRXpyX0FHdHhzTlJVSkkzUW16c3pid2F3Tmk5dFl1cVJ6VzRhQ0lNS0tGaWhrY1VhZmJKUGF4UjRkODhoQ0VhM3A4WUx6LXYtNWtEYWN6eS1vbFB5OEM5UkhkTEpSSmZsNGJpVGNhaDRPNS1Xd0Z6azdEZXJ3em5SdzRsaGRyTjJ4QlF0WTIxVktSaGFCb2F1SmNn?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Lacosamide. 10 vorhergesagte Indikationen."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lacosamide?">
-<strong>Lacosamide</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Lacosamide</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lacosamide mit den
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (16)
+
+### [Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Insomnie (insomnia (disease))“ (L5)</span>
+
+Quelle: [Newsflash24](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
+
+---
 
 ### [„Migräne ist von außen nicht sichtbar“: Experte über teure Tabus und Folgen für Firmen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
 
@@ -51,6 +61,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lacosamide mit den
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
+
+---
+
+### [Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit - Gazeta Express](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWDJuWDZpZVExNjlNMW1oRkZUdG9rLUhxZ21DQ25QNFBhekI2cjYyeXdITV9BMk1UeEFCQnFGbERPNy0tUE50amxndU51M1VWcFdYR1hHakpIbnJpb0NlZXl0T0I1dC12V0dtcE1rLUlTYl9IbjRWempKaG90aDcwc3BCOXBBWldJMDhsY3IwQzJpdFRpUzZkekJOM3hRMnlpbFhSRWdSZFIxVmR5NlZSb3p0UHhOVXNqSHlsRTVyaExRNE5vS2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Insomnie (insomnia (disease))“ (L5)</span>
+
+Quelle: [Gazeta Express](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWDJuWDZpZVExNjlNMW1oRkZUdG9rLUhxZ21DQ25QNFBhekI2cjYyeXdITV9BMk1UeEFCQnFGbERPNy0tUE50amxndU51M1VWcFdYR1hHakpIbnJpb0NlZXl0T0I1dC12V0dtcE1rLUlTYl9IbjRWempKaG90aDcwc3BCOXBBWldJMDhsY3IwQzJpdFRpUzZkekJOM3hRMnlpbFhSRWdSZFIxVmR5NlZSb3p0UHhOVXNqSHlsRTVyaExRNE5vS2c?oc=5)
 
 ---
 

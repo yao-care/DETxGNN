@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Remimazolam. 2 vorhergesagte Indikationen."
 permalink: /news/remimazolam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Remimazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Remimazolam?">
-<strong>Remimazolam</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Remimazolam</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Remimazolam mit de
 <p><a href="{{ '/drugs/remimazolam/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (9)
+
+### [Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Insomnie (insomnia (disease))“ (L5)</span>
+
+Quelle: [Newsflash24](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
+
+---
+
+### [Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit - Gazeta Express](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWDJuWDZpZVExNjlNMW1oRkZUdG9rLUhxZ21DQ25QNFBhekI2cjYyeXdITV9BMk1UeEFCQnFGbERPNy0tUE50amxndU51M1VWcFdYR1hHakpIbnJpb0NlZXl0T0I1dC12V0dtcE1rLUlTYl9IbjRWempKaG90aDcwc3BCOXBBWldJMDhsY3IwQzJpdFRpUzZkekJOM3hRMnlpbFhSRWdSZFIxVmR5NlZSb3p0UHhOVXNqSHlsRTVyaExRNE5vS2c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Insomnie (insomnia (disease))“ (L5)</span>
+
+Quelle: [Gazeta Express](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWDJuWDZpZVExNjlNMW1oRkZUdG9rLUhxZ21DQ25QNFBhekI2cjYyeXdITV9BMk1UeEFCQnFGbERPNy0tUE50amxndU51M1VWcFdYR1hHakpIbnJpb0NlZXl0T0I1dC12V0dtcE1rLUlTYl9IbjRWempKaG90aDcwc3BCOXBBWldJMDhsY3IwQzJpdFRpUzZkekJOM3hRMnlpbFhSRWdSZFIxVmR5NlZSb3p0UHhOVXNqSHlsRTVyaExRNE5vS2c?oc=5)
+
+---
 
 ### [Schlafstörungen bei anhaltenden verletzungsbedingten Schmerzen - Biermann Medizin](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGFGbXk4OWJ5d3M4eEFIRDcxZm4wc1RpWUZWYUc3al9qa2dYRG14SGYyakIydmhUSDNTRXp6YWdqdkl1NmwwVXczX0cxV0RlSWVHdFdBdjMyLUg1UzZHR0FVNnBSSTlEcE94T19rQVcybEZXbTc4eUk0aUVoNEtueVN1MDhQb2hzSkRONGExY0hsU1RLYnZr?oc=5)
 
