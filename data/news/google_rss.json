@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T17:52:25.832535+00:00",
+  "fetched_at": "2026-12-19T21:39:48.962138+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -84,13 +84,13 @@
       }
     },
     {
-      "id": "60746e76cc55",
-      "title": "Life-Sciences-Standort Schweiz: Besserer Zugang zu innovativen Therapien gefordert - healthcare-innovation.ch",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1lsQXp1b2tjM3ZHZks0T3NwUDVwUUFoQS10VDFHRklydnFwam16OTJRbGVLUzdNTHBuVjlhbDNWanctZjg0NXFhbml1Tm43eDM3bXItaDRjY3FoT2VpTDVLV1kwSlR0ZVMzMVNmSVM2NDRKaTNQdnhoVEdGWnhKRFZ4WnRhWlp4SWNUUXlmQWZBTEgzSHlpMkRDcmM1VUd1MmRCVktxdnUxN0Q1a0MxV0VUdlA4MFg3dks0TU5pN0lPd1h0SjN2bg?oc=5",
-      "published": "2026-12-18T19:16:57+00:00",
+      "id": "53c4106293fc",
+      "title": "Apotheken aus Dinslaken, Voerde, Hünxe: Diese Medikamente sollte man Weihnachten zu Hause haben - NRZ",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbDVsay11eTdwOHlmTXdXbWFuV0lleGZqcnNBcThWR1BxQjhPbEI3UHFVTTJuUFhROEVHLVg4MkZQaW5tUGdUNFlXYVNuN1JmamJNSHVtYzBxUjhUaDFndEFjeVdxeGtnTmVBNGthZEo5d1hkbWhPV053UUxHOGh3clVZWXNleDJUamVTV1l0cTNGOXYzMWo1RTJRaXRmQ0lpc3NaMi1yZm1EOXRrYVN6dTZ3MWFLVnZacDVOenFPYjBKQmtCSXpVWlcySEtOYmQwenJwOHdWbDRBaTFlX25XUGNR?oc=5",
+      "published": "2026-12-18T12:46:31+00:00",
       "source": {
-        "name": "healthcare-innovation.ch",
-        "url": "https://www.healthcare-innovation.ch"
+        "name": "NRZ",
+        "url": "https://www.nrz.de"
       }
     },
     {
@@ -154,16 +154,6 @@
       }
     },
     {
-      "id": "17741eb014fc",
-      "title": "Migräne während der Periode: Medikament beugt Attacken vor - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5",
-      "published": "2026-12-16T09:27:39+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "bca92ba8c84b",
       "title": "Cholesterinsenker: Frühe Therapie zahlt sich jahrzehntelang aus - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmJkMUpMWXZNSzdQYW9mSXo5LW1QbHJUYW0zM1BFbFFWWU83a3FNbDVGZFZkZDhadWd1N29DSDdqOUtrQXJJeUhoTVY2dHBJWFFJMy1lQ0Q3bm9VeUJRT012SjdNOEo5M3NCNktZRkxxZy1hOFV6N2Rlc2dOWWF4TTF1aVg5a3VJakVXaUFwa1h2dEhWdE5sZmktb2cyRExQ?oc=5",
@@ -214,13 +204,13 @@
       }
     },
     {
-      "id": "53c4106293fc",
-      "title": "Apotheken aus Dinslaken, Voerde, Hünxe: Diese Medikamente sollte man Weihnachten zu Hause haben - NRZ",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbDVsay11eTdwOHlmTXdXbWFuV0lleGZqcnNBcThWR1BxQjhPbEI3UHFVTTJuUFhROEVHLVg4MkZQaW5tUGdUNFlXYVNuN1JmamJNSHVtYzBxUjhUaDFndEFjeVdxeGtnTmVBNGthZEo5d1hkbWhPV053UUxHOGh3clVZWXNleDJUamVTV1l0cTNGOXYzMWo1RTJRaXRmQ0lpc3NaMi1yZm1EOXRrYVN6dTZ3MWFLVnZacDVOenFPYjBKQmtCSXpVWlcySEtOYmQwenJwOHdWbDRBaTFlX25XUGNR?oc=5",
-      "published": "2026-12-18T12:46:31+00:00",
+      "id": "60746e76cc55",
+      "title": "Life-Sciences-Standort Schweiz: Besserer Zugang zu innovativen Therapien gefordert - healthcare-innovation.ch",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1lsQXp1b2tjM3ZHZks0T3NwUDVwUUFoQS10VDFHRklydnFwam16OTJRbGVLUzdNTHBuVjlhbDNWanctZjg0NXFhbml1Tm43eDM3bXItaDRjY3FoT2VpTDVLV1kwSlR0ZVMzMVNmSVM2NDRKaTNQdnhoVEdGWnhKRFZ4WnRhWlp4SWNUUXlmQWZBTEgzSHlpMkRDcmM1VUd1MmRCVktxdnUxN0Q1a0MxV0VUdlA4MFg3dks0TU5pN0lPd1h0SjN2bg?oc=5",
+      "published": "2026-12-18T19:16:57+00:00",
       "source": {
-        "name": "NRZ",
-        "url": "https://www.nrz.de"
+        "name": "healthcare-innovation.ch",
+        "url": "https://www.healthcare-innovation.ch"
       }
     },
     {
@@ -264,16 +254,6 @@
       }
     },
     {
-      "id": "1bf7c478bc75",
-      "title": "Apotheker fordern Bundesregierung zur Verteidigung der Arzneimittelpreisbindung auf - EU-Schwerbehinderung",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeUhtSk85OHZZVHdjS0VyX1NYUnRIaE1oZW9SMEc1N0pyMnpMWXVVcXgyRFMxQURQa1F6ZktsRlFUSnNOR1hHUFVMVDZSLTRQam43SWxvN0YzamRNeU1JaW54S2NKZGVMd0V0T1FEWE1NYkJtMFJfSGlZQlplRHhVWUFUUUxxRkw5NnFVQjV4V2JqaWpZWjZHci14QkJCTnJlS2l1b1FOMjNFVFZDM3JleUEzYldta1VRM0UxeGdkUFdTaE4tTFFBdm94V2F4Ml9hM01aV1lzN1Q0dUkxVWRXclZ3?oc=5",
-      "published": "2026-12-17T03:40:00+00:00",
-      "source": {
-        "name": "EU-Schwerbehinderung",
-        "url": "https://www.eu-schwerbehinderung.eu"
-      }
-    },
-    {
       "id": "98f6dc3ba26f",
       "title": "Medikamente werden 2027 teurer: Zuzahlung steigt um 50 Prozent - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUlEQl9GcEJsZW1zUlNuNkFna1dIRVlJWDhjbXdlWWZJUXJzRFVLSDlRRk1lZXhPM3VpMWhfZUhRWUg5SUFRbjctTVJlTHVESVJKeHU3V2Z2ZnczZXVMYk1EUVBiX3BJbHVuQWliNWtiNl9WV0hFQ244cFAydnM5WGhPdElfMkNNVUZ6Q1BiQjJjamZqRFhuU2JORE55UQ?oc=5",
@@ -281,6 +261,16 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "1bf7c478bc75",
+      "title": "Apotheker fordern Bundesregierung zur Verteidigung der Arzneimittelpreisbindung auf - EU-Schwerbehinderung",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeUhtSk85OHZZVHdjS0VyX1NYUnRIaE1oZW9SMEc1N0pyMnpMWXVVcXgyRFMxQURQa1F6ZktsRlFUSnNOR1hHUFVMVDZSLTRQam43SWxvN0YzamRNeU1JaW54S2NKZGVMd0V0T1FEWE1NYkJtMFJfSGlZQlplRHhVWUFUUUxxRkw5NnFVQjV4V2JqaWpZWjZHci14QkJCTnJlS2l1b1FOMjNFVFZDM3JleUEzYldta1VRM0UxeGdkUFdTaE4tTFFBdm94V2F4Ml9hM01aV1lzN1Q0dUkxVWRXclZ3?oc=5",
+      "published": "2026-12-17T03:40:00+00:00",
+      "source": {
+        "name": "EU-Schwerbehinderung",
+        "url": "https://www.eu-schwerbehinderung.eu"
       }
     },
     {
@@ -324,16 +314,6 @@
       }
     },
     {
-      "id": "6439a573de86",
-      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "c17eefd70dd9",
       "title": "German Health Report 2026: Deutsche sehen sichere Arzneimittelversorgung als zentrale Zukunftsaufgabe - Sandoz",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW5Zc3F2X2VVd2t1U0xjWFdZOVY3X1d0YXI1cVN3VzV1dGxmVVZ4am9xenZyZjlqX2x0WE1MWUR6OWUweGNjQTlCMFFfNnNZZTJTSmpUcGpZaVNmR0Q5N2FoVnA2OEpaX2hOU3ktcW5lcXRRdUpDQUJXdEZMWk1ac1VWeU9UbmktZ3NTOHpiWHJWc19aaW1JT2s4WE9SM0UxZExBWmR0SFhmNG1KcHc3Q0J6b3o?oc=5",
@@ -344,13 +324,13 @@
       }
     },
     {
-      "id": "e011626db0ac",
-      "title": "EU-Parlament beschließt neue Arzneimittelregeln: mehr Versorgungssicherheit und Innovationsanreize - Euronews",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEtGRFMwTUlWVDhiZU5iR3ZxaUdacU9lUGJTMHltNUtEWF9Cbm9OaGNzaWlWMTFKX2FjZnlzektUVW9JRDluTldEU2p2Z1B4NlJpS2pDYWQ1eUNaM1Z4LW44bmFIOXhDZjEwUGNCVmwxT1NUbXBiMFpPUFk3Rk51U3Z4Sm9SVHNmWV9PZnJWcmU4TjBxckxkRXFfZ3hELUJxWnFuNld2M0J2VC1qNi15UF9qX3I0WVJhbmw3dnBjTmV5RnM?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
+      "id": "6439a573de86",
+      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
       "source": {
-        "name": "Euronews",
-        "url": "https://de.euronews.com"
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -491,16 +471,6 @@
       "source": {
         "name": "BUKO Pharma-Kampagne",
         "url": "https://bukopharma.de"
-      }
-    },
-    {
-      "id": "ce2882990a55",
-      "title": "Hitzewelle: Zu heiß für den Medikamentenversand? - Gesundheit - SZ.de - SZ.de",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFpweWlmUW0xajBaR2VMSFI3NU5pam9SX2dCWGdBVEx0cm94Mkh2ZjhLYl9uNldzWDV2UDViclFJTExQWGJsWnpBSkxyQ3B5cGNGSktVSEx5Y2xsTExwMFBmU0E3T0tDRDVPTDFhNTBfRVlVWVpfZHlVdEdXMWtVVnFKT2o5c2FKbGVYc1N0ZHQ1bk1Ram5uQXBjN0VuNld0NzNVZFJBcmpwemNsanc?oc=5",
-      "published": "2026-08-31T07:00:00+00:00",
-      "source": {
-        "name": "SZ.de",
-        "url": "https://www.sueddeutsche.de"
       }
     },
     {
@@ -834,16 +804,6 @@
       }
     },
     {
-      "id": "8308fd9ff3ea",
-      "title": "»Ge­ra­de in der Apo­the­ke wird Ge­sund­heit ge­lebt« - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWGI5Ni1Wb1RMSGlZbElwcDdtVjF5TzJBTVpUd0xoblBOUHl5UG8tcXlNY1FPTHBPbU5tT2J2S2VTRkFlZlVxejM2S3V6Ty14bHlXVmEtRmRPUnNoeEd0U3pWZlQ5SlZjNGF3bnhWWGF0M2h5MHVSaFZRZjBZZy1KOEZva1l2N1dzbkF0Q2dvRUc1SVN3OVVF?oc=5",
-      "published": "2026-03-19T07:00:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "3440290c6435",
       "title": "SVR-Gutachten: Das Ende der Planbarkeit - Pharma Fakten",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BaVFzZDBFRjM5VWpVUkwwVXFBSzRTUWpTMG92cTNXYnpnRUdqTE93aWxMZXcwRExHdzBMNEtfZ3dXcDE3Q3NEcG1tNGVGMXcydnNJQVFPSG1sYWhPSmd5QTdwOWNWUFpuZzUxUE8zQXprUXFUaGNHZA?oc=5",
@@ -854,13 +814,13 @@
       }
     },
     {
-      "id": "436f8c12f301",
-      "title": "DAK-Gesundheit fordert einnahmenorientierte Ausgabenpolitik in der Arzneimittelversorgung - DAK-Gesundheit",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQUZJUmwxT2lJc19RQ1V2Q2poNVlnWUkxQk9NZlJPNl9HcU1MeG53OUFhNkpnU2xQS3BFZ0pITGhvSG9tZ3F1TmxCLXBzbnRieG9uTEVNQzJKNTU4SEc0NlRGS0JxUlN4cVhZZlkyM1J3Z0N4X0hFbV9iaDk4Ml9wYVllb2lDY1Bsa2s3OEVjS08yWk85NnVSaE8wUnlkamhkWmo2MHc2V2I2RnhsT0h3eE5TOGRURlg3cWhVMW5XSEhaWTVQaVJ4cHZlWW15S2lHMWd1bm9LWHA3YXBKOXFJbkdNUzEtd3M?oc=5",
-      "published": "2025-05-13T07:00:00+00:00",
+      "id": "8308fd9ff3ea",
+      "title": "»Ge­ra­de in der Apo­the­ke wird Ge­sund­heit ge­lebt« - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWGI5Ni1Wb1RMSGlZbElwcDdtVjF5TzJBTVpUd0xoblBOUHl5UG8tcXlNY1FPTHBPbU5tT2J2S2VTRkFlZlVxejM2S3V6Ty14bHlXVmEtRmRPUnNoeEd0U3pWZlQ5SlZjNGF3bnhWWGF0M2h5MHVSaFZRZjBZZy1KOEZva1l2N1dzbkF0Q2dvRUc1SVN3OVVF?oc=5",
+      "published": "2026-03-19T07:00:00+00:00",
       "source": {
-        "name": "DAK-Gesundheit",
-        "url": "https://www.dak.de"
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -994,6 +954,16 @@
       }
     },
     {
+      "id": "432315fa2251",
+      "title": "Erstmals Medikament gegen Fettleber zugelassen - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnhCQmdtRXhCd0ZKc1FDYzViaTZEblZ5TjJNWDBvZ3ptX2g0OENQemNDUk1sWGh5T1FrOEtvaGtSSDItcXlieVd0cDVfdDF0a2U3clFWSGlvd21wUWtwVzI4UEZIZ1BBUlVJSC16SExXaWFDTlF6YlNjMk96a2pEYnpVRm1rQQ?oc=5",
+      "published": "2025-11-20T08:00:00+00:00",
+      "source": {
+        "name": "tagesschau.de",
+        "url": "https://www.tagesschau.de"
+      }
+    },
+    {
       "id": "8cfaeed28ab9",
       "title": "Krebs: Wie teure Krebsmedikamente das Gesundheitssystem sprengen könnten - Spiegel",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOUFWLTYwSFp0U194b0duNHVfbTVjbzFKVUV0WG1MS1FkQ2hYdmg2OGp1dnlEQTk4SjVNUEpkWWpRaTVFZFFmcjFiNC02WXNvSEhIbmdUNDk4emxWQ2VnWWtHMUotcWhXUnVsMExGRWNvdllPcUd3dVRZTWR2ZUEteWZTeFEyS1M5ZzZqZUxDSUI2RTRqMnU4MVF4SEthWm1vZEd1YjZWYjZoLUIwRTlaZTVtRXZoZERXWC1DUGhLelpNZ0M2RXFQeDU4XzBfQ3ZWUFJUdDBVcDh2aExzVmc?oc=5",
@@ -1001,6 +971,36 @@
       "source": {
         "name": "Spiegel",
         "url": "https://www.spiegel.de"
+      }
+    },
+    {
+      "id": "31f941c898ac",
+      "title": "Zoll: 3,9 Millionen gefälschte Arzneimittel im Umlauf - Rechtsdepesche | Für das Gesundheitswesen",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpa0dEb3VsQ1BBQUJ5UXlRQkxGLWE1aDBabTA1Q2pGc2s1RUQ1bUNXbGlvUGpuVEZEcklpb2lRWjZxekkyQlpET2hvMmRJaElTdDlMbkliN0xpb1JWR3J0MmRFOFRPeTVGMGplOWFfMnlkSGw2V0t4YTE2MDRXZw?oc=5",
+      "published": "2026-02-17T08:00:00+00:00",
+      "source": {
+        "name": "Rechtsdepesche | Für das Gesundheitswesen",
+        "url": "https://www.rechtsdepesche.de"
+      }
+    },
+    {
+      "id": "62d3f46a88a8",
+      "title": "Maßnahmen der EU zur Verbesserung der öffentlichen Gesundheit - European Parliament",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzhCNzVfWlJpeVRpVnRlZDB1VDB6WVBfYzJsbk1qSVVTMEo0OWVjWEhFQTdyWHV4Ym1GemQtUHBkU3ZxVmI1R0lPVzE3SVN0Qzd2OW5JSVRKUjkyX3dadEVIb2pGdzRxOU01QVRQMXEzaTJ3VjVPTTN3MmN4TVdlUlZKTTdUZGM1R3hwT19HWVRKckhyeWVKYmxYSjJMSWZSZVhWSWc5dnBXcjBQdlk2TG5WcV9hOGpXX29fWm1tdTFVcmJPU1Jr?oc=5",
+      "published": "2023-10-17T07:00:00+00:00",
+      "source": {
+        "name": "European Parliament",
+        "url": "https://www.europarl.europa.eu"
+      }
+    },
+    {
+      "id": "9b4ec0dc8566",
+      "title": "Arzneimittel-Kompass der AOK: Ein Faktencheck - vfa. Die forschenden Pharma-Unternehmen",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXNlN2NkNFZqd0ZfUHA2OE9YbG1zOGdGbGxhY0pDRENaX1RLYS1VNV9tRE1nN0tyTEhGOTZKQ21XTXhiQjdJb0FxTGI5V09qYXNWXy1GRkNLenBnVDRZbTA4NEhnX3gzcjZabTZBc1NOcTRtOVMtS1RIMU9GUkI0MjJsSUhVQk1BQVR0T2FnUW9ZYTI0clhjNGJMOEcwVnM?oc=5",
+      "published": "2025-12-10T08:00:00+00:00",
+      "source": {
+        "name": "vfa. Die forschenden Pharma-Unternehmen",
+        "url": "https://www.vfa.de"
       }
     }
   ]

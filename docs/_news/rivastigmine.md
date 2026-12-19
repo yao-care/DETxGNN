@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigmine. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigmine?">
-<strong>Rivastigmine</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigmine</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (13)
 
 ### [Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
 
@@ -42,6 +42,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
 
 Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
+
+---
+
+### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Grüner Star</span>
+
+<span class="news-basis">Bezug: “Grüner Star” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
+
+Quelle: [Horizont](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
 
 ---
 
@@ -62,6 +72,16 @@ Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDN
 <span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
 
 Quelle: [Geo.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5)
+
+---
+
+### [Glaukom und Demenz: Metaanalyse findet 21 Prozent höheres Risiko - AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation; “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
 
 ---
 

@@ -92,12 +92,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Nachrichten zu Amifampridine",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 3
     }
   ],
   "/drugs/amlodipine/": [
@@ -169,12 +169,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Nachrichten zu Atosiban",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 9
     }
   ],
   "/drugs/baricitinib/": [
@@ -222,39 +222,39 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 8
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 9
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Nachrichten zu Bosentan",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
-    },
-    {
-      "url": "/news/gout/",
-      "title": "Nachrichten zu Gicht (gout)",
-      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -382,12 +382,12 @@
     {
       "url": "/news/carprofen/",
       "title": "Nachrichten zu Carprofen",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cilastatin/": [
@@ -500,12 +500,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "Nachrichten zu Daptomycin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/darolutamide/": [
@@ -860,12 +860,12 @@
     {
       "url": "/news/febuxostat/",
       "title": "Nachrichten zu Febuxostat",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fenbendazole/": [
@@ -890,6 +890,18 @@
       "url": "/news/tourette-syndrome/",
       "title": "Nachrichten zu Tourette (tourette syndrome)",
       "count": 2
+    }
+  ],
+  "/drugs/fidaxomicin/": [
+    {
+      "url": "/news/fidaxomicin/",
+      "title": "Nachrichten zu Fidaxomicin",
+      "count": 1
+    },
+    {
+      "url": "/news/hordeolum/",
+      "title": "Nachrichten zu Gerstenkorn (hordeolum)",
+      "count": 1
     }
   ],
   "/drugs/fremanezumab/": [
@@ -1287,12 +1299,12 @@
     {
       "url": "/news/latanoprost/",
       "title": "Nachrichten zu Latanoprost",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 3
     }
   ],
   "/drugs/ledipasvir/": [
@@ -1461,12 +1473,12 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1570,12 +1582,12 @@
     {
       "url": "/news/micafungin/",
       "title": "Nachrichten zu Micafungin",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/urinary-tract-infection/",
       "title": "Nachrichten zu Blasenentzündung (urinary tract infection)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/miconazole/": [
@@ -2125,12 +2137,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Nachrichten zu Rivaroxaban",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2142,17 +2154,17 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 3
     }
   ],
   "/drugs/ropinirole/": [
@@ -2249,12 +2261,12 @@
     {
       "url": "/news/sevoflurane/",
       "title": "Nachrichten zu Sevoflurane",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nachrichten zu Fibromyalgie (fibromyalgia)",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2398,6 +2410,18 @@
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
       "count": 9
+    }
+  ],
+  "/drugs/tecovirimat/": [
+    {
+      "url": "/news/tecovirimat/",
+      "title": "Nachrichten zu Tecovirimat",
+      "count": 1
+    },
+    {
+      "url": "/news/hordeolum/",
+      "title": "Nachrichten zu Gerstenkorn (hordeolum)",
+      "count": 1
     }
   ],
   "/drugs/telmisartan/": [
@@ -2544,7 +2568,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 4
+      "count": 6
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
@@ -2554,11 +2583,6 @@
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
       "title": "Nachrichten zu SCAD (idiopathic spontaneous coronary artery dissection)",
-      "count": 1
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 1
     }
   ],
@@ -2680,16 +2704,16 @@
     {
       "url": "/news/varenicline/",
       "title": "Nachrichten zu Varenicline",
-      "count": 11
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 9
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 5
     },
     {
@@ -2840,12 +2864,12 @@
     {
       "url": "/news/zonisamide/",
       "title": "Nachrichten zu Zonisamide",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nachrichten zu Fibromyalgie (fibromyalgia)",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/tourette-syndrome/",

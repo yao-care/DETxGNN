@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Zonisamide. 9 vorhergesagte Indikationen."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Zonisamide?">
-<strong>Zonisamide</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Zonisamide</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Zonisamide mit den
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (10)
+
+### [Fibromyalgie: MRT-Analyse zeigt bei 66 Frauen veränderte Hirnnetzwerke - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmd5VTh5R1p6SnA1V1RfOE1JRDlIRXZuYVRGbUQycFhCWlJnanhOQlZzTXEzNmpIUkNqWVp3TmhpRHd0RjlKeExRQjVYNG1RWFpUYmpNSlRVWlI0bTJrRDVrY1ctdksxdHFlSHg0dVFXQ2xSYUkzV1VLTm41Wm1wU19JaUNnS0JqVWsyWjFRbGUxTmUyVzNlbEhkdmtPM1A1eGlGd3lmQkpSMGgtZk5lZDdEVWpCMm9wV1B3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Fibromyalgie</span>
+
+<span class="news-basis">Bezug: “Fibromyalgie” → vorhergesagte Indikation „fibromyalgia“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmd5VTh5R1p6SnA1V1RfOE1JRDlIRXZuYVRGbUQycFhCWlJnanhOQlZzTXEzNmpIUkNqWVp3TmhpRHd0RjlKeExRQjVYNG1RWFpUYmpNSlRVWlI0bTJrRDVrY1ctdksxdHFlSHg0dVFXQ2xSYUkzV1VLTm41Wm1wU19JaUNnS0JqVWsyWjFRbGUxTmUyVzNlbEhkdmtPM1A1eGlGd3lmQkpSMGgtZk5lZDdEVWpCMm9wV1B3?oc=5)
+
+---
+
+### [Sassari, die Konferenz: «Fibromyalgie ist keine eingebildete Krankheit» - L'Unione Sarda](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM1JFV1plQi02VjAtMFZMZmJlTkZZcnlxZm12a2Fzd0ZvQXpSX0NaeThNai1sY0kwaUEybUlCVWJENmZwNEZrUXRSRnI1OVdzdkRJbzFHaGNaSWxQVTBrUDl2SVB0MjhBcmRaSTNVMVNEMk5GQW5LSXRaX2lZZzVZdmZVR1dHY2FEUUk2T01WdDQwaDc4ZDlvU1BHS0RBUzJfdnR6RE8xTGRLVWZRV2fSAa4BQVVfeXFMUDNSRVdaZUItNlYwLTBWTGZiZU5GWXJ5cWZtdmthc3dGb0F6Ul9DWnk4TWotbGNJMGlBMm1JQlViRDZmcDRGa1F0UkZyNTlXc3ZESW8xR2hjWklsUFUwa1A5dklQdDI4QXJkWkkzVTFTRDJORkFuS0l0Wl9pWWc1WXZmVUdXR2NhRFFJNk9NVnQ0MGg3OGQ5b1NQR0tEQVMyX3Z0ekRPMUxkS1VmUVdn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Fibromyalgie</span>
+
+<span class="news-basis">Bezug: “Fibromyalgie” → vorhergesagte Indikation „fibromyalgia“ (L5)</span>
+
+Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM1JFV1plQi02VjAtMFZMZmJlTkZZcnlxZm12a2Fzd0ZvQXpSX0NaeThNai1sY0kwaUEybUlCVWJENmZwNEZrUXRSRnI1OVdzdkRJbzFHaGNaSWxQVTBrUDl2SVB0MjhBcmRaSTNVMVNEMk5GQW5LSXRaX2lZZzVZdmZVR1dHY2FEUUk2T01WdDQwaDc4ZDlvU1BHS0RBUzJfdnR6RE8xTGRLVWZRV2fSAa4BQVVfeXFMUDNSRVdaZUItNlYwLTBWTGZiZU5GWXJ5cWZtdmthc3dGb0F6Ul9DWnk4TWotbGNJMGlBMm1JQlViRDZmcDRGa1F0UkZyNTlXc3ZESW8xR2hjWklsUFUwa1A5dklQdDI4QXJkWkkzVTFTRDJORkFuS0l0Wl9pWWc1WXZmVUdXR2NhRFFJNk9NVnQ0MGg3OGQ5b1NQR0tEQVMyX3Z0ekRPMUxkS1VmUVdn?oc=5)
+
+---
 
 ### [Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“ - Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bimatoprost. 10 vorhergesagte Indikationen."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Bimatoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bimatoprost?">
-<strong>Bimatoprost</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bimatoprost</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprost mit de
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (14)
+
+### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Grüner Star</span>
+
+<span class="news-basis">Bezug: “Grüner Star” → ursprüngliche Indikation</span>
+
+Quelle: [Horizont](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
+
+---
+
+### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
+
+---
+
+### [Absci-Aktie: H.C. Wainwright bekräftigt Kaufempfehlung nach Daten zu Haarausfall-Kandidat ABS-201 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2s1UmREX1ZoajRXTy12TDVjckVCQjVUSEh0X3g1YW1mWjBwWmZkbDFudTc1WXZVZktNbWZaZ1Z2ZktrblRXTlRhZjBGQldPNXl4a2h6REVXbmtXdHdLa1hNVWRTazVNYmNXTGRFX1ZuRUhUM0VmeUpjVkdqalh0TTRFOW8yWUVGb05YX1EzTEp0Ti1LV1BmT0N0SExHSEJRWFA4NmFJZ0NPXzh5RDFtd3NHdjhGaE9Lc2RvUVpXZEp2WkEtbFVLQjlISFRGcHh2ZERwTnZHZDdiLWNYamw4QnFEVHk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2s1UmREX1ZoajRXTy12TDVjckVCQjVUSEh0X3g1YW1mWjBwWmZkbDFudTc1WXZVZktNbWZaZ1Z2ZktrblRXTlRhZjBGQldPNXl4a2h6REVXbmtXdHdLa1hNVWRTazVNYmNXTGRFX1ZuRUhUM0VmeUpjVkdqalh0TTRFOW8yWUVGb05YX1EzTEp0Ti1LV1BmT0N0SExHSEJRWFA4NmFJZ0NPXzh5RDFtd3NHdjhGaE9Lc2RvUVpXZEp2WkEtbFVLQjlISFRGcHh2ZERwTnZHZDdiLWNYamw4QnFEVHk?oc=5)
+
+---
+
+### [Absci: BTIG hebt Kursziel nach Studiendaten zu Haarausfall auf 19 US-Dollar an - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS15bGJEbDNhdlFjSHM3Z3VGRXBjaWdad1VNOU1QbVRkUWlkTC1XazJJck4tR3lieFlKOW5qTEtRUGR5RnNTWHRHTVFDSmFHdXNycUp3N21QbmVRVmhPZjBaVFhKWGk1Z0FaNzNncGg0Q1pRQkJ5TnloeThNa3lSd3dfY1lpdmU3X2lHZEx2OV9xVFRiVUYxamUwNDRJU0FGZ3pWNWRNR0g0ekFub1ZYbFhRVDEtNzhWNktJcV8xTWFUY3Rkam10MnhnYzA5dUdh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS15bGJEbDNhdlFjSHM3Z3VGRXBjaWdad1VNOU1QbVRkUWlkTC1XazJJck4tR3lieFlKOW5qTEtRUGR5RnNTWHRHTVFDSmFHdXNycUp3N21QbmVRVmhPZjBaVFhKWGk1Z0FaNzNncGg0Q1pRQkJ5TnloeThNa3lSd3dfY1lpdmU3X2lHZEx2OV9xVFRiVUYxamUwNDRJU0FGZ3pWNWRNR0g0ekFub1ZYbFhRVDEtNzhWNktJcV8xTWFUY3Rkam10MnhnYzA5dUdh?oc=5)
+
+---
+
+### [Glaukom und Demenz: Metaanalyse findet 21 Prozent höheres Risiko - AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
+
+---
+
+### [Absci-Aktie stürzt nach Haarausfall-Studie um 40 Prozent ab](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVS1iSGxoNTRSZHVSLWpPVEZzUU5yYU4yRjN5NGF0UkNkLXNwVzBaWExkeFpGdkptY2R4a0FtSENvTEFuY1ZybXczRmgzcWNYd19oWURsRGQzajJESlg3Rk5HekZzdmFHRVBRcHZoYzZXeEM3Wi1FNUtkZnZKREtqTnBxUENXRlZOeFRV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVS1iSGxoNTRSZHVSLWpPVEZzUU5yYU4yRjN5NGF0UkNkLXNwVzBaWExkeFpGdkptY2R4a0FtSENvTEFuY1ZybXczRmgzcWNYd19oWURsRGQzajJESlg3Rk5HekZzdmFHRVBRcHZoYzZXeEM3Wi1FNUtkZnZKREtqTnBxUENXRlZOeFRV?oc=5)
+
+---
 
 ### [Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
 

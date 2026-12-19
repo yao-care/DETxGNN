@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sevoflurane. 10 vorhergesagte Indikationen."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sevoflurane?">
-<strong>Sevoflurane</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sevoflurane</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sevoflurane mit de
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (15)
 
 ### [„Migräne ist von außen nicht sichtbar“: Experte über teure Tabus und Folgen für Firmen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
 
@@ -71,6 +71,26 @@ Quelle: [noe.ORF.at](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZemtGLT
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
+
+### [Fibromyalgie: MRT-Analyse zeigt bei 66 Frauen veränderte Hirnnetzwerke - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmd5VTh5R1p6SnA1V1RfOE1JRDlIRXZuYVRGbUQycFhCWlJnanhOQlZzTXEzNmpIUkNqWVp3TmhpRHd0RjlKeExRQjVYNG1RWFpUYmpNSlRVWlI0bTJrRDVrY1ctdksxdHFlSHg0dVFXQ2xSYUkzV1VLTm41Wm1wU19JaUNnS0JqVWsyWjFRbGUxTmUyVzNlbEhkdmtPM1A1eGlGd3lmQkpSMGgtZk5lZDdEVWpCMm9wV1B3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Fibromyalgie</span>
+
+<span class="news-basis">Bezug: “Fibromyalgie” → vorhergesagte Indikation „fibromyalgia“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmd5VTh5R1p6SnA1V1RfOE1JRDlIRXZuYVRGbUQycFhCWlJnanhOQlZzTXEzNmpIUkNqWVp3TmhpRHd0RjlKeExRQjVYNG1RWFpUYmpNSlRVWlI0bTJrRDVrY1ctdksxdHFlSHg0dVFXQ2xSYUkzV1VLTm41Wm1wU19JaUNnS0JqVWsyWjFRbGUxTmUyVzNlbEhkdmtPM1A1eGlGd3lmQkpSMGgtZk5lZDdEVWpCMm9wV1B3?oc=5)
+
+---
+
+### [Sassari, die Konferenz: «Fibromyalgie ist keine eingebildete Krankheit» - L'Unione Sarda](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM1JFV1plQi02VjAtMFZMZmJlTkZZcnlxZm12a2Fzd0ZvQXpSX0NaeThNai1sY0kwaUEybUlCVWJENmZwNEZrUXRSRnI1OVdzdkRJbzFHaGNaSWxQVTBrUDl2SVB0MjhBcmRaSTNVMVNEMk5GQW5LSXRaX2lZZzVZdmZVR1dHY2FEUUk2T01WdDQwaDc4ZDlvU1BHS0RBUzJfdnR6RE8xTGRLVWZRV2fSAa4BQVVfeXFMUDNSRVdaZUItNlYwLTBWTGZiZU5GWXJ5cWZtdmthc3dGb0F6Ul9DWnk4TWotbGNJMGlBMm1JQlViRDZmcDRGa1F0UkZyNTlXc3ZESW8xR2hjWklsUFUwa1A5dklQdDI4QXJkWkkzVTFTRDJORkFuS0l0Wl9pWWc1WXZmVUdXR2NhRFFJNk9NVnQ0MGg3OGQ5b1NQR0tEQVMyX3Z0ekRPMUxkS1VmUVdn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Fibromyalgie</span>
+
+<span class="news-basis">Bezug: “Fibromyalgie” → vorhergesagte Indikation „fibromyalgia“ (L5)</span>
+
+Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM1JFV1plQi02VjAtMFZMZmJlTkZZcnlxZm12a2Fzd0ZvQXpSX0NaeThNai1sY0kwaUEybUlCVWJENmZwNEZrUXRSRnI1OVdzdkRJbzFHaGNaSWxQVTBrUDl2SVB0MjhBcmRaSTNVMVNEMk5GQW5LSXRaX2lZZzVZdmZVR1dHY2FEUUk2T01WdDQwaDc4ZDlvU1BHS0RBUzJfdnR6RE8xTGRLVWZRV2fSAa4BQVVfeXFMUDNSRVdaZUItNlYwLTBWTGZiZU5GWXJ5cWZtdmthc3dGb0F6Ul9DWnk4TWotbGNJMGlBMm1JQlViRDZmcDRGa1F0UkZyNTlXc3ZESW8xR2hjWklsUFUwa1A5dklQdDI4QXJkWkkzVTFTRDJORkFuS0l0Wl9pWWc1WXZmVUdXR2NhRFFJNk9NVnQ0MGg3OGQ5b1NQR0tEQVMyX3Z0ekRPMUxkS1VmUVdn?oc=5)
 
 ---
 
