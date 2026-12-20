@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Fibromyalgie (fibromyalgia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Fibromyalgie (fibromyalgia). 6 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Fibromyalgie (fibromyalgia). 8 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Fibromyalgie (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fibromyalgie (fibromyalgia)?">
-<strong>Fibromyalgie (fibromyalgia)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Fibromyalgie (fibromyalgia)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Fibromyalgie“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (8)
+
+### [Fibromyalgie: MRT-Analyse zeigt bei 66 Frauen veränderte Hirnnetzwerke - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmd5VTh5R1p6SnA1V1RfOE1JRDlIRXZuYVRGbUQycFhCWlJnanhOQlZzTXEzNmpIUkNqWVp3TmhpRHd0RjlKeExRQjVYNG1RWFpUYmpNSlRVWlI0bTJrRDVrY1ctdksxdHFlSHg0dVFXQ2xSYUkzV1VLTm41Wm1wU19JaUNnS0JqVWsyWjFRbGUxTmUyVzNlbEhkdmtPM1A1eGlGd3lmQkpSMGgtZk5lZDdEVWpCMm9wV1B3?oc=5)
+
+2026-12-16
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmd5VTh5R1p6SnA1V1RfOE1JRDlIRXZuYVRGbUQycFhCWlJnanhOQlZzTXEzNmpIUkNqWVp3TmhpRHd0RjlKeExRQjVYNG1RWFpUYmpNSlRVWlI0bTJrRDVrY1ctdksxdHFlSHg0dVFXQ2xSYUkzV1VLTm41Wm1wU19JaUNnS0JqVWsyWjFRbGUxTmUyVzNlbEhkdmtPM1A1eGlGd3lmQkpSMGgtZk5lZDdEVWpCMm9wV1B3?oc=5)
+
+---
+
+### [Sassari, die Konferenz: «Fibromyalgie ist keine eingebildete Krankheit» - L'Unione Sarda](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM1JFV1plQi02VjAtMFZMZmJlTkZZcnlxZm12a2Fzd0ZvQXpSX0NaeThNai1sY0kwaUEybUlCVWJENmZwNEZrUXRSRnI1OVdzdkRJbzFHaGNaSWxQVTBrUDl2SVB0MjhBcmRaSTNVMVNEMk5GQW5LSXRaX2lZZzVZdmZVR1dHY2FEUUk2T01WdDQwaDc4ZDlvU1BHS0RBUzJfdnR6RE8xTGRLVWZRV2fSAa4BQVVfeXFMUDNSRVdaZUItNlYwLTBWTGZiZU5GWXJ5cWZtdmthc3dGb0F6Ul9DWnk4TWotbGNJMGlBMm1JQlViRDZmcDRGa1F0UkZyNTlXc3ZESW8xR2hjWklsUFUwa1A5dklQdDI4QXJkWkkzVTFTRDJORkFuS0l0Wl9pWWc1WXZmVUdXR2NhRFFJNk9NVnQ0MGg3OGQ5b1NQR0tEQVMyX3Z0ekRPMUxkS1VmUVdn?oc=5)
+
+2026-12-16
+
+Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM1JFV1plQi02VjAtMFZMZmJlTkZZcnlxZm12a2Fzd0ZvQXpSX0NaeThNai1sY0kwaUEybUlCVWJENmZwNEZrUXRSRnI1OVdzdkRJbzFHaGNaSWxQVTBrUDl2SVB0MjhBcmRaSTNVMVNEMk5GQW5LSXRaX2lZZzVZdmZVR1dHY2FEUUk2T01WdDQwaDc4ZDlvU1BHS0RBUzJfdnR6RE8xTGRLVWZRV2fSAa4BQVVfeXFMUDNSRVdaZUItNlYwLTBWTGZiZU5GWXJ5cWZtdmthc3dGb0F6Ul9DWnk4TWotbGNJMGlBMm1JQlViRDZmcDRGa1F0UkZyNTlXc3ZESW8xR2hjWklsUFUwa1A5dklQdDI4QXJkWkkzVTFTRDJORkFuS0l0Wl9pWWc1WXZmVUdXR2NhRFFJNk9NVnQ0MGg3OGQ5b1NQR0tEQVMyX3Z0ekRPMUxkS1VmUVdn?oc=5)
+
+---
 
 ### [Fibromyalgie: Etwa 5 Prozent betroffen, schwere Formen von Zuzahlung befreit](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhkV01KWEdvdGp2S1RscXA2WWhIQVE3Wm1VSDZNbkN2d3ZseHgtYXRNOXVhS1ZBcmlFU1FxT0REVVRjUTZIdVRhd21zcVJVOWN6WkxBeVBBdU1xQXZtb2Vsb2NKMjhQcHZYZzR6VGNsMVNEMm95MXU1R0w2cDg1OFNWb1VKemlzSWZlUEVTMVRod0tlSFZTNmwxR1djblRHMU9RN3hQSDNReEV5aU1WcENDTWNfNlJ3d3VJRFVvTms?oc=5)
 

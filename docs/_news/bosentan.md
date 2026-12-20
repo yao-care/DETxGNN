@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentan. 8 vorhergesagte Indikationen."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bosentan?">
-<strong>Bosentan</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Bosentan</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,34 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentan mit den n
 <li>pseudoxanthoma elasticum, forme fruste</li>
 <li>kyphoscoliotic heart disease</li>
 <li>elastoma</li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 Gicht</span></li>
 <li>Hypertrichose (hypertrichosis (disease))</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (5)
+
+### [Die Kombination von traditioneller und moderner Medizin bei der Behandlung von Gicht und Schlaganfall.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schlaganfall</span> <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
+
+---
+
+### [Bei Patienten mit Gicht kommt es aufgrund der Einnahme nicht regulierter Medikamente zu Gelenkdeformitäten und Nebennierenrindeninsuffizienz.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMk16T0ZvQ1NYaC0xNWR6WDJtTUwwMWRTNUdTeG9nZmdlZ0VWRkx5ZFlGRHVPTXpfTGdBejBNUG5ZOXIyY01JNEVkSHYwa3h1WEZDX08yOXdqYXF2cVNqM0xDVWRkMHYxQWNYYjVBYzQ0VzMwN0ZfdnphVnZ1eFRBLW1nWEJFZTJ4Q21UeDdJVjQwUTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMk16T0ZvQ1NYaC0xNWR6WDJtTUwwMWRTNUdTeG9nZmdlZ0VWRkx5ZFlGRHVPTXpfTGdBejBNUG5ZOXIyY01JNEVkSHYwa3h1WEZDX08yOXdqYXF2cVNqM0xDVWRkMHYxQWNYYjVBYzQ0VzMwN0ZfdnphVnZ1eFRBLW1nWEJFZTJ4Q21UeDdJVjQwUTA?oc=5)
+
+---
 
 ### [Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
 

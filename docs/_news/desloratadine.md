@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Desloratadine. 4 vorhergesagte Indikationen."
 permalink: /news/desloratadine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Desloratadine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Desloratadine?">
-<strong>Desloratadine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Desloratadine</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Desloratadine mit 
 <p><a href="{{ '/drugs/desloratadine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (7)
+
+### [„Mit Schnupfen sollte man sich von geschwächten Menschen fernhalten“ - NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTG9DQzBYYmhXM2x2WkR2bVJrOHExaV9OVmF2WHc1ZWhGZkdfaFpOVmc4bXB5ZWdFdDlidjM5T3ZJRFRCUnk3SWhJVUl6YlI1eklZUXkxVWRvWWp6d1ZzdDA1SDBPVzZvS3lVX290bWtEalNsaFlNdG5MZ3pjOTU3LVRwS0dnV3VXeEpxTkZ0TzlJZnpQWlRiSGlWY0F4TGRqYkRWUnl0OGtYRDl2TnMzanZkRFJCNlVhNEpoQVdka2l0MzhISVdGSG5sbHJvR21iQUpST3NHTDl0WndSN1Zz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → ursprüngliche Indikation</span>
+
+Quelle: [NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTG9DQzBYYmhXM2x2WkR2bVJrOHExaV9OVmF2WHc1ZWhGZkdfaFpOVmc4bXB5ZWdFdDlidjM5T3ZJRFRCUnk3SWhJVUl6YlI1eklZUXkxVWRvWWp6d1ZzdDA1SDBPVzZvS3lVX290bWtEalNsaFlNdG5MZ3pjOTU3LVRwS0dnV3VXeEpxTkZ0TzlJZnpQWlRiSGlWY0F4TGRqYkRWUnl0OGtYRDl2TnMzanZkRFJCNlVhNEpoQVdka2l0MzhISVdGSG5sbHJvR21iQUpST3NHTDl0WndSN1Zz?oc=5)
+
+---
+
+### [Husten, Schnupfen, Fieber: Darum sind gerade viele Menschen in Pforzheim krank](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWTg3WFRkNDlCU3k3bVFoTkN6UDctR0xSSnA5ZUhXV01mTzZVTzN1bUs4SnpIWnk1ZHVIY3hSbGRpU0dVTWtTcDRncm9TZVltTXhQZ3NHN0kzZjJfMl82RnBhYUNNODVIWWllV1JsWjlqemNjQ28zcDh2bm50YjUzaGhNb012MFR5UmNMYmZVaHN5RHF2UE40Yk9MdUd1RFdpbVpsYmRwZmtMVFZUYkVGUTFzTkx6VnZJRU14cjFmc1JWb3BhYWVFSElhejE4LVlGTkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → ursprüngliche Indikation</span>
+
+Quelle: [PZ-news.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWTg3WFRkNDlCU3k3bVFoTkN6UDctR0xSSnA5ZUhXV01mTzZVTzN1bUs4SnpIWnk1ZHVIY3hSbGRpU0dVTWtTcDRncm9TZVltTXhQZ3NHN0kzZjJfMl82RnBhYUNNODVIWWllV1JsWjlqemNjQ28zcDh2bm50YjUzaGhNb012MFR5UmNMYmZVaHN5RHF2UE40Yk9MdUd1RFdpbVpsYmRwZmtMVFZUYkVGUTFzTkx6VnZJRU14cjFmc1JWb3BhYWVFSElhejE4LVlGTkE?oc=5)
+
+---
+
+### [Vom Schnupfen zum Attest: Krankenkassen-Apps ersparen den Weg zur Praxis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHo2aDZ3emRJNFpFM0VIUUJvcl9ObGNpRE1VTVNUWTQzSlM3UDBCUDhDS3dQaTcwdGNzSUNjdFYzTS1hZ3oxUVdJRGxwSnNmQ2lrNnhpQ1d0OFVfVHRvdmkwU0VRVjdRV2t4am5RYmdodm5NMmFpb0RqcWpPLVQtcEZkTGp0a2tETDhQYW11TGhyU1ZzcTMtenQ2dVFrTUNCRVNNVWFsT1U4UkJj?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → ursprüngliche Indikation</span>
+
+Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHo2aDZ3emRJNFpFM0VIUUJvcl9ObGNpRE1VTVNUWTQzSlM3UDBCUDhDS3dQaTcwdGNzSUNjdFYzTS1hZ3oxUVdJRGxwSnNmQ2lrNnhpQ1d0OFVfVHRvdmkwU0VRVjdRV2t4am5RYmdodm5NMmFpb0RqcWpPLVQtcEZkTGp0a2tETDhQYW11TGhyU1ZzcTMtenQ2dVFrTUNCRVNNVWFsT1U4UkJj?oc=5)
+
+---
 
 ### [Verkühlt? Die besten Hausmittel gegen Husten, Schnupfen und Halsschmerzen](https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0xSV2R4aHlxNVpIXzFRQWQzZDNlb2VOdmpFLV9LY2JpT3dOUTd6d09Uc1JXVUZhdEktd2RWVld2djlpalhUSXFJcW9MdHdnRW4waURiSzVmdTNSb1F4ZmZ1X1BDR2NzY0tsS0szWjFLTlJkcU9wY19rQWJLbXczX1JCbzF2ZWN2Q0g0N0d4b1Zzd0s0ZFVYU2R6TktENzFMZnVCaGRGTQ?oc=5)
 

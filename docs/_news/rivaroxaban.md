@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivaroxaban. 4 vorhergesagte Indikationen."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivaroxaban?">
-<strong>Rivaroxaban</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Rivaroxaban</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivaroxaban mit de
 <li><strong>Evidenzniveau</strong>: L5</li>
 <li><strong>Vorhergesagte Indikationen (4)</strong>:<ul>
 <li>Rheumatoide Arthritis (rheumatoid arthritis)</li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 Gicht</span></li>
 <li>HIV-Infektion (HIV infectious disease)</li>
 <li>Brachydaktylie-Syndaktylie-Syndrom (brachydactyly-syndactyly syndrome)</li>
 </ul></li>
@@ -36,7 +36,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivaroxaban mit de
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### [Die Kombination von traditioneller und moderner Medizin bei der Behandlung von Gicht und Schlaganfall.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schlaganfall</span> <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
+
+---
+
+### [Bei Patienten mit Gicht kommt es aufgrund der Einnahme nicht regulierter Medikamente zu Gelenkdeformitäten und Nebennierenrindeninsuffizienz.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMk16T0ZvQ1NYaC0xNWR6WDJtTUwwMWRTNUdTeG9nZmdlZ0VWRkx5ZFlGRHVPTXpfTGdBejBNUG5ZOXIyY01JNEVkSHYwa3h1WEZDX08yOXdqYXF2cVNqM0xDVWRkMHYxQWNYYjVBYzQ0VzMwN0ZfdnphVnZ1eFRBLW1nWEJFZTJ4Q21UeDdJVjQwUTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMk16T0ZvQ1NYaC0xNWR6WDJtTUwwMWRTNUdTeG9nZmdlZ0VWRkx5ZFlGRHVPTXpfTGdBejBNUG5ZOXIyY01JNEVkSHYwa3h1WEZDX08yOXdqYXF2cVNqM0xDVWRkMHYxQWNYYjVBYzQ0VzMwN0ZfdnphVnZ1eFRBLW1nWEJFZTJ4Q21UeDdJVjQwUTA?oc=5)
+
+---
 
 ### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 

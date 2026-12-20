@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Entecavir. 9 vorhergesagte Indikationen."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Entecavir?">
-<strong>Entecavir</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Entecavir</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Entecavir mit den 
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Hepatitis C</span>
+
+<span class="news-basis">Bezug: “Hepatitis C” → vorhergesagte Indikation „hepatitis C virus infection“ (L5)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5)
+
+---
 
 ### [Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5)
 

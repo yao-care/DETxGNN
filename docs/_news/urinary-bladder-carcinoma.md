@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 10 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 14 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Blasenkrebs (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (14)
+
+### [Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse](https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5)
+
+2026-12-18
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5)
+
+---
+
+### [Moderna Inc.-Aktie: Krebsimpfstoff zeigt Signal bei Blasenkrebs - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnh3b254dk5JRXE0VWl3anI1eHNiSzhZVjdGSGdjTmJqWnRJaXdqLXd1TllYbUpTZkhNdWZmZVAtZE1XWmpwNG5IMUlPazRmbmZWOEdUN2RhQlpEWkdwRnBHMzYtQ3otcFZKVEdTWEJHYkpFQ3BnSDVsU1dmTTJ6Z184cHk2cjMyRThJSTZwNGllTkFXVWRGVDExQ1g0T2k3SlVRS2ozQ0Zyb2pPcWpzTlBvSGE2WlVJTTloMmw1d1FKQQ?oc=5)
+
+2026-12-17
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnh3b254dk5JRXE0VWl3anI1eHNiSzhZVjdGSGdjTmJqWnRJaXdqLXd1TllYbUpTZkhNdWZmZVAtZE1XWmpwNG5IMUlPazRmbmZWOEdUN2RhQlpEWkdwRnBHMzYtQ3otcFZKVEdTWEJHYkpFQ3BnSDVsU1dmTTJ6Z184cHk2cjMyRThJSTZwNGllTkFXVWRGVDExQ1g0T2k3SlVRS2ozQ0Zyb2pPcWpzTlBvSGE2WlVJTTloMmw1d1FKQQ?oc=5)
+
+---
+
+### [Merck & Co.-Aktie: Merck und Moderna melden Blasenkrebs-Signal - AD HOC NEWS](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXlNbXVudVJfWEw3ZzVaM2p2RDBpb1NoTXRzakJrRFgxS3ZHZy1DUFFjV1VSaDZlbGtqeTdsSmpSblNhVWRlMGtDOE53NU9jYWR1VGdvNHo2bEhPRURWamlCQ0lQMTY0OEJoTFFoSmdZRUl3YWJnZzdmQkF5RzQ3RC1hb29fdEZqaWJtSEdONHRObVZxMkVMLW1GQlRJcWVRLW5JeG9qQTFzbHQ2eHBnSDNqT0FSUVpKTVEtZ2h3Y0dRdWs?oc=5)
+
+2026-12-17
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXlNbXVudVJfWEw3ZzVaM2p2RDBpb1NoTXRzakJrRFgxS3ZHZy1DUFFjV1VSaDZlbGtqeTdsSmpSblNhVWRlMGtDOE53NU9jYWR1VGdvNHo2bEhPRURWamlCQ0lQMTY0OEJoTFFoSmdZRUl3YWJnZzdmQkF5RzQ3RC1hb29fdEZqaWJtSEdONHRObVZxMkVMLW1GQlRJcWVRLW5JeG9qQTFzbHQ2eHBnSDNqT0FSUVpKTVEtZ2h3Y0dRdWs?oc=5)
+
+---
+
+### [Moderna Aktie: Blasenkrebs-Signal für Krebsvakzin](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkVIWkpQQWZWS2F2QUF1aks3NFY3YktONUZteUVCSWRKZ3FIWjg0bjVweHJuSjhwNFRTNjdqRUZCbXpsa1Fmekpxa3MxYU13NjVtMkotQ1hWcDJMUlItcHBaUnJlczNkMVpyQzA2OGFJblNiLTFuQ2QyY3gzbldwU05jd2NmYjg?oc=5)
+
+2026-12-17
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkVIWkpQQWZWS2F2QUF1aks3NFY3YktONUZteUVCSWRKZ3FIWjg0bjVweHJuSjhwNFRTNjdqRUZCbXpsa1Fmekpxa3MxYU13NjVtMkotQ1hWcDJMUlItcHBaUnJlczNkMVpyQzA2OGFJblNiLTFuQ2QyY3gzbldwU05jd2NmYjg?oc=5)
+
+---
 
 ### [Johnson & Johnson Aktie: Blasenkrebs-Implantat schlägt Chemo - AD HOC NEWS](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM2h3SW5KbnBCczJQRVNIVURvR2hoRzJGSDB0SzlTQlpIVlYtLWEtc3FnMXV5M0FWWWoxa01Hbjc3UkpoV240QTJHelk4ZGhNcFdxcTVsd1RLaUZpRDZwVHd3N2dzdGtHZnNrT3hIVkl2U3hlQ2EyTmR2NTB6Z1dLdHBVNFNZZVVEaXhDU2p1NnZiM2FBaHh4dU9OU3VzTXB6Q0o4d05QUW5BYzh6a0V0QlZzZktIYVdNVzN2enFJZFU5Wml3VGtHb25n?oc=5)
 

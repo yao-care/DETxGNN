@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 4 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 11 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Demenz (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (11)
+
+### [Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
+
+2026-12-18
+
+Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
+
+---
+
+### [Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5)
+
+2026-12-16
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5)
+
+---
+
+### [Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5)
+
+2026-12-16
+
+Quelle: [Geo.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5)
+
+---
+
+### [Glaukom und Demenz: Metaanalyse findet 21 Prozent höheres Risiko - AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
+
+2026-12-15
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
+
+---
+
+### [Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
+
+2026-12-15
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
+
+---
+
+### [Big Pharma im Alzheimer-Wettlauf: Leqembi verzögert, aber heilt nicht](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzRCVUs0T1oxa2pPanpsQ2FQTXlyekNaWG43RGk3Qkc2MUx4SkNxVmduZzlVUXMzS0ZldWotRGZfN2s1eXQ2ckttN1d4NFVTUFllYlNlRVNCUl9valp3aGRXQnAtYTN6dmNPSGN1dUxkSWU1VVFiSXRNQU1yRVpveldyc3lkQkZrdFYtaEN0a2UxRGhKd1E?oc=5)
+
+2026-12-15
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzRCVUs0T1oxa2pPanpsQ2FQTXlyekNaWG43RGk3Qkc2MUx4SkNxVmduZzlVUXMzS0ZldWotRGZfN2s1eXQ2ckttN1d4NFVTUFllYlNlRVNCUl9valp3aGRXQnAtYTN6dmNPSGN1dUxkSWU1VVFiSXRNQU1yRVpveldyc3lkQkZrdFYtaEN0a2UxRGhKd1E?oc=5)
+
+---
+
+### [Gesundheit: Wie wird eine Demenz-Diagnose gestellt?](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
+
+2026-12-11
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
+
+---
 
 ### [CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5)
 

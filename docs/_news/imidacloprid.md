@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Imidacloprid. 9 vorhergesagte Indikationen."
 permalink: /news/imidacloprid/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Imidacloprid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Imidacloprid?">
-<strong>Imidacloprid</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Imidacloprid</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Imidacloprid mit d
 <p><a href="{{ '/drugs/imidacloprid/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (4)
+
+### [Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Reizdarm</span>
+
+<span class="news-basis">Bezug: “Reizdarm” → vorhergesagte Indikation „Reizdarmsyndrom (irritable bowel syndrome)“ (L5)</span>
+
+Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5)
+
+---
+
+### [Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Reizdarm</span>
+
+<span class="news-basis">Bezug: “Reizdarm” → vorhergesagte Indikation „Reizdarmsyndrom (irritable bowel syndrome)“ (L5)</span>
+
+Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5)
+
+---
 
 ### [Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5)
 

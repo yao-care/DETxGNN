@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rotigotine. 10 vorhergesagte Indikationen."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rotigotine?">
-<strong>Rotigotine</strong> hat derzeit <strong>41 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Rotigotine</strong> hat derzeit <strong>44 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotine mit den
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (41)
+## Verwandte Nachrichten (44)
+
+### [Die Schizophrenie des Interventionisten Howard Lutnick](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [Börsen-Zeitung](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5)
+
+---
+
+### [Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein](https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [Tagesspiegel](https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5)
+
+---
 
 ### [ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5)
 
@@ -141,6 +161,16 @@ Quelle: [LVZ - Leipziger Volkszeitung](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [Mittelbayerische Zeitung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUlSSnBoZXU3RUNxZUZlOF9XS1hVSk0wUHZvTzlROGpUOFBUNy1GZHlyOFFkbF9HU2liRGt2anZiMzdPUkJmMlpDcUV1Yy1BWVNxdG1tLWl1LUFJMlVmbjBabDdUbUhoOUtCZ3N5cklfRmtVY2tKWG1HQjIxcVpvazNIdWNDM0s2LWVWLWFmYVZXSDltbEQ4TjAyUm43U19JZDZnT3hKVENHOGh2ajNGaGdRZTRNWDNtUW5CMWJ0bWpXUFUtWDB6UmtfUWxsWVFRNEJGMVBRSW9LeTR5Qmww?oc=5)
+
+---
+
+### [Restless Legs: Warum der Eisenwert wichtig ist](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Restless Legs</span>
+
+<span class="news-basis">Bezug: “Restless Legs” → ursprüngliche Indikation</span>
+
+Quelle: [24vita.de](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
 
 ---
 

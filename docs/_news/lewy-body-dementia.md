@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Lewy-Körper-Demenz (lewy body dementia)"
+title: "Nachrichten zu Lewy-Body-Demenz (lewy body dementia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Lewy-Körper-Demenz (lewy body dementia). 1 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Lewy-Body-Demenz (lewy body dementia). 2 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/lewy-body-dementia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
-# Nachrichten zu Lewy-Körper-Demenz (lewy body dementia)
+# Nachrichten zu Lewy-Body-Demenz (lewy body dementia)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Lewy-Körper-Demenz (lewy body dementia)?">
-<strong>Lewy-Körper-Demenz (lewy body dementia)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Lewy-Body-Demenz (lewy body dementia)?">
+<strong>Lewy-Body-Demenz (lewy body dementia)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Lewy-Körper-Demenz“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Lewy-Body-Demenz“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Lewy-Körper-Deme
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
+
+2026-12-15
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
+
+---
 
 ### [CervoMed plant Phase-2b/3-Studie bei Lewy-Körper-Demenz und kündigt Schlaganfall-Daten an](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0dpZEs5MkEtbmVldG1UYi1iN3RubjV4LXNtMjZzSlpSbmF3QU9CMTNfQlR6SXRyd1c1UllkZFpnYkVONUUtb0FuMWY2b1ZZalZCUk5FcjBMYWpSR0cxYzh2cmhuMFk3NURNTzJPODUxdGViQnZxd1AxdlF6QzhJTk5XOHQ1UmRONkpJQ1Q1UEsxUDViX2ZubFhaX1NKakRXQVZoSWRoemRrZlZpQ0xuYXg0eGFsV0hfVzVmSlNicmZBbC1NUHlJRTdwNWxNUm55X3B4clpB?oc=5)
 

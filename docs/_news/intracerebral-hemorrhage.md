@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)"
+title: "Nachrichten zu Hirnblutung (intracerebral hemorrhage)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Gehirnblutung (intracerebral hemorrhage). 7 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hirnblutung (intracerebral hemorrhage). 9 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
-# Nachrichten zu Gehirnblutung (intracerebral hemorrhage)
+# Nachrichten zu Hirnblutung (intracerebral hemorrhage)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Gehirnblutung (intracerebral hemorrhage)?">
-<strong>Gehirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Hirnblutung (intracerebral hemorrhage)?">
+<strong>Hirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gehirnblutung“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hirnblutung“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gehirnblutung“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (9)
+
+### [Beliebte Greifswalder Späti-Betreiberin erleidet Hirnblutung - ihr Lebenswerk steht vor dem Aus - Ostsee Zeitung](https://news.google.com/rss/articles/CBMiowJBVV95cUxNek5KdDlsbmNjVW9tWlRVLUZiTFBUUFlFRnpVajNROTRoR0tSSnVxVC1lQS1CRFNuMUwyY1BYbHYxN0RBRFppY2djR05IY2VMcTFCT0p2S1ZReDhndEZOc0RRWnVrQ1YySndxZVBQUVRmV3VVRE9WUEl4eEg1VGdCTmJSQmlsSWRkUzBFUS1vdGZEM0Z4X0haMWZOY0tGdEJqZEtvSVZPMUI0UERWQVM2MjZBNjZRN0VIaDVGMjVqM2RXMnRodkUxOVA5el9fZi1GS041NDQ5RXM0Sm5CbWtvVUZvdDZhcHlWbUJLbURVbTlGeFFHMEZLd3VURUpiZlhGUFZLRzNFaVJOdG11SzV3THhLOXJ0cmJGSEF5MkRMNW5QNVHSAb8CQVVfeXFMTUlwOGxzTW1mXzBHenlwRk1lUlpzSG43YmlMcnd1RVBiVDlEYzJ1Vm5VNTR0V0xvVVpxNjlJdTgtSWpwTmxFR2RadENoc3lCUFJIZDhkSW9ZNXJTUWR4Q2k4ZHdPdUxZUlBYdm40MXo1U1JIejVHQnJEYk83VFkxUFJuX1pFWmFzRXY4TXk5QURXMU05dlRjRjJhcmwzaVctYllmVEVMQU5qTUV1c2ZUdkdOWllTNVprMERyMUU1Uzl1NFJuUkpKVzRuRndXbFZpWmY1LWIwWkFPWDBQRXNMYWFPTF9NLVVWUUFNN3otak9EeEIzbDdYbkVxd3IyNmdiRmtQNDNsdFlDYjVrOGNEMUtQZHJhc3RZN21FeGpzQk9aRk4wbkY5Q25JcUQ4WnQ2MURxVnY3WFZhMTRrNzAyVQ?oc=5)
+
+2026-12-16
+
+Quelle: [Ostsee Zeitung](https://news.google.com/rss/articles/CBMiowJBVV95cUxNek5KdDlsbmNjVW9tWlRVLUZiTFBUUFlFRnpVajNROTRoR0tSSnVxVC1lQS1CRFNuMUwyY1BYbHYxN0RBRFppY2djR05IY2VMcTFCT0p2S1ZReDhndEZOc0RRWnVrQ1YySndxZVBQUVRmV3VVRE9WUEl4eEg1VGdCTmJSQmlsSWRkUzBFUS1vdGZEM0Z4X0haMWZOY0tGdEJqZEtvSVZPMUI0UERWQVM2MjZBNjZRN0VIaDVGMjVqM2RXMnRodkUxOVA5el9fZi1GS041NDQ5RXM0Sm5CbWtvVUZvdDZhcHlWbUJLbURVbTlGeFFHMEZLd3VURUpiZlhGUFZLRzNFaVJOdG11SzV3THhLOXJ0cmJGSEF5MkRMNW5QNVHSAb8CQVVfeXFMTUlwOGxzTW1mXzBHenlwRk1lUlpzSG43YmlMcnd1RVBiVDlEYzJ1Vm5VNTR0V0xvVVpxNjlJdTgtSWpwTmxFR2RadENoc3lCUFJIZDhkSW9ZNXJTUWR4Q2k4ZHdPdUxZUlBYdm40MXo1U1JIejVHQnJEYk83VFkxUFJuX1pFWmFzRXY4TXk5QURXMU05dlRjRjJhcmwzaVctYllmVEVMQU5qTUV1c2ZUdkdOWllTNVprMERyMUU1Uzl1NFJuUkpKVzRuRndXbFZpWmY1LWIwWkFPWDBQRXNMYWFPTF9NLVVWUUFNN3otak9EeEIzbDdYbkVxd3IyNmdiRmtQNDNsdFlDYjVrOGNEMUtQZHJhc3RZN21FeGpzQk9aRk4wbkY5Q25JcUQ4WnQ2MURxVnY3WFZhMTRrNzAyVQ?oc=5)
+
+---
+
+### [Spontane intrazerebrale Blutung: Blutdruck unabhängig vom Ausgangsdruck senken - Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1lubVd4dnVmdUlQX3p5a0NJUFlVV2F4SjZ1M1lRMUJNd1pDOGRaRjFRbkEzVzhjcmNLeDF3TGkxMWlBUFVhV3NmRkJSX0N4XzcyZXlWODJ2eWVOSVZGbklzVlNrbWhGZ3hSOFdQYUxlTzlNSkhvY1hkdEFoaFJiVEhNUldrWVRHWXJaVDZrNmpBU3hIVWJGMW41UFh0YkxGN1dCNlhfTExjM281OTJJM0lYWU52OXc?oc=5)
+
+2026-12-14
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1lubVd4dnVmdUlQX3p5a0NJUFlVV2F4SjZ1M1lRMUJNd1pDOGRaRjFRbkEzVzhjcmNLeDF3TGkxMWlBUFVhV3NmRkJSX0N4XzcyZXlWODJ2eWVOSVZGbklzVlNrbWhGZ3hSOFdQYUxlTzlNSkhvY1hkdEFoaFJiVEhNUldrWVRHWXJaVDZrNmpBU3hIVWJGMW41UFh0YkxGN1dCNlhfTExjM281OTJJM0lYWU52OXc?oc=5)
+
+---
 
 ### [Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Übergewicht (obesity)"
+title: "Nachrichten zu Adipositas (obesity)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Übergewicht (obesity). 1 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Adipositas (obesity). 2 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/obesity/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 ---
 
-# Nachrichten zu Übergewicht (obesity)
+# Nachrichten zu Adipositas (obesity)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Übergewicht (obesity)?">
-<strong>Übergewicht (obesity)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Adipositas (obesity)?">
+<strong>Adipositas (obesity)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Übergewicht“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Adipositas“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Übergewicht“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Alkoholabhängigkeit: Semaglutid senkt Konsum bei Adipositas](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFlqZ3hLd2xhSUNfVG9HOG1fbzdXbEkxWEFLdWVZTWlvM05LS1k5V1NQbGtRTTA0YThqMUlQWW8teWp5dURwYTFocmxzLWNEWUtkQXFuMllseVlSSzZWdnpEdGstNHVJaEQ4UUphTGY1WVVJZnZXV19qYXFmc0NFcE0yRnl1ZGFVQU9MWGkwTERlclpTWjZwOFZMWlNEX2FKTzZOU0QzTEpZU1hWbmMzTldIMXZTM3U4MHc?oc=5)
+
+2026-12-14
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFlqZ3hLd2xhSUNfVG9HOG1fbzdXbEkxWEFLdWVZTWlvM05LS1k5V1NQbGtRTTA0YThqMUlQWW8teWp5dURwYTFocmxzLWNEWUtkQXFuMllseVlSSzZWdnpEdGstNHVJaEQ4UUphTGY1WVVJZnZXV19qYXFmc0NFcE0yRnl1ZGFVQU9MWGkwTERlclpTWjZwOFZMWlNEX2FKTzZOU0QzTEpZU1hWbmMzTldIMXZTM3U4MHc?oc=5)
+
+---
 
 ### [Neue EPI-O-Daten zeigen gesundheitliche Folgen schon bei Übergewicht / Von wegen, "nur ein paar Pfunde zuviel"](https://news.google.com/rss/articles/CBMid0FVX3lxTE9weGJxQk1ZWElETE1hRWp1MjRVR3lkZmpoSmJFT0NCeFV2a0RJekoxSmNtTW1RazJ0WW1nSU1zRUllSVdFQm5lT3RvOTJxNGdPeGtaM3h6RlhQWXRaTmFFcFRrLVZ0cmVnRnMyLVZVSzZZRW9sNThv0gF8QVVfeXFMTVB2YU1aaGtZZlVpZGNianMxSU9VcUtPcWxwTEFlWE93RGR6b083anYzalNmbTZqLWJiTjluSnhlNEt1VjNZZDlpYVg2eXNiZ1p3S2NkaXN1aWFJV05fejEyRHN5NE1KVUtFZnV3cXVndkxJcnBXd2ZWSF8xbw?oc=5)
 

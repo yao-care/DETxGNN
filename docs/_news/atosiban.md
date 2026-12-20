@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Atosiban. 10 vorhergesagte Indikationen."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Atosiban?">
-<strong>Atosiban</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Atosiban</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Atosiban mit den n
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (9)
+
+### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
+
+---
+
+### [Absci-Aktie: H.C. Wainwright bekräftigt Kaufempfehlung nach Daten zu Haarausfall-Kandidat ABS-201 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2s1UmREX1ZoajRXTy12TDVjckVCQjVUSEh0X3g1YW1mWjBwWmZkbDFudTc1WXZVZktNbWZaZ1Z2ZktrblRXTlRhZjBGQldPNXl4a2h6REVXbmtXdHdLa1hNVWRTazVNYmNXTGRFX1ZuRUhUM0VmeUpjVkdqalh0TTRFOW8yWUVGb05YX1EzTEp0Ti1LV1BmT0N0SExHSEJRWFA4NmFJZ0NPXzh5RDFtd3NHdjhGaE9Lc2RvUVpXZEp2WkEtbFVLQjlISFRGcHh2ZERwTnZHZDdiLWNYamw4QnFEVHk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2s1UmREX1ZoajRXTy12TDVjckVCQjVUSEh0X3g1YW1mWjBwWmZkbDFudTc1WXZVZktNbWZaZ1Z2ZktrblRXTlRhZjBGQldPNXl4a2h6REVXbmtXdHdLa1hNVWRTazVNYmNXTGRFX1ZuRUhUM0VmeUpjVkdqalh0TTRFOW8yWUVGb05YX1EzTEp0Ti1LV1BmT0N0SExHSEJRWFA4NmFJZ0NPXzh5RDFtd3NHdjhGaE9Lc2RvUVpXZEp2WkEtbFVLQjlISFRGcHh2ZERwTnZHZDdiLWNYamw4QnFEVHk?oc=5)
+
+---
+
+### [Absci: BTIG hebt Kursziel nach Studiendaten zu Haarausfall auf 19 US-Dollar an - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS15bGJEbDNhdlFjSHM3Z3VGRXBjaWdad1VNOU1QbVRkUWlkTC1XazJJck4tR3lieFlKOW5qTEtRUGR5RnNTWHRHTVFDSmFHdXNycUp3N21QbmVRVmhPZjBaVFhKWGk1Z0FaNzNncGg0Q1pRQkJ5TnloeThNa3lSd3dfY1lpdmU3X2lHZEx2OV9xVFRiVUYxamUwNDRJU0FGZ3pWNWRNR0g0ekFub1ZYbFhRVDEtNzhWNktJcV8xTWFUY3Rkam10MnhnYzA5dUdh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS15bGJEbDNhdlFjSHM3Z3VGRXBjaWdad1VNOU1QbVRkUWlkTC1XazJJck4tR3lieFlKOW5qTEtRUGR5RnNTWHRHTVFDSmFHdXNycUp3N21QbmVRVmhPZjBaVFhKWGk1Z0FaNzNncGg0Q1pRQkJ5TnloeThNa3lSd3dfY1lpdmU3X2lHZEx2OV9xVFRiVUYxamUwNDRJU0FGZ3pWNWRNR0g0ekFub1ZYbFhRVDEtNzhWNktJcV8xTWFUY3Rkam10MnhnYzA5dUdh?oc=5)
+
+---
+
+### [Absci-Aktie stürzt nach Haarausfall-Studie um 40 Prozent ab](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVS1iSGxoNTRSZHVSLWpPVEZzUU5yYU4yRjN5NGF0UkNkLXNwVzBaWExkeFpGdkptY2R4a0FtSENvTEFuY1ZybXczRmgzcWNYd19oWURsRGQzajJESlg3Rk5HekZzdmFHRVBRcHZoYzZXeEM3Wi1FNUtkZnZKREtqTnBxUENXRlZOeFRV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVS1iSGxoNTRSZHVSLWpPVEZzUU5yYU4yRjN5NGF0UkNkLXNwVzBaWExkeFpGdkptY2R4a0FtSENvTEFuY1ZybXczRmgzcWNYd19oWURsRGQzajJESlg3Rk5HekZzdmFHRVBRcHZoYzZXeEM3Wi1FNUtkZnZKREtqTnBxUENXRlZOeFRV?oc=5)
+
+---
 
 ### [Haare: Das Einzige, was wirklich gegen Haarausfall hilft, ist die Kastration](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFfd2s0OUswZ29saHVmczFMY3BuZ3dHOUdXQ2cxbUUyU0JnQXo0ZzRySWJFQVZvbm50UUs4WHRndkpycExYam53a2FwR002X0xoenpqVkVaSHljWTNjZ2FkbVBkQ3hsOUlpLXoyVU56T1FsRVNzb2NQUnJlNjRjcV85TDh4OU9ILXNmMzhlcGZDbEk0b2RQUTQ5cWdqb2ZEMDdYWmVlQ2JQT0hzUFpvM0t4Uk5xNDVFTUY3RFI0bks3N0drcUFjYnR6Uk5RSW8?oc=5)
 

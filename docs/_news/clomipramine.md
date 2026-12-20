@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clomipramine. 8 vorhergesagte Indikationen."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Clomipramine?">
-<strong>Clomipramine</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Clomipramine</strong> hat derzeit <strong>38 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clomipramine mit d
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (34)
+## Verwandte Nachrichten (38)
+
+### [Wenn Panik das Leben bestimmt: Immer mehr Hessen leiden an Angststörungen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUVMeTdPLTE2N2ZMSVRibl9RS3drS1YxN21BeDhZcXpYOXZwLVl3a01BVHhZRWltS1l0RlpKeFVqOENfX2JDclFGSVNFMmZldFZnTlZSODRLMDdSUVNCeDFzRHNzOWE3bW5MYkhBMXZWekpzUFVYV1pxZnF1dk1LLUw5cGpWTElzSGo3R2Qtb2llTHM5NWpRd1VMYU5RaHZ1bnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Angststörungen</span>
+
+<span class="news-basis">Bezug: “Angststörungen” → vorhergesagte Indikation „Angststörung (anxiety disorder)“ (L1)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTUVMeTdPLTE2N2ZMSVRibl9RS3drS1YxN21BeDhZcXpYOXZwLVl3a01BVHhZRWltS1l0RlpKeFVqOENfX2JDclFGSVNFMmZldFZnTlZSODRLMDdSUVNCeDFzRHNzOWE3bW5MYkhBMXZWekpzUFVYV1pxZnF1dk1LLUw5cGpWTElzSGo3R2Qtb2llTHM5NWpRd1VMYU5RaHZ1bnc?oc=5)
+
+---
 
 ### [ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5)
 
@@ -69,6 +79,16 @@ Quelle: [DIE ZEIT](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNK
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [Deutschlandfunk Nova](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkptYTM1bnBJdlJtLUxRZFFwaHp6RTZDc1huQVV5S29rWUVTNnk5cW5PenQyWVdNZXdlSTZHZUdEOUIwMDdyX1BlSXlMT3YxamFjR1VjUXluUHYyY3RtZ0FmREJXUjdMVkh4UzhTWWhySHp3a1Y3c2ZTVnRzbmdMSm45b0FrSjU2VEZ5V29sazQzNWhvbDNn?oc=5)
+
+---
+
+### [Hilfe für Menschen mit Angststörungen: Wahrendorff bietet besonderes Wohnangebot](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdUNIY242aG5VNU5kU3dNSXFSWHRMZkNIMUEyVUw5bUJNUjZMSjN1WFVLQS1ZUncwWTZhM29QMTFNVFFhNXhSYzVvOFBWbm4xNEZMby1nbVM1eEdvZUpFT0o3WmNNcHlyenlhQ2N2U3J0dnRoR09tclhlWEpxaWhfdW42OGZtZUwxXzdQenpmdnd4bUJCNWFLTXBsRUpWZ3pfMEgzQ2JqUEFIZUVIcEJ4MnFCNi00TmZUU2ZUbllMeVM0RzZUWGViR2U0UVEwVEtoc0piTzZrOUt3Qkx4SWIzZWFSc9IB_wFBVV95cUxNb1VmUEhjVVU2WVJvMm9WQlhIajM1SXBTX19zQXFlVHBzSFo3aGhsaDl1UWlzU3ZYSDhIeXlydi1Wc3RnYXlQbzRpeHk5N2Z5cTMtSXR0Q242RmItbUhReFNwSkxYaU44Ujd1ZUJzd3A2UVBDcEtNXzZPUUpKVzhTUkRLRHFRaVpyQzg2ZTVydUs2ZzdqenRuSXg4aXZjanNZZDBhbmxEMmc1LVN6UGZyRzlCbEphZnI1WTg1TUV5VjJiU0JxV2kzNVA1M3IxNUhYX3NreFV2MkdUbnAtZHExREljUlVmalFmdXg3UG9wUVFETjNicmpXMDhwWk1ZU3M?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Angststörungen</span>
+
+<span class="news-basis">Bezug: “Angststörungen” → vorhergesagte Indikation „Angststörung (anxiety disorder)“ (L1)</span>
+
+Quelle: [HAZ](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdUNIY242aG5VNU5kU3dNSXFSWHRMZkNIMUEyVUw5bUJNUjZMSjN1WFVLQS1ZUncwWTZhM29QMTFNVFFhNXhSYzVvOFBWbm4xNEZMby1nbVM1eEdvZUpFT0o3WmNNcHlyenlhQ2N2U3J0dnRoR09tclhlWEpxaWhfdW42OGZtZUwxXzdQenpmdnd4bUJCNWFLTXBsRUpWZ3pfMEgzQ2JqUEFIZUVIcEJ4MnFCNi00TmZUU2ZUbllMeVM0RzZUWGViR2U0UVEwVEtoc0piTzZrOUt3Qkx4SWIzZWFSc9IB_wFBVV95cUxNb1VmUEhjVVU2WVJvMm9WQlhIajM1SXBTX19zQXFlVHBzSFo3aGhsaDl1UWlzU3ZYSDhIeXlydi1Wc3RnYXlQbzRpeHk5N2Z5cTMtSXR0Q242RmItbUhReFNwSkxYaU44Ujd1ZUJzd3A2UVBDcEtNXzZPUUpKVzhTUkRLRHFRaVpyQzg2ZTVydUs2ZzdqenRuSXg4aXZjanNZZDBhbmxEMmc1LVN6UGZyRzlCbEphZnI1WTg1TUV5VjJiU0JxV2kzNVA1M3IxNUhYX3NreFV2MkdUbnAtZHExREljUlVmalFmdXg3UG9wUVFETjNicmpXMDhwWk1ZU3M?oc=5)
 
 ---
 
@@ -142,6 +162,16 @@ Quelle: [Mittelbayerische Zeitung](https://news.google.com/rss/articles/CBMi3wFB
 
 ---
 
+### [Angststörungen lassen das Gehirn junger Menschen älter wirken - Forschung und Wissen](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUk5NVGU4c3JjaVZKYXhabmQ3cnZzZEdMWndYa3k4TXc1SGlJUThJdUlxOEw2UlFjU2hyQkdWZllZcFptbFlwY1VILWlTMmlOcWhEZ09zODU0RkZSOVFJUjhvd044ZUJGSFlnNEhfaFBkOVRRNkJWRjJoSS1CSzJCQzQ4dHRCRkFjV1h3TzA5NnB3SURmSUVuRmt3SFNFRDFZc3FUVHE2VVEzWWxpa0FMWGJNOVNzWU16bFQ1eEVUb1RMUmFzQkFoUWtEc0lnZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Angststörungen</span>
+
+<span class="news-basis">Bezug: “Angststörungen” → vorhergesagte Indikation „Angststörung (anxiety disorder)“ (L1)</span>
+
+Quelle: [Forschung und Wissen](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUk5NVGU4c3JjaVZKYXhabmQ3cnZzZEdMWndYa3k4TXc1SGlJUThJdUlxOEw2UlFjU2hyQkdWZllZcFptbFlwY1VILWlTMmlOcWhEZ09zODU0RkZSOVFJUjhvd044ZUJGSFlnNEhfaFBkOVRRNkJWRjJoSS1CSzJCQzQ4dHRCRkFjV1h3TzA5NnB3SURmSUVuRmt3SFNFRDFZc3FUVHE2VVEzWWxpa0FMWGJNOVNzWU16bFQ1eEVUb1RMUmFzQkFoUWtEc0lnZw?oc=5)
+
+---
+
 ### [Vortrag zu ADHS und Autismus - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVN0ZGU3T3RBNUIwS3MzNV9FYU96UzNxODlNbFRJRUlaRm9ia0d0OWQzMEl5QzJqY3RuMzRCS2N3Q1VKWEhMOGRacmgxSW1lcFFTM01lc1pGZnZFMm5SN2ZNV1NpSUJfTzFPbE0yUnFtUm9XN3UydEE5aGVrNDVlVl9MTFhCSWV2TFI1UA?oc=5)
 
 2026-12-08 <span class="news-indication-tag">ADHS</span>
@@ -149,6 +179,16 @@ Quelle: [Mittelbayerische Zeitung](https://news.google.com/rss/articles/CBMi3wFB
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVN0ZGU3T3RBNUIwS3MzNV9FYU96UzNxODlNbFRJRUlaRm9ia0d0OWQzMEl5QzJqY3RuMzRCS2N3Q1VKWEhMOGRacmgxSW1lcFFTM01lc1pGZnZFMm5SN2ZNV1NpSUJfTzFPbE0yUnFtUm9XN3UydEE5aGVrNDVlVl9MTFhCSWV2TFI1UA?oc=5)
+
+---
+
+### [Agoraphobie: Wer der Angst ausweicht, macht sie auf Dauer stärker - Apotheken Umschau](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVZMNXNFZE5rRVJPdS1XZTFmUGJRRTZWRnhFMFZhWENBd1AwQlYwMVphaGN6SlNTdGVpRnAzVTFuR2J1aXkyNEV1TjBrSGxHLVIyeEhkUFZDMFlkLXZpdHFvQjh0MHV6b0tvYnNOR0tqODBDSTk0YVE3dWF5QUpmMU1vdjBqRUk4TWZ0TzQtQmJsZXQwTnhXMFlKNzlOZjJRVGt5T3NuZTBOVjN3MVVnSUg1WVBGWS1pcmh4dDZIN1BzYUxiNGlJcVh5RENNZzBSWGw4aHJ6UHp4Ukp1cnZCam5XOA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Agoraphobie</span>
+
+<span class="news-basis">Bezug: “Agoraphobie” → vorhergesagte Indikation „Agoraphobie (agoraphobia)“ (L5)</span>
+
+Quelle: [Apotheken Umschau](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVZMNXNFZE5rRVJPdS1XZTFmUGJRRTZWRnhFMFZhWENBd1AwQlYwMVphaGN6SlNTdGVpRnAzVTFuR2J1aXkyNEV1TjBrSGxHLVIyeEhkUFZDMFlkLXZpdHFvQjh0MHV6b0tvYnNOR0tqODBDSTk0YVE3dWF5QUpmMU1vdjBqRUk4TWZ0TzQtQmJsZXQwTnhXMFlKNzlOZjJRVGt5T3NuZTBOVjN3MVVnSUg1WVBGWS1pcmh4dDZIN1BzYUxiNGlJcVh5RENNZzBSWGw4aHJ6UHp4Ukp1cnZCam5XOA?oc=5)
 
 ---
 

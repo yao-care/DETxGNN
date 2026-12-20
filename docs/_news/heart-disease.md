@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Herzinsuffizienz (heart disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 10 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 14 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Herzinsuffizienz (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzinsuffizienz (heart disease)?">
-<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,39 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzinsuffizienz�
 </ul>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (14)
+
+### [Langfristige Melatonin-Einnahme ist mit einem höheren Risiko für Herzinsuffizienz verbunden. - Gazeta Express](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0hLY3JwY0VVOVRaM3NHYUdXdHhpdTBzY09fZVo1T2FuZm50OWpkMWI5YXE2N1RWRjBNYUtXenpKRUpSVlYxRi1wcDdPT2ZCNmd0T3pyNFJlOExCa1dLOU81UUhtUzlXREdqa1JhZEZHcVdXVTR6Z0Qwby1uLXNZY2wxc0FVNjh4TWpPVmZId1NDVVJtekVnNkRxTHJHZjBnV0FBeXJsZ0VZNFZJQ08xYS1GQW1TcXNsWnBLZ2VnWDZBdzl5NHkzdUgzeWpwZGJqRE9HcUpSQQ?oc=5)
+
+2026-12-16
+
+Quelle: [Gazeta Express](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0hLY3JwY0VVOVRaM3NHYUdXdHhpdTBzY09fZVo1T2FuZm50OWpkMWI5YXE2N1RWRjBNYUtXenpKRUpSVlYxRi1wcDdPT2ZCNmd0T3pyNFJlOExCa1dLOU81UUhtUzlXREdqa1JhZEZHcVdXVTR6Z0Qwby1uLXNZY2wxc0FVNjh4TWpPVmZId1NDVVJtekVnNkRxTHJHZjBnV0FBeXJsZ0VZNFZJQ08xYS1GQW1TcXNsWnBLZ2VnWDZBdzl5NHkzdUgzeWpwZGJqRE9HcUpSQQ?oc=5)
+
+---
+
+### [Wiener Neustadt: Neue Diagnostik für seltene Herzerkrankung - WN24 Wiener Neustadt News](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkk5ekRCZWU2VlMwZFFwdnJDR3J3bGtKclNWZlpYUnZMWWFzYnE1X0IwQnd1NFphaHEyZEJ6enUxUUpQcnQwMEpsU0FUY3YzVzZFZmtPUkRldzlkelVfbWpZS2s3RGY2Y3lpT3dFajVMSlo0dnFNUjJZWlk1MWRWNDZJTXN1LTR1UmM0WjNIRFFPVHdNVllvWmkxbEY2dw?oc=5)
+
+2026-12-16
+
+Quelle: [WN24 Wiener Neustadt News](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkk5ekRCZWU2VlMwZFFwdnJDR3J3bGtKclNWZlpYUnZMWWFzYnE1X0IwQnd1NFphaHEyZEJ6enUxUUpQcnQwMEpsU0FUY3YzVzZFZmtPUkRldzlkelVfbWpZS2s3RGY2Y3lpT3dFajVMSlo0dnFNUjJZWlk1MWRWNDZJTXN1LTR1UmM0WjNIRFFPVHdNVllvWmkxbEY2dw?oc=5)
+
+---
+
+### [Beliebtes Schlafmittel: Langzeit-Einnahme von Melatonin verdoppelt fast Risiko für Herzinsuffizienz - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMipAFBVV95cUxON2pMWDV4TUNJTVU5Wjl4a1JsTTVhMDkxUFh2SFZXcnluMm1GeGhRa2pzU0UtRldWLWpFTGdQTmNzVm1rSlJSWFNEcWtMTUV2OGcwM082bVJWakFsbHkzYnQyaFVXaXpMT3JtcjBhQnpCaGNsb3RNNS1lLWVFc3Z4VFB4Qlo4bXAyNkRiakRFRmRsaDViakl4V2EwcGNUUVhHc24tbA?oc=5)
+
+2026-12-15
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMipAFBVV95cUxON2pMWDV4TUNJTVU5Wjl4a1JsTTVhMDkxUFh2SFZXcnluMm1GeGhRa2pzU0UtRldWLWpFTGdQTmNzVm1rSlJSWFNEcWtMTUV2OGcwM082bVJWakFsbHkzYnQyaFVXaXpMT3JtcjBhQnpCaGNsb3RNNS1lLWVFc3Z4VFB4Qlo4bXAyNkRiakRFRmRsaDViakl4V2EwcGNUUVhHc24tbA?oc=5)
+
+---
+
+### [Transkatheter-Herzklappenersatz rettet 73-jährigen Mann mit schwerer Herzkrankheit.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUJ3bU56ZlJEQWpyenpJV2dUTFgxUERybkZLd1ptallPdEhsTXI0Y3IwMTZPanl2NlpUbDFuYTQ4dncta1ZvckR1QzlBY1hIYkNmMVVBZzJTUDlKSzJWX29wQUVVR2d2NGpzeVFfTm5MbFZyMWE5YzFaNlZkRkNyU0hMMmVIdDBCNVE?oc=5)
+
+2026-12-14
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUJ3bU56ZlJEQWpyenpJV2dUTFgxUERybkZLd1ptallPdEhsTXI0Y3IwMTZPanl2NlpUbDFuYTQ4dncta1ZvckR1QzlBY1hIYkNmMVVBZzJTUDlKSzJWX29wQUVVR2d2NGpzeVFfTm5MbFZyMWE5YzFaNlZkRkNyU0hMMmVIdDBCNVE?oc=5)
+
+---
 
 ### [Nach nur zwei Tagen mit Fieber und Husten entwickelte die Frau eine schwere Herzinsuffizienz mit schlechter Prognose.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDZoOFhXbUswWS1Bd19BZUl3SUZSazV1MVJtTzVoVFoteVVVZFROYTNKVGpVVUROOVQ4U21IbG00RW9MaUxKYnZYSVJrdGxBaWxFMk1VWDR6b0hHZ05zRDZaR01meWg5VklHeHBYLVN5N0JzS1BqRXNsZ2k2aWo5SXNCdy1JMkdjN2VSelFlc1MyeG42S2lJ?oc=5)
 
