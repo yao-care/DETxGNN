@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Carfilzomib
@@ -38,6 +38,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carfilzomib mit de
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Krebsliga verlässt Onkologie-Dachverband](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Blick](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+---
 
 ### [Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5)
 
@@ -526,16 +536,6 @@ Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYR
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
-
----
-
-### [Blaulicht gegen Tumor-DNA: Photocure-Aktie nach US-Urologiekongress gefragt Neue Studiendaten](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
 
 ---
 

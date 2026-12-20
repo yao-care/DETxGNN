@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Mercaptopurine. 8 vorhergesagte Indikationen."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Mercaptopurine
@@ -41,6 +41,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Mercaptopurine mit
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Krebsliga verlässt Onkologie-Dachverband](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L3)</span>
+
+Quelle: [Blick](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+---
 
 ### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
 
@@ -529,16 +539,6 @@ Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtY
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L3)</span>
 
 Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5)
-
----
-
-### [Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L3)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
 
 ---
 

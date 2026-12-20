@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu sinusitis"
+title: "Nachrichten zu Nebenhöhlenentzündung (sinusitis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu sinusitis. 1 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Nebenhöhlenentzündung (sinusitis). 2 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-20
 ---
 
-# Nachrichten zu sinusitis
+# Nachrichten zu Nebenhöhlenentzündung (sinusitis)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu sinusitis?">
-<strong>sinusitis</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Nebenhöhlenentzündung (sinusitis)?">
+<strong>Nebenhöhlenentzündung (sinusitis)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „sinusitis“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Nebenhöhlenentzündung“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „sinusitis“ und 
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Nebenhöhlenentzündung: «Es werden viel zu schnell Antibiotika verschrieben»](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZKVzZFc2RDUjRUUXlKZGRxdi1EamhPc3FJR0NYaTF2WmZDM1RuVTU4NDA2TFpsRFBlVEFuZ3F2aThaMzBVdFZwSHI3Ny1QSFVBWHdzWHdtYlY3SloxSzl2UldPMVdRRG5WUG92enlnbnRtb2EtYmphSE9DWUlvdEM4SW5xRDdnNFBDYWg0dG9iNmQyWm9HR3B2NUEwRS04QzdOemVta3VpOGZoZ29fTVJDbWtoZw?oc=5)
+
+2026-12-19
+
+Quelle: [ajour](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZKVzZFc2RDUjRUUXlKZGRxdi1EamhPc3FJR0NYaTF2WmZDM1RuVTU4NDA2TFpsRFBlVEFuZ3F2aThaMzBVdFZwSHI3Ny1QSFVBWHdzWHdtYlY3SloxSzl2UldPMVdRRG5WUG92enlnbnRtb2EtYmphSE9DWUlvdEM4SW5xRDdnNFBDYWg0dG9iNmQyWm9HR3B2NUEwRS04QzdOemVta3VpOGZoZ29fTVJDbWtoZw?oc=5)
+
+---
 
 ### [Das Risiko der Antibiotikaresistenz aufgrund häufiger Gewohnheiten bei Sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVNnOERGYWt0RWRlajFVcDJkVE9qdzNoTjdZcXRoanEyU0NRTWlZLTFMc3dWNFJudTR1MzdZLXlfSERaUFh3eFpXaU9RaDB2ZFQwVzVxLUFrcmV3dmF4RWxzVHczd3dTOU4xeEM2UmhiOFl5ZEs2a2E0M1FfNFhYNFItckZVYzZTNk90empsTFk4cElD?oc=5)
 

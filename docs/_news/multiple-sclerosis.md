@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Multiple Sklerose (multiple sclerosis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Multiple Sklerose (multiple sclerosis). 3 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Multiple Sklerose (multiple sclerosis). 5 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Multiple Sklerose (multiple sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Multiple Sklerose (multiple sclerosis)?">
-<strong>Multiple Sklerose (multiple sclerosis)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Multiple Sklerose (multiple sclerosis)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Multiple Sklerose
 </ul>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (5)
+
+### [„Multiple Sklerose – Stärke hat viele Gesichter“: Das Motto für den Welt-MS-Tag 2027 steht fest - Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/articles/CBMiywFBVV95cUxOalN6WWFNNWVnOUdOay1QMWdjWlk0QzNQQkJ3OGZJZlluZ2V5cU5YcGRSN1JBcFpfLTZ1Y1NWRHlRaldMaGlYWVlRY0Q4cUdIQVhyVW1IMGU1NFZkeFF0WlB3MzNaZVcyZk5uSzN2UER1bXFVSnQ0enNXU0FUWlNwbVYwOGVRUjhXWVd2TTVJQi1ubF9PV1djOHNJYnFUUXExMUxMNDN3eFlIeFhtZXJQbEdPNTBHeHljdW1jT0RNb2N0ampNbEtRdlhYbw?oc=5)
+
+2026-12-18
+
+Quelle: [Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/articles/CBMiywFBVV95cUxOalN6WWFNNWVnOUdOay1QMWdjWlk0QzNQQkJ3OGZJZlluZ2V5cU5YcGRSN1JBcFpfLTZ1Y1NWRHlRaldMaGlYWVlRY0Q4cUdIQVhyVW1IMGU1NFZkeFF0WlB3MzNaZVcyZk5uSzN2UER1bXFVSnQ0enNXU0FUWlNwbVYwOGVRUjhXWVd2TTVJQi1ubF9PV1djOHNJYnFUUXExMUxMNDN3eFlIeFhtZXJQbEdPNTBHeHljdW1jT0RNb2N0ampNbEtRdlhYbw?oc=5)
+
+---
+
+### [Multiple Sklerose: Wiener Forscher entdecken neuen Therapieansatz - KOSMO | Eine starke Verbindung!](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMExqSXRrSVpBUVVqenFnMDB3R3lzYmlaRV85NmZ2RkhPMW9TQlRVNHlFMTFHcTNjT3pzWDNUeXJsZlprblRZdTlpR1h0X2pxY0JuSFhJb2pKNWZ3WlFvTWtXUDJKQ2g2Vy1wa2Zxc3o3U1FJamQ5d0pGNjlGWS1LN1I1Z2trRFpXeTRDR2VWSQ?oc=5)
+
+2026-12-17
+
+Quelle: [KOSMO | Eine starke Verbindung!](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMExqSXRrSVpBUVVqenFnMDB3R3lzYmlaRV85NmZ2RkhPMW9TQlRVNHlFMTFHcTNjT3pzWDNUeXJsZlprblRZdTlpR1h0X2pxY0JuSFhJb2pKNWZ3WlFvTWtXUDJKQ2g2Vy1wa2Zxc3o3U1FJamQ5d0pGNjlGWS1LN1I1Z2trRFpXeTRDR2VWSQ?oc=5)
+
+---
 
 ### [Multiple Sklerose - Sturz mit E-Rollstuhl: Polizei forderte Alkotest - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lM0JJa29FeGhFU0FQdzdXdTI2b2NacExmZzVGZTFQWTRrUnpSaXhsSU1CMTNNelBtVzZYdUw4UGNJdw?oc=5)
 

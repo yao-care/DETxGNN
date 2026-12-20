@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Idelalisib. 6 vorhergesagte Indikationen."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Idelalisib
@@ -39,6 +39,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Idelalisib mit den
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Krebsliga verlässt Onkologie-Dachverband](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Blick](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+---
 
 ### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
 
@@ -527,16 +537,6 @@ Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUG
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5)
-
----
-
-### [Kanzler Merz operiert: Gutartiger Tumor am Finger entfernt - Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
 
 ---
 

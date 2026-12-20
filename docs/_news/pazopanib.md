@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pazopanib. 6 vorhergesagte Indikationen."
 permalink: /news/pazopanib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Pazopanib
@@ -39,6 +39,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pazopanib mit den 
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Krebsliga verlässt Onkologie-Dachverband](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Blick](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+---
 
 ### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
 
@@ -527,16 +537,6 @@ Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMi1AFB
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
----
-
-### [Sarah Kuttners Tumor ist nach Chemotherapie geschrumpft](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzgtMnFfeDFjVDhmVFJRSzBZaTAybDBOaTYzN1NNRmtab3hxdWVNTUZQa095MmxGcDY2ajZSaVhfZmUtYm83U0VUOE1lUTBicHNuNlRUWGVWUmRQOTRjLUFNaHNYbkJzVDVXWEdGaWk2dGFmTWVVYk5RZG1PMzRra1lfdE9wd2VJakdrS3pBQktZNDJsYVR5TkxMSGtMZ2NqbkU4eg?oc=5)
 
 ---
 

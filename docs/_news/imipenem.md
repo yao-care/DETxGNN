@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Imipenem. 9 vorhergesagte Indikationen."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Imipenem?">
-<strong>Imipenem</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Imipenem</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Imipenem mit den n
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Nebenhöhlenentzündung: «Es werden viel zu schnell Antibiotika verschrieben»](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZKVzZFc2RDUjRUUXlKZGRxdi1EamhPc3FJR0NYaTF2WmZDM1RuVTU4NDA2TFpsRFBlVEFuZ3F2aThaMzBVdFZwSHI3Ny1QSFVBWHdzWHdtYlY3SloxSzl2UldPMVdRRG5WUG92enlnbnRtb2EtYmphSE9DWUlvdEM4SW5xRDdnNFBDYWg0dG9iNmQyWm9HR3B2NUEwRS04QzdOemVta3VpOGZoZ29fTVJDbWtoZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Nebenhöhlenentzündung</span>
+
+<span class="news-basis">Bezug: “Nebenhöhlenentzündung” → vorhergesagte Indikation „sinusitis“ (L5)</span>
+
+Quelle: [ajour](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZKVzZFc2RDUjRUUXlKZGRxdi1EamhPc3FJR0NYaTF2WmZDM1RuVTU4NDA2TFpsRFBlVEFuZ3F2aThaMzBVdFZwSHI3Ny1QSFVBWHdzWHdtYlY3SloxSzl2UldPMVdRRG5WUG92enlnbnRtb2EtYmphSE9DWUlvdEM4SW5xRDdnNFBDYWg0dG9iNmQyWm9HR3B2NUEwRS04QzdOemVta3VpOGZoZ29fTVJDbWtoZw?oc=5)
+
+---
 
 ### [Das Risiko der Antibiotikaresistenz aufgrund häufiger Gewohnheiten bei Sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVNnOERGYWt0RWRlajFVcDJkVE9qdzNoTjdZcXRoanEyU0NRTWlZLTFMc3dWNFJudTR1MzdZLXlfSERaUFh3eFpXaU9RaDB2ZFQwVzVxLUFrcmV3dmF4RWxzVHczd3dTOU4xeEM2UmhiOFl5ZEs2a2E0M1FfNFhYNFItckZVYzZTNk90empsTFk4cElD?oc=5)
 

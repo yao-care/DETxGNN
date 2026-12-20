@@ -369,7 +369,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -394,24 +394,24 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nachrichten zu Cilastatin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/sinusitis/",
-      "title": "Nachrichten zu sinusitis",
-      "count": 1
+      "title": "Nachrichten zu Nebenhöhlenentzündung (sinusitis)",
+      "count": 2
     }
   ],
   "/drugs/cladribine/": [
     {
       "url": "/news/cladribine/",
       "title": "Nachrichten zu Cladribine",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/clofarabine/": [
@@ -422,7 +422,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -492,7 +492,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -528,7 +528,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -545,7 +545,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -586,7 +586,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -603,7 +603,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -845,7 +845,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1093,7 +1093,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1148,16 +1148,28 @@
       "count": 4
     }
   ],
+  "/drugs/imiglucerase/": [
+    {
+      "url": "/news/imiglucerase/",
+      "title": "Nachrichten zu Imiglucerase",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-neoplasm-of-adrenal-gland/",
+      "title": "Nachrichten zu Nebenniereninzidentalom (benign neoplasm of adrenal gland)",
+      "count": 1
+    }
+  ],
   "/drugs/imipenem/": [
     {
       "url": "/news/imipenem/",
       "title": "Nachrichten zu Imipenem",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/sinusitis/",
-      "title": "Nachrichten zu sinusitis",
-      "count": 1
+      "title": "Nachrichten zu Nebenhöhlenentzündung (sinusitis)",
+      "count": 2
     }
   ],
   "/drugs/inclisiran/": [
@@ -1349,7 +1361,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1361,7 +1373,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1431,7 +1443,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1511,7 +1523,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1578,6 +1590,18 @@
       "count": 3
     }
   ],
+  "/drugs/metreleptin/": [
+    {
+      "url": "/news/metreleptin/",
+      "title": "Nachrichten zu Metreleptin",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-neoplasm-of-adrenal-gland/",
+      "title": "Nachrichten zu Nebenniereninzidentalom (benign neoplasm of adrenal gland)",
+      "count": 1
+    }
+  ],
   "/drugs/micafungin/": [
     {
       "url": "/news/micafungin/",
@@ -1618,12 +1642,17 @@
     {
       "url": "/news/miglustat/",
       "title": "Nachrichten zu Miglustat",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
       "title": "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)",
       "count": 8
+    },
+    {
+      "url": "/news/benign-neoplasm-of-adrenal-gland/",
+      "title": "Nachrichten zu Nebenniereninzidentalom (benign neoplasm of adrenal gland)",
+      "count": 1
     }
   ],
   "/drugs/mometasone/": [
@@ -1642,7 +1671,7 @@
     {
       "url": "/news/natalizumab/",
       "title": "Nachrichten zu Natalizumab",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/psoriasis/",
@@ -1652,7 +1681,7 @@
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/nepafenac/": [
@@ -1683,12 +1712,12 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "Nachrichten zu Ocrelizumab",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/ofatumumab/": [
@@ -1699,13 +1728,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/olanzapine/": [
@@ -1815,7 +1844,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1827,7 +1856,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -2047,7 +2076,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -2372,7 +2401,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -2691,13 +2720,13 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "Nachrichten zu Nierenkrebs (renal carcinoma)",
-      "count": 5
+      "count": 9
     }
   ],
   "/drugs/varenicline/": [
@@ -2752,7 +2781,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
