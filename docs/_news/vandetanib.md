@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanib mit den
 
 ## Verwandte Nachrichten (50)
 
+### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
+
+---
+
 ### [Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">Krebs</span>
@@ -151,6 +161,16 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHh
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+---
+
+### [Auf einmal war da ein Tumor: Diese Frau lebt mit einer extrem seltenen Krebserkrankung - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfL
 <span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
 
 Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZoT2NtRVNaUExPajM1TnJDZmFRbHFtNjVHT2V4UWZkV1dKcW9rckx4enktN2llX1BqTFU1emhqUnZoSTJVNThRSlptY3hDSUE3TnpVLUhVZ0xVdUNkWHE0N0FXXzd1SUdvYlo2ZDVZVmpzSUtGeTFJSDJ3dTI2NUdTNTR6S2FHUHZLVm1OSjN5NmJMVDRNalpuUGhtTzlZZlhYRGt3Q2QzN2N4NGpMNlpveC1WQQ?oc=5)
-
----
-
-### [Die Leukämie ist nur wenige Monate nach Abschluss der Behandlung zurückgekehrt. Die 16-jährige Maja braucht eine Knochenmarktransplantation - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdFZ5WHNSQ1MyYVFueG8yYy0tOW9PaHFxQlYtZkpXeV9kZ25BcFBQNzdFVkI5UWxyRjdyZkR1bVNWb0ZaMWZBRlZxVDYwUmdmNUh4M3RuRzkwa0gxbnFSbFM3LW1FMzV6bjhn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdFZ5WHNSQ1MyYVFueG8yYy0tOW9PaHFxQlYtZkpXeV9kZ25BcFBQNzdFVkI5UWxyRjdyZkR1bVNWb0ZaMWZBRlZxVDYwUmdmNUh4M3RuRzkwa0gxbnFSbFM3LW1FMzV6bjhn?oc=5)
-
----
-
-### [Wenn das Leben mutiert: Alltag mit Krebs](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk4NTAxZVM1MGh3eXp2R2R5emFwZG5lVVh0YktPWlNOM3JCQzNITkplb3cza25BMWcwRmo2RU8tRFNhZVNoZ0hQN3ZweGdNOTFQQnZtYXpoYS1mT1Vxb1lrWDRhYm9nWDFtSEhPNDBSUzB5MlFveHNYRW9wMW9YSnFPRUJHTmN4VG5WTXRwVTdGNHBaM1l1ZDdHNUdkY3JKTjA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [SR.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk4NTAxZVM1MGh3eXp2R2R5emFwZG5lVVh0YktPWlNOM3JCQzNITkplb3cza25BMWcwRmo2RU8tRFNhZVNoZ0hQN3ZweGdNOTFQQnZtYXpoYS1mT1Vxb1lrWDRhYm9nWDFtSEhPNDBSUzB5MlFveHNYRW9wMW9YSnFPRUJHTmN4VG5WTXRwVTdGNHBaM1l1ZDdHNUdkY3JKTjA?oc=5)
 
 ---
 

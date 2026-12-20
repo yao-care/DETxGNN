@@ -40,6 +40,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Idelalisib mit den
 
 ## Verwandte Nachrichten (50)
 
+### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
+
+---
+
 ### [Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">Krebs</span>
@@ -147,6 +157,16 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHh
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+---
+
+### [Auf einmal war da ein Tumor: Diese Frau lebt mit einer extrem seltenen Krebserkrankung - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
-
----
-
-### [Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
-
----
-
-### [Prostatakrebs: Seit mehr als zehn Jahren lebt er mit dem Tumor – „Damit kann ich gut leben“](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUZwZHBGdFpwUUgxcllINUNRTV8yVUdJSXFiaVV6Z3g3OG9va1JPM3Zwb2tXSWd0ODRXOU9NMjVFRkxiYnJuY2lxYm4xdjJnUnJ2LUN4VWJ6cG9fR3dUdEEyUWo4ZEtnNmRYQ1QwQXR1Q3RHbDRSby14WFpLTWUxV212eXVRSTl0R19nemFtWUVXbllQNHlsWXRfeGNMYjM4clFTbThGdVRlYVBPQkJuMzhNZm9mbXZLb21HaUc4Qm9qZ3piSjFfakIxUjM4SWtyVmpGZFAwMFVoRDZxQ2xEa0g2dmQ1QQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [WELT](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUZwZHBGdFpwUUgxcllINUNRTV8yVUdJSXFiaVV6Z3g3OG9va1JPM3Zwb2tXSWd0ODRXOU9NMjVFRkxiYnJuY2lxYm4xdjJnUnJ2LUN4VWJ6cG9fR3dUdEEyUWo4ZEtnNmRYQ1QwQXR1Q3RHbDRSby14WFpLTWUxV212eXVRSTl0R19nemFtWUVXbllQNHlsWXRfeGNMYjM4clFTbThGdVRlYVBPQkJuMzhNZm9mbXZLb21HaUc4Qm9qZ3piSjFfakIxUjM4SWtyVmpGZFAwMFVoRDZxQ2xEa0g2dmQ1QQ?oc=5)
 
 ---
 

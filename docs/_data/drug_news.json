@@ -3,12 +3,17 @@
     {
       "url": "/news/abatacept/",
       "title": "Nachrichten zu Abatacept",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 3
+    },
+    {
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "Nachrichten zu Spondylitis ankylosans (ankylosing spondylitis)",
+      "count": 1
     }
   ],
   "/drugs/adalimumab/": [
@@ -369,7 +374,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -422,7 +427,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -492,7 +497,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -528,7 +533,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -545,7 +550,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -578,6 +583,18 @@
       "count": 7
     }
   ],
+  "/drugs/diflunisal/": [
+    {
+      "url": "/news/diflunisal/",
+      "title": "Nachrichten zu Diflunisal",
+      "count": 1
+    },
+    {
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "Nachrichten zu Spondylitis ankylosans (ankylosing spondylitis)",
+      "count": 1
+    }
+  ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
@@ -586,7 +603,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -603,7 +620,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -852,7 +869,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -1100,7 +1117,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -1368,7 +1385,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -1380,7 +1397,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -1450,7 +1467,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -1530,7 +1547,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -1735,7 +1752,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -1851,7 +1868,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -1863,7 +1880,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -2083,7 +2100,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -2408,7 +2425,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -2534,12 +2551,17 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Nachrichten zu Tocilizumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 3
+    },
+    {
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "Nachrichten zu Spondylitis ankylosans (ankylosing spondylitis)",
+      "count": 1
     }
   ],
   "/drugs/tocofersolan/": [
@@ -2727,7 +2749,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -2788,7 +2810,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
