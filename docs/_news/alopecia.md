@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Haarausfall (alopecia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Haarausfall (alopecia). 9 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Haarausfall (alopecia). 10 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Haarausfall (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Haarausfall (alopecia)?">
-<strong>Haarausfall (alopecia)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Haarausfall (alopecia)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Haarausfall“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (10)
 
 ### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
 
@@ -63,6 +63,14 @@ Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV9
 2026-12-15
 
 Quelle: [aktien.news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVS1iSGxoNTRSZHVSLWpPVEZzUU5yYU4yRjN5NGF0UkNkLXNwVzBaWExkeFpGdkptY2R4a0FtSENvTEFuY1ZybXczRmgzcWNYd19oWURsRGQzajJESlg3Rk5HekZzdmFHRVBRcHZoYzZXeEM3Wi1FNUtkZnZKREtqTnBxUENXRlZOeFRV?oc=5)
+
+---
+
+### [Mit gerade einmal 25 Jahren ist er bereits kahl wie sein Vater in seinen 50ern: Dermatologen warnen vor vorzeitigem Haarausfall bei jungen Menschen.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjc1eExmWlZyNWpRb21hVEpqbWp6WjZ4NExITlpUalZjdmR2M3VwbFhFbHhXQUUwVzFFT2V2T3oxa1BlQTJEZ3RsLUsxQjRUazhuSndXeGt3eWQ3d05EZWxBdW9xeFJJLVY5SzhsX181cjdxRzc3cHpOdVVHTDl2Z1lVdUxFa3I2c09sRTU2MUlXRWtMNlIzdnhyNHpQRUE3NnRZVHpqVnlaUFFjSjZjWGJiM0tSV044?oc=5)
+
+2026-12-15
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjc1eExmWlZyNWpRb21hVEpqbWp6WjZ4NExITlpUalZjdmR2M3VwbFhFbHhXQUUwVzFFT2V2T3oxa1BlQTJEZ3RsLUsxQjRUazhuSndXeGt3eWQ3d05EZWxBdW9xeFJJLVY5SzhsX181cjdxRzc3cHpOdVVHTDl2Z1lVdUxFa3I2c09sRTU2MUlXRWtMNlIzdnhyNHpQRUE3NnRZVHpqVnlaUFFjSjZjWGJiM0tSV044?oc=5)
 
 ---
 

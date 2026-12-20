@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Methionine. 10 vorhergesagte Indikationen."
 permalink: /news/methionine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Methionine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methionine?">
-<strong>Methionine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Methionine</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methionine mit den
 <p><a href="{{ '/drugs/methionine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.](https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5)
+
+---
 
 ### [Pickelsticker: Trend erobert auch Deutschland: Sichtbare Verletzlichkeit: Doch helfen sie wirklich gegen Akne?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFo4SHJXaS1pdTlWbkY5QjI1SDhVTXlLRWpOMVpkWWpycml4UDJseS1raFNZM2tDb0ZFaFFxRFd0cGFoRjU1U0Z2LTMxY2F5R1V1Q052UXFxQ3BSbVpqS0tDM3BKR0NUWkV4R2VTaUR0SXJEYTBXelM3RDlFZXl4a2QtQW1EYzF0UmhOWEMwLTNLdGpXOTdHRlJIdkdfUjFUNUF6OXpMSW4tSmdsQlZxakxCZUFkdw?oc=5)
 
