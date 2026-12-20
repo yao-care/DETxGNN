@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Kinderdemenz (sanfilippo syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Kinderdemenz (sanfilippo syndrome). 4 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Kinderdemenz (sanfilippo syndrome). 5 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Kinderdemenz (sanfilippo syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Kinderdemenz (sanfilippo syndrome)?">
-<strong>Kinderdemenz (sanfilippo syndrome)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Kinderdemenz (sanfilippo syndrome)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Kinderdemenz“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Kinderdemenz: Elias und die Hilfe für seine Familie](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGh5QmJ6MVZUckoyUEp6aVpad3E5NTB2eXlqQm13eFRyd2RtTEFNNC1fV25XaWczSklwVjljOFJTMEg0M3h4UnFldmNkZlc1bGlHMG9kalNjenVtd1JwVFFjdEFxdFJrWWtWaktfaDl2NjRWUHVacEFIM015dlF6RERUVEdvb2t6MmNxYzllUHZHUmJ6X09rSEIzREV4TTA?oc=5)
+
+2026-12-15
+
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGh5QmJ6MVZUckoyUEp6aVpad3E5NTB2eXlqQm13eFRyd2RtTEFNNC1fV25XaWczSklwVjljOFJTMEg0M3h4UnFldmNkZlc1bGlHMG9kalNjenVtd1JwVFFjdEFxdFJrWWtWaktfaDl2NjRWUHVacEFIM015dlF6RERUVEdvb2t6MmNxYzllUHZHUmJ6X09rSEIzREV4TTA?oc=5)
+
+---
 
 ### [Jan Josef Liefers: Besuch bei Hektor mit Kinderdemenz](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa21HTlhfRU4tRi1oUXNIOEl6WUhkNm5wdHJibGVPd1BQSU00NTlRX29WWmVreDM4ZTVSbVlBVzFuOHdOcWxJdWxfcC01YUd2dk1Fa1JUYXNLQjM5dlVpaXk4TUpWU0FMYjdXOWxJZkRxWHR5akFNekVFR2ZObFRkeS04My1RT1NkOVRkSkZmUDBneWhIY3hjRTM2aHRYWXl1ejlUbC1vR0RHdmZ4dlRZ?oc=5)
 

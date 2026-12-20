@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Onkologie (cancer)"
+title: "Nachrichten zu Krebs (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Onkologie (cancer). 50 Beiträge, 21 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 21 verwandte Arzneimittel."
 permalink: /news/cancer/
 last_modified_at: 2026-12-20
 ---
 
-# Nachrichten zu Onkologie (cancer)
+# Nachrichten zu Krebs (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Onkologie (cancer)?">
-<strong>Onkologie (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
+<strong>Krebs (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 21 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -51,11 +51,91 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und 
 
 ## Verwandte Nachrichten (50)
 
+### [Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
+
+2026-12-20
+
+Quelle: [RiffReporter](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
+
+---
+
+### [Wolfgang Krebs bringt mit „Weihnachten in der Staatskanzlei“ Gäste zum Lachen](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU9memVMbG5ZYUs5Y1ZXMVRseWk1Wm1uRUR3NDRldG1tRVg0RjI0MUs4YmowNkwtVTlGQmxjSmZ0VUJnVG1ySFJ0QXBheS1PRGdXVGpwb0pVOUJBRDEwd1RjaWoxd0pXMEM2ZEQxcFpncFdNMHNBOC1HTlY1Mk95TnJSOVFySklOMWxvQ1lzNTZRWEtySzE3NGZJU0FCQWxFVkVQVTg1TEcxYnBwZDNZaVFuRWI2MUFXM1dvMw?oc=5)
+
+2026-12-20
+
+Quelle: [Onetz](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU9memVMbG5ZYUs5Y1ZXMVRseWk1Wm1uRUR3NDRldG1tRVg0RjI0MUs4YmowNkwtVTlGQmxjSmZ0VUJnVG1ySFJ0QXBheS1PRGdXVGpwb0pVOUJBRDEwd1RjaWoxd0pXMEM2ZEQxcFpncFdNMHNBOC1HTlY1Mk95TnJSOVFySklOMWxvQ1lzNTZRWEtySzE3NGZJU0FCQWxFVkVQVTg1TEcxYnBwZDNZaVFuRWI2MUFXM1dvMw?oc=5)
+
+---
+
+### [Kabarett in Kronach: Wolfgang Krebs lässt Merkel auf Bairisch schimpfen - Neue Presse Coburg](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHFjM2RIdnlCaTdKTUJLRWtMcUFBUmw3cDBPWXpfQ1RpdFNGNnJ6WHlmSXJpOEo1ZXVReEsxcXc5MlowYXl5TTdPblBRZjk0clp2dEpsUTN6S21hSmZPeWo0RGU3bllpSTBzSGowR3Y2QnZuRFROLTNrRkh1X0FVaXRueEJveDh3QkY4YVpnWjZmTk1JZklWTXZZU3l3dVRsTmhfTDcxRW1vdzhiOE5oR1ZTWkZaZ184dFdOeUhhbjU5QUQ4Wkpwc1JuVC1xUENPeUlKMHFBUlZFUkNrWEE?oc=5)
+
+2026-12-20
+
+Quelle: [Neue Presse Coburg](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHFjM2RIdnlCaTdKTUJLRWtMcUFBUmw3cDBPWXpfQ1RpdFNGNnJ6WHlmSXJpOEo1ZXVReEsxcXc5MlowYXl5TTdPblBRZjk0clp2dEpsUTN6S21hSmZPeWo0RGU3bllpSTBzSGowR3Y2QnZuRFROLTNrRkh1X0FVaXRueEJveDh3QkY4YVpnWjZmTk1JZklWTXZZU3l3dVRsTmhfTDcxRW1vdzhiOE5oR1ZTWkZaZ184dFdOeUhhbjU5QUQ4Wkpwc1JuVC1xUENPeUlKMHFBUlZFUkNrWEE?oc=5)
+
+---
+
+### [Markus Krebs und weitere Comedy-Stars bringen Ischgl zum Lachen](https://news.google.com/rss/articles/CBMingFBVV95cUxOSzlBZWpQbXZkamE0ckVFS2JMRl84TlJEMDVPd05yWVhyczJlVW1Ba2t6ZDBrWEs1QjktZ2J0dFIzMjNWTTNlWUtSZHlYU2F1RDl3NU9TSDZFZzZtbEJkemFlVVg3bjhVZndXb3hvb1pNQ0pJYzV1UVVhbWloakoyYks5VllFODZlaWNXeXRsTmpHWl9YSFd5bU15d3VhUQ?oc=5)
+
+2026-12-20
+
+Quelle: [LokalKlick](https://news.google.com/rss/articles/CBMingFBVV95cUxOSzlBZWpQbXZkamE0ckVFS2JMRl84TlJEMDVPd05yWVhyczJlVW1Ba2t6ZDBrWEs1QjktZ2J0dFIzMjNWTTNlWUtSZHlYU2F1RDl3NU9TSDZFZzZtbEJkemFlVVg3bjhVZndXb3hvb1pNQ0pJYzV1UVVhbWloakoyYks5VllFODZlaWNXeXRsTmpHWl9YSFd5bU15d3VhUQ?oc=5)
+
+---
+
+### [Mit der üblichen Taktik kommen Sie nicht weiter: Das erwartet das Sternzeichen Krebs im Jahr 2027 - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5)
+
+2026-12-20
+
+Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5)
+
+---
+
+### [Viermal Krebs und zwölf Operationen: Mindenerin kämpft sich mit pinkem Crêpes-Mobil zurück ins Leben - Neue Westfälische](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNlg4cXljOFdyVzNaNEthd2NqcHg3cUZWWDFyZXF6andEXzNQMDFGZ09YQmFTMXg3dmZlVndQemhfblJDekhYcGN0c1IzOEJIdV9oSTNKS25mbFlkTEMwc2lPc1drMEwxd2h4RmctQXBwZE1YNndHY0xGMDZkby1pdlYzLVJxejlIckZUZXFPVmt3Vm15emVEVUlaa1FKM0llSmJ5SHhubVd3T1Jab3lVcE84Tm8wMWVsc2Y5RTZyOHM4SkIxa3AzSThCU3k3blRIeTJ0c2JQQnhpZWYtU0Jna1FnWWRaM05nd2pKdm9rNTJ3OWR3QkNYSjNVOHNYQQ?oc=5)
+
+2026-12-20
+
+Quelle: [Neue Westfälische](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNlg4cXljOFdyVzNaNEthd2NqcHg3cUZWWDFyZXF6andEXzNQMDFGZ09YQmFTMXg3dmZlVndQemhfblJDekhYcGN0c1IzOEJIdV9oSTNKS25mbFlkTEMwc2lPc1drMEwxd2h4RmctQXBwZE1YNndHY0xGMDZkby1pdlYzLVJxejlIckZUZXFPVmt3Vm15emVEVUlaa1FKM0llSmJ5SHhubVd3T1Jab3lVcE84Tm8wMWVsc2Y5RTZyOHM4SkIxa3AzSThCU3k3blRIeTJ0c2JQQnhpZWYtU0Jna1FnWWRaM05nd2pKdm9rNTJ3OWR3QkNYSjNVOHNYQQ?oc=5)
+
+---
+
+### [Krebs hat sein Leben verändert: Was Johann Lafer dieses Weihnachten anders macht - Abendzeitung München](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDk2MllqLU4wTEJPXzJZU0paZTlYNmhHNEJDcXA0VEx6dmtOTDJGMFlvdjROZ3liYjhaSXlLNElreFVQNkdiQ0pjV1ZHVkdVdHRoSG0wSUdmZWpIU0ZmX3ZMaExBQ1JGS0NUVWxWTEEyTUJNQlJwZmJmdTVFcUN4cjhfVUp6THZGbUxITFpIZmlVNmxMUDhKelBnV2t4QzFRLWRuamJFREY1ZXRTUm1KdnFSdGhXYmE3Nkx5Y0h6c1B6MmxBREctSE9hellSTHZqYXc?oc=5)
+
+2026-12-19
+
+Quelle: [Abendzeitung München](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDk2MllqLU4wTEJPXzJZU0paZTlYNmhHNEJDcXA0VEx6dmtOTDJGMFlvdjROZ3liYjhaSXlLNElreFVQNkdiQ0pjV1ZHVkdVdHRoSG0wSUdmZWpIU0ZmX3ZMaExBQ1JGS0NUVWxWTEEyTUJNQlJwZmJmdTVFcUN4cjhfVUp6THZGbUxITFpIZmlVNmxMUDhKelBnV2t4QzFRLWRuamJFREY1ZXRTUm1KdnFSdGhXYmE3Nkx5Y0h6c1B6MmxBREctSE9hellSTHZqYXc?oc=5)
+
+---
+
 ### [Krebsliga verlässt Onkologie-Dachverband](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
 
 2026-12-19
 
 Quelle: [Blick](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5)
+
+---
+
+### [Johann Lafer: Krebs-Chemo raubt TV-Koch den Geschmackssinn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLUJoT1ZRTWxlYkozTHBYZGNHTVQ3aVh2TVpIaEQtV1lUdU5jSU5rcThtcVJJR0Q0ZHQ3QW03dm81U1JkYm53LThPUEtYV0VQQ0U3Rk9sVFN1N2dMYVFDREVrZER2RFNuS212REpfVHFpUmZpckpkbjIySDVMTEtqZmRobkNvX3lVdl92cUN3aGw4ZGdKYjNmaUx6bEVPLTl4YnI?oc=5)
+
+2026-12-19
+
+Quelle: [RTL.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLUJoT1ZRTWxlYkozTHBYZGNHTVQ3aVh2TVpIaEQtV1lUdU5jSU5rcThtcVJJR0Q0ZHQ3QW03dm81U1JkYm53LThPUEtYV0VQQ0U3Rk9sVFN1N2dMYVFDREVrZER2RFNuS212REpfVHFpUmZpckpkbjIySDVMTEtqZmRobkNvX3lVdl92cUN3aGw4ZGdKYjNmaUx6bEVPLTl4YnI?oc=5)
+
+---
+
+### [Johann Lafer „nur bedingt heilbar“: Star-Koch gibt Gesundheitsupdate – „Mit dem Krebs sterben“](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
+
+2026-12-19
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
+
+---
+
+### [Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+2026-12-19
+
+Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
 
 ---
 
@@ -368,86 +448,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQURoMU
 2026-12-08
 
 Quelle: [Express](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLWlWT19Vc1dvWno2WTNPdm5Ha3d3YUN3YmtiUFN0WjdQTzZiblRPcjFzUXlRLThkSDlJNzF2TmxyTjlJd3FlVHBHVG4xdDVwOTRSV2hHRl9ST0M5eERWU3o5cllIck5pTUdNVnpRLVVtZmVKTXgwWElTM1FXT0JZbFVKdnJWM0NMdzVTWDVWN0ViRUVSZUhMeXY2TUVOMGpzVjlrVmFfQmdJMnJuZnpMQ0VsbE1PWlpaR2R1QUNIUEdxbTRRLVFHclNGOWpZMW1lQjNQZHVPVkFabmc3?oc=5)
-
----
-
-### [Eine US-Veteranin mit Krebs behauptet, dass Kanada ihr Euthanasie angeboten habe, bevor sie einen Onkologen gesehen habe](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
-
-2026-12-07
-
-Quelle: [Infovaticana.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenYwZ1BrSVZOd2huV2Nhd0VjWG1zT09UY05mUGRIVjROM3d3SlA5ck44NGlYM3JKTS1UM081bUhmcm9XVVRIMDNJeXItZGk2ZElkNFoxT0hXcm5nVWkyZTBUbGRodUZmVEFIUDNjNmFHYklINTlDVXlOT1ZjRlNJQ0pId2tyZlZrWWNnMVZtS1ZGSjlJNHlsQzRaWlpnNmsyM3pKdXJsc3VxTzdYZDhESGlmLWN6M0RPbkljYXJNR3E2NUJ4YnA5Z1hCRXFUUXRNSkJsb1MxaFJtWVlFWnJtR2FyWQ?oc=5)
-
----
-
-### [Apollo Cancer Centres und Zydus Lifesciences bringen in Indien den blutbasierten Multi-Krebs-Nachweistest Shield auf den Markt - Apollo Hospitals](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1ZEUHZGV3oxQW5id0NGaVRzMzdEc2VleXpwX1o4RWRHSS1pTXBNWHZmUEdMZGZUQUpCcktvaWh2TWY0VjFMdDZaeWNYTUdwWDFCa09xdUlaQ2Q5dDVIQlYyaE9CMklGRVRjWnZPUHAza0ZNcTNJWXlCNWJOalJlZmlUVU4yNmN5M1VhUlNGSFFKbkhuenBZbXdZeDJtcDRFcUNaTmxjcTRyZ0NPTUgxamwxVEwyTWxvb2JoYUExRUpJTlVYUWI0RmRaNnh1OXFiaGt0dHV5QndJazlqMXFjS2MtM3BETjlub2VWTVFjMU1aNUE?oc=5)
-
-2026-12-05
-
-Quelle: [Apollo Hospitals](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU1ZEUHZGV3oxQW5id0NGaVRzMzdEc2VleXpwX1o4RWRHSS1pTXBNWHZmUEdMZGZUQUpCcktvaWh2TWY0VjFMdDZaeWNYTUdwWDFCa09xdUlaQ2Q5dDVIQlYyaE9CMklGRVRjWnZPUHAza0ZNcTNJWXlCNWJOalJlZmlUVU4yNmN5M1VhUlNGSFFKbkhuenBZbXdZeDJtcDRFcUNaTmxjcTRyZ0NPTUgxamwxVEwyTWxvb2JoYUExRUpJTlVYUWI0RmRaNnh1OXFiaGt0dHV5QndJazlqMXFjS2MtM3BETjlub2VWTVFjMU1aNUE?oc=5)
-
----
-
-### [Jax Taylor erhält nach Tumor-OP positive Krebsnachricht](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
-
-2026-12-05
-
-Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDZXb3kzVEdlSlphcUp3S25yZjZ1RDBVck9pVUNLeE1KQzRaYkRBMXg2YUZzRmFyQUhlZ1Iwbnp0VW53cXgxQlliX0xkMmxoNE1pNVhSU3RQNlg2QkllcWlMYXVheG5KTmJEdTB2ZU52Wm9zbUFOUUt3eWZVU3cwYXpONHBfRy1abnZFTS1KWWhzaEhEckNwRTg1MWFvOUlsdmZiUF93?oc=5)
-
----
-
-### [Erste Patientendaten zu AVZO-103: Avenzo-Aktie schießt nach oben Krebs-ADC im Fokus](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5)
-
-2026-12-04
-
-Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZ5aXZnbkxwMVVFYzBNZWdoQkxsSUhvN0VZOGdHWUtwRENyRnZOM29ISHFNSnNSd21jbjJpZkdmaDlQa3BvVVVnTmpSY19TUC1udUdPamJNUjBVZkgxdmstbTU5Y3c3Q1J2U1gwUWRGSHVNNWdsQlllRXNGcnlKRUQzTlp1c0l4?oc=5)
-
----
-
-### [Der deutsche Bundeskanzler Friedrich Merz wurde an der linken Hand operiert, um einen gutartigen Tumor zu entfernen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5)
-
-2026-12-04
-
-Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5)
-
----
-
-### [Kanzler Merz operiert: Gutartiger Tumor am Finger entfernt - Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
-
-2026-12-04
-
-Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
-
----
-
-### [Blaulicht gegen Tumor-DNA: Photocure-Aktie nach US-Urologiekongress gefragt Neue Studiendaten](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
-
-2026-12-04
-
-Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
-
----
-
-### [Kanzler Merz am Finger operiert – gutartiger Tumor entfernt - Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
-
-2026-12-04
-
-Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
-
----
-
-### [Türchen 4: Wie ein Detmolder und sein Zwillingsbruder gemeinsam gegen den Krebs kämpfen - Lippische Landes](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5)
-
-2026-12-04
-
-Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd3BvNU5HOVdsWWxOSlUzZm5CSnJyS2tSck95eFlQVUxKbERKT1hUZDJPMEM4dWt4eExhb3BzY3FWVThQaTBFRTNnbU1kM3haLURVWWtyTE5LeWE3QjZfV2hLYWo4WHlYZGZtMnFBdmQ2dS1SLWxON01GOEt0TkdKZnNCZHhmU1hSY1FBRzc3c2hWaTNialI3Wk9rOTVSZ1M5d1BMVmhIRlVKY3cwTjZOSXVRVzI2ZFRha3VrdUNJX2lyQjdiQUJVa2piaHVCalpKb1ZsQQ?oc=5)
-
----
-
-### [Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
-2026-12-04
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
 
 ---
 

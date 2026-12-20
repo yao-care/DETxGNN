@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Laronidase. 1 vorhergesagte Indikationen."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Laronidase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Laronidase?">
-<strong>Laronidase</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Laronidase</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Laronidase mit den
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Kinderdemenz: Elias und die Hilfe für seine Familie](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGh5QmJ6MVZUckoyUEp6aVpad3E5NTB2eXlqQm13eFRyd2RtTEFNNC1fV25XaWczSklwVjljOFJTMEg0M3h4UnFldmNkZlc1bGlHMG9kalNjenVtd1JwVFFjdEFxdFJrWWtWaktfaDl2NjRWUHVacEFIM015dlF6RERUVEdvb2t6MmNxYzllUHZHUmJ6X09rSEIzREV4TTA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Kinderdemenz</span>
+
+<span class="news-basis">Bezug: “Kinderdemenz” → vorhergesagte Indikation „Sanfilippo-Syndrom (Sanfilippo syndrome)“ (L5)</span>
+
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGh5QmJ6MVZUckoyUEp6aVpad3E5NTB2eXlqQm13eFRyd2RtTEFNNC1fV25XaWczSklwVjljOFJTMEg0M3h4UnFldmNkZlc1bGlHMG9kalNjenVtd1JwVFFjdEFxdFJrWWtWaktfaDl2NjRWUHVacEFIM015dlF6RERUVEdvb2t6MmNxYzllUHZHUmJ6X09rSEIzREV4TTA?oc=5)
+
+---
 
 ### [Jan Josef Liefers: Besuch bei Hektor mit Kinderdemenz](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa21HTlhfRU4tRi1oUXNIOEl6WUhkNm5wdHJibGVPd1BQSU00NTlRX29WWmVreDM4ZTVSbVlBVzFuOHdOcWxJdWxfcC01YUd2dk1Fa1JUYXNLQjM5dlVpaXk4TUpWU0FMYjdXOWxJZkRxWHR5akFNekVFR2ZObFRkeS04My1RT1NkOVRkSkZmUDBneWhIY3hjRTM2aHRYWXl1ejlUbC1vR0RHdmZ4dlRZ?oc=5)
 
