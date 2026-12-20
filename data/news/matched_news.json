@@ -1,168 +1,50 @@
 {
-  "last_updated": "2026-12-20T01:26:24.281904+00:00",
-  "total_count": 452,
+  "last_updated": "2026-12-20T07:05:07.266686+00:00",
+  "total_count": 411,
   "matched_count": 370,
   "news": [
     {
-      "id": "3141044691bc",
-      "title": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin",
-      "published": "2026-12-19T22:30:52+00:00",
-      "summary": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht&nbsp;&nbsp;mgo medizin",
+      "id": "1d9728169c4a",
+      "title": "Medikamente, Zähne, Klinik: Wo Patienten ab 2027 deutlich mehr zahlen müssen",
+      "published": "2026-12-20T04:00:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5"
+          "name": "Nordbayern",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0lOVV9GeHpXQlhVMXFKUzFkc29TakNhVmNJMV9lNjZ6SFpuXzZaMVZLQXo1dWhDekxCaDRta0x1YkxpQjFDV2h6aTZJR0F5VXRQMjVVTmhMWWpTdW41YUdTcDV3a2FyZzg3UElFQjBBdG5pRXIxN1I2dlFGMXpSeQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "257c131797e6",
-      "title": "Krebsliga verlässt Onkologie-Dachverband",
-      "published": "2026-12-19T16:58:04+00:00",
-      "summary": "Krebsliga verlässt Onkologie-Dachverband&nbsp;&nbsp;Blick",
+      "id": "3cf12514ea30",
+      "title": "Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
+      "published": "2026-12-20T02:00:07+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Blick",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5"
-        }
-      ],
-      "matched_keywords": [
+          "name": "GN-Online",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLVNLeVd3b1lKRlI2QzNQMkY0MXRvMWJRY3F1THBGRFAzN0RBWmZITUlmYXppdjFkeXNZRXgyOVlCak9HR0d0YUctNnNHVHlpOGdSTkg3c0tMYkFfNV9zUkpyZ2w1SldXSXFMVnhCRkpabjRpSDFkam1YSnB1bWhfdWlNTmVYRno0ZXcwN2lHUW1IdWotTU1YcG1BM0p6WENEc2tUenR5Zk9UdjE2RjVLWGVFVXNERnlqZTFR?oc=5"
+        },
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Onkologie"
-        }
-      ]
-    },
-    {
-      "id": "0453a36d9014",
-      "title": "Arzt in Cottbus: Gleiche Chance für alle Patienten - Uni-Krankenhaus plant die Medizin der Zukunft - Lausitzer Rundschau",
-      "published": "2026-12-19T10:00:00+00:00",
-      "summary": "Arzt in Cottbus: Gleiche Chance für alle Patienten - Uni-Krankenhaus plant die Medizin der Zukunft&nbsp;&nbsp;Lausitzer Rundschau",
-      "sources": [
-        {
-          "name": "Lausitzer Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWEtWdVlBelVRRjNyR3FzVXhRMW9MWDVJaHplWEZjNTBaUWRVcmxmeWpudnprMzU2cHlCaGlpMFo3eS1QbXdna1lKYW5FS3RrUVhaT0hEZG9yLUJNVDFrS1BDeFNLeTRON2c3Zk5sZWFza2NwYUE5X2VkNW9qSnB3VGdPdlRPMXdBc3U0MU5FYWkwXzJ0UF9SRnNuOEptMy16bGdYSlZmZW80QlRUbUd4MjM2U0Q4a1pYMTk5LThOalJXcDFEN0lVZ1B6emdVbmRRSTJDNjEyajJjY3NJWGtFN2NITGhkZw?oc=5"
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFBNWXJxdXZkWFM2T2pUeFNsOHIzV2Z1S05oVHoyTlFVd19sZjNMRC1RbEo3aHZQWUFWNXNidDQ1RUR1aFNzNHdDSThkWkRWVGJSTVBIZ3Z3WFFKS05tSWhOUVluWVFQeU92Ujc0cXNwWnpKNll3cFZfLUhlUkYwN1hLUUJDTXcycmhQb0JEWWZnMkhLa2FnbzlrbGNNSXo2dk1IQU9xZXluU2M5dFQ2a1ViODJXYlN3X2p0LW9URXBUZE1EZmZ5akVjYUEzNzViRWJ0cTRxYw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ece909b158b8",
-      "title": "Früherkennung und wirksame Behandlung verringern die Belastung durch nichtübertragbare Krankheiten.",
-      "published": "2026-12-19T08:55:30+00:00",
-      "summary": "Früherkennung und wirksame Behandlung verringern die Belastung durch nichtübertragbare Krankheiten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3cfa8e6866b8",
+      "title": "Hinter geröteten Augen können auch winzige Tierchen stecken",
+      "published": "2026-12-19T07:07:00+00:00",
+      "summary": "Hinter geröteten Augen können auch winzige Tierchen stecken&nbsp;&nbsp;STERN.de",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd29HcHhmQlQ5R3pDeUdDellYM3RicVVpazMtNkdMNTlDWTVaMXhJSFo4MTRZTXllLUVaQWZqa2RPM0tKeTNfT2JPLS1IdEtNb3FiR2FWNFVaWWVLLWJjV0R5aS1QNGV1UUR0ZzVXNkl1S1JVM19xVHI5RkdGRW5ON3BybUpOdEV1RmRySmVJYUY?oc=5"
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHRzMWF3RE40WHNhdnQtcm0yUGg2bW5BZFFyNEZpSW1RRmJUeGJySWdSS3BmN21uTXdVZUQyNk1FMjVNOW1ueGtZanFCb0lXZjQyWU50b25vMzhnTnR3aGFLUzFoQ3JTekhBbUtOYUZWUF9KUVhBVGtKUDhMMUtZRW9lVEI3MHBSZmdWUUtiRlVhT0Q4TzlhRXdybkRCOFBySVB3dHNJdU9EaEZwZW5faDdkd3dMQQ?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "ed462ef0af78",
-      "title": "Früherkennung mittels fortschrittlicher Technologie und internationaler Standards:",
-      "published": "2026-12-19T08:51:45+00:00",
-      "summary": "Früherkennung mittels fortschrittlicher Technologie und internationaler Standards:&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMUlZbm90WWZLUWZMaFZZMEhFM0NaV2ViM0ZoM2lVajBWSTN5SVRsNjA2dUEtX1pQX2hkbGE1Qi00SzFjOFVhaGRzaGp4Q0l4bkIxWWo2THJOUlJuS3ZUb0QtWE1uR21CV0MyT0Zna3lfc2loUUxTNnBDUm1iREc2M1BPZVY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5bc591c9fc52",
-      "title": "Glandulär-zystische Hyperplasie und Korpuskarzinom - Deutsches Ärzteblatt",
-      "published": "2026-12-19T08:36:17+00:00",
-      "summary": "Glandulär-zystische Hyperplasie und Korpuskarzinom&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUEVIOEZWRkdLeDZveS01SmVsYlowMlhRUmR3cC1NbXdaemdIOFROMW5MNXJiUThPT1JRUEp4bHVGNS1NY2pNWFF4WVk3aHdGVkpOMTFPYW1RTVJKX1p2cXZtMExmMzRvZ2lSeFJyd1RGLUMxd0lqTDMxb2xqNFdIMDJGbE1ya2FZUlI4cDhKRmN6QkdPdFk4ZjRvV2gwb2RMTVd4TW44WXF2U0JZcFBmYXN5c1NPRi1kc2czb3hwTU1uektGVldvN1BXWktQeWlha0NyZkZn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "627e72ac0d4d",
-      "title": "Celina (26) stirbt an Blutkrebs: Ehemann startet zu Weihnachten wichtigen Aufruf",
-      "published": "2026-12-19T08:17:38+00:00",
-      "summary": "Celina (26) stirbt an Blutkrebs: Ehemann startet zu Weihnachten wichtigen Aufruf&nbsp;&nbsp;come-on.de",
-      "sources": [
-        {
-          "name": "come-on.de",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdTJ0R2dRVHl2MXdocW5NOEEwSDhZaHZpUWFiQ0s1ZWVNZlVSRWM0LTFQWVh2U0FiQzJhOTUzSVZmbzJ4TlpLbE5pbmZJNzBBYlhOaGZ6cWJ5d09jVGRFOTFvNW0teHpST2Z0OUZRUHdCTzk0cTZYNF90X1ZtNEFxNXVBTURtN3ZyY2FjREpzUDRTWXp1ZTVrTnZnNUtDN05tVHJ4Vzh4MWpia3RBcVE4WHg0MncwTmNOc0JWSVlWdDE3dmExTEIyY2o3b3NfbXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b01f01a47636",
-      "title": "Nebenhöhlenentzündung: «Es werden viel zu schnell Antibiotika verschrieben»",
-      "published": "2026-12-19T07:20:19+00:00",
-      "summary": "Nebenhöhlenentzündung: «Es werden viel zu schnell Antibiotika verschrieben»&nbsp;&nbsp;ajour",
-      "sources": [
-        {
-          "name": "ajour",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZKVzZFc2RDUjRUUXlKZGRxdi1EamhPc3FJR0NYaTF2WmZDM1RuVTU4NDA2TFpsRFBlVEFuZ3F2aThaMzBVdFZwSHI3Ny1QSFVBWHdzWHdtYlY3SloxSzl2UldPMVdRRG5WUG92enlnbnRtb2EtYmphSE9DWUlvdEM4SW5xRDdnNFBDYWg0dG9iNmQyWm9HR3B2NUEwRS04QzdOemVta3VpOGZoZ29fTVJDbWtoZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "sinusitis",
-          "keyword": "Nebenhöhlenentzündung"
-        }
-      ]
-    },
-    {
-      "id": "cf70dbe49033",
-      "title": "Wie gut ist das neue Handy der nächsten chinesischen Supermarke?",
-      "published": "2026-12-19T07:20:07+00:00",
-      "summary": "Wie gut ist das neue Handy der nächsten chinesischen Supermarke?&nbsp;&nbsp;ajour",
-      "sources": [
-        {
-          "name": "ajour",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDJDUi1Ub2FGVGpVc2hNajYtczkxcmNrMnRoSzZmS1gzWkVqTDhlRkJ6eEZ1RWxSUXpIT3ZGS0YyWXQ5ZUpSaDJwUnhOb1RtblloQUlHR2lHQnVfdXkzVzdDRzdGZ2xlSUJZenRDRUFKV0NJNXp0STRXbVh2UkdNSUl4Z3RzN1dxZEcwNHdiRHFlRzlaeURjWTl3Y3pwSW15UU9z?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b103f4540fce",
-      "title": "Tübinger Forscher spüren Zombie-Zellen erstmals im Menschen auf - Forschung und Wissen",
-      "published": "2026-12-19T06:53:38+00:00",
-      "summary": "Tübinger Forscher spüren Zombie-Zellen erstmals im Menschen auf&nbsp;&nbsp;Forschung und Wissen",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0NZc2ZNOUJpbmdVZ2VQRlJCSU1tRUczMkQ5OWFodlI2ZTd3M3IxbE5JYnp2N3JQTlZpb3Yxa0hJQlhVbEVCN3NkaVFUck91NGhVdDJQSjZnSFRxa0RNemxMSTNYQ2hLdmlscVhTdUxrT21tMUpQU2poaFNnNVlrdzgyTGNpUzA3VlN3cXVvWmVuSnY4LVhRampIM0hJbUI5SDVnX0dGVXpOUWlPekx3QlRlNzlGX09WZ0ZmOWpTZndUVzhIVWZ3NmNEMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "aa6550c875c5",
-      "title": "Moderna Aktie: Barclays spielt den Nierenkrebs durch - Börse Express",
-      "published": "2026-12-19T05:16:09+00:00",
-      "summary": "Moderna Aktie: Barclays spielt den Nierenkrebs durch&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnZVMGg1TGxrWFJJaGM3dlJ3c0FSMTd6OFZCTWdiUkdtSEhkczhqRDBhVmQ5QW1zckUwVmF2UE84aUhHWHg3Nk5PaWtiN2Z3eXI3R1RjaFUyZWVrd2NILS1PUm5yZDdpOWd1WXg0Vi1HREFWQXc5dnB6QjJHSlRUX3pZM1J6MlMwVFZDT21IYTI3aGtlQ01KaTB6eTh0ODYyWGNRZ2l3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "Nierenkrebs"
-        }
-      ]
     },
     {
       "id": "125e902c12d4",
@@ -178,144 +60,27 @@
       "matched_keywords": []
     },
     {
-      "id": "aac530b5fe89",
-      "title": "Tabak – die Hauptursache für chronisch obstruktive Lungenerkrankungen (COPD).",
-      "published": "2026-12-19T04:56:16+00:00",
-      "summary": "Tabak – die Hauptursache für chronisch obstruktive Lungenerkrankungen (COPD).&nbsp;&nbsp;Vietnam.vn",
+      "id": "9d3c1ce38d03",
+      "title": "HLB bringt Rivoceranib drei Monate nach FDA-Zulassung in den USA auf den Markt",
+      "published": "2026-12-19T01:45:15+00:00",
+      "summary": "HLB bringt Rivoceranib drei Monate nach FDA-Zulassung in den USA auf den Markt&nbsp;&nbsp;재경일보",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRlVuZ2tmSVNwd2NsWEo4RW1ZWVhHZEFDazBpQUY1LTRPb1gxN3d0Slc1RHE2WE81cDhmcG9hY2FSeWg3eDNfTHRpdnVYOExXR3FlZUFja1BlUkJiYnFkVDNsdFRzU0Z1bTNpRE9vMWdCMEh1dk1JQ04tMTBVZC1fVzY3ajRVbThMcmtKYzN3?oc=5"
+          "name": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DSWN3a3M1M0dQalJVMHppSEo4WE5vbWcwZzd1MEwzODV3cHdTWFgtVWE1bXBwSGk3eF9YSlJQcXhLVlJlbjVpRGc2SWpGemFwcXVBeDVwVmVWTUdHUVBqSg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e504708c3dae",
-      "title": "Warum das Epstein-Barr-Virus bei manchen Menschen MS begünstigen könnte",
-      "published": "2026-12-19T03:22:33+00:00",
-      "summary": "Warum das Epstein-Barr-Virus bei manchen Menschen MS begünstigen könnte&nbsp;&nbsp;Periskopi",
+      "id": "cc195b26409e",
+      "title": "LDL-Cholesterin offenbar kein wesentlicher Risikofaktor für venöse Thromboembolien - Biermann Medizin",
+      "published": "2026-12-18T14:55:47+00:00",
+      "summary": "LDL-Cholesterin offenbar kein wesentlicher Risikofaktor für venöse Thromboembolien&nbsp;&nbsp;Biermann Medizin",
       "sources": [
         {
-          "name": "Periskopi",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ENTg3VnZ3WHVxU1pwOGp5T0FrWVk5cmowQVVZdTBralZaclFrTEVNak85X1YwaW9Yck1PNTM2SmtNeXRNLThCWUd5clhVZHdZaEVRcm5CY0lJb3VxaEVGRGMxTHNpYlJsTTJaeVB4SGlGQjJOUVVMOXcwdV93QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "12a1f4f8bbae",
-      "title": "Filipche: Die Covid-Krise hat die Bedeutung innovativer Therapien für Patienten mit seltenen Erkrankungen aufgezeigt. - Слободен печат",
-      "published": "2026-12-19T03:10:09+00:00",
-      "summary": "Filipche: Die Covid-Krise hat die Bedeutung innovativer Therapien für Patienten mit seltenen Erkrankungen aufgezeigt.&nbsp;&nbsp;Слободен печат",
-      "sources": [
-        {
-          "name": "Слободен печат",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc3JEZDlJQnVQZDlheDMzei1Ob3NkSWR4WW5Qc1ZHMkRhZWw3TTRadUZ4bkN5NnpheGoydWh6dUxpbGZqZDMzSUhTdnJuMkZVc1hfcEEwOTRjNkNKckxpT00yVWNSYzMxYm8tZFpxaEUyUDZRVVRfSExJRHFNRmJGVFo3ejNfZ0RYY0JGQjVfV1VXVERGb2R6cmJheGFVc1dHNzZpa2FTV2pLRGNZUmxBd3RPMS10VVZLeWFGWkdCaklxZV8yUkdSRThjQmR6dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "91cf81b4ab33",
-      "title": "Blutkrebs: Die Anzeichen und Ursachen der Krankheit erkennen.",
-      "published": "2026-12-19T00:43:54+00:00",
-      "summary": "Blutkrebs: Die Anzeichen und Ursachen der Krankheit erkennen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb19xRVFLRGwyczJBX192YjVrcm9JQjhnM1Z5YVM0anAycWxBQ2thOGxHbEFPNEYtTlQ4V1pSOEtJUGc3akJFZU5EU3haRG5PWFlUTzg5OXJpWkVHUmtrOWdmVVc3UG5ZWUhCSWl0WklOUE1uWm1MWDRrSU83RERkdU5MekVpOWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e3da8de23426",
-      "title": "Tübinger Forschende machen überlebende Krebszellen sichtbar - Wochenblatt News",
-      "published": "2026-12-18T20:24:14+00:00",
-      "summary": "Tübinger Forschende machen überlebende Krebszellen sichtbar&nbsp;&nbsp;Wochenblatt News",
-      "sources": [
-        {
-          "name": "Wochenblatt News",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZE04dHMxVnhMMnhlZlVqMHlsbVB2S3ZEc2UyMFVjcGw1RmIyRXVmZS1YU291NWtUUGJfWTd6TUp0bUFrQzBwbldTV1gycDk4X2tWZEFrUFJteFAyZlk1X2FEVkJ4NXIxWlFHS2Q4M0gwdEs0VEdLU1hYQ3NUQnpuNzF3bGFtZk9pdkIxWDl2NXBsOWJ5V3NzYkk1aEVXVmsxaDhjTlZMS1JsRHpi?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "60746e76cc55",
-      "title": "Life-Sciences-Standort Schweiz: Besserer Zugang zu innovativen Therapien gefordert",
-      "published": "2026-12-18T19:16:57+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "healthcare-innovation.ch",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1lsQXp1b2tjM3ZHZks0T3NwUDVwUUFoQS10VDFHRklydnFwam16OTJRbGVLUzdNTHBuVjlhbDNWanctZjg0NXFhbml1Tm43eDM3bXItaDRjY3FoT2VpTDVLV1kwSlR0ZVMzMVNmSVM2NDRKaTNQdnhoVEdGWnhKRFZ4WnRhWlp4SWNUUXlmQWZBTEgzSHlpMkRDcmM1VUd1MmRCVktxdnUxN0Q1a0MxV0VUdlA4MFg3dks0TU5pN0lPd1h0SjN2bg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e6b31c2878f0",
-      "title": "Größer werden um jeden Preis: Warum Teenager plötzlich ein Krebsmedikament einnehmen",
-      "published": "2026-12-18T18:50:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbEE2bnY2VFh2djRBdzZtcFdibFpwaF9BQmVZWm85VXRuZG5VUEdUV29ZOEticHZxUzZybGdSUzFHbElnb3h3MWJ3NEFpRXRPdGdTcGwyNnNpei05VU5FY0FBNThCUHlsUjhrMmVra2dKMEk0a29ReEg0ZkNocjluMnJpc0tYOThja0FPbC1PMTVhLU1maWlxeHhwU0RWWG43SWx1clFrU3h2dDFNUjFnUU1uWnZ6UklDdmxlWGh4UVNHc3ZTY1FLYXpwSG9DN0NKclRYczVKQUh4Uk5adlNwanpuQktHZG1GbzZxemYwdVRNSWpMb0p0SEM1UlkzRWxMYlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7647c3af7dba",
-      "title": "Neues Leitungsteam der Selbsthilfegruppe - Fränkischer Tag",
-      "published": "2026-12-18T16:56:09+00:00",
-      "summary": "Neues Leitungsteam der Selbsthilfegruppe&nbsp;&nbsp;Fränkischer Tag",
-      "sources": [
-        {
-          "name": "Fränkischer Tag",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQW1Ydm1oSXNlVm5aeGdmeWlUZDV3cjZZMWJpbWt4b0F5QlZfYlNGQ3RZVjY1RGdaM1FuNXJfTUhNNVJ2dWQxZXpLQ3Qya2ZGak9pSVdvZG9PeDg4eDBNSjNmUXJ2eUNuR0dwTmVFa0hydDk0MnZ2MGsyNHM1aUtfSE9ieHNOS29rU2pRbmRYcEdUOG9zV0lBMWpDN240N0JuT2hsaVZQSGJMZ1RaWVJN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d52c2c818f13",
-      "title": "Wenn Krebszellen die Therapie überleben - idw - Informationsdienst Wissenschaft",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "Wenn Krebszellen die Therapie überleben&nbsp;&nbsp;idw - Informationsdienst Wissenschaft",
-      "sources": [
-        {
-          "name": "idw - Informationsdienst Wissenschaft",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UZWJxS1laVUdnRERBYkYzYUcyVnJ3Snh0Wi12YWRKbF95MTRIeXlmTEl4c0lrdDN2R0hmeHVBYzk4dEViVXBNQ29hUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6885902239c9",
-      "title": "Weniger Luftschadstoffe in Afrika könnten auch in Europa Leben retten",
-      "published": "2026-12-18T15:31:30+00:00",
-      "summary": "Weniger Luftschadstoffe in Afrika könnten auch in Europa Leben retten&nbsp;&nbsp;Scinexx",
-      "sources": [
-        {
-          "name": "Scinexx",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaUZRb1JOb3N5U1p0OUIwaFJMaGtiMlRrSlBvaUlTUDltY0pqa0I0Y2doQWhnSjUyeTY4SzQ5TlVVZmN2N0hBa1dOa2FqTnJEb2hVcE9BemExejRLS1pqWEFjeGNTSFNLTThETjdad1VjTHZYZ3l1OHR6ejMxUDljalBfSUs5WUlVS3VJRm9kRUNWNzIxWjJSbVlTaS1vaUhWX1N6SS1SUDhZZlBuZkE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b1e387e49f7b",
-      "title": "Regeneron-Aktie erhält Dupixent-Zulassung für Kinder in Japan - AD HOC NEWS",
-      "published": "2026-12-18T12:54:59+00:00",
-      "summary": "Regeneron-Aktie erhält Dupixent-Zulassung für Kinder in Japan&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMjRZWWM5OURFLTAwdmY4VUgzcXk0RzFtcEp2ZUJjUWMzUTlyYUlkYnB2YVFOVWFyNGp0SmxZOVVZR0FHc0t5S1dCTGx2REZmekNOWlRkaTRONkZRQTkxVWNQYXQ5cVp0U1MwdlZFREVZZ05RQ21hMjB1b0FQVUUyZ2hkbzZmMFgtaU95ek1GRU1CZ05EZm1fRkpQVy1FU01rcTJtcGlnOG0yU3ozWDAtUmZFUjEyMDVGMEVRenNLX2JmZ2c5?oc=5"
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGFUTnFMZ0FQZ2o4TnRvbVNYdUx1ekNIeXRTUFhrdUxYTGdzTlVGbHAxRVNzemhXeDJJVGZuM0FJZkdVYW9ET0hkM3VJby1PSTRrdXhaLUlsZnA0a3piZlNYeG55N1M3YjRxcFphdFY0bWh6U08wSURCR0Z5eThxS2pFUXdjMWpFMUdnbmM3VWFreklPTGpWMW56TlNmYjl6STdSdlo3b0lqdlBFYTVkNGtDNA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -334,19 +99,6 @@
       "matched_keywords": []
     },
     {
-      "id": "cd2ed7548eed",
-      "title": "Neu in MS-Kompass: Symptome verstehen - AMSEL e.V.",
-      "published": "2026-12-18T12:22:00+00:00",
-      "summary": "Neu in MS-Kompass: Symptome verstehen&nbsp;&nbsp;AMSEL e.V.",
-      "sources": [
-        {
-          "name": "AMSEL e.V.",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTnFhd0R0eUo2cFlKS1J4eHhfZGphQ2g2UG82S1ZaWVdPN2JHdmY5RU4ta3ljMlUwYVJYZTFjcGNzbXlJcjY0MUJtMFJ1dnJId1czTnh0ZzJMZWt6emRjejluM3VqVDh1SnBlcW5EbFpDdzhJZTlBbUZVSGtRdGtVVk82M3E3RktpZ3FmaDVqRnJsaExsNWlRa0NRZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "94764ffc30cf",
       "title": "Bluttest auf 100 Krebsarten in den USA zugelassen",
       "published": "2026-12-18T10:23:18+00:00",
@@ -355,64 +107,6 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTER2ZXJtaXFhbm9pSWNNUEM4N3RIWlhPQzkzNXhiZmlqZkpORmZ6ZmppWWJYTUQzOUNJS0RMSjBLd2tFMmlHVnIyMk9peWpQZDlfcnpZS2xWanFpS0lDbnFvY0tpX3VaN2ZNWE5xRkxZY2dGbzhRZmVxa0dmY1dYMUFOamxzcVFkQlF0bmZR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8db777ba62cb",
-      "title": "Rheuma-Liga begrüßt Anpassung der Rheumatologenquote/ Mehr Rheumatologinnen und ...",
-      "published": "2026-12-18T10:18:21+00:00",
-      "summary": "Rheuma-Liga begrüßt Anpassung der Rheumatologenquote/ Mehr Rheumatologinnen und ...&nbsp;&nbsp;Presseportal",
-      "sources": [
-        {
-          "name": "Presseportal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUTFc1b3FsUlIxempVWHNvbGZfSEl6ZFJhRnhkd3ZSQ1g1dHhfOEpLX2tyZ0dMOTZLUmttRjNBdXV5VHl5ZEM0OXRJck1fMnRxVENvcl8zNA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7e37ebb81004",
-      "title": "„Multiple Sklerose – Stärke hat viele Gesichter“: Das Motto für den Welt-MS-Tag 2027 steht fest - Deutsche Multiple Sklerose Gesellschaft",
-      "published": "2026-12-18T10:03:38+00:00",
-      "summary": "„Multiple Sklerose – Stärke hat viele Gesichter“: Das Motto für den Welt-MS-Tag 2027 steht fest&nbsp;&nbsp;Deutsche Multiple Sklerose Gesellschaft",
-      "sources": [
-        {
-          "name": "Deutsche Multiple Sklerose Gesellschaft",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOalN6WWFNNWVnOUdOay1QMWdjWlk0QzNQQkJ3OGZJZlluZ2V5cU5YcGRSN1JBcFpfLTZ1Y1NWRHlRaldMaGlYWVlRY0Q4cUdIQVhyVW1IMGU1NFZkeFF0WlB3MzNaZVcyZk5uSzN2UER1bXFVSnQ0enNXU0FUWlNwbVYwOGVRUjhXWVd2TTVJQi1ubF9PV1djOHNJYnFUUXExMUxMNDN3eFlIeFhtZXJQbEdPNTBHeHljdW1jT0RNb2N0ampNbEtRdlhYbw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "Multiple Sklerose"
-        }
-      ]
-    },
-    {
-      "id": "52d8e2abf3b1",
-      "title": "Stammzellähnliche Leukämiepopulation definieren persistierende Klone - mgo medizin",
-      "published": "2026-12-18T09:05:02+00:00",
-      "summary": "Stammzellähnliche Leukämiepopulation definieren persistierende Klone&nbsp;&nbsp;mgo medizin",
-      "sources": [
-        {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUQ5WERqRmlBTFJfLTJ0YjVWZW1jTnd4NllYV21WRFByTGRRUk1VemJvNldkeEozYkFUeC1fY3VtTzZwM0oya3cwMG5yMFRRUDBBbmt4dndFVURsdzYtOGl4QTVPRTk4OTJSZlNFVzdWZTNtWDVJMDZDXzZYR09xMU5HQW4zV2lEZ19rYVV1WmlqOWtFRE9zU1Rra2ZZMFJoZ2h3U0pBVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5003fd633dea",
-      "title": "Chemotherapiefreie Behandlung übertrifft Chemotherapie bei Mantelzell-Lymphomen - mgo medizin",
-      "published": "2026-12-18T09:05:02+00:00",
-      "summary": "Chemotherapiefreie Behandlung übertrifft Chemotherapie bei Mantelzell-Lymphomen&nbsp;&nbsp;mgo medizin",
-      "sources": [
-        {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWt0dGFsRERaMHRheHZKcWlKdzBsYlgzT2FkMlQxbWNYd1pmZGZvV3B1MWtBWWJ1bVB2WU1mM2g2dTFxd0FqQTM1RUFSMm1vbmFsY2k1UlRucFQ0aHZvN01KZ2NrZUNXOVdVZlFwUkJDVEowXzA1am9WWVlZVXpDakd4Z2ZtdHdQeDRDdmhZa0M1d1diV29xMmM0SXptMG1UMTB2emNZSWVCTmtWMG1md0dHc0o?oc=5"
         }
       ],
       "matched_keywords": []
@@ -431,88 +125,49 @@
       "matched_keywords": []
     },
     {
-      "id": "9c6ead1bf74d",
-      "title": "Hund Enzo bewirkt Wunder: So funktioniert die tiergestützte Hospizbegleitung in der Asklepios Klinik",
-      "published": "2026-12-18T06:00:00+00:00",
-      "summary": "Hund Enzo bewirkt Wunder: So funktioniert die tiergestützte Hospizbegleitung in der Asklepios Klinik&nbsp;&nbsp;Merkur.de",
+      "id": "0543b3d38780",
+      "title": "Ein Jahr nach der Trennung: So feiern Daniel und Patrice Aminati Weihnachten",
+      "published": "2026-12-18T07:39:00+00:00",
+      "summary": "Ein Jahr nach der Trennung: So feiern Daniel und Patrice Aminati Weihnachten&nbsp;&nbsp;STERN.de",
       "sources": [
         {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa3NaTEg0WTdVa0RjbWV4eDFILWZ5X0MzUVpBWkdNNHQteXdjWlEzN0EyYXNGSnhFQVNoU2hzVzhLa3I1eFlXY1hCeEc5RUp0QnViNjk1MVMtUVE5N21TUVlzRTA4T2FudlR0clRKaVZrVi0td2g3YkNWYjhGalFGVUl6MVhTd2ZZdTV6aDFTVlNsQUhBYkdVWjdsX1dYbnA2VnlveUVfektod2ZoaGpxeU5PZUJqZHM3TkZKTnUyUE1UQ0x1YV96UWFWOTJKRFU?oc=5"
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNejFOV1M5c2JKVjZVb3FhOEdvMm9qeERSLS1DQXp1S2pKSmJJbVhuS1k4ZEJTcWhIblA0dzdmMnd4V09kUlg0R05IaEszNlNOLXVmT1V6QTB1LUllaVNUOTJvM0pGMm9ZUU80bEt4Y1lnQXQ5MC1vTlpTNUprOUZFTGI5QmdGM001NW9Ca19JWm02WnJNUy1iMm53bm5NMW9aYmI0Wmtka2lnWDQzcmc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f7fc1385a35a",
-      "title": "Moderna Aktie: Neoantigen-Therapie mit ermutigenden Frühdaten - AD HOC NEWS",
-      "published": "2026-12-18T03:21:25+00:00",
-      "summary": "Moderna Aktie: Neoantigen-Therapie mit ermutigenden Frühdaten&nbsp;&nbsp;AD HOC NEWS",
+      "id": "e6b082fd3ef7",
+      "title": "Was passiert mit den Augen, wenn man nicht blinzelt?",
+      "published": "2026-12-18T02:13:59+00:00",
+      "summary": "Was passiert mit den Augen, wenn man nicht blinzelt?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjhCLWVubXpXMy1BMkpFNWtWN1J2TmJ2aHplb1FteDZjZUxSMVV3QWRWVk5nMXAzQ212Y3hoODR1dWpnXzNYNkxtbEdxUlZYbTEwZmdBWmV3aEVabml3NzJhekNNdEZMTExRMnhBZUlPTlJZb1RQamVzQjh4NjZ6bjRBdUZjeGtRMXItd0xPeVpDQ204SGxSUHMxY2ZUdUpiTGNzbWVRWXB6NEUxTFBHX0tfVjhZcmFCM3pWZDlycDBhT3VqakJQY0xaQ3F2dw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RLUJCb0dZT0JuTmpFM0xib2lYZVRDUHAwREZLclZUZVVRN2EwR1hsU1h5bUVsenBpb0N5VWpMd1prR2Q2YVFNUFFhTExSd1pucTZYM2o1UmRfU1JjYkRscEg2QTJCRVdlSmpmNGl3NnpabHpRaFE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "260132e0acbd",
-      "title": "Airfield Bio startet mit 285 Mio. US-Dollar aus Serie-A-Finanzierung und entwickelt neuartige Biologika mit Best-in-Class-Potenzial gegen Immun- und Entzündungserkrankungen: Pressemeldung",
-      "published": "2026-12-17T19:55:02+00:00",
-      "summary": "Airfield Bio startet mit 285 Mio. US-Dollar aus Serie-A-Finanzierung und entwickelt neuartige Biologika mit Best-in-Class-Potenzial gegen Immun- und Entzündungserkrankungen: Pressemeldung&nbsp;&nbsp;News.de",
+      "id": "641ec3039159",
+      "title": "Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“",
+      "published": "2026-12-17T20:20:00+00:00",
+      "summary": "Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“&nbsp;&nbsp;HNA",
       "sources": [
         {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcVpFSnhDcS1HenpDdmRlOWJCZ1hHbkFRVGlyY3JCUzNYYXM0Tk8xckEzbkotM2VINkFqaU1CT0JiRlJja2J3bW5MS2V1Y1hYZnYzbW1kTzA4LTJLVGtEMDBCcHdrX2RTYWZvVkJYdHZlcGlHN09abHBaSHNlZ1FGQUZDNVhTOGlEWkFjdGFZLTJCemJ2NW5IVTZqckc0UTN1NGl2VWNUcWdYNTBOMXhQRVloWDY5QnZELUUxOEpNQ3UtXzZfU2VnUDNOVkxXLWRQVFFjN0VUOUpsN0t5UWJkZnBTdFphcFpOVC1nWWJoMHZXdGdnNFNkSlY0TnBQdzE1emRST2dpSll5WmE3eDZfNlBtTzZXeEUxa2JwbEtIT3RTcnJvdkhnd2llT0RBWmF1bkdad21kd3phekJDVXdiYkV1eEEwMUstck85WUI5TmZtLWdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "16ae94fa5c7f",
-      "title": "Telix-Aktie: BLA für Nierenkrebs-Diagnostikum erneut eingereicht - AD HOC NEWS",
-      "published": "2026-12-17T19:40:32+00:00",
-      "summary": "Telix-Aktie: BLA für Nierenkrebs-Diagnostikum erneut eingereicht&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGtHbXpSUXpIbDd0UXh0OGdubVVCdWhBVEUtRWFheEQ0N3Y4bWZCYVd3MWRiZ25RTTI0Z1U5TlZKSnhvRmFaYVJoQnc1aHlKWkl2YUZfXzl6eFBDUFREMFNrRVc2MVJDMzJ5cEg3cmZwSDRoeGVIMXdHeUR4aWRvQXl2RUNsWlJxRmdOSzU0UkVRc2FnMkNmQk9CU0tvVmJTR2l5X0Y2dVNCa3ZVUEhWVWNhOTVZWkN5bVI3NzMzTWtHMkFDdGc?oc=5"
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "Nierenkrebs"
+          "name": "cancer",
+          "keyword": "Krebs"
         }
       ]
-    },
-    {
-      "id": "9f01ef8dffc4",
-      "title": "Langfristig gesund mit HIV - Empfehlungen zur Therapie",
-      "published": "2026-12-17T17:07:44+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "schwulissimo",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHZ2WWpqSHQ3UENBNVU1TldHRzJFcHcxeE1MZ05FbllZekNCcGVlREZzMVdiY1lEWWFleUhFbmJTV3lfOHVJT0hRWF85cXBQWUNkUWNiWnlyMlEwMWxzcWJmcnVYYUItRW9kU3dYc1hvZWhFQk1hd3VoZ3RXUFJ3c18wVjRwZkppWlVzRXhHZjFLQ3JkWjVjYU1IM0dRN0h3SGxR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5bcb1ca3e28a",
-      "title": "Johnson & Johnson meldet hohe Remissionsraten bei rezidivierter oder refraktärer akuter myeloischer Leukämie unter der Behandlung mit Bleximenib, einem in der Erprobung befindlichen Menin-Inhibitor",
-      "published": "2026-12-17T16:40:00+00:00",
-      "summary": "Johnson & Johnson meldet hohe Remissionsraten bei rezidivierter oder refraktärer akuter myeloischer Leukämie unter der Behandlung mit Bleximenib, einem in der Erprobung befindlichen Menin-Inhibitor&nbsp;&nbsp;sharewise",
-      "sources": [
-        {
-          "name": "sharewise",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNHdoc1JsUksyT0FqNG5WeVU4RzFiekJ4cGRPa0hJc21GeGpJcTZBVV8yQVRnR1E0Y2ExZHRLcU50OXpfUXZCRjY3OUo3UWZvMGotUFBmTGJyMmxseVphN3cwOTVvWGJJSnZ6T0t0VEJ2VXY5d1lrYmQxR2RHM2pvRlh4QWlkMDR3djNHR0laSGlwbXZmOXA2U21KNENEdjhibDdtQ3F2VkNuYzhuZ0lpTnVYeC01LXJlVzM4WHpEWkxIZ1dBeUlBTG5teUd6bWNYRmVDUi02SkR0YzdLSm1MOS1TNVdzVFRMcDZBZVNQVTFFMTlFUjZhNHkxSWxLaDg?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "565fe0a86944",
@@ -523,32 +178,6 @@
         {
           "name": "Westfalenpost",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVzlfREtyY0pzNmlXd1dFSHB5VVkxbDMyZm9pa3VEV1VTUlFVbW4wSzRkcWV1SkhSMzVVbzlFdVFpbGptdzZMempMbGgxMG1CTWhUSDV5cmJ1QS1qSmRPdFlpTzFYenZsQU5iSE81aXZDZ2ZGTXBISHRaeHJHaWhkcmlXTDQ0M1ZLdFRWMkctaEZRV1BVSzdfRkRvNnlqeFVjM2hJNEs5MGVUVjlBVW9ubloxazFuNG5rcmwzNDVDQjU0WXplNUlmNmlrcG05cXhtbUE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a019c6b01e76",
-      "title": "GSK-Aktie: GSK vereinbart Übernahme von Clement für bis zu 1,4 Mrd. Dollar - AD HOC NEWS",
-      "published": "2026-12-17T15:23:46+00:00",
-      "summary": "GSK-Aktie: GSK vereinbart Übernahme von Clement für bis zu 1,4 Mrd. Dollar&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOU5OOGl2S2RZMEViX3FCVDJNUWQ5SElHY094WHhvU1IyWHllZFNyX0lSYTJ1VGJ0LXVpUkF3N2FmSW1JbzBGTEFuUDVkaHlhMWhuVlJzZGFIcGZ0bVZRMm9lNVVIZnJGNjNlTzJKcHNPMGhmbnY0bEVBUFRrVzhUdEtzaWFBT1ZUZHZUZlFsRVhtSDRsREJTVkZNb0hPY0V0MC1IRWF4SkVsdFNMbmxicHljcFk1NUNXRFJ4R3VadndkRUJIMjB4b0lPOGJReXBpNHVz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2fdfa6a31518",
-      "title": "Novartis Aktie: Cosentyx erhält EU-Zulassung für Jugendliche - Börse Global",
-      "published": "2026-12-17T15:22:23+00:00",
-      "summary": "Novartis Aktie: Cosentyx erhält EU-Zulassung für Jugendliche&nbsp;&nbsp;Börse Global",
-      "sources": [
-        {
-          "name": "Börse Global",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOE9GSXY2VHQ0dFo3VGNxUkhGaFJyRjJIdlgtZXF1MUNrZERYWWhxTi05N25QTncxaHJXUVJwblh0Y1pSUFlmdlliRnBneGJSVXlnd1NsdVRKVEhFN1A3U1BSX2JVOUIxcWo5Rl8xU3JSbzYyZlZLRmNGMGVtNzc0SFdSU0RiN3BFY1F3TmhqWXo1VzZMcldPVFJldGJsdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -567,32 +196,6 @@
       "matched_keywords": []
     },
     {
-      "id": "4a02bd0db5b3",
-      "title": "Pharma und Politik: Der Tanz um die Standortklausel - Pharmazeutische Zeitung",
-      "published": "2026-12-17T13:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTgzQWIzcURKdHFMUHNVQTVCOERUX2o3eUp1UlJYdE84LXFRSmdQc0RrWUJYNFc5eGl3cDlFVUJjZkxIcXdDYkJCZ2djM09tYUJxeUN6NXRIdGpsM0JvcVk1ZGFXRnFDQUhCNnFxRy04SjdTaE1fNk5ZalF2Q0RoU1B3ZEM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b814afb29767",
-      "title": "Vorbild Malu Dreyer: Auch mit Multipler Sklerose ist Erfolg möglich",
-      "published": "2026-12-17T12:54:46+00:00",
-      "summary": "Vorbild Malu Dreyer: Auch mit Multipler Sklerose ist Erfolg möglich&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVdjbHF2WHNJMkFnSmJtalozVmV1NXRfQmxtVXFLLVN5RWNtazNIQUw4Rm5BODdZNFpIWFlOLXg3eEZ1WHphNDBwTWota0YzcER4LWlLQmxWc3lmWm5ORU1KZllVUXo0Qi1UazFuYnB0RlFFYjIzV09iMVNrNUpxdWU3bzgyS3NDQ2ttYzNLNnhhVnBTWGppSmFLQ1BIQXdXOXJ4ZV83YVFWVGsxUERlXw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "c3363ffbae2b",
       "title": "Gängiges Grippe-Medikament könnte mehr schaden als nutzen",
       "published": "2026-12-17T10:32:55+00:00",
@@ -606,111 +209,66 @@
       "matched_keywords": []
     },
     {
-      "id": "d66e4eb67e92",
-      "title": "Ribnitzer leidet an Multipler Sklerose: Diagnose kam erst Jahre später - Ostsee Zeitung",
-      "published": "2026-12-17T08:42:04+00:00",
-      "summary": "Ribnitzer leidet an Multipler Sklerose: Diagnose kam erst Jahre später&nbsp;&nbsp;Ostsee Zeitung",
+      "id": "497e381b06ae",
+      "title": "Biosimilar-Rabattverträge: Pro Generika wirft Kassen Trickserei vor - Pharmazeutische Zeitung",
+      "published": "2026-12-17T10:30:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Ostsee Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcy1ERzYzeWpBbDl4Ykt2dlVETDg1QXJ3N09NRmV1bzFfSWhWU0JoRG5QZTJyV1RWY2I4cVVjeldYZ2pEVDZKWEVnaGM3ZlZZSEFMRHYtS1h5OFdMNTI1cE5IY2NwM3o5SE5TSm5PYmxEcHRfT2w5S3l5dzl4MjZrZkpPWjA3N2s0QnZLb05Yd1hFVHNMYmFuTnhUTktidEItWU9HSHJGNi05QmluRVhZM3lseUtEN2ZYaGR2YVpORjhQdkgxUnQ1dFFhNDAycEpHaG1HMnZ4Z25rWDlIQ245WEs2RHZHQm5CdVk3dDRWWUxyQ2I3cjMxb1I0SGw0WUhQSWdqWTYza9IBowJBVV95cUxNQUp4a0JjN1pLakVIaTYxVDVWcGRlNW5hYWJMUzJ0SDFucjVfNWw4NE9fNVl5MXUtU0lvaWVFNG1ZdDQxZUEySmFrUHlrd1p4bEl2YzhvclNteUpaaUx4OEUtc3JiWG1rV3htU1FZYW16bTZ0MVJfYnNaU0xWN0VxVDdTaXAwSXJKaG1LVzg2cVNTY202ZlFBdFNoNnE5dUVkV2pINl9mTkUxeWRaVXpxbHoySEZYNGQyMllVdVBLU2xXeUdtVzRWeUFtTlVyM3ZPd0FYLXE5TmlvWEo1ZFlrZnlrZmNHWFVCdW5pYm9WSWdscXFKSldpaVFGS0Y2S0padU15Q0VfUGhaZkk4TnFDV0pBTkJuMjdabmFNdmVlS1lMalU?oc=5"
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWFEbWVBOFY2emxZVG0xR2lwRG5DWllnUlo1VFN1VzdTdGxzaXlIZG1Hcks0UmdBXzV0c2JMdm9RQXR2WnBfekRPbEVrV056X1M5X3VyMGFvWDQxTzNpUG9wS0thczE5Q3ZKdFBQbVhVQzZOWm5nZk1sMlNseC1majJsNk4tdnZYWW15RjB6VXo?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d1cf3b70b1cd",
-      "title": "Studie: Soziale Faktoren bremsen optimale Krebstherapie",
-      "published": "2026-12-17T08:25:00+00:00",
-      "summary": "Studie: Soziale Faktoren bremsen optimale Krebstherapie&nbsp;&nbsp;Kurier",
-      "sources": [
-        {
-          "name": "Kurier",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmFmN1JiM19UQWR6VlJkM2o4akdlczBZUXlYZDQ1YURDbFpfMkRrUmw0RkJhM01GNG9JcjByQlR1VEpMODZGMzhuUWhyb0diQWxrVmpqdlhVZHY1VjVXR0ZZZF9xLUp0TURJMzQ2ck0zMWZ3Y09xU2tBUUNHV1JBZWpXS3FsQ21wdG9IVHl1Z2RXM2dTaGNQUVFjbGRXTzBaNXpWQ2h6OA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "52400c6e7eb7",
-      "title": "BioNxt Solutions Aktie: Schmelzfilm zielt auf Schluckprobleme bei MS",
-      "published": "2026-12-17T08:18:23+00:00",
-      "summary": "BioNxt Solutions Aktie: Schmelzfilm zielt auf Schluckprobleme bei MS&nbsp;&nbsp;Goldesel.de",
-      "sources": [
-        {
-          "name": "Goldesel.de",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVlZzRUQ3LXZnZ2llMkR3N1VLMVBYNE5qUTd4cjBZd0s2QzA5OUo3a0pUYnhBWHVsMlVkbmdoZmxqSVJJMm9wZVludHo5Umx5VGc1S0hjcXhqV2o4M3drVENIUF9uQXI4dmhiY0VlUGZaMjNvSGpwdzU3T1lKbjFBaThUVHFlZzgtdW56UWpaWndTUlM1akpNRXY4bVRDcjF3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "14ccae999a48",
-      "title": "Multiple Sklerose: Wiener Forscher entdecken neuen Therapieansatz - KOSMO | Eine starke Verbindung!",
-      "published": "2026-12-17T08:07:54+00:00",
-      "summary": "Multiple Sklerose: Wiener Forscher entdecken neuen Therapieansatz&nbsp;&nbsp;KOSMO | Eine starke Verbindung!",
-      "sources": [
-        {
-          "name": "KOSMO | Eine starke Verbindung!",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMExqSXRrSVpBUVVqenFnMDB3R3lzYmlaRV85NmZ2RkhPMW9TQlRVNHlFMTFHcTNjT3pzWDNUeXJsZlprblRZdTlpR1h0X2pxY0JuSFhJb2pKNWZ3WlFvTWtXUDJKQ2g2Vy1wa2Zxc3o3U1FJamQ5d0pGNjlGWS1LN1I1Z2trRFpXeTRDR2VWSQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "Multiple Sklerose"
-        }
-      ]
-    },
-    {
-      "id": "6bc86f1d11eb",
-      "title": "BioNxt entwickelt innovative \"Melts-in-Your-Mouth”-Arzneimittelfilme zur Deckung des bislang ungedeckten medizinischen Bedarfs bei Multipler Sklerose und Myasthenia gravis - Yahoo! Finanzen Deutschland",
-      "published": "2026-12-17T08:05:00+00:00",
-      "summary": "BioNxt entwickelt innovative \"Melts-in-Your-Mouth”-Arzneimittelfilme zur Deckung des bislang ungedeckten medizinischen Bedarfs bei Multipler Sklerose und Myasthenia gravis&nbsp;&nbsp;Yahoo! Finanzen Deutschland",
-      "sources": [
-        {
-          "name": "Yahoo! Finanzen Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEJvdEQyMkdiYk9FbmVTekxnNGxDeWh6Y3ptc1VDaG9LNTJIMEZHTG1FTTk3SVBYWkNNQnJfZHpRYXA1X1lJbXZUM2Y0WUZsdlh2bnNjQ2w4MzAwWV82RE1kVEEtbTgzUjd3b3lfbnBZX0p4cEdnbUNfOEJlQmoyN3REZm8xb0lnQ1YtMVlZeU9GQzdON1hnQUNESQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "162478d8b628",
-      "title": "Große Sorge um Christina Applegate: Rollator & Schmerzen",
-      "published": "2026-12-17T08:03:49+00:00",
-      "summary": "Große Sorge um Christina Applegate: Rollator & Schmerzen&nbsp;&nbsp;oe24",
-      "sources": [
-        {
-          "name": "oe24",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFwZy1yeVRZemh1ektma2VTRW15QjJzcDQ4eE11ZWFkeGVlazdCVGdlZUpqeVRUczJqXzlHOHFKbXlTNGFMRzFHS3BkRWdzNGRuLXNRbzE0azNZdmE4bFdLVmVybVRKZmVXeTFCZWdVX2RNN3pUQnlzLUl4RGRkOHdmS1k0MVZrN2hSejBld9IBlAFBVV95cUxQeWw5aVUzSUQ1ak1yRXBGTkNWYW10bGtZQjlHTFhUTkJmbHVKa211SVNGRUFNVXpOQlYtM0p6U19fNWo2aThvZDRhZ29jeE9iWEFHRFVsT0ZhWm9oTmN3V0t6UmlOR3U3bzZRUWZ2UWRFeGlqNVl5Yi1qNXBZQWthcG53N0pmUnNQWU02ckNtNXlhdjV3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f9e315bb8601",
-      "title": "Börsennachrichten & Aktienanalysen - Börse Online",
-      "published": "2026-12-17T07:17:00+00:00",
-      "summary": "Börsennachrichten & Aktienanalysen&nbsp;&nbsp;Börse Online",
-      "sources": [
-        {
-          "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNMTlveUU1U29zTzRVZ3hVWU51MDgtZDNnU2psTFRsS1NLMWRhMkY0WS1LRjltejNRdTRLZFhtQjVSandYQnFXSjhvSzVCenRBeVAzdGx2cThsX2xGUlg2enZMNHBUU0s0Z2RHTzZBb2w1akltc2RKNVk4emJ1dGRuM0Vuc2FMeE1HNDVmcUpCdUJvYWxDc09vT1pBOHBFWndxYXJqQlhfTDJqZWZOaURhZnRLQ2JCUGpyVzc4cTI3c3hyMm9BOHNTc3FQWWw1XzlUVWlKY3RocEFHNXpzMXVROW4yWXhJemRZS1BzQWxoZVhVVy1DZVNfUUM3N1E0bi00aFRnVlFpamVfY1Z4SkpEajRTcXRzVkhzb0tzTFZrWFFBdXB0Q3NLYlI2RkcyUXViVm5KdE45TnZLN3hmM0dHVFNJd3FDdzl4TTFTYnJLMk5kd3BSR205Q3lBMDJUUF9KNHpEWlBQbw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "034e855c1385",
-      "title": "Nahezu 100 % der älteren Menschen verfügen über Gesundheitsdaten.",
-      "published": "2026-12-17T05:31:35+00:00",
-      "summary": "Nahezu 100 % der älteren Menschen verfügen über Gesundheitsdaten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "01d95c176151",
+      "title": "Bei einem jungen Mädchen mit Bauchschmerzen und generalisierten Ödemen wurde eine Nierenvenenthrombose aufgrund von Lupus diagnostiziert.",
+      "published": "2026-12-17T10:21:54+00:00",
+      "summary": "Bei einem jungen Mädchen mit Bauchschmerzen und generalisierten Ödemen wurde eine Nierenvenenthrombose aufgrund von Lupus diagnostiziert.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZlhxSmhaclhMVkNBX01tRkZIXzBOemRJbWZrcWRpeWtKb3NBR3IxS3lnMzJwN2tkVWE0UVg2b0o5NVpacjJVYTY5YkU1UTFfX2doaHYxRDQzbzlHRnJvRjZ0NmV1a1BiV1hUbW12ak9KTWszV2xRRnBfN3Awb3YwaDFsMWVEbWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOXBVckVQbUF2aGRZSVpDbThxalNteTN2VG84MTBBNGZzTF9tQlpUT2xTaVdhYUNUUTFnclJ5Qk1jXy0yZ0NWempNN2I2VkxPbFVuRTlQYlVwYmtDYXNWcjlqVlUzbDZmZ1VQbXdaRXU2WGQ3MFIyUUFMbHdjeDRsc3dwNXFJZk5UY2d3VG96aFBHbm55OUh0cEF2QmdGSTRJaXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5996b8d730d4",
+      "title": "Calciumoxalatkristalle im Urin: Was nun? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Calciumoxalatkristalle im Urin: Was nun?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNamsxcDN1bjdiTWZqSUM3OW9haUNNQVNSSlluWlR5UkhsZk5hZU43SHFNYlEtbWpnQkpTcWVfdzNfVXZiblB3NmpfeFlrNXQtRUlZUFRNS2pVRzdWR3RKb1ZqVmZiTWcyQ2NXWGZBT2hsWndsQ3RvM0hOSXBXejk1RW50UnBwc0tTWHFoRFFISlpLRGdsVTBUNw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "77f55393d2e8",
+      "title": "Nach Trennung: Patrice und Daniel Aminati feiern Weihnachten zusammen",
+      "published": "2026-12-17T07:10:00+00:00",
+      "summary": "Nach Trennung: Patrice und Daniel Aminati feiern Weihnachten zusammen&nbsp;&nbsp;Promipool",
+      "sources": [
+        {
+          "name": "Promipool",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG90QkotTkJWa1FqTHRDampaNF8xUFFGSm9mTXhDRUpSZFRZWjNtbV9WNzRGcUV2eUVsQ0ZvZG9iT0ZlQXBOQnhEZjZqZkV5X2VtYzNrZ3BIVnFGSzJfTjdTV2E2QVF1TWNzSGlqZDNNRHpTTzhtM3huZUtHUE85VUZKQjI0R2pBU21jS2RRWmRQdVNRbnQ5QVFwZnZBS0J0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8d9cc0272ce6",
+      "title": "Bei einem 14-jährigen Mädchen wurden Bauchschmerzen und allgemeine Schwellungen diagnostiziert – die gefährliche Krankheit Lupus erythematodes.",
+      "published": "2026-12-17T07:00:39+00:00",
+      "summary": "Bei einem 14-jährigen Mädchen wurden Bauchschmerzen und allgemeine Schwellungen diagnostiziert – die gefährliche Krankheit Lupus erythematodes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2dBcVF3QzIyNmxpakJmRjZyZDJxbW5pdVR0VzNlU1ZnNXgtLVA4WWtCbXdodmtmZC1FbFF0cUpTaHczOGlhX0gwMTBZMHdYZnJsZl9SUTVSRDZyemFuTXdHbjc5YV9uS0d4ZnNpRUhkMzdvd0ZkLXJySk9SMEphODFlUTFxaHZjRXFhX2t3c3I5VTFBNEEzb1oydzBXdDJBZ2c?oc=5"
         }
       ],
       "matched_keywords": []
@@ -729,27 +287,27 @@
       "matched_keywords": []
     },
     {
-      "id": "775bc5d5a9dc",
-      "title": "Blutkrebs-Diagnose im Urlaub: Stammzellspende schenkt Mutter \"zweites Leben\"",
-      "published": "2026-12-16T17:44:14+00:00",
-      "summary": "Blutkrebs-Diagnose im Urlaub: Stammzellspende schenkt Mutter \"zweites Leben\"&nbsp;&nbsp;MDR.de",
+      "id": "b173453aee75",
+      "title": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen - Augsburger Allgemeine",
+      "published": "2026-12-16T17:01:08+00:00",
+      "summary": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen&nbsp;&nbsp;Augsburger Allgemeine",
       "sources": [
         {
-          "name": "MDR.de",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRV9EQmh2d1BLUU1FNVJfekFWQV9ISFF0bFNvQV90elBPelRVSk1oRVRTVkNXX2FBZnVpbTQtYi02dmpKbG9raFAzLW5UVVUxTzhvMTBBWGpDRmRONjVxT3JQakZtSkhWMFdnWTk4anpjdlVSVDZ2MDlRX0g3VEU0UXVIVjRMZVZRSXJjbUtrZ1FXVDRDeWZjMVE4Ukp2M0tjMjRiVnZCdjRoVG8tNWxQUDV6RzgyUEdqN1dzSHBrb3FqcjVIYUdiaWtSMXlGckdZaVZ0Z05HVlF6UW1aRGhiaEphWVFUd1htY1pZWGJFUjBpbzV4YXc?oc=5"
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOXhGU2cyMEZkcTFpamUtS3lVcVFVdjdSMEt4MF9KWHVQSVpjYlp1Mm1WZ2dsMDJhWnpYY0t6bVo3SS03WFNmekRLdGhvZnFITlNRZmJjVU51VUVudGQzTDU1ZnozRXpwQ2lDczlqZGdjUGJaOC05Mkt4am5kV19wQWVWXzVhQmI3Z0tzMVVsVkxkRFdwWU9vM042OHB2cHFlU2pqc0g4ak5qb2E4b1hFU3dOTENpT01nTTVpb2RXdy1uWGVJNzJrUWh6a1VJWVlfcGdn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f322a5ae3b08",
-      "title": "China warnt vor dem Risiko von Herzinfarkten und Schlaganfällen aufgrund der Kälte.",
-      "published": "2026-12-16T16:16:48+00:00",
-      "summary": "China warnt vor dem Risiko von Herzinfarkten und Schlaganfällen aufgrund der Kälte.&nbsp;&nbsp;Vietnam.vn",
+      "id": "04c1405cb44c",
+      "title": "Gerötete, brennende oder juckende Augen? Parthe Apotheke startet Beratungswochen - Taucha kompakt",
+      "published": "2026-12-16T15:40:36+00:00",
+      "summary": "Gerötete, brennende oder juckende Augen? Parthe Apotheke startet Beratungswochen&nbsp;&nbsp;Taucha kompakt",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0dIVjljWDNycnpqZ0RGeWMtZ1JPUzFSTEw3dW12U2Z3aFc4c19ZcVhucHN5Zkd5Q0ZjZEpFMmFVbTd4OXlvenRBbXBrU25ad29ITUFvVVdYVTlIYnBlMDM4bHVzaFVqaVA3R0ttTXI4MHg5WDk2c1EtUUVDUXBXMVhfUmtrOE80blE3Y0dNVjVQaXduOHhoS09ZR2JJQWNWdmJyTGpzN0swZw?oc=5"
+          "name": "Taucha kompakt",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDR2N2M3NS1MZXVNN0NGRUV2OEY1X0hScVpMTFpjaFVzYnZkTWQtTV9raXJqY192RF8xdnF4ejBTdTlVWGRyTU9EZFRra0FBdmJMWGxTUHB0YWQ1dlFvamVzaGdKRk9FMnZua3hGZEt4ZFBrWm5qSV96M3FYb0YyVWUtMk1Bd3dHNk1UMlgyYS1rOU5NaXhNb24xSFNMcG9Ka2pSTlFMX3Uzb251aEpZ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -781,57 +339,6 @@
       "matched_keywords": []
     },
     {
-      "id": "774f6d9ef189",
-      "title": "AKTIONÄR-Tipp Telix: Der nächste Versuch – Hoffnung für deutsches Biotech - Der Aktionär",
-      "published": "2026-12-16T11:00:00+00:00",
-      "summary": "AKTIONÄR-Tipp Telix: Der nächste Versuch – Hoffnung für deutsches Biotech&nbsp;&nbsp;Der Aktionär",
-      "sources": [
-        {
-          "name": "Der Aktionär",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVlIwM1ZPRGdrZ3c3UWRRZnhyaHNnZGwtNGNQQzg0eHJLcHROYm9NU2RBNkNqSGlyWC15Q1BFckRsbi1JQTM1ZWtJSlhoWWpleXQwd1ZfSmNoX2pNOWJ6bmV6YjhqQ08xcFg0WXJIUUJxM3pVd2ZZRjE2akcwblVYOWEzVUo1YzlTaVE1Y1hKbnh1ZzdlSVdhampvaTlwbDFFUk9oSG9OdkpESnZxR1BLcHVKeUhjYzdfM0xlUVhHRkhlYTlINHBEU1JaZ3U2NEk5ZElOVw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7c2f39925eec",
-      "title": "Heidelberg Pharma: Telix startet neuen FDA-Anlauf für Nierenkrebs-Diagnostikum",
-      "published": "2026-12-16T08:03:04+00:00",
-      "summary": "Heidelberg Pharma: Telix startet neuen FDA-Anlauf für Nierenkrebs-Diagnostikum&nbsp;&nbsp;4investors.de",
-      "sources": [
-        {
-          "name": "4investors.de",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wanZQNmtkeklsUUhqaHRmRGZ6RHpjNmtSYS1RTklrdDFUVVBYNzY3ZEx5NEhiaklodjd0bDlMQXlFNVRJa243UzRQbG1keGEybGg0Z0RrQk5KdW5NWUozdVhpUkhHX2NHUGhJUHhkVGNfVGpYcFZ5R19KRFY?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "Nierenkrebs"
-        }
-      ]
-    },
-    {
-      "id": "31cbefb823b1",
-      "title": "Heidelberg Pharma: Telix reicht BLA für Nierenkrebs-Diagnostikum erneut bei FDA ein",
-      "published": "2026-12-16T08:03:00+00:00",
-      "summary": "Heidelberg Pharma: Telix reicht BLA für Nierenkrebs-Diagnostikum erneut bei FDA ein&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDFPdWMycW16MFFnQzExTG1KYmZEX0x4aGJwZXZldVB4SnYwa1RRdzRXbE9jMi1tRnZDTlNwa3l2SnMxakZuOTRXeFkyX3MySXZSVGVXMjVOTDdaUGZJR2Rndi1KWEdDWWxSQl9qMjM4a29GZS1GcFBqU1lLdHltVzNNdmROMnp5aHFpV0U2OFpkUmZwczduWHJVQVFaZmY2LUMwemZZZ3c1YnpXTmtNU2thVGlYcDVfejc4T3NtMVdGY003cHVPOEg2aU9wNERNQkpSSnpB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "Nierenkrebs"
-        }
-      ]
-    },
-    {
       "id": "906c531babaf",
       "title": "Süßstoff kann Darmflora hemmen: Ein Antidepressivum verstärkte den Effekt",
       "published": "2026-12-16T08:00:00+00:00",
@@ -858,120 +365,23 @@
       "matched_keywords": []
     },
     {
-      "id": "e9ace58cc5f5",
-      "title": "Die USA genehmigen einen Bluttest zur Erkennung von Anzeichen vieler Krebsarten.",
-      "published": "2026-12-16T06:02:19+00:00",
-      "summary": "Die USA genehmigen einen Bluttest zur Erkennung von Anzeichen vieler Krebsarten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c38cb70b674d",
+      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
+      "published": "2026-12-16T07:07:04+00:00",
+      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaXp4cDRacWlic2hnak9zNS1IWV9LV2EtZmZrNVlUQXdQRGl3N2xTTGQ1Q0stbDJuQ2pKOWVzSHdOQUY5R1lrLVFpZkkyRWVfMnRiaExadmxJUjlTT1dPR1RFbFhOd0RnVXJQc1IwMGpIQ2hmN2dZMmtoY0xPLTY3ekN2ZWo3eVdpa0I4SlV3ekxLZDZjTHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9b9afd7d8c86",
-      "title": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.",
-      "published": "2026-12-16T03:57:44+00:00",
-      "summary": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5"
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Karzinom"
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD"
         }
       ]
-    },
-    {
-      "id": "4213c0e556fc",
-      "title": "Die Fans von Dinamo Sassari unterstützen Polonara: „Wir warten bei Achi auf dich.“ - L'Unione Sarda",
-      "published": "2026-12-16T02:02:37+00:00",
-      "summary": "Die Fans von Dinamo Sassari unterstützen Polonara: „Wir warten bei Achi auf dich.“&nbsp;&nbsp;L'Unione Sarda",
-      "sources": [
-        {
-          "name": "L'Unione Sarda",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMDkzZnBSOG9xaHI5bk5xSDRZVkxQM0taVUQtSUMzdUdSYlkwVS1sZUk3VjJFaGs5RVFQVDRmNEwyQXVXSngtaWxBZDF3aDZPTG8ySmJ4T1E1dFhNOER5R1BibmRGNGZOMTBnaG4yRTRhbnVkbk1sQlhuaTZBYzk2WWJEVjdObjJqSDJ3aXY2QThHaWFOdTJrNC14WGE3V3ljVm9YR3RjV3ZHR09MVFpSTFVfR2tvR0tRRDlGbNIBvAFBVV95cUxOMDkzZnBSOG9xaHI5bk5xSDRZVkxQM0taVUQtSUMzdUdSYlkwVS1sZUk3VjJFaGs5RVFQVDRmNEwyQXVXSngtaWxBZDF3aDZPTG8ySmJ4T1E1dFhNOER5R1BibmRGNGZOMTBnaG4yRTRhbnVkbk1sQlhuaTZBYzk2WWJEVjdObjJqSDJ3aXY2QThHaWFOdTJrNC14WGE3V3ljVm9YR3RjV3ZHR09MVFpSTFVfR2tvR0tRRDlGbA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a07ac6d6398a",
-      "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - DIE ZEIT",
-      "published": "2026-12-16T01:14:05+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVDNJckRnb1pMVG1ISktQNnd3VDg1NXpfVkVETEhsdThuR0ZPdE52UnRyak9qSEVtQVBwQ0EwQzhWc09VczdUWHNOSFM2OG1GUEZ6MmZMSFp4MWhBbWg3eF9idklSUmpwaXNsVkozbDFUTGNxcnYxWmhzSEFVVUdwTEhxTGpGYW5RZWRYS0NfWFVtQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a6a0455e6f98",
-      "title": "Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein - MarketScreener Deutschland",
-      "published": "2026-12-15T23:37:27+00:00",
-      "summary": "Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein&nbsp;&nbsp;MarketScreener Deutschland",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ0NLUU4zWmxmUGh4T2ZDSDNob1ZpSlJfMHh3aXMtVzRoeTI0ZVg0Tm9jdHZyTmlWd3ZKWG5scE1QdTdJV0txQjl0dE5qNVRYZXREbkV1MTlEUlVZcGd5X2piU2p6a0RMMkRVWkpfbUdLa3c3ZGRCVlFCbWNQRHNYdS1ZNVBHSU8wNTNaUWRpLVdONW5uS2xJUlFkZWRiQlhicl9EbXMzY09FQmZvMFh1M3pBZVJhaXQ5VGF3dGR6bkcyYnd3Uy1yT2FBNmxCa2x4RjBqcWkxSm5NUHlWTXJnYUtNbXJJeG4wYXJsNDR4NzE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "Nierenkrebs"
-        }
-      ]
-    },
-    {
-      "id": "06bcd79027ae",
-      "title": "EQS-News: Heidelberg Pharma: Partner Telix gibt Einreichung des Zulassungsantrags (BLA) für sein Diagnostikum TLX250-Px (Zircaix®) bei der FDA bekannt",
-      "published": "2026-12-15T22:52:00+00:00",
-      "summary": "EQS-News: Heidelberg Pharma: Partner Telix gibt Einreichung des Zulassungsantrags (BLA) für sein Diagnostikum TLX250-Px (Zircaix®) bei der FDA bekannt&nbsp;&nbsp;Onvista",
-      "sources": [
-        {
-          "name": "Onvista",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZTBrT1VQMDFzbTltWVctbDRENnUtN2NDNWYwR25BVVFjaVRMUVhackhVX1cxQ3pzR2pYUGlySlR5aWhOVUdPVTVldHdoSmRmWlJXZ2Jmazc0M09DcDJraXFURG5zN0FXY3ZlS3JYT3B2MGZuZGFhZXQtWHFsQVhMNkdMRFFfd2lIMjQ2SmVWckxZYnEzaUZpaFJ0OEF3MjFJLTMzcmw5LWdQTllNYjdjLXg2enRZS1dOTUw1R05EVl9MaUxNVmdBQ1BUcUhwenFhWnhjR1ZVYm04V0p4bW1Pd0QwTFRWaUJwTVJJRzRxYTNTUjJhRWdoNnFNOEhuSjRhMjJiSFhaWFp2OWZBS19IMVBrN0NHcVlLN09ka2JHdklPYjg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "50680047f511",
-      "title": "„Ich will leben“: Lügderin kämpft zum zweiten Mal gegen Leukämie - Neue Westfälische",
-      "published": "2026-12-15T17:24:00+00:00",
-      "summary": "„Ich will leben“: Lügderin kämpft zum zweiten Mal gegen Leukämie&nbsp;&nbsp;Neue Westfälische",
-      "sources": [
-        {
-          "name": "Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeFM1RzFfMV92ZVg4UXVrXzcyOTI5RkRleWFPeHdrZGRFQjh1TFIxbXdhR21CNTU4MFpaVFhZbGtFWTc0TkVJRE1vcmZFYW5tamV1TXY0aVBVWmpsMnVDT0E1d0FJNC1aTzZFekpmTzFLYjBGYzZzTWYxejJaaUlSSnE1TE1yTEFjTENfRGN3QXlkUkx1U3JGOWJaeGJiNUM3TXZzcVlpNVV4bHpvT3ZkbjI5cWdRS3QxdXc5NTZRd1RuNkU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f769c51d3e8",
-      "title": "Polaryx auf der Raymond James BioPharma CEO Strategy Series: Vorstoß mit oralem Wirkstoffkandidaten",
-      "published": "2026-12-15T15:44:00+00:00",
-      "summary": "Polaryx auf der Raymond James BioPharma CEO Strategy Series: Vorstoß mit oralem Wirkstoffkandidaten&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQkl2dkhTMXdUT205VWZJanh4WDZZZkI0SDdJRG5BWEFVNWQ4bldaaHcxbXA1ckIwUEZ4Mk1DNVJZRnQyOGlxaFBYbW5hei1wRzlCOTdvdWxReWdzZi05U3ZUa01KdmhIUFh1OHg3NUhoTE1TaFFZbmdOMHZqYnVRYUlhMjdnWGROSEVBOWg2akltYXlCQUdtakU0c2tCeUs2aG9PeVpaRmQzQVRmMHBLelNTRGZGQjVrYlpueE5yM3RoVDdLUEY0RXJscGUtRW5SUThtN1E5eldJaXpjZGpCZFpEZGNDM2ow?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "bbc07ed41a85",
@@ -1000,27 +410,14 @@
       "matched_keywords": []
     },
     {
-      "id": "a548c7ba2a33",
-      "title": "news.de. . Ein Virus, das lange als ungefährlich für den Menschen galt, hat nun offenbar auch in Deutschland zugeschlagen: Bei fünf Blutspendern in Bayern wiesen Forscher Antikörper gegen das Shamonda-Virus nach. Mediennachweis: picture alliance/dpa (redaktionell bearbeitet)",
-      "published": "2026-12-15T09:04:09+00:00",
-      "summary": "news.de. . Ein Virus, das lange als ungefährlich für den Menschen galt, hat nun offenbar auch in Deutschland zugeschlagen: Bei fünf Blutspendern in Bayern wiesen Forscher Antikörper gegen das Shamonda-Virus nach. Mediennachweis: picture alliance/dpa (redaktionell bearbeitet)&nbsp;&nbsp;Facebook",
+      "id": "91edb1842b9f",
+      "title": "Asymmetrie des Mundes nach dem Aufwachen: Ärzte warnen davor, dass dieses Phänomen in der kalten Jahreszeit häufig vorkommt.",
+      "published": "2026-12-15T06:19:44+00:00",
+      "summary": "Asymmetrie des Mundes nach dem Aufwachen: Ärzte warnen davor, dass dieses Phänomen in der kalten Jahreszeit häufig vorkommt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRnEtQUc3ZnBfY0t3aGFVWjFOanVDaWJBQTRYbGlySldZc3d3VzE4X2UwTHFBcW1fU2gtbE43elpqYTREUnRjOXNDZkFaUWl2eXM3QkZyZ0RiSlJ4VnhJTmdMeDdHcmdhZUdTREFLVVNVcGhQell1ZHFISnRwNHlzSy1lTjNkZDB5eXhXbkYzT3BqSm13eTdZbmxYQlA1d0Zwa1R4bE1mcGJfVkF1WVAzVEljZUVEaGh0Z3BqRFRNbXJVbEhBZ19KQWRWbGNOT20xVXhsa1Njb1dXaE9LTERzVEpB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c656cc900bbd",
-      "title": "Feuermassage-Trend zieht Warnungen von Experten nach sich, berichtet CNN.",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Feuermassage-Trend zieht Warnungen von Experten nach sich, berichtet CNN.&nbsp;&nbsp;de.qz.com",
-      "sources": [
-        {
-          "name": "de.qz.com",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN3AzcXoyZGZPZVk1RDB2S3RwbXlwUkJkMWc3SjRLcWIxZ2ttUUJiUGhySU82NjRDTUg4cG10UHdDcjlGaTdlc05Xd1R3Z3BPY01PZXAydWRrZnNGUG9pNGJubERHMDJTSFAwYzVDbFRKWnNWeFg4TEx1MUs2c0VIdkgwU1Q2dw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEpxY0paSUhwYUZEeFd2cE9CN2tzek9FREkyMzZRTTRqNjRMbTVpUlI2anR1a0RXYjl6YXBydjBlLVI3WkUzVU5ZRlAwcHFNM0FDT2NjdmFhUE1XdVlPWUxlUFdDUzQ5VXpMMF9BWFlWTld0QmVSSHNMaVFlVGU3cWlMVjZZUkp0cUo1em10SUN6TnF3U2xqVGhPcXVXZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1039,85 +436,27 @@
       "matched_keywords": []
     },
     {
-      "id": "7db8844fd0c1",
-      "title": "Ein Firmenchef erzählt von seinem «Weg durch die Wüste»",
-      "published": "2026-12-14T11:18:04+00:00",
-      "summary": "Ein Firmenchef erzählt von seinem «Weg durch die Wüste»&nbsp;&nbsp;Swiss-Cath.ch",
+      "id": "2d9d1ac076f4",
+      "title": "„MS-Buddy“: KI trifft MS-Wissen, AMSEL e.V., Story",
+      "published": "2026-12-14T08:20:00+00:00",
+      "summary": "„MS-Buddy“: KI trifft MS-Wissen, AMSEL e.V., Story&nbsp;&nbsp;lifePR",
       "sources": [
         {
-          "name": "Swiss-Cath.ch",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1hiQ2N5S3VKbW5BMXdyendtZ0dtZmNVY182SEVJQ2dEWG5LNXN4M3BGMXZYd1FWOHNYSWVjQmtQQWx0QzREMVFfMkNYSHIyVmMxQzkzX25lc2ZwMXM1UWthM1VhUjBfa2w5eWE4aUt6cXYzb21JMzZydFp4WU5vekJpaF93TFhUUmhSMzhhbHJjX3M?oc=5"
+          "name": "lifePR",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRHp3X1FGR2dXcG1MWUVDYkwxS3RGaEh3U05ybmdJMUU4a3A5NTlaQ284cVdqTzBLYU9YY3hQd2dMVXRMdnZZZzNDbjcyNXFtQ0xCNHozSUZ4WklmcVhoUXlwU3hZQmFuS0VjcmJGVjhSZ2xQLWdjZUtUdl9fcjVuYXZkZFRNRTI5TkZZOHBJNklNcGtMT0o1Yi1ZbENtejZyTWtHMzN0NzBDVFFpVFhtTTBEbFlvcklRTmdBbndmRWFCUm5TTlNYTU1NR1Ayc3RROGtEdVBta0FwUUdyM1BqeTJQUTNaYjc0RDhrVTYzX1YtMnNfZWM5VzhPcWpRd1FrVmFoVw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c59a29a3b096",
-      "title": "Hoffnung für Millionen: Neues Medikament für Volkskrankheit steht vor Zulassung",
-      "published": "2026-12-14T09:55:42+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaEMyY2NselAyY2NHR2JUOHlPdlAwN2UzcU9hN0hGYTBnWERaVTVfQTNsSXRLTWxQejczanNzb0U2bUY1NE1OS09jTENscEVoNHN2SUN2YTIwbjA0NUx6RjNuOFFzcXRvUUI4enMtYkJuN3ZKNWpQb3hNQXNhUlRaSG1KcFY4REZ4UmtpVFB2bFo2cldHd1A3NFhDMU5kV29XUTEtRTN4RGFnNVo4NVRiQ25kN0RfYnlNQUVRbjVDS19OMDVXUzNIczQ5ZmVLaFVo?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "444d800bf5d4",
-      "title": "Genetische Ursache des Blaue-Windeln-Syndroms vermutlich gefunden – News - Deutsches Ärzteblatt",
-      "published": "2026-12-14T09:02:11+00:00",
-      "summary": "Genetische Ursache des Blaue-Windeln-Syndroms vermutlich gefunden – News&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT0NqOTktMUhwUWxGTTAwUjZQYTFwS2dwSlBfdkhpby0wZTBZcEczcTVuVWpyamxJZWgyU1N0a08tLVF2bnlrRkk0S3FiWkxWem1DdXRSaUNIVlQyUDhSNGVHOElIUlAtNXRocHoyenNaeWhWc09IbmozVlZnaDQta3pua2R1WEhaUmJ2cGtwSTY5S0Q4bFdlNXI2dDR6UWhEVWx1c3ZOemVRZ0ZzbHlyOGFnSzhWNjVQQXhNTE11RVM5dWI2eVVPUnY4TUtiNE0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dd1b5a3cd54a",
-      "title": "Parkinson: Warum die Dysphagie Teil der neurologischen Diagnostik ist",
-      "published": "2026-12-14T08:46:00+00:00",
-      "summary": "Parkinson: Warum die Dysphagie Teil der neurologischen Diagnostik ist&nbsp;&nbsp;AerzteZeitung.de",
-      "sources": [
-        {
-          "name": "AerzteZeitung.de",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWFvbmtSODhPZHVvQmljV1FRSE5pMzB4dmE1X1lqYzI4OUlNTjFlalJuNkQtS1pHZG9waEhFTkoxQS1tVlA2U0NkMUdZbG5iZERoeW1aUHQwTUdsVUxwMTZhd2I4MmR1UWhTSkpab184aGQ1UzFUSkhsZVg2clRabFF4eEY5Y0tKWkQyMFliQTR1eXFwRFU1MWtROXhaQ0NVZFVHX3VBTGtNMG1OYzFWMHpVZGlrWWdu?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bef9dd38dd80",
-      "title": "Klug entscheiden – 62/w mit benignem Nebenniereninzidentalom",
+      "id": "f602ac4d34f8",
+      "title": "SSA Antikörper Positiv: Ergebnisse, Risiken und nächste Schritte - Kantesti - AI Blood Test Analyzer",
       "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Klug entscheiden – 62/w mit benignem Nebenniereninzidentalom&nbsp;&nbsp;springermedizin.de",
+      "summary": "SSA Antikörper Positiv: Ergebnisse, Risiken und nächste Schritte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "springermedizin.de",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1RKM2Rfb0hTenozanJfMDJMSWJRMjFsUjdJcWY5T2VuYS1mWFRXRGgtTFh0cExTbHlIZjlrRVd6WTU5dHZsSUdmOVY5OVEzYU5zT0R5MW9PU3o5VXFJelhqVko4YTFZbTBGck1jamdzd3FTUkJHRjNYV0tXTDNrT0x0WWNwOUtHMUNmTXN4T2RSSnZsVGlMQVhicnhweGc3SGtOeEpDckYyN3BpOU9CQlVvb0xCbkhCR0ZnREhDZmR0aFExY2pUal9oVQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "benign neoplasm of adrenal gland",
-          "keyword": "Nebenniereninzidentalom"
-        }
-      ]
-    },
-    {
-      "id": "ea2ea76c19b1",
-      "title": "Vitamin D bei COPD: Lungenfunktion stärken - Zentrum der Gesundheit",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Vitamin D bei COPD: Lungenfunktion stärken&nbsp;&nbsp;Zentrum der Gesundheit",
-      "sources": [
-        {
-          "name": "Zentrum der Gesundheit",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSzRXOXVJR0lHT3NPc2o1aUxkM0lfQkZhOXpyMmY2Q3hURGwyN0dJcEExejdwQnBxcFFhb2NQSHdTeW4yNkJ3cjJDa2N3bUZmcjJIb2tzcGZNb3BCNGdIUTJqU09Bc0d3Tzlmc2VQSC05VENQN0UzOWtqSXVKQUpGZjhVOElDWkMyRUhPYjVYWHNteVh4dWt5bWxGY28zM2pNWGd0NTZn?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDFvRnBYV0pKOFJCMkhNZHZZQmlxQUtEMnlfVFhWZ0dpdUpCbi16VWNxQ2VFRm5wWF9SdHNmNUhETF9NbVFpODFoc2ExaUo4SzZaODFDNGVtSW5jMjBUUVhOVVlqWHhlb0hTWU1ZYWRWQVNGSmh4MVhyQ0lnSENmUXdsX3B6azh4eXg0amMxVVBJVGM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1131,45 +470,6 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "23552c3ecfd9",
-      "title": "Förderung von Strategien zur Behandlung der chronisch obstruktiven Lungenerkrankung (COPD) und Ausweitung der Frühbehandlung, um die Belastung von 2,6 Billionen VND zu reduzieren.",
-      "published": "2026-12-14T04:09:16+00:00",
-      "summary": "Förderung von Strategien zur Behandlung der chronisch obstruktiven Lungenerkrankung (COPD) und Ausweitung der Frühbehandlung, um die Belastung von 2,6 Billionen VND zu reduzieren.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDFsS3RLUGlZY1lQazJFaHZOTUJ0cWtEbEhhTWtPdm1SUmhJSUxIUDM4eUxzSFVhM19XektrSmVHXzAyaXlyQjlRR2ZoVDluWHlKVmtadXhDcGpiVkNPUEpzMC04RFF6OGo3Ri1Zdnh3Q0xfZlE2cFNWUU9vQVpiNm42VTYwcXRiZndFN2xOZ2ZUVGk2OVZSQjVLbUlkbXlGZGN6S2lUYW5WbUtvVjdPUEgzSXZXT3pMRC1ELVlNUS13Tzh6aFJhcjVDeVV0VVVidGx3dFR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "760b0ba1915b",
-      "title": "Acht Tage nach dem Gewinn der Silbermedaille bei dem internationalen Wettbewerb erfuhr der junge Mann, dass er an Leukämie erkrankt war.",
-      "published": "2026-12-14T03:39:13+00:00",
-      "summary": "Acht Tage nach dem Gewinn der Silbermedaille bei dem internationalen Wettbewerb erfuhr der junge Mann, dass er an Leukämie erkrankt war.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlFFV0Rfd1ZTUXFzV1NIS0h5QU9OQkhSS3FQYmt0dzctQmVJbm5iRDE3Ym5xVEJkUXZySTF4em93ckU3WllpN3RzNHFDd2RWYzZKWWRJUk1OSWVkRUltTWZ3MzdXOHhXaEVsSUhhdm5jU25FZXo1QlNNemVKNC1sQmVMUzNXc3VwWmN6VDA2NGYxSW1iZ0lXeWRSNWd1X3dWT2UzLXBR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8dd60d995bac",
-      "title": "«Hugimals»: Was der neue Trend über die Welt aussagt",
-      "published": "2026-12-13T04:30:00+00:00",
-      "summary": "«Hugimals»: Was der neue Trend über die Welt aussagt&nbsp;&nbsp;NZZ",
-      "sources": [
-        {
-          "name": "NZZ",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lUlplVlh1OHNab2ZhMTJFVU9vMU9ZREdHYllYUU5td2EyOG81UWRiUm5mVXFRVGx2aXk3Nkh2b0dLX2VGZmpGZ2g5RFd0eUxMVldtUFVuUUo0d19LenVKV1Z1YkV6UzhVZ3Q5bFZ0dkpnLWt5LVlz?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1296,6 +596,215 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "257c131797e6",
+      "title": "Krebsliga verlässt Onkologie-Dachverband",
+      "published": "2026-12-19T16:58:04+00:00",
+      "summary": "Krebsliga verlässt Onkologie-Dachverband&nbsp;&nbsp;Blick",
+      "sources": [
+        {
+          "name": "Blick",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN5azY4VHNPaC1MaFRKb0x3Tmpzb1FORGk5RF92WW0xUk1MNnVJZ0FqRWxKWDU2c2lOaTdLaEYwNm9ndTFLNmozZDd1bjlTNHJJc1B0cVdCRU1welh1RGRRVFhwbFc1TmRzSFpMd1VhTjd0bEJIU0hVbVFGZnM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie"
+        }
+      ]
+    },
+    {
+      "id": "b01f01a47636",
+      "title": "Nebenhöhlenentzündung: «Es werden viel zu schnell Antibiotika verschrieben»",
+      "published": "2026-12-19T07:20:19+00:00",
+      "summary": "Nebenhöhlenentzündung: «Es werden viel zu schnell Antibiotika verschrieben»&nbsp;&nbsp;ajour",
+      "sources": [
+        {
+          "name": "ajour",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZKVzZFc2RDUjRUUXlKZGRxdi1EamhPc3FJR0NYaTF2WmZDM1RuVTU4NDA2TFpsRFBlVEFuZ3F2aThaMzBVdFZwSHI3Ny1QSFVBWHdzWHdtYlY3SloxSzl2UldPMVdRRG5WUG92enlnbnRtb2EtYmphSE9DWUlvdEM4SW5xRDdnNFBDYWg0dG9iNmQyWm9HR3B2NUEwRS04QzdOemVta3VpOGZoZ29fTVJDbWtoZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "Nebenhöhlenentzündung"
+        }
+      ]
+    },
+    {
+      "id": "aa6550c875c5",
+      "title": "Moderna Aktie: Barclays spielt den Nierenkrebs durch - Börse Express",
+      "published": "2026-12-19T05:16:09+00:00",
+      "summary": "Moderna Aktie: Barclays spielt den Nierenkrebs durch&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnZVMGg1TGxrWFJJaGM3dlJ3c0FSMTd6OFZCTWdiUkdtSEhkczhqRDBhVmQ5QW1zckUwVmF2UE84aUhHWHg3Nk5PaWtiN2Z3eXI3R1RjaFUyZWVrd2NILS1PUm5yZDdpOWd1WXg0Vi1HREFWQXc5dnB6QjJHSlRUX3pZM1J6MlMwVFZDT21IYTI3aGtlQ01KaTB6eTh0ODYyWGNRZ2l3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "7e37ebb81004",
+      "title": "„Multiple Sklerose – Stärke hat viele Gesichter“: Das Motto für den Welt-MS-Tag 2027 steht fest - Deutsche Multiple Sklerose Gesellschaft",
+      "published": "2026-12-18T10:03:38+00:00",
+      "summary": "„Multiple Sklerose – Stärke hat viele Gesichter“: Das Motto für den Welt-MS-Tag 2027 steht fest&nbsp;&nbsp;Deutsche Multiple Sklerose Gesellschaft",
+      "sources": [
+        {
+          "name": "Deutsche Multiple Sklerose Gesellschaft",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOalN6WWFNNWVnOUdOay1QMWdjWlk0QzNQQkJ3OGZJZlluZ2V5cU5YcGRSN1JBcFpfLTZ1Y1NWRHlRaldMaGlYWVlRY0Q4cUdIQVhyVW1IMGU1NFZkeFF0WlB3MzNaZVcyZk5uSzN2UER1bXFVSnQ0enNXU0FUWlNwbVYwOGVRUjhXWVd2TTVJQi1ubF9PV1djOHNJYnFUUXExMUxMNDN3eFlIeFhtZXJQbEdPNTBHeHljdW1jT0RNb2N0ampNbEtRdlhYbw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "Multiple Sklerose"
+        }
+      ]
+    },
+    {
+      "id": "16ae94fa5c7f",
+      "title": "Telix-Aktie: BLA für Nierenkrebs-Diagnostikum erneut eingereicht - AD HOC NEWS",
+      "published": "2026-12-17T19:40:32+00:00",
+      "summary": "Telix-Aktie: BLA für Nierenkrebs-Diagnostikum erneut eingereicht&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGtHbXpSUXpIbDd0UXh0OGdubVVCdWhBVEUtRWFheEQ0N3Y4bWZCYVd3MWRiZ25RTTI0Z1U5TlZKSnhvRmFaYVJoQnc1aHlKWkl2YUZfXzl6eFBDUFREMFNrRVc2MVJDMzJ5cEg3cmZwSDRoeGVIMXdHeUR4aWRvQXl2RUNsWlJxRmdOSzU0UkVRc2FnMkNmQk9CU0tvVmJTR2l5X0Y2dVNCa3ZVUEhWVWNhOTVZWkN5bVI3NzMzTWtHMkFDdGc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "14ccae999a48",
+      "title": "Multiple Sklerose: Wiener Forscher entdecken neuen Therapieansatz - KOSMO | Eine starke Verbindung!",
+      "published": "2026-12-17T08:07:54+00:00",
+      "summary": "Multiple Sklerose: Wiener Forscher entdecken neuen Therapieansatz&nbsp;&nbsp;KOSMO | Eine starke Verbindung!",
+      "sources": [
+        {
+          "name": "KOSMO | Eine starke Verbindung!",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMExqSXRrSVpBUVVqenFnMDB3R3lzYmlaRV85NmZ2RkhPMW9TQlRVNHlFMTFHcTNjT3pzWDNUeXJsZlprblRZdTlpR1h0X2pxY0JuSFhJb2pKNWZ3WlFvTWtXUDJKQ2g2Vy1wa2Zxc3o3U1FJamQ5d0pGNjlGWS1LN1I1Z2trRFpXeTRDR2VWSQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "Multiple Sklerose"
+        }
+      ]
+    },
+    {
+      "id": "7c2f39925eec",
+      "title": "Heidelberg Pharma: Telix startet neuen FDA-Anlauf für Nierenkrebs-Diagnostikum",
+      "published": "2026-12-16T08:03:04+00:00",
+      "summary": "Heidelberg Pharma: Telix startet neuen FDA-Anlauf für Nierenkrebs-Diagnostikum&nbsp;&nbsp;4investors.de",
+      "sources": [
+        {
+          "name": "4investors.de",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wanZQNmtkeklsUUhqaHRmRGZ6RHpjNmtSYS1RTklrdDFUVVBYNzY3ZEx5NEhiaklodjd0bDlMQXlFNVRJa243UzRQbG1keGEybGg0Z0RrQk5KdW5NWUozdVhpUkhHX2NHUGhJUHhkVGNfVGpYcFZ5R19KRFY?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "31cbefb823b1",
+      "title": "Heidelberg Pharma: Telix reicht BLA für Nierenkrebs-Diagnostikum erneut bei FDA ein",
+      "published": "2026-12-16T08:03:00+00:00",
+      "summary": "Heidelberg Pharma: Telix reicht BLA für Nierenkrebs-Diagnostikum erneut bei FDA ein&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDFPdWMycW16MFFnQzExTG1KYmZEX0x4aGJwZXZldVB4SnYwa1RRdzRXbE9jMi1tRnZDTlNwa3l2SnMxakZuOTRXeFkyX3MySXZSVGVXMjVOTDdaUGZJR2Rndi1KWEdDWWxSQl9qMjM4a29GZS1GcFBqU1lLdHltVzNNdmROMnp5aHFpV0U2OFpkUmZwczduWHJVQVFaZmY2LUMwemZZZ3c1YnpXTmtNU2thVGlYcDVfejc4T3NtMVdGY003cHVPOEg2aU9wNERNQkpSSnpB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "9b9afd7d8c86",
+      "title": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.",
+      "published": "2026-12-16T03:57:44+00:00",
+      "summary": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Karzinom"
+        }
+      ]
+    },
+    {
+      "id": "a6a0455e6f98",
+      "title": "Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein - MarketScreener Deutschland",
+      "published": "2026-12-15T23:37:27+00:00",
+      "summary": "Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein&nbsp;&nbsp;MarketScreener Deutschland",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ0NLUU4zWmxmUGh4T2ZDSDNob1ZpSlJfMHh3aXMtVzRoeTI0ZVg0Tm9jdHZyTmlWd3ZKWG5scE1QdTdJV0txQjl0dE5qNVRYZXREbkV1MTlEUlVZcGd5X2piU2p6a0RMMkRVWkpfbUdLa3c3ZGRCVlFCbWNQRHNYdS1ZNVBHSU8wNTNaUWRpLVdONW5uS2xJUlFkZWRiQlhicl9EbXMzY09FQmZvMFh1M3pBZVJhaXQ5VGF3dGR6bkcyYnd3Uy1yT2FBNmxCa2x4RjBqcWkxSm5NUHlWTXJnYUtNbXJJeG4wYXJsNDR4NzE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "bef9dd38dd80",
+      "title": "Klug entscheiden – 62/w mit benignem Nebenniereninzidentalom",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Klug entscheiden – 62/w mit benignem Nebenniereninzidentalom&nbsp;&nbsp;springermedizin.de",
+      "sources": [
+        {
+          "name": "springermedizin.de",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1RKM2Rfb0hTenozanJfMDJMSWJRMjFsUjdJcWY5T2VuYS1mWFRXRGgtTFh0cExTbHlIZjlrRVd6WTU5dHZsSUdmOVY5OVEzYU5zT0R5MW9PU3o5VXFJelhqVko4YTFZbTBGck1jamdzd3FTUkJHRjNYV0tXTDNrT0x0WWNwOUtHMUNmTXN4T2RSSnZsVGlMQVhicnhweGc3SGtOeEpDckYyN3BpOU9CQlVvb0xCbkhCR0ZnREhDZmR0aFExY2pUal9oVQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "benign neoplasm of adrenal gland",
+          "keyword": "Nebenniereninzidentalom"
+        }
+      ]
     },
     {
       "id": "1df52722ea30",
@@ -1555,25 +1064,6 @@
       ]
     },
     {
-      "id": "641ec3039159",
-      "title": "Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“",
-      "published": "2026-12-17T20:20:00+00:00",
-      "summary": "Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“&nbsp;&nbsp;HNA",
-      "sources": [
-        {
-          "name": "HNA",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
       "id": "17741eb014fc",
       "title": "Migräne während der Periode: Medikament beugt Attacken vor",
       "published": "2026-12-16T09:27:39+00:00",
@@ -1589,25 +1079,6 @@
           "type": "indication",
           "name": "migraine disorder",
           "keyword": "Migräne"
-        }
-      ]
-    },
-    {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
-      "published": "2026-12-16T07:07:04+00:00",
-      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD"
         }
       ]
     },
