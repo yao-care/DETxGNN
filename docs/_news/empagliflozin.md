@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Empagliflozin. 3 vorhergesagte Indikationen."
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Empagliflozin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Empagliflozin?">
-<strong>Empagliflozin</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Empagliflozin</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Empagliflozin mit 
 <p><a href="{{ '/drugs/empagliflozin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Diabetes-Leitlinien 2027: ADA stuft Metformin zur dritten Linie herab - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDZVRl9hcGxyam5rdU5SQUJRb3ZZazhDLVpkb00tZGdaWnZqeTB5cXBwZ1BqcjNkV2F5ZTk4MzJuSzZpTFg5RmMwZjkxRnBtVE9KNXpTT0dKb2J1cTR0RmVBSi13WGY5dzN6M0hMY05iSnh2SlJYRWVvc2lROC1LbUVCSkNLazZlbEhSQUFZY1RCeVRIUWtFY1R3a0xkRlkzUGRJZHp3TGFiWTduNms2YW5yUE5feElZ?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">Diabetes</span>
+
+<span class="news-basis">Bezug: “Diabetes” → ursprüngliche Indikation</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDZVRl9hcGxyam5rdU5SQUJRb3ZZazhDLVpkb00tZGdaWnZqeTB5cXBwZ1BqcjNkV2F5ZTk4MzJuSzZpTFg5RmMwZjkxRnBtVE9KNXpTT0dKb2J1cTR0RmVBSi13WGY5dzN6M0hMY05iSnh2SlJYRWVvc2lROC1LbUVCSkNLazZlbEhSQUFZY1RCeVRIUWtFY1R3a0xkRlkzUGRJZHp3TGFiWTduNms2YW5yUE5feElZ?oc=5)
+
+---
 
 ### [FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes](https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5)
 

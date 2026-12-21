@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Carfilzomib
@@ -226,6 +226,16 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFE
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
+
+---
+
+### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
-
----
-
-### [Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
 
 ---
 

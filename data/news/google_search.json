@@ -1,642 +1,1162 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T22:47:22.426396+00:00",
-  "count": 44,
+  "fetched_at": "2026-12-21T02:38:02.475381+00:00",
+  "count": 84,
   "queries": [
-    "zerebrales Aneurysma",
-    "zerebrovaskuläre Erkrankung",
-    "zirrhotische Kardiomyopathie",
-    "zyklische Neutropenie",
-    "zystische Echinokokkose",
-    "Ösophagus-Candidose",
-    "Ösophaguserkrankung",
-    "Ösophagusulkus",
-    "Ösophagusvarizen mit Blutung",
-    "Ösophagusvarizenblutung",
-    "Übergangszellkarzinom",
-    "β-Ketothiolase-Mangel",
-    "16p11.2-Deletion",
-    "16p11.2-Mikrodeletionssyndrom",
-    "ADA-Mangel",
-    "ADA-SCID",
-    "ADHS",
-    "AL-Amyloidose",
-    "ALCAPA",
-    "Aarskog-Scott-Syndrom",
-    "Aarskog-Syndrom",
-    "Abdominalschwangerschaft",
-    "Acne keloidalis nuchae",
-    "Acne vulgaris",
-    "Adenokarzinom des Dickdarms",
-    "Adenoma malignum",
-    "Adenosarkom",
-    "Adulte Polyglucosan-Körper-Krankheit",
-    "Aggressive systemische Mastozytose",
-    "Agoraphobie",
-    "Akne",
-    "Aknekeloid",
-    "Akute intermittierende Porphyrie",
-    "Akute lymphatische Leukämie",
-    "Akute weibliche Beckenperitonitis",
-    "Akutes Cor pulmonale",
-    "Alkoholentzugsdelir",
-    "Allergische Urtikaria",
-    "Allergisches Asthma",
-    "Alopezie",
-    "Altersstar",
-    "Alterswarze",
-    "Alterswarzen",
-    "Ambras-Syndrom",
-    "Amenorrhoe",
-    "Amyotrophe Lateralsklerose",
-    "Analbuminämie",
-    "Anaphylaxie",
-    "Aneurysma im Gehirn",
-    "Angiodysplasie",
-    "Angiolipom",
-    "Angiosarkom der Leber",
-    "Angioödem",
-    "Angststörungen",
-    "Ansteckende Blutarmut der Einhufer",
-    "Antisynthetase-Syndrom",
-    "Apoplex",
-    "Arbovirose",
-    "Arbovirus-Infektion",
-    "Arginase-1-Mangel"
+    "Harnstoffzyklusdefekt",
+    "Harnstoffzyklusstörung",
+    "Harnwegsinfekt",
+    "Harnwegsinfektion",
+    "Hautentzündung",
+    "HbSC-Krankheit",
+    "Heiner-Syndrom",
+    "Heparin-Cofaktor-2-Mangel",
+    "Hepatische Porphyrie",
+    "Hepatitis A",
+    "Hepatitis B",
+    "Hepatitis C",
+    "Hepatitis E",
+    "Hepatitis-A-Infektion",
+    "Hepatitis-B-Infektion",
+    "Hepatitis-B-Virusinfektion",
+    "Hepatitis-C-Infektion",
+    "Hepatitis-E-Infektion",
+    "Hepatoportale Sklerose",
+    "Hepatopulmonales Syndrom",
+    "Hereditäre Hämochromatose",
+    "Hereditäre Pyropoikilozytose",
+    "Hereditäre Thrombozytopenie mit normalen Thrombozyten",
+    "Herzerkrankung",
+    "Herzfibrosarkom",
+    "Herzinsuffizienz",
+    "Herzklappenerkrankung",
+    "Herzklappenerkrankungen",
+    "Herzklappenfehler",
+    "Herzkrankheit",
+    "Herzkranzgefäßverengung",
+    "Herzmuskelischämie",
+    "Herzneurose",
+    "Herzschwäche",
+    "Herztumor",
+    "Herztumoren",
+    "Hidradenom",
+    "Hirayama-Krankheit",
+    "Hirnabszess",
+    "Hirnaneurysma",
+    "Hirnarterienverschluss",
+    "Hirnblutung",
+    "Hirninfarkt",
+    "Hirnschlag",
+    "Hirnstamminfarkt",
+    "HoFH",
+    "Hodgkin-Lymphom",
+    "Homozygote familiäre Hypercholesterinämie",
+    "Hundebandwurm",
+    "Hurler-Syndrom",
+    "Hyperamylasämie",
+    "Hyperargininämie",
+    "Hyperphosphatämie",
+    "Hyperthyreose",
+    "Hypertrichose",
+    "Hypervitaminose",
+    "Hypoalphalipoproteinämie",
+    "Hypokaliämie",
+    "Hypotrichosis simplex der Kopfhaut",
+    "Hämangioendotheliom"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "500f0e07758c",
-      "title": "Gesundheits-Check im Naheland: ADHS als Modediagnose? Was betroffene Familien erleben - Rhein-Zeitung",
-      "published": "2026-12-20T16:00:00+00:00",
-      "summary": "Gesundheits-Check im Naheland: ADHS als Modediagnose? Was betroffene Familien erleben&nbsp;&nbsp;Rhein-Zeitung",
-      "sources": [
-        {
-          "name": "Rhein-Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzh0bWVmTkxBTER3TnZtRVA0OS1JUW5RazBsN05tVVNXRWwtNmU1SzNmMXdKWXV4bHBOVHNQMUY3RUlWN1BTNUd3MlZxZXFSZDBmUTNMT1lMTDAtbGRtanhOOGZYVVJmZ3ZpZWZqRlFSWU1xc2ZqanV2VXpfZjFidlFvN1VXYzV1T2RPakl5RFNTOE9LVTVkblB0WUFXQ3ZXeFNkZ3pfOHhRb1kyQ0M4dVRWWnlwbDI2c25zWlM1QjU1dU9JcmxUZHhWTQ?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "ddad58f3ff5d",
-      "title": "ADHS als \"Superpower\"? Deshalb relativiert Ex-GNTM-Kandidatin Marie Nasemann diese Aussage - Joyn",
-      "published": "2026-12-20T11:10:00+00:00",
-      "summary": "ADHS als \"Superpower\"? Deshalb relativiert Ex-GNTM-Kandidatin Marie Nasemann diese Aussage&nbsp;&nbsp;Joyn",
-      "sources": [
-        {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcndMN2NFNnAxWkFrQTVVZUhQMXB6T0cycHdoV3lkbEJfQkcyMzhfWnNXZjB5dWZaam5EQW5UX0JBZ2tQTzFqQkp5dmhiSjNRX2ptMXVWdDd0d2c1dGowV1JoeURlY2ltMjVxTTktcUI4QkRjS3hkRjl1NzdVU0pYOE1BMjVuQVNmdHVOYzZkWFZRX1NJT3N6Zmo4d3hWc2t1T2RIU0FSZlZXMFJDVjBvZEdaZDc0RVl4R0ZTT18yZFhvMUJwYS13?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "e771d307e8e9",
-      "title": "Was ADHS in der Menopause so unfassbar anstrengend macht – und was hilft - STERN.de",
-      "published": "2026-12-20T11:06:00+00:00",
-      "summary": "Was ADHS in der Menopause so unfassbar anstrengend macht – und was hilft&nbsp;&nbsp;STERN.de",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazZMeGZOa0tSWU5sVG80a3ZWMWIteHNXRG9mcFBXMWFaZ2ltNE9VREJzZ3pXOU1VX2Z5Sy1CbkEzU2gyeGk0Yl9VZ3NiR1dKWWU2eEVxcEUxMmZ4bVZCTW5KTkI0UkNqSzZxMUliemdsVHhIU3NYdDBZWVQ0dFc1QW9NRVBWLVBGZ3NvbWZ3R2NPRW9BY2U4dHBBWGNMaW1GY0ZRS0JUV0hhSDJYQmVBcl9aMA?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "408e002a6c37",
-      "title": "ADHS bei Schulkindern: Was Eltern über Diagnose und Hilfe in Melle wissen müssen - noz.de",
-      "published": "2026-12-20T04:52:00+00:00",
-      "summary": "ADHS bei Schulkindern: Was Eltern über Diagnose und Hilfe in Melle wissen müssen&nbsp;&nbsp;noz.de",
-      "sources": [
-        {
-          "name": "noz.de",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3l1S3VoenRkWmljTVVKSlloLWVtRENEUFdIdXhrMTd4Y0FNZkJ1dUctYnZVUkJ4cHBqTmI2V0F2MS1tVkhsRFV1S3pvVlVZV2hOQ3ozSldOZzl4TTg5VHVYa1JnQjl1TXl5N05uUjcxUzZ6bDRlbkZobmNVMWV2NGlxa2ZKT1h6RVI1b1VjVEdEZFM3SmNDUzRRQ0ZVajFER3hncG4wV1NSUQ?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "a80e446ace73",
-      "title": "Workshop: ADHS, Autismus und Legasthenie—wie wir allen Deutschlernenden helfen können - Goethe-Institut",
-      "published": "2026-12-19T16:33:43+00:00",
-      "summary": "Workshop: ADHS, Autismus und Legasthenie—wie wir allen Deutschlernenden helfen können&nbsp;&nbsp;Goethe-Institut",
-      "sources": [
-        {
-          "name": "Goethe-Institut",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rZFRCczNWYWNqSUs5cG1vdnItUzFQUFY1TXpWS0liZFlLQ1RCLWVYVjk5cVIzYWt6ZWJlNkZySmdMUkI3N04tQWs5REJqVW1qbHl1WnpPd0RnZ256VURGX0stWHA3YVdicndtcGZR?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "5eef3aa84c4b",
-      "title": "Ansturm auf ADHS-Angebote für Erwachsene in Region Zwickau: „Das ist keine Modeerscheinung“ - Freie Presse",
-      "published": "2026-12-19T16:00:00+00:00",
-      "summary": "Ansturm auf ADHS-Angebote für Erwachsene in Region Zwickau: „Das ist keine Modeerscheinung“&nbsp;&nbsp;Freie Presse",
-      "sources": [
-        {
-          "name": "Freie Presse",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXZzTVFla3J6VmRaU2hFbERtUjNtVkQtVXhIRE9aY2RFSG5Bb1lKWUI1bDItb0tfc0k3THRUSGVrRERQX3dKU2FxVmtDTUdIOEJJNHcxUGFmV0xjZ1ZKUjQ3NDQzU29OX1Q5Y2ZBVHlBYXRha0NPenlKYWo1NEs4NUhfZDRyYjEtSklKNkpxdU96eTdSSXpjRUlJV2wwblVTU0dsY0x5TVpKcW5pTzU0bHlGbHVNOU5LeEVRZV9GbjZLMDFDbWt2TUw5aVpBZzBnUlp3MUJwcHJKMldJZ193WHR3?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "f4d4bb483343",
-      "title": "Samstagskaffee mit ADHSSpektrum – Wenn der Einstieg leichter wird - Steady",
-      "published": "2026-12-19T12:59:44+00:00",
-      "summary": "Samstagskaffee mit ADHSSpektrum – Wenn der Einstieg leichter wird&nbsp;&nbsp;Steady",
-      "sources": [
-        {
-          "name": "Steady",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPanFzNHhRdW5HdnZKbGhQcU82WU10Y1JHTE51Wk9KcVNVS25Ja2NiUE1YOXdkajMxVHBDTEtUTklxb2VEQzAzc05jX01xMDRvbHJyX1l4dlBxZ0hzazVaZEFtTFdoUWJHZ1ViX0VaQi1ZelpEY2d4UzlaWGNVS0EwUUxSNTM?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "48ff7b735d92",
-      "title": "Eine Diagnose, die alles verändert: Erst als Erwachsener muss er sich nicht mehr verstellen - Augsburger Allgemeine",
-      "published": "2026-12-19T05:14:36+00:00",
-      "summary": "Eine Diagnose, die alles verändert: Erst als Erwachsener muss er sich nicht mehr verstellen&nbsp;&nbsp;Augsburger Allgemeine",
-      "sources": [
-        {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNkVOdy1qNlJfTzVpLWdfeGtuTHJnbzhaaW1ULWpkY1FPak44MElfaVd5UWU4X3A0bnJCOWFZcE12QVVlXzhDVEtHSWJCd3pCYk1RNlJjenRiaXdOOWtxQkFkWU0zQ29STWhybm1vNk5KaWRhMFhsUl9WbW5ncVdNd2Fpbi1lYllmNEJHOXAzcHFtNGIxZU41UHI4NVBjdUhVN2x0Tk5MamM2N0V1YjNFc1FCckY2MlZkbThPTWJjUzVucE1VblZpMVRyS29vQ1lTRHdaWE94ZWdnTFFpUXZjYld6M2Y?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "7f44bb98cfdb",
-      "title": "ADHS-Medikamente: Verordnete Menge in fünf Jahren mehr als verdoppelt - WEB.DE",
-      "published": "2026-12-18T14:05:59+00:00",
-      "summary": "ADHS-Medikamente: Verordnete Menge in fünf Jahren mehr als verdoppelt&nbsp;&nbsp;WEB.DE",
-      "sources": [
-        {
-          "name": "WEB.DE",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHk1Y0k4WTRVMmRuTmxjSXBnelRTeDJjeks3dzdQbjlWb1lGLUswOFY1QVVIRkVoNmw2eTBGbm1nZWVXR2FwbDZ6SHQ3S0JnRk5yeVIzX3A5bE96NHVpS2ZtMWF0cVJNMFFydk01LVlvRW9GVFBEVm1WaTZKSnp5a05lUGVyLTdjeE5yakxfRGFqTFdBS0FlaU5fYV9TSjNMcDhB?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "33474fba7fc0",
-      "title": "„Dann etikettieren wir ihn mit ADHS, weil er nicht leisten kann, was wir von ihm verlangen“ - WELT",
-      "published": "2026-12-18T11:43:11+00:00",
-      "summary": "„Dann etikettieren wir ihn mit ADHS, weil er nicht leisten kann, was wir von ihm verlangen“&nbsp;&nbsp;WELT",
-      "sources": [
-        {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "40b71738a3f9",
-      "title": "Immix Biopharma meldet 89 % Komplettremission in CAR-T-Studie zu Amyloidose - Investing.com",
-      "published": "2026-12-14T17:42:00+00:00",
-      "summary": "Immix Biopharma meldet 89 % Komplettremission in CAR-T-Studie zu Amyloidose&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeEtMX0d4ejVudWNyNk9oTjgxRERiRTN1ZzAxN0J4U3hYZmt6ZHE5UWhaZXVRTjRkcndvb1hjTmtFTkx0eFRXTUNLNkhKNDE1Mm9lVllCbzNFeWVEMmZJT1pZNlhTRTBaUl9JLTd4TEZ5V3NzTi1WdlFpQXdLYmtocjNBU2ZPMzRCNmxKdWlXcVJVYlkyWjdFdk4yYkhFZUNsUEFqX2hqekp6dGlxNm9NLUlUNG1hQzdyU2F5d2J0a20wNWtURzVF?oc=5"
-        }
-      ],
-      "query": "AL-Amyloidose"
-    },
-    {
-      "id": "efc009b92d0b",
-      "title": "Pack Rat: Krimiserie mit Eric McCormack bei Acorn TV - mit Episodenguide zur Serie - Serienjunkies.de",
-      "published": "2026-12-14T22:04:55+00:00",
-      "summary": "Pack Rat: Krimiserie mit Eric McCormack bei Acorn TV - mit Episodenguide zur Serie&nbsp;&nbsp;Serienjunkies.de",
-      "sources": [
-        {
-          "name": "Serienjunkies.de",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00ZXRyMUplZnoxc2haUGdkcGIydmdWT281T2gyQjJoc2xPSEljbmF3RUhMUWhBbktDel90RzlEcXI1YjNrRHl3NWpjRXVPQlU?oc=5"
-        }
-      ],
-      "query": "Agoraphobie"
-    },
-    {
-      "id": "9eafcb1ed06f",
-      "title": "Pickel ab 40: Japanische Pflegeprodukte sollen empfindliche Haut ins Gleichgewicht bringen - CHIP",
-      "published": "2026-12-19T18:00:00+00:00",
-      "summary": "Pickel ab 40: Japanische Pflegeprodukte sollen empfindliche Haut ins Gleichgewicht bringen&nbsp;&nbsp;CHIP",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPa29STFktNm0wdmpmaVNaUkk2eE1ad1AxOUZmSU1LUFdLVW5RSXgwbDczVkxwRzVnWGltSmkxMXJSM016RXY2dkpiNGN2Q0ZaRkw5NVNhN3N4WWw4TzFvZTJxTlBpZzdBRHhhbnhKZW9SYzR2bE5xNkQxM2FJLW95QjQwUmFhendmQ0tYTkpOUXBtR2daTkRWczd0cFE0cWozV1h4XzRyaHE0STNnTmNuNk1KdVZFamRaVE5Eb0pOdEFZOUtPcHJLQ1d2X3RlM1JvSHFNNy1rdDUwaXZLY0lqNkVYTVlSVG91R0lLbHFkUHBfMFN0VVhYSTZ4QXhwdDM1VnlDUzd3?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "9fb29524b894",
-      "title": "Selektivvertrag für raschen Facharztzugang auf GOÄ-Basis bald bundesweit - Ärzte Zeitung",
-      "published": "2026-12-18T13:49:50+00:00",
-      "summary": "Selektivvertrag für raschen Facharztzugang auf GOÄ-Basis bald bundesweit&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmgtUVBXaFVqR3U4c0Jhalk4RzVwYmxWUFV0WVFHZlFTZ3ZjM00yQlNlY1k4Q2ZwY0E3VTgxX2ZZRENWdjNwYURHT1dBTGFxN05JMmZybHJKZWctYm1ReDRlc2ZyX2hadml1aGp4VUc3ZDRneGlwSDdfQmZOamUtaThiT1FCdlRyM1JCRkxpcy12RTlaYWxJVnJSNDlycS05SVl3X0ZiWDdXU0NFUkRtR2pYVlI5QVBTR1l5dDZQSVh1NkFv?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "079419dc67ae",
-      "title": "vfa-Innovationsbilanz 2026: Große Bandbreite bei neuen Medikamenten - Pharmazeutische Zeitung",
-      "published": "2026-12-18T12:30:00+00:00",
-      "summary": "vfa-Innovationsbilanz 2026: Große Bandbreite bei neuen Medikamenten&nbsp;&nbsp;Pharmazeutische Zeitung",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRkFhemt5YjBFdGo2ckhuUGx2VG5UX3h1NXdkeVJuUEFqazVoNjk3a1VLNFlzTnJJNk93dnppbENQMVVHcU53QjFQZl9VaEFsbkQyQndHMmQ5ZVRWLWU3RW85ejNWUVBJbnByekNqRDNibGFHTElaZkZQNHBmVnN4d1I3OFRrZTFyUk8yNkE5LTlGR0g5S3h1b1A5cDFrT282a1MteU5QTzR1NUxkanV3N0JBV2FpenFURVNpbC1rR0JzUEcwMTZEQzZRUGN0Z1k?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "607be2343bcb",
-      "title": "Hautpflege angesichts der Risiken durch Luftverschmutzung - Vietnam.vn",
-      "published": "2026-12-18T11:15:52+00:00",
-      "summary": "Hautpflege angesichts der Risiken durch Luftverschmutzung&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZQzJnQTFxM0ZwNmVNVnoyZzFTTmNDMlRpUl9GenkyRlBnTG5oZS1HOEpxUGJTbzNreTI5ZWR5ODJ6VXZVM3lONE80ZzdZNU1kemppUnlBS203LWZqb0hsTHkxOUpVNUdJZWd6OTBTS1Q1a2hLSEk0RQ?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "125d4f591672",
-      "title": "Martina Cau, Hautpflege erklärt ohne falsche Mythen: „Ein paar Produkte und Sonnenschutz das ganze Jahr über.“ - L'Unione Sarda",
-      "published": "2026-12-17T15:14:51+00:00",
-      "summary": "Martina Cau, Hautpflege erklärt ohne falsche Mythen: „Ein paar Produkte und Sonnenschutz das ganze Jahr über.“&nbsp;&nbsp;L'Unione Sarda",
-      "sources": [
-        {
-          "name": "L'Unione Sarda",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb1B4cWVpR0JTMDVkVmRoaEdUZWlBSmlmajRoN1FWY0pSRTRVMkdFd3Z0MWpFVTZjbE5uVE53dXQzS0ZiRjhJV1RuZldZUURLZjN1MzRQZVNHam5tcVR3OW4yUXc0dnhDNElSOWxLWTRKQldVSEVQYWIyY05zRzZZbHlRSURMaUlNWkY2NnR0cEhhNTJUdmhhc1djcWtLSGFla3pORVBZRzBFUkt3NUlrMDdtQWhmcDYwenkwWXE1Z0t6cHdJZnRFcDZNYk1ROG85YlpKUHJZYWFPQjJU0gHkAUFVX3lxTFBFSmNrMXI1Z0h3TWlSUXc4Uk5sZnY5dTFpcURhbkExWlp5Tloyc3lRT2RBNXBJTnJPcXM0djRrMlVROG9PYjdIV1ZTWTlpRlY3bklyU2YtTVBZc3ZITmd4cU16dnJZNmFiYldJVVNTOEVMSW1iRE9DUjZhV3pNMmg1RF9Gc3dwTzlhRVJyMUVFN084VmlpSWFxcG5TWWZmOE5mUjhJR1BNc2hkOWo2TEFOQ1VOTEtUNVlobndpNEpWY0FwS0ozNTJnOVFpRjVIemo1WHFQbDQ2WEFlWVhPZVczMWlRcw?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "7780cf5e0a52",
-      "title": "Die Frau hatte der Werbung für schnell wirkende Aknecremes geglaubt und musste deshalb einen Arzt aufsuchen. - Vietnam.vn",
-      "published": "2026-12-17T02:57:20+00:00",
-      "summary": "Die Frau hatte der Werbung für schnell wirkende Aknecremes geglaubt und musste deshalb einen Arzt aufsuchen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT1JickgzaGdZUmxJYl9UbV95cmRXVndYNTBGc2daTXRuUGVpTDY2ZDQ5VDQ0TEx4Y1Robk9OeFNzVW1mbVRTRjI0VVFfLWUtQ2FaREZZRm9yZWQ4cHZ4VmJnSDFZdFI2SkxIT0hfYWFWOWd0eVZtY1FNSzJib0l5MUE3OU0xVXhPd3MyS3BCNFBvT0Fxbi10U0dFLW01UQ?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "56d2e847583a",
-      "title": "Hausärztliche Praxis: Nachfolge oder Anstellung ab 1. Januar 2027 - Ärzte Zeitung",
-      "published": "2026-12-16T23:00:00+00:00",
-      "summary": "Hausärztliche Praxis: Nachfolge oder Anstellung ab 1. Januar 2027&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLU5sUmR5VWduVm9FWDVULXB6bnpNUUJIaXJ1ckpkRDlpdk1SMVoyWlBqX1pieUtCYmVJcWtXTllSX1hIY2RTYjZXbTNUOGJSRkRoYXExNjFyT1JVWERsWjNtbnhJZWI5aDhsSWl5ZlN1bkdfcmZmSUFBbklTRWNxOXNLek1SMzFjMXdDZTFFZnY5aF8zS3B2VnNlbnB0dWNtVVh4VTJJZlAtVzhUbTIwN1RLdEhhSkx5eUZ5SA?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "268ee8c6eafd",
-      "title": "4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma. - Vietnam.vn",
-      "published": "2026-12-15T13:30:48+00:00",
-      "summary": "4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "beb68baaf5a2",
-      "title": "null - austria.com",
-      "published": "2026-12-18T15:41:54+00:00",
-      "summary": "null&nbsp;&nbsp;austria.com",
-      "sources": [
-        {
-          "name": "austria.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcDlmRHdBNzA4ZnR1NnNXMWgxM09fbE5ibEZVMnE1NzRseU95Q3FQMHY0QnpDaVIwOGJMSndwOWduS3dMd20wOWZfNDE1ODBXcTJsOVNqNHRLTllZRHFoVHFtWG1CbEEzeTlYNW5DLWc0eGRxVFZ0RHR3ZG45bnlSeWFpdllCTF9nVEwtNnFidjBLSVJzbUpIVjhwdFVaUG1H?oc=5"
-        }
-      ],
-      "query": "Akute intermittierende Porphyrie"
-    },
-    {
-      "id": "0cd8c2a96aee",
-      "title": "Leben Leukämiepatienten einfach nur „von Tag zu Tag“? - Vietnam.vn",
-      "published": "2026-12-20T15:56:29+00:00",
-      "summary": "Leben Leukämiepatienten einfach nur „von Tag zu Tag“?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Td0R2dmNDeWQzUGdVQThmbjRFYXdjbE45X0JuUS0yYlZEQ3k1MDZwbjF4WVRyUDhzM3dTMGZONjB4aWRfNGhzM2xPVGFWT3dqSUpla0RCcTQ3TUxocTljcUlCSjg2QTkzZVAzcXRKRUROQnVCRkNCN05vbHdMUQ?oc=5"
-        }
-      ],
-      "query": "Akute lymphatische Leukämie"
-    },
-    {
-      "id": "b5fddec756e4",
-      "title": "Bremer Engel unterstützt Leukämie-Patienten Tony mit Sporttherapie - Weser Kurier",
-      "published": "2026-12-19T04:00:00+00:00",
-      "summary": "Bremer Engel unterstützt Leukämie-Patienten Tony mit Sporttherapie&nbsp;&nbsp;Weser Kurier",
-      "sources": [
-        {
-          "name": "Weser Kurier",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEl2bDRwUGtRLU4zaVlZZlREOUd1b0cyblBqT3ZWTUZmQmlKaUZYX3RzRkJVcVB6SGI4R3pFLWRTV3lYN2dDendhYTVITFAtYWpPSF82MWhfVXJXNC1IZEI0TElFTGEzTlVmV0ZtUzlmNmpfRi1ZdV8zZWdIeE0yd2cxemNjYXdXT0JhWG1zaXBheUlJeHkxOWsyVlIyeGlKZ0gtZXp5bS1wbEhGM1FFV05oNThWcU5aVWtwTjJqVzl5VHJQ?oc=5"
-        }
-      ],
-      "query": "Akute lymphatische Leukämie"
-    },
-    {
-      "id": "5c1d98d47f4c",
-      "title": "Blutkrebs kann schnell fortschreiten, warum wird er also oft erst spät erkannt? - Vietnam.vn",
-      "published": "2026-12-18T02:34:43+00:00",
-      "summary": "Blutkrebs kann schnell fortschreiten, warum wird er also oft erst spät erkannt?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQURjRVdrd0RkMjRfaGVGbVo0eDRJYTBZalFFbVhiRDFIQWtaV1ROSDNldHZRZ1F0SjFNQjRXd3g3THppWEw5QTFaZ1NSRU1aSXI4U0xxaXNFSnN3VXFxcXFaRFhad0ZWS1ZEU0YzaC1ab0JWUWVpVjZwZllxbjhQa0M5RGxNS2lQejBFSlJGd1hEZw?oc=5"
-        }
-      ],
-      "query": "Akute lymphatische Leukämie"
-    },
-    {
-      "id": "738a9d75b0d8",
-      "title": "Bei Kindern sollte aufgrund von Knochenschmerzen auf akute Leukämie geachtet werden. - Vietnam.vn",
-      "published": "2026-12-16T03:11:30+00:00",
-      "summary": "Bei Kindern sollte aufgrund von Knochenschmerzen auf akute Leukämie geachtet werden.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzVsTzJiVUVyNUx6Qm9pMnRtUTlSbzRNUF9ybVYzOXJPNldWbXphNEFHbUVzRTJoazJ1ZDRkYl9weFBSODFmdDlKejc2MXRVUWIyVXJfUkhpbFNTWFFHWEJwSFdHbHZMa2plUHFPeVlZQnlwSVhSaXd4eHBsdmI4emVhV3kxZVdjcHNPcA?oc=5"
-        }
-      ],
-      "query": "Akute lymphatische Leukämie"
-    },
-    {
-      "id": "ad6ba80dfe06",
-      "title": "Weihnachtsbaum-Syndrom: Wenn der Christbaum krank macht - netDoktor",
-      "published": "2026-12-18T15:26:02+00:00",
-      "summary": "Weihnachtsbaum-Syndrom: Wenn der Christbaum krank macht&nbsp;&nbsp;netDoktor",
-      "sources": [
-        {
-          "name": "netDoktor",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcEJhVGZYcllucVVMR1EtMXpqb1Q2cUpEYk9BeFFPTEpWeG9NMnUwZHNMaUZwVTZMM1Q4dXhSSWIyYzRZeUw1VV9WRmYwSEctaHhxT2gwaUctTGgtRk9qVGk2bGxtS3RpblN4LUZTbGVGMVFjNTd4cWV0WWdNVkdaODZ0UkpsVjl4?oc=5"
-        }
-      ],
-      "query": "Allergisches Asthma"
-    },
-    {
-      "id": "3b2afab8657d",
-      "title": "Berlin-Marathon: Warum ein Läufer aus Olpe Spenden für kranke Kinder sammelt - Westfalenpost",
-      "published": "2026-12-15T09:20:00+00:00",
-      "summary": "Berlin-Marathon: Warum ein Läufer aus Olpe Spenden für kranke Kinder sammelt&nbsp;&nbsp;Westfalenpost",
-      "sources": [
-        {
-          "name": "Westfalenpost",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWktqY0pHOXNEendva2N6dUc4dGdwNjllTXc0WGxpX3ZmbnEtTXBTYkpkeXZ4U205a3dnOUZmU1NwVE5kQVVzSWx4clQtZWo0c1g0b2Q4OW1xTkJ6YWcwYVVyb001STZLM3ZsZjREeXk2bGpPRmNhSWZUS1AzeC01Zk1JeGoyN3Q3MFY4bVo5VTlyOGNGQzljcnA2MjZ6T0VhQ1F6NERkMFhXRi1XdUhZOFI3UDhCbnBubE1BOFdqaWczenprYVNSN05KaFVXaTZ4NUE?oc=5"
-        }
-      ],
-      "query": "Allergisches Asthma"
-    },
-    {
-      "id": "fbf37edac82e",
-      "title": "Mit gerade einmal 25 Jahren ist er bereits kahl wie sein Vater in seinen 50ern: Dermatologen warnen vor vorzeitigem Haarausfall bei jungen Menschen. - Vietnam.vn",
-      "published": "2026-12-15T08:46:26+00:00",
-      "summary": "Mit gerade einmal 25 Jahren ist er bereits kahl wie sein Vater in seinen 50ern: Dermatologen warnen vor vorzeitigem Haarausfall bei jungen Menschen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjc1eExmWlZyNWpRb21hVEpqbWp6WjZ4NExITlpUalZjdmR2M3VwbFhFbHhXQUUwVzFFT2V2T3oxa1BlQTJEZ3RsLUsxQjRUazhuSndXeGt3eWQ3d05EZWxBdW9xeFJJLVY5SzhsX181cjdxRzc3cHpOdVVHTDl2Z1lVdUxFa3I2c09sRTU2MUlXRWtMNlIzdnhyNHpQRUE3NnRZVHpqVnlaUFFjSjZjWGJiM0tSV044?oc=5"
-        }
-      ],
-      "query": "Alopezie"
-    },
-    {
-      "id": "bc68b9eb823e",
-      "title": "12 internationale Todesfälle, die uns 2026 das Herz gebrochen haben - Promipool",
-      "published": "2026-12-19T12:00:00+00:00",
-      "summary": "12 internationale Todesfälle, die uns 2026 das Herz gebrochen haben&nbsp;&nbsp;Promipool",
-      "sources": [
-        {
-          "name": "Promipool",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzVweWc5dm1ZZ01UTEpSXzBNOGJLdkZ5cHB0RWswT1Jzc0xKNUdMSEt2LWdwQ25YdlFhd094WF9UQjJJOTgzQ2k5OTZhcmUtNVFNWG43Sk1VLTVSUktXanI0V203c21GdERzQ3NfYXZjUEQ0cWhSY3VpcEMzZlM1TUgwWWdxNm9uSnhpNWRacHZuSzBtWUxHUXhaM29ueVk?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "df04b82af2d6",
-      "title": "Doch keine ALS? Neue Autoantikörper weisen auf seltene immunvermittelte Neuropathie hin - Biermann Medizin",
-      "published": "2026-12-18T08:21:53+00:00",
-      "summary": "Doch keine ALS? Neue Autoantikörper weisen auf seltene immunvermittelte Neuropathie hin&nbsp;&nbsp;Biermann Medizin",
-      "sources": [
-        {
-          "name": "Biermann Medizin",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0pNc3N4TlRqOG5CNVQ3MDhEenNmSGtIRGlOX1hyM2VialUyM0x3RlM5c1VDUHNTZmxWQVNQc21HSnh1VTVNb1VlbFQ2VXVCblVONGF6ckpLcmVXSk1SUE1yd3lRSXJpQUlfUWFxQS1veVRjSjdsTTZGdTFQNGVDOHV6NUQycjBvd1pfaXJTTk82WkY3NW43TXdnRmdscUxJd0M0ZlpVMFdHMWdVTEtWc2VNc25reWc?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "36fc229bce34",
-      "title": "ALS bei Fußballern: Erkrankungsrisiko doppelt so hoch? - FITBOOK",
-      "published": "2026-12-14T19:17:24+00:00",
-      "summary": "ALS bei Fußballern: Erkrankungsrisiko doppelt so hoch?&nbsp;&nbsp;FITBOOK",
-      "sources": [
-        {
-          "name": "FITBOOK",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRndKV0lIMEpaQl9HMlgwcl9OanV2YTQ5aXEtejdValNWTnMzbzh2V2EzaFE2b3V1V2RPdHhYN2Z6QlVXTUI2Z05WZFdHWUxMN0ZNUzV0OTc5MmE1N090bFRFelBKbmVMSUt3VjY0dVJvTG83d3JfVVZKTkFGMS03OFpCUXh6TTJiNUJmMXQzb1ZBODY0dEJ0Zl9NQmU4OTRoeU1ncGVHaU5aRkhfaEp1NWd3?oc=5"
-        }
-      ],
-      "query": "Amyotrophe Lateralsklerose"
-    },
-    {
-      "id": "86b5f4f96e7f",
-      "title": "Dreifacher Vater isst Rindfleisch-Sandwich: Stunden später ist er tot - KOSMO | Eine starke Verbindung!",
-      "published": "2026-12-17T12:50:52+00:00",
-      "summary": "Dreifacher Vater isst Rindfleisch-Sandwich: Stunden später ist er tot&nbsp;&nbsp;KOSMO | Eine starke Verbindung!",
-      "sources": [
-        {
-          "name": "KOSMO | Eine starke Verbindung!",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3V3Qjd6SkhZUnVxYnBRMl9WRml6azRoeWtISkYyMzZJRlF2OTdmRnVkU3liaEYzejZwMzQ0X3FBRTcwcTc2T0xSWGFvMXpyc2F2N0dLejFUdDBtLXI5R0lGS28zYUxoYkQ5Z0hzN3VaRmg4UE9sZUNpRDJpbDJqcE9VaTM3UnRDQnB4UGtzbVI4VGdMX2c?oc=5"
-        }
-      ],
-      "query": "Anaphylaxie"
-    },
-    {
-      "id": "feb3a43f756d",
-      "title": "Tryptase-Testzeitpunkt: Hohe Werte und Mastzellen - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Tryptase-Testzeitpunkt: Hohe Werte und Mastzellen&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "a405495620f6",
+      "title": "Ergebnisse des Urin-pH: sauer, alkalisch und Hinweise auf Harnwegsinfektionen (HWI) - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Ergebnisse des Urin-pH: sauer, alkalisch und Hinweise auf Harnwegsinfektionen (HWI)&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
           "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXNqUmFTT1BQbWI4dEI3Vm1RYVZMMG1xX2JWYUMzajYzUkJDRXdtSHNsYTEyampqeF9NZ0J0ZkhNbDdpZjQ5dGs0NmkzRXJoVFVkZmJybXN2VV91SUI1dlNfRVBkWDd3ZkZxV0hEMDlsVlZYNjdFOVdldVNCTGpCS0x6UC1aSmJBdUE3NnpGSHFjYlF4WmNFY1F0NEIyVVhBS1RqTVVQeWV4a0JkWHZUNHJXOUxTaWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMW9FeUJNTk9sQXhna0J6elNKRndsOEdFYS1VdjVORDFkQ2x0SnE1Y0FaVW9wbV94RXlZT18yZ05pWGJfakc2dXBYa1RXN250b1NtdDdubVN4aFRFU1lfZDJZLS1EVnV1ZS1UXzN2Z1NzaHRybW9pdG9kUG1IUnVBMXg3WnBBTTdIaDgzSl91YU83V242WGdpQ3RlQQ?oc=5"
         }
       ],
-      "query": "Anaphylaxie"
+      "query": "Harnwegsinfekt"
     },
     {
-      "id": "b199906ad1fe",
-      "title": "Krisenjahr 2026: Wie geht es der Jugend seelisch? - Aachener Zeitung",
-      "published": "2026-12-20T14:15:05+00:00",
-      "summary": "Krisenjahr 2026: Wie geht es der Jugend seelisch?&nbsp;&nbsp;Aachener Zeitung",
+      "id": "ef38a13eeac7",
+      "title": "Harnwegsinfektionen: Forscher finden verborgene Schwachstelle von E. coli - healthcare-in-europe.com",
+      "published": "2026-12-20T09:34:25+00:00",
+      "summary": "Harnwegsinfektionen: Forscher finden verborgene Schwachstelle von E. coli&nbsp;&nbsp;healthcare-in-europe.com",
       "sources": [
         {
-          "name": "Aachener Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY056emVzS1VOektuT2tvenJQeHN4STc0Z21raklPTndHVWRoZUdsS0NmczI0U05ZY3lmRjc3c0VSTVNUXzROTkZGTGtQZFBRQXJzc0FfS3NBbndaclFUUUpkYy1WR01zV21sdS1NdWEySHhyTjRBNWlkZ2N5VExwLTNwSnAtQXc3OFE4V3Vnb1RDQjJhS19nRWt2OEdPWUZJZDFGeEV5MHE?oc=5"
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFBXdUhmSjR5OWFVMko1MldyaFZBeVdHc3VKOE5XNVFwMk41QkxVTjJCbW1DT29HSUNPWFkzb1AxcjBZUnczN1otbjdKbmRHaF9vbTRwbVBFYUtQalhTdDRScHA1ZzBNR2pBR2dVXzJXblpNbWd2aVRJbFMzZmxfOWFtWkRvNkk?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Harnwegsinfektion"
     },
     {
-      "id": "1179717e11e3",
-      "title": "Selbsthilfe-Apps: Wie der Tiger im Käfig bleibt - Stuttgarter Nachrichten",
-      "published": "2026-12-19T14:00:00+00:00",
-      "summary": "Selbsthilfe-Apps: Wie der Tiger im Käfig bleibt&nbsp;&nbsp;Stuttgarter Nachrichten",
+      "id": "e63293ed00a2",
+      "title": "Eine 17-jährige Schülerin leidet an einem seltenen Nierensarkom mit ausgedehnter Thrombose. - Vietnam.vn",
+      "published": "2026-12-16T13:31:50+00:00",
+      "summary": "Eine 17-jährige Schülerin leidet an einem seltenen Nierensarkom mit ausgedehnter Thrombose.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Stuttgarter Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTFWYm9IbEZreGMyWVMxaGFCSjA3REs4ZkRpazJ5ZXltd19wUjdSckZuZTVSbzd0MVIzd0NONnJmOUxBX1R1UnFicE9pXzV3NnZlX2pyRDRjWTIxM3hYaTFYVWdPX0EwblBxVWZCNHItTnZpOGNkTVBfYVVfUE5XUnBrd0RGZGttenR1SDRUYjNxUWY0QjdBQl9ScnZZcVZ0UmVxYU9lcnlmSjg?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUlQX1JCU0pTdWxNU2N0SFhwUTVRSk5iR3JENWc2Z3B1ajNXM1docXhBM29qV3dCbUozS0RwUEZHNms5ZDlYYkVmUDJJZzU3UElhY2s0QVJFX2dZUGs1S2d4bVRHbVNySFM4dG92UTBncjNMR01xdWVqSXUtZGVUWFJyX0trSXREcHBj?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Harnwegsinfektion"
     },
     {
-      "id": "3013650d0c93",
-      "title": "Ärztin Lisa Federle: Warum Krisen unsere Ängste dauerhaft verstärken - Dosya Haber",
-      "published": "2026-12-19T12:22:03+00:00",
-      "summary": "Ärztin Lisa Federle: Warum Krisen unsere Ängste dauerhaft verstärken&nbsp;&nbsp;Dosya Haber",
+      "id": "d541d39b7285",
+      "title": "Urinanalyse vs. Urinkultur: Leitfaden für UTI-Tests 2026 - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Urinanalyse vs. Urinkultur: Leitfaden für UTI-Tests 2026&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHF3VWNPWTJxWWZvT2RkZnBSSi1Td3ltUlczRnVISEx5UVd2d3NlLWstQ1R6aE9zSVMwU01tUVhpNHowdlN1RUZZd2xBWUJqdXlZR3FpVzRoSUxtX3FIbk1nVGQtbFl4Yk5jQTF4WDRsdjNlWkRLTDJiUTJQWTFFaHlNeGhOX0VUZzdDUlFwOGJfVTBTVVNzM2xKT3VXckFWSmxka2gyMm5Sd1R5YjlEM0tyWQ?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2NVb1R5SWJWTDZRa1kzbHJULW1qc0tCV1Q2OUc2RmR6cFJrbV90Z3J4NkZRREktQi1PZUt6Z2ZUeXh3Rm8wbVphd0ZFYnFiNnFzN0FkRTNaRnNyb29CNGE4eEx3TVlyLThYYVhPM3Q3T2xabzhPN1AwTmJEb1ByclpXemFuWHZHUEZUY2h6UUJVMkxUNGNPMHhEaGgwQQ?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Harnwegsinfektion"
     },
     {
-      "id": "7048e8b058d7",
-      "title": "Paracetamol-Challenge auf TikTok: Warum Jugendliche für Likes ihre Gesundheit aufs Spiel setzen - Frankfurter Rundschau",
-      "published": "2026-12-17T16:49:00+00:00",
-      "summary": "Paracetamol-Challenge auf TikTok: Warum Jugendliche für Likes ihre Gesundheit aufs Spiel setzen&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "8b12f0db27e1",
+      "title": "Bundesinstitut warnt vor TK-Beeren: Dieser Zubereitungsschritt ist besonders wichtig - CHIP",
+      "published": "2026-12-18T18:45:00+00:00",
+      "summary": "Bundesinstitut warnt vor TK-Beeren: Dieser Zubereitungsschritt ist besonders wichtig&nbsp;&nbsp;CHIP",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMTdkUGRIWnhhS2ZSY2Y4bXFEZDBDN3RiOE11czJLeHNjT1BGX05mYUZFS0haU3cyN0dwb1dMTzlycXpWTlFORjYyUDJTWktYelZ0VENHWlczclUxZDh3bjBJVXA1ZXduaVVGQlFsNDZ2Ul83c2hwbF9PNElkVlRBaWQtNV8yYThzbEdrZG51S2xfSzJRNzNUV2tCVWR3UE55ZGVsXzFtYzlZV09GQ3NaX09HQUNSVkNnM3g4VG5FN2d2ODdvakh0cWdydHZIUkNQSDBNMmlJYy10MndYVG01M3pvRDNMczlSMnFXd0N4aUVkQ2hORkFuSFJHOTVSVUw0T05RR1BOdw?oc=5"
+        }
+      ],
+      "query": "Hepatitis A"
+    },
+    {
+      "id": "3e2f8a53f8d3",
+      "title": "Hepatitis A in Hamburger Schule ausgebrochen: Folgen auch für Ferienbetreuung - Hamburger Abendblatt",
+      "published": "2026-12-18T14:54:25+00:00",
+      "summary": "Hepatitis A in Hamburger Schule ausgebrochen: Folgen auch für Ferienbetreuung&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkEyXzNlQ09xSkp6STJVYWE5V1dNWmlvcmxTLVFtMUM2Q19yVGFqenNNdThfS1RxUEtVVGpybzl1ejRYMldKX1dLeklhY05fVFRkbkZlcE0xb2hCYVlIak1oQy1XTDF1VkliVENhU2pHNXdQRE45Yk1rSDhsak4zQW9sczFpdTJlQkpTRlpoX1NhclY1bmFyWXZQR1JwQTM5bnU3b1dkZTRmRjZaMTZPUERNUktlWXl4QUN5cW1IQ0dvS0NwUExLY1hEUXpwVXZENFh2bnlFamV1MHlQYmUxNw?oc=5"
+        }
+      ],
+      "query": "Hepatitis A"
+    },
+    {
+      "id": "188c608ae346",
+      "title": "Hamburg & Schleswig-Holstein: Grundschule wegen Hepatitis-A-Infektionen geschlossen - n-tv.de",
+      "published": "2026-12-18T13:35:04+00:00",
+      "summary": "Hamburg & Schleswig-Holstein: Grundschule wegen Hepatitis-A-Infektionen geschlossen&nbsp;&nbsp;n-tv.de",
+      "sources": [
+        {
+          "name": "n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmJHeUVBWU1DclIwSEtfVFFSV2IzREU1UXgzYTUwdDljbmtZOTYtZWZOQVpGMGNZWlJsU0RkMFBFRzFJOWdsTmhTLWtYWDN4bnRJLTZNcFgxd2xrRENaNWlIMk9ocXRTM04wUks2c0s1MmxwU0dNUEU1Y0REQzdjU1BldHc1ODdPTXh3elNpb3laZW1pb1BOQ1NiTVN2cmhpcnd2NHFpNm56Vko5RjVaTFo2Q1FVSTZSREFIWkwzNWJZZHBNbXc4bDhxMA?oc=5"
+        }
+      ],
+      "query": "Hepatitis A"
+    },
+    {
+      "id": "ffcbd1f279c7",
+      "title": "Hepatitis-Ausbruch: Hamburger Grundschule bleibt geschlossen - MOPO",
+      "published": "2026-12-18T08:09:01+00:00",
+      "summary": "Hepatitis-Ausbruch: Hamburger Grundschule bleibt geschlossen&nbsp;&nbsp;MOPO",
+      "sources": [
+        {
+          "name": "MOPO",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSTdqdC1zS3FJUXNxN3l5MmZjZE5oV3dwWDllTWNMT0s4MkJNbEtzdmdWOFMzMXVFX0tlZWZzT0hSdmc2X2laR2NnVDk3SGtnSVlPWHNCaVdLNFhuQ0E2UEVpcllnanVMcW91RkRNbjJ2SUFaU2RScG5pdWNoN3RPY3dSYUd3QQ?oc=5"
+        }
+      ],
+      "query": "Hepatitis A"
+    },
+    {
+      "id": "c5ee18c71c7c",
+      "title": "Hepatitis-A-Ausbruch: Grundschule schließt bis zu den Ferien - t-online – Hamburg",
+      "published": "2026-12-18T01:54:56+00:00",
+      "summary": "Hepatitis-A-Ausbruch: Grundschule schließt bis zu den Ferien&nbsp;&nbsp;t-online – Hamburg",
+      "sources": [
+        {
+          "name": "t-online – Hamburg",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWdxelVWdmxvVlB1VkwxT1pweXpTcExYUVNUNFNDLVhtX2VMWjI0UW9hdWZTOE9zTXBvbGYzS2NxU01FVHdWSDd1bkFha29SVnlLWmpNSzZtLS1iLVFySnVjbkdDdERqQTJ3RGlMY0x3Y3JHTHAxWlViMWJZSkNOaE5WV1ZsdXpnUFpRSGVUVU1JcG9walgwQTlDRDdaSlVudW1ub0RGZkZBdFFWc2JvamZ1aVBWU3dHOUpnSnJjQk1sZ2N6?oc=5"
+        }
+      ],
+      "query": "Hepatitis A"
+    },
+    {
+      "id": "cc67bb944960",
+      "title": "Seltenes Virus ausgebrochen: Hamburger Grundschule streicht sämtlichen Unterricht - Hamburger Abendblatt",
+      "published": "2026-12-17T15:55:00+00:00",
+      "summary": "Seltenes Virus ausgebrochen: Hamburger Grundschule streicht sämtlichen Unterricht&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWlh5LUxHT3RiNUlOOHF1cEdyWi02Q1E5cUJtenpZemwzTm5hMXY2UG5SMlNJeXpwMk43bHdsQ0RsMnQ0NlV0TWJrYXdxY3ltdlZZMmxuQkxVTVlBMDdNY2tyVWVHcU5vcEdFR1JNeWdLeXlfdGN6bnRxa0RWMDYzTnphNlBoS2xpOU4wT2k4VUV3SXpYWEJOTUxNNU1VbEp5YkI3cm9McmRHTENPOFo4TW1RSUF1TEw3REk2ZEt3dHZjN1ZZVUY3b2dfVHRiWlRWeXpmaTBweHZfcWxuWmc?oc=5"
+        }
+      ],
+      "query": "Hepatitis A"
+    },
+    {
+      "id": "ee892bf01bd5",
+      "title": "Unerwartet wurde bei mir Leberkrebs diagnostiziert, obwohl meine Leberfunktion normal war. - Vietnam.vn",
+      "published": "2026-12-20T13:18:36+00:00",
+      "summary": "Unerwartet wurde bei mir Leberkrebs diagnostiziert, obwohl meine Leberfunktion normal war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0V5UU83ZWpvMTR0YVlJeVpLS0RRb1ZyNkEyMWJ6MHU3V3VCTEpzSl9faTRfQjlwaHlrU0lzdnBpZFBYT2RSSThVZmN6OE04dUlDR2V5U1JmVzB0dWtFdVpJUUstRGQxMk52WXhfeTZfNDJ0NkNCUlNvY0N5eXBBRGsxaEZGbmZRbWdsUWJ2WTVHUQ?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "2c7953b34e26",
+      "title": "Die Behandlung und das Management von Hepatitis B und C auf die Ebene der Primärversorgung bringen: Von Pilotprojekten zur Ausweitung. - Vietnam.vn",
+      "published": "2026-12-19T04:56:27+00:00",
+      "summary": "Die Behandlung und das Management von Hepatitis B und C auf die Ebene der Primärversorgung bringen: Von Pilotprojekten zur Ausweitung.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXRmSXlJdjFpaVJaUFJqUXU5aHpsb3h1VnpOTEVfTVdzcGJNY21Wcy1hTUc3dzBvS1psbFhxWG5kaW1FNHV1eU1BZ1o4T3VHTUJYNThTNlQ3UVNoWkxseHhYYVdndEo5VEN2YXc1N3BDNG80b1kzdUFsQU8taWZ1alIxd3RONHp0NFdrMUl2ZjFfRDlTa1dOaGVaTUY2U1BlVFZvZUhyVEM2S2IxTGc?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "9482da07ba35",
+      "title": "Ab Frühjahr 2027 - Impfen in der Apotheke macht Vorsorge einfacher - Kronen Zeitung",
+      "published": "2026-12-18T12:00:00+00:00",
+      "summary": "Ab Frühjahr 2027 - Impfen in der Apotheke macht Vorsorge einfacher&nbsp;&nbsp;Kronen Zeitung",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5EaUIzZ0ppQ2tVU0twME5Nc1JRZ09PSHJXUGI3MGk3dHM1MExMNjdvTW1DNkFneEhRbWhER3FOaGtUUQ?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "1acfb891808a",
+      "title": "Gyre-Aktie: China genehmigt CONPRAY zur Leberfibrose - AD HOC NEWS",
+      "published": "2026-12-18T02:49:57+00:00",
+      "summary": "Gyre-Aktie: China genehmigt CONPRAY zur Leberfibrose&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORWp6MW0wRG1Ral9Sc2RaLVhYRzJpTU4wU0RDSEJrR2poTjJjN0w3MkdhMXFSampHYVBONDczMnhjOGJMdGZFblVvQnBhd2w1d3RWVExFX3NnQ1diU2pmOGJSVjdvVHNSc25RR3RUVE1vbzViRnhuUXFndTYwZnJvQmNrRm5icVlPSkhTTzV0V0lzYzFUY01sbkM0cHRtbU5BcDZ3Qnh6VDZnY1V6RVM0?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "d938cb900874",
+      "title": "Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen. - Vietnam.vn",
+      "published": "2026-12-18T02:07:41+00:00",
+      "summary": "Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "ba8436d3db29",
+      "title": "Leberkrebs kann auch ohne Zirrhose entstehen; seien Sie nicht nachlässig, wenn Sie das Hepatitis-B-Virus in sich tragen. - Vietnam.vn",
+      "published": "2026-12-18T00:45:15+00:00",
+      "summary": "Leberkrebs kann auch ohne Zirrhose entstehen; seien Sie nicht nachlässig, wenn Sie das Hepatitis-B-Virus in sich tragen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0xGWFFGR1NuQVZEY3pNekVuVnRSVkxOYUc5YXZWRXpRWG1FZUVLaEp0Zm1MS3pjb1NaRjhheDBpRVhBV3ZfYnB2Z1NDNllBWGh1SnBjLVMtdXZ3M01IRkpoY0NnbmozcEpCWURvc21qMTl4eXpQRHBjRzRQWjJITnhXRXRpQjFvY0RoQXVESmFfQmVPbE9rNDB5TENoYVU?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "e449981ecb30",
+      "title": "Proaktive Impfung – Ein Schutzschild für die Gesundheit von Frauen im erwerbsfähigen Alter. - Vietnam.vn",
+      "published": "2026-12-17T08:40:32+00:00",
+      "summary": "Proaktive Impfung – Ein Schutzschild für die Gesundheit von Frauen im erwerbsfähigen Alter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMm1KZWtSdnFWMkJWMjFxdm1IdjMzYVpoV0hRc2NHdVNwQ2tUYVd3bnM1LWQ5bUh5Wk5VcFNMaE5YSGZuUWRaNlJ4NlN0NmV1c2dtSkxPQVpwVG9wOG1CcmVKT0U3LUNqRlFGYWRXT1Y2SUVtajJTTGJldEZZSjR3ZFZvUXlCdXlMY09sOUV0QThDam16WDlDOF9PcGJ2R3VJ?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "90f5f7bb0e1b",
+      "title": "RKI-Impfquoten: guter Start, verpasste Chancen - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-15T06:00:00+00:00",
+      "summary": "RKI-Impfquoten: guter Start, verpasste Chancen&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
+      "sources": [
+        {
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTkxVTFUOXNGbXhCbGpfd0Uta2xHT3UzeTlGWnlVcHhQUTRGc2NGOTJOV2dzMUw4eW93SkxaaXI3RVA0MHQ4WXV6bXZ4RzJFaF9JWm1kRFdRc1RpQW5IT0pDSmNiZjV0dHRJOEVtVVotS3gyWElkOGhZQllHWlRTZmFoRkc2MTY3REFEZWpYUzZYLURrVUdaWDJxWTI2RC0zeTQybnljQTQ0U2g3TFRZ?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "d4b2659ca71f",
+      "title": "Ältere Erwachsene, die mithilfe von Online-Videos trainieren: Seien Sie bei diesen 4 Übungen vorsichtig. - Vietnam.vn",
+      "published": "2026-12-14T22:46:10+00:00",
+      "summary": "Ältere Erwachsene, die mithilfe von Online-Videos trainieren: Seien Sie bei diesen 4 Übungen vorsichtig.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXFUTlpMTWhrYTRpS0lkVHo5dzY5RXN5RnlCLUFqV2VmTmJ1ZmVyLWQ3enhVOWpKQXpzTGlMX3BKeVMzWlMtN0d5eE5xU0drQ2prZ3pTN25uZ0ZhOXBNXzB0aWt0SkpZRnI5YW9nUFRFaGlVRDJOZExBVWtrMmZYYjM0VTFWNkpvWWxLeVR0RWdvOUlfV0lfYzB5TGg?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "2f847b6eb957",
+      "title": "Verknüpfung des öffentlichen und privaten Gesundheitswesens zur Verhinderung der Übertragung von drei Krankheiten von der Mutter auf das Kind. - Vietnam.vn",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Verknüpfung des öffentlichen und privaten Gesundheitswesens zur Verhinderung der Übertragung von drei Krankheiten von der Mutter auf das Kind.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPXzhzMnktWFU1VGFHVzRoZUpacjJ3dTItOHdFV3hqZ0ptQXFMWmlCbmQzSzVIM3BQMWZLUVA4dVVDVm1yU08wUlNjeDVtc2dQdFZFcjh0ZTVhekdRajhiSkV1SkQtMlNQQlVhR3k4YzZUTmpUOHRhb0FnSEFyWlY1N01XMGd2MWw4T2xOaS1sX1VzSGM?oc=5"
+        }
+      ],
+      "query": "Hepatitis B"
+    },
+    {
+      "id": "b40ef4fae9d6",
+      "title": "Was bedeutet ein hoher IgG-Wert? Ursachen und nächste Schritte - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-18T10:57:22+00:00",
+      "summary": "Was bedeutet ein hoher IgG-Wert? Ursachen und nächste Schritte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEdfYkhLazJVTXhTdmZzU3N5a3NhMlhLcUpPbjBmbXJvS0tNZ292VVRRcHlZcEt2aEtRTV9jNFpwcExScGZ3Um9TOFdpQ3ZpNXNqUTNVTFRJWi1WbzB1blJ2SWJxRGdxZ19tYU5GSU5pYkgyTkREMFdWcWlwdkd2YkRIN3BhbzJ1SDRQY2xMMmdmTUtTSnlKZHJRSjBycmQ2c0JQUExLVQ?oc=5"
+        }
+      ],
+      "query": "Hepatitis C"
+    },
+    {
+      "id": "60c3ee1ac854",
+      "title": "Online-Gruppen und Testzugang - Vorteile nicht dauerhaft belegt - SCHWULISSIMO.de",
+      "published": "2026-12-17T11:09:00+00:00",
+      "summary": "Online-Gruppen und Testzugang - Vorteile nicht dauerhaft belegt&nbsp;&nbsp;SCHWULISSIMO.de",
+      "sources": [
+        {
+          "name": "SCHWULISSIMO.de",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTk5uZ3FUSTZTWUZDdFczU1ZQM3lIdVV3anM0S3hySlJaZWJUZWFGQlVlVkdHUnhDUFRYaHlLbkY5TExhMVRFZWR5NERNTGtCd1lEeFJ6SExZTEJrZHJ3Z0xiNUlWdUJndFB5M0tEdkYtOEd4TnZscmVydi1IdmY4WHl4clR3a1FJT3BsTnoyMG91MFg1RDh1aV82NmdrR1VjajM3bk9ENm5fMS0zTnpv?oc=5"
+        }
+      ],
+      "query": "Hepatitis C"
+    },
+    {
+      "id": "fbe415748d05",
+      "title": "Mathias Heikenwälder mit Gottfried Wilhelm Leibniz-Preis 2027 geehrt - Nationale Akademie der Wissenschaften Leopoldina",
+      "published": "2026-12-15T15:27:44+00:00",
+      "summary": "Mathias Heikenwälder mit Gottfried Wilhelm Leibniz-Preis 2027 geehrt&nbsp;&nbsp;Nationale Akademie der Wissenschaften Leopoldina",
+      "sources": [
+        {
+          "name": "Nationale Akademie der Wissenschaften Leopoldina",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEQwamJOWHhaM0dqYmoyWW9Oa1NmVkQtZ200VS10bEoxZC1vZElQUXJWVW8yNEQwNzI3ZGhlTmE1b1ByZk5GN201QjloVXJvSldmX2J5NWxaUDBPSklOUHBkNEJBVkZ1ZjlKRVYyNGt0WFY4dDlZcXU2WW5BTzRYeXAtTFEyZHp1NDE3SG5LM2pWZjZ2bU16dHdJYUU4OFcteTVlUTczNnBaaUxXZHkwamEwa1NRX1ZrdzB2blozRVJQdw?oc=5"
+        }
+      ],
+      "query": "Hepatitis C"
+    },
+    {
+      "id": "0472720f304d",
+      "title": "Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten - Frankfurter Rundschau",
+      "published": "2026-12-14T10:54:18+00:00",
+      "summary": "Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
           "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXZ4MGQ0cXdncjR6Z285WFQzd05Iek5WOTNjdzIzWXZ6cnlzQlpsdlFiR2RxdFVmdHU2cm45SnVwOVkyaFZKbGZobng5emZsODhUd1RKYXFKSVJQOFZ4SElyRWRydDZiZ3NuWWs4VEIyQzVfalcxTFdHUVZubERBRElxM3V2VkV5TGRGTVNhMS0zYS1HejJNTHQ5U2h4Qi1HajhVZVFSbHRoQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Hepatitis C"
     },
     {
-      "id": "cd74c1ab2524",
-      "title": "Die Spielsucht bestimmte sein Leben: „Dann passiert was Schlimmes“ - Merkur.de",
-      "published": "2026-12-17T15:36:12+00:00",
-      "summary": "Die Spielsucht bestimmte sein Leben: „Dann passiert was Schlimmes“&nbsp;&nbsp;Merkur.de",
+      "id": "beafb4ecba13",
+      "title": "Es wird ein Pilotprogramm zur Abdeckung einiger präventiver Gesundheitsleistungen eingeführt. - Vietnam.vn",
+      "published": "2026-12-14T10:49:26+00:00",
+      "summary": "Es wird ein Pilotprogramm zur Abdeckung einiger präventiver Gesundheitsleistungen eingeführt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFkwOUlwZElHdFJyTDBWbms2MURQYzZ0ajdhWkk3QlExRUVSTFNpSmhlWkl6WnEwTVM1SjFoOGUzc1BWLTFOOUZDeXdPRWZGUmhpUUtaa2pWM1V2aXhhd3B2MHFZRjVsOFJsZUJ4NU53RXREU2dyZXdCOTEyaVlra05qQmN3ZERQRzFpeUtn?oc=5"
+        }
+      ],
+      "query": "Hepatitis C"
+    },
+    {
+      "id": "ec770cdcf0d4",
+      "title": "Landesweit gibt es über 192.000 HIV-infizierte Menschen, die eine antiretrovirale Therapie erhalten. - Vietnam.vn",
+      "published": "2026-12-14T10:31:15+00:00",
+      "summary": "Landesweit gibt es über 192.000 HIV-infizierte Menschen, die eine antiretrovirale Therapie erhalten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaU9sWU1KZks5c0lvTG9COGNrUEJDX3VKVUZXRXVDdTliRTBhbllWY0dFSDFFaHVoSE54TXdRTVN0N2pMUjBTSEtVbDVKNUlvREZ4c010NHNPcHRjSW9jMTRreVVGSDZpWUVKTVdFZk1QWGRETlJSN2hyWWhPUWVDU2hIMUY0WlZZemc?oc=5"
+        }
+      ],
+      "query": "Hepatitis C"
+    },
+    {
+      "id": "e2f45c0acf56",
+      "title": "Dario Amodei: Der Anthropic-CEO bespricht wichtige Entscheidungen mit seinem Pferd - t3n",
+      "published": "2026-12-14T10:00:15+00:00",
+      "summary": "Dario Amodei: Der Anthropic-CEO bespricht wichtige Entscheidungen mit seinem Pferd&nbsp;&nbsp;t3n",
+      "sources": [
+        {
+          "name": "t3n",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPbndIelZoalVhTm1LRG0ycU1weUJBRXBGdDF0NTYtY0FnMUxkQWZLQ0ZaSFZGMXg2VjV5MTRyVXdIcGpoaWpmTndYUHdMeFY0c1BSbVNfLU5KbF80am02X3prRQ?oc=5"
+        }
+      ],
+      "query": "Hepatitis C"
+    },
+    {
+      "id": "572015261954",
+      "title": "Freiburg: Eine stärkere Immunantwort ist nicht immer besser - Forscher aus Freiburg zeigen wie Krebsimmuntherapie das Gedächtnis des Immunsystems beeinflussen kann - Untersuchungen zu Hepatitis E und SARS-CoV-2 liefern neue Erkenntnisse für Imm - RegioTrends.de",
+      "published": "2026-12-17T12:52:00+00:00",
+      "summary": "Freiburg: Eine stärkere Immunantwort ist nicht immer besser - Forscher aus Freiburg zeigen wie Krebsimmuntherapie das Gedächtnis des Immunsystems beeinflussen kann - Untersuchungen zu Hepatitis E und SARS-CoV-2 liefern neue Erkenntnisse für Imm&nbsp;&nbsp;RegioTrends.de",
+      "sources": [
+        {
+          "name": "RegioTrends.de",
+          "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQRi0tQUlwYXd1UWdwQVp5SGxyM3NnbU1idXUwN2pZRGdCZ1pQUW85TE03NGJzcnpWa1dGR3lESlV6bzlfeXNwYTFRTmwtd3JzRk11bG55cG1EbFdLMHFFTGtLbm11NFBaQjdQdk40WVoybW9qbG5VNTdvcExzSmZnbzlleXNidHp4Ql9reHRaSWJXWnluWWMxaEdwb0VLMVQ2MVZ3cGYwcUN3ZzJBcWlCUFlCZVBJY2tqTXRJOEpMMTB3U3BpdU9leHZQSG45dWoyQXFqbWYtWTFFSzZBMUxjUHE0OVRzT0pFYnZxcEFVcXZSTlEwNXNmUjQ3dWMycnB1NElaWW5vX280Vkt5Z1V6UC1WRHlwQnB6dXVqc3BBMjZLVXJ1YUc0bXhvMWt4cGo2YS1wcndlOHdzTkEtT2RHdE1YTDZBMkV1RWRZY044cFc0SENQVmh2anU1cElNMFprdTVrbWdVaEZORFFTWkVvc3c5VDdKYlhIdjNBeXhoNXVlVWozVk5Xdk16SnJmXzhOd0VBNmtjNDJyNEEzeURFQW9MbFFlQlNLVURpSDdBbGVwMDM5cWNCRWY3dnVKTDdlVkF0YjI2RQ?oc=5"
+        }
+      ],
+      "query": "Hepatitis E"
+    },
+    {
+      "id": "9671e5ac8a15",
+      "title": "Wegen Hepatitis-A-Infektion: Grundschule geschlossen - Apotheke Adhoc",
+      "published": "2026-12-18T16:59:30+00:00",
+      "summary": "Wegen Hepatitis-A-Infektion: Grundschule geschlossen&nbsp;&nbsp;Apotheke Adhoc",
+      "sources": [
+        {
+          "name": "Apotheke Adhoc",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclVnUmJJaG9HOEVrUEpDcUNOSEcwTVRKRkpkZEhUSlBzUnI1RHlSdmpzZ3JtdW1KYTZhcVV1QzZDTUhNM25zTXNHUkJTMDl0S2Y5d1VvYTctQVlpd0p0Ulkyem5DQ2xiYUJ5OG9hZUd6cVJmU0NTbGJUZEVueFpCNngzRjk2VnB4Wnp0a2dtYnByWlJQcnVsNWNORzA5QTNHX2J2Z2JvQ1hQRmNaTnpj?oc=5"
+        }
+      ],
+      "query": "Hepatitis-A-Infektion"
+    },
+    {
+      "id": "e1e77d944364",
+      "title": "Gute Nachrichten für Erdnussliebhaber! - Vietnam.vn",
+      "published": "2026-12-20T03:14:19+00:00",
+      "summary": "Gute Nachrichten für Erdnussliebhaber!&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoNmE5c1hEd09KalFkX3ZXM0NLYnhqMmNLc0FVVEJySGptNTdfekpaQVFUT0l0Q2k2WGh4d1E3cXNsQkJtUkZKOTlIQUE2NV9YOWNBOS1mSlBURGV4ZElOOC00UjBOM1JTS0VoNVRySQ?oc=5"
+        }
+      ],
+      "query": "Hepatitis-B-Virusinfektion"
+    },
+    {
+      "id": "2b9da3cbc56d",
+      "title": "Weihnachtsfilm-Legenden: Diese Stars sind schon tot - Promipool",
+      "published": "2026-12-20T15:25:00+00:00",
+      "summary": "Weihnachtsfilm-Legenden: Diese Stars sind schon tot&nbsp;&nbsp;Promipool",
+      "sources": [
+        {
+          "name": "Promipool",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1dWQ0RqM2hidzNUVEhxdlhUWDdQWGktb0tNMTRNdXpBY3FIR2NWY1dUSVVYUXk2bmZDZEJxMEdYTmUwdmtUdXIwSXZmRWltU1MtR2tYVGYwVmJMcEcwcklIRnhiSEJGUEZScnNXbVJqYjNYTC1ILVBfdmlicXF0ZVpMQlMzcUdx?oc=5"
+        }
+      ],
+      "query": "Herzerkrankung"
+    },
+    {
+      "id": "47e1ea7668ef",
+      "title": "Risikogruppen erreichen: Impfen gleich im Krankenhaus - Pharmazeutische Zeitung",
+      "published": "2026-12-18T12:00:00+00:00",
+      "summary": "Risikogruppen erreichen: Impfen gleich im Krankenhaus&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGctUHlxdTVRSHBXV0lxbnlvUmZDNjBlSWQ5UHlJNUhKVDZsWnRGYVdCTGQ2cUFDWTBySWZFNTYwa2dSVmdtZlZvNWhJU3dfdFl3QWd1dlo1N2tmWmYwcElJOTFUUWc2VEZGWVRKWVZEM2RoOW83WXNaT2hTT3lQRA?oc=5"
+        }
+      ],
+      "query": "Herzerkrankung"
+    },
+    {
+      "id": "33f844e9dde0",
+      "title": "Eddie McMillan, schwarzer Football-Pionier an der Florida State und Gründungsmitglied der Seattle Seahawks, mit 75 gestorben - Lente Desportiva",
+      "published": "2026-12-16T05:30:00+00:00",
+      "summary": "Eddie McMillan, schwarzer Football-Pionier an der Florida State und Gründungsmitglied der Seattle Seahawks, mit 75 gestorben&nbsp;&nbsp;Lente Desportiva",
+      "sources": [
+        {
+          "name": "Lente Desportiva",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaWFKdzZCYnlJRktQTlR3Rmp3UGtIMHJyNGVROXpPendRUHoyaHFQX2VYdFhBaEdFclNoNE5pa3NtaHhPT0tmUXF1bF9xV0FCV0FFSFlPZkdBWFBvMzhkR0JzLW83SEZrSEowZTRnMkNFRDR4cmJtOUNOTEVpOXlrYmU5bWhoRFpfcHROWUFBUHZjVWhlRlV5dUZleFV3Z0xSdzRicUF1UWh4cS0zU3ZvU1Jud0xCX0xNR3ZIbUt5bXpCU1pObGRONXN5d0VPeGt3cWFnRHFTUGRRelNGdjd5azJlT1BSUENzTDBj?oc=5"
+        }
+      ],
+      "query": "Herzerkrankung"
+    },
+    {
+      "id": "f0e65d0d7f17",
+      "title": "Kardiale Sarkoidose: Neue Diagnostik in Wiener Neustadt - Guten Tag Österreich",
+      "published": "2026-12-15T12:44:50+00:00",
+      "summary": "Kardiale Sarkoidose: Neue Diagnostik in Wiener Neustadt&nbsp;&nbsp;Guten Tag Österreich",
+      "sources": [
+        {
+          "name": "Guten Tag Österreich",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUXFxSVRMWGg5OHRQV3hueElQYVpaNTViam50QTI3SFRDTHd2WjlBRmFHSmJRR2lIcDhtS0xyM2ExWHFkY1YybS1zVng0NkdMMVlqSnZFZjVPMEh4UGhmTUZ5MmJfZzBPYm81Yk5IWWY3NjJBbkVqNHNKSEVpamV2WkREcUtBcHVGbGtrc0hDdzkyQ2tYVzhYRHFVODhJdw?oc=5"
+        }
+      ],
+      "query": "Herzerkrankung"
+    },
+    {
+      "id": "217424807afb",
+      "title": "Lampo - Ein Vierbeiner auf Reisen in Paderborn - cineplex.de",
+      "published": "2026-12-15T12:12:53+00:00",
+      "summary": "Lampo - Ein Vierbeiner auf Reisen in Paderborn&nbsp;&nbsp;cineplex.de",
+      "sources": [
+        {
+          "name": "cineplex.de",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEVaXzJlUDNwUHo1cEFsczAydnMwWGw0TUwteERZZGdHa1dsQ0FtLWhMRG9RYzhtX1B5NVNNUlI2LUhrZlZIOWFXbTNBclBocl9yZFFVLXU4a3VnZkFVLVBaTjMtSi0walBSalQyY01CSC1jOTZjZWhTTTEwN1hLTTlLRnVPUVlVbUlfWDRoSlBMWkU?oc=5"
+        }
+      ],
+      "query": "Herzerkrankung"
+    },
+    {
+      "id": "acc008f0c676",
+      "title": "\"American Pie\"-Sänger Don McLean gestorben - Deutschlandfunk Kultur",
+      "published": "2026-12-15T06:25:41+00:00",
+      "summary": "\"American Pie\"-Sänger Don McLean gestorben&nbsp;&nbsp;Deutschlandfunk Kultur",
+      "sources": [
+        {
+          "name": "Deutschlandfunk Kultur",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXFOaW1yTVZUVEFWUUtPdnpVRFlUQzFyOVRsQkl2dV95WFlPeC11aXR2V3JNQzF4TDEwNnVOaU9XdWhKN3VTVlpKaTh5UTEyU2RzQ1dxaUwwZVJFRUVXNXdLbUctR041LTF4Tk9obWVrN29iLUdiVU1POTUxdE1FV1R4M0x0N0V1c09Ib284UWk?oc=5"
+        }
+      ],
+      "query": "Herzerkrankung"
+    },
+    {
+      "id": "da2c7cd0ab8e",
+      "title": "Diabetes-Leitlinien 2027: ADA stuft Metformin zur dritten Linie herab - AD HOC NEWS",
+      "published": "2026-12-20T19:48:16+00:00",
+      "summary": "Diabetes-Leitlinien 2027: ADA stuft Metformin zur dritten Linie herab&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDZVRl9hcGxyam5rdU5SQUJRb3ZZazhDLVpkb00tZGdaWnZqeTB5cXBwZ1BqcjNkV2F5ZTk4MzJuSzZpTFg5RmMwZjkxRnBtVE9KNXpTT0dKb2J1cTR0RmVBSi13WGY5dzN6M0hMY05iSnh2SlJYRWVvc2lROC1LbUVCSkNLazZlbEhSQUFZY1RCeVRIUWtFY1R3a0xkRlkzUGRJZHp3TGFiWTduNms2YW5yUE5feElZ?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "f29cf55486e5",
+      "title": "Bayer nimmt Kerendia® (Finerenon) zum 15. Dezember 2026 in Deutschland vom Markt - mgo medizin",
+      "published": "2026-12-19T04:18:13+00:00",
+      "summary": "Bayer nimmt Kerendia® (Finerenon) zum 15. Dezember 2026 in Deutschland vom Markt&nbsp;&nbsp;mgo medizin",
+      "sources": [
+        {
+          "name": "mgo medizin",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMldQckxaSUFDcWNHcng5VS1WUDFNTHJJQmZrc0hBck5tOEtHSG5GN3E5anlOS09fd1d0SVBTbVpDVnFkUDdObEpYU0htXzM2Q0xRcUo4N1lGaF90NTBvMkRQTENLZzlobGJzTFk3OThpUC0yVE5VNmFmYUJUVXpDLTR4bG55bE8tMXc?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "fdecbf540839",
+      "title": "Marktrücknahme von Kerendia®: Zi warnt vor Versorgungslücken und Folgekosten - mgo medizin",
+      "published": "2026-12-18T11:45:28+00:00",
+      "summary": "Marktrücknahme von Kerendia®: Zi warnt vor Versorgungslücken und Folgekosten&nbsp;&nbsp;mgo medizin",
+      "sources": [
+        {
+          "name": "mgo medizin",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQODdCNGw0MHNRV25GYzdROENHU0dHRW5NMjVia2ZBYUxEQUJNRnU0YTdzR1MtajhoQzJfMVB0ZlJVMWs5NjAyZWFUb1JVaVpwX0Q5YW9UZDJiS1hjdUN2d2lwenU1cjRCaWhNUW0zMEJBYzFHZzdVWUtRbFNVZC1HRmszNVNpenRHakJRalVHQ1B4UQ?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "2578401bbacf",
+      "title": "Wenn Kleidung als „medizinisches Stethoskop“ verwendet werden kann - Vietnam.vn",
+      "published": "2026-12-17T23:48:55+00:00",
+      "summary": "Wenn Kleidung als „medizinisches Stethoskop“ verwendet werden kann&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EdHhoOHhKX3owVXBUaEI0ZGFQbmlFZWExTEh6cWVRTzhxbm9CQTJjYkJxZ2pHRkNBZ3d2UHFJZzNwX1hUTTJldlN0VHplX1p6emd1eGNNS0FoTmFReGxLRGhPazJyTmNqTHpxYlc1SQ?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "2c428bd3c1a8",
+      "title": "Verschlechterung der Nierenfunktion nach Herzinfarkt mit erhöhter Mortalität assoziiert - Biermann Medizin",
+      "published": "2026-12-17T13:01:31+00:00",
+      "summary": "Verschlechterung der Nierenfunktion nach Herzinfarkt mit erhöhter Mortalität assoziiert&nbsp;&nbsp;Biermann Medizin",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZU9uZW93d2xxQVhNUDFoaHZkMDZyMU8tempGNmRxNFlXMW1KSXFmck5ZTm5DRXp4V1R1Rkw4eXNyU0ZNREJMMGxraDFDSXF5bE1QTnRQNEwtU05XbkR5aGdGMFlQR0F6OVEzUnh0UDA4djB1dmxhZkljdDRiekh0NUgwai1IWHhpY3o0bldpRXVGb1I3dlR4cnlrWWc1ZGxJZ1o0bnY5RHJ0dU1BS3Q0THdVTnlUcldBU3c?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "4f659258a085",
+      "title": "Jay N. Cohn: Ein Pionier der modernen Herzinsuffizienztherapie - Il Mattino",
+      "published": "2026-12-17T12:43:18+00:00",
+      "summary": "Jay N. Cohn: Ein Pionier der modernen Herzinsuffizienztherapie&nbsp;&nbsp;Il Mattino",
+      "sources": [
+        {
+          "name": "Il Mattino",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXRMM0g5SkdBWGFpR1ZvUDFRZGExUFRjYTgxUG16UlZwYzJ5OThMaDB0d1hoZGx1LTk3X0NfbzI4STBkMG9qSDFPT1AzU0tUNGdpMjR0UE4yc0JaUTFQemNuRDMyb1BweWxacHd0VWhtZXRVNldPV0NrVkoxcWh0Y2YzVHhCNzd2WTJZZkM2Skc4bV9KanFhSUZHM3RQbTZQSkpZX9IBqgFBVV95cUxNcU4yS2ZiX3FSV21GV3NoX1V5WU1BVGxmaEs3U2NWbFJTWUx0eDdkeWNCdmFQV3ZEbDNtZk9qT2xsd1kwaGZrd3JocGZ6UW5sZG1FZHJESlh2SlBCVjY5YjJIdnRyS0hwNmtOelg5cHZmaVYyOGdTMlVkbGJmb3hmM3d5X3Z5a3pVUXJrWnowLW5CVWJicXlNRUNaSDlhSlVIeTB2UjZHRjh0UQ?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "62c295555364",
+      "title": "Kerendia: Zehntausende Patienten betroffen - Apotheke Adhoc",
+      "published": "2026-12-17T12:32:37+00:00",
+      "summary": "Kerendia: Zehntausende Patienten betroffen&nbsp;&nbsp;Apotheke Adhoc",
+      "sources": [
+        {
+          "name": "Apotheke Adhoc",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVZWNFJoZXFKWXVtVTBrN3VRTTdadDB6RTdRWWx1bmZSZjBNNmhnSTBrMVJMX2ExME1rRkV0dnI4M1diM3pjTzZzZFVPaHJUdlJnVTZ2N01Va0x3TWtwajlhbFhjSlV3SXBjYnJ6bjQ3aF9aTmUyVy0xWk9TZGdvZGR5empiLWpnVWxaLWotSzNqREpRN0w4OGY2UGpLd1h4aGZN?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "119bd411bf3f",
+      "title": "Finerenon: Marktrücknahme betrifft tausende Patienten - Pharmazeutische Zeitung",
+      "published": "2026-12-16T15:00:00+00:00",
+      "summary": "Finerenon: Marktrücknahme betrifft tausende Patienten&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEY5TjZubWo5SDFqeWx1d3hTOXVRV2NfeG9hbFJ0dnozcFlqaS1iZEl0bjN4N3VBYllNU0NiSDRfZUhUVVBCTGZySV9QanNfUnpkR3pTbFhkS0ZBZFoyNVVvM29ZOFlaVG8tVDZPTWY0Q2xmVGtSbVN3dUJtcWVocmNnOUJ4VGZ5SlZ3VlVDR3dWQjdq?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "797b43e15ce5",
+      "title": "38 Millionen: Medtronic setzt auf Gleichstrom fürs schwache Herz - elektroniknet",
+      "published": "2026-12-16T09:31:00+00:00",
+      "summary": "38 Millionen: Medtronic setzt auf Gleichstrom fürs schwache Herz&nbsp;&nbsp;elektroniknet",
+      "sources": [
+        {
+          "name": "elektroniknet",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSm1HaWxBSEtkYWwxYkdVZ2pTWVNVRTBTaDVGaDRTZU1IQWFRMjMxdG4waV9iN2JLcUM1Wl83WlVsdmRqV0k5Um9rbEtKTEhmVUhQVURZa3dvRWpub1JtUWZ3eU1BTHEteUEwcnFHQmNSeFdJeHFNNFdDY2Z0MUM0WGJPdVo3eXAwRDR5RTRsbllnajNON0tJcWdNSkh3T3pkTV9ydWs0RXJ0RVFMek5sTHh2aEFWT282eEZnMkR0c25Qd182YkU2MVpzYmRNNm9IcDBqMUZ3RC0wSkxvRzUwY1F0TTc2MGlQcXZVdWNHQ0xqVi05Q1VBNWQtRGNaenc?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "eb3dcdef65c1",
+      "title": "Ist hohes NT-proBNP gefährlich? Grenzwerte & Ursachen - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Ist hohes NT-proBNP gefährlich? Grenzwerte & Ursachen&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnFMY00xM3A5TUJnNGtZMkxqaElOS2ZnbmNvaUN6SHk3eUdobXlJS3UtcVlwTGxJU2k5aWpPZTlSRGpaR1I4VjJwMU55aEFBbVZXck12R2hWbEd0OGY1QTdMeWJjT2pTejc2N3NSb01icGNOb3hIbF9RRWRWdXFIV0cwWGJmU2VWOThYTHlXWkZBWWZTY1QwWVZHM2JhQQ?oc=5"
+        }
+      ],
+      "query": "Herzinsuffizienz"
+    },
+    {
+      "id": "16d151cbcea2",
+      "title": "Editorial - Deutsches Ärzteblatt",
+      "published": "2026-12-16T06:49:35+00:00",
+      "summary": "Editorial&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWR0ZnFGZEVhcUJwVW04MFlYZlVaS0dMYzhERFVuWGVvdGo3SUlBWVZ2UDVJcHB0QUZhd1dYNU8tT0RuVERoSXBuZkJTMTBVVktRR1QtNXpCdWgtTlB0akZ5a0tETHh4em8zcTlrOWE4eDF5dWNZUXBsVGNfOFcxQWl0NkZsaDA?oc=5"
+        }
+      ],
+      "query": "Herzklappenerkrankungen"
+    },
+    {
+      "id": "d0ec08b92898",
+      "title": "Herzkrankheit Amyloidose: Hausi Leutenegger (86) wurde notoperiert - 20 Minuten",
+      "published": "2026-12-20T06:35:16+00:00",
+      "summary": "Herzkrankheit Amyloidose: Hausi Leutenegger (86) wurde notoperiert&nbsp;&nbsp;20 Minuten",
+      "sources": [
+        {
+          "name": "20 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1lzMlBTTzY4SmVvTlltZ3FvbXZrTnhSWWtGaXktVmFuRGhlbWZyTy16ajJrd1FobHg4dDk0UFA5NW9kM0N1dUlCUGppR1BQV2tmYTVLdkNiNGJXQ3Jxa3Y1MUNWRUtfRHNkOWxSQ3lfVmRzbkp5TmI1ZGtPUjJfeENsVHEtNU83TVZNQzcyVDVzWVBVR2ZYV0k4UzkweWI5bkc5TVlrNGIxTGg5OEE?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "5d8238687d76",
+      "title": "Forscher entdeckt 4 neue Blue Zones – darum werden Menschen dort so alt - Business Insider Deutschland",
+      "published": "2026-12-19T05:00:00+00:00",
+      "summary": "Forscher entdeckt 4 neue Blue Zones – darum werden Menschen dort so alt&nbsp;&nbsp;Business Insider Deutschland",
+      "sources": [
+        {
+          "name": "Business Insider Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlpBOXI2M24xRUxZVk1TMzFjMjNBdXpZQW1nT25EX00xWTNQOGxjWm9CTFRuWkNnSVVKUkM4SVM4RkcyNmowX3NvSC0tZ0VsWlpLeVZPN2VmRzE2WVhEOC0yYTBNclRaOTNNR1ExQXVrdm5Qcy1aYnlXZzhJMHpNWXAxNHdSbkNXdlNCNWtkeENJSW91T3h6Ny1QQ1FBZVBGdHJ6Rl91OUVPaXI1ZTU4cThiVS13Zw?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "6e3288215580",
+      "title": "Program tv dla In aller Freundschaft - Die jungen Ärzte 8 - Pilot WP",
+      "published": "2026-12-18T19:28:13+00:00",
+      "summary": "Program tv dla In aller Freundschaft - Die jungen Ärzte 8&nbsp;&nbsp;Pilot WP",
+      "sources": [
+        {
+          "name": "Pilot WP",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2FnQWNubnBXQVI1azZ1RWxKOGJYaHktbGhaV0htWXQ1MjN6NUxHQUZqc1ZMdFp2WXR4emJNY3ZvQ0g4UkM0bUVSSHBvUklGQldra0Z4NFVoc2tiMFUxeVVtaXNFVUxKRDg1T0toU05CTnZTNWs2VEhvSmd4RkZBa3haX0stZzRrSHZjR1U0WExGU0RDR0YtTVV0eUpWdDVVeHZtSXlXNHpJenlhMzV5MlJB?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "0e304ec5ba03",
+      "title": "Künstliche Intelligenz kann das Herzinfarktrisiko bis zu 10 Jahre im Voraus erkennen. - Gazeta Express",
+      "published": "2026-12-17T19:29:00+00:00",
+      "summary": "Künstliche Intelligenz kann das Herzinfarktrisiko bis zu 10 Jahre im Voraus erkennen.&nbsp;&nbsp;Gazeta Express",
+      "sources": [
+        {
+          "name": "Gazeta Express",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa0FSLTM0dDB1VTdPTG43czdNUXMtdERwbzBqOTZpdG04dElOLVRoeHVuVlRuMHM0bFRKVnlWSEtIMnk1R2lfXzBTODZ6Ul9jZG8zVzhtZkZMdVdKYU5hQ0ZqOE1FcmJKMXg4TWRPbHpZVTRzeWU3MDlsUFl3S3VoZkVlZk9FWTdwd2JCS21wOVFRQW56YjdRVjhCdlJHQkw4c0hZRmhMQnd4bmc5WWVXZGc5MEYtd2hfMUd6amQxZHJqZw?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "8053557bc89c",
+      "title": "Nach Halswirbelbruch: Der steinige Weg von Boxer Davide Lombardi aus Ulm zurück in den Ring - Augsburger Allgemeine",
+      "published": "2026-12-17T08:01:55+00:00",
+      "summary": "Nach Halswirbelbruch: Der steinige Weg von Boxer Davide Lombardi aus Ulm zurück in den Ring&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUWI4VUE4RnhyTU5Sems5T3FWdFo0eUx6SnVEc1FBYUpqRnQtNUFZVlVqcm94eFJKbXZCTHIybFhEWmVISTluZXl6RHg4c3JTaHJFUzZ4RmM0NkZXOF9oVy12ZGJNN0RVVVNGZ192R1JrVHYtdElOclJvd1dpQ1F0LWsxNXEtUEkyTmp3Rkt0TlVEaUZERzlFYlMxOHlJRUFFbG5DSEg2MmtKNGNpQzAxdEJkN0NpWW4xSkR1Skc0WndnVklpSzkyU0wwOHF6TXRqc1NObmlMWXRVd05Nd1VPUDAzemhxUFB4TVE?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "a9464686a5fe",
+      "title": "Entzündungen: Der unterschätzte Auslöser von Herzinfarkt und Schlaganfall - Spektrum der Wissenschaft",
+      "published": "2026-12-15T13:00:00+00:00",
+      "summary": "Entzündungen: Der unterschätzte Auslöser von Herzinfarkt und Schlaganfall&nbsp;&nbsp;Spektrum der Wissenschaft",
+      "sources": [
+        {
+          "name": "Spektrum der Wissenschaft",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEJKT0Jkd21RNGlCeXZ0V3VKSmI2UENyN0RoV1A0MkVMTmpHZHlld280aC1NSjUzR0pBNmphenZZQzZkQmp1WFYyaGwwT2Q5RFRmRVVReDJqTWRCTFZUNU1YejU5RFc0VWZOS1ozWllObWlHc1hlU2Q0QWY1RUJKWXFGZXBoRE5nMHAzeXdIaDRsdU9MRXc?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "1449fb8ce11f",
+      "title": "Herz-Kreislauf-Erkrankungen: 4.482 Klinikaufenthalte im Kreis Recklinghausen - Neue Gladbecker Zeitung",
+      "published": "2026-12-15T10:11:59+00:00",
+      "summary": "Herz-Kreislauf-Erkrankungen: 4.482 Klinikaufenthalte im Kreis Recklinghausen&nbsp;&nbsp;Neue Gladbecker Zeitung",
+      "sources": [
+        {
+          "name": "Neue Gladbecker Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFJ1R1l4Ry1GWXpGWmJyTjdRYXRVazdveWU2elJxTmZQRFU2MkVGSEhJdjd3V243MUt1RlZaWkFnSEFLVDM4V2szNDVnTC1UeUpyaWlnb2ljRVpKME1MUnJrSmdwT1VTVUx0R1gwbm42djdBN0N2cXJyYnNhdURtQWZYZU1GVU5pX1Voa3Fubk4tc1VTaVpXVC01SzFUa3NaZFhUc0tKT1NKaFZQdDNXRQ?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "27bfb6b18daa",
+      "title": "Transkatheter-Herzklappenersatz rettet 73-jährigen Mann mit schwerer Herzkrankheit. - Vietnam.vn",
+      "published": "2026-12-14T10:13:06+00:00",
+      "summary": "Transkatheter-Herzklappenersatz rettet 73-jährigen Mann mit schwerer Herzkrankheit.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUJ3bU56ZlJEQWpyenpJV2dUTFgxUERybkZLd1ptallPdEhsTXI0Y3IwMTZPanl2NlpUbDFuYTQ4dncta1ZvckR1QzlBY1hIYkNmMVVBZzJTUDlKSzJWX29wQUVVR2d2NGpzeVFfTm5MbFZyMWE5YzFaNlZkRkNyU0hMMmVIdDBCNVE?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "263a85303f39",
+      "title": "Neues Kursprogramm 2026/27 - NUSSBAUM.de",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Neues Kursprogramm 2026/27&nbsp;&nbsp;NUSSBAUM.de",
+      "sources": [
+        {
+          "name": "NUSSBAUM.de",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95MFcyOGo4ajhUNnVCaTFSTVlnaWU3RHlwcW9uX3IyOFd1RWpMazEtSWt5eDl4RU1NenZxdkRqS2NSV0RsUFVaNVBlZEVpQ2l3Z0hPZGRITl9XcW9UX2xZdG1GLTMxcWdxY3hTMzB4MXltUFFTS1FoVndfS01xZw?oc=5"
+        }
+      ],
+      "query": "Herzkrankheit"
+    },
+    {
+      "id": "f6513946f0b1",
+      "title": "«Feiertagsherz»: Wie Alkohol an Weihnachten das Herz belastet - Blick",
+      "published": "2026-12-20T12:05:20+00:00",
+      "summary": "«Feiertagsherz»: Wie Alkohol an Weihnachten das Herz belastet&nbsp;&nbsp;Blick",
+      "sources": [
+        {
+          "name": "Blick",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcTluaDBNUERNZng2RkVmRnJSV182YjVaV1JkTkZseHBzVXBhVU0tamFnekp2WWtQRUFWeVVkMHppWmJjZjdGRVhsWU1mX3VFZGItcld4TkZRRllRRU5CTzlMUk43bVdsU2dwY0hkd08zLWwxUE9ibkQwT0NmblFUUXNtWVpZZVJIeHh5eGNFaVVhY2M3ZEdady1aa0lXVmlnb3hCcjM2QU9vMnpqRWVXQzJTbWhBQQ?oc=5"
+        }
+      ],
+      "query": "Herzschwäche"
+    },
+    {
+      "id": "5b379a8cc3f4",
+      "title": "Neuer Herzexperte stellt Weichen: Patient vier Tage nach Infarkt zu Hause - Nordkurier",
+      "published": "2026-12-19T13:31:00+00:00",
+      "summary": "Neuer Herzexperte stellt Weichen: Patient vier Tage nach Infarkt zu Hause&nbsp;&nbsp;Nordkurier",
+      "sources": [
+        {
+          "name": "Nordkurier",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSUNjUWQ1OWo3aG5IcDUydjZuQjAzNzlaY2U0UDRSSnNuWkJMLVc5R00tQmRUQ1BRaXFmUGtWRDlYVnpwM2JhMU9XbTR2SF9wXzNVeWNhc09sU0dpTzVJSFNyRXR1ZGtXTk42TGxaSnJDMmpkVjhWSmhHaW41bFd6bXBma2t1YmNFckRQbzM0V0x0Vl9LQ1QwM1AzUmZHX3VtdXlOTEtuVFUxR1ljXzFUenRWOExSMVF3T2hZeFRZVHdpSDU3WGZZY205Y00yT1VJLTM1dkxTdw?oc=5"
+        }
+      ],
+      "query": "Herzschwäche"
+    },
+    {
+      "id": "c5a55a38cf16",
+      "title": "Herz, Lunge, Gelenke: Die häufigsten Klinikdiagnosen der Region - Aachener Zeitung",
+      "published": "2026-12-19T06:00:00+00:00",
+      "summary": "Herz, Lunge, Gelenke: Die häufigsten Klinikdiagnosen der Region&nbsp;&nbsp;Aachener Zeitung",
+      "sources": [
+        {
+          "name": "Aachener Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSzlTdHNoM1BKRExlYzJVSDZPUlNraTBWRnh5eldvWkhNamp6dW42d3VOQ1RERnpUYTNndDZJUW8za2hid2JQWjlwTjc5WTJrZHJaZWM1X211cEhVbVd6LWRJV3JLUzk3VFEyMG9QVjFOcndJbTZtWGZXRXFSTHRqQU9EWWE5Z2FILVp5TVJqSVZXelFnV1dydHlKTXFka2ZXeHZSU2lvck4tN2FSTmIzeEJZQ29sOHRtM0VjQ3VFVldKLVpWNklFa095cXNfQ21zaTFR?oc=5"
+        }
+      ],
+      "query": "Herzschwäche"
+    },
+    {
+      "id": "467ee7c3ba72",
+      "title": "Auslöser von Vorhofflimmern: Elektrolyte im Visier - Mynewsdesk",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Auslöser von Vorhofflimmern: Elektrolyte im Visier&nbsp;&nbsp;Mynewsdesk",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWRvaURaRjltZlRGcFBtV09iOTFKWEh1bHdJZEJWWWVDeGdnNHlNR2tUSmJRbFFzSjkwNkRBWEJybjZ4X1VtUFNUcEk4Y1VyX0stbE5xWXRwVkttU2t4cnd3S0lpM2JyVWhSbllIVS10SXVQbHRaRHFTWkcxOXpfWjFkWlcxaTYyZHhFdWRLLUJ2cFFHdVFJUXBmalhBckhxVmpRU0loYVc1cGphaHdPYlNMNVZyaFJZUERGSDlKV3RxWnk3S3hN?oc=5"
+        }
+      ],
+      "query": "Herzschwäche"
+    },
+    {
+      "id": "99e23b77dc1f",
+      "title": "Sex nach einem Herzinfarkt ist oftmals anders als vorher. Ein Mann berichtet - STERN.de",
+      "published": "2026-12-15T19:03:00+00:00",
+      "summary": "Sex nach einem Herzinfarkt ist oftmals anders als vorher. Ein Mann berichtet&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGhlYzFtSTUzR1o5M0M1VHlPRTJGTzRNTXBoenpDN1JPRHhRVk5CT0s4Vlpucm1OU2dPWW15dUNpc1c4N0ZRSWhHOGFaSGFhWnVCRXBmeWIxUXBoN0hjTm54NWZETjZNVWJ5encxQ3gzSmc3Y0dVaEU3Wld2OFNrSGNxSTdDakFsRkJUWmhjcmVORXNZcXNuQmlaaTI0ZUx2Skx4emlOZFpYNXl4cHJJZQ?oc=5"
+        }
+      ],
+      "query": "Herzschwäche"
+    },
+    {
+      "id": "385148c156ae",
+      "title": "Er war bei bester Gesundheit, als er plötzlich Kopfschmerzen und Erbrechen bekam und dann aufgrund eines geplatzten Hirnaneurysmas zusammenbrach. - Vietnam.vn",
+      "published": "2026-12-16T05:31:23+00:00",
+      "summary": "Er war bei bester Gesundheit, als er plötzlich Kopfschmerzen und Erbrechen bekam und dann aufgrund eines geplatzten Hirnaneurysmas zusammenbrach.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmtvSnl0VzROV2F0T2djREZhUldxekpHWEo1ekJUWGh1bG94MzAxb3Z4eVBCZDhER1BaU0RpbTNOemh0RHNWRmNmOHhfdmE3MFI2UmF4SW5odXV6bnJpSUtjemVXZVNvb0pNSTM0Qk5lM2FpaGk2cWJrX1hNWmpVeVJyWjNFMFQtV1RhcmozYTMweG8tWndCSml0MjItQQ?oc=5"
+        }
+      ],
+      "query": "Hirnaneurysma"
+    },
+    {
+      "id": "2d8ce16c5ee8",
+      "title": "Penélope Cruz: Wie ein Arztgespräch sie beim Dreh aus der Fassung brachte - Spiegel",
+      "published": "2026-12-15T10:25:00+00:00",
+      "summary": "Penélope Cruz: Wie ein Arztgespräch sie beim Dreh aus der Fassung brachte&nbsp;&nbsp;Spiegel",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeDhUTzNqMUwwSm15ZFlubjhuQUxwTW85WHlhSlJZQ29oWWdxU0JoWUhlUlBSWTRNZ0t4TUpXT0dZMTlMZzFYX0xlMFJVR25JUF9nUDZManZzMFd0dmJXT3FBNE5hRC1XbEh1Y3JJMjBUUFQ4SUxlaXhpSDRvdG5wREo3ZXVEOG9XQUVrWHNDWW9ucXlVdnBjRmNzZEw4NU9Ub0ZyZmczeUtxWktaSXdsRzZmQ001azZyVklVZWdjUEd4b0t0QnRWdXlDWkhVOTd2cmREXzNUUGpIUVV2a3o5WQ?oc=5"
+        }
+      ],
+      "query": "Hirnaneurysma"
+    },
+    {
+      "id": "a0a37d80f29b",
+      "title": "Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden - Heute",
+      "published": "2026-12-20T05:51:00+00:00",
+      "summary": "Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden&nbsp;&nbsp;Heute",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5"
+        }
+      ],
+      "query": "Hirnblutung"
+    },
+    {
+      "id": "f75d1ac99e04",
+      "title": "Hirnblutung! Tierschützer und TV-Star Alex Panknin stirbt während Dreharbeiten - TAG24",
+      "published": "2026-12-18T15:25:01+00:00",
+      "summary": "Hirnblutung! Tierschützer und TV-Star Alex Panknin stirbt während Dreharbeiten&nbsp;&nbsp;TAG24",
+      "sources": [
+        {
+          "name": "TAG24",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVy1yd2dvUUNWMnd2RHNxeG5Qd1pLZlgzbkhaMGlpeGUwMmN0WEZFRWdsQVJuMDd4ZWdzYjU5WG1FblpvTGZHT3dWa2xRQURYSXllTnJLSWJnSlZvcG85ZWNZZll2WUFWSnlZVm1OVm5aVU9jNkpZUXgwQ0Rla2ZYM1pXb0VJcUR6WmxYZjVkN0ZsYUxfS2NoeWlpRG5TVXptTGJDOFZuTUJjUE1ZbWktckhQdm95MlZQY285UG1HeFFzc2dncmpkYg?oc=5"
+        }
+      ],
+      "query": "Hirnblutung"
+    },
+    {
+      "id": "4c7c8e2fc3b1",
+      "title": "Noch nicht bei 100 Prozent – Kitz-Sieger nach Hirnblutung: \"Habe immer noch Zweifel\" - Heute",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "Noch nicht bei 100 Prozent – Kitz-Sieger nach Hirnblutung: \"Habe immer noch Zweifel\"&nbsp;&nbsp;Heute",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2MxVmJYWXU1MXNFWGp2WnhXblVxUXlOMl8ybVhBU2NOd3RLRjE4R0ItZHdTY1NWZlJtTTA2MS1rcDc1NjByVVVqZUM2SU41Znd3OHFGZ2cxLVkxRHZuUGNRZ1dUOEhqUnVNR05Vb1VyYVg3emFGcnBrSm5sMElHb20xc3c1V0NRLVlhVkh3?oc=5"
+        }
+      ],
+      "query": "Hirnblutung"
+    },
+    {
+      "id": "0e82f3cfeb06",
+      "title": "Neue Details zum Tod von Alex Panknin (†56): VOX-Star lag wohl wochenlang im Koma - KUKKSI",
+      "published": "2026-12-16T20:45:59+00:00",
+      "summary": "Neue Details zum Tod von Alex Panknin (†56): VOX-Star lag wohl wochenlang im Koma&nbsp;&nbsp;KUKKSI",
+      "sources": [
+        {
+          "name": "KUKKSI",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTQzbUZPYUxRR1J6aGYtUVNyalNtazhHclNfWWxyWUk3aEM4Zk9QdU1LRHZVbVZpNGxwOFBodDN2Q2QwX2p0bGx2U0hLOEtwU0tzLVNaZlpfTGdkNnM5d3Z4bTc4NlE2b3hyZW9ETnFDVGhzVDhoMGpKbU9odm9DR3dTcEpZMFkydUJrM3NZd1VEdkhtalZQbmFDeGdVY3k2QWZMUGxUcVNBOHBrQUE?oc=5"
+        }
+      ],
+      "query": "Hirnblutung"
+    },
+    {
+      "id": "6266e89951d9",
+      "title": "Vor Tod: \"Harte Hunde\"-Star Alex Panknin lag wohl im Koma - Promiflash",
+      "published": "2026-12-16T20:30:00+00:00",
+      "summary": "Vor Tod: \"Harte Hunde\"-Star Alex Panknin lag wohl im Koma&nbsp;&nbsp;Promiflash",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzY4cHZzVDN5cE1wUTUyY1Zjc3hCYi1FSkdiSU56Qlo4WDhWeUxuRkxMa3dTQjB5aEJhMEZjUkVlU1VDMEtaTTVhTi16UXM2THJ5STRaRlMxWFJqNkVkQkgybUNVOTE3MFV2aF8teWdEZXpyalp0bUs3UVZabDloZVJ0SURITmFadWhPNE9PNmRGR1lIazg2ZmJZRWhBbjl3WGFz?oc=5"
+        }
+      ],
+      "query": "Hirnblutung"
+    },
+    {
+      "id": "1b091d282a23",
+      "title": "Geständnis nach Horror-Sturz: \"Ich habe immer noch Zweifel\" - SPORT1",
+      "published": "2026-12-16T17:50:00+00:00",
+      "summary": "Geständnis nach Horror-Sturz: \"Ich habe immer noch Zweifel\"&nbsp;&nbsp;SPORT1",
+      "sources": [
+        {
+          "name": "SPORT1",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa094OHZQYURoWW9VVDh1ZHIyZEdlMVMzaDhiamlMazRZblowcGtUVHV5MVZmQUFSeFFuX2ZwR1o1ckgxeGdrRFBfTUlEMXR1WWxSdEZ0b1R5UjhaQjB6YUQ0cnZNVjFISGdHb2JxMUR1MENlUm5sUXg3SmhvYno1QVFZSm5jZkJFd21kYVZlN2tJb2hmaHlIdF9lSFFKZUx5cmNvYmVhRkViZw?oc=5"
+        }
+      ],
+      "query": "Hirnblutung"
+    },
+    {
+      "id": "fe7216abaef1",
+      "title": "Beliebte Greifswalder Späti-Betreiberin erleidet Hirnblutung - ihr Lebenswerk steht vor dem Aus - Ostsee Zeitung",
+      "published": "2026-12-16T08:27:26+00:00",
+      "summary": "Beliebte Greifswalder Späti-Betreiberin erleidet Hirnblutung - ihr Lebenswerk steht vor dem Aus&nbsp;&nbsp;Ostsee Zeitung",
+      "sources": [
+        {
+          "name": "Ostsee Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNek5KdDlsbmNjVW9tWlRVLUZiTFBUUFlFRnpVajNROTRoR0tSSnVxVC1lQS1CRFNuMUwyY1BYbHYxN0RBRFppY2djR05IY2VMcTFCT0p2S1ZReDhndEZOc0RRWnVrQ1YySndxZVBQUVRmV3VVRE9WUEl4eEg1VGdCTmJSQmlsSWRkUzBFUS1vdGZEM0Z4X0haMWZOY0tGdEJqZEtvSVZPMUI0UERWQVM2MjZBNjZRN0VIaDVGMjVqM2RXMnRodkUxOVA5el9fZi1GS041NDQ5RXM0Sm5CbWtvVUZvdDZhcHlWbUJLbURVbTlGeFFHMEZLd3VURUpiZlhGUFZLRzNFaVJOdG11SzV3THhLOXJ0cmJGSEF5MkRMNW5QNVHSAb8CQVVfeXFMTUlwOGxzTW1mXzBHenlwRk1lUlpzSG43YmlMcnd1RVBiVDlEYzJ1Vm5VNTR0V0xvVVpxNjlJdTgtSWpwTmxFR2RadENoc3lCUFJIZDhkSW9ZNXJTUWR4Q2k4ZHdPdUxZUlBYdm40MXo1U1JIejVHQnJEYk83VFkxUFJuX1pFWmFzRXY4TXk5QURXMU05dlRjRjJhcmwzaVctYllmVEVMQU5qTUV1c2ZUdkdOWllTNVprMERyMUU1Uzl1NFJuUkpKVzRuRndXbFZpWmY1LWIwWkFPWDBQRXNMYWFPTF9NLVVWUUFNN3otak9EeEIzbDdYbkVxd3IyNmdiRmtQNDNsdFlDYjVrOGNEMUtQZHJhc3RZN21FeGpzQk9aRk4wbkY5Q25JcUQ4WnQ2MURxVnY3WFZhMTRrNzAyVQ?oc=5"
+        }
+      ],
+      "query": "Hirnblutung"
+    },
+    {
+      "id": "dca4c7d68e62",
+      "title": "Eine Anwältin stirbt an Erschöpfung, nachdem ihr Mandant sie unter Druck gesetzt hat, den Anweisungen der KI zu folgen. - Vietnam.vn",
+      "published": "2026-12-16T05:02:10+00:00",
+      "summary": "Eine Anwältin stirbt an Erschöpfung, nachdem ihr Mandant sie unter Druck gesetzt hat, den Anweisungen der KI zu folgen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOenh4ZnBJeGFYYm44eDIyQTl0ZjJLalhCSGFSS0haOTVSZE9PME9kZTlEMm1nRzBCWUdIWFd6SkF1TWgxMkZIRFktWXBvWkRRNVk4THRTa3kwU3kwNHY5WlpVUFVQdlVWQko2N0YxcjNkZGdENWUxZzM2YnExTXUtWVVDTVlOM1NveHpudVVrRUV4cWUzRFE?oc=5"
+        }
+      ],
+      "query": "Hirnblutung"
+    },
+    {
+      "id": "2cca2f5ce597",
+      "title": "Prinz Hitachi nach Schlaganfall in der Klinik: Bruder von Ex-Kaiser Akihito ist ansprechbar - Merkur.de",
+      "published": "2026-12-16T10:14:03+00:00",
+      "summary": "Prinz Hitachi nach Schlaganfall in der Klinik: Bruder von Ex-Kaiser Akihito ist ansprechbar&nbsp;&nbsp;Merkur.de",
       "sources": [
         {
           "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHZMM3hfbUxBZXBSWncxbjZ3VzI0UGpMY3hpREM1RVN0VFhtRXJGalV0OG5MdDJaellpcVp5RDd3d2FCMVg4VFRsUy0wbXZEdzBTbng1WEk1ajlpc0FIZmN1Z3lxdnNSRWVaSl83NmZBYVlQcWhNSVJ5YmozTC00Zm9Id3FOeU9YOFhvQlZzNWR0dEl3M1RkTGx1RTFwaXpQSFVHV1FwLUpYOFpORlhiLXBHaVZKY2NnSWRwYVNhSF9wc0g3N0ln?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEJhQmpHTkgtd1QyNFc5SVI4Zk9PRFNhQVVIMUV0TlJ1NndpLXRoa251Q0w2ekpSOGVvWEZ0QzJzUnU0VjFUUkVnWHgtQlphWnhFNnNaaHpKa2ZxNS1ScHc2Rm5VWHB2bjJSeGlCanJ4dVU0OHVJWFVqVTNpQUJNbjZpeTFrMTBkMlZVcElyQlZwLVdHWFhFSFFIcTZYd01CMmtzUVJn?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Hirninfarkt"
     },
     {
-      "id": "a81f8888f904",
-      "title": "Schweizer Forscher finden Gehirnsignal, das Wechsel zwischen Ruhe und Konzentration zeigt - Watson",
-      "published": "2026-12-16T19:00:00+00:00",
-      "summary": "Schweizer Forscher finden Gehirnsignal, das Wechsel zwischen Ruhe und Konzentration zeigt&nbsp;&nbsp;Watson",
+      "id": "aa554a29bc95",
+      "title": "Onkel von Kaiser Naruhito in Klinik: Prinz Hitachi erlitt Hirninfarkt - GALA.de",
+      "published": "2026-12-14T13:31:00+00:00",
+      "summary": "Onkel von Kaiser Naruhito in Klinik: Prinz Hitachi erlitt Hirninfarkt&nbsp;&nbsp;GALA.de",
       "sources": [
         {
-          "name": "Watson",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa3RzLTRNM3E4TTVhU0laYUZoOXF5b3BRenpFNi01Z3BYZ0llM0xxb2w2a3dBc214ZmRBa3BVc0RhRFpMdEJGU2lhOEhqT3gzc3J2a0xkLTRvRGhUZmxWOHVxazU0eXNaZVdwcHdXYU5ZRXd4Z3FRelMxRDQtNDV3Y09PRXcwT0hYeXVVTHEwbDc3NTRoMzZSdm1EZ3lGSDBoV2lHQUp6RVRXTTlpTVpERlZB?oc=5"
+          "name": "GALA.de",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUdlamo0dkVWd1c2dWhZMmhyUTVWV3F5QmdIal9aOHYyVzBDa04tR0ZHb0NObUlNWmxvckZqbzJUcWM0VXVrekYtd0JrRzRPbGdOVjhJUktSWG5xSXkzZTZNejJJZXd3NExVOUNpWEdCQ2h1ZUJoUEtXanZvMXJpRnFmUkRpMEwxRUVOZ0l4SS1xdUprRm1remlWZHVEM2VmR2JYNlZDWmtCRnBUd1d2UEQyYmxYYWFQMFNtaQ?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Hirninfarkt"
     },
     {
-      "id": "5b5fbfd266a9",
-      "title": "Herforder Praxis zeigt, was Ergotherapie kann - Westfalen-Blatt",
-      "published": "2026-12-16T17:11:00+00:00",
-      "summary": "Herforder Praxis zeigt, was Ergotherapie kann&nbsp;&nbsp;Westfalen-Blatt",
+      "id": "7b325f7ead80",
+      "title": "Königshaus in Sorge: Japanischer Prinz Hitachi befindet sich nach Schlaganfall im Krankenhaus - Joyn",
+      "published": "2026-12-14T12:27:37+00:00",
+      "summary": "Königshaus in Sorge: Japanischer Prinz Hitachi befindet sich nach Schlaganfall im Krankenhaus&nbsp;&nbsp;Joyn",
       "sources": [
         {
-          "name": "Westfalen-Blatt",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzN6UF91RVpZUzRwYTVXY3NseG42R3lXNFRMV1AyY3RXNmJRTE9sMndNRFZZQ2RlOGtucFRFYnVvVWJxVjgyZ2JnMDFiWkR4UUNiVjhxUDBqcWVVTzljTDJBVjc1Slk2OHpJdXI5anhYWTRFUjhlVkpZOXhwMnR5XzF3TE1ZdG9JY3pTNkxWQnlUUHBqRjVTYnJrZ3JpbDB1a29rek91UVctaG15UFVPME5VRE5XbDVSZm1xOWhBNDUwVW5XNnQ5dTJJLUdqWjJIZWUzbg?oc=5"
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUt3T29MQkw3Snp3SEhNcmpkOHdwVjBLcmF0aVM2aFV5Tkx1MG9VaHRkMUFIRkZnVHlsR2hKcFhJay1fMlJRbUttS2g5a3pFR1pjSkdyckJCQ2M4VjYteG1Kam9qWmstNGxMbWc5XzNlSTdYRlZUQjVYZW5oVFlFMlhsSENOcUt5ZEhocnVB?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Hirninfarkt"
     },
     {
-      "id": "8d00946de578",
-      "title": "Psychische Erkrankungen: Studie zeigt Wirkung psychedelischer Substanzen - SRF",
-      "published": "2026-12-16T04:53:09+00:00",
-      "summary": "Psychische Erkrankungen: Studie zeigt Wirkung psychedelischer Substanzen&nbsp;&nbsp;SRF",
+      "id": "a7cc7bcaa3e8",
+      "title": "Sorge in Japan - Prinz Hitachi nach Hirninfarkt im Krankenhaus! - Kronen Zeitung",
+      "published": "2026-12-14T12:23:00+00:00",
+      "summary": "Sorge in Japan - Prinz Hitachi nach Hirninfarkt im Krankenhaus!&nbsp;&nbsp;Kronen Zeitung",
       "sources": [
         {
-          "name": "SRF",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajB5T1hIRmItYnFISTBTdTloWkhrU0FuWlpac0w4X3hCMzBWbGRqY2xjZENWOTNQOUFySHJja2VVaThmOFpyd3VWMkxva3luZ0EtZ2NaSEpzOTNHd25qYldLdnRTaFU3czBWTmdzcUtaaGZ2MzFTWVZXYXJkb2VCZThkWFlLYzduOFJmSC1VOEY0NnFWWWt3N3BWQkhBUlIwaTY4R1JFbVFfYmRsN2puQ0c2RTRZVUExeEpZNw?oc=5"
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5HYUU5dHloZmZzamFnVUJvcURSbzBlUExna0QwRnE5TXlkeEk3VzJtQjgwdERaWlA1Vnh1dzZ0QTBiZw?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Hirninfarkt"
     },
     {
-      "id": "098a45a97c01",
-      "title": "Gedeon Richter hat eine klinische Studie mit einem neuen Wirkstoffkandidaten zur Behandlung der sozialen Angststörung begonnen - TradingView",
-      "published": "2026-12-15T13:30:00+00:00",
-      "summary": "Gedeon Richter hat eine klinische Studie mit einem neuen Wirkstoffkandidaten zur Behandlung der sozialen Angststörung begonnen&nbsp;&nbsp;TradingView",
+      "id": "d12e41570ae3",
+      "title": "Japans Prinz Hitachi nach einem Schlaganfall im Krankenhaus: Kaiserhaus informiert über seinen Gesundheitszustand - KarloBag.eu",
+      "published": "2026-12-14T12:07:27+00:00",
+      "summary": "Japans Prinz Hitachi nach einem Schlaganfall im Krankenhaus: Kaiserhaus informiert über seinen Gesundheitszustand&nbsp;&nbsp;KarloBag.eu",
       "sources": [
         {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MNUxhZlF3XzF3X0tLTmNzckh5RzJYU0xMZGNyRTZZaDVIeTVQRlZJcGJEeE14RC1xX0I2MENDaGtNQU9PTnB6a3k0MDdlODI0RnlYTGRvNHptOUJQZ0F3UEota0ROWjVnOFE?oc=5"
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmFzVkc4TWpVZTdacXpSekpOZGlFdVR3TWlBR2Q5M3JhSG9DdlV4V1hjZVNXMEQwN2drOEZoZWNtVmgzRzRVa19ld3YtUDNITlpETTVDV3ViZkR0Njg5Vm9wYkIyOUZxTmw5RkRtOHA1T1l4REM0SmZ1Y05yLXFGaU55ZnN2RTFEcUhvSDJ1UW9EVVh0aHpMUS1pY2l6YzZtT2QwWHRXaXhyRW5NTEgtS1VjSDMyRXNRdHBuYU56STk?oc=5"
         }
       ],
-      "query": "Angststörungen"
+      "query": "Hirninfarkt"
     },
     {
-      "id": "5cc3fa24d6ec",
-      "title": "Cabaletta Bio-Aktien fallen um 40% nach Patiententod in Studie - aktien.news",
-      "published": "2026-12-14T15:06:31+00:00",
-      "summary": "Cabaletta Bio-Aktien fallen um 40% nach Patiententod in Studie&nbsp;&nbsp;aktien.news",
+      "id": "7abbd528fa05",
+      "title": "Schlaganfall: Japans Prinz Hitachi im Krankenhaus - WEB.DE",
+      "published": "2026-12-14T10:48:45+00:00",
+      "summary": "Schlaganfall: Japans Prinz Hitachi im Krankenhaus&nbsp;&nbsp;WEB.DE",
       "sources": [
         {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcnJlTWFpVDF1c3plWjgxdEktX25qX3ZXdXZ2bTRtXzJMNDdxNl9SMVdZR2t6Ymt6dExVV3pwaWloTElsZGI5TEw3aUU4NlRIb0RZNmtScjhMRHBhcVN4dzJ0dGI1bkhDeWYtdjB6MVJMUkt1TDhyVXJlYTR3M3pzdktpRHVYSlZzV3NfRFJR?oc=5"
+          "name": "WEB.DE",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3NOeVJoaEdGUmNGSEJ5aVpLY1VRQUhKbUhPNnNybzFITUQ2YkkyS2xlekxJM1dDc2NWTzkxeEpRYm9hQ0VFLWVxMVdlX1ZYaWtOWVhjZU44SFU2NjhiYVpBc1kza0JIMmlUU1I5Z3dnbUhuV3N1S1BRb1U3SFJyU0VsQmdMOGN2SnRSZzB6TTZsMmVnREd3QjRjb1M?oc=5"
         }
       ],
-      "query": "Antisynthetase-Syndrom"
+      "query": "Hirninfarkt"
     },
     {
-      "id": "aed5e373fe6a",
-      "title": "Todesfall in klinischer Studie: Cabaletta Bio-Aktie bricht vorbörslich um 60 % ein - Investing.com Deutsch",
-      "published": "2026-12-14T14:36:00+00:00",
-      "summary": "Todesfall in klinischer Studie: Cabaletta Bio-Aktie bricht vorbörslich um 60 % ein&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "d2692ff1c410",
+      "title": "Schmetterling und Taucherglocke in Paderborn - www.cineplex.de",
+      "published": "2026-12-16T07:02:34+00:00",
+      "summary": "Schmetterling und Taucherglocke in Paderborn&nbsp;&nbsp;www.cineplex.de",
       "sources": [
         {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXdtZ0l4WHF1dkJfQkpZZWh0ejk2eVljbUtTTWc3b1NJLUVqNkV5TWg3UjJMY1Y5cU15MVR6WWlKenFSWlMydjNYQUZOMEtSRC1nZC1BRml5a2dORnVaTjRBb1U0X3NrNGpYMFhBb29kSnlFQlRqUERhdFIweUp1ZGtaYzU2eGktTzhCUVVQcjNYSlFCZWtJb19uM29kV1BCNW9ZLUMzajNOd2piajRReDYteXk0azEyWGF2b1JvOFVxS0VCOFNiaS1OSnZXanh3RlpBLVAtQQ?oc=5"
+          "name": "www.cineplex.de",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX25CV1JFMVF4RDhXdmNoU2ptOGRzbXpNdGJVQThFdEU5d3JhVmYwTHFnb050UHBHaHdJa1FrNUJBM3MwcGNVVENWOThTaWdURFAtS1RseVQ4OWY5WkxXZjNNLW5USXBVWGhablI0U0VENmpacTFMVnp0dXVvTlItb3cyYWVKUGFPLUM0czh4SVVKd28?oc=5"
         }
       ],
-      "query": "Antisynthetase-Syndrom"
+      "query": "Hirnschlag"
+    },
+    {
+      "id": "4a95efeb8db2",
+      "title": "Johann Lafer „nur bedingt heilbar“: Star-Koch gibt Gesundheitsupdate – „Mit dem Krebs sterben“ - Merkur.de",
+      "published": "2026-12-19T13:18:43+00:00",
+      "summary": "Johann Lafer „nur bedingt heilbar“: Star-Koch gibt Gesundheitsupdate – „Mit dem Krebs sterben“&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5"
+        }
+      ],
+      "query": "Hodgkin-Lymphom"
+    },
+    {
+      "id": "5d8667fbfcb6",
+      "title": "Marco Köhler (36) spricht über Krebserkrankung Sein Testament hatte er schon geschrieben - Hellweger Anzeiger",
+      "published": "2026-12-19T04:00:00+00:00",
+      "summary": "Marco Köhler (36) spricht über Krebserkrankung Sein Testament hatte er schon geschrieben&nbsp;&nbsp;Hellweger Anzeiger",
+      "sources": [
+        {
+          "name": "Hellweger Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUF9RZnlsNWJXbmZ2YVNyWXczNUxXRFN0a1BMTU1oczdkczBzZGphV3JGRWIyM1J2UW11OUFOTjdoRnNhS3pSNk5OYzlGcHhkVmJaaUFOcVRkN3lIU2dlRjBsLTBLZzhoVHlYZ0kxcnpxZWNqQmhXdk5wNGxCR3BZS0lmcUcwamlhcW0xaWY5UjRtd2hzTDVObXVHbWNoRjFHNzJLNVhtWjhlU2hjX09NejF3SkV0TzJoRC11am93WmJMSzRBQXZ2MWxPZkNsRHZXNW4wV2I1TWRvRUlCUXJIVWh0ZUM1VHM?oc=5"
+        }
+      ],
+      "query": "Hodgkin-Lymphom"
+    },
+    {
+      "id": "f9a4227c009b",
+      "title": "Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters",
+      "published": "2026-12-15T18:16:27+00:00",
+      "summary": "Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom!&nbsp;&nbsp;Cancer Fighters",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5"
+        }
+      ],
+      "query": "Hodgkin-Lymphom"
+    },
+    {
+      "id": "030f586a1f04",
+      "title": "Menarini Group und Ryvu Therapeutics präsentieren auf der Jahrestagung 2026 der American Society of Hematology (ASH) erste Daten der Phase-II-Studie JASPIS-01 bei intensiv vorbehandelten Patienten mit rezidiviertem/refraktärem aggressivem B-Zell-N - Yahoo! Finanzen Deutschland",
+      "published": "2026-12-15T12:58:00+00:00",
+      "summary": "Menarini Group und Ryvu Therapeutics präsentieren auf der Jahrestagung 2026 der American Society of Hematology (ASH) erste Daten der Phase-II-Studie JASPIS-01 bei intensiv vorbehandelten Patienten mit rezidiviertem/refraktärem aggressivem B-Zell-N&nbsp;&nbsp;Yahoo! Finanzen Deutschland",
+      "sources": [
+        {
+          "name": "Yahoo! Finanzen Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM240ZTNyRHFpZGlRQU16WE1sTmlmNXZFbkNOajVTV0M0bmVOWUpxeUYteXBYcHZNVDBhU2JBb2FIOTFhdmVNdGFwUWVudVpXZ3ZhN2NqNzkxV1lWMG1fNm9JMURmaG5xMm53NTRDTmNhb2FWcks2SzZ6bXZYOVZVb1V5Z3pIRk9JdEtXLTZUOG1lQmVIQ3JWWW55blZWRk43YWhxM25LQWpLZw?oc=5"
+        }
+      ],
+      "query": "Hodgkin-Lymphom"
+    },
+    {
+      "id": "64403db9523a",
+      "title": "Mit Salzburger Beteiligung: Neue Therapieform soll Lymphdrüsenkrebs den Kampf ansagen - Salzburger Nachrichten",
+      "published": "2026-12-14T05:00:00+00:00",
+      "summary": "Mit Salzburger Beteiligung: Neue Therapieform soll Lymphdrüsenkrebs den Kampf ansagen&nbsp;&nbsp;Salzburger Nachrichten",
+      "sources": [
+        {
+          "name": "Salzburger Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOXhfY1pEMndUZVZwWHl6QXhJY1kybmtkZUxfLVI0S1FPOUptU0p6bmxhaDUzNFlOR0R4TmZEN2g2SExBTVN1N3NSVzVEeXVoU2VqbThiVEp0cXdUWkl6T2t4MHNuMC1XNTZNZ1VWa1hNbmtTMDNKcjlveTd0ZW5WZVlwVDlrdkZlaFh6ckJ1NVRPdXRpdnJHYVEzVGE5NlFTdzdaLWdyNk9weUxVczYwekQ5RzN1WlNZT25CV21haGpZSXA1YlhGWF93?oc=5"
+        }
+      ],
+      "query": "Hodgkin-Lymphom"
+    },
+    {
+      "id": "7ec0abdf01df",
+      "title": "Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Zeitungsverlag Waiblingen",
+      "published": "2026-12-14T04:03:00+00:00",
+      "summary": "Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen&nbsp;&nbsp;Zeitungsverlag Waiblingen",
+      "sources": [
+        {
+          "name": "Zeitungsverlag Waiblingen",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5"
+        }
+      ],
+      "query": "Hodgkin-Lymphom"
     }
   ]
 }

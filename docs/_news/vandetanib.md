@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanib. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Vandetanib
@@ -231,6 +231,16 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFE
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
+
+---
+
+### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GO
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
----
-
-### [Nierenkrebs: KI könnte CT-Screening erleichtern – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZoT2NtRVNaUExPajM1TnJDZmFRbHFtNjVHT2V4UWZkV1dKcW9rckx4enktN2llX1BqTFU1emhqUnZoSTJVNThRSlptY3hDSUE3TnpVLUhVZ0xVdUNkWHE0N0FXXzd1SUdvYlo2ZDVZVmpzSUtGeTFJSDJ3dTI2NUdTNTR6S2FHUHZLVm1OSjN5NmJMVDRNalpuUGhtTzlZZlhYRGt3Q2QzN2N4NGpMNlpveC1WQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZoT2NtRVNaUExPajM1TnJDZmFRbHFtNjVHT2V4UWZkV1dKcW9rckx4enktN2llX1BqTFU1emhqUnZoSTJVNThRSlptY3hDSUE3TnpVLUhVZ0xVdUNkWHE0N0FXXzd1SUdvYlo2ZDVZVmpzSUtGeTFJSDJ3dTI2NUdTNTR6S2FHUHZLVm1OSjN5NmJMVDRNalpuUGhtTzlZZlhYRGt3Q2QzN2N4NGpMNlpveC1WQQ?oc=5)
 
 ---
 

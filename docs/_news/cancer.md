@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tumor (cancer). 50 Beiträge, 21 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Tumor (cancer)
@@ -192,6 +192,14 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFE
 2026-12-18
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
+
+---
+
+### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+2026-12-18
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
 
 ---
 
@@ -440,14 +448,6 @@ Quelle: [WELT](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYUZwZHBGdFpw
 2026-12-08
 
 Quelle: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5Hd3REeEs3dFU1d29PVG1icEUtS1Zmb0dZQ29hNEZGckRfU1h3X2dkb3Iwa1JkdGYyWlBoTXhtYUxtbFpwUFQ0emlqNGo5dmJwNUJZWGh1OXVsZkZreFdGZjA0MU82MW9wOEE?oc=5)
-
----
-
-### [Krebs-Rückfall mit elf: Perücke gibt Melek ein Stück Normalität](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3prR3BEd2swQWlmZ05yOUM3M0x1a1pkbUZndnJFTnNGb0lUZ3luU2xxU0MzckNQQVFOQkt0TndlVjNXODZtYXFaWElySVNJX0c4SUFOb09KanhIdFQ3LWxPdFJPaDJacjkydEt3QXg0bjZaTDByT2hDdnRuQXFKZ05TMFpobnZ6TVJGNWtyd1B3d01haG9URzVFQkJqd2RSME1BcEtMNWxjZw?oc=5)
-
-2026-12-08
-
-Quelle: [OSTHESSEN|NEWS](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3prR3BEd2swQWlmZ05yOUM3M0x1a1pkbUZndnJFTnNGb0lUZ3luU2xxU0MzckNQQVFOQkt0TndlVjNXODZtYXFaWElySVNJX0c4SUFOb09KanhIdFQ3LWxPdFJPaDJacjkydEt3QXg0bjZaTDByT2hDdnRuQXFKZ05TMFpobnZ6TVJGNWtyd1B3d01haG9URzVFQkJqd2RSME1BcEtMNWxjZw?oc=5)
 
 ---
 
