@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Orlistat?">
-<strong>Orlistat</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Orlistat</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orlistat mit den n
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
 
 ### [Die FDA hat das neue Adipositas-Medikament von Novo Nordisk zugelassen.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPakZtdFI0TTNhc1VvZGtkdGtKVlRvcFY0UWxBTlktSTBRSGhKdEV0d041SXlKRzllX241UlBHaV9ydVJQU0FWQmpIQ0o3bUpmbmhyV2VPTFdmNWNUMUVtS0tYemNQVjhiemlwcC1FUXN5c2xQZDBFdmM1Nm1uY1JuNktBekt6Q0t5dTNhT2x6Z0ItZGpG?oc=5)
 
@@ -42,6 +42,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orlistat mit den n
 <span class="news-basis">Bezug: “Adipositas” → ursprüngliche Indikation</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPakZtdFI0TTNhc1VvZGtkdGtKVlRvcFY0UWxBTlktSTBRSGhKdEV0d041SXlKRzllX241UlBHaV9ydVJQU0FWQmpIQ0o3bUpmbmhyV2VPTFdmNWNUMUVtS0tYemNQVjhiemlwcC1FUXN5c2xQZDBFdmM1Nm1uY1JuNktBekt6Q0t5dTNhT2x6Z0ItZGpG?oc=5)
+
+---
+
+### [Erhöht Übergewicht oder Adipositas das Krebsrisiko? Ein Arzt klärt auf.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXdWOEZycFVvbG9KdUtCQ2xnVFlUZUVqZVBpakFWemNxZzYzWmlsSDcxamJ2b0ttWlRxcUNKM0FqX0VCeThRZWZ1MWdKTFgyOUo2VzNsbGtWbGZXLXRrLW8weHR3QWN6X0pIdXVxMkhqOXJDRUFDczVsa0h2TldvdTRjdzNxX1RaVHZOZ1A3Sk9ZWF8zcnh3c1FR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Adipositas</span>
+
+<span class="news-basis">Bezug: “Adipositas” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXdWOEZycFVvbG9KdUtCQ2xnVFlUZUVqZVBpakFWemNxZzYzWmlsSDcxamJ2b0ttWlRxcUNKM0FqX0VCeThRZWZ1MWdKTFgyOUo2VzNsbGtWbGZXLXRrLW8weHR3QWN6X0pIdXVxMkhqOXJDRUFDczVsa0h2TldvdTRjdzNxX1RaVHZOZ1A3Sk9ZWF8zcnh3c1FR?oc=5)
 
 ---
 

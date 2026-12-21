@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Natalizumab. 5 vorhergesagte Indikationen."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Natalizumab?">
-<strong>Natalizumab</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Natalizumab</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumab mit de
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (14)
+
+### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Multiple Sklerose</span>
+
+<span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
+
+Quelle: [Anwalt.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
+
+---
+
+### [Nicht allein mit Multipler Sklerose: Weihnachtsgrüße vom DMSG-Bundesverband - Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3hSX0IxdnZIejJzSEcwMllabGRqU3d0ZWV2V3NmOUVBbmJpMUVKOGJWVS1fVXVjdHhtaHpGcWJCZUI0dkJOTjZYT0RnODdGTTJ1ZWFEOFVGSHp5blB6LWl5bXFEVnZSeFlNcDlqSzY4cy1HMEt1LXdXeWtqS1NnQ19rRHVBYkZUZlFzMzY3NzIyWWNsWi1BOUVWUVZ6NlFTak9rVFY3M3hzLU1lc2dSak9pSVl0dw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Multiple Sklerose</span>
+
+<span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3hSX0IxdnZIejJzSEcwMllabGRqU3d0ZWV2V3NmOUVBbmJpMUVKOGJWVS1fVXVjdHhtaHpGcWJCZUI0dkJOTjZYT0RnODdGTTJ1ZWFEOFVGSHp5blB6LWl5bXFEVnZSeFlNcDlqSzY4cy1HMEt1LXdXeWtqS1NnQ19rRHVBYkZUZlFzMzY3NzIyWWNsWi1BOUVWUVZ6NlFTak9rVFY3M3hzLU1lc2dSak9pSVl0dw?oc=5)
+
+---
 
 ### [„Multiple Sklerose – Stärke hat viele Gesichter“: Das Motto für den Welt-MS-Tag 2027 steht fest - Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/articles/CBMiywFBVV95cUxOalN6WWFNNWVnOUdOay1QMWdjWlk0QzNQQkJ3OGZJZlluZ2V5cU5YcGRSN1JBcFpfLTZ1Y1NWRHlRaldMaGlYWVlRY0Q4cUdIQVhyVW1IMGU1NFZkeFF0WlB3MzNaZVcyZk5uSzN2UER1bXFVSnQ0enNXU0FUWlNwbVYwOGVRUjhXWVd2TTVJQi1ubF9PV1djOHNJYnFUUXExMUxMNDN3eFlIeFhtZXJQbEdPNTBHeHljdW1jT0RNb2N0ampNbEtRdlhYbw?oc=5)
 

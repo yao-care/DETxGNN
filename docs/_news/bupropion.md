@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bupropion?">
-<strong>Bupropion</strong> hat derzeit <strong>44 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bupropion</strong> hat derzeit <strong>45 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bupropion mit den 
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (44)
+## Verwandte Nachrichten (45)
 
 ### [Die FDA hat das neue Adipositas-Medikament von Novo Nordisk zugelassen.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPakZtdFI0TTNhc1VvZGtkdGtKVlRvcFY0UWxBTlktSTBRSGhKdEV0d041SXlKRzllX241UlBHaV9ydVJQU0FWQmpIQ0o3bUpmbmhyV2VPTFdmNWNUMUVtS0tYemNQVjhiemlwcC1FUXN5c2xQZDBFdmM1Nm1uY1JuNktBekt6Q0t5dTNhT2x6Z0ItZGpG?oc=5)
 
@@ -131,6 +131,16 @@ Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHk1Y0k4WT
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [WELT](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5)
+
+---
+
+### [Erhöht Übergewicht oder Adipositas das Krebsrisiko? Ein Arzt klärt auf.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXdWOEZycFVvbG9KdUtCQ2xnVFlUZUVqZVBpakFWemNxZzYzWmlsSDcxamJ2b0ttWlRxcUNKM0FqX0VCeThRZWZ1MWdKTFgyOUo2VzNsbGtWbGZXLXRrLW8weHR3QWN6X0pIdXVxMkhqOXJDRUFDczVsa0h2TldvdTRjdzNxX1RaVHZOZ1A3Sk9ZWF8zcnh3c1FR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Adipositas</span>
+
+<span class="news-basis">Bezug: “Adipositas” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXdWOEZycFVvbG9KdUtCQ2xnVFlUZUVqZVBpakFWemNxZzYzWmlsSDcxamJ2b0ttWlRxcUNKM0FqX0VCeThRZWZ1MWdKTFgyOUo2VzNsbGtWbGZXLXRrLW8weHR3QWN6X0pIdXVxMkhqOXJDRUFDczVsa0h2TldvdTRjdzNxX1RaVHZOZ1A3Sk9ZWF8zcnh3c1FR?oc=5)
 
 ---
 

@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanib mit den
 
 ## Verwandte Nachrichten (50)
 
+### [Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Nierenkrebs</span>
+
+<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5)
+
+---
+
 ### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">Tumor</span>
@@ -531,16 +541,6 @@ Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEU
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
-
----
-
-### [Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
 
 ---
 

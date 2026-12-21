@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Bluthochdruck (hypertension)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Bluthochdruck (hypertension). 2 Beiträge, 14 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Bluthochdruck (hypertension). 3 Beiträge, 14 verwandte Arzneimittel."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Bluthochdruck (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bluthochdruck (hypertension)?">
-<strong>Bluthochdruck (hypertension)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
+<strong>Bluthochdruck (hypertension)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Bluthochdruck“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Computer bewertet Operationsindikation bei portaler Hypertension - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
+
+2026-12-20
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
+
+---
 
 ### [Hohe Erwartungen an die neue Strategie zur Bekämpfung von Bluthochdruck und Diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0l3V2dyVDN1R0kxdHUybHNPM19WSzQwRlVMaTVCUU9zRWVwS3lnWDg2ODZFSTdiOUUwNGVGc0VHWGdPQ0NFTm5uT0pmYWNGdzJ2eWxpdGh5NzdKVzJkMmxLeXF6U1RBMVlIV1pGcTlHWmc4S25Ec3c4ZTJvZVIyZ1Y3RUtPd05TdkZ2cXZnQjdiaVFMSEV0OXA?oc=5)
 
