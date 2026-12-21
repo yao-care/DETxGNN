@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Orlistat. 1 vorhergesagte Indikationen."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Orlistat?">
-<strong>Orlistat</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Orlistat</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orlistat mit den n
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Die FDA hat das neue Adipositas-Medikament von Novo Nordisk zugelassen.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPakZtdFI0TTNhc1VvZGtkdGtKVlRvcFY0UWxBTlktSTBRSGhKdEV0d041SXlKRzllX241UlBHaV9ydVJQU0FWQmpIQ0o3bUpmbmhyV2VPTFdmNWNUMUVtS0tYemNQVjhiemlwcC1FUXN5c2xQZDBFdmM1Nm1uY1JuNktBekt6Q0t5dTNhT2x6Z0ItZGpG?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Adipositas</span>
+
+<span class="news-basis">Bezug: “Adipositas” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPakZtdFI0TTNhc1VvZGtkdGtKVlRvcFY0UWxBTlktSTBRSGhKdEV0d041SXlKRzllX241UlBHaV9ydVJQU0FWQmpIQ0o3bUpmbmhyV2VPTFdmNWNUMUVtS0tYemNQVjhiemlwcC1FUXN5c2xQZDBFdmM1Nm1uY1JuNktBekt6Q0t5dTNhT2x6Z0ItZGpG?oc=5)
+
+---
 
 ### [Alkoholabhängigkeit: Semaglutid senkt Konsum bei Adipositas](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFlqZ3hLd2xhSUNfVG9HOG1fbzdXbEkxWEFLdWVZTWlvM05LS1k5V1NQbGtRTTA0YThqMUlQWW8teWp5dURwYTFocmxzLWNEWUtkQXFuMllseVlSSzZWdnpEdGstNHVJaEQ4UUphTGY1WVVJZnZXV19qYXFmc0NFcE0yRnl1ZGFVQU9MWGkwTERlclpTWjZwOFZMWlNEX2FKTzZOU0QzTEpZU1hWbmMzTldIMXZTM3U4MHc?oc=5)
 

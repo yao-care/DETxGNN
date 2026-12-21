@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Valsartan?">
-<strong>Valsartan</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Valsartan</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Valsartan mit den 
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (19)
+
+### [Häufigste Form der Herzschwäche lässt sich umkehren](https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBzLUFjY19fUFR5NkszTmFjbVo1cWRSeUdXcEVxajBtSkV5SzEtb3ZqejdRMGhRMDVBbkM2Uk5aNEs5ZF9sc2hteUNXQ183RmIxX1U3Vlo3eXl0X0tQRklMOFV2ZkJOM0QyQVl4bHlkSkx5VGw1MTN5QXVXb3dLVkx2ckd6WVowZ0NLSlBVN21oNU92M0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Herzschwäche</span>
+
+<span class="news-basis">Bezug: “Herzschwäche” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
+
+Quelle: [Scinexx](https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBzLUFjY19fUFR5NkszTmFjbVo1cWRSeUdXcEVxajBtSkV5SzEtb3ZqejdRMGhRMDVBbkM2Uk5aNEs5ZF9sc2hteUNXQ183RmIxX1U3Vlo3eXl0X0tQRklMOFV2ZkJOM0QyQVl4bHlkSkx5VGw1MTN5QXVXb3dLVkx2ckd6WVowZ0NLSlBVN21oNU92M0E?oc=5)
+
+---
+
+### [Ein 73-jähriger Patient mit schwerer Herzerkrankung erholte sich nach einem dreistündigen Eingriff schnell, ohne dass eine offene Operation erforderlich war.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcjcxZGdMZGtSWEQ3MGl4eU4zaUpFakN1bXJ5ZVZEdDFJVjFVRzRFN1lwOFJqa1VJbWgyN0dDdHYyTEtscWpWZlgxVmJVM01SQ2VRWDdTa0NtMENGYmFIaHJVQ24wWldZU1IzZXM3MnZ4LWpOYWlzU2pDLS0tOXloRHE4TDJya3RpdmtUT0RYOVp0TDZINWk4UE84QmVKdF92aHZoT1BMZFNqT25OZzBpUDNwSXI0R2ZpdmFaeVhaSWVzd1BjOUhmQg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Herzerkrankung</span>
+
+<span class="news-basis">Bezug: “Herzerkrankung” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcjcxZGdMZGtSWEQ3MGl4eU4zaUpFakN1bXJ5ZVZEdDFJVjFVRzRFN1lwOFJqa1VJbWgyN0dDdHYyTEtscWpWZlgxVmJVM01SQ2VRWDdTa0NtMENGYmFIaHJVQ24wWldZU1IzZXM3MnZ4LWpOYWlzU2pDLS0tOXloRHE4TDJya3RpdmtUT0RYOVp0TDZINWk4UE84QmVKdF92aHZoT1BMZFNqT25OZzBpUDNwSXI0R2ZpdmFaeVhaSWVzd1BjOUhmQg?oc=5)
+
+---
 
 ### [Herzkrankheit Amyloidose: Hausi Leutenegger (86) wurde notoperiert - 20 Minuten](https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1lzMlBTTzY4SmVvTlltZ3FvbXZrTnhSWWtGaXktVmFuRGhlbWZyTy16ajJrd1FobHg4dDk0UFA5NW9kM0N1dUlCUGppR1BQV2tmYTVLdkNiNGJXQ3Jxa3Y1MUNWRUtfRHNkOWxSQ3lfVmRzbkp5TmI1ZGtPUjJfeENsVHEtNU83TVZNQzcyVDVzWVBVR2ZYV0k4UzkweWI5bkc5TVlrNGIxTGg5OEE?oc=5)
 

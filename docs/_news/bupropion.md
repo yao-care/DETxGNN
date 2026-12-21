@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bupropion. 10 vorhergesagte Indikationen."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bupropion?">
-<strong>Bupropion</strong> hat derzeit <strong>43 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bupropion</strong> hat derzeit <strong>44 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bupropion mit den 
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (43)
+## Verwandte Nachrichten (44)
+
+### [Die FDA hat das neue Adipositas-Medikament von Novo Nordisk zugelassen.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPakZtdFI0TTNhc1VvZGtkdGtKVlRvcFY0UWxBTlktSTBRSGhKdEV0d041SXlKRzllX241UlBHaV9ydVJQU0FWQmpIQ0o3bUpmbmhyV2VPTFdmNWNUMUVtS0tYemNQVjhiemlwcC1FUXN5c2xQZDBFdmM1Nm1uY1JuNktBekt6Q0t5dTNhT2x6Z0ItZGpG?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Adipositas</span>
+
+<span class="news-basis">Bezug: “Adipositas” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPakZtdFI0TTNhc1VvZGtkdGtKVlRvcFY0UWxBTlktSTBRSGhKdEV0d041SXlKRzllX241UlBHaV9ydVJQU0FWQmpIQ0o3bUpmbmhyV2VPTFdmNWNUMUVtS0tYemNQVjhiemlwcC1FUXN5c2xQZDBFdmM1Nm1uY1JuNktBekt6Q0t5dTNhT2x6Z0ItZGpG?oc=5)
+
+---
 
 ### [Gesundheits-Check im Naheland: ADHS als Modediagnose? Was betroffene Familien erleben](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzh0bWVmTkxBTER3TnZtRVA0OS1JUW5RazBsN05tVVNXRWwtNmU1SzNmMXdKWXV4bHBOVHNQMUY3RUlWN1BTNUd3MlZxZXFSZDBmUTNMT1lMTDAtbGRtanhOOGZYVVJmZ3ZpZWZqRlFSWU1xc2ZqanV2VXpfZjFidlFvN1VXYzV1T2RPakl5RFNTOE9LVTVkblB0WUFXQ3ZXeFNkZ3pfOHhRb1kyQ0M4dVRWWnlwbDI2c25zWlM1QjU1dU9JcmxUZHhWTQ?oc=5)
 

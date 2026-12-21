@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Arthrose (arthritis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Arthrose (arthritis). 3 Beiträge, 14 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Arthrose (arthritis). 4 Beiträge, 14 verwandte Arzneimittel."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Arthrose (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Arthrose (arthritis)?">
-<strong>Arthrose (arthritis)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
+<strong>Arthrose (arthritis)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Arthrose“ und l
 </ul>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Tabakerhitzer und rheumatoide Arthritis: Risiko?](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdWtDR2M3bXV3R0hXME9mVndiMkZnakQ4NmtvR2E0eDBtMDAtMklNMlBKOGJ2cXNHZ0M2WjBqcEdjdHhRMWR2WEhJZ3Y3STZOMzRhS2dVSVlBYkRxWl9DS2hzZTEyRFRTY1h2RXd1LVFkS2JmWVlMbmRaQ3Z2WWl5WExIV1NUZnhmTFJ6LUFEa3ZmUlNIcTVlb2VPTlFDWFdGOTc5YTUzUzltMGZFeGNZUUN4MXE3SHAyZzFRa1U1R3NON0ZSbUFYV3J0U3JaWWRMb0d3?oc=5)
+
+2026-12-19
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdWtDR2M3bXV3R0hXME9mVndiMkZnakQ4NmtvR2E0eDBtMDAtMklNMlBKOGJ2cXNHZ0M2WjBqcEdjdHhRMWR2WEhJZ3Y3STZOMzRhS2dVSVlBYkRxWl9DS2hzZTEyRFRTY1h2RXd1LVFkS2JmWVlMbmRaQ3Z2WWl5WExIV1NUZnhmTFJ6LUFEa3ZmUlNIcTVlb2VPTlFDWFdGOTc5YTUzUzltMGZFeGNZUUN4MXE3SHAyZzFRa1U1R3NON0ZSbUFYV3J0U3JaWWRMb0d3?oc=5)
+
+---
 
 ### [Was die "Ernährungs-Docs" bei Schuppenflechte und Psoriasis arthritis raten](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaTlVRWJiZzhIVV91LXQ3N2NzcWxjeHg5bE4xMUFEa3BEdFBHSk5lM3BpbTRDMEFYdjAyYXVzdkt4d2Fad2FfNDBxRDczNnZNYnFYNXpweFEwNUo5enNFUl9sZ05faTQwUUFCSDBZWW10UWxrN21CQklqcTc1UEhuTlAyRzNBRmN1YnUzTXB3bDRZNktyU1hsYVBFaU4tTE84WjU4NQ?oc=5)
 

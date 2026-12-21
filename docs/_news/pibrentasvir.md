@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pibrentasvir?">
-<strong>Pibrentasvir</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Pibrentasvir</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pibrentasvir mit d
 <p><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (10)
+
+### [21.12.26 - Polen: Über 2.000 Hepatitis A Fälle in 2026](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWklmX2Z5SlZ6aGRzLWRGX3RNeF9YdWE2NDdwUHYxXy1RTlFWSWwxTGhpR2k1MGx6Skg1VkpXdHFFQjFNZkVyblJDSGR3RnQ5S3U5SW1PZW5EY0d2SmNHdHdIVTRORk1GNmN3Rks3enBYQUthWVZCS05NV2VZOWJabmJPc1JXMnY1RlUw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Hepatitis A</span>
+
+<span class="news-basis">Bezug: “Hepatitis A” → vorhergesagte Indikation „hepatitis A virus infection“ (L5)</span>
+
+Quelle: [Tropeninstitut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWklmX2Z5SlZ6aGRzLWRGX3RNeF9YdWE2NDdwUHYxXy1RTlFWSWwxTGhpR2k1MGx6Skg1VkpXdHFFQjFNZkVyblJDSGR3RnQ5S3U5SW1PZW5EY0d2SmNHdHdIVTRORk1GNmN3Rks3enBYQUthWVZCS05NV2VZOWJabmJPc1JXMnY1RlUw?oc=5)
+
+---
+
+### [Hepatitis A an Schule in Hamburg ausgebrochen: Folgen auch für Ferienbetreuung - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaHdxN3ptVl9nMWEtU3dFbkFtTlpHX1kyMVNlbVh0NS0wQTRuajc1UTJTOVRLM3htb2EweEVqYi1NdVJaR1NiZmU1UXZLWWthcmhyRTRCZWpWU01JQ3Z6UHhQcG9FWmw5WVh3UGhidHEtU1RfekVVbzAtc1R1Q2V4M0piU0M0VU5CZTlmZ2k2UkdBRmdRVm1hWWxUMGNtT0g0Wi1MWHBkRDg3elVtXzJkOHgydG81bWMtcDZxekMzN0RJSUtuYVQyVWR3MGRZRFdBNzRwUm1Vc2U4eWpNRzVPTg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Hepatitis A</span>
+
+<span class="news-basis">Bezug: “Hepatitis A” → vorhergesagte Indikation „hepatitis A virus infection“ (L5)</span>
+
+Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaHdxN3ptVl9nMWEtU3dFbkFtTlpHX1kyMVNlbVh0NS0wQTRuajc1UTJTOVRLM3htb2EweEVqYi1NdVJaR1NiZmU1UXZLWWthcmhyRTRCZWpWU01JQ3Z6UHhQcG9FWmw5WVh3UGhidHEtU1RfekVVbzAtc1R1Q2V4M0piU0M0VU5CZTlmZ2k2UkdBRmdRVm1hWWxUMGNtT0g0Wi1MWHBkRDg3elVtXzJkOHgydG81bWMtcDZxekMzN0RJSUtuYVQyVWR3MGRZRFdBNzRwUm1Vc2U4eWpNRzVPTg?oc=5)
+
+---
 
 ### [Die Behandlung und das Management von Hepatitis B und C auf die Ebene der Primärversorgung bringen: Von Pilotprojekten zur Ausweitung.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXRmSXlJdjFpaVJaUFJqUXU5aHpsb3h1VnpOTEVfTVdzcGJNY21Wcy1hTUc3dzBvS1psbFhxWG5kaW1FNHV1eU1BZ1o4T3VHTUJYNThTNlQ3UVNoWkxseHhYYVdndEo5VEN2YXc1N3BDNG80b1kzdUFsQU8taWZ1alIxd3RONHp0NFdrMUl2ZjFfRDlTa1dOaGVaTUY2U1BlVFZvZUhyVEM2S2IxTGc?oc=5)
 

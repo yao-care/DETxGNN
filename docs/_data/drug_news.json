@@ -3,12 +3,12 @@
     {
       "url": "/news/abatacept/",
       "title": "Nachrichten zu Abatacept",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -20,12 +20,12 @@
     {
       "url": "/news/adalimumab/",
       "title": "Nachrichten zu Adalimumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/agomelatine/": [
@@ -126,12 +126,12 @@
     {
       "url": "/news/anakinra/",
       "title": "Nachrichten zu Anakinra",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/apixaban/": [
@@ -186,12 +186,12 @@
     {
       "url": "/news/baricitinib/",
       "title": "Nachrichten zu Baricitinib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/benralizumab/": [
@@ -305,7 +305,7 @@
     {
       "url": "/news/bupropion/",
       "title": "Nachrichten zu Bupropion",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -315,7 +315,7 @@
     {
       "url": "/news/obesity/",
       "title": "Nachrichten zu Adipositas (obesity)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/busulfan/": [
@@ -698,17 +698,17 @@
     {
       "url": "/news/elbasvir/",
       "title": "Nachrichten zu Elbasvir",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -783,17 +783,17 @@
     {
       "url": "/news/entecavir/",
       "title": "Nachrichten zu Entecavir",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -856,7 +856,7 @@
     {
       "url": "/news/etanercept/",
       "title": "Nachrichten zu Etanercept",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/psoriasis/",
@@ -866,7 +866,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -1000,17 +1000,17 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1061,12 +1061,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Nachrichten zu Golimumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/granisetron/": [
@@ -1085,17 +1085,17 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Nachrichten zu Grazoprevir",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1387,17 +1387,17 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Nachrichten zu Ledipasvir",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1419,12 +1419,12 @@
     {
       "url": "/news/leflunomide/",
       "title": "Nachrichten zu Leflunomide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/lenalidomide/": [
@@ -1547,12 +1547,12 @@
     {
       "url": "/news/meloxicam/",
       "title": "Nachrichten zu Meloxicam",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/memantine/": [
@@ -1646,7 +1646,7 @@
     {
       "url": "/news/methotrexate/",
       "title": "Nachrichten zu Methotrexate",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
@@ -1654,13 +1654,13 @@
       "count": 7
     },
     {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
-    },
-    {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 4
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 3
     }
   ],
@@ -1854,24 +1854,24 @@
     {
       "url": "/news/orbifloxacin/",
       "title": "Nachrichten zu Orbifloxacin",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nachrichten zu Herzkrankheit (heart disease)",
-      "count": 15
+      "title": "Nachrichten zu Herzschwäche (heart disease)",
+      "count": 17
     }
   ],
   "/drugs/orlistat/": [
     {
       "url": "/news/orlistat/",
       "title": "Nachrichten zu Orlistat",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obesity/",
       "title": "Nachrichten zu Adipositas (obesity)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/oxybutynin/": [
@@ -1979,17 +1979,17 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 8
+      "count": 10
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
@@ -2204,7 +2204,7 @@
     {
       "url": "/news/risankizumab/",
       "title": "Nachrichten zu Risankizumab",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
@@ -2214,7 +2214,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -2420,17 +2420,17 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Nachrichten zu Sofosbuvir",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -2621,12 +2621,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Nachrichten zu Tocilizumab",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -2764,19 +2764,19 @@
     {
       "url": "/news/upadacitinib/",
       "title": "Nachrichten zu Upadacitinib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ustekinumab/": [
     {
       "url": "/news/ustekinumab/",
       "title": "Nachrichten zu Ustekinumab",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
@@ -2786,7 +2786,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -2798,12 +2798,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nachrichten zu Herzkrankheit (heart disease)",
-      "count": 15
+      "title": "Nachrichten zu Herzschwäche (heart disease)",
+      "count": 17
     },
     {
       "url": "/news/hypertension/",
@@ -2854,17 +2854,17 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -2932,17 +2932,17 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 4
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
-      "count": 2
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",

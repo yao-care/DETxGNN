@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)"
+title: "Nachrichten zu Hepatitis A (hepatitis a virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection). 2 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis A (hepatitis a virus infection). 4 Beiträge, 10 verwandte Arzneimittel."
 permalink: /news/hepatitis-a-virus-infection/
 last_modified_at: 2026-12-21
 ---
 
-# Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)
+# Nachrichten zu Hepatitis A (hepatitis a virus infection)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis-A-Infektion (hepatitis a virus infection)?">
-<strong>Hepatitis-A-Infektion (hepatitis a virus infection)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis A (hepatitis a virus infection)?">
+<strong>Hepatitis A (hepatitis a virus infection)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis-A-Infektion“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis A“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis-A-Infek
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (4)
+
+### [21.12.26 - Polen: Über 2.000 Hepatitis A Fälle in 2026](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWklmX2Z5SlZ6aGRzLWRGX3RNeF9YdWE2NDdwUHYxXy1RTlFWSWwxTGhpR2k1MGx6Skg1VkpXdHFFQjFNZkVyblJDSGR3RnQ5S3U5SW1PZW5EY0d2SmNHdHdIVTRORk1GNmN3Rks3enBYQUthWVZCS05NV2VZOWJabmJPc1JXMnY1RlUw?oc=5)
+
+2026-12-21
+
+Quelle: [Tropeninstitut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWklmX2Z5SlZ6aGRzLWRGX3RNeF9YdWE2NDdwUHYxXy1RTlFWSWwxTGhpR2k1MGx6Skg1VkpXdHFFQjFNZkVyblJDSGR3RnQ5S3U5SW1PZW5EY0d2SmNHdHdIVTRORk1GNmN3Rks3enBYQUthWVZCS05NV2VZOWJabmJPc1JXMnY1RlUw?oc=5)
+
+---
+
+### [Hepatitis A an Schule in Hamburg ausgebrochen: Folgen auch für Ferienbetreuung - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaHdxN3ptVl9nMWEtU3dFbkFtTlpHX1kyMVNlbVh0NS0wQTRuajc1UTJTOVRLM3htb2EweEVqYi1NdVJaR1NiZmU1UXZLWWthcmhyRTRCZWpWU01JQ3Z6UHhQcG9FWmw5WVh3UGhidHEtU1RfekVVbzAtc1R1Q2V4M0piU0M0VU5CZTlmZ2k2UkdBRmdRVm1hWWxUMGNtT0g0Wi1MWHBkRDg3elVtXzJkOHgydG81bWMtcDZxekMzN0RJSUtuYVQyVWR3MGRZRFdBNzRwUm1Vc2U4eWpNRzVPTg?oc=5)
+
+2026-12-21
+
+Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaHdxN3ptVl9nMWEtU3dFbkFtTlpHX1kyMVNlbVh0NS0wQTRuajc1UTJTOVRLM3htb2EweEVqYi1NdVJaR1NiZmU1UXZLWWthcmhyRTRCZWpWU01JQ3Z6UHhQcG9FWmw5WVh3UGhidHEtU1RfekVVbzAtc1R1Q2V4M0piU0M0VU5CZTlmZ2k2UkdBRmdRVm1hWWxUMGNtT0g0Wi1MWHBkRDg3elVtXzJkOHgydG81bWMtcDZxekMzN0RJSUtuYVQyVWR3MGRZRFdBNzRwUm1Vc2U4eWpNRzVPTg?oc=5)
+
+---
 
 ### [Wegen Hepatitis-A-Infektion: Grundschule geschlossen - Apotheke Adhoc](https://news.google.com/rss/articles/CBMirwFBVV95cUxQclVnUmJJaG9HOEVrUEpDcUNOSEcwTVRKRkpkZEhUSlBzUnI1RHlSdmpzZ3JtdW1KYTZhcVV1QzZDTUhNM25zTXNHUkJTMDl0S2Y5d1VvYTctQVlpd0p0Ulkyem5DQ2xiYUJ5OG9hZUd6cVJmU0NTbGJUZEVueFpCNngzRjk2VnB4Wnp0a2dtYnByWlJQcnVsNWNORzA5QTNHX2J2Z2JvQ1hQRmNaTnpj?oc=5)
 
