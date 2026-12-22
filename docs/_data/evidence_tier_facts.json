@@ -1,12 +1,12 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 34,
+  "count": 35,
   "by_level": {
    "L1": 13,
-   "L2": 21
+   "L2": 22
   },
-  "with_current": 30,
+  "with_current": 31,
   "none_current": 1,
   "without_data": 3,
   "with_reviews": 34,
@@ -152,6 +152,17 @@
     "lv": 5,
     "r": 2,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Bupropion Hydrochloride",
+    "u": "/drugs/bupropion-hydrochloride/",
+    "l": "L2",
+    "i": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
     "x": null
    },
    {
@@ -402,14 +413,14 @@
   }
  },
  "medium": {
-  "count": 44,
+  "count": 45,
   "by_level": {
-   "L3": 18,
+   "L3": 19,
    "L4": 26
   },
   "with_current": 37,
   "none_current": 1,
-  "without_data": 6,
+  "without_data": 7,
   "with_reviews": 43,
   "rows": [
    {
@@ -455,6 +466,17 @@
     "r": 2,
     "rs": "Entfernt: „Der Marktstatus ist „nur erloschen““",
     "x": 0
+   },
+   {
+    "t": "Clomipramine Hydrochloride",
+    "u": "/drugs/clomipramine-hydrochloride/",
+    "l": "L3",
+    "i": "Angststörung",
+    "lt": 0,
+    "lv": 0,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Cytarabine",
@@ -913,13 +935,13 @@
   }
  },
  "low": {
-  "count": 465,
+  "count": 463,
   "by_level": {
-   "L5": 465
+   "L5": 463
   },
-  "with_current": 440,
+  "with_current": 439,
   "none_current": 5,
-  "without_data": 21,
+  "without_data": 20,
   "with_reviews": 445,
   "rows": [
    {
@@ -1377,7 +1399,7 @@
     "t": "Rilpivirine Hydrochloride",
     "u": "/drugs/rilpivirine-hydrochloride/",
     "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
+    "i": "Felines erworbenes Immundefizienz-Syndrom",
     "lt": 6,
     "lv": 6,
     "r": 2,
@@ -1718,7 +1740,7 @@
     "t": "Buprenorphine Hydrochloride",
     "u": "/drugs/buprenorphine-hydrochloride/",
     "l": "L5",
-    "i": "acute intermittent porphyria",
+    "i": "Akute intermittierende Porphyrie",
     "lt": 4,
     "lv": 3,
     "r": 0,
@@ -2224,7 +2246,7 @@
     "t": "Caffeine Citrate",
     "u": "/drugs/caffeine-citrate/",
     "l": "L5",
-    "i": "nasal cavity disease",
+    "i": "Erkrankung der Nasenhöhle",
     "lt": 2,
     "lv": 2,
     "r": 0,
@@ -3143,17 +3165,6 @@
     "r": 3,
     "rs": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
-   },
-   {
-    "t": "Bupropion Hydrochloride",
-    "u": "/drugs/bupropion-hydrochloride/",
-    "l": "L5",
-    "i": "attention deficit-hyperactivity disorder",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Canakinumab",
@@ -4424,7 +4435,7 @@
     "t": "Meropenem Trihydrate",
     "u": "/drugs/meropenem-trihydrate/",
     "l": "L5",
-    "i": "bacterial arthritis",
+    "i": "Bakterielle Arthritis",
     "lt": 1,
     "lv": 1,
     "r": 0,
@@ -4985,7 +4996,7 @@
     "t": "Relebactam Monohydrate",
     "u": "/drugs/relebactam-monohydrate/",
     "l": "L5",
-    "i": "hyperamylasemia",
+    "i": "Hyperamylasämie",
     "lt": 1,
     "lv": 1,
     "r": 0,
@@ -5816,17 +5827,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Clomipramine Hydrochloride",
-    "u": "/drugs/clomipramine-hydrochloride/",
-    "l": "L5",
-    "i": "anxiety disorder",
-    "lt": 0,
-    "lv": 0,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Duvelisib",

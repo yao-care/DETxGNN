@@ -9,7 +9,7 @@ drugbank_id: DB08864
 monitor_inn: "Rilpivirine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 last_modified_at: 2026-12-22
-description: "Rilpivirine Hydrochloride: vorhergesagte neue Indikation Feline acquired immunodeficiency syndrome (Evidenzstufe L5). Ursprüngliche Indikation: HIV Infections"
+description: "Rilpivirine Hydrochloride: vorhergesagte neue Indikation Felines erworbenes Immundefizienz-Syndrom (feline acquired immunodeficiency syndrome) (Evidenzstufe L5)."
 ---
 
 # Rilpivirine Hydrochloride
@@ -34,40 +34,42 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 </div>
 
-## Rilpivirine Hydrochloride: Feline acquired immunodeficiency syndrome
+## Rilpivirine Hydrochloride: Felines erworbenes Immundefizienz-Syndrom (feline acquired immunodeficiency syndrome)
 {: .text-alpha }
 
 ## Zusammenfassung in einem Satz
 
-Rilpivirine Hydrochlorid ist ein nicht-nukleosidischer Reverse-Transkriptase-Inhibitor (NNRTI) der antiretroviralen Wirkstoffklasse mit etabliertem Einsatz zur Behandlung der HIV-1-Infektion auf globalen Märkten. Das aktuelle Evidence Pack enthält **keine TxGNN-vorhergesagten neuen Indikationen**, und das Arzneimittel **ist nicht in Taiwan vermarktet** mit null TFDA-Genehmigungen in der Aufzeichnung. Aufgrund kritischer Datenlücken beim Wirkmechanismus, Sicherheitsdaten und Modellausgabe kann eine vollständige Bewertung der Arzneistoff-Neuindikation in diesem Stadium nicht erstellt werden.
+Rilpivirinhydrochlorid ist ein nicht-nukleosidischer Reverse-Transkriptase-Hemmer (NNRTI). Das TxGNN-Modell sagt eine mögliche Wirksamkeit bei **felinem erworbenem Immundefizienz-Syndrom (feline acquired immunodeficiency syndrome)** voraus. Dafür liegen **keine klinischen Studien** und **eine Publikation** vor, eine präklinische In-vitro-Studie.
 
----
+## Schnellübersicht
 
-## Schnelle Übersicht
-
-| Element | Inhalt |
-|---------|---------|
+| Punkt | Inhalt |
+|------|------|
 | Ursprüngliche Indikation | HIV Infections |
+| Vorhergesagte neue Indikation | Felines erworbenes Immundefizienz-Syndrom (feline acquired immunodeficiency syndrome) |
+| TxGNN-Vorhersagewert | 0.9997 |
+| Evidenzstufe | L5 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 6 von 6) |
 | Anzahl der Zulassungen | 6 (gültig: 6) |
-| Vorhergesagte neue Indikation | Feline acquired immunodeficiency syndrome |
-| TxGNN-Vorhersage-Score | 0.9997 |
-| Evidenzstufe | L5 — Keine Modellausgabe verfügbar |
-| Taiwan Marktstatus | Nicht vermarktet (Nicht vermarktet) |
-| Anzahl der Genehmigungen | 6 (gültig: 6) |
-| Empfohlene Entscheidung | **Aussetzen** |
+| Empfohlene Entscheidung | Hold |
 
----
+## Warum ist diese Vorhersage plausibel?
 
-## Warum ist diese Vorhersage angemessen?
+Laut den Abschnitten „Mechanism of Action“ und „Microbiology“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Rilpivirine Hydrochloride (inoffizielle Übersetzung): „Rilpivirin ist ein antivirales Arzneimittel. […] Rilpivirin ist ein Diarylpyrimidin-Nicht-Nukleosid-Reverse-Transkriptase-Inhibitor (NNRTI) des humanen Immundefizienzvirus Typ 1 (HIV-1) und hemmt die HIV-1-Replikation durch nicht-kompetitive Hemmung der HIV-1-Reversen-Transkriptase (RT). Rilpivirin hemmt die humanen zellulären DNA-Polymerasen α, β und γ nicht.“ Englischer Originalwortlaut: "Rilpivirine is an antiviral drug. […] Rilpivirine is a diarylpyrimidine non-nucleoside reverse transcriptase inhibitor (NNRTI) of human immunodeficiency virus type 1 (HIV-1) and inhibits HIV-1 replication by non-competitive inhibition of HIV-1 reverse transcriptase (RT). Rilpivirine does not inhibit the human cellular DNA polymerases α, β and γ." ([DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6), Fassung vom 2025-08-28; abgerufen am 2026-12-22). Bekannt ist: Rilpivirin ist ein NNRTI, der die Reverse Transkriptase von HIV-1 allosterisch hemmt. Das Feline Immundefizienz-Virus (FIV) ist ein Lentivirus mit einer verwandten Reversen Transkriptase, sodass eine Kreuzaktivität mechanistisch denkbar ist.
 
-Keine vorhergesagten Indikationen wurden von der TxGNN-Pipeline für dieses Arzneimittel im aktuellen Evidence Pack zurückgegeben. Eine mechanistische Begründung für eine Neuindikations-Hypothese kann daher nicht dargelegt werden.
+Die einzige vorliegende Studie (2023) vergleicht NNRTIs biochemisch und strukturell an der Reversen Transkriptase von FIV und HIV. Sie ist eine reine In-vitro-Arbeit. NNRTIs gelten wegen Sequenzunterschieden in der Bindungstasche des Enzyms als begrenzt wirksam gegen die FIV-Reverse-Transkriptase. Daten zur Wirksamkeit oder Sicherheit bei Katzen fehlen.
 
-Laut den Abschnitten „Mechanism of Action“ und „Microbiology“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Rilpivirine Hydrochloride (inoffizielle Übersetzung): „Rilpivirin ist ein antivirales Arzneimittel. […] Rilpivirin ist ein Diarylpyrimidin-Nicht-Nukleosid-Reverse-Transkriptase-Inhibitor (NNRTI) des humanen Immundefizienzvirus Typ 1 (HIV-1) und hemmt die HIV-1-Replikation durch nicht-kompetitive Hemmung der HIV-1-Reversen-Transkriptase (RT). Rilpivirin hemmt die humanen zellulären DNA-Polymerasen α, β und γ nicht.“ Englischer Originalwortlaut: "Rilpivirine is an antiviral drug. […] Rilpivirine is a diarylpyrimidine non-nucleoside reverse transcriptase inhibitor (NNRTI) of human immunodeficiency virus type 1 (HIV-1) and inhibits HIV-1 replication by non-competitive inhibition of HIV-1 reverse transcriptase (RT). Rilpivirine does not inhibit the human cellular DNA polymerases α, β and γ." ([DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6), Fassung vom 2025-08-28; abgerufen am 2026-12-21). Basierend auf der pharmakologischen Klasse ist Rilpivirine Hydrochlorid weltweit als NNRTI bekannt, der die HIV-1-Reverse-Transkriptase selektiv hemmt, indem er an einer allosterischen Stelle bindet und die virale RNA-abhängige und DNA-abhängige DNA-Polymerase-Aktivität blockiert. Seine etablierte klinische Rolle liegt in der HIV-1-Infektion – typischerweise als Teil vollständiger Behandlungsschemata (z. B. kombiniert mit emtricitabine/tenofovir). Da jedoch weder die Felder `original_moa` noch `original_indications` in diesem Evidence Pack gefüllt wurden, kann dieser Hintergrund anhand der bereitgestellten Daten nicht formal bestätigt werden.
+Der hohe TxGNN-Wert spiegelt vor allem die Netzwerknähe zu HIV wider und ist kein klinischer Beleg.
 
-Neuindikations-Hypothesen für NNRTIs sind in Onkologie- und Immunologieliteratur erschienen (z. B. Reverse-Transkriptase-Hemmung von endogenen Retroelementen bei Krebs), aber ohne einen TxGNN-Vorhersage-Score zum Verankern der Analyse würde jede weitere Diskussion spekulativ sein und wird daher weggelassen.
+## Klinische Studien
 
----
+Derzeit sind keine zugehörigen klinischen Studien registriert.
+
+## Literaturevidenz
+
+| PMID | Jahr | Typ | Zeitschrift | Zentrale Ergebnisse |
+|------|-----|------|------|---------|
+| [38031646](https://pubmed.ncbi.nlm.nih.gov/38031646/) | 2023 | Präklinisch (In vitro, biochemisch/strukturell) | Journal of Veterinary Science | Vergleich der NNRTIs Nevirapin, Efavirenz und Rilpivirin gegen die Reverse Transkriptase von FIV und HIV, um deren Potenzial zur Behandlung der FIV-Infektion bei Katzen zu prüfen. Eine wirksame Therapie existiert bisher nicht. |
 
 ## Marktinformationen Deutschland
 
@@ -86,27 +88,22 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-## Sicherheitsaspekte
+## Sicherheitshinweise
 
-Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
+Sicherheitsinformationen entnehmen Sie bitte der Fachinformation.
 
----
+## Fazit und nächste Schritte
 
-## Schlussfolgerung und nächste Schritte
-
-**Entscheidung: Aussetzen**
+**Entscheidung: Hold**
 
 **Begründung:**
-Das Evidence Pack enthält nicht alle Komponenten, die für eine Bewertung der Arzneistoff-Neuindikation erforderlich sind: keine TxGNN-vorhergesagten Indikationen, kein Wirkmechanismus, keine Sicherheits- oder Kontraindikationsdaten und keine Behördengenehmigungen aus Taiwan. Eine Weiterleitung zu klinischer oder behördlicher Bewertung ist im gegenwärtigen Zustand nicht möglich.
+Für die vorhergesagte Indikation gibt es nur eine einzelne In-vitro-Studie, aber keine Daten bei Katzen und keine klinischen Studien. Der hohe Modellwert ist kein Wirksamkeitsnachweis. Zudem gilt die Wirkung von NNRTIs auf die FIV-Reverse-Transkriptase als begrenzt.
 
-**Um fortzufahren, ist Folgendes erforderlich:**
-
-- **TxGNN-Vorhersage-Pipeline erneut ausführen** — das Array predicted_indications ist leer; bestätigen, ob das Modell ausgeführt wurde und keine Ergebnisse zurückgab oder ob die Pipeline in einem früheren Schritt fehlgeschlagen ist
-- **MOA aus DrugBank extrahieren** — das Abfragelog zeigt, dass DrugBank 1 Ergebnis zurückgab (`result_count: 1`); diese Daten wurden nicht in das Feld `drug.original_moa` propagiert und sollten abgerufen werden
-- **Sicherheitswarnungen aus der TFDA-Fachinformation extrahieren** — das Abfragelog zeigt, dass `tfda_package_insert` 1 Ergebnis zurückgab (`result_count: 1`); key_warnings und Kontraindikationen sollten aus dieser Quelle gefüllt werden
-- **original_indications ausfüllen** — das Feld ist leer, obwohl DrugBank- und Fachinformationsdaten verfügbar sind; mit der abgerufenen behördlichen Dokumentation abgleichen
-- **Taiwan-Marktstatus bestätigen** — das Arzneimittel wird weltweit unter Markennamen vermarktet (z. B. Edurant, Odefsey, Juluca); prüfen, ob es in Taiwan unter einem Kombinationsprodukt oder unter unterschiedlicher INN-Schreibweise registriert ist
-- **DG001 (Blocking) lösen** — Warnungen/Kontraindikationen in der TFDA-Fachinformation müssen gelöst werden, bevor eine Sicherheitsstufenbewertung beginnen kann
+**Für das weitere Vorgehen sind folgende Schritte nötig:**
+- Zellkulturdaten zur antiviralen Wirksamkeit gegen FIV
+- Pharmakokinetik- und Verträglichkeitsdaten bei Katzen
+- Daten zum Wirkmechanismus aus ergänzenden Quellen
+- Auswertung der Fachinformation zu Warnhinweisen und Gegenanzeigen
 
 <!-- review:begin log -->
 
@@ -118,6 +115,8 @@ Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum W
 |------|------|------|------|
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
 
 <!-- review:end log -->
 

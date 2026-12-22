@@ -1,21 +1,21 @@
 ---
 layout: default
 title: Bupropion Hydrochloride
-parent: Nur Modellvorhersage (L5)
+parent: Hohe Evidenz (L1-L2)
 nav_order: 95
-evidence_level: L5
+evidence_level: L2
 indication_count: 10
 drugbank_id: DB01156
 monitor_inn: "Bupropion"
 predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "benign paroxysmal torticollis of infancy", "trigeminal nerve neoplasm", "obsolete hypertelorism (disease)"]
 last_modified_at: 2026-12-22
-description: "Bupropion Hydrochloride: vorhergesagte neue Indikation Attention deficit-hyperactivity disorder (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)"
+description: "Bupropion Hydrochloride: vorhergesagte neue Indikation Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder) (Evidenzstufe L2)."
 ---
 
 # Bupropion Hydrochloride
 {: .fs-9 }
 
-Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10** 
+Evidenzniveau: **L2** | Vorhergesagte Indikationen: **10** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,41 +34,62 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 </div>
 
-## Bupropion Hydrochloride: Attention deficit-hyperactivity disorder
+## Bupropion Hydrochloride: Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)
 {: .text-alpha }
 
 ## Zusammenfassung in einem Satz
 
-Bupropion Hydrochloride ist ein Arzneimittel ohne zugelassene Indikationen in Taiwan und ohne verfügbare TxGNN-Repositionierungsprognosen in diesem Evidence Pack. Eine vollständige Repositionierungsbewertung kann in diesem Stadium nicht durchgeführt werden — wesentliche Daten wie Wirkmechanismus, ursprüngliche Indikationen und Modellausgabe fehlen alle.
-
----
+Bupropion ist ein Hemmstoff der neuronalen Wiederaufnahme von Noradrenalin und Dopamin. Das TxGNN-Modell sagt voraus, dass es bei der **Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)** wirksam sein könnte. Dafür liegen in den für diesen Bericht zusammengestellten Daten **6 klinische Studien** und **18 Publikationen** vor, darunter eine randomisierte Phase-3-Studie und ein Cochrane-Review speziell zu Bupropion bei ADHS im Erwachsenenalter.
 
 ## Schnellübersicht
 
-| Element | Inhalt |
-|---------|--------|
+| Punkt | Inhalt |
+|------|------|
 | Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
+| Vorhergesagte neue Indikation | Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder) |
+| TxGNN-Vorhersagewert | 0.9999 |
+| Evidenzstufe | L2 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
-| Vorhergesagte neue Indikation | Attention deficit-hyperactivity disorder |
-| TxGNN-Vorhersagepunktzahl | — |
-| Evidenzebene | L5 (Modellvorhersage nicht vorhanden; keine unterstützenden Studien abrufbar) |
-| Taiwan-Marktstatus | ✗ Nicht auf dem Markt |
 | Anzahl der Zulassungen | 1 (gültig: 1) |
-| Empfohlene Entscheidung | **Zurückstellen** |
+| Empfohlene Entscheidung | Mit Leitplanken fortfahren |
 
----
+## Warum ist diese Vorhersage plausibel?
 
-## Warum diese Bewertung nicht fortgesetzt werden kann
+Detaillierte Mechanismusdaten sind in den vorliegenden Daten nicht hinterlegt. Nach allgemeinem pharmakologischem Wissen hemmt Bupropion die neuronale Wiederaufnahme von Noradrenalin und Dopamin (NDRI). Es wirkt nicht serotonerg, was es von vielen anderen Antidepressiva unterscheidet.
 
-Das Evidence Pack für diesen Kandidaten ist strukturell in zwei kritischen Bereichen unvollständig:
+Eine gestörte katecholaminerge Signalübertragung in präfrontalen Schaltkreisen gilt als zentral für die Pathophysiologie von ADHS. Dieselben Transmittersysteme werden von Stimulanzien und noradrenergen Nicht-Stimulanzien angesprochen. Der Mechanismus ist daher biologisch stimmig. Die Übertragung stützt sich allerdings auf allgemeine Pharmakologie und nicht auf die vorliegenden Mechanismusdaten.
 
-**Keine TxGNN-Prognosen wurden zurückgegeben.** Das `predicted_indications`-Array ist leer, was bedeutet, dass entweder die TxGNN-Pipeline für dieses Arzneimittel nicht ausgeführt wurde oder keine oberhalb der Schwelle liegenden Indikationen identifiziert wurden. Ohne mindestens eine prognostizierte Indikation können die Kernbereiche eines Repositionierungsberichts — mechanistische Begründung, Verknüpfung mit klinischen Studien, Literaturzuordnung — nicht gefüllt werden.
+Die Übersichtsarbeiten in den Daten führen Bupropion zudem als eine der Substanzen, die bei ADHS eingesetzt werden, insbesondere wenn Stimulanzien nicht wirken oder nicht vertragen werden.
 
-**Metadaten auf Arzneimittelebene fehlen.** Obwohl das Abfrageprotokoll eine erfolgreiche DrugBank-Suche (1 Ergebnis) und einen erfolgreichen Abruf der TFDA-Packungsbeilage (1 Ergebnis) verzeichnet, wurden weder der Wirkmechanismus noch die ursprünglichen zugelassenen Indikationen in die Evidence Pack-Felder integriert. Das `original_moa`-Feld bleibt auf `[Data Gap]` und `original_indications` ist ein leeres Array. Dies verhindert eine mechanistische Analyse.
+## Evidenz aus klinischen Studien
 
----
+| Studiennummer | Phase | Status | Teilnehmer | Zentrale Ergebnisse |
+|---------|------|------|------|---------|
+| [NCT00048360](https://clinicaltrials.gov/study/NCT00048360) | Phase 3 | Abgeschlossen | 162 | Randomisierte, doppelblinde, placebokontrollierte 8-Wochen-Studie mit flexibel dosiertem Bupropion (retardiert, 300–450 mg/Tag) bei Erwachsenen mit ADHS; Wirksamkeit, Sicherheit und Gesundheitsoutcomes |
+| [NCT00061087](https://clinicaltrials.gov/study/NCT00061087) | Phase 2/3 | Abgeschlossen | 115 | Behandlung der ADHS bei Erwachsenen unter Methadon-Substitution |
+| [NCT00936299](https://clinicaltrials.gov/study/NCT00936299) | Phase 4 | Abgeschlossen | 105 | Bupropion bei ADHS von Jugendlichen mit Substanzgebrauchsstörung |
+| [NCT01270555](https://clinicaltrials.gov/study/NCT01270555) | Nicht zutreffend | Abgeschlossen | 32 | Offene Studie zu Bupropion SR bei Erwachsenen mit ADHS und aktueller oder kürzlicher Substanzgebrauchsstörung |
+| [NCT00000268](https://clinicaltrials.gov/study/NCT00000268) | Nicht zutreffend | Abgeschlossen | 32 | Kokainmissbrauch und Aufmerksamkeitsdefizitstörung; kleine Studie |
+| [NCT04553263](https://clinicaltrials.gov/study/NCT04553263) | Frühe Phase 1 | Zurückgezogen | 0 | Rückfallprävention bei Stimulanzienabhängigkeit mit und ohne ADHS; ohne Teilnehmer, daher ohne verwertbare Evidenz |
 
-## Taiwan-Marktinformationen
+Hinweis: Beim Komparator der Studie NCT00048360 ist der Titel in den Daten gekürzt; die Rolle von Bupropion als Prüfsubstanz sollte am Studienregister verifiziert werden.
+
+## Evidenz aus der Literatur
+
+| PMID | Jahr | Typ | Journal | Zentrale Ergebnisse |
+|---------|------|------|------|---------|
+| [28965364](https://pubmed.ncbi.nlm.nih.gov/28965364/) | 2017 | Cochrane-Review | Cochrane Database Syst Rev | Bupropion bei ADHS im Erwachsenenalter, als Alternative, wenn Stimulanzien nicht ausreichend wirken oder nicht vertragen werden |
+| [30097390](https://pubmed.ncbi.nlm.nih.gov/30097390/) | 2018 | Netzwerk-Metaanalyse | Lancet Psychiatry | Vergleich von Wirksamkeit und Verträglichkeit von ADHS-Medikamenten bei Kindern, Jugendlichen und Erwachsenen |
+| [33085721](https://pubmed.ncbi.nlm.nih.gov/33085721/) | 2020 | Systematischer Review / Netzwerk-Metaanalyse | PLoS One | Vergleich pharmakologischer Behandlungen der ADHS bei Erwachsenen |
+| [40203844](https://pubmed.ncbi.nlm.nih.gov/40203844/) | 2025 | Netzwerk-Metaanalyse (Sicherheit) | Lancet Psychiatry | Kardiovaskuläre Sicherheit von ADHS-Medikamenten (Blutdruck, EKG) |
+| [38915262](https://pubmed.ncbi.nlm.nih.gov/38915262/) | 2024 | Review | Expert Rev Neurother | Nicht-Stimulanzien bei Erwachsenen mit ADHS, wenn Stimulanzien unzureichend wirken oder schlecht vertragen werden |
+| [37405312](https://pubmed.ncbi.nlm.nih.gov/37405312/) | 2023 | Review | Health Psychol Res | Wirkungen von Bupropion bei Depression, ADHS und Raucherentwöhnung, einschließlich Pharmakologie und Wechselwirkungen |
+| [39172673](https://pubmed.ncbi.nlm.nih.gov/39172673/) | 2024 | Review | American Family Physician | Überblick zu ADHS bei Erwachsenen |
+| [26601963](https://pubmed.ncbi.nlm.nih.gov/26601963/) | 2016 | Review | Current Pharmaceutical Design | Wirkungen und Nebenwirkungen von ADHS-Medikamenten, darunter Bupropion |
+| [24259638](https://pubmed.ncbi.nlm.nih.gov/24259638/) | 2014 | Review | Annals of Pharmacotherapy | Pathophysiologie, Ätiologie und Behandlung der ADHS |
+| [25092688](https://pubmed.ncbi.nlm.nih.gov/25092688/) | 2014 | Review | Journal of Pharmacy Practice | Überblick zu ADHS und Behandlungsoptionen |
+
+## Informationen zum Markt in Deutschland
 
 <!-- licenses:begin -->
 
@@ -80,33 +101,24 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Die TFDA-Abfrage hat 0 Ergebnisse zurückgegeben, und der Marktstatus ist als **Nicht auf dem Markt** in Taiwan bestätigt.
-
----
-
 ## Sicherheitsaspekte
 
-Bitte beachten Sie die Packungsbeilage für Sicherheitsinformationen.
+Hinweise aus den Daten zu Wechselwirkungen liegen nicht vor. Für Warnhinweise und Gegenanzeigen bitte die Fachinformation heranziehen.
 
-(Sicherheitswarnungen und Kontraindikationen wurden nicht gefüllt, obwohl eine erfolgreiche TFDA-Packungsbeilage-Abfrage protokolliert wurde. DDI-Daten wurden nicht gefunden.)
+Aus allgemeiner Pharmakologie ist bekannt, dass Bupropion die Krampfschwelle senken kann. Dies ist eine Information außerhalb der zusammengestellten Daten und sollte anhand der Fachinformation geprüft werden, insbesondere bei Kindern und Jugendlichen.
 
----
+## Fazit und nächste Schritte
 
-## Schlussfolgerung und nächste Schritte
-
-**Entscheidung: Zurückstellen**
+**Entscheidung: Mit Leitplanken fortfahren**
 
 **Begründung:**
-Die TxGNN-Pipeline hat keine Repositionierungsprognosen für diesen Kandidaten erzeugt, und die Mindestdatenanforderungen für eine L5-Bewertung werden nicht erfüllt. Das Fortfahren ohne Prognosen oder grundlegende Arzneimittelcharakterisierung würde einen Bericht ohne verwertbaren Inhalt erzeugen.
+Für ADHS liegen eine abgeschlossene randomisierte, placebokontrollierte Phase-3-Studie, eine Phase-2/3-Studie sowie ein Cochrane-Review zu Bupropion bei Erwachsenen vor. Die Studien sind jedoch teils klein, betreffen oft Populationen mit Suchterkrankung, und die Rolle von Bupropion in NCT00048360 ist noch zu bestätigen. Es ist also keine zweite Phase-3-Studie belegt, daher Stufe L2 statt L1.
 
-**Um fortzufahren, wird folgendes benötigt:**
-
-- **[Kritisch]** Führen Sie die TxGNN-Prognosepipeline für Bupropion Hydrochloride aus und bestätigen Sie, dass mindestens eine eingestufte Indikation zurückgegeben wird
-- **[Kritisch]** Integrieren Sie DrugBank-Ergebnisse in die `drug.original_moa`- und `drug.drugbank_id`-Felder — das Abfrageprotokoll bestätigt, dass 1 Datensatz abgerufen wurde, aber nicht in das Pack eingefügt
-- **[Kritisch]** Integrieren Sie TFDA-Packungsbeilage-Ergebnisse in `drug.original_indications`, `safety.key_warnings` und `safety.contraindications` — das Abfrageprotokoll bestätigt 1 abgerufenen Datensatz, aber nicht eingefügt
-- **[Hoch]** Weisen Sie eine `drugbank_id` zu, um Kreuzverweise mit Quellen aus klinischen Studien und Literaturbeweisen zu ermöglichen
-- **[Mittel]** Führen Sie die DDI-Abfrage erneut aus, nachdem die DrugBank-ID bestätigt wurde, da das aktuelle `not_found`-Ergebnis möglicherweise auf einen Namensabgleichsfehler zurückzuführen ist, anstatt auf eine tatsächliche Abwesenheit von Wechselwirkungen
-
+**Für das weitere Vorgehen sind erforderlich:**
+- Verifikation der Prüfarme und Ergebnisse von NCT00048360 sowie Auswertung der Ergebnisse des Cochrane-Reviews
+- Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen, Krampfrisiko, Wechselwirkungen), da diese Daten fehlen
+- Detaillierte Mechanismusdaten (MOA) aus einer Arzneimitteldatenbank
+- Klärung der Zielpopulation (Erwachsene vs. Jugendliche, mit oder ohne Substanzgebrauchsstörung) und eines Sicherheitsüberwachungsplans
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

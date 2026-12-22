@@ -39,50 +39,39 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **6**
 
 ## Zusammenfassung in einem Satz
 
-RASAGILINE TARTRATE ist ein Arzneimittel ohne Zulassung in Taiwan und ohne in der Regulierungsdatenbank eingetragene zugelassene Indikationen.
-Die TxGNN-Vorhersage-Pipeline hat keine neuen Indikationskandidaten für diese Verbindung im aktuellen Evidence Pack zurückgegeben, und kritische Daten – einschließlich Wirkmechanismus und Sicherheitsprofil – bleiben ungeklärte Datenlücken.
-Eine vollständige Arzneimittelneupositionierungs-Bewertung kann nicht durchgeführt werden, bis diese Lücken behoben sind.
+Rasagilintartrat ist ein irreversibler MAO-B-Hemmer, der in Deutschland als Einzelwirkstoff zugelassen ist.
+Das TxGNN-Modell sagt eine mögliche Wirksamkeit bei **PLA2G6-assoziierter Neurodegeneration (PLA2G6-associated neurodegeneration)** voraus.
+Für diese Richtung liegen in den zusammengestellten Daten **keine klinischen Studien** und **keine Publikationen** vor; die Aussage beruht allein auf der Modellvorhersage.
 
----
+## Kurzübersicht
 
-## Schnellübersicht
-
-| Element | Inhalt |
-|---------|--------|
+| Punkt | Inhalt |
+|------|------|
 | Ursprüngliche Indikation | Parkinson Disease |
-| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 3 von 3) |
 | Vorhergesagte neue Indikation | PLA2G6-associated neurodegeneration |
-| TxGNN-Vorhersage-Score | 0.9971 |
-| Evidenzlevel | L5 — Keine Vorhersagen erhalten |
-| Taiwan-Marktstatus | ✗ Nicht vermarktet |
+| TxGNN-Vorhersagewert | 0.9971 |
+| Evidenzstufe | L5 |
+| Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 3 von 3) |
 | Anzahl der Zulassungen | 3 (gültig: 3) |
-| Empfohlene Entscheidung | Halten |
+| Empfohlene Entscheidung | Zurückstellen (Hold) |
 
----
+## Warum ist diese Vorhersage plausibel?
 
-## Warum ist diese Vorhersage angemessen?
+Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Rasagiline Tartrate (inoffizielle Übersetzung): „AZILECT ist ein selektiver, irreversibler MAO-B-Hemmer, der zur Behandlung des idiopathischen Parkinson-Syndroms angezeigt ist. Die Ergebnisse einer klinischen Studie, die die Wirkungen von AZILECT auf den Blutdruck bei Gabe zusammen mit steigenden Dosen Tyramin untersuchen sollte, zeigen, dass die funktionelle Selektivität unvollständig sein kann, wenn gesunde Probanden unter der empfohlenen Dosierung von AZILECT große Mengen Tyramin aufnehmen. […] In Ex-vivo-Tierstudien an Hirn-, Leber- und Darmgewebe erwies sich Rasagilin als potenter, irreversibler, selektiver Hemmer der Monoaminoxidase Typ B (MAO-B).“ Englischer Originalwortlaut: "AZILECT is a selective, irreversible MAO-B inhibitor indicated for the treatment of idiopathic Parkinson’s disease. The results of a clinical trial designed to examine the effects of AZILECT on blood pressure when it is administered with increasing doses of tyramine indicates the functional selectivity can be incomplete when healthy subjects ingest large amounts of tyramine while receiving recommended doses of AZILECT. […] In ex vivo animal studies in brain, liver, and intestinal tissues, rasagiline was shown to be a potent, irreversible monoamine oxidase type B (MAO-B) selective inhibitor." ([DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60), Fassung vom 2020-06-30; abgerufen am 2026-12-22). Bekannt ist, dass Rasagilin die Monoaminoxidase B irreversibel hemmt und dadurch die Dopaminverfügbarkeit im Striatum erhöht. Zudem werden neuroprotektive und antiapoptotische Eigenschaften beschrieben.
 
-Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Rasagiline Tartrate (inoffizielle Übersetzung): „AZILECT ist ein selektiver, irreversibler MAO-B-Hemmer, der zur Behandlung des idiopathischen Parkinson-Syndroms angezeigt ist. Die Ergebnisse einer klinischen Studie, die die Wirkungen von AZILECT auf den Blutdruck bei Gabe zusammen mit steigenden Dosen Tyramin untersuchen sollte, zeigen, dass die funktionelle Selektivität unvollständig sein kann, wenn gesunde Probanden unter der empfohlenen Dosierung von AZILECT große Mengen Tyramin aufnehmen. […] In Ex-vivo-Tierstudien an Hirn-, Leber- und Darmgewebe erwies sich Rasagilin als potenter, irreversibler, selektiver Hemmer der Monoaminoxidase Typ B (MAO-B).“ Englischer Originalwortlaut: "AZILECT is a selective, irreversible MAO-B inhibitor indicated for the treatment of idiopathic Parkinson’s disease. The results of a clinical trial designed to examine the effects of AZILECT on blood pressure when it is administered with increasing doses of tyramine indicates the functional selectivity can be incomplete when healthy subjects ingest large amounts of tyramine while receiving recommended doses of AZILECT. […] In ex vivo animal studies in brain, liver, and intestinal tissues, rasagiline was shown to be a potent, irreversible monoamine oxidase type B (MAO-B) selective inhibitor." ([DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60), Fassung vom 2020-06-30; abgerufen am 2026-12-21).
+Die PLA2G6-assoziierte Neurodegeneration umfasst unter anderem die infantile neuroaxonale Dystrophie und die PLA2G6-bedingte Dystonie-Parkinsonismus-Form. Für das parkinsonische Erscheinungsbild ist ein dopaminerger, symptomatischer Ansatz daher denkbar.
 
-Erwähnenswert ist, dass die Abfrage-Logs zeigen, dass sowohl die DrugBank-Abfrage (ID: 3) als auch die TFDA-Packungsbeilage-Abfrage (ID: 4) jeweils 1 Ergebnis zurückgegeben haben, was darauf hindeutet, dass Quelldaten *tatsächlich* existieren. Diese Daten wurden jedoch nicht in die strukturierten Felder des Evidence Pack propagiert (z. B. `drugbank_id`, `original_indications`, `original_moa` bleiben leer oder `[Data Gap]`). Dies ist ein Datenpipeline-Problem, das gelöst werden muss, bevor eine mechanistische Analyse fortgesetzt werden kann.
+Ein krankheitsmodifizierender Zusammenhang mit dem Funktionsverlust von PLA2G6 (Umbau der Membranphospholipide, mitochondriale Dysfunktion, Alpha-Synuclein-Pathologie) ist in den vorliegenden Daten nicht belegt. Die Vorhersage bleibt daher spekulativ und sollte nicht als Wirksamkeitsnachweis gelesen werden.
 
-Bis die MOA-, ursprünglichen Indikationen und TxGNN-Vorhersage-Ausgaben ordnungsgemäß ausgefüllt werden, kann keine Bewertung der biologischen Plausibilität vorgenommen werden.
+## Klinische Studien
 
----
+Derzeit sind keine zugehörigen klinischen Studien erfasst.
 
-## Evidenz aus klinischen Studien
+## Literaturevidenz
 
-Derzeit sind keine einschlägigen klinischen Studien zur Bewertung im Rahmen dieses Evidence Pack registriert.
+Derzeit liegt keine zugehörige Literatur vor.
 
----
-
-## Literaturbeweise
-
-Derzeit ist keine einschlägige Literatur im Rahmen dieses Evidence Pack verfügbar.
-
----
-
-## Taiwan-Marktinformationen
+## Marktinformationen Deutschland
 
 <!-- licenses:begin -->
 
@@ -96,29 +85,23 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-RASAGILINE TARTRATE hat derzeit keine Zulassung in Taiwan. Es sind keine Zulassungsunterlagen verfügbar.
+## Sicherheitsaspekte
 
----
-
-## Sicherheitsüberlegungen
-
-Bitte beachten Sie die Packungsbeilage für Sicherheitsinformationen.
-
----
+Bitte die Fachinformation für Sicherheitsangaben heranziehen.
 
 ## Fazit und nächste Schritte
 
-**Entscheidung: Halten**
+**Entscheidung: Zurückstellen (Hold)**
 
 **Begründung:**
-Dem Evidence Pack fehlen die drei Mindestanforderungen für die Bewertung: (1) TxGNN-Vorhersage-Indikationen, (2) Wirkmechanismus und (3) Sicherheitsprofil. Ohne diese können weder biologische Plausibilität noch Risiko bewertet werden.
+Die Vorhersage stützt sich ausschließlich auf das Modell (Evidenzstufe L5). Weder klinische Studien noch Publikationen untersuchen Rasagilin bei dieser Erkrankung, und ein krankheitsmodifizierender Mechanismus ist nicht belegt.
 
-**Um fortzufahren, ist Folgendes erforderlich:**
-
-- **[Blockierend — DG001]** Analysieren Sie die TFDA-Packungsbeilage-PDF (Abfrage bestätigt 1 Ergebnis vorhanden), um Folgendes zu extrahieren: zugelassene Indikationen, wichtige Warnhinweise und Kontraindikationen
-- **[Hoch — DG002]** Rufen Sie Wirkmechanismus und DrugBank-ID aus dem DrugBank-Datensatz ab (Abfrage bestätigt 1 Ergebnis vorhanden) und füllen Sie die Felder `drugbank_id`, `original_moa` und `original_indications` aus
-- **[Erforderlich]** Führen Sie die TxGNN-Vorhersage-Pipeline erneut aus, um `predicted_indications` auszufüllen – die aktuelle Ausgabe ist leer, was auf ein Problem bei der Verbindungsnamenabfrage hindeuten kann (erwägen Sie eine Abfrage unter „Rasagiline" ohne das Salz-Suffix „tartrate")
-- **[Empfohlen]** Bestätigen Sie die Verbindungsidentität: Überprüfen Sie, ob RASAGILINE TARTRATE und Rasagiline-Mesilat (die häufiger vermarktete Salzform) in diesem Zusammenhang ein und derselbe Kandidat sind, um zu vermeiden, dass vorhandene Evidenz übersehen wird
+**Für ein Weiterkommen sind folgende Schritte nötig:**
+- Zusammenstellung von Mechanismusdaten (MOA) zu Rasagilin, z. B. aus DrugBank
+- Prüfung präklinischer Evidenz zu PLA2G6-Funktionsverlust-Modellen und MAO-B-Hemmung
+- Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen) zur Sicherheitsbewertung
+- Klärung der Sicherheit und Wirksamkeit bei jungen Patientinnen und Patienten, da hierzu keine Daten vorliegen
+- Bei positivem Befund: Konzeption einer kleinen explorativen Studie, z. B. bei der parkinsonischen Verlaufsform
 
 <!-- review:begin log -->
 
@@ -130,6 +113,8 @@ Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum W
 |------|------|------|------|
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
 
 <!-- review:end log -->
 

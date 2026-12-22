@@ -9,7 +9,7 @@ drugbank_id: DB00201
 monitor_inn: "Caffeine"
 predicted_indications: ["nasal cavity disease", "thrombotic disease", "papillary conjunctivitis", "neuralgia", "glossodynia", "coccygodynia", "trigeminal autonomic cephalalgia", "vein disease"]
 last_modified_at: 2026-12-22
-description: "Caffeine Citrate: vorhergesagte neue Indikation Nasal cavity disease (Evidenzstufe L5). Ursprüngliche Indikation: Apnea"
+description: "Caffeine Citrate: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). Ursprüngliche Indikation: Apnea"
 ---
 
 # Caffeine Citrate
@@ -34,55 +34,47 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 </div>
 
-## Caffeine Citrate: Nasal cavity disease
+## Caffeine Citrate: Erkrankung der Nasenhöhle (nasal cavity disease)
 {: .text-alpha }
 
-## Zusammenfassung in einem Satz
+## Zusammenfassung
 
-Koffein-Citrat ist eine Methylxanthin-Formulierung, die zur Behandlung von **Apnoe bei Frühgeborenen** bei Neugeborenen etabliert ist und als Antagonist des Adenosinrezeptors wirkt, um das zentrale Atemzentrum zu stimulieren.
-Das TxGNN-Modell hat **noch keine Neubewertungsvorhersage** für diese Verbindung generiert — das aktuelle Evidenzpaket spiegelt eine frühe Datenerfassungslaufzeit mit kritischen Lücken wider.
-Eine **Aussetzung** wird empfohlen, bis die grundlegenden Datenlücken behoben sind und Vorhersagen erzeugt werden.
+Coffeincitrat ist ein Methylxanthin, das in Deutschland zugelassen ist und im Handel erhältlich ist. Das TxGNN-Modell sagt eine mögliche Wirksamkeit bei **Erkrankung der Nasenhöhle (nasal cavity disease)** voraus. Für diese Vorhersage liegen **keine klinischen Studien** und **keine Publikation vor, die die Erkrankung direkt untersucht**; der Evidenzgrad ist daher niedrig (L5).
 
----
+## Kurzüberblick
 
-## Schnellübersicht
-
-| Element | Inhalt |
+| Punkt | Inhalt |
 |------|------|
 | Ursprüngliche Indikation | Apnea |
+| Vorhergesagte neue Indikation | Erkrankung der Nasenhöhle (nasal cavity disease) |
+| TxGNN-Vorhersagewert | 0.9991 |
+| Evidenzgrad | L5 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 2 von 2) |
-| Vorhergesagte neue Indikation | Nasal cavity disease |
-| TxGNN-Vorhersagepunktzahl | Nicht verfügbar |
-| Evidenzstufe | L5 — Keine Vorhersagen generiert; unzureichende Daten für Bewertung |
-| Taiwan-Marktstatus | ✗ Nicht vermarktet (0 Zulassungen) |
 | Anzahl der Zulassungen | 2 (gültig: 2) |
-| Empfohlene Entscheidung | **Aussetzung** |
+| Empfohlene Entscheidung | Hold |
 
----
+## Warum ist diese Vorhersage plausibel?
 
-## Warum ist diese Vorhersage sinnvoll?
+Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Caffeine Citrate (inoffizielle Übersetzung): „Coffein ist strukturell mit anderen Methylxanthinen, Theophyllin und Theobromin verwandt. Es ist ein Relaxans der glatten Bronchialmuskulatur, ein ZNS-Stimulans, ein Stimulans des Herzmuskels und ein Diuretikum. Obwohl der Wirkmechanismus von Coffein bei der Apnoe des Frühgeborenen nicht bekannt ist, wurden mehrere Mechanismen als Hypothesen aufgestellt.“ Englischer Originalwortlaut: "Caffeine is structurally related to other methylxanthines, theophylline, and theobromine. It is a bronchial smooth muscle relaxant, a CNS stimulant, a cardiac muscle stimulant, and a diuretic. Although the mechanism of action of caffeine in apnea of prematurity is not known, several mechanisms have been hypothesized." ([DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a), Fassung vom 2024-04-08; abgerufen am 2026-12-22). Bekannt ist, dass Coffein ein Adenosinrezeptor-Antagonist und Phosphodiesterase-Hemmer ist.
 
-Dieser Abschnitt kann im aktuellen Evidenzpaket-Zyklus nicht abgeschlossen werden, da **keine TxGNN-Neubewertungsvorhersage** für Koffein-Citrat generiert wurde. Ohne eine Kandidaten-Zielindikation kann die mechanistische Plausibilität nicht bewertet werden.
+Ein möglicher, aber unbewiesener Zusammenhang ergibt sich aus der Literatur zu Bitterrezeptoren (T2R) im Atemwegsepithel und in der Nasenschleimhaut. Diese Rezeptoren werden pharmakologisch durch Coffein aktiviert und könnten die angeborene Abwehr sowie den Zilienschlag beeinflussen. Ein Übersichtsartikel beschreibt ihre Expression unter anderem in der Nasenhöhle.
 
-Aus allgemeinem pharmakologischem Wissen: Koffein-Citrat ist ein wasserlösliches Salz von Koffein, ein nicht-selektiver Adenosinrezeptor-Antagonist (A₁ und A₂A Subtypen). Es stimuliert das medulläre Atemzentrum, erhöht die Chemorezeptor-Empfindlichkeit gegenüber CO₂ und verringert apnoische Episoden bei Frühgeborenen. Sein Methylxanthin-Mechanismus wird von Theophyllin geteilt und könnte theoretisch für andere Adenosin-Weg-vermittelte Zustände relevant sein — bleibt aber ohne eine TxGNN-Vorhersage zur Verankerung der Analyse spekulativ.
+Die einzige gefundene Studie zu nasal verabreichtem Coffein ist eine Formulierungsstudie (thermosensitives In-situ-Gel) zur Kognition nach Schlafentzug, nicht zur Behandlung einer Nasenerkrankung. Die Plausibilität bleibt daher rein spekulativ.
 
-Detaillierte MOA-Daten wurden als **Datenlücke mit hohem Schweregrad** gekennzeichnet (DG002). Die DrugBank-Abfrage gab 1 Ergebnis zurück (siehe Abfrage-Log, ID 3), aber das MOA-Feld im Evidenzpaket bleibt ungefüllt — dieser Extraktionsschritt sollte überprüft werden.
+## Klinische Studien
 
----
+Derzeit sind keine zugehörigen klinischen Studien registriert.
 
-## Evidenz aus klinischen Studien
+## Literaturevidenz
 
-Derzeit sind keine verwandten klinischen Studien für eine Neubewertungsindikation registriert — da keine TxGNN-Zielindikation generiert wurde, wurde keine Evidenzsuche eingegrenzt.
+Keine der gefundenen Publikationen untersucht Coffeincitrat bei Erkrankungen der Nasenhöhle direkt.
 
----
+| PMID | Jahr | Typ | Journal | Kernaussagen |
+|------|-----|------|------|---------|
+| [26272040](https://pubmed.ncbi.nlm.nih.gov/26272040/) | 2015 | Review | Pharmacology & Therapeutics | Pharmakologie der Bitterrezeptoren (T2R) und ihre Rolle in den menschlichen Atemwegen; Expression u. a. in der Nasenhöhle |
+| [35579146](https://pubmed.ncbi.nlm.nih.gov/35579146/) | 2022 | Präklinische Formulierungsstudie | Current Drug Delivery | Thermosensitives nasales In-situ-Gel mit Coffein zur Verbesserung der Kognition nach Schlafentzug; keine Nasenerkrankung |
 
-## Literaturebeweis
-
-Derzeit ist keine verwandte Literatur verfügbar — die Evidenzerfassung ist blockiert, während auf die TxGNN-Vorhersageergebnisse gewartet wird.
-
----
-
-## Taiwan-Marktinformation
+## Marktinformationen Deutschland
 
 <!-- licenses:begin -->
 
@@ -95,34 +87,35 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Koffein-Citrat ist **derzeit nicht in Taiwan registriert oder vermarktet**. Die TFDA-Abfrage (Abfrage-Log, ID 1) gab 0 Einträge zurück. Keine Autorisierungstabelle ist verfügbar.
+## Sicherheitshinweise
 
-> **Hinweis:** Die TFDA-Packungsbeilage-Abfrage (Abfrage-Log, ID 4) gab 1 Ergebnis mit `result_status: success` zurück, doch Sicherheitswarnungen und Kontraindikationen im Evidenzpaket bleiben mit `[Data Gap]` gekennzeichnet. Der extrahierte Inhalt aus dieser Packungsbeilage sollte überprüft und vor dem nächsten Evaluierungszyklus gefüllt werden.
+Sicherheitsinformationen entnehmen Sie bitte der Packungsbeilage.
 
----
+## Fazit und nächste Schritte
 
-## Sicherheitsaspekte
-
-Bitte beachten Sie die Packungsbeilage für Sicherheitsinformationen.
-
-> Die TFDA-Packungsbeilage wurde erfolgreich abgerufen (Abfrage-Log, ID 4), aber Warn- und Kontraindikationsdaten wurden nicht in dieses Evidenzpaket extrahiert. Die DDI-Abfrage gab keine Ergebnisse zurück (nicht gefunden). Beide Probleme erfordern eine Behebung, bevor die Sicherheitsbewertung fortgesetzt werden kann.
-
----
-
-## Schlussfolgerung und nächste Schritte
-
-**Entscheidung: Aussetzung**
+**Entscheidung: Hold**
 
 **Begründung:**
-Für Koffein-Citrat wurden keine TxGNN-Neubewertungsvorhersagen generiert, und zwei kritische Datenlücken — MOA und Sicherheitswarnungen — bleiben ungefüllt, obwohl die vorgelagerten Abfragen erfolgreich waren, was verhindert, dass eine sinnvolle Bewertung fortgesetzt werden kann.
+Die Vorhersage beruht allein auf dem Modellwert. Es gibt keine klinischen Studien und keine Publikation, die eine Nasenerkrankung direkt untersucht; der Evidenzgrad ist L5.
 
-**Um fortzufahren, ist folgendes erforderlich:**
+**Für ein Weiterkommen wird benötigt:**
+- Präklinische oder klinische Daten, die Coffein direkt bei einer definierten Erkrankung der Nasenhöhle untersuchen
+- Detaillierte Mechanismusdaten (MOA)
+- Sicherheitsdaten aus der Fachinformation (Warnhinweise, Gegenanzeigen, Wechselwirkungen)
+- Klärung der Darreichungsform und des Applikationswegs für eine nasale Anwendung
 
-- **TxGNN-Vorhersage-Pipeline erneut ausführen** für Koffein-Citrat, um eine Kandidaten-Zielindikation zu generieren (derzeit `predicted_indications: []`)
-- **MOA aus DrugBank extrahieren** — Abfrage ID 3 gab 1 Ergebnis zurück, aber das Feld `original_moa` ist `[Data Gap]`; den DrugBank-Extraktionsschritt überprüfen
-- **Sicherheitsdaten aus TFDA-Packungsbeilage extrahieren** — Abfrage ID 4 gab 1 Ergebnis mit `result_status: success` zurück; wichtige Warnungen und Kontraindikationen wurden nicht in das Evidenzpaket eingefüllt
-- **DDI-Umfang bestätigen** — nachdem eine Zielindikation etabliert wurde, die DDI-Abfrage mit bedingungsspezifischen Arzneimittelkombinationen erneut ausführen
-- **Taiwan-Registrierungsweg bewerten** — Koffein-Citrat hat 0 TFDA-Lizenzen; wenn eine Neubewertungsindikation identifiziert wird, muss eine Registrierungsstrategie von Grund auf entwickelt werden
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a) |
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: caffeine citrate prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21489401-f2a7-47d3-897a-4b7efa04dd7a) |
+
+<!-- review:end log -->
 
 ## Haftungsausschluss
 

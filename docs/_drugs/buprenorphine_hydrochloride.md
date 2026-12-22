@@ -9,7 +9,7 @@ drugbank_id: DB00921
 monitor_inn: "Buprenorphine"
 predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal dyskinesia", "chronic tic disorder", "continuous spikes and waves during sleep", "benign shuddering attacks", "extrapyramidal and movement disease"]
 last_modified_at: 2026-12-22
-description: "Buprenorphine Hydrochloride: vorhergesagte neue Indikation Acute intermittent porphyria (Evidenzstufe L5). Ursprüngliche Indikation: Opioid-Related Disorders"
+description: "Buprenorphine Hydrochloride: vorhergesagte neue Indikation Akute intermittierende Porphyrie (acute intermittent porphyria) (Evidenzstufe L5). Ursprüngliche Indikation: Opioid-Related Disorders"
 ---
 
 # Buprenorphine Hydrochloride
@@ -34,48 +34,46 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **6**
 
 </div>
 
-## Buprenorphine Hydrochloride: Acute intermittent porphyria
+## Buprenorphine Hydrochloride: Akute intermittierende Porphyrie (acute intermittent porphyria)
 {: .text-alpha }
-
----
 
 ## Zusammenfassung in einem Satz
 
-Buprenorphin-Hydrochlorid ist ein bekannter partieller Opioid-Agonist, der klinisch zur Behandlung von Opioidabhängigkeit und Schmerzmanagement eingesetzt wird.
-Das aktuelle Evidence Pack enthält jedoch **keine von TxGNN vorhergesagten Indikationen**, und kritische Arzneistoff-Daten – einschließlich ursprünglich genehmigter Indikationen und Wirkmechanismus – fehlen in den strukturierten Datenfeldern.
-Eine vollständige Evaluierung der Arzneistoffneupositionierung **kann in diesem Stadium nicht durchgeführt werden**; dieser Bericht fasst zusammen, was verfügbar ist, und skizziert, was notwendig ist, um fortzufahren.
+Buprenorphinhydrochlorid ist ein Opioid, das in Deutschland zugelassen und im Handel ist.
+Das TxGNN-Modell sagt voraus, dass es bei **akuter intermittierender Porphyrie (acute intermittent porphyria)** wirksam sein könnte.
+Die Evidenzlage ist sehr dünn: Es gibt **keine klinischen Studien** und **eine Publikation** (ein Fallbericht von 1993 zum Anästhesiemanagement), die kein Behandlungsergebnis belegt.
 
----
+## Schnellübersicht
 
-## Schnelküberblick
-
-| Element | Inhalt |
-|---------|--------|
+| Punkt | Inhalt |
+|------|------|
 | Ursprüngliche Indikation | Opioid-Related Disorders |
+| Vorhergesagte neue Indikation | Akute intermittierende Porphyrie (acute intermittent porphyria) |
+| TxGNN-Vorhersagewert | 0.9941 |
+| Evidenzstufe | L5 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 3 von 4) |
 | Anzahl der Zulassungen | 4 (gültig: 3) |
-| Vorhergesagte neue Indikation | Acute intermittent porphyria |
-| TxGNN-Vorhersage-Score | 0.9941 |
-| Evidenzstufe | Nicht bewertbar |
-| Taiwan-Markt-Status | ✗ Nicht vermarktet |
-| Anzahl der Genehmigungen | 4 (gültig: 3) |
-| Empfohlene Entscheidung | **Abwarten** |
+| Empfohlene Entscheidung | Hold |
 
----
+## Warum ist diese Vorhersage plausibel?
 
-## Warum die Datenlücke wichtig ist
+Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Buprenorphine Hydrochloride (inoffizielle Übersetzung): „SUBLOCADE Injektionslösung enthält Buprenorphin. Buprenorphin ist ein partieller Agonist am Mu-Opioidrezeptor und ein Antagonist am Kappa-Opioidrezeptor.“ Englischer Originalwortlaut: "SUBLOCADE Injection contains buprenorphine. Buprenorphine is a partial agonist at the mu- opioid receptor and an antagonist at the kappa-opioid receptor." ([DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95), Fassung vom 2026-07-27; abgerufen am 2026-12-22). Bekannt ist, dass Buprenorphin ein partieller Agonist am µ-Opioid-Rezeptor ist und am κ-Rezeptor antagonistisch wirkt.
 
-Ohne eine von TxGNN vorhergesagte Indikation kann dieser Bericht seinen Kernzweck nicht erfüllen: zu erklären, warum sich der Wirkmechanismus eines Arzneistoffs auf ein neues Krankheitsgebiet erstrecken könnte.
+Ein klarer mechanistischer Zusammenhang zur akuten intermittierenden Porphyrie ist nicht erkennbar. Die einzige gefundene Publikation beschreibt die perioperative Narkoseführung bei einer Patientin mit dieser Erkrankung. Sie betrifft also die sichere Anwendung von Arzneimitteln bei Porphyrie und nicht einen therapeutischen Nutzen. Der sehr hohe Vorhersagewert wird durch keine klinischen oder mechanistischen Belege gestützt. Buprenorphin ist hier eher als Arzneimittel zu betrachten, dessen Anwendung bei Porphyrie sicherheitsbezogen geprüft werden muss, nicht als Therapie der Erkrankung.
 
-Das Abfragelog zeigt zwar, dass sowohl eine DrugBank-Abfrage als auch eine TFDA-Gebrauchsinformation-Abfrage jeweils **1 Ergebnis zurückgegeben haben**, was bedeutet, dass Rohdaten wahrscheinlich vorgelagert vorhanden sind. Allerdings wurden weder der Wirkmechanismus noch der genehmigte Indikationstext in die Evidence-Pack-Felder übertragen. Bis diese Felder gefüllt sind, ist mechanistische Überlegung nicht möglich.
+Da keine zitierte Studie die Erkrankung direkt als Behandlungsziel untersucht, wird die Evidenz mit L5 bewertet.
 
-> Derzeit sind detaillierte Wirkmechanismus-Daten nicht im strukturierten Evidence Pack verfügbar.
-> Basierend auf allgemeinem pharmazeutischem Wissen ist Buprenorphin-Hydrochlorid ein **partieller Agonist an μ-Opioidrezeptoren** und ein **Antagonist an κ-Opioidrezeptoren**, genehmigt in vielen Rechtsordnungen für Opioidabhängigkeit (OUD) und chronische Schmerzen.
-> Sein Potential zur Arzneistoffneupositionierung – beispielsweise bei therapieresistenter Depression oder Management des neonatalen Abstinenzsyndroms – ist ein aktives Gebiet der klinischen Forschung, aber **keine formale TxGNN-Vorhersage ist hier aufgezeichnet**, um diese Bewertung zu verankern.
+## Evidenz aus klinischen Studien
 
----
+Derzeit sind keine zugehörigen klinischen Studien registriert.
 
-## Taiwan-Marktinformationen
+## Evidenz aus der Literatur
+
+| PMID | Jahr | Typ | Fachzeitschrift | Zentrale Aussagen |
+|------|-----|------|------|---------|
+| [8301837](https://pubmed.ncbi.nlm.nih.gov/8301837/) | 1993 | Fallbericht | Masui (Japanese Journal of Anesthesiology) | Anästhesiemanagement bei einer 40-jährigen Patientin mit Verdacht auf akute intermittierende Porphyrie vor einer Operation wegen eines Ovarialtumors; betrifft die perioperative Sicherheit, keine Wirksamkeit. |
+
+## Informationen zum Markt in Deutschland
 
 <!-- licenses:begin -->
 
@@ -90,32 +88,35 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-In der Taiwan-TFDA-Datenbank wurden keine Genehmigungen gefunden. Buprenorphin-Hydrochlorid wird **derzeit nicht in Taiwan vermarktet**.
+## Sicherheitshinweise
 
----
+Bitte beachten Sie die Packungsbeilage für Sicherheitsinformationen.
 
-## Sicherheitsüberlegungen
+## Fazit und nächste Schritte
 
-Bitte beachten Sie die Gebrauchsinformation für Sicherheitsinformationen.
-
-> Hinweis: Die TFDA-Gebrauchsinformation-Abfrage gab 1 Ergebnis zurück, aber die Felder für Warnhinweise und Kontraindikationen wurden in diesem Evidence Pack nicht gefüllt. Dies ist ein Problem bei der Datenextraktion in der Pipeline und nicht eine echte Abwesenheit von Sicherheitsinformationen für diese Arzneistoffklasse.
-
----
-
-## Schlussfolgerung und nächste Schritte
-
-**Entscheidung: Abwarten**
+**Entscheidung: Hold**
 
 **Begründung:**
-Das Evidence Pack ist kritisch unvollständig in allen bewertbaren Dimensionen – keine TxGNN-Vorhersagen, keine ursprüngliche Indikation, kein Wirkmechanismus und keine Sicherheitsdaten. Die Ausstellung einer Go- oder Proceed-with-Guardrails-Empfehlung ohne diese Eingaben wäre nicht klinisch verantwortungsvoll.
+Für die vorhergesagte Indikation liegen weder klinische Studien noch Literatur zu einem therapeutischen Nutzen vor, und es gibt keinen erkennbaren mechanistischen Zusammenhang. Der hohe Vorhersagewert allein reicht nicht aus, um eine Weiterverfolgung zu rechtfertigen.
 
-**Um fortzufahren, wird Folgendes benötigt:**
+**Für eine Weiterverfolgung wäre Folgendes erforderlich:**
+- Daten zum Wirkmechanismus und eine nachvollziehbare biologische Begründung für einen Nutzen bei akuter intermittierender Porphyrie
+- Präklinische oder klinische Studien, die die Erkrankung direkt als Behandlungsziel untersuchen
+- Auswertung der Packungsbeilage (Warnhinweise und Gegenanzeigen), insbesondere zur Anwendung bei Porphyrie
+- Prüfung der Sicherheit und Verträglichkeit bei Patientinnen und Patienten mit akuter intermittierender Porphyrie
 
-- **TxGNN-Vorhersagen**: Das Modell für Buprenorphin-Hydrochlorid erneut ausführen und mindestens eine vorhergesagte Indikation mit Score und Evidenzverknüpfungen bestätigen
-- **Ursprüngliche Indikation**: Aus dem bereits abgerufenen TFDA-Gebrauchsinformation-Ergebnis extrahieren (Abfrage-ID 4, Status: Erfolg) – der Text muss in `drug.original_indications` analysiert werden
-- **Wirkmechanismus**: Aus dem bereits abgerufenen DrugBank-Ergebnis extrahieren (Abfrage-ID 3, Status: Erfolg) – `drug.original_moa` ausfüllen
-- **Sicherheitsdaten**: Wichtige Warnhinweise und Kontraindikationen aus derselben Gebrauchsinformation-Quelle analysieren – `safety.key_warnings` und `safety.contraindications` ausfüllen
-- **DDI-Daten**: Die DDI-Abfrage hat „not_found" zurückgegeben; erwägen Sie eine Abfrage einer sekundären Quelle (z. B. DrugBank-Interaktions-API oder FDA-Kennzeichnung) angesichts der klinisch signifikanten Wechselwirkungen von Buprenorphin mit ZNS-Depressiva und CYP3A4-Inhibitoren
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
+
+<!-- review:end log -->
 
 ## Haftungsausschluss
 

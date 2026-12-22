@@ -9,7 +9,7 @@ drugbank_id: DB12377
 monitor_inn: "Relebactam"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia"]
 last_modified_at: 2026-12-22
-description: "Relebactam Monohydrate: vorhergesagte neue Indikation Hyperamylasemia (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)"
+description: "Relebactam Monohydrate: vorhergesagte neue Indikation Hyperamylasämie (hyperamylasemia) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)"
 ---
 
 # Relebactam Monohydrate
@@ -34,43 +34,46 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 </div>
 
-## Relebactam Monohydrate: Hyperamylasemia
+## Relebactam Monohydrate: Hyperamylasämie (hyperamylasemia)
 {: .text-alpha }
 
-## Zusammenfassung in einem Satz
+## Zusammenfassung
 
-Relebactam-Monohydrat ist ein β-Lactamase-Inhibitor, der in Kombination mit Imipenem-Cilastatin verabreicht wird und von der FDA 2019 für schwere nosokomiale Gram-negative Bakterieninfektionen zugelassen wurde.
-Das aktuelle Evidence Pack enthält **keine TxGNN-vorhergesagten Indikationen** und Angaben zu kritischen Eingaben — Wirkmechanismus und behördliche Kennzeichnung — die erforderlich sind, um die Repurposing-Pipeline voranzutreiben.
-Ohne vorhergesagte Indikationen kann eine standardmäßige Repurposing-Bewertung nicht abgeschlossen werden; **Hold** ist die einzig vertretbare Empfehlung, bis Datenlücken geschlossen sind.
+Relebactam ist ein Beta-Laktamase-Inhibitor aus der Gruppe der Diazabicyclooctane und wird zusammen mit Imipenem/Cilastatin angewendet. Das TxGNN-Modell sagt eine mögliche Wirksamkeit bei **Hyperamylasämie (hyperamylasemia)** voraus. Dafür liegen derzeit **keine klinischen Studien** und **keine Publikationen** vor, die Vorhersage beruht allein auf dem Modell.
 
----
+## Kurzüberblick
 
-## Schnellübersicht
-
-| Element | Inhalt |
-|---------|--------|
+| Punkt | Inhalt |
+|------|------|
 | Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
+| Vorhergesagte neue Indikation | Hyperamylasämie (hyperamylasemia) |
+| TxGNN-Vorhersagewert | 0.9922 |
+| Evidenzlevel | L5 |
 | Marktstatus in Deutschland | Im Handel (gültige Zulassungen: 1 von 1) |
-| Vorhergesagte neue Indikation | Hyperamylasemia |
-| TxGNN-Vorhersagenwert | — |
-| Evidence Level | L5 |
-| Status auf dem Taiwan-Markt | ✗ Nicht vermarktet |
 | Anzahl der Zulassungen | 1 (gültig: 1) |
 | Empfohlene Entscheidung | Hold |
 
----
+## Warum ist diese Vorhersage (nicht) plausibel?
 
-## Arzneimittelhintergrund
+Laut ChEMBL (EMBL-EBI) ist für Relebactam Monohydrate folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Beta-Lactamase-SHV-1-Inhibitor; Inhibitor der bakteriellen Beta-Lactamase TEM; Beta-Lactamase-Inhibitor; Inhibitor der Carbapenem-hydrolysierenden Beta-Lactamase KPC“. Englischer Originalwortlaut: "Beta-lactamase SHV-1 inhibitor; Bacterial beta-lactamase TEM inhibitor; Beta-lactamase inhibitor; Carbapenem-hydrolyzing beta-lactamase KPC inhibitor" ([ChEMBL CHEMBL3301605 (relebactam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301605), CC BY-SA 3.0; abgerufen am 2026-12-22). Bekannt ist, dass Relebactam Beta-Laktamasen hemmt und so die antibakterielle Wirkung des Kombinationspartners Imipenem gegenüber resistenten gramnegativen Erregern wiederherstellt.
 
-Für Relebactam-Monohydrat wurde keine TxGNN-Vorhersage generiert, daher kann die standardmäßige Analyse „Warum ist diese Vorhersage sinnvoll?" nicht abgeschlossen werden. Der folgende Hintergrund wird aus veröffentlichter Literatur bereitgestellt, um zukünftige Pipeline-Durchläufe zu unterstützen.
+Ein plausibler mechanistischer Zusammenhang mit der vorhergesagten Indikation ist nicht erkennbar. Relebactam besitzt keine bekannte Pharmakologie, die die Serumamylase senken würde. Hyperamylasämie ist zudem ein Laborbefund und keine Erkrankung mit einem definierten therapeutischen Angriffspunkt. Die Vorhersage könnte daher eher ein Artefakt der Modellrepräsentation als echte Biologie widerspiegeln.
 
-Relebactam ist ein bicyclisches Piperidin-basierter Inhibitor von Serin-β-Lactamasen der Klasse A und C (einschließlich KPC-Carbapenemase und AmpC-Enzyme). Es besitzt keine intrinsische antibakterielle Aktivität; seine Funktion besteht darin, Imipenem vor enzymatischem Abbau zu schützen und dadurch die Wirksamkeit von Imipenem gegen ansonsten resistente Organismen wie KPC-produzierende *Klebsiella pneumoniae* und Imipenem-resistente *Pseudomonas aeruginosa* wiederherzustellen. Das Kombinationspräparat mit fester Dosierung (Imipenem 500 mg / Cilastatin 500 mg / Relebactam 250 mg, Handelsname RECARBRIO™, Merck) wurde im Juli 2019 von der FDA zugelassen.
+Auch die weiteren in der Vorhersageliste geführten Einträge, polyklonales Hyperviskositätssyndrom und kongenitale Analbuminämie, haben keine belegbare biologische Grundlage und keine Studiendaten. Beide sind ebenfalls dem Evidenzlevel L5 zugeordnet. Für das polyklonale Hyperviskositätssyndrom ist der Modellwert identisch mit dem der Hyperamylasämie, was auf ein unspezifisches Modellsignal hindeutet und nicht auf krankheitsspezifische Evidenz.
 
-Mechanistische MOA-Daten konnten in diesem Evidence Pack nicht abgerufen werden (DG002).
+## Klinische Evidenz
 
----
+Derzeit sind keine zugehörigen klinischen Studien registriert.
 
-## Taiwan-Marktinformationen
+## Literaturevidenz
+
+Derzeit liegt keine zugehörige Literatur vor.
+
+## Sicherheitshinweise
+
+Bitte entnehmen Sie die Sicherheitsinformationen der Packungsbeilage bzw. der Fachinformation.
+
+## Marktinformationen Deutschland
 
 <!-- licenses:begin -->
 
@@ -82,32 +85,31 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
-Relebactam-Monohydrat hat **keine von der TFDA zugelassenen Produkte** in Taiwan zum Zeitpunkt der Abfrage. Es sind keine Lizenzunterlagen oder Darreichungsformen vorhanden.
-
----
-
-## Sicherheitsaspekte
-
-Bitte beachten Sie die Packungsbeilage für Sicherheitsinformationen. Keine Warnungen, Kontraindikationen oder Arzneimittelwechselwirkungsdaten konnten aus diesem Evidence Pack abgerufen werden.
-
-> **Hinweis für Analytiker:** Die TFDA-Abfrage zur Packungsbeilage hat einen Treffer ergeben (Abfrage-ID 4, Ergebnisanzahl = 1), was darauf hindeutet, dass der Labeltext analysierbar sein könnte. Das direkte Extrahieren dieses Inhalts würde DG001 auflösen und den Sicherheitsabschnitt freigeben.
-
----
-
 ## Fazit und nächste Schritte
 
 **Entscheidung: Hold**
 
 **Begründung:**
-Die TxGNN-Pipeline hat keine vorhergesagten Indikationen generiert, da kritische Eingaben — Wirkmechanismus (DG002, Schweregrad: Hoch) und TFDA-Warnkennzeichnung (DG001, Schweregrad: Blockierend) — nicht erfolgreich aufgenommen wurden.
+Für Hyperamylasämie gibt es weder klinische Studien noch Publikationen, und ein biologisch plausibler Wirkmechanismus ist nicht erkennbar. Der hohe Modellwert allein reicht als Grundlage für eine Weiterverfolgung nicht aus (Evidenzlevel L5).
 
-**Folgende Maßnahmen sind erforderlich, um fortzufahren:**
+**Um fortzufahren, wäre Folgendes erforderlich:**
+- Daten zum Wirkmechanismus von Relebactam (z. B. aus DrugBank), um einen möglichen Bezug zur Amylase-Regulation zu prüfen
+- Auswertung der Warnhinweise und Gegenanzeigen aus der Fachinformation für ein Sicherheitsscreening
+- Prüfung, ob Hyperamylasämie als Laborbefund überhaupt ein sinnvolles therapeutisches Ziel darstellt
+- Erste präklinische oder retrospektive klinische Hinweise auf einen Effekt auf die Serumamylase
 
-1. **Auflösen von DG001 — Sicherheitskennzeichnung (Blockierend):** Die TFDA-Abfrage zur Packungsbeilage hat ein Ergebnis ergeben; analysieren Sie dieses PDF, um Warnungen, Kontraindikationen und Dosierungsinformationen zu extrahieren.
-2. **Auflösen von DG002 — MOA (Hoch):** Fragen Sie DrugBank ab (Abfrage-ID 3 ergab 1 Ergebnis), um den pharmakologischen Mechanismus zu extrahieren und in den TxGNN-Knowledge-Graph zu codieren.
-3. **TxGNN-Pipeline erneut ausführen:** Sobald MOA- und Kennzeichnungseingaben vollständig sind, `predicted_indications` neu generieren.
-4. **Verbesserung der Datenbankabfragekohärenz:** Erwägen Sie, als Plain-Text `"relebactam"` (ohne das Salzsuffix „monohydrat") in DrugBank, PubChem und klinischen Versuchsregistern abzufragen, um die Abrufquote zu maximieren.
-5. **DDI-Abfrage:** Wiederholen Sie die Arzneimittelwechselwirkungsabfrage nach Auflösung des INN-Suffix-Problems; aktuelles Ergebnis ist `not_found` mit 0 Wechselwirkungen.
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL3301605 (relebactam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301605) |
+| 2026-12-22 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL3301605 (relebactam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301605) |
+
+<!-- review:end log -->
 
 ## Haftungsausschluss
 
