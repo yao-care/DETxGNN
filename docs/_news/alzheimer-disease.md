@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 11 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 12 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (12)
+
+### [Demenz und Parkinson – an dieser Komplikation sterben viele Betroffene](https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5)
+
+2026-12-18
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5)
+
+---
 
 ### [Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Krampfadern (varicose disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krampfadern (varicose disease). 2 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Krampfadern (varicose disease). 2 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/varicose-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Krampfadern (varicose disease)?">
-<strong>Krampfadern (varicose disease)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Krampfadern (varicose disease)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

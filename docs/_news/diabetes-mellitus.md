@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Diabetes (diabetes mellitus)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Diabetes (diabetes mellitus). 5 Beiträge, 14 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Diabetes (diabetes mellitus). 5 Beiträge, 13 verwandte Arzneimittel."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Diabetes (diabetes mellitus)?">
-<strong>Diabetes (diabetes mellitus)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
+<strong>Diabetes (diabetes mellitus)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 13 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

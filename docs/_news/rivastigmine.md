@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigmine. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigmine?">
-<strong>Rivastigmine</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigmine</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (14)
+
+### [Demenz und Parkinson – an dieser Komplikation sterben viele Betroffene](https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5)
+
+---
 
 ### [Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
 

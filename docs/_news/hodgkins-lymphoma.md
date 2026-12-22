@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hodgkin-Lymphom (hodgkins lymphoma). 3 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hodgkin-Lymphom (hodgkins lymphoma). 3 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/hodgkins-lymphoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hodgkin-Lymphom (hodgkins lymphoma)?">
-<strong>Hodgkin-Lymphom (hodgkins lymphoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<strong>Hodgkin-Lymphom (hodgkins lymphoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

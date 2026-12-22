@@ -42,6 +42,86 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Doxorubicin mit de
 
 ## Verwandte Nachrichten (50)
 
+### [Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
+
+Quelle: [Börse Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5)
+
+---
+
+### [Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand - Bild der Frau](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
+
+Quelle: [Bild der Frau](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5)
+
+---
+
+### [Krebs im Blut erkennen: Was der Galleri-Test wirklich kann](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
+
+Quelle: [SRF](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5)
+
+---
+
+### [Social Media als Stütze im Kampf gegen Krebs - ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
+
+Quelle: [ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
+
+---
+
+### [Katy Karrenbauer schildert ihren Kampf gegen den Krebs](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
+
+Quelle: [1&1](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
+
+---
+
+### [Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
+
+Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+---
+
+### [Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
+
+Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
+
+---
+
+### [Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie - Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
+
+Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
+
+---
+
 ### [Biocytogen Pharmaceuticals (Beijing) Co., Ltd.: Biocytogen schließt mit PharmaEssentia eine weltweite Exklusivlizenzvereinbarung über einen vollständig humanen VHH-Antikörper ab, um die Entwicklung innovativer Medikamente in der Onkologie zu fördern](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">Onkologie</span>
@@ -169,16 +249,6 @@ Quelle: [RTL.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLU
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
 
 Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
-
----
-
-### [Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
-
-Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
 
 ---
 
@@ -469,76 +539,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
 
 Quelle: [Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
-
----
-
-### [Krebs: Sarah Kuttner zeigt ihre Chemotherapie öffentlich - AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
-
-Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
-
----
-
-### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
-
----
-
-### [Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
----
-
-### [Die Leukämie ist nur wenige Monate nach Abschluss der Behandlung zurückgekehrt. Die 16-jährige Maja braucht eine Knochenmarktransplantation - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdFZ5WHNSQ1MyYVFueG8yYy0tOW9PaHFxQlYtZkpXeV9kZ25BcFBQNzdFVkI5UWxyRjdyZkR1bVNWb0ZaMWZBRlZxVDYwUmdmNUh4M3RuRzkwa0gxbnFSbFM3LW1FMzV6bjhn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdFZ5WHNSQ1MyYVFueG8yYy0tOW9PaHFxQlYtZkpXeV9kZ25BcFBQNzdFVkI5UWxyRjdyZkR1bVNWb0ZaMWZBRlZxVDYwUmdmNUh4M3RuRzkwa0gxbnFSbFM3LW1FMzV6bjhn?oc=5)
-
----
-
-### [Wenn das Leben mutiert: Alltag mit Krebs](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk4NTAxZVM1MGh3eXp2R2R5emFwZG5lVVh0YktPWlNOM3JCQzNITkplb3cza25BMWcwRmo2RU8tRFNhZVNoZ0hQN3ZweGdNOTFQQnZtYXpoYS1mT1Vxb1lrWDRhYm9nWDFtSEhPNDBSUzB5MlFveHNYRW9wMW9YSnFPRUJHTmN4VG5WTXRwVTdGNHBaM1l1ZDdHNUdkY3JKTjA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
-
-Quelle: [SR.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk4NTAxZVM1MGh3eXp2R2R5emFwZG5lVVh0YktPWlNOM3JCQzNITkplb3cza25BMWcwRmo2RU8tRFNhZVNoZ0hQN3ZweGdNOTFQQnZtYXpoYS1mT1Vxb1lrWDRhYm9nWDFtSEhPNDBSUzB5MlFveHNYRW9wMW9YSnFPRUJHTmN4VG5WTXRwVTdGNHBaM1l1ZDdHNUdkY3JKTjA?oc=5)
-
----
-
-### [Während des abendlichen Bades bemerkten die Eltern einen Tumor. Der 3-jährige Julek kämpft gegen Nierenkrebs mit Metastasen - Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
-
----
-
-### [Die Skin Cancer Foundation reagiert auf den aktualisierten Leistungsstandard der FDA für Solarien. - The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L1)</span>
-
-Quelle: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
 
 ---
 

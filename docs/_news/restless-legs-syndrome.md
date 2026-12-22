@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Restless Legs (restless legs syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Restless Legs (restless legs syndrome). 5 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Restless Legs (restless legs syndrome). 5 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/restless-legs-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Restless Legs (restless legs syndrome)?">
-<strong>Restless Legs (restless legs syndrome)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Restless Legs (restless legs syndrome)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

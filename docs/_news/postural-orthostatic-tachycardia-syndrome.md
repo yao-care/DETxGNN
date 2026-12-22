@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu POTS (postural orthostatic tachycardia syndrome). 2 Beiträge, 4 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu POTS (postural orthostatic tachycardia syndrome). 2 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

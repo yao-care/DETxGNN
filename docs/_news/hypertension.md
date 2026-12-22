@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Bluthochdruck (hypertension)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Bluthochdruck (hypertension). 3 Beiträge, 16 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Bluthochdruck (hypertension). 3 Beiträge, 14 verwandte Arzneimittel."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bluthochdruck (hypertension)?">
-<strong>Bluthochdruck (hypertension)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 16 verwandte Arzneimittel.
+<strong>Bluthochdruck (hypertension)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

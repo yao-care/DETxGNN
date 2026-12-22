@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Hepatitis B (hepatitis b virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 4 Beiträge, 15 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 4 Beiträge, 12 verwandte Arzneimittel."
 permalink: /news/hepatitis-b-virus-infection/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis B (hepatitis b virus infection)?">
-<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 15 verwandte Arzneimittel.
+<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

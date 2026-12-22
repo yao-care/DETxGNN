@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Bewegungsstörung (extrapyramidal and movement disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Bewegungsstörung (extrapyramidal and movement disease). 1 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Bewegungsstörung (extrapyramidal and movement disease). 1 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/extrapyramidal-and-movement-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bewegungsstörung (extrapyramidal and movement disease)?">
-<strong>Bewegungsstörung (extrapyramidal and movement disease)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Bewegungsstörung (extrapyramidal and movement disease)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

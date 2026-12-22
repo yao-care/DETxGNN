@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Hepatitis C (hepatitis c virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis C (hepatitis c virus infection). 2 Beiträge, 8 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis C (hepatitis c virus infection). 2 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/hepatitis-c-virus-infection/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis C (hepatitis c virus infection)?">
-<strong>Hepatitis C (hepatitis c virus infection)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 8 verwandte Arzneimittel.
+<strong>Hepatitis C (hepatitis c virus infection)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
