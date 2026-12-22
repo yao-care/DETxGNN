@@ -11,10 +11,20 @@
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-12-01"
     },
+    "amlodipine_besilate": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 8 (gültig: 8)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
     "aspartic_acid": {
       "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-12-01"
+    },
+    "avibactam_sodium": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 2 (gültig: 2)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
     },
     "benazepril": {
       "tail": "Keine zentrale EU-Zulassung (EMA) erfasst",
@@ -26,10 +36,30 @@
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-11-19"
     },
+    "betamethasone_acetate": {
+      "tail": "Keine zentrale EU-Zulassung (EMA) erfasst",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
+    "bupropion_hydrochloride": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
+    "ceftolozane_sulfate": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
     "ciclesonide": {
       "tail": "Keine zentrale EU-Zulassung (EMA) erfasst",
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-11-19"
+    },
+    "cilastatin_sodium": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
     },
     "clomipramine": {
       "tail": "Keine zentrale EU-Zulassung (EMA) erfasst",
@@ -40,6 +70,11 @@
       "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-11-19"
+    },
+    "daunorubicin_hydrochloride": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
     },
     "elbasvir": {
       "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
@@ -76,15 +111,35 @@
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-12-01"
     },
+    "imipenem_monohydrate": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
     "itraconazole": {
       "tail": "Keine zentrale EU-Zulassung (EMA) erfasst",
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-11-19"
     },
+    "l-arginine_hydrochloride": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
+    "l-lysine_hydrochloride": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
     "meropenem": {
       "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-11-19"
+    },
+    "metformin_hydrochloride": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 19 (gültig: 19)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
     },
     "methionine": {
       "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
@@ -126,6 +181,11 @@
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-11-19"
     },
+    "relebactam_monohydrate": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
     "salmeterol": {
       "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
@@ -160,6 +220,16 @@
       "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
       "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
       "date": "2026-11-19"
+    },
+    "tipiracil_hydrochloride": {
+      "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
+    },
+    "triptorelin_acetate": {
+      "tail": "Keine zentrale EU-Zulassung (EMA) erfasst",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-22"
     },
     "tryptophan": {
       "tail": "Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)",
@@ -409,6 +479,300 @@
       "date": "2026-12-01",
       "from": "\"Tyrosine: vorhergesagte neue Indikation Cauda-equina-Syndrom (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
       "to": "\"Tyrosine: vorhergesagte neue Indikation Cauda-equina-Syndrom (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_besilate.md",
+      "date": "2026-12-21",
+      "from": "\"Amlodipine Besilate: vorhergesagte neue Indikation Hirnstamminfarkt (brain stem infarction) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Amlodipine Besilate: vorhergesagte neue Indikation Hirnstamminfarkt (brain stem infarction) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 8 (gültig: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Avibactam Sodium: vorhergesagte neue Indikation Ureter-Tuberkulose (ureter tuberculosis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Avibactam Sodium: vorhergesagte neue Indikation Ureter-Tuberkulose (ureter tuberculosis) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 2 (gültig: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/betamethasone_acetate.md",
+      "date": "2026-12-21",
+      "from": "\"Betamethasone Acetate: vorhergesagte neue Indikation Alopecia mucinosa (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Betamethasone Acetate: vorhergesagte neue Indikation Alopecia mucinosa (Evidenzstufe L5). Keine zentrale EU-Zulassung (EMA) erfasst\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Bupropion Hydrochloride: vorhergesagte neue Indikation Attention deficit-hyperactivity disorder (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Bupropion Hydrochloride: vorhergesagte neue Indikation Attention deficit-hyperactivity disorder (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-21",
+      "from": "\"Ceftolozane Sulfate: vorhergesagte neue Indikation Ureaplasma-Urethritis (Ureaplasma urethritis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Ceftolozane Sulfate: vorhergesagte neue Indikation Ureaplasma-Urethritis (Ureaplasma urethritis) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Cilastatin Sodium: vorhergesagte neue Indikation Staphylococcus-aureus-Infektion (staphylococcus aureus infection) (Evidenzstufe L4). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Cilastatin Sodium: vorhergesagte neue Indikation Staphylococcus-aureus-Infektion (staphylococcus aureus infection) (Evidenzstufe L4). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Daunorubicin Hydrochloride: vorhergesagte neue Indikation Hodgkin-Lymphom (Hodgkins lymphoma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Daunorubicin Hydrochloride: vorhergesagte neue Indikation Hodgkin-Lymphom (Hodgkins lymphoma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Imipenem Monohydrate: vorhergesagte neue Indikation diffuse Sklerodermie (diffuse scleroderma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Imipenem Monohydrate: vorhergesagte neue Indikation diffuse Sklerodermie (diffuse scleroderma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Arginine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"L-Arginine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Lysine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"L-Lysine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Metformin Hydrochloride: vorhergesagte neue Indikation Fokales-Stiff-Limb-Syndrom (focal stiff limb syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Metformin Hydrochloride: vorhergesagte neue Indikation Fokales-Stiff-Limb-Syndrom (focal stiff limb syndrome) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 19 (gültig: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Relebactam Monohydrate: vorhergesagte neue Indikation Hyperamylasemia (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Relebactam Monohydrate: vorhergesagte neue Indikation Hyperamylasemia (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tipiracil_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Tipiracil Hydrochloride: vorhergesagte neue Indikation Villöses Adenom des Zäkums (cecum villous adenoma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Tipiracil Hydrochloride: vorhergesagte neue Indikation Villöses Adenom des Zäkums (cecum villous adenoma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triptorelin_acetate.md",
+      "date": "2026-12-21",
+      "from": "\"Triptorelin Acetate: vorhergesagte neue Indikation Hypertrichose (hypertrichosis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Triptorelin Acetate: vorhergesagte neue Indikation Hypertrichose (hypertrichosis (disease)) (Evidenzstufe L5). Keine zentrale EU-Zulassung (EMA) erfasst\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_besilate.md",
+      "date": "2026-12-21",
+      "from": "\"Amlodipine Besilate: vorhergesagte neue Indikation Hirnstamminfarkt (brain stem infarction) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Amlodipine Besilate: vorhergesagte neue Indikation Hirnstamminfarkt (brain stem infarction) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 8 (gültig: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Avibactam Sodium: vorhergesagte neue Indikation Ureter-Tuberkulose (ureter tuberculosis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Avibactam Sodium: vorhergesagte neue Indikation Ureter-Tuberkulose (ureter tuberculosis) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 2 (gültig: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/betamethasone_acetate.md",
+      "date": "2026-12-21",
+      "from": "\"Betamethasone Acetate: vorhergesagte neue Indikation Alopecia mucinosa (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Betamethasone Acetate: vorhergesagte neue Indikation Alopecia mucinosa (Evidenzstufe L5). Keine zentrale EU-Zulassung (EMA) erfasst\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Bupropion Hydrochloride: vorhergesagte neue Indikation Attention deficit-hyperactivity disorder (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Bupropion Hydrochloride: vorhergesagte neue Indikation Attention deficit-hyperactivity disorder (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-21",
+      "from": "\"Ceftolozane Sulfate: vorhergesagte neue Indikation Ureaplasma-Urethritis (Ureaplasma urethritis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Ceftolozane Sulfate: vorhergesagte neue Indikation Ureaplasma-Urethritis (Ureaplasma urethritis) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Cilastatin Sodium: vorhergesagte neue Indikation Staphylococcus-aureus-Infektion (staphylococcus aureus infection) (Evidenzstufe L4). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Cilastatin Sodium: vorhergesagte neue Indikation Staphylococcus-aureus-Infektion (staphylococcus aureus infection) (Evidenzstufe L4). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Daunorubicin Hydrochloride: vorhergesagte neue Indikation Hodgkin-Lymphom (Hodgkins lymphoma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Daunorubicin Hydrochloride: vorhergesagte neue Indikation Hodgkin-Lymphom (Hodgkins lymphoma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Imipenem Monohydrate: vorhergesagte neue Indikation diffuse Sklerodermie (diffuse scleroderma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Imipenem Monohydrate: vorhergesagte neue Indikation diffuse Sklerodermie (diffuse scleroderma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Arginine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"L-Arginine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Lysine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"L-Lysine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Metformin Hydrochloride: vorhergesagte neue Indikation Fokales-Stiff-Limb-Syndrom (focal stiff limb syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Metformin Hydrochloride: vorhergesagte neue Indikation Fokales-Stiff-Limb-Syndrom (focal stiff limb syndrome) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 19 (gültig: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Relebactam Monohydrate: vorhergesagte neue Indikation Hyperamylasemia (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Relebactam Monohydrate: vorhergesagte neue Indikation Hyperamylasemia (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tipiracil_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Tipiracil Hydrochloride: vorhergesagte neue Indikation Villöses Adenom des Zäkums (cecum villous adenoma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Tipiracil Hydrochloride: vorhergesagte neue Indikation Villöses Adenom des Zäkums (cecum villous adenoma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triptorelin_acetate.md",
+      "date": "2026-12-21",
+      "from": "\"Triptorelin Acetate: vorhergesagte neue Indikation Hypertrichose (hypertrichosis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Triptorelin Acetate: vorhergesagte neue Indikation Hypertrichose (hypertrichosis (disease)) (Evidenzstufe L5). Keine zentrale EU-Zulassung (EMA) erfasst\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_besilate.md",
+      "date": "2026-12-22",
+      "from": "\"Amlodipine Besilate: vorhergesagte neue Indikation Hirnstamminfarkt (brain stem infarction) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Amlodipine Besilate: vorhergesagte neue Indikation Hirnstamminfarkt (brain stem infarction) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 8 (gültig: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: vorhergesagte neue Indikation Ureter-Tuberkulose (ureter tuberculosis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Avibactam Sodium: vorhergesagte neue Indikation Ureter-Tuberkulose (ureter tuberculosis) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 2 (gültig: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/betamethasone_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Betamethasone Acetate: vorhergesagte neue Indikation Alopecia mucinosa (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Betamethasone Acetate: vorhergesagte neue Indikation Alopecia mucinosa (Evidenzstufe L5). Keine zentrale EU-Zulassung (EMA) erfasst\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Bupropion Hydrochloride: vorhergesagte neue Indikation Attention deficit-hyperactivity disorder (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Bupropion Hydrochloride: vorhergesagte neue Indikation Attention deficit-hyperactivity disorder (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: vorhergesagte neue Indikation Ureaplasma-Urethritis (Ureaplasma urethritis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Ceftolozane Sulfate: vorhergesagte neue Indikation Ureaplasma-Urethritis (Ureaplasma urethritis) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: vorhergesagte neue Indikation Staphylococcus-aureus-Infektion (staphylococcus aureus infection) (Evidenzstufe L4). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Cilastatin Sodium: vorhergesagte neue Indikation Staphylococcus-aureus-Infektion (staphylococcus aureus infection) (Evidenzstufe L4). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Daunorubicin Hydrochloride: vorhergesagte neue Indikation Hodgkin-Lymphom (Hodgkins lymphoma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Daunorubicin Hydrochloride: vorhergesagte neue Indikation Hodgkin-Lymphom (Hodgkins lymphoma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Imipenem Monohydrate: vorhergesagte neue Indikation diffuse Sklerodermie (diffuse scleroderma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Imipenem Monohydrate: vorhergesagte neue Indikation diffuse Sklerodermie (diffuse scleroderma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"L-Arginine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"L-Arginine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"L-Lysine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"L-Lysine Hydrochloride: vorhergesagte neue Indikation Gastroparese (gastroparesis (disease)) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: vorhergesagte neue Indikation Fokales-Stiff-Limb-Syndrom (focal stiff limb syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Metformin Hydrochloride: vorhergesagte neue Indikation Fokales-Stiff-Limb-Syndrom (focal stiff limb syndrome) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 19 (gültig: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: vorhergesagte neue Indikation Hyperamylasemia (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Relebactam Monohydrate: vorhergesagte neue Indikation Hyperamylasemia (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tipiracil_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Tipiracil Hydrochloride: vorhergesagte neue Indikation Villöses Adenom des Zäkums (cecum villous adenoma) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Tipiracil Hydrochloride: vorhergesagte neue Indikation Villöses Adenom des Zäkums (cecum villous adenoma) (Evidenzstufe L5). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triptorelin_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Triptorelin Acetate: vorhergesagte neue Indikation Hypertrichose (hypertrichosis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Triptorelin Acetate: vorhergesagte neue Indikation Hypertrichose (hypertrichosis (disease)) (Evidenzstufe L5). Keine zentrale EU-Zulassung (EMA) erfasst\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

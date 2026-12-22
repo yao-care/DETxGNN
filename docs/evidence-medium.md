@@ -3,7 +3,7 @@ layout: default
 title: Mittlere Evidenz (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "42 Arzneimittel mit Evidenzstufe L3–L4 auf dieser Website (Deutschland), z. B. Abatacept, Brentuximab Vedotin, Carprofen, jeweils mit wichtigster vorhergesagter Indikation, zentrale EU-Zulassungen (EMA) und Prüfprotokoll."
+description: "44 Arzneimittel mit Evidenzstufe L3–L4 auf dieser Website (Deutschland), z. B. Abatacept, Brentuximab Vedotin, Carprofen, jeweils mit wichtigster vorhergesagter Indikation, zentrale EU-Zulassungen (EMA) und Prüfprotokoll."
 ---
 
 # Mittlere Evidenz (L3-L4)

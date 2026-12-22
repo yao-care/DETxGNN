@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "abdominal ectopic pregnancy": {
       "terms": [
@@ -30,6 +30,14 @@
       "sources": {
         "Aknekeloid": "llm",
         "Acne keloidalis nuchae": "llm"
+      }
+    },
+    "acromesomelic dysplasia, campailla martinelli type": {
+      "terms": [
+        "Akromesomele Dysplasie Typ Campailla-Martinelli"
+      ],
+      "sources": {
+        "Akromesomele Dysplasie Typ Campailla-Martinelli": "page"
       }
     },
     "acute female pelvic peritonitis": {
@@ -292,6 +300,18 @@
         "Angststörungen": "llm"
       }
     },
+    "appendicitis": {
+      "terms": [
+        "Blinddarmentzündung",
+        "Appendizitis",
+        "Wurmfortsatzentzündung"
+      ],
+      "sources": {
+        "Blinddarmentzündung": "llm",
+        "Appendizitis": "llm",
+        "Wurmfortsatzentzündung": "llm"
+      }
+    },
     "aqueous misdirection": {
       "terms": [
         "malignes Glaukom"
@@ -468,10 +488,12 @@
     },
     "benign paroxysmal torticollis of infancy": {
       "terms": [
-        "Benigne paroxysmale Tortikollis des Säuglingsalters"
+        "Benigne paroxysmale Tortikollis des Säuglingsalters",
+        "Benigner paroxysmaler Torticollis des Säuglingsalters"
       ],
       "sources": {
-        "Benigne paroxysmale Tortikollis des Säuglingsalters": "page"
+        "Benigne paroxysmale Tortikollis des Säuglingsalters": "page",
+        "Benigner paroxysmaler Torticollis des Säuglingsalters": "page"
       }
     },
     "beta-ketothiolase deficiency": {
@@ -668,10 +690,12 @@
     },
     "cecum villous adenoma": {
       "terms": [
-        "Zäkum-Zottenadenom"
+        "Zäkum-Zottenadenom",
+        "Villöses Adenom des Zäkums"
       ],
       "sources": {
-        "Zäkum-Zottenadenom": "page"
+        "Zäkum-Zottenadenom": "page",
+        "Villöses Adenom des Zäkums": "page"
       }
     },
     "celiac trunk compression syndrome": {
@@ -1086,6 +1110,16 @@
         "Cystinose": "llm"
       }
     },
+    "cystitis": {
+      "terms": [
+        "Harnblasenentzündung",
+        "Zystitis"
+      ],
+      "sources": {
+        "Harnblasenentzündung": "llm",
+        "Zystitis": "llm"
+      }
+    },
     "cytomegalovirus infection": {
       "terms": [
         "Zytomegalie",
@@ -1164,7 +1198,12 @@
         "bronchial neoplasm",
         "obsolete hypertelorism",
         "amyloidosis",
-        "vulvar melanoma"
+        "vulvar melanoma",
+        "duodenal ulcer",
+        "insomnia",
+        "acne",
+        "urinary tract infection",
+        "hypertrichosis"
       ],
       "sources": {
         "transient ischemic attack": "page",
@@ -1187,7 +1226,12 @@
         "bronchial neoplasm": "page",
         "obsolete hypertelorism": "page",
         "amyloidosis": "page",
-        "vulvar melanoma": "page"
+        "vulvar melanoma": "page",
+        "duodenal ulcer": "page",
+        "insomnia": "page",
+        "acne": "page",
+        "urinary tract infection": "page",
+        "hypertrichosis": "page"
       }
     },
     "distal 17p13.3 microdeletion syndrome": {
@@ -1196,6 +1240,14 @@
       ],
       "sources": {
         "Miller-Dieker-Syndrom": "llm"
+      }
+    },
+    "distal myopathy, tateyama type": {
+      "terms": [
+        "Distale Myopathie vom Typ Tateyama"
+      ],
+      "sources": {
+        "Distale Myopathie vom Typ Tateyama": "page"
       }
     },
     "drug-induced osteoporosis": {
@@ -1467,13 +1519,15 @@
         "Faciodigitogenitales Syndrom",
         "Faziodigitogenitales Syndrom",
         "Aarskog-Syndrom",
-        "Aarskog-Scott-Syndrom"
+        "Aarskog-Scott-Syndrom",
+        "Fazio-digito-genitales Syndrom"
       ],
       "sources": {
         "Faciodigitogenitales Syndrom": "page",
         "Faziodigitogenitales Syndrom": "page",
         "Aarskog-Syndrom": "llm",
-        "Aarskog-Scott-Syndrom": "llm"
+        "Aarskog-Scott-Syndrom": "llm",
+        "Fazio-digito-genitales Syndrom": "page"
       }
     },
     "factor xi deficiency": {
@@ -1551,13 +1605,15 @@
         "Feline erworbene Immunschwäche",
         "Katzen-Aids",
         "FIV-Infektion",
-        "Felines Immunschwächevirus"
+        "Felines Immunschwächevirus",
+        "Felines erworbenes Immundefizienzsyndrom"
       ],
       "sources": {
         "Feline erworbene Immunschwäche": "page",
         "Katzen-Aids": "llm",
         "FIV-Infektion": "llm",
-        "Felines Immunschwächevirus": "llm"
+        "Felines Immunschwächevirus": "llm",
+        "Felines erworbenes Immundefizienzsyndrom": "page"
       }
     },
     "female breast carcinoma": {
@@ -1624,10 +1680,12 @@
     },
     "focal stiff limb syndrome": {
       "terms": [
-        "fokalem Stiff-Limb-Syndrom"
+        "fokalem Stiff-Limb-Syndrom",
+        "Fokales-Stiff-Limb-Syndrom"
       ],
       "sources": {
-        "fokalem Stiff-Limb-Syndrom": "page"
+        "fokalem Stiff-Limb-Syndrom": "page",
+        "Fokales-Stiff-Limb-Syndrom": "page"
       }
     },
     "follicular lymphoma": {
@@ -2248,6 +2306,20 @@
         "Bovines Herpesvirus 1": "llm"
       }
     },
+    "infectious meningitis": {
+      "terms": [
+        "infektiöse Meningitis",
+        "bakterielle Meningitis",
+        "virale Meningitis",
+        "eitrige Hirnhautentzündung"
+      ],
+      "sources": {
+        "infektiöse Meningitis": "llm",
+        "bakterielle Meningitis": "llm",
+        "virale Meningitis": "llm",
+        "eitrige Hirnhautentzündung": "llm"
+      }
+    },
     "infectious mononucleosis": {
       "terms": [
         "Pfeiffersches Drüsenfieber",
@@ -2688,6 +2760,16 @@
         "Medulloblastom mit ausgeprägter Nodularität": "page"
       }
     },
+    "megaloblastic anemia": {
+      "terms": [
+        "Megaloblastäre Anämie",
+        "Megaloblastenanämie"
+      ],
+      "sources": {
+        "Megaloblastäre Anämie": "page",
+        "Megaloblastenanämie": "llm"
+      }
+    },
     "melanoma": {
       "terms": [
         "Melanom",
@@ -2698,6 +2780,20 @@
         "Melanom": "llm",
         "schwarzer Hautkrebs": "llm",
         "malignes Melanom": "llm"
+      }
+    },
+    "meningococcal infection": {
+      "terms": [
+        "Meningokokken",
+        "Meningokokken-Infektion",
+        "Meningokokken-Erkrankung",
+        "Meningokokken-Meningitis"
+      ],
+      "sources": {
+        "Meningokokken": "llm",
+        "Meningokokken-Infektion": "llm",
+        "Meningokokken-Erkrankung": "llm",
+        "Meningokokken-Meningitis": "llm"
       }
     },
     "meningococcemia": {
@@ -2996,10 +3092,12 @@
     },
     "nephrogenic syndrome of inappropriate antidiuresis": {
       "terms": [
-        "nephrogenem Syndrom der inadäquaten Antidiurese"
+        "nephrogenem Syndrom der inadäquaten Antidiurese",
+        "Nephrogenes Syndrom der inadäquaten Antidiurese"
       ],
       "sources": {
-        "nephrogenem Syndrom der inadäquaten Antidiurese": "page"
+        "nephrogenem Syndrom der inadäquaten Antidiurese": "page",
+        "Nephrogenes Syndrom der inadäquaten Antidiurese": "page"
       }
     },
     "nephrotic syndrome": {
@@ -3130,6 +3228,18 @@
       ],
       "sources": {
         "familiäre kombinierte Hyperlipidämie": "llm"
+      }
+    },
+    "obsolete vitamin d deficiency": {
+      "terms": [
+        "Vitamin-D-Mangel",
+        "Vitamin-D-Defizit",
+        "Vitamin-D-Unterversorgung"
+      ],
+      "sources": {
+        "Vitamin-D-Mangel": "llm",
+        "Vitamin-D-Defizit": "llm",
+        "Vitamin-D-Unterversorgung": "llm"
       }
     },
     "obstructive lung disease": {
@@ -3300,6 +3410,14 @@
         "Paratyphus": "page"
       }
     },
+    "paroxysmal nocturnal hemoglobinuria": {
+      "terms": [
+        "Paroxysmale nächtliche Hämoglobinurie"
+      ],
+      "sources": {
+        "Paroxysmale nächtliche Hämoglobinurie": "llm"
+      }
+    },
     "pediatric systemic lupus erythematosus": {
       "terms": [
         "juveniler systemischer Lupus erythematodes",
@@ -3346,6 +3464,14 @@
       ],
       "sources": {
         "Schwannom": "llm"
+      }
+    },
+    "peritonitis": {
+      "terms": [
+        "Bauchfellentzündung"
+      ],
+      "sources": {
+        "Bauchfellentzündung": "llm"
       }
     },
     "persistent fetal circulation syndrome": {
@@ -3414,6 +3540,14 @@
       "sources": {
         "Storage-Pool-Defekt": "llm",
         "Storage-Pool-Erkrankung": "llm"
+      }
+    },
+    "pleural adenomatoid tumor": {
+      "terms": [
+        "Adenomatoider Tumor der Pleura"
+      ],
+      "sources": {
+        "Adenomatoider Tumor der Pleura": "page"
       }
     },
     "pleural biphasic mesothelioma": {
@@ -3978,6 +4112,14 @@
         "Retikuläre Dysgenesie": "llm"
       }
     },
+    "retinal dystrophy with or without extraocular anomalies": {
+      "terms": [
+        "Retinadystrophie mit oder ohne extraokulare Anomalien"
+      ],
+      "sources": {
+        "Retinadystrophie mit oder ohne extraokulare Anomalien": "page"
+      }
+    },
     "retinitis": {
       "terms": [
         "Netzhautentzündung"
@@ -4172,6 +4314,20 @@
         "Schwere nichtproliferative diabetische Retinopathie": "page"
       }
     },
+    "sickle cell disease and related diseases": {
+      "terms": [
+        "Sichelzellkrankheit",
+        "Sichelzellanämie",
+        "Sichelzellenanämie",
+        "Sichelzellerkrankung"
+      ],
+      "sources": {
+        "Sichelzellkrankheit": "llm",
+        "Sichelzellanämie": "llm",
+        "Sichelzellenanämie": "llm",
+        "Sichelzellerkrankung": "llm"
+      }
+    },
     "sickle cell-beta-thalassemia disease syndrome": {
       "terms": [
         "Sichelzell-Beta-Thalassämie"
@@ -4191,11 +4347,13 @@
     "simian immunodeficiency virus infection": {
       "terms": [
         "Simian-Immundefizienzvirus-Infektion",
-        "SIV-Infektion"
+        "SIV-Infektion",
+        "Infektion mit dem Simianen Immundefizienzvirus"
       ],
       "sources": {
         "Simian-Immundefizienzvirus-Infektion": "page",
-        "SIV-Infektion": "llm"
+        "SIV-Infektion": "llm",
+        "Infektion mit dem Simianen Immundefizienzvirus": "page"
       }
     },
     "sinusitis": {
@@ -4537,13 +4695,11 @@
     "urinary tract infection": {
       "terms": [
         "Harnwegsinfektion",
-        "Harnwegsinfekt",
-        "Blasenentzündung"
+        "Harnwegsinfekt"
       ],
       "sources": {
         "Harnwegsinfektion": "page",
-        "Harnwegsinfekt": "llm",
-        "Blasenentzündung": "llm"
+        "Harnwegsinfekt": "llm"
       }
     },
     "urogenital tuberculosis": {
@@ -4552,6 +4708,14 @@
       ],
       "sources": {
         "Urogenitaltuberkulose": "llm"
+      }
+    },
+    "uterine corpus perivascular epithelioid cell tumor": {
+      "terms": [
+        "Perivaskulärer epitheloidzelliger Tumor des Uteruskorpus"
+      ],
+      "sources": {
+        "Perivaskulärer epitheloidzelliger Tumor des Uteruskorpus": "page"
       }
     },
     "uterine ligament adenocarcinoma": {
@@ -4788,6 +4952,9 @@
     "coronary artery disease": {
       "KHK": "長度不在 4～60 字或超過 6 個詞"
     },
+    "cystitis": {
+      "Blasenentzündung": "同一個詞指到 2 個預測病名（['cystitis', 'urinary tract infection']）"
+    },
     "dentinogenesis imperfecta": {
       "Dentinogenesis imperfecta": "跟英文標準名相同（已是比對鍵）"
     },
@@ -4914,11 +5081,17 @@
     "paratenonitis": {
       "Paratenonitis": "跟英文標準名相同（已是比對鍵）"
     },
+    "paroxysmal nocturnal hemoglobinuria": {
+      "PNH": "長度不在 4～60 字或超過 6 個詞"
+    },
     "peliosis hepatis": {
       "Peliosis hepatis": "跟英文標準名相同（已是比對鍵）"
     },
     "peptic ulcer disease": {
       "Zwölffingerdarmgeschwür": "同一個詞指到 2 個預測病名（['duodenal ulcer', 'peptic ulcer disease']）"
+    },
+    "peritonitis": {
+      "Peritonitis": "跟英文標準名相同（已是比對鍵）"
     },
     "phobic disorder": {
       "Angststörung": "同一個詞指到 2 個預測病名（['anxiety disorder', 'phobic disorder']）"
@@ -4993,6 +5166,9 @@
     },
     "tinea corporis": {
       "Tinea corporis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "urinary tract infection": {
+      "Blasenentzündung": "同一個詞指到 2 個預測病名（['cystitis', 'urinary tract infection']）"
     },
     "venous thromboembolism": {
       "VTE": "長度不在 4～60 字或超過 6 個詞"
@@ -5878,6 +6054,21 @@
     "x-linked severe congenital neutropenia": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
     "xeroderma pigmentosum": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "appendicitis": "2026-12-21",
+    "cystitis": "2026-12-21",
+    "eosinophilic angiocentric fibrosis": "2026-12-21",
+    "igg4-related mediastinitis": "2026-12-21",
+    "igg4-related mesenteritis": "2026-12-21",
+    "igg4-related pachymeningitis": "2026-12-21",
+    "igg4-related retroperitoneal fibrosis": "2026-12-21",
+    "infectious meningitis": "2026-12-21",
+    "megaloblastic anemia": "2026-12-21",
+    "meningococcal infection": "2026-12-21",
+    "non-infectious meningitis": "2026-12-21",
+    "obsolete vitamin d deficiency": "2026-12-21",
+    "paroxysmal nocturnal hemoglobinuria": "2026-12-21",
+    "peritonitis": "2026-12-21",
+    "sickle cell disease and related diseases": "2026-12-21"
   }
 }

@@ -1,38 +1,38 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 469,
+ "drugs_total": 558,
  "level_counts": {
-  "L1": 10,
-  "L2": 19,
+  "L1": 13,
+  "L2": 21,
   "L3": 18,
-  "L4": 24,
-  "L5": 386
+  "L4": 26,
+  "L5": 465
  },
- "level_na": 12,
- "public_pages": 469,
+ "level_na": 15,
+ "public_pages": 558,
  "licence_snapshot": "de_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 446,
-  "drugs_with_current": 439,
+  "drugs_with_data": 528,
+  "drugs_with_current": 521,
   "drugs_none_current": 7,
-  "drugs_without_data": 23,
+  "drugs_without_data": 30,
   "drugs_partial": 0,
-  "items_total": 993,
-  "items_current": 961
+  "items_total": 1220,
+  "items_current": 1182
  },
  "reviews": {
-  "records": 1102,
-  "pages": 453,
-  "public_pages_with_records": 448,
+  "records": 1242,
+  "pages": 527,
+  "public_pages_with_records": 523,
   "by_action": {
    "annotate": 10,
    "correct": 679,
-   "mechanism": 413
+   "mechanism": 553
   }
  },
  "fhir": {
-  "medication_knowledge": 469,
-  "clinical_use_definition": 2729
+  "medication_knowledge": 481,
+  "clinical_use_definition": 2804
  },
  "top_licensed": [
   {
@@ -43,6 +43,15 @@
    "lv": 19,
    "r": 1,
    "i": "Fokales Stiff-Limb-Syndrom"
+  },
+  {
+   "t": "Metformin Hydrochloride",
+   "u": "/drugs/metformin-hydrochloride/",
+   "l": "L5",
+   "lt": 19,
+   "lv": 19,
+   "r": 2,
+   "i": "Fokales-Stiff-Limb-Syndrom"
   },
   {
    "t": "Emtricitabine",
@@ -63,6 +72,15 @@
    "i": "migraine with brainstem aura"
   },
   {
+   "t": "Clopidogrel Hydrochloride",
+   "u": "/drugs/clopidogrel-hydrochloride/",
+   "l": "L5",
+   "lt": 16,
+   "lv": 16,
+   "r": 2,
+   "i": "Migräne mit Hirnstammaura"
+  },
+  {
    "t": "Aflibercept",
    "u": "/drugs/aflibercept/",
    "l": "L5",
@@ -81,31 +99,13 @@
    "i": "simian immunodeficiency virus infection"
   },
   {
-   "t": "Pegfilgrastim",
-   "u": "/drugs/pegfilgrastim/",
-   "l": "L5",
-   "lt": 13,
-   "lv": 13,
-   "r": 3,
-   "i": "Schwere nichtproliferative diabetische Retinopathie"
-  },
-  {
-   "t": "Ustekinumab",
-   "u": "/drugs/ustekinumab/",
-   "l": "L2",
-   "lt": 13,
-   "lv": 12,
-   "r": 4,
-   "i": "dermatitis"
-  },
-  {
-   "t": "Adalimumab",
-   "u": "/drugs/adalimumab/",
-   "l": "L5",
-   "lt": 11,
-   "lv": 11,
+   "t": "Tenofovir Disoproxil Maleate",
+   "u": "/drugs/tenofovir-disoproxil-maleate/",
+   "l": "L4",
+   "lt": 14,
+   "lv": 14,
    "r": 2,
-   "i": "Hypermobilität des Steißbeins"
+   "i": "Infektion mit dem Simianen Immundefizienzvirus"
   }
  ],
  "no_current": [
@@ -436,29 +436,29 @@
   }
  ],
  "files": {
-  "search_index": 469,
-  "drugs_json": 469
+  "search_index": 558,
+  "drugs_json": 558
  },
  "by_level": {
   "L1": {
-   "n": 10,
-   "current": 9
+   "n": 13,
+   "current": 12
   },
   "L2": {
-   "n": 19,
-   "current": 17
+   "n": 21,
+   "current": 18
   },
   "L3": {
    "n": 18,
    "current": 14
   },
   "L4": {
-   "n": 24,
-   "current": 21
+   "n": 26,
+   "current": 23
   },
   "L5": {
-   "n": 386,
-   "current": 367
+   "n": 465,
+   "current": 440
   }
  },
  "cross": {

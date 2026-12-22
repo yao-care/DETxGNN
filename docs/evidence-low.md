@@ -3,7 +3,7 @@ layout: default
 title: Nur Modellvorhersage (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "386 Arzneimittel mit Evidenzstufe L5 auf dieser Website (Deutschland), z. B. Denosumab, Metformin, Emtricitabine, jeweils mit wichtigster vorhergesagter Indikation, zentrale EU-Zulassungen (EMA) und Prüfprotokoll."
+description: "465 Arzneimittel mit Evidenzstufe L5 auf dieser Website (Deutschland), z. B. Denosumab, Metformin, Metformin Hydrochloride, jeweils mit wichtigster vorhergesagter Indikation, zentrale EU-Zulassungen (EMA) und Prüfprotokoll."
 ---
 
 # Nur Modellvorhersage (L5)

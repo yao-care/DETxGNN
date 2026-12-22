@@ -1,0 +1,23 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "db03902-beta-thalassemia-with-other-manifestations",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/db03902"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "beta-thalassemia with other manifestations"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://detxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}
