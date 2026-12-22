@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vortioxetine?">
-<strong>Vortioxetine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Vortioxetine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vortioxetine mit d
 <p><a href="{{ '/drugs/vortioxetine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [KHK plus Depression: Psychologische Online-Intervention verspricht Hilfe](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkpsbktvVGdGWjFYaExMQzE1NGZ5S0NrNl9HaEo4VElwcVdVUldiU2s2RzU1bEU3OHY0YTVnSmpiLWhEM3dmRkotN1RBdmxzZlh6MzFEZ3dSM0FpLW5ndXFXVTdMN2pCaFBvaEJQQk15UVJqZFpocUNyVFNoTzh0bkkwWGtyQVlqZmJJcUpZNmJ1M1pRTGk5dm5VcFdjY0xETWNYQ1dRbjU2TU5HQ195Wm1fZ0xEcnptRzMtbDI0OGhiMmtaWGpYLU5ZWmN1Umx6elNEY0YzZlpWVFJTZ0M2enduclJqN3FNeWx2MGJn?oc=5)
 
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vortioxetine mit d
 <span class="news-basis">Bezug: “depression” → ursprüngliche Indikation</span>
 
 Quelle: [springermedizin.de](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkpsbktvVGdGWjFYaExMQzE1NGZ5S0NrNl9HaEo4VElwcVdVUldiU2s2RzU1bEU3OHY0YTVnSmpiLWhEM3dmRkotN1RBdmxzZlh6MzFEZ3dSM0FpLW5ndXFXVTdMN2pCaFBvaEJQQk15UVJqZFpocUNyVFNoTzh0bkkwWGtyQVlqZmJJcUpZNmJ1M1pRTGk5dm5VcFdjY0xETWNYQ1dRbjU2TU5HQ195Wm1fZ0xEcnptRzMtbDI0OGhiMmtaWGpYLU5ZWmN1Umx6elNEY0YzZlpWVFJTZ0M2enduclJqN3FNeWx2MGJn?oc=5)
+
+---
+
+### [Fisch und Depression: Was eine US-Studie zur Ernährung zeigt - Around Prague](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnZZMU1UQTI1encteHhwcVdjR2liUGI2cUh2QmFvcWNmSGRZODJFNHZEcUdzN0lYb2hwQ2owd0VfRTNhc1JKUjZ6QlMxSFRZS1d1RUxUNzdBZWhFVTVBclVtTXBQcVRLd3hOeTUxMm1xYkhCTjVRMXlCQjI2Y1VnQXE0Z0E0dUJUckoyTUMtZlNQeUx4VDIxRGJYQmVpVmp0dC1vRlNiY2NlTnR1eHhz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Bezug: “depression” → ursprüngliche Indikation</span>
+
+Quelle: [Around Prague](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnZZMU1UQTI1encteHhwcVdjR2liUGI2cUh2QmFvcWNmSGRZODJFNHZEcUdzN0lYb2hwQ2owd0VfRTNhc1JKUjZ6QlMxSFRZS1d1RUxUNzdBZWhFVTVBclVtTXBQcVRLd3hOeTUxMm1xYkhCTjVRMXlCQjI2Y1VnQXE0Z0E0dUJUckoyTUMtZlNQeUx4VDIxRGJYQmVpVmp0dC1vRlNiY2NlTnR1eHhz?oc=5)
 
 ---
 

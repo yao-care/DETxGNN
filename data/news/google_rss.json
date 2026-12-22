@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T15:54:50.263949+00:00",
+  "fetched_at": "2026-12-22T17:13:03.119750+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -34,16 +34,6 @@
       }
     },
     {
-      "id": "47799fe7b4ec",
-      "title": "Arztpraxen über Weihnachten geschlossen? So hilft die Videosprechstunde - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2NDcUxDNjI5SE9Fcm1WQUl6VTFXOGEycDZTQVNEYU1RWkljbVNUMzk1NF9VYlhIQl9OOFpwb19Cb1RXX2ZSYkRJb1JXQWlUOEZuQVRmeUQ4ZXFmNzYwQzVZNEVNUlYyMUFUclFodDBOQVctZ3plZzVfWlJudG5YOEdYdm1nZVRTUkt0ekRRc3ZnR3ltRHh2ZkJpSy14d3VoV2hzbllzVVpLcDQ?oc=5",
-      "published": "2026-12-22T08:37:52+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "4cfffe728586",
       "title": "Bayer zieht Medikament Kerendia vom deutschen Markt zurück – 21 000 Patienten betroffen - Gesundheit - SZ.de - SZ.de",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlVxdVRWZ0pkdmRzSGxzOEtpWEdlUGU3YmdKV1lYZGtxdkdCOERrWHA4VExTLTBLbTZNNHZSdHVFWVktZ2dXOTNmWkVVdl9SaTVkcGlZVTZhb1E1R2pTaEM3Z3BDM08zRmtGNUlIX3JVU09WRUEyMDZLSFJqUGJaRjhnUVlBYU52Zm9IQlBORVYzUkd4RHVTZFE4VVBaWjFa?oc=5",
@@ -54,8 +44,18 @@
       }
     },
     {
-      "id": "3434cb6a20d2",
-      "title": "KORREKTUR EU-Pharmapaket tritt in Kraft: BPI fordert zügige Umsetzung ohne deutsche Sonderpflichten - Presseportal",
+      "id": "47799fe7b4ec",
+      "title": "Arztpraxen über Weihnachten geschlossen? So hilft die Videosprechstunde - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2NDcUxDNjI5SE9Fcm1WQUl6VTFXOGEycDZTQVNEYU1RWkljbVNUMzk1NF9VYlhIQl9OOFpwb19Cb1RXX2ZSYkRJb1JXQWlUOEZuQVRmeUQ4ZXFmNzYwQzVZNEVNUlYyMUFUclFodDBOQVctZ3plZzVfWlJudG5YOEdYdm1nZVRTUkt0ekRRc3ZnR3ltRHh2ZkJpSy14d3VoV2hzbllzVVpLcDQ?oc=5",
+      "published": "2026-12-22T08:37:52+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "0315c78ce663",
+      "title": "EU-Pharmapaket tritt in Kraft: BPI fordert zügige Umsetzung ohne deutsche Sonderpflichten - Presseportal",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40azhNa09JZ01YRjh3NHBUeHplUVlMZGw2em83WjBEMy1jdjZlQU1ydkNTM1JVVnFjNUV4ZFFkNGdJLW11OEFvYzk1dHYybTFGbmk2NE1YQQ?oc=5",
       "published": "2026-12-22T11:34:48+00:00",
       "source": {
@@ -91,6 +91,16 @@
       "source": {
         "name": "WirtschaftsWoche",
         "url": "https://www.wiwo.de"
+      }
+    },
+    {
+      "id": "d744c8f97687",
+      "title": "Gesundheitsminister Linnemann beauftragt Rechtsgutachten - gesundheit adhoc",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNODJDNVBQd3BDU0hkaHJiMDVZd2JJLVJXVUllcGhVb1ltbEJEY1dzUFpoWmtMc2h5ME9QYmsteWFMa2JVUHh5bElDNUh4Qk50Zkhvc21fUG43MnNqZEs3TDFJeEpxblI5V1JYRDVMQnNPbklkVVNldHJtUEh3U2J0NjI3dkZ4enJnbm9ZOUI4eE8tWlk?oc=5",
+      "published": "2026-12-22T09:51:17+00:00",
+      "source": {
+        "name": "gesundheit adhoc",
+        "url": "https://www.gesundheit-adhoc.de"
       }
     },
     {
@@ -184,16 +194,6 @@
       }
     },
     {
-      "id": "17741eb014fc",
-      "title": "Migräne während der Periode: Medikament beugt Attacken vor - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5",
-      "published": "2026-12-16T09:27:39+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "9f7c377ed6d2",
       "title": "MFN-Modell USA: Wie US-Arzneimittelpolitik Innovationen in Europa ausbremst - vfa. Die forschenden Pharma-Unternehmen",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkw5ZTd1QUxfTlBDNjVEc0paTWpvTFpfTE9lOFM3YnhiWnBBREVhRzlMQnRmWDdkREJzVlg3UnZCN2RsTC1aTkhtN19oX2dEYmVLdXk4MXFBUnVGakk3YzVfbjZVQ0E0MUtPN2JZZ08wQ05yaTFLNER1dVYzZEo5UldOVldfQ0lCbGNRWEJZbUg0R3JBaGp6Mm1DTGd2eTYzWE9GV1hvenRGWHhOZXBxMHJMY09GUQ?oc=5",
@@ -201,6 +201,16 @@
       "source": {
         "name": "vfa. Die forschenden Pharma-Unternehmen",
         "url": "https://www.vfa.de"
+      }
+    },
+    {
+      "id": "17741eb014fc",
+      "title": "Migräne während der Periode: Medikament beugt Attacken vor - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5",
+      "published": "2026-12-16T09:27:39+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -441,16 +451,6 @@
       "source": {
         "name": "CPM Security Network",
         "url": "https://security-network.com"
-      }
-    },
-    {
-      "id": "3e5e0139aeef",
-      "title": "Mechanismen zur Reduzierung der finanziellen Belastung durch Medikamente für Patienten verbessern. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeldKcGZLclZhZTZQTVdzT2lNbExJMFlpUHVTYkkzZ2FQRHBFQ3BCRE1RX0MyME01MjkzQ3IyNmVURDdzMWlsOHVhVFRFaXE3VjdaeUFyRkJ3elpsVzlXbDl2UlptbkVKUW1MaHdObC1tRmRNNERwb1pJWEhYNFAtbnNpY2NPemN6a1V3QmFnSzg2OVRQZEs0?oc=5",
-      "published": "2026-12-21T07:52:18+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
       }
     },
     {

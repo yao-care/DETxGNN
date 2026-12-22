@@ -217,6 +217,16 @@ Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMizAFBVV9
 
 ---
 
+### [Drastischer Anstieg bei Verschreibungen von Medikamenten gegen ADHS bei Erwachsenen: Zahl der Patienten zwischen 40 und 49 Jahren in zwei Jahren um rund 50 Prozent gestiegen](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbWpwdUNjY1gtNDU5Y1R4WVpDSlF0Zk5tZGw3OGhrZkpvaFNweGV4RzBMdXU5SUZBN1NHTU83MFkxQTI1WjdMOTREOWlqeGFlcDJ2UnVXYVo0VWdlT0RDOA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbWpwdUNjY1gtNDU5Y1R4WVpDSlF0Zk5tZGw3OGhrZkpvaFNweGV4RzBMdXU5SUZBN1NHTU83MFkxQTI1WjdMOTREOWlqeGFlcDJ2UnVXYVo0VWdlT0RDOA?oc=5)
+
+---
+
 ### [ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5)
 
 2026-12-13 <span class="news-indication-tag">ADHS</span>
@@ -524,16 +534,6 @@ Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/C
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [WW-Kurier](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXRhWXIxRmlLQ0tueFVnU3ZMWnVvS0lkYmpQMGVtNU9naGV0T1lwdGx6bzVEQ052clk5WE9oSVlYeVJzMkpsYVM1UERwakZxU3Q2UXhqOUlrQ3lyb0Vkc3BXd1VVNEQxcWRfdlBOSmRvTjRseXVzenh3UEFDdmFaZndadzRHME1FaU5SdFY0M1U1QmtqVVF4ZUZ1NWl2UnluMm82U282MA?oc=5)
-
----
-
-### [Extrazeit und Pausen bringen ADHS-Betroffenen nichts](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSko5Nm45QUl0X01WWDVicnBSblAwT1plQzYzazR2VjN4cElBMHp0aHA2QkNlbFVyUmppMzh1NW9nei1mX0RTYWV2Szh4TFNXbmNXaHc3eFRnTnlnU1JwdmF6NDA0eFpCRktNT1NaUVlCR3JkLVYtVzBTWmtHY2t3bVdRWE5EMnlCQWZxSmpZcnBzX3lxQWZHd2tVcw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSko5Nm45QUl0X01WWDVicnBSblAwT1plQzYzazR2VjN4cElBMHp0aHA2QkNlbFVyUmppMzh1NW9nei1mX0RTYWV2Szh4TFNXbmNXaHc3eFRnTnlnU1JwdmF6NDA0eFpCRktNT1NaUVlCR3JkLVYtVzBTWmtHY2t3bVdRWE5EMnlCQWZxSmpZcnBzX3lxQWZHd2tVcw?oc=5)
 
 ---
 

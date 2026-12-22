@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 44 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 45 Beiträge, 10 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>44 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>45 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (44)
+## Verwandte Nachrichten (45)
 
 ### [Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
 
@@ -122,6 +122,14 @@ Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHk1Y0k4WT
 2026-12-18
 
 Quelle: [WELT](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5)
+
+---
+
+### [Drastischer Anstieg bei Verschreibungen von Medikamenten gegen ADHS bei Erwachsenen: Zahl der Patienten zwischen 40 und 49 Jahren in zwei Jahren um rund 50 Prozent gestiegen](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbWpwdUNjY1gtNDU5Y1R4WVpDSlF0Zk5tZGw3OGhrZkpvaFNweGV4RzBMdXU5SUZBN1NHTU83MFkxQTI1WjdMOTREOWlqeGFlcDJ2UnVXYVo0VWdlT0RDOA?oc=5)
+
+2026-12-15
+
+Quelle: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbWpwdUNjY1gtNDU5Y1R4WVpDSlF0Zk5tZGw3OGhrZkpvaFNweGV4RzBMdXU5SUZBN1NHTU83MFkxQTI1WjdMOTREOWlqeGFlcDJ2UnVXYVo0VWdlT0RDOA?oc=5)
 
 ---
 

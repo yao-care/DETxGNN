@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 17 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 26 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,85 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (26)
+
+### [Beeinflusst die Körpermasse das Blasenkrebs-Risiko? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzhuUXRiTVRSNkV3aFlCQUtLTHQtdkVfLVcwV2pCT25RZVA2ODRJQ3NvVGlwMkx0eUEyYVo2Wk9mR0RVN0FMdTFJVXdaVFVrY3lLSEYyUmJ3b2tnVmYzdnNRMm01QjdMTXVQa0kzSmVxbTBpQWhXN0hsRW4zU2pPZWlzTzZWaVhZLVFwaDk2YzAzd2lzWnNUTEJxbEw1NXdn?oc=5)
+
+2026-12-22
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzhuUXRiTVRSNkV3aFlCQUtLTHQtdkVfLVcwV2pCT25RZVA2ODRJQ3NvVGlwMkx0eUEyYVo2Wk9mR0RVN0FMdTFJVXdaVFVrY3lLSEYyUmJ3b2tnVmYzdnNRMm01QjdMTXVQa0kzSmVxbTBpQWhXN0hsRW4zU2pPZWlzTzZWaVhZLVFwaDk2YzAzd2lzWnNUTEJxbEw1NXdn?oc=5)
+
+---
+
+### [Moderna Aktie: Blasenkrebs-Studie erreicht Zwischenziel, Analysten bleiben vorsichtig](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWTR4b2VxN09ka0tyaF9YWGlNZEJMeVFWb3Z1RXUzZENFRFpVVzNFN2xIcVowRGNkZzJOMWxpYlpsQnR5ZlZMQUhzbDdLZkM5Tlp3endjdU5BU0hfbjl4eEw2a0VwWHRUck5iX2syNkFKaTRRRVloR1h6b2d0bi1FM180d1lGOG9NT1hJWFRvUnhWdnpqcUxtV0ozYzFHZE5DZHBVbkdFMTlEUEpxcW43R3RWOERCZw?oc=5)
+
+2026-12-21
+
+Quelle: [Goldesel.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWTR4b2VxN09ka0tyaF9YWGlNZEJMeVFWb3Z1RXUzZENFRFpVVzNFN2xIcVowRGNkZzJOMWxpYlpsQnR5ZlZMQUhzbDdLZkM5Tlp3endjdU5BU0hfbjl4eEw2a0VwWHRUck5iX2syNkFKaTRRRVloR1h6b2d0bi1FM180d1lGOG9NT1hJWFRvUnhWdnpqcUxtV0ozYzFHZE5DZHBVbkdFMTlEUEpxcW43R3RWOERCZw?oc=5)
+
+---
+
+### [mRNA-Impfstoff von Moderna besteht ersten Härtetest bei Blasenkrebs - Forschung und Wissen](https://news.google.com/rss/articles/CBMizwFBVV95cUxOM01MSk9GWGZwNlhCMldDaHlOUkhxUzhlR2VNcHY4UTVBNGE2TFlrOTdrU3RoXzNsbXk0MU5CdERWOUFsWW9OWWJyY05HZVBlYTlQU2FMcU5iTFFiUkp4M1NIbHZHQ2JxNU81YVVrVEtsNXFDZWNYZTBqTy04ZHNwYjdsYmtuZGZjN0ozbTFnZURNbDZvV3ZqUVloc2QwNDQ4N000NHJrZkpWZ0duaksxSjRTbDFIRHdIekxQbkN5c2doZ0xfOEhza1JDY1JlZ3c?oc=5)
+
+2026-12-21
+
+Quelle: [Forschung und Wissen](https://news.google.com/rss/articles/CBMizwFBVV95cUxOM01MSk9GWGZwNlhCMldDaHlOUkhxUzhlR2VNcHY4UTVBNGE2TFlrOTdrU3RoXzNsbXk0MU5CdERWOUFsWW9OWWJyY05HZVBlYTlQU2FMcU5iTFFiUkp4M1NIbHZHQ2JxNU81YVVrVEtsNXFDZWNYZTBqTy04ZHNwYjdsYmtuZGZjN0ozbTFnZURNbDZvV3ZqUVloc2QwNDQ4N000NHJrZkpWZ0duaksxSjRTbDFIRHdIekxQbkN5c2doZ0xfOEhza1JDY1JlZ3c?oc=5)
+
+---
+
+### [Moderna Aktie: Blasenkrebs-Studie hat die Schwelle geknackt - Börse Express](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHUwdUJhOEdaQ08wT2h6b0tRd09XcjFwMVAxMjRnQU5oQWpKbVA4R01ZU05YMXBvbFZSWGZSWDE1S3hqbDh3NmV4MEJ1Xy1wWDFZeGxDOXJkYkl2WEx3eGtFZFdSOGdULTFQcVhDTEJsMjhmNm9ZU3VsaEE4UUFrTGtqLVRDb01KQW9xXzdPYmZqQXlLdlFNSXVlVzNLd2tkMjg5SDRQa1BKeU5aTUdV?oc=5)
+
+2026-12-20
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHUwdUJhOEdaQ08wT2h6b0tRd09XcjFwMVAxMjRnQU5oQWpKbVA4R01ZU05YMXBvbFZSWGZSWDE1S3hqbDh3NmV4MEJ1Xy1wWDFZeGxDOXJkYkl2WEx3eGtFZFdSOGdULTFQcVhDTEJsMjhmNm9ZU3VsaEE4UUFrTGtqLVRDb01KQW9xXzdPYmZqQXlLdlFNSXVlVzNLd2tkMjg5SDRQa1BKeU5aTUdV?oc=5)
+
+---
 
 ### [mRNA-Therapie zeigt ermutigende Ergebnisse bei Blasenkrebs](https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5)
 
 2026-12-19
 
 Quelle: [imTicker](https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5)
+
+---
+
+### [Moderna Inc.-Aktie: Krebsimpfstoff erreicht Zwischenziel bei Blasenkrebs - AD HOC NEWS](https://news.google.com/rss/articles/CBMizgFBVV95cUxPazF2ZVpMb044VXFzbFhDcmZCNXhsR2h2M21oZUJOMjU1MFRyVlpLTG5aR0c2d1ZHSWpDdGtTSE5jMzFYNVNQZERqNjVLRHJ4eWhqV1FoQ2dEZk5iNXZCdER4QlgxckZmVmQ1MExqRGsxSTN2UHpzcnA4NU5maDh2Snpvd0FfUXZmSjEtdFhwWnRMa0dyM29yZm1aMk8xVzdnMzBmeTRLbEVMaVFVRW5wR1NBLV91SFB6U2F5YTNqQzRDalc5V3pMOEJ5RDVFUQ?oc=5)
+
+2026-12-19
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMizgFBVV95cUxPazF2ZVpMb044VXFzbFhDcmZCNXhsR2h2M21oZUJOMjU1MFRyVlpLTG5aR0c2d1ZHSWpDdGtTSE5jMzFYNVNQZERqNjVLRHJ4eWhqV1FoQ2dEZk5iNXZCdER4QlgxckZmVmQ1MExqRGsxSTN2UHpzcnA4NU5maDh2Snpvd0FfUXZmSjEtdFhwWnRMa0dyM29yZm1aMk8xVzdnMzBmeTRLbEVMaVFVRW5wR1NBLV91SFB6U2F5YTNqQzRDalc5V3pMOEJ5RDVFUQ?oc=5)
+
+---
+
+### [Forschung - mRNA-Impfstoff von Moderna und Merck zeigt Wirkung bei Blasenkrebs](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkZiREFQOTJ4RUZkdjg3WVJWRHNaX0hLRWNtclUyTEdIR1JhWmE4SmUtUEF4dW5rdG9wUGVfcnVUakNpWmRMTy1fMC1SLU1TYWRuVnZ0YVJiZnUyaGdfMWt5S0otZ2FyLXhEaVg3Sy1qVVlfUzF2VGJkSlVKZm1hd0NHZXltSE1LVkEtVnZfcEgzZjlMVE1OcG9NeVBEc0JnWGd2TjN5QnFHdw?oc=5)
+
+2026-12-19
+
+Quelle: [Deutschlandfunk](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkZiREFQOTJ4RUZkdjg3WVJWRHNaX0hLRWNtclUyTEdIR1JhWmE4SmUtUEF4dW5rdG9wUGVfcnVUakNpWmRMTy1fMC1SLU1TYWRuVnZ0YVJiZnUyaGdfMWt5S0otZ2FyLXhEaVg3Sy1qVVlfUzF2VGJkSlVKZm1hd0NHZXltSE1LVkEtVnZfcEgzZjlMVE1OcG9NeVBEc0JnWGd2TjN5QnFHdw?oc=5)
+
+---
+
+### [Moderna Aktie: Rally nach Blasenkrebs-Daten verliert an Schwung](https://news.google.com/rss/articles/CBMimgFBVV95cUxNV2ZJRS13azMxUTdTcFFaY1lySzZBYUJ4aW9rTGlvRnlzamo1YUEzMkxZSUJmaEhKOWdDYmh1dE9hRGh3YXVwOEJQNFVPekpKOF9kS0lpMEJsTUFRYVJvVkxKc2VYeTVHQUlhOFg2UzV0NU9ocEoyR0RJWW5zZmxQZ2pLRlFRWWNpOGNleWV1U085Njh3ajZpc3dB?oc=5)
+
+2026-12-18
+
+Quelle: [Goldesel.de](https://news.google.com/rss/articles/CBMimgFBVV95cUxNV2ZJRS13azMxUTdTcFFaY1lySzZBYUJ4aW9rTGlvRnlzamo1YUEzMkxZSUJmaEhKOWdDYmh1dE9hRGh3YXVwOEJQNFVPekpKOF9kS0lpMEJsTUFRYVJvVkxKc2VYeTVHQUlhOFg2UzV0NU9ocEoyR0RJWW5zZmxQZ2pLRlFRWWNpOGNleWV1U085Njh3ajZpc3dB?oc=5)
+
+---
+
+### [Moderna steigt nach Studienmeldung zu Blasenkrebs weiter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUp4SjR0YTZsRmlTVnY5bzlsTEtXbHRneFVPd0thVENFVUk0M01EX3RteUlxc1pjbGpPMFhZSm90T3VEQTB0M1JlOS1rNEF1enlhakpHN01wYUJxeDVEMFFOVmhyWGlDVFhLUUxOa2pzemhFbjZDbHBwR0tLeXQ2X2NNdG5OQ3FOYkJwbEtCNnA1VkN0c212eGxReXgxc3M?oc=5)
+
+2026-12-18
+
+Quelle: [wallstreetONLINE](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUp4SjR0YTZsRmlTVnY5bzlsTEtXbHRneFVPd0thVENFVUk0M01EX3RteUlxc1pjbGpPMFhZSm90T3VEQTB0M1JlOS1rNEF1enlhakpHN01wYUJxeDVEMFFOVmhyWGlDVFhLUUxOa2pzemhFbjZDbHBwR0tLeXQ2X2NNdG5OQ3FOYkJwbEtCNnA1VkN0c212eGxReXgxc3M?oc=5)
+
+---
+
+### [Krebsimpfstoff für Blasenkrebs: Hype auf Reddit, Zweifel an der Wall Street: Was geht noch bei Moderna?](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdjRhMkZDYm5NMk1QWm5WMGNLUkV4VDlnUG9zQUMzbnQ0bGlzOVRQTG9wYVk0Y1pvVzBwWGxoV1c0SFNEUTBHdEVyYVVrTzZNUkpNa2t0QnlWTU9aZTVhcnRxckVvWXkxT1lQaE42cERUTE5sWkNQUU1lbzZiM0RZMWRpX1c4SE03VmE4SGNiOHBtQl94bDhzSjJCQ0h3T056OEdVMk5ERXZlV25ZS05vMTZYZkFMYVBGVGVxSXVNR2hvTnY3Um9DaWQyVDBhdW42cTdyTW53TlRWcVpBNGZ6LVlfeUQ0UVgzbXZBM0E3Ri1Ec3prY1YwT2s0X1VtSlE?oc=5)
+
+2026-12-18
+
+Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdjRhMkZDYm5NMk1QWm5WMGNLUkV4VDlnUG9zQUMzbnQ0bGlzOVRQTG9wYVk0Y1pvVzBwWGxoV1c0SFNEUTBHdEVyYVVrTzZNUkpNa2t0QnlWTU9aZTVhcnRxckVvWXkxT1lQaE42cERUTE5sWkNQUU1lbzZiM0RZMWRpX1c4SE03VmE4SGNiOHBtQl94bDhzSjJCQ0h3T056OEdVMk5ERXZlV25ZS05vMTZYZkFMYVBGVGVxSXVNR2hvTnY3Um9DaWQyVDBhdW42cTdyTW53TlRWcVpBNGZ6LVlfeUQ0UVgzbXZBM0E3Ri1Ec3prY1YwT2s0X1VtSlE?oc=5)
 
 ---
 
