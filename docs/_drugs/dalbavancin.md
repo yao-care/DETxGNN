@@ -3,6 +3,7 @@ layout: default
 title: Dalbavancin
 parent: Nur Modellvorhersage (L5)
 nav_order: 128
+drugbank_id: DB06219
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Dalbavancin"

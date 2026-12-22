@@ -3,6 +3,7 @@ layout: default
 title: Melphalan
 parent: Nur Modellvorhersage (L5)
 nav_order: 288
+drugbank_id: DB01042
 evidence_level: L5
 indication_count: 6
 monitor_inn: "Melphalan"

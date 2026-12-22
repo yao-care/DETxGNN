@@ -3,6 +3,7 @@ layout: default
 title: Gilteritinib
 parent: Nur Modellvorhersage (L5)
 nav_order: 208
+drugbank_id: DB12141
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-11-24

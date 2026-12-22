@@ -3,6 +3,7 @@ layout: default
 title: Treprostinil
 parent: Nur Modellvorhersage (L5)
 nav_order: 483
+drugbank_id: DB00374
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-11-24

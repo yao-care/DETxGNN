@@ -3,6 +3,7 @@ layout: default
 title: Irbesartan
 parent: Nur Modellvorhersage (L5)
 nav_order: 248
+drugbank_id: DB01029
 evidence_level: L5
 indication_count: 3
 monitor_inn: "IRBESARTAN"

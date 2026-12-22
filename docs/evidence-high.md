@@ -3,7 +3,7 @@ layout: default
 title: Hohe Evidenz (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "35 Arzneimittel mit Evidenzstufe L1–L2 auf dieser Website (Deutschland), z. B. Bupropion, Busulfan, Clofarabine, jeweils mit wichtigster vorhergesagter Indikation, zentrale EU-Zulassungen (EMA) und Prüfprotokoll."
+description: "29 Arzneimittel mit Evidenzstufe L1–L2 auf dieser Website (Deutschland), z. B. Bupropion, Busulfan, Clofarabine, jeweils mit wichtigster vorhergesagter Indikation, zentrale EU-Zulassungen (EMA) und Prüfprotokoll."
 ---
 
 # Hohe Evidenz (L1-L2)

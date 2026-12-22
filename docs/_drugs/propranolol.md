@@ -3,6 +3,7 @@ layout: default
 title: Propranolol
 parent: Nur Modellvorhersage (L5)
 nav_order: 373
+drugbank_id: DB00571
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-24

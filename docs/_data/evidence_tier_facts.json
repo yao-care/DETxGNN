@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 35,
+  "count": 29,
   "by_level": {
-   "L1": 13,
-   "L2": 22
+   "L1": 10,
+   "L2": 19
   },
-  "with_current": 31,
+  "with_current": 26,
   "none_current": 1,
-  "without_data": 3,
-  "with_reviews": 34,
+  "without_data": 2,
+  "with_reviews": 29,
   "rows": [
    {
     "t": "Bupropion",
@@ -67,17 +67,6 @@
     "x": 0
    },
    {
-    "t": "Doxorubicin Hydrochloride",
-    "u": "/drugs/doxorubicin-hydrochloride/",
-    "l": "L1",
-    "i": "Ewing-Sarkom",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Grazoprevir",
     "u": "/drugs/grazoprevir/",
     "l": "L1",
@@ -122,17 +111,6 @@
     "x": 0
    },
    {
-    "t": "Solriamfetol Hydrochloride",
-    "u": "/drugs/solriamfetol-hydrochloride/",
-    "l": "L1",
-    "i": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Tacrolimus",
     "u": "/drugs/tacrolimus/",
     "l": "L1",
@@ -144,28 +122,6 @@
     "x": 0
    },
    {
-    "t": "Tacrolimus Monohydrate",
-    "u": "/drugs/tacrolimus-monohydrate/",
-    "l": "L1",
-    "i": "Seborrhoische Dermatitis",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
-    "t": "Bupropion Hydrochloride",
-    "u": "/drugs/bupropion-hydrochloride/",
-    "l": "L2",
-    "i": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Dasatinib",
     "u": "/drugs/dasatinib/",
     "l": "L2",
@@ -175,17 +131,6 @@
     "r": 3,
     "rs": "Entfernt: „Zudem sind die deutschen Zulassungen erloschen“",
     "x": 0
-   },
-   {
-    "t": "Dasatinib Monohydrate",
-    "u": "/drugs/dasatinib-monohydrate/",
-    "l": "L2",
-    "i": "Ewing-Sarkom",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Daunorubicin",
@@ -342,17 +287,6 @@
     "x": 0
    },
    {
-    "t": "Ropinirole Hydrochloride",
-    "u": "/drugs/ropinirole-hydrochloride/",
-    "l": "L2",
-    "i": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung",
-    "lt": 0,
-    "lv": 0,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Sodium Oxybate",
     "u": "/drugs/sodium-oxybate/",
     "l": "L2",
@@ -413,15 +347,15 @@
   }
  },
  "medium": {
-  "count": 45,
+  "count": 42,
   "by_level": {
-   "L3": 19,
-   "L4": 26
+   "L3": 18,
+   "L4": 24
   },
-  "with_current": 37,
+  "with_current": 35,
   "none_current": 1,
-  "without_data": 7,
-  "with_reviews": 43,
+  "without_data": 6,
+  "with_reviews": 41,
   "rows": [
    {
     "t": "Abatacept",
@@ -466,17 +400,6 @@
     "r": 2,
     "rs": "Entfernt: „Der Marktstatus ist „nur erloschen““",
     "x": 0
-   },
-   {
-    "t": "Clomipramine Hydrochloride",
-    "u": "/drugs/clomipramine-hydrochloride/",
-    "l": "L3",
-    "i": "Angststörung",
-    "lt": 0,
-    "lv": 0,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Cytarabine",
@@ -666,17 +589,6 @@
     "x": 0
    },
    {
-    "t": "Cilastatin Sodium",
-    "u": "/drugs/cilastatin-sodium/",
-    "l": "L4",
-    "i": "Staphylococcus-aureus-Infektion",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
-    "x": null
-   },
-   {
     "t": "Cyclosporine",
     "u": "/drugs/cyclosporine/",
     "l": "L4",
@@ -864,17 +776,6 @@
     "x": 0
    },
    {
-    "t": "Tenofovir Disoproxil Maleate",
-    "u": "/drugs/tenofovir-disoproxil-maleate/",
-    "l": "L4",
-    "i": "Infektion mit dem Simianen Immundefizienzvirus",
-    "lt": 14,
-    "lv": 14,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Tobramycin",
     "u": "/drugs/tobramycin/",
     "l": "L4",
@@ -935,14 +836,14 @@
   }
  },
  "low": {
-  "count": 455,
+  "count": 402,
   "by_level": {
-   "L5": 455
+   "L5": 402
   },
-  "with_current": 432,
+  "with_current": 381,
   "none_current": 5,
-  "without_data": 19,
-  "with_reviews": 438,
+  "without_data": 17,
+  "with_reviews": 391,
   "rows": [
    {
     "t": "Denosumab",
@@ -967,17 +868,6 @@
     "x": 0
    },
    {
-    "t": "Metformin Hydrochloride",
-    "u": "/drugs/metformin-hydrochloride/",
-    "l": "L5",
-    "i": "Fokales-Stiff-Limb-Syndrom",
-    "lt": 19,
-    "lv": 19,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Emtricitabine",
     "u": "/drugs/emtricitabine/",
     "l": "L5",
@@ -998,17 +888,6 @@
     "r": 4,
     "rs": "„Klärung … (16 von 16 gültig)“ → ohne Klammer",
     "x": 0
-   },
-   {
-    "t": "Clopidogrel Hydrochloride",
-    "u": "/drugs/clopidogrel-hydrochloride/",
-    "l": "L5",
-    "i": "Migräne mit Hirnstammaura",
-    "lt": 16,
-    "lv": 16,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Aflibercept",
@@ -1099,17 +978,6 @@
     "x": 0
    },
    {
-    "t": "Irbesartan Hydrochloride",
-    "u": "/drugs/irbesartan-hydrochloride/",
-    "l": "L5",
-    "i": "Maligne hypertensive Nierenerkrankung",
-    "lt": 10,
-    "lv": 10,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Lamivudine",
     "u": "/drugs/lamivudine/",
     "l": "L5",
@@ -1152,17 +1020,6 @@
     "r": 3,
     "rs": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
-   },
-   {
-    "t": "Amlodipine Besilate",
-    "u": "/drugs/amlodipine-besilate/",
-    "l": "L5",
-    "i": "Hirnstamminfarkt",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Desloratadine",
@@ -1218,17 +1075,6 @@
     "r": 3,
     "rs": "„Alle 8 (zentrale EU-Zulassungen) gültig; im Handel“ → zentrale EU-Zulassungen; Status in der Tabelle",
     "x": 0
-   },
-   {
-    "t": "Tenofovir Alafenamide Fumarate",
-    "u": "/drugs/tenofovir-alafenamide-fumarate/",
-    "l": "L5",
-    "i": "Felines erworbenes Immundefizienzsyndrom",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Teriparatide",
@@ -1341,17 +1187,6 @@
     "x": 0
    },
    {
-    "t": "Pioglitazone Hydrochloride",
-    "u": "/drugs/pioglitazone-hydrochloride/",
-    "l": "L5",
-    "i": "Opsismodysplasie",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Pregabalin",
     "u": "/drugs/pregabalin/",
     "l": "L5",
@@ -1372,17 +1207,6 @@
     "r": 3,
     "rs": "Entfernt: „und alle deutschen Zulassungen von Rilpivirin sind aufgehoben“",
     "x": 0
-   },
-   {
-    "t": "Rilpivirine Hydrochloride",
-    "u": "/drugs/rilpivirine-hydrochloride/",
-    "l": "L5",
-    "i": "Felines erworbenes Immundefizienz-Syndrom",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Rivastigmine",
@@ -1438,17 +1262,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Duloxetine Hydrochloride",
-    "u": "/drugs/duloxetine-hydrochloride/",
-    "l": "L5",
-    "i": "Benigner paroxysmaler Torticollis des Säuglingsalters",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Entacapone",
@@ -1559,17 +1372,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Dolutegravir Sodium",
-    "u": "/drugs/dolutegravir-sodium/",
-    "l": "L5",
-    "i": "Felines erworbenes Immundefizienzsyndrom",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Efavirenz",
@@ -1704,17 +1506,6 @@
     "x": 0
    },
    {
-    "t": "Buprenorphine Hydrochloride",
-    "u": "/drugs/buprenorphine-hydrochloride/",
-    "l": "L5",
-    "i": "Akute intermittierende Porphyrie",
-    "lt": 4,
-    "lv": 3,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Cholecalciferol",
     "u": "/drugs/cholecalciferol/",
     "l": "L5",
@@ -1781,17 +1572,6 @@
     "x": 0
    },
    {
-    "t": "Entecavir Monohydrate",
-    "u": "/drugs/entecavir-monohydrate/",
-    "l": "L5",
-    "i": "Chronische Hepatitis-C-Virusinfektion",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Enzalutamide",
     "u": "/drugs/enzalutamide/",
     "l": "L5",
@@ -1812,17 +1592,6 @@
     "r": 2,
     "rs": "Entfernt: „Zudem sind in Deutschland derzeit alle Zulassungen aufgehoben“",
     "x": 0
-   },
-   {
-    "t": "Eribulin Mesylate",
-    "u": "/drugs/eribulin-mesylate/",
-    "l": "L5",
-    "i": "Autosomal-rezessives familiäres Mittelmeerfieber",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Fentanyl",
@@ -1935,17 +1704,6 @@
     "x": 0
    },
    {
-    "t": "Rasagiline Tartrate",
-    "u": "/drugs/rasagiline-tartrate/",
-    "l": "L5",
-    "i": "PLA2G6-associated neurodegeneration",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Silodosin",
     "u": "/drugs/silodosin/",
     "l": "L5",
@@ -2034,17 +1792,6 @@
     "x": 0
    },
    {
-    "t": "Amifampridine Phosphate",
-    "u": "/drugs/amifampridine-phosphate/",
-    "l": "L5",
-    "i": "Glaukom",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Anagrelide",
     "u": "/drugs/anagrelide/",
     "l": "L5",
@@ -2054,17 +1801,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Anagrelide Hydrochloride",
-    "u": "/drugs/anagrelide-hydrochloride/",
-    "l": "L5",
-    "i": "Reaktive Thrombozytose",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Apixaban",
@@ -2098,17 +1834,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
-   },
-   {
-    "t": "Avibactam Sodium",
-    "u": "/drugs/avibactam-sodium/",
-    "l": "L5",
-    "i": "Ureter-Tuberkulose",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
-    "x": null
    },
    {
     "t": "Axitinib",
@@ -2186,17 +1911,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Caffeine Citrate",
-    "u": "/drugs/caffeine-citrate/",
-    "l": "L5",
-    "i": "Erkrankung der Nasenhöhle",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Cladribine",
@@ -2298,17 +2012,6 @@
     "x": 0
    },
    {
-    "t": "Ertapenem Sodium",
-    "u": "/drugs/ertapenem-sodium/",
-    "l": "L5",
-    "i": "Bakterielle Arthritis",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Ezetimibe",
     "u": "/drugs/ezetimibe/",
     "l": "L5",
@@ -2364,17 +2067,6 @@
     "x": 0
    },
    {
-    "t": "Guanfacine Hydrochloride",
-    "u": "/drugs/guanfacine-hydrochloride/",
-    "l": "L5",
-    "i": "faciodigitogenital syndrome",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Ibuprofen",
     "u": "/drugs/ibuprofen/",
     "l": "L5",
@@ -2395,17 +2087,6 @@
     "r": 4,
     "rs": "„2 Zulassungen, beide gültig“ → Verweis auf Tabelle",
     "x": 0
-   },
-   {
-    "t": "Icatibant Acetate",
-    "u": "/drugs/icatibant-acetate/",
-    "l": "L5",
-    "i": "Serpinopathie mit toxischer Serpin-Polymerisation",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Imiquimod",
@@ -2562,17 +2243,6 @@
     "x": 0
    },
    {
-    "t": "Raloxifene Hydrochloride",
-    "u": "/drugs/raloxifene-hydrochloride/",
-    "l": "L5",
-    "i": "duodenal ulcer (disease)",
-    "lt": 3,
-    "lv": 2,
-    "r": 3,
-    "rs": "Entfernt: „(Quelle: Offizielle TFDA-Website)“",
-    "x": null
-   },
-   {
     "t": "Riluzole",
     "u": "/drugs/riluzole/",
     "l": "L5",
@@ -2593,17 +2263,6 @@
     "r": 4,
     "rs": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
-   },
-   {
-    "t": "Ruxolitinib Phosphate",
-    "u": "/drugs/ruxolitinib-phosphate/",
-    "l": "L5",
-    "i": "Perivaskulärer epitheloidzelliger Tumor des Uteruskorpus",
-    "lt": 3,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Sacubitril",
@@ -2727,17 +2386,6 @@
     "x": 0
    },
    {
-    "t": "Alectinib Hydrochloride",
-    "u": "/drugs/alectinib-hydrochloride/",
-    "l": "L5",
-    "i": "Gingivale Fibromatose",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Alglucosidase Alfa",
     "u": "/drugs/alglucosidase-alfa/",
     "l": "L5",
@@ -2782,17 +2430,6 @@
     "x": 0
    },
    {
-    "t": "Amikacin Sulfate",
-    "u": "/drugs/amikacin-sulfate/",
-    "l": "L5",
-    "i": "Paratyphus",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Anakinra",
     "u": "/drugs/anakinra/",
     "l": "L5",
@@ -2835,17 +2472,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Asenapine Maleate",
-    "u": "/drugs/asenapine-maleate/",
-    "l": "L5",
-    "i": "Retinadystrophie mit oder ohne extraokulare Anomalien",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Asfotase Alfa",
@@ -2914,17 +2540,6 @@
     "x": 0
    },
    {
-    "t": "Avatrombopag Maleate",
-    "u": "/drugs/avatrombopag-maleate/",
-    "l": "L5",
-    "i": "Makrothrombozytopenie mit Mitralklappeninsuffizienz",
-    "lt": 1,
-    "lv": 1,
-    "r": 4,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
-    "x": null
-   },
-   {
     "t": "Avelumab",
     "u": "/drugs/avelumab/",
     "l": "L5",
@@ -2978,17 +2593,6 @@
     "r": 0,
     "rs": "",
     "x": 0
-   },
-   {
-    "t": "Bedaquiline Fumarate",
-    "u": "/drugs/bedaquiline-fumarate/",
-    "l": "L5",
-    "i": "Vulvovaginale Candidose",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Belimumab",
@@ -3167,17 +2771,6 @@
     "x": 0
    },
    {
-    "t": "Ceftolozane Sulfate",
-    "u": "/drugs/ceftolozane-sulfate/",
-    "l": "L5",
-    "i": "Ureaplasma-Urethritis",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
-    "x": null
-   },
-   {
     "t": "Cemiplimab",
     "u": "/drugs/cemiplimab/",
     "l": "L5",
@@ -3299,17 +2892,6 @@
     "x": 0
    },
    {
-    "t": "Dalbavancin Hydrochloride",
-    "u": "/drugs/dalbavancin-hydrochloride/",
-    "l": "L5",
-    "i": "Postinfektiöse Vaskulitis",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Dantrolene",
     "u": "/drugs/dantrolene/",
     "l": "L5",
@@ -3330,17 +2912,6 @@
     "r": 3,
     "rs": "Entfernt: „Zudem ist die einzige deutsche Zulassung erloschen“",
     "x": 0
-   },
-   {
-    "t": "Daunorubicin Hydrochloride",
-    "u": "/drugs/daunorubicin-hydrochloride/",
-    "l": "L5",
-    "i": "Hodgkin-Lymphom",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Defibrotide",
@@ -3530,17 +3101,6 @@
     "x": 0
    },
    {
-    "t": "Enoxaparin Sodium",
-    "u": "/drugs/enoxaparin-sodium/",
-    "l": "L5",
-    "i": "autosomal-rezessiv",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Epinephrine",
     "u": "/drugs/epinephrine/",
     "l": "L5",
@@ -3585,17 +3145,6 @@
     "x": 0
    },
    {
-    "t": "Esketamine Hydrochloride",
-    "u": "/drugs/esketamine-hydrochloride/",
-    "l": "L5",
-    "i": "Agoraphobie",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Esomeprazole",
     "u": "/drugs/esomeprazole/",
     "l": "L5",
@@ -3605,17 +3154,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Etelcalcetide Hydrochloride",
-    "u": "/drugs/etelcalcetide-hydrochloride/",
-    "l": "L5",
-    "i": "Hyperphosphatämie",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ethinylestradiol",
@@ -3660,17 +3198,6 @@
     "r": 3,
     "rs": "Entfernt: „(warum die Zulassung gelöscht wurde)“",
     "x": 0
-   },
-   {
-    "t": "Fenfluramine Hydrochloride",
-    "u": "/drugs/fenfluramine-hydrochloride/",
-    "l": "L5",
-    "i": "proximal 16p11.2 microdeletion syndrome",
-    "lt": 1,
-    "lv": 1,
-    "r": 4,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Ferric Maltol",
@@ -3770,17 +3297,6 @@
     "r": 3,
     "rs": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
-   },
-   {
-    "t": "Gilteritinib Fumarate",
-    "u": "/drugs/gilteritinib-fumarate/",
-    "l": "L5",
-    "i": "Bulbäre Poliomyelitis",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Gimeracil",
@@ -3937,17 +3453,6 @@
     "x": 0
    },
    {
-    "t": "Imipenem Monohydrate",
-    "u": "/drugs/imipenem-monohydrate/",
-    "l": "L5",
-    "i": "diffuse Sklerodermie",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
-    "x": null
-   },
-   {
     "t": "Inclisiran",
     "u": "/drugs/inclisiran/",
     "l": "L5",
@@ -4102,17 +3607,6 @@
     "x": 0
    },
    {
-    "t": "Lasmiditan Succinate",
-    "u": "/drugs/lasmiditan-succinate/",
-    "l": "L5",
-    "i": "atrophoderma vermiculata",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Lefamulin",
     "u": "/drugs/lefamulin/",
     "l": "L5",
@@ -4122,17 +3616,6 @@
     "r": 3,
     "rs": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
     "x": 0
-   },
-   {
-    "t": "Lefamulin Acetate",
-    "u": "/drugs/lefamulin-acetate/",
-    "l": "L5",
-    "i": "Diffuse kutane Leishmaniose",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
-    "x": null
    },
    {
     "t": "Letermovir",
@@ -4322,17 +3805,6 @@
     "x": 0
    },
    {
-    "t": "Melphalan Hydrochloride",
-    "u": "/drugs/melphalan-hydrochloride/",
-    "l": "L5",
-    "i": "Weibliches Mammakarzinom",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Mepolizumab",
     "u": "/drugs/mepolizumab/",
     "l": "L5",
@@ -4353,17 +3825,6 @@
     "r": 3,
     "rs": "Entfernt: „Klärung des Zulassungsstatus in Deutschland (derzeit nur erloschene Zulassung)“",
     "x": 0
-   },
-   {
-    "t": "Meropenem Trihydrate",
-    "u": "/drugs/meropenem-trihydrate/",
-    "l": "L5",
-    "i": "Bakterielle Arthritis",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Methionine",
@@ -4397,17 +3858,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Methylphenidate Hydrochloride",
-    "u": "/drugs/methylphenidate-hydrochloride/",
-    "l": "L5",
-    "i": "Fazio-digito-genitales Syndrom",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Metreleptin",
@@ -4531,17 +3981,6 @@
     "x": 0
    },
    {
-    "t": "Octreotide Hydrochloride",
-    "u": "/drugs/octreotide-hydrochloride/",
-    "l": "L5",
-    "i": "Vulväre invertierte follikuläre Keratose",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Olopatadine",
     "u": "/drugs/olopatadine/",
     "l": "L5",
@@ -4551,17 +3990,6 @@
     "r": 2,
     "rs": "„Mechanismus passt nur bedingt …, und mit gültiger Zulassung (1 von 1) im Handel“ → ohne Status",
     "x": 0
-   },
-   {
-    "t": "Olopatadine Hydrochloride",
-    "u": "/drugs/olopatadine-hydrochloride/",
-    "l": "L5",
-    "i": "Rosazea-Konjunktivitis",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Oritavancin",
@@ -4696,17 +4124,6 @@
     "x": 0
    },
    {
-    "t": "Pentosan Polysulfate Sodium",
-    "u": "/drugs/pentosan-polysulfate-sodium/",
-    "l": "L5",
-    "i": "Primäre Thrombozyten-Freisetzungsstörung",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Perampanel",
     "u": "/drugs/perampanel/",
     "l": "L5",
@@ -4795,17 +4212,6 @@
     "x": 0
    },
    {
-    "t": "Propranolol Hydrochloride",
-    "u": "/drugs/propranolol-hydrochloride/",
-    "l": "L5",
-    "i": "Distale Myopathie vom Typ Tateyama",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Prucalopride",
     "u": "/drugs/prucalopride/",
     "l": "L5",
@@ -4815,17 +4221,6 @@
     "r": 4,
     "rs": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
-   },
-   {
-    "t": "Prucalopride Succinate",
-    "u": "/drugs/prucalopride-succinate/",
-    "l": "L5",
-    "i": "Hypoalphalipoproteinämie",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Pseudoephedrine",
@@ -4914,17 +4309,6 @@
     "r": 2,
     "rs": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
-   },
-   {
-    "t": "Relebactam Monohydrate",
-    "u": "/drugs/relebactam-monohydrate/",
-    "l": "L5",
-    "i": "Hyperamylasämie",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Remdesivir",
@@ -5134,17 +4518,6 @@
     "r": 3,
     "rs": "„im Handel, mit 1 gültigen Zulassung von 1“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
-   },
-   {
-    "t": "Selumetinib Sulfate",
-    "u": "/drugs/selumetinib-sulfate/",
-    "l": "L5",
-    "i": "Familiäre generalisierte Lentiginose",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Serine",
@@ -5389,17 +4762,6 @@
     "x": 0
    },
    {
-    "t": "Tipiracil Hydrochloride",
-    "u": "/drugs/tipiracil-hydrochloride/",
-    "l": "L5",
-    "i": "Villöses Adenom des Zäkums",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Tipranavir",
     "u": "/drugs/tipranavir/",
     "l": "L5",
@@ -5499,17 +4861,6 @@
     "x": 0
    },
    {
-    "t": "Treprostinil Sodium",
-    "u": "/drugs/treprostinil-sodium/",
-    "l": "L5",
-    "i": "Pulmonale arteriovenöse Malformation",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Turoctocog Alfa",
     "u": "/drugs/turoctocog-alfa/",
     "l": "L5",
@@ -5585,17 +4936,6 @@
     "r": 2,
     "rs": "Entfernt: „Zudem ist die Zulassung in Deutschland erloschen, was die praktische Umsetzbarkeit einschränkt“",
     "x": 0
-   },
-   {
-    "t": "Vernakalant Hydrochloride",
-    "u": "/drugs/vernakalant-hydrochloride/",
-    "l": "L5",
-    "i": "Schlaganfall",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
-    "x": null
    },
    {
     "t": "Verteporfin",
@@ -5706,28 +5046,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Benazepril Hydrochloride",
-    "u": "/drugs/benazepril-hydrochloride/",
-    "l": "L5",
-    "i": "Maligne hypertensive Nierenerkrankung",
-    "lt": 0,
-    "lv": 0,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
-    "t": "Betamethasone Acetate",
-    "u": "/drugs/betamethasone-acetate/",
-    "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 0,
-    "lv": 0,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Bezlotoxumab",

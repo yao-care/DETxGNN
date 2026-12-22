@@ -13,7 +13,7 @@
 ## Daten dieser Website
 
 - Arzneimitteldatensatz: EMA Medicines Report (zentral zugelassene EU-Arzneimittel; nationale BfArM-Zulassungen sind nicht enthalten) — https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx
-- Evidenzstufen der 550 Arzneimittelberichte: L1 13 · L2 22 · L3 19 · L4 26 · L5 455 · N/A 15 (N/A = Nur bekannte Anwendungen (keine neuen Vorhersagen))
+- Evidenzstufen der 485 Arzneimittelberichte: L1 10 · L2 19 · L3 18 · L4 24 · L5 402 · N/A 12 (N/A = Nur bekannte Anwendungen (keine neuen Vorhersagen))
 <!-- site-data:end -->
 
 ## Wichtige Seiten

@@ -3,6 +3,7 @@ layout: default
 title: Lasmiditan
 parent: Nur Modellvorhersage (L5)
 nav_order: 260
+drugbank_id: DB11732
 evidence_level: L5
 indication_count: 2
 monitor_inn: "Lasmiditan"

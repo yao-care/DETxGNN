@@ -3,6 +3,7 @@ layout: default
 title: Bedaquiline
 parent: Nur Modellvorhersage (L5)
 nav_order: 54
+drugbank_id: DB08903
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Bedaquiline"

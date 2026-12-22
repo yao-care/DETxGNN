@@ -3,6 +3,7 @@ layout: default
 title: Guanfacine
 parent: Nur Modellvorhersage (L5)
 nav_order: 220
+drugbank_id: DB01018
 evidence_level: L5
 indication_count: 7
 monitor_inn: "Guanfacine"

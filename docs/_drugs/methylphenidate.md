@@ -3,6 +3,7 @@ layout: default
 title: Methylphenidate
 parent: Nur Modellvorhersage (L5)
 nav_order: 297
+drugbank_id: DB00422
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Methylphenidate"

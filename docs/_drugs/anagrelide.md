@@ -3,6 +3,7 @@ layout: default
 title: Anagrelide
 parent: Nur Modellvorhersage (L5)
 nav_order: 32
+drugbank_id: DB00261
 evidence_level: L5
 indication_count: 2
 monitor_inn: "ANAGRELIDE"
