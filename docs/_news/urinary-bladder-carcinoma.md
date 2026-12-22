@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 15 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 17 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Blasenkrebs (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (17)
 
 ### [mRNA-Therapie zeigt ermutigende Ergebnisse bei Blasenkrebs](https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5)
 
@@ -69,6 +69,22 @@ Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXlNb
 2026-12-17
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkVIWkpQQWZWS2F2QUF1aks3NFY3YktONUZteUVCSWRKZ3FIWjg0bjVweHJuSjhwNFRTNjdqRUZCbXpsa1Fmekpxa3MxYU13NjVtMkotQ1hWcDJMUlItcHBaUnJlczNkMVpyQzA2OGFJblNiLTFuQ2QyY3gzbldwU05jd2NmYjg?oc=5)
+
+---
+
+### [Moderna Aktie: Merck-Kombi nimmt die Blasenkrebs-Hürde - Börse Global](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNuRGVxMnFPcTdnbVlWamp3OVAxU25IY19oYkF4Tm9lSmx3aEJ0MmpVV3lZdVo5NkN6UkFLQzNjMnZWZFhsSFp6OERGWTJ1RUZnc05RSEVRWXk0VGczR253S0lFcThGbEFrclZPWkhCUTR1TllNY0N5LWpBdkxvNVVtb1lxSVRDYTdLV3h1elpPRWJp?oc=5)
+
+2026-12-17
+
+Quelle: [Börse Global](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNuRGVxMnFPcTdnbVlWamp3OVAxU25IY19oYkF4Tm9lSmx3aEJ0MmpVV3lZdVo5NkN6UkFLQzNjMnZWZFhsSFp6OERGWTJ1RUZnc05RSEVRWXk0VGczR253S0lFcThGbEFrclZPWkhCUTR1TllNY0N5LWpBdkxvNVVtb1lxSVRDYTdLV3h1elpPRWJp?oc=5)
+
+---
+
+### [Moderna: mRNA-Impfstoff gegen Blasenkrebs im Test 2026](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkNqaUthYkxwcjNpXzVvUWlBenNQVU1fS09rNzhTSjZ4djkxdnJmVEZYVXhDZUZjd0oteXFYSjNid3RrdndmdU5hamkydUNkTlBuU0xBUkc3elF6NEwwS0paaDNrWm8xNlpfSV91RkdIbWd6SXVwWDV3NTRJUzBMQUFXcG80dE9JN0NoWXhLSFJNVHZ4Tk5IdlJSRGk2a3hUc3JINjhwSXNaSWNsdnpjNEYtQUFBai01c3c?oc=5)
+
+2026-12-17
+
+Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkNqaUthYkxwcjNpXzVvUWlBenNQVU1fS09rNzhTSjZ4djkxdnJmVEZYVXhDZUZjd0oteXFYSjNid3RrdndmdU5hamkydUNkTlBuU0xBUkc3elF6NEwwS0paaDNrWm8xNlpfSV91RkdIbWd6SXVwWDV3NTRJUzBMQUFXcG80dE9JN0NoWXhLSFJNVHZ4Tk5IdlJSRGk2a3hUc3JINjhwSXNaSWNsdnpjNEYtQUFBai01c3c?oc=5)
 
 ---
 

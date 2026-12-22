@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schlaganfall (stroke)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schlaganfall (stroke). 36 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schlaganfall (stroke). 37 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Schlaganfall (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> hat derzeit <strong>36 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Schlaganfall (stroke)</strong> hat derzeit <strong>37 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schlaganfall“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (36)
+## Verwandte Nachrichten (37)
+
+### [Herzinfarkt und Schlaganfall: Laut Verband sind bis zu 80 Prozent vermeidbar - upday News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPazhrX2xYU0hBT0YzdnpMSHNFWmpZVmkzaTY2a1NzZUhQbk1TZHh1NHZHcnRvODVlNFRaRmMwZTVHNjVIWEZ6ekxjN091ZlNkNjk4RFRkR1kwSHJPRDNHYzQ3cEdtTHBzRzdBWllDQ0lhZHJHTXdUQkVFdHAxRVB5Ykhua2k0cXB0LUFsU0kwQWxKVkx6YXg5bGlLMUlBdTZVZTBZZHI3UFI1TkZa?oc=5)
+
+2026-12-21
+
+Quelle: [upday News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPazhrX2xYU0hBT0YzdnpMSHNFWmpZVmkzaTY2a1NzZUhQbk1TZHh1NHZHcnRvODVlNFRaRmMwZTVHNjVIWEZ6ekxjN091ZlNkNjk4RFRkR1kwSHJPRDNHYzQ3cEdtTHBzRzdBWllDQ0lhZHJHTXdUQkVFdHAxRVB5Ykhua2k0cXB0LUFsU0kwQWxKVkx6YXg5bGlLMUlBdTZVZTBZZHI3UFI1TkZa?oc=5)
+
+---
 
 ### [Verdacht auf Schlaganfall – Junger Villacher in Not: Sanitäterin hat mich verhöhnt](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkIzLVp5ZFpBQzM2UmFlby14eHI5WXJaZUtiZ3hPMEYtbmJiNTg4QnFKY3J4eE8tN2pESjcwbXVJQm9wM0dTSl91Uy1OdmE5c1BQU2otN2podTlLclU2T3FqWnFrMXFKcjFWc2k4c2NONWZxSkxxWFBxZ1MxZkIwWkFzVnQzalVMUGg2eHMzV1J4QQ?oc=5)
 

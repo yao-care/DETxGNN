@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Esketamine. 2 vorhergesagte Indikationen."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Esketamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Esketamine?">
-<strong>Esketamine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Esketamine</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Esketamine mit den
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [KHK plus Depression: Psychologische Online-Intervention verspricht Hilfe](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkpsbktvVGdGWjFYaExMQzE1NGZ5S0NrNl9HaEo4VElwcVdVUldiU2s2RzU1bEU3OHY0YTVnSmpiLWhEM3dmRkotN1RBdmxzZlh6MzFEZ3dSM0FpLW5ndXFXVTdMN2pCaFBvaEJQQk15UVJqZFpocUNyVFNoTzh0bkkwWGtyQVlqZmJJcUpZNmJ1M1pRTGk5dm5VcFdjY0xETWNYQ1dRbjU2TU5HQ195Wm1fZ0xEcnptRzMtbDI0OGhiMmtaWGpYLU5ZWmN1Umx6elNEY0YzZlpWVFJTZ0M2enduclJqN3FNeWx2MGJn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Bezug: “depression” → ursprüngliche Indikation</span>
+
+Quelle: [springermedizin.de](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkpsbktvVGdGWjFYaExMQzE1NGZ5S0NrNl9HaEo4VElwcVdVUldiU2s2RzU1bEU3OHY0YTVnSmpiLWhEM3dmRkotN1RBdmxzZlh6MzFEZ3dSM0FpLW5ndXFXVTdMN2pCaFBvaEJQQk15UVJqZFpocUNyVFNoTzh0bkkwWGtyQVlqZmJJcUpZNmJ1M1pRTGk5dm5VcFdjY0xETWNYQ1dRbjU2TU5HQ195Wm1fZ0xEcnptRzMtbDI0OGhiMmtaWGpYLU5ZWmN1Umx6elNEY0YzZlpWVFJTZ0M2enduclJqN3FNeWx2MGJn?oc=5)
+
+---
 
 ### [Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie](https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5)
 
