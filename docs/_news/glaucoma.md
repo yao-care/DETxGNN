@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Grüner Star (glaucoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Grüner Star (glaucoma). 3 Beiträge, 5 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Grüner Star (glaucoma). 3 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Grüner Star (glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Grüner Star (glaucoma)?">
-<strong>Grüner Star (glaucoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
+<strong>Grüner Star (glaucoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

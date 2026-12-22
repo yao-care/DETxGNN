@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu PLAN (pla2g6-associated neurodegeneration). 10 Beiträge, 4 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu PLAN (pla2g6-associated neurodegeneration). 10 Beiträge, 5 verwandte Arzneimittel."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

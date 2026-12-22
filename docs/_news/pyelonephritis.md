@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Nierenbeckenentzündung (pyelonephritis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Nierenbeckenentzündung (pyelonephritis). 1 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Nierenbeckenentzündung (pyelonephritis). 1 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/pyelonephritis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Nierenbeckenentzündung (pyelonephritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Nierenbeckenentzündung (pyelonephritis)?">
-<strong>Nierenbeckenentzündung (pyelonephritis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Nierenbeckenentzündung (pyelonephritis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

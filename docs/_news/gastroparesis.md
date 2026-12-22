@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Gastroparese (gastroparesis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Gastroparese (gastroparesis). 1 Beiträge, 4 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Gastroparese (gastroparesis). 1 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/gastroparesis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Gastroparese (gastroparesis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Gastroparese (gastroparesis)?">
-<strong>Gastroparese (gastroparesis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
+<strong>Gastroparese (gastroparesis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

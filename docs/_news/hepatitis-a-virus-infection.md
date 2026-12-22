@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hepatitis A (hepatitis a virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis A (hepatitis a virus infection). 4 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis A (hepatitis a virus infection). 4 Beiträge, 11 verwandte Arzneimittel."
 permalink: /news/hepatitis-a-virus-infection/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Hepatitis A (hepatitis a virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis A (hepatitis a virus infection)?">
-<strong>Hepatitis A (hepatitis a virus infection)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<strong>Hepatitis A (hepatitis a virus infection)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 11 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

@@ -54,6 +54,26 @@ Quelle: [soundchecker.koeln](https://news.google.com/rss/articles/CBMimAFBVV95cU
 
 ---
 
+### [Biocytogen Pharmaceuticals (Beijing) Co., Ltd.: Biocytogen schließt mit PharmaEssentia eine weltweite Exklusivlizenzvereinbarung über einen vollständig humanen VHH-Antikörper ab, um die Entwicklung innovativer Medikamente in der Onkologie zu fördern](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5) · [News-Press NOW](https://news.google.com/rss/articles/CBMiywJBVV95cUxQa19BaUVkdmVWQzFzVHdTN1Nack1XclJPNU5iOW1iTzljRUlyRF9qVy1SaGRGeDdDdHM2eGdHWG5HQnljcmV2VDl1cU1veVJmc3FVS3F4MDhHVnloMXRwbzBtZnlZVDllTFhnSUw0MmlxYzVlT01JWnBmOHFpYm81bklZTEFnVUlXMDh3cGEtZFlNMlNEbERDYmNzbzFsWjN2d3UtRVZBZ0V4LVJkOTRhaUtYcHVzMmxoT2FuM19jM1pibm5Bc0NSRzlCNHF0cWlTN0tXUG1FUWJCbExQZjkzLUdscnFjUGo3TzF4ZlVhNDNMTlB6MlZZZmZreUJrT0c4VU5VRUlWNWJ5SFdIcEZET1BtLUE2MktCYndFY1NBa3kwdkl5cTBzR3JwaU9HR2tIX0UyMkU0SFNoSEQ1cnE5dzYwbHJmUnlocHlF?oc=5)
+
+---
+
+### [Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
+
+Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
+
+---
+
 ### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">Tumor</span>
@@ -521,26 +541,6 @@ Quelle: [SR.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
-
----
-
-### [Die Skin Cancer Foundation reagiert auf den aktualisierten Leistungsstandard der FDA für Solarien. - The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
-
-Quelle: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
-
----
-
-### [Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
 
 ---
 

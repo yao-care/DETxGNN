@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schizophrenie (schizophrenia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schizophrenie (schizophrenia). 6 Beiträge, 9 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schizophrenie (schizophrenia). 6 Beiträge, 10 verwandte Arzneimittel."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Schizophrenie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schizophrenie (schizophrenia)?">
-<strong>Schizophrenie (schizophrenia)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+<strong>Schizophrenie (schizophrenia)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

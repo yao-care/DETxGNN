@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bupropion?">
-<strong>Bupropion</strong> hat derzeit <strong>48 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bupropion</strong> hat derzeit <strong>49 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bupropion mit den 
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (48)
+## Verwandte Nachrichten (49)
+
+### [Studie: Übergewicht hängt auch mit häufigster Magenkrebsform zusammen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNsNnZ3NlQ2UU10bU9wZ1Ffc1lvRFI1NG1jdTdNbE5PQjNJeTdhblN1Mk82SlNpTmFRYjhuSkZDRU4yWHVwRGdGWkN5T1FVR0hwbU5qOFJKajZkM3U1QWVmdGZhdnpzYnZOTEdvTjhMbTZMZGl2TzRvSjd1b2ZCSXo5a0tiNFJGZ3hEUF9kTnlPdDJNNk1fWG45TmxtZUlXMnAwWDBZN1dDOTZiV1pxT245MA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Übergewicht</span>
+
+<span class="news-basis">Bezug: “Übergewicht” → ursprüngliche Indikation</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNsNnZ3NlQ2UU10bU9wZ1Ffc1lvRFI1NG1jdTdNbE5PQjNJeTdhblN1Mk82SlNpTmFRYjhuSkZDRU4yWHVwRGdGWkN5T1FVR0hwbU5qOFJKajZkM3U1QWVmdGZhdnpzYnZOTEdvTjhMbTZMZGl2TzRvSjd1b2ZCSXo5a0tiNFJGZ3hEUF9kTnlPdDJNNk1fWG45TmxtZUlXMnAwWDBZN1dDOTZiV1pxT245MA?oc=5)
+
+---
 
 ### [Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
 

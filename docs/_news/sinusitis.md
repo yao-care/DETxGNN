@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Nebenhöhlenentzündung (sinusitis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Nebenhöhlenentzündung (sinusitis). 2 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Nebenhöhlenentzündung (sinusitis). 2 Beiträge, 4 verwandte Arzneimittel."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Nebenhöhlenentzündung (sinusitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Nebenhöhlenentzündung (sinusitis)?">
-<strong>Nebenhöhlenentzündung (sinusitis)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Nebenhöhlenentzündung (sinusitis)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

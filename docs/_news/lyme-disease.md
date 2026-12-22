@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Borreliose (lyme disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Borreliose (lyme disease). 6 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Borreliose (lyme disease). 6 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Borreliose (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Borreliose (lyme disease)?">
-<strong>Borreliose (lyme disease)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Borreliose (lyme disease)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

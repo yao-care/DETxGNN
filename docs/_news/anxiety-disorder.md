@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Angststörungen (anxiety disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Angststörungen (anxiety disorder). 4 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Angststörungen (anxiety disorder). 4 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Angststörungen (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Angststörungen (anxiety disorder)?">
-<strong>Angststörungen (anxiety disorder)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Angststörungen (anxiety disorder)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

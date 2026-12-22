@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Multiple Sklerose (multiple sclerosis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Multiple Sklerose (multiple sclerosis). 7 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Multiple Sklerose (multiple sclerosis). 7 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Multiple Sklerose (multiple sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Multiple Sklerose (multiple sclerosis)?">
-<strong>Multiple Sklerose (multiple sclerosis)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Multiple Sklerose (multiple sclerosis)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

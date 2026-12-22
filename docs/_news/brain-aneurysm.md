@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hirnaneurysma (brain aneurysm)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hirnaneurysma (brain aneurysm). 1 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hirnaneurysma (brain aneurysm). 1 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Hirnaneurysma (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hirnaneurysma (brain aneurysm)?">
-<strong>Hirnaneurysma (brain aneurysm)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Hirnaneurysma (brain aneurysm)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hirnaneurysma“ 
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/ciclosporin/' | relative_url }}">Ciclosporin</a></li>
 <li><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Cyclosporine</a></li>
 </ul>
 </div>

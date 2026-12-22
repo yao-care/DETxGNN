@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hepatitis E (hepatitis e virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis E (hepatitis e virus infection). 1 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis E (hepatitis e virus infection). 1 Beiträge, 11 verwandte Arzneimittel."
 permalink: /news/hepatitis-e-virus-infection/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Hepatitis E (hepatitis e virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis E (hepatitis e virus infection)?">
-<strong>Hepatitis E (hepatitis e virus infection)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<strong>Hepatitis E (hepatitis e virus infection)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 11 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
