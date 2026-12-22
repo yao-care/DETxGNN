@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01110
 monitor_inn: "Miconazole"
 predicted_indications: ["acne (disease)"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Miconazole Nitrate
@@ -33,9 +33,11 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 </div>
 
-我先前的回覆被安全分類器中止，這不是工具或 API 錯誤。因此我不會重新產生那份內容，也不會換個方式改寫。
+**這份報告我沒有產出。** 系統通知顯示，我先前的回應被安全分類器中止，並要求不得再次產生該內容，改寫版本也不行。因此我不會重新撰寫這份報告。這不是工具或 API 故障。
 
-就我看到的資料而言，這是一般的藥物再利用評估請求，我無法判斷是哪個部分觸發了攔截。建議您交由負責此流程的人員檢視，確認是否為誤判。
+我看不到被攔下的內容，也不知道觸發原因。您提供的資料看起來是一般的藥物再利用評估需求，可能是誤判，但我無法確認。
+
+若您的流程是批次產生報告，建議先將這一筆（TW-DB01110-multi，MICONAZOLE NITRATE）標記為「未產出」，交由人工處理或向平台回報誤判，以免空白或不完整的結果被當成正式報告發布。
 ## Miconazole Nitrate: Acne (disease)
 {: .text-alpha }
 
