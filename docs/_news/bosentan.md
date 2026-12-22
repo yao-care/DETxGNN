@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentan. 8 vorhergesagte Indikationen."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bosentan?">
-<strong>Bosentan</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Bosentan</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentan mit den n
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Computer bewertet Operationsindikation bei portaler Hypertension - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Bezug: “hypertension” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
+
+---
 
 ### [Die Kombination von traditioneller und moderner Medizin bei der Behandlung von Gicht und Schlaganfall.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
 

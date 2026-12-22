@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Herzinsuffizienz (heart disease)"
+title: "Nachrichten zu Herzschwäche (heart disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 14 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Herzschwäche (heart disease). 17 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
-# Nachrichten zu Herzinsuffizienz (heart disease)
+# Nachrichten zu Herzschwäche (heart disease)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzinsuffizienz (heart disease)?">
-<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzschwäche (heart disease)?">
+<strong>Herzschwäche (heart disease)</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzinsuffizienz“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzschwäche“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,31 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzinsuffizienz�
 </ul>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (17)
+
+### [Häufigste Form der Herzschwäche lässt sich umkehren](https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBzLUFjY19fUFR5NkszTmFjbVo1cWRSeUdXcEVxajBtSkV5SzEtb3ZqejdRMGhRMDVBbkM2Uk5aNEs5ZF9sc2hteUNXQ183RmIxX1U3Vlo3eXl0X0tQRklMOFV2ZkJOM0QyQVl4bHlkSkx5VGw1MTN5QXVXb3dLVkx2ckd6WVowZ0NLSlBVN21oNU92M0E?oc=5)
+
+2026-12-21
+
+Quelle: [Scinexx](https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBzLUFjY19fUFR5NkszTmFjbVo1cWRSeUdXcEVxajBtSkV5SzEtb3ZqejdRMGhRMDVBbkM2Uk5aNEs5ZF9sc2hteUNXQ183RmIxX1U3Vlo3eXl0X0tQRklMOFV2ZkJOM0QyQVl4bHlkSkx5VGw1MTN5QXVXb3dLVkx2ckd6WVowZ0NLSlBVN21oNU92M0E?oc=5)
+
+---
+
+### [Ein 73-jähriger Patient mit schwerer Herzerkrankung erholte sich nach einem dreistündigen Eingriff schnell, ohne dass eine offene Operation erforderlich war.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcjcxZGdMZGtSWEQ3MGl4eU4zaUpFakN1bXJ5ZVZEdDFJVjFVRzRFN1lwOFJqa1VJbWgyN0dDdHYyTEtscWpWZlgxVmJVM01SQ2VRWDdTa0NtMENGYmFIaHJVQ24wWldZU1IzZXM3MnZ4LWpOYWlzU2pDLS0tOXloRHE4TDJya3RpdmtUT0RYOVp0TDZINWk4UE84QmVKdF92aHZoT1BMZFNqT25OZzBpUDNwSXI0R2ZpdmFaeVhaSWVzd1BjOUhmQg?oc=5)
+
+2026-12-21
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcjcxZGdMZGtSWEQ3MGl4eU4zaUpFakN1bXJ5ZVZEdDFJVjFVRzRFN1lwOFJqa1VJbWgyN0dDdHYyTEtscWpWZlgxVmJVM01SQ2VRWDdTa0NtMENGYmFIaHJVQ24wWldZU1IzZXM3MnZ4LWpOYWlzU2pDLS0tOXloRHE4TDJya3RpdmtUT0RYOVp0TDZINWk4UE84QmVKdF92aHZoT1BMZFNqT25OZzBpUDNwSXI0R2ZpdmFaeVhaSWVzd1BjOUhmQg?oc=5)
+
+---
+
+### [Herzkrankheit Amyloidose: Hausi Leutenegger (86) wurde notoperiert - 20 Minuten](https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1lzMlBTTzY4SmVvTlltZ3FvbXZrTnhSWWtGaXktVmFuRGhlbWZyTy16ajJrd1FobHg4dDk0UFA5NW9kM0N1dUlCUGppR1BQV2tmYTVLdkNiNGJXQ3Jxa3Y1MUNWRUtfRHNkOWxSQ3lfVmRzbkp5TmI1ZGtPUjJfeENsVHEtNU83TVZNQzcyVDVzWVBVR2ZYV0k4UzkweWI5bkc5TVlrNGIxTGg5OEE?oc=5)
+
+2026-12-20
+
+Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1lzMlBTTzY4SmVvTlltZ3FvbXZrTnhSWWtGaXktVmFuRGhlbWZyTy16ajJrd1FobHg4dDk0UFA5NW9kM0N1dUlCUGppR1BQV2tmYTVLdkNiNGJXQ3Jxa3Y1MUNWRUtfRHNkOWxSQ3lfVmRzbkp5TmI1ZGtPUjJfeENsVHEtNU83TVZNQzcyVDVzWVBVR2ZYV0k4UzkweWI5bkc5TVlrNGIxTGg5OEE?oc=5)
+
+---
 
 ### [Langfristige Melatonin-Einnahme ist mit einem höheren Risiko für Herzinsuffizienz verbunden. - Gazeta Express](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0hLY3JwY0VVOVRaM3NHYUdXdHhpdTBzY09fZVo1T2FuZm50OWpkMWI5YXE2N1RWRjBNYUtXenpKRUpSVlYxRi1wcDdPT2ZCNmd0T3pyNFJlOExCa1dLOU81UUhtUzlXREdqa1JhZEZHcVdXVTR6Z0Qwby1uLXNZY2wxc0FVNjh4TWpPVmZId1NDVVJtekVnNkRxTHJHZjBnV0FBeXJsZ0VZNFZJQ08xYS1GQW1TcXNsWnBLZ2VnWDZBdzl5NHkzdUgzeWpwZGJqRE9HcUpSQQ?oc=5)
 

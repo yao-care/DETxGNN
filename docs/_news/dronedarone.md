@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dronedarone. 9 vorhergesagte Indikationen."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dronedarone?">
-<strong>Dronedarone</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dronedarone</strong> hat derzeit <strong>36 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dronedarone mit de
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (34)
+## Verwandte Nachrichten (36)
 
 ### [Verdacht auf Schlaganfall – Junger Villacher in Not: Sanitäterin hat mich verhöhnt](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkIzLVp5ZFpBQzM2UmFlby14eHI5WXJaZUtiZ3hPMEYtbmJiNTg4QnFKY3J4eE8tN2pESjcwbXVJQm9wM0dTSl91Uy1OdmE5c1BQU2otN2podTlLclU2T3FqWnFrMXFKcjFWc2k4c2NONWZxSkxxWFBxZ1MxZkIwWkFzVnQzalVMUGg2eHMzV1J4QQ?oc=5)
 
@@ -153,6 +153,16 @@ Quelle: [SWR](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3d4LXpPUjBlU
 
 ---
 
+### [Prinz Hitachi nach Schlaganfall in der Klinik: Bruder von Ex-Kaiser Akihito ist ansprechbar](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEJhQmpHTkgtd1QyNFc5SVI4Zk9PRFNhQVVIMUV0TlJ1NndpLXRoa251Q0w2ekpSOGVvWEZ0QzJzUnU0VjFUUkVnWHgtQlphWnhFNnNaaHpKa2ZxNS1ScHc2Rm5VWHB2bjJSeGlCanJ4dVU0OHVJWFVqVTNpQUJNbjZpeTFrMTBkMlZVcElyQlZwLVdHWFhFSFFIcTZYd01CMmtzUVJn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEJhQmpHTkgtd1QyNFc5SVI4Zk9PRFNhQVVIMUV0TlJ1NndpLXRoa251Q0w2ekpSOGVvWEZ0QzJzUnU0VjFUUkVnWHgtQlphWnhFNnNaaHpKa2ZxNS1ScHc2Rm5VWHB2bjJSeGlCanJ4dVU0OHVJWFVqVTNpQUJNbjZpeTFrMTBkMlZVcElyQlZwLVdHWFhFSFFIcTZYd01CMmtzUVJn?oc=5)
+
+---
+
 ### [Entzündungen: Der unterschätzte Auslöser von Herzinfarkt und Schlaganfall - Spektrum der Wissenschaft](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEJKT0Jkd21RNGlCeXZ0V3VKSmI2UENyN0RoV1A0MkVMTmpHZHlld280aC1NSjUzR0pBNmphenZZQzZkQmp1WFYyaGwwT2Q5RFRmRVVReDJqTWRCTFZUNU1YejU5RFc0VWZOS1ozWllObWlHc1hlU2Q0QWY1RUJKWXFGZXBoRE5nMHAzeXdIaDRsdU9MRXc?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Schlaganfall</span>
@@ -190,6 +200,16 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUt3T29MQkw3
 <span class="news-basis">Bezug: “Hirninfarkt” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
 
 Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5HYUU5dHloZmZzamFnVUJvcURSbzBlUExna0QwRnE5TXlkeEk3VzJtQjgwdERaWlA1Vnh1dzZ0QTBiZw?oc=5)
+
+---
+
+### [Japans Prinz Hitachi nach einem Schlaganfall im Krankenhaus: Kaiserhaus informiert über seinen Gesundheitszustand](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmFzVkc4TWpVZTdacXpSekpOZGlFdVR3TWlBR2Q5M3JhSG9DdlV4V1hjZVNXMEQwN2drOEZoZWNtVmgzRzRVa19ld3YtUDNITlpETTVDV3ViZkR0Njg5Vm9wYkIyOUZxTmw5RkRtOHA1T1l4REM0SmZ1Y05yLXFGaU55ZnN2RTFEcUhvSDJ1UW9EVVh0aHpMUS1pY2l6YzZtT2QwWHRXaXhyRW5NTEgtS1VjSDMyRXNRdHBuYU56STk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmFzVkc4TWpVZTdacXpSekpOZGlFdVR3TWlBR2Q5M3JhSG9DdlV4V1hjZVNXMEQwN2drOEZoZWNtVmgzRzRVa19ld3YtUDNITlpETTVDV3ViZkR0Njg5Vm9wYkIyOUZxTmw5RkRtOHA1T1l4REM0SmZ1Y05yLXFGaU55ZnN2RTFEcUhvSDJ1UW9EVVh0aHpMUS1pY2l6YzZtT2QwWHRXaXhyRW5NTEgtS1VjSDMyRXNRdHBuYU56STk?oc=5)
 
 ---
 

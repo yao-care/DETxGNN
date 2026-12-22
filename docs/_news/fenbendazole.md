@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Fenbendazole. 10 vorhergesagte Indikationen."
 permalink: /news/fenbendazole/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Fenbendazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fenbendazole?">
-<strong>Fenbendazole</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Fenbendazole</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fenbendazole mit d
 <p><a href="{{ '/drugs/fenbendazole/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (15)
+
+### [mRNA-Therapie zeigt ermutigende Ergebnisse bei Blasenkrebs](https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Blasenkrebs</span>
+
+<span class="news-basis">Bezug: “Blasenkrebs” → vorhergesagte Indikation „Harnblasenkarzinom (urinary bladder carcinoma)“ (L5)</span>
+
+Quelle: [imTicker](https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5)
+
+---
 
 ### [Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse](https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5)
 

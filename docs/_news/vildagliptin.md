@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vildagliptin. 9 vorhergesagte Indikationen."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Vildagliptin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vildagliptin?">
-<strong>Vildagliptin</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Vildagliptin</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vildagliptin mit d
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Diabetes-Leitlinien 2027: ADA stuft Metformin zur dritten Linie herab - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDZVRl9hcGxyam5rdU5SQUJRb3ZZazhDLVpkb00tZGdaWnZqeTB5cXBwZ1BqcjNkV2F5ZTk4MzJuSzZpTFg5RmMwZjkxRnBtVE9KNXpTT0dKb2J1cTR0RmVBSi13WGY5dzN6M0hMY05iSnh2SlJYRWVvc2lROC1LbUVCSkNLazZlbEhSQUFZY1RCeVRIUWtFY1R3a0xkRlkzUGRJZHp3TGFiWTduNms2YW5yUE5feElZ?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">Diabetes</span>
+
+<span class="news-basis">Bezug: “Diabetes” → ursprüngliche Indikation</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDZVRl9hcGxyam5rdU5SQUJRb3ZZazhDLVpkb00tZGdaWnZqeTB5cXBwZ1BqcjNkV2F5ZTk4MzJuSzZpTFg5RmMwZjkxRnBtVE9KNXpTT0dKb2J1cTR0RmVBSi13WGY5dzN6M0hMY05iSnh2SlJYRWVvc2lROC1LbUVCSkNLazZlbEhSQUFZY1RCeVRIUWtFY1R3a0xkRlkzUGRJZHp3TGFiWTduNms2YW5yUE5feElZ?oc=5)
+
+---
 
 ### [FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes](https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5)
 

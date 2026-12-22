@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sotatercept. 10 vorhergesagte Indikationen."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sotatercept?">
-<strong>Sotatercept</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sotatercept</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sotatercept mit de
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Computer bewertet Operationsindikation bei portaler Hypertension - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Bezug: “hypertension” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
+
+---
 
 ### [Sotatercept erhält starke Empfehlung in ERS-Leitlinie - Springer Nature Link](https://news.google.com/rss/articles/CBMia0FVX3lxTE5nWkp4b1QyVS11U0pOQUFheGRORFNDcWhhd3F5ZnlEMVNGRXRVblJTOXI4S1UtOERIc2hXcFBaZjlrNUVGaWIzVE9BY0MtSHJsc0wzSE5vbVA2MXgtVV9pUFFGN2xvdU04cC1n?oc=5)
 

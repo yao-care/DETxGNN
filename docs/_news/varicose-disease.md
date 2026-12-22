@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Krampfadern (varicose disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krampfadern (varicose disease). 1 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Krampfadern (varicose disease). 2 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Krampfadern (varicose disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Krampfadern (varicose disease)?">
-<strong>Krampfadern (varicose disease)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Krampfadern (varicose disease)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krampfadern“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5)
+
+2026-12-15
+
+Quelle: [AMEOS Gruppe](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5)
+
+---
 
 ### [Krampfadern: Eine stille Krankheit mit hohem Risiko für gefährliche Komplikationen.](https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJsVWZuRm1xZ1pSbzFFVm9DUGltSGpSWm5xaTl4bXdaYTZlc1FkZmFabTNPd09CZi1Gb05SNFpEMjllS3BZWkpWY0ZHc1p6RU1fUVltQlRFWEFUdTJseGpzUzNOdmx5OVd5ZlpxMUJvUloxZUNtMXFoMlU0em4xaThRRnRrbHdUS052aUpEYlJOck1W?oc=5)
 

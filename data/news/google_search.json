@@ -1,278 +1,603 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T07:03:47.669577+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-22T02:23:11.254008+00:00",
+  "count": 41,
   "queries": [
-    "nephrogenem Syndrom der inadäquaten Antidiurese",
-    "nephrogener Diabetes insipidus",
-    "nephrotisches Syndrom",
-    "neurotrophe Keratopathie",
-    "nicht-muskelinvasiver Blasenkrebs",
-    "niedriggradiges fibromyxoides Sarkom",
-    "oberflächlicher Blasenkrebs",
-    "obsolete hypertelorism",
-    "obsolete hyperuricemia",
-    "obsolete neurogenic bladder",
-    "odontogene Zyste",
-    "orale Candidose",
-    "papilläre Konjunktivitis",
-    "paranasal sinus neoplasm",
-    "paranoide Persönlichkeitsstörung",
-    "peptisches Ulkus",
-    "periodische Lähmung",
-    "persistierende fetale Zirkulation",
-    "persistierende pulmonale Hypertonie des Neugeborenen",
-    "phobische Störung",
-    "phototoxische Dermatitis",
-    "phototoxische Reaktion",
-    "postinfektiöse Vaskulitis",
-    "postinfektiöses Syndrom",
-    "posturales Tachykardiesyndrom",
-    "posturales orthostatisches Tachykardiesyndrom",
-    "primäre Amyloidose",
-    "primäre Hyperoxalurie",
-    "primärem kutanem B-Zell-Lymphom",
-    "primäres pulmonales Lymphom",
-    "pulmonalem Blastom",
-    "reifer Star",
-    "renaler Diabetes insipidus",
-    "rhabdomyosarcoma",
-    "schubförmige MS",
-    "schwangerschaftsassoziierte Osteoporose",
-    "schwarzer Hautkrebs",
-    "scleroderma",
-    "sinusoidales Obstruktionssyndrom",
-    "spontane Koronararteriendissektion",
-    "stiller Hirninfarkt",
-    "subarachnoid hemorrhage",
-    "telogenes Effluvium",
-    "thrombotisch-thrombozytopenische Purpura",
-    "thrombozytopenische Purpura",
-    "thyreotoxische periodische Paralyse",
-    "transient ischemic attack",
-    "trigeminoautonome Kopfschmerzen",
-    "trockene Augen",
-    "umschriebene Entwicklungsstörung",
-    "unklassifiziertem myelodysplastischem Syndrom",
-    "urogenitale Schistosomiasis",
-    "vasospastische Angina",
-    "venöse Thromboembolie",
     "vulvar melanoma",
     "xanthogranulomatöse Pyelonephritis",
     "xanthomatosis",
     "zentronukleäre Myopathie",
     "zerebrales Aneurysma",
-    "zerebrovaskuläre Erkrankung"
+    "zerebrovaskuläre Erkrankung",
+    "zirrhotische Kardiomyopathie",
+    "zyklische Neutropenie",
+    "zystische Echinokokkose",
+    "Ösophagus-Candidose",
+    "Ösophaguserkrankung",
+    "Ösophagusulkus",
+    "Ösophagusvarizen mit Blutung",
+    "Ösophagusvarizenblutung",
+    "Übergangszellkarzinom",
+    "β-Ketothiolase-Mangel",
+    "16p11.2-Deletion",
+    "16p11.2-Mikrodeletionssyndrom",
+    "ADA-Mangel",
+    "ADA-SCID",
+    "ADHS",
+    "AL-Amyloidose",
+    "ALCAPA",
+    "Aarskog-Scott-Syndrom",
+    "Aarskog-Syndrom",
+    "Abdominalschwangerschaft",
+    "Acne keloidalis nuchae",
+    "Acne vulgaris",
+    "Adenokarzinom des Dickdarms",
+    "Adenoma malignum",
+    "Adenosarkom",
+    "Adulte Polyglucosan-Körper-Krankheit",
+    "Aggressive systemische Mastozytose",
+    "Agoraphobie",
+    "Akne",
+    "Aknekeloid",
+    "Akute intermittierende Porphyrie",
+    "Akute lymphatische Leukämie",
+    "Akute weibliche Beckenperitonitis",
+    "Akutes Cor pulmonale",
+    "Alkoholentzugsdelir",
+    "Allergische Urtikaria",
+    "Allergisches Asthma",
+    "Alopezie",
+    "Altersstar",
+    "Alterswarze",
+    "Alterswarzen",
+    "Ambras-Syndrom",
+    "Amenorrhoe",
+    "Amyotrophe Lateralsklerose",
+    "Analbuminämie",
+    "Anaphylaxie",
+    "Aneurysma im Gehirn",
+    "Angiodysplasie",
+    "Angiolipom",
+    "Angiosarkom der Leber",
+    "Angioödem",
+    "Angststörungen",
+    "Ansteckende Blutarmut der Einhufer",
+    "Antisynthetase-Syndrom"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "01d95c176151",
-      "title": "Bei einem jungen Mädchen mit Bauchschmerzen und generalisierten Ödemen wurde eine Nierenvenenthrombose aufgrund von Lupus diagnostiziert. - Vietnam.vn",
-      "published": "2026-12-17T10:21:54+00:00",
-      "summary": "Bei einem jungen Mädchen mit Bauchschmerzen und generalisierten Ödemen wurde eine Nierenvenenthrombose aufgrund von Lupus diagnostiziert.&nbsp;&nbsp;Vietnam.vn",
+      "id": "932c87964477",
+      "title": "Medizinische Nachrichtenmeldung vom 21. Dezember: Die Artisse-Technik zur Behandlung von Hirnaneurysmen wird erstmals in Vietnam eingesetzt. - Vietnam.vn",
+      "published": "2026-12-21T03:55:35+00:00",
+      "summary": "Medizinische Nachrichtenmeldung vom 21. Dezember: Die Artisse-Technik zur Behandlung von Hirnaneurysmen wird erstmals in Vietnam eingesetzt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOXBVckVQbUF2aGRZSVpDbThxalNteTN2VG84MTBBNGZzTF9tQlpUT2xTaVdhYUNUUTFnclJ5Qk1jXy0yZ0NWempNN2I2VkxPbFVuRTlQYlVwYmtDYXNWcjlqVlUzbDZmZ1VQbXdaRXU2WGQ3MFIyUUFMbHdjeDRsc3dwNXFJZk5UY2d3VG96aFBHbm55OUh0cEF2QmdGSTRJaXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYUVkWXJucC1teXVXM3VIeG01aEI0Xy1jZkgtYTMzNFoxbWNleUwteEt5c1E2bG5zcjl4V3dPUnZ6NUd3Nzk5eVNwcFpZZ3h3N0ZycldpdmRuMDJjeVNqVGZuTHFwX2NDU1p6VFlEWVlNQWRBelBHSjNjR1Q1c2w3VXJPREh5a3FiN2ZhM0xuTllaaW5MVWt6Z0p3TWo4LThVZE5uZHA4bndpd1gxZzdKeVhRZGQ2anJRM0ZYV0p6UWhuWGxV?oc=5"
         }
       ],
-      "query": "nephrotisches Syndrom"
+      "query": "zerebrales Aneurysma"
     },
     {
-      "id": "8d9cc0272ce6",
-      "title": "Bei einem 14-jährigen Mädchen wurden Bauchschmerzen und allgemeine Schwellungen diagnostiziert – die gefährliche Krankheit Lupus erythematodes. - Vietnam.vn",
-      "published": "2026-12-17T07:00:39+00:00",
-      "summary": "Bei einem 14-jährigen Mädchen wurden Bauchschmerzen und allgemeine Schwellungen diagnostiziert – die gefährliche Krankheit Lupus erythematodes.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b3f3465e711d",
+      "title": "Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung",
+      "published": "2026-12-21T13:00:00+00:00",
+      "summary": "Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher&nbsp;&nbsp;Pharmazeutische Zeitung",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2dBcVF3QzIyNmxpakJmRjZyZDJxbW5pdVR0VzNlU1ZnNXgtLVA4WWtCbXdodmtmZC1FbFF0cUpTaHczOGlhX0gwMTBZMHdYZnJsZl9SUTVSRDZyemFuTXdHbjc5YV9uS0d4ZnNpRUhkMzdvd0ZkLXJySk9SMEphODFlUTFxaHZjRXFhX2t3c3I5VTFBNEEzb1oydzBXdDJBZ2c?oc=5"
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5"
         }
       ],
-      "query": "nephrotisches Syndrom"
+      "query": "ADHS"
     },
     {
-      "id": "5996b8d730d4",
-      "title": "Calciumoxalatkristalle im Urin: Was nun? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "Calciumoxalatkristalle im Urin: Was nun?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "391af59f9d7d",
+      "title": "Mehr Chancen für divergente Hirne - Report Verlag",
+      "published": "2026-12-21T11:22:17+00:00",
+      "summary": "Mehr Chancen für divergente Hirne&nbsp;&nbsp;Report Verlag",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNamsxcDN1bjdiTWZqSUM3OW9haUNNQVNSSlluWlR5UkhsZk5hZU43SHFNYlEtbWpnQkpTcWVfdzNfVXZiblB3NmpfeFlrNXQtRUlZUFRNS2pVRzdWR3RKb1ZqVmZiTWcyQ2NXWGZBT2hsWndsQ3RvM0hOSXBXejk1RW50UnBwc0tTWHFoRFFISlpLRGdsVTBUNw?oc=5"
+          "name": "Report Verlag",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlQWZ3dll1Z2I3ekNudWl2dTVvTnFYM2NfdXNLNlkxOFhfWXpXWWhkR2NRbWE2MUg0THJfLVlIZVBaWTNfTWowVnZPdnlrMUpITWtaWkdfa04tdS10X1JwczN5aHVFbHluTEpNS29ocw?oc=5"
         }
       ],
-      "query": "primäre Hyperoxalurie"
+      "query": "ADHS"
     },
     {
-      "id": "2d9d1ac076f4",
-      "title": "„MS-Buddy“: KI trifft MS-Wissen, AMSEL e.V., Story - lifePR",
-      "published": "2026-12-14T08:20:00+00:00",
-      "summary": "„MS-Buddy“: KI trifft MS-Wissen, AMSEL e.V., Story&nbsp;&nbsp;lifePR",
+      "id": "38eb8d812253",
+      "title": "Ins Gymi mit ADHS - Aarau24",
+      "published": "2026-12-21T10:47:07+00:00",
+      "summary": "Ins Gymi mit ADHS&nbsp;&nbsp;Aarau24",
       "sources": [
         {
-          "name": "lifePR",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRHp3X1FGR2dXcG1MWUVDYkwxS3RGaEh3U05ybmdJMUU4a3A5NTlaQ284cVdqTzBLYU9YY3hQd2dMVXRMdnZZZzNDbjcyNXFtQ0xCNHozSUZ4WklmcVhoUXlwU3hZQmFuS0VjcmJGVjhSZ2xQLWdjZUtUdl9fcjVuYXZkZFRNRTI5TkZZOHBJNklNcGtMT0o1Yi1ZbENtejZyTWtHMzN0NzBDVFFpVFhtTTBEbFlvcklRTmdBbndmRWFCUm5TTlNYTU1NR1Ayc3RROGtEdVBta0FwUUdyM1BqeTJQUTNaYjc0RDhrVTYzX1YtMnNfZWM5VzhPcWpRd1FrVmFoVw?oc=5"
+          "name": "Aarau24",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QajllN200WVRsbXFtd25iLU1hQkVGeXp4dGY2c3dMNHBKWm85Mzh4VXp4eFdHLWNwal9ma0FmZGZaeVhqd0RJUjM5V2dmQ2dKbWdMS09lb1N2cjlGZm5CdU1R?oc=5"
         }
       ],
-      "query": "schubförmige MS"
+      "query": "ADHS"
     },
     {
-      "id": "0543b3d38780",
-      "title": "Ein Jahr nach der Trennung: So feiern Daniel und Patrice Aminati Weihnachten - STERN.de",
-      "published": "2026-12-18T07:39:00+00:00",
-      "summary": "Ein Jahr nach der Trennung: So feiern Daniel und Patrice Aminati Weihnachten&nbsp;&nbsp;STERN.de",
+      "id": "5a041de89baa",
+      "title": "Haßfurt: Mit Oxycodon gegen ADHS – 19-Jähriger am Amtsgericht verurteilt - Main-Post",
+      "published": "2026-12-21T10:00:00+00:00",
+      "summary": "Haßfurt: Mit Oxycodon gegen ADHS – 19-Jähriger am Amtsgericht verurteilt&nbsp;&nbsp;Main-Post",
+      "sources": [
+        {
+          "name": "Main-Post",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "500f0e07758c",
+      "title": "Gesundheits-Check im Naheland: ADHS als Modediagnose? Was betroffene Familien erleben - Rhein-Zeitung",
+      "published": "2026-12-20T16:00:00+00:00",
+      "summary": "Gesundheits-Check im Naheland: ADHS als Modediagnose? Was betroffene Familien erleben&nbsp;&nbsp;Rhein-Zeitung",
+      "sources": [
+        {
+          "name": "Rhein-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzh0bWVmTkxBTER3TnZtRVA0OS1JUW5RazBsN05tVVNXRWwtNmU1SzNmMXdKWXV4bHBOVHNQMUY3RUlWN1BTNUd3MlZxZXFSZDBmUTNMT1lMTDAtbGRtanhOOGZYVVJmZ3ZpZWZqRlFSWU1xc2ZqanV2VXpfZjFidlFvN1VXYzV1T2RPakl5RFNTOE9LVTVkblB0WUFXQ3ZXeFNkZ3pfOHhRb1kyQ0M4dVRWWnlwbDI2c25zWlM1QjU1dU9JcmxUZHhWTQ?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "ddad58f3ff5d",
+      "title": "ADHS als \"Superpower\"? Deshalb relativiert Ex-GNTM-Kandidatin Marie Nasemann diese Aussage - Joyn",
+      "published": "2026-12-20T11:10:00+00:00",
+      "summary": "ADHS als \"Superpower\"? Deshalb relativiert Ex-GNTM-Kandidatin Marie Nasemann diese Aussage&nbsp;&nbsp;Joyn",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcndMN2NFNnAxWkFrQTVVZUhQMXB6T0cycHdoV3lkbEJfQkcyMzhfWnNXZjB5dWZaam5EQW5UX0JBZ2tQTzFqQkp5dmhiSjNRX2ptMXVWdDd0d2c1dGowV1JoeURlY2ltMjVxTTktcUI4QkRjS3hkRjl1NzdVU0pYOE1BMjVuQVNmdHVOYzZkWFZRX1NJT3N6Zmo4d3hWc2t1T2RIU0FSZlZXMFJDVjBvZEdaZDc0RVl4R0ZTT18yZFhvMUJwYS13?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "e771d307e8e9",
+      "title": "Was ADHS in der Menopause so unfassbar anstrengend macht – und was hilft - STERN.de",
+      "published": "2026-12-20T11:06:00+00:00",
+      "summary": "Was ADHS in der Menopause so unfassbar anstrengend macht – und was hilft&nbsp;&nbsp;STERN.de",
       "sources": [
         {
           "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNejFOV1M5c2JKVjZVb3FhOEdvMm9qeERSLS1DQXp1S2pKSmJJbVhuS1k4ZEJTcWhIblA0dzdmMnd4V09kUlg0R05IaEszNlNOLXVmT1V6QTB1LUllaVNUOTJvM0pGMm9ZUU80bEt4Y1lnQXQ5MC1vTlpTNUprOUZFTGI5QmdGM001NW9Ca19JWm02WnJNUy1iMm53bm5NMW9aYmI0Wmtka2lnWDQzcmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazZMeGZOa0tSWU5sVG80a3ZWMWIteHNXRG9mcFBXMWFaZ2ltNE9VREJzZ3pXOU1VX2Z5Sy1CbkEzU2gyeGk0Yl9VZ3NiR1dKWWU2eEVxcEUxMmZ4bVZCTW5KTkI0UkNqSzZxMUliemdsVHhIU3NYdDBZWVQ0dFc1QW9NRVBWLVBGZ3NvbWZ3R2NPRW9BY2U4dHBBWGNMaW1GY0ZRS0JUV0hhSDJYQmVBcl9aMA?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "ADHS"
     },
     {
-      "id": "641ec3039159",
-      "title": "Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“ - HNA",
-      "published": "2026-12-17T20:20:00+00:00",
-      "summary": "Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“&nbsp;&nbsp;HNA",
+      "id": "408e002a6c37",
+      "title": "ADHS bei Schulkindern: Was Eltern über Diagnose und Hilfe in Melle wissen müssen - noz.de",
+      "published": "2026-12-20T04:52:00+00:00",
+      "summary": "ADHS bei Schulkindern: Was Eltern über Diagnose und Hilfe in Melle wissen müssen&nbsp;&nbsp;noz.de",
       "sources": [
         {
-          "name": "HNA",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5"
+          "name": "noz.de",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3l1S3VoenRkWmljTVVKSlloLWVtRENEUFdIdXhrMTd4Y0FNZkJ1dUctYnZVUkJ4cHBqTmI2V0F2MS1tVkhsRFV1S3pvVlVZV2hOQ3ozSldOZzl4TTg5VHVYa1JnQjl1TXl5N05uUjcxUzZ6bDRlbkZobmNVMWV2NGlxa2ZKT1h6RVI1b1VjVEdEZFM3SmNDUzRRQ0ZVajFER3hncG4wV1NSUQ?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "ADHS"
     },
     {
-      "id": "77f55393d2e8",
-      "title": "Nach Trennung: Patrice und Daniel Aminati feiern Weihnachten zusammen - Promipool",
-      "published": "2026-12-17T07:10:00+00:00",
-      "summary": "Nach Trennung: Patrice und Daniel Aminati feiern Weihnachten zusammen&nbsp;&nbsp;Promipool",
+      "id": "a80e446ace73",
+      "title": "Workshop: ADHS, Autismus und Legasthenie—wie wir allen Deutschlernenden helfen können - Goethe-Institut",
+      "published": "2026-12-19T16:33:43+00:00",
+      "summary": "Workshop: ADHS, Autismus und Legasthenie—wie wir allen Deutschlernenden helfen können&nbsp;&nbsp;Goethe-Institut",
+      "sources": [
+        {
+          "name": "Goethe-Institut",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rZFRCczNWYWNqSUs5cG1vdnItUzFQUFY1TXpWS0liZFlLQ1RCLWVYVjk5cVIzYWt6ZWJlNkZySmdMUkI3N04tQWs5REJqVW1qbHl1WnpPd0RnZ256VURGX0stWHA3YVdicndtcGZR?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "5eef3aa84c4b",
+      "title": "Ansturm auf ADHS-Angebote für Erwachsene in Region Zwickau: „Das ist keine Modeerscheinung“ - Freie Presse",
+      "published": "2026-12-19T16:00:00+00:00",
+      "summary": "Ansturm auf ADHS-Angebote für Erwachsene in Region Zwickau: „Das ist keine Modeerscheinung“&nbsp;&nbsp;Freie Presse",
+      "sources": [
+        {
+          "name": "Freie Presse",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXZzTVFla3J6VmRaU2hFbERtUjNtVkQtVXhIRE9aY2RFSG5Bb1lKWUI1bDItb0tfc0k3THRUSGVrRERQX3dKU2FxVmtDTUdIOEJJNHcxUGFmV0xjZ1ZKUjQ3NDQzU29OX1Q5Y2ZBVHlBYXRha0NPenlKYWo1NEs4NUhfZDRyYjEtSklKNkpxdU96eTdSSXpjRUlJV2wwblVTU0dsY0x5TVpKcW5pTzU0bHlGbHVNOU5LeEVRZV9GbjZLMDFDbWt2TUw5aVpBZzBnUlp3MUJwcHJKMldJZ193WHR3?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "878c96e138f2",
+      "title": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027! - soundchecker.koeln",
+      "published": "2026-12-21T18:13:23+00:00",
+      "summary": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!&nbsp;&nbsp;soundchecker.koeln",
+      "sources": [
+        {
+          "name": "soundchecker.koeln",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "bc4898662564",
+      "title": "Ab 40: Japanerinnen schwören auf diese Pflegeprodukte für schöne Haut – ich habe sie getestet - CHIP",
+      "published": "2026-12-21T05:10:00+00:00",
+      "summary": "Ab 40: Japanerinnen schwören auf diese Pflegeprodukte für schöne Haut – ich habe sie getestet&nbsp;&nbsp;CHIP",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQa2NocTU3ZmRBMHEzekVicGI2OGljSFg3SWdwcExZWFh3cXZzVHJEVVU4eGE4NUFmM2p2WW1XQUo4NHVSY1ZNbUt5QjMzRUwzMXlWa1lDWkNNWENhS1ZkdzFSeHlyWVJsdER5ZXAyRFl6X3Exa3pLRkVZS01xSGVrclMxOHRWSXlOcUVTeF9wS1hJWWFNdERLVnoxWFVmd1F5LXc0eFE1MTNUbFRid2JmYWUwcXRzQ19aTXNzekttZl9ZdFF2S3h2RTBMNTJSVUpEanVONzg2X0tRSEdRTnFleE0xXzBSaFozb1MyTjNfd1lFcnlobzJpazZkV2Q1R0RKMEU1QUwwX185Zw?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "9fb29524b894",
+      "title": "Selektivvertrag für raschen Facharztzugang auf GOÄ-Basis bald bundesweit - Ärzte Zeitung",
+      "published": "2026-12-18T13:49:50+00:00",
+      "summary": "Selektivvertrag für raschen Facharztzugang auf GOÄ-Basis bald bundesweit&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmgtUVBXaFVqR3U4c0Jhalk4RzVwYmxWUFV0WVFHZlFTZ3ZjM00yQlNlY1k4Q2ZwY0E3VTgxX2ZZRENWdjNwYURHT1dBTGFxN05JMmZybHJKZWctYm1ReDRlc2ZyX2hadml1aGp4VUc3ZDRneGlwSDdfQmZOamUtaThiT1FCdlRyM1JCRkxpcy12RTlaYWxJVnJSNDlycS05SVl3X0ZiWDdXU0NFUkRtR2pYVlI5QVBTR1l5dDZQSVh1NkFv?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "079419dc67ae",
+      "title": "vfa-Innovationsbilanz 2026: Große Bandbreite bei neuen Medikamenten - Pharmazeutische Zeitung",
+      "published": "2026-12-18T12:30:00+00:00",
+      "summary": "vfa-Innovationsbilanz 2026: Große Bandbreite bei neuen Medikamenten&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRkFhemt5YjBFdGo2ckhuUGx2VG5UX3h1NXdkeVJuUEFqazVoNjk3a1VLNFlzTnJJNk93dnppbENQMVVHcU53QjFQZl9VaEFsbkQyQndHMmQ5ZVRWLWU3RW85ejNWUVBJbnByekNqRDNibGFHTElaZkZQNHBmVnN4d1I3OFRrZTFyUk8yNkE5LTlGR0g5S3h1b1A5cDFrT282a1MteU5QTzR1NUxkanV3N0JBV2FpenFURVNpbC1rR0JzUEcwMTZEQzZRUGN0Z1k?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "125d4f591672",
+      "title": "Martina Cau, Hautpflege erklärt ohne falsche Mythen: „Ein paar Produkte und Sonnenschutz das ganze Jahr über.“ - L'Unione Sarda",
+      "published": "2026-12-17T15:14:51+00:00",
+      "summary": "Martina Cau, Hautpflege erklärt ohne falsche Mythen: „Ein paar Produkte und Sonnenschutz das ganze Jahr über.“&nbsp;&nbsp;L'Unione Sarda",
+      "sources": [
+        {
+          "name": "L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb1B4cWVpR0JTMDVkVmRoaEdUZWlBSmlmajRoN1FWY0pSRTRVMkdFd3Z0MWpFVTZjbE5uVE53dXQzS0ZiRjhJV1RuZldZUURLZjN1MzRQZVNHam5tcVR3OW4yUXc0dnhDNElSOWxLWTRKQldVSEVQYWIyY05zRzZZbHlRSURMaUlNWkY2NnR0cEhhNTJUdmhhc1djcWtLSGFla3pORVBZRzBFUkt3NUlrMDdtQWhmcDYwenkwWXE1Z0t6cHdJZnRFcDZNYk1ROG85YlpKUHJZYWFPQjJU0gHkAUFVX3lxTFBFSmNrMXI1Z0h3TWlSUXc4Uk5sZnY5dTFpcURhbkExWlp5Tloyc3lRT2RBNXBJTnJPcXM0djRrMlVROG9PYjdIV1ZTWTlpRlY3bklyU2YtTVBZc3ZITmd4cU16dnJZNmFiYldJVVNTOEVMSW1iRE9DUjZhV3pNMmg1RF9Gc3dwTzlhRVJyMUVFN084VmlpSWFxcG5TWWZmOE5mUjhJR1BNc2hkOWo2TEFOQ1VOTEtUNVlobndpNEpWY0FwS0ozNTJnOVFpRjVIemo1WHFQbDQ2WEFlWVhPZVczMWlRcw?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "7780cf5e0a52",
+      "title": "Die Frau hatte der Werbung für schnell wirkende Aknecremes geglaubt und musste deshalb einen Arzt aufsuchen. - Vietnam.vn",
+      "published": "2026-12-17T02:57:20+00:00",
+      "summary": "Die Frau hatte der Werbung für schnell wirkende Aknecremes geglaubt und musste deshalb einen Arzt aufsuchen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT1JickgzaGdZUmxJYl9UbV95cmRXVndYNTBGc2daTXRuUGVpTDY2ZDQ5VDQ0TEx4Y1Robk9OeFNzVW1mbVRTRjI0VVFfLWUtQ2FaREZZRm9yZWQ4cHZ4VmJnSDFZdFI2SkxIT0hfYWFWOWd0eVZtY1FNSzJib0l5MUE3OU0xVXhPd3MyS3BCNFBvT0Fxbi10U0dFLW01UQ?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "beb68baaf5a2",
+      "title": "null - austria.com",
+      "published": "2026-12-18T15:41:54+00:00",
+      "summary": "null&nbsp;&nbsp;austria.com",
+      "sources": [
+        {
+          "name": "austria.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcDlmRHdBNzA4ZnR1NnNXMWgxM09fbE5ibEZVMnE1NzRseU95Q3FQMHY0QnpDaVIwOGJMSndwOWduS3dMd20wOWZfNDE1ODBXcTJsOVNqNHRLTllZRHFoVHFtWG1CbEEzeTlYNW5DLWc0eGRxVFZ0RHR3ZG45bnlSeWFpdllCTF9nVEwtNnFidjBLSVJzbUpIVjhwdFVaUG1H?oc=5"
+        }
+      ],
+      "query": "Akute intermittierende Porphyrie"
+    },
+    {
+      "id": "0cd8c2a96aee",
+      "title": "Leben Leukämiepatienten einfach nur „von Tag zu Tag“? - Vietnam.vn",
+      "published": "2026-12-20T15:56:29+00:00",
+      "summary": "Leben Leukämiepatienten einfach nur „von Tag zu Tag“?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Td0R2dmNDeWQzUGdVQThmbjRFYXdjbE45X0JuUS0yYlZEQ3k1MDZwbjF4WVRyUDhzM3dTMGZONjB4aWRfNGhzM2xPVGFWT3dqSUpla0RCcTQ3TUxocTljcUlCSjg2QTkzZVAzcXRKRUROQnVCRkNCN05vbHdMUQ?oc=5"
+        }
+      ],
+      "query": "Akute lymphatische Leukämie"
+    },
+    {
+      "id": "c5c0ad30f69e",
+      "title": "Nach schwerer Krankheit baute Josef Kugler diese Kapelle in Rosna - SWR",
+      "published": "2026-12-19T08:00:00+00:00",
+      "summary": "Nach schwerer Krankheit baute Josef Kugler diese Kapelle in Rosna&nbsp;&nbsp;SWR",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkdKa0FOc21lRU91NnhTRVV6UWlYcnZfTVN2T1NoY21YLTJLcktaSlptUHFEcjlXVkhpS3dZd01HQThUOTZkMXhlODRrVDUtN3F5d2VvZWlna0xJY0dCeHVyenA1QlhkckFxekRTUGU1aGw0WE81ZkY4bFNPLUk0bWd1YTk5WlpiV3MtYU12bmdReV9OYk02aF9pWkctdFNuLVJBOTFfdDBwV0FvZFV5R051R3FZUzF0VkE?oc=5"
+        }
+      ],
+      "query": "Akute lymphatische Leukämie"
+    },
+    {
+      "id": "b5fddec756e4",
+      "title": "Bremer Engel unterstützt Leukämie-Patienten Tony mit Sporttherapie - Weser Kurier",
+      "published": "2026-12-19T04:00:00+00:00",
+      "summary": "Bremer Engel unterstützt Leukämie-Patienten Tony mit Sporttherapie&nbsp;&nbsp;Weser Kurier",
+      "sources": [
+        {
+          "name": "Weser Kurier",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEl2bDRwUGtRLU4zaVlZZlREOUd1b0cyblBqT3ZWTUZmQmlKaUZYX3RzRkJVcVB6SGI4R3pFLWRTV3lYN2dDendhYTVITFAtYWpPSF82MWhfVXJXNC1IZEI0TElFTGEzTlVmV0ZtUzlmNmpfRi1ZdV8zZWdIeE0yd2cxemNjYXdXT0JhWG1zaXBheUlJeHkxOWsyVlIyeGlKZ0gtZXp5bS1wbEhGM1FFV05oNThWcU5aVWtwTjJqVzl5VHJQ?oc=5"
+        }
+      ],
+      "query": "Akute lymphatische Leukämie"
+    },
+    {
+      "id": "5c1d98d47f4c",
+      "title": "Blutkrebs kann schnell fortschreiten, warum wird er also oft erst spät erkannt? - Vietnam.vn",
+      "published": "2026-12-18T02:34:43+00:00",
+      "summary": "Blutkrebs kann schnell fortschreiten, warum wird er also oft erst spät erkannt?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQURjRVdrd0RkMjRfaGVGbVo0eDRJYTBZalFFbVhiRDFIQWtaV1ROSDNldHZRZ1F0SjFNQjRXd3g3THppWEw5QTFaZ1NSRU1aSXI4U0xxaXNFSnN3VXFxcXFaRFhad0ZWS1ZEU0YzaC1ab0JWUWVpVjZwZllxbjhQa0M5RGxNS2lQejBFSlJGd1hEZw?oc=5"
+        }
+      ],
+      "query": "Akute lymphatische Leukämie"
+    },
+    {
+      "id": "738a9d75b0d8",
+      "title": "Bei Kindern sollte aufgrund von Knochenschmerzen auf akute Leukämie geachtet werden. - Vietnam.vn",
+      "published": "2026-12-16T03:11:30+00:00",
+      "summary": "Bei Kindern sollte aufgrund von Knochenschmerzen auf akute Leukämie geachtet werden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzVsTzJiVUVyNUx6Qm9pMnRtUTlSbzRNUF9ybVYzOXJPNldWbXphNEFHbUVzRTJoazJ1ZDRkYl9weFBSODFmdDlKejc2MXRVUWIyVXJfUkhpbFNTWFFHWEJwSFdHbHZMa2plUHFPeVlZQnlwSVhSaXd4eHBsdmI4emVhV3kxZVdjcHNPcA?oc=5"
+        }
+      ],
+      "query": "Akute lymphatische Leukämie"
+    },
+    {
+      "id": "060615371852",
+      "title": "Oft mit Heuschnupfen verwechselt: Schimmelpilzallergie kann das ganze Jahr quälen - Der Bund",
+      "published": "2026-12-21T09:50:23+00:00",
+      "summary": "Oft mit Heuschnupfen verwechselt: Schimmelpilzallergie kann das ganze Jahr quälen&nbsp;&nbsp;Der Bund",
+      "sources": [
+        {
+          "name": "Der Bund",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkxwdEo5MVZ2M0tMM2tuTFhzVzNJTEZaVmdPWC1lWXRPU1lVZG5QRmxVazYxTnJuYXZ6R0NUSW5lNE9KRzl1aUNMbG0wUlpwUXJ4MlhhWTdFLVRZREhUOWRVU01JdWNWbVVhU0s1ZkdFQmR2RUtfcFB1MXFINEhaOVN1Q280Q2pVUVJ2bUo4OWNMQnc?oc=5"
+        }
+      ],
+      "query": "Allergisches Asthma"
+    },
+    {
+      "id": "3b2afab8657d",
+      "title": "Berlin-Marathon: Warum ein Läufer aus Olpe Spenden für kranke Kinder sammelt - Westfalenpost",
+      "published": "2026-12-15T09:20:00+00:00",
+      "summary": "Berlin-Marathon: Warum ein Läufer aus Olpe Spenden für kranke Kinder sammelt&nbsp;&nbsp;Westfalenpost",
+      "sources": [
+        {
+          "name": "Westfalenpost",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWktqY0pHOXNEendva2N6dUc4dGdwNjllTXc0WGxpX3ZmbnEtTXBTYkpkeXZ4U205a3dnOUZmU1NwVE5kQVVzSWx4clQtZWo0c1g0b2Q4OW1xTkJ6YWcwYVVyb001STZLM3ZsZjREeXk2bGpPRmNhSWZUS1AzeC01Zk1JeGoyN3Q3MFY4bVo5VTlyOGNGQzljcnA2MjZ6T0VhQ1F6NERkMFhXRi1XdUhZOFI3UDhCbnBubE1BOFdqaWczenprYVNSN05KaFVXaTZ4NUE?oc=5"
+        }
+      ],
+      "query": "Allergisches Asthma"
+    },
+    {
+      "id": "8405bbd58e52",
+      "title": "Lebensfroh trotz unheilbarer Krankheit: So will ein ALS-Patient andere inspirieren - NDR.de",
+      "published": "2026-12-21T11:06:00+00:00",
+      "summary": "Lebensfroh trotz unheilbarer Krankheit: So will ein ALS-Patient andere inspirieren&nbsp;&nbsp;NDR.de",
+      "sources": [
+        {
+          "name": "NDR.de",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbHlIZmF3dlpIQWxEYlkyalVoa2RCZFJYaVRVdnJ1TF8wQjJjMDZrZGN3OVZ6MVE1Q0RRcjEzVko4WXM0ZldocGFINjYwcTVjRVVlS3I4Y1dhbk4wTEhsSHpDNC1ZT3hmRGR3bDcySUtWMnVSTS1pOFZ3dnFNMkRkcjFQal9VWjlWQy04OHlQS2Y2eXlyd2dEck04VWpZekxTQWZhLW5MSVNfRXZwcmhMV25IR1NqTmRTTzlvMHhOOTlnNnhVcHFqWjRqV1ZQQzU4ZjEwSktGaGlNX3k5Sm9UZUh3V2d2T29lRnpQR0ZwRW8?oc=5"
+        }
+      ],
+      "query": "Amyotrophe Lateralsklerose"
+    },
+    {
+      "id": "bc68b9eb823e",
+      "title": "12 internationale Todesfälle, die uns 2026 das Herz gebrochen haben - Promipool",
+      "published": "2026-12-19T12:00:00+00:00",
+      "summary": "12 internationale Todesfälle, die uns 2026 das Herz gebrochen haben&nbsp;&nbsp;Promipool",
       "sources": [
         {
           "name": "Promipool",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG90QkotTkJWa1FqTHRDampaNF8xUFFGSm9mTXhDRUpSZFRZWjNtbV9WNzRGcUV2eUVsQ0ZvZG9iT0ZlQXBOQnhEZjZqZkV5X2VtYzNrZ3BIVnFGSzJfTjdTV2E2QVF1TWNzSGlqZDNNRHpTTzhtM3huZUtHUE85VUZKQjI0R2pBU21jS2RRWmRQdVNRbnQ5QVFwZnZBS0J0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzVweWc5dm1ZZ01UTEpSXzBNOGJLdkZ5cHB0RWswT1Jzc0xKNUdMSEt2LWdwQ25YdlFhd094WF9UQjJJOTgzQ2k5OTZhcmUtNVFNWG43Sk1VLTVSUktXanI0V203c21GdERzQ3NfYXZjUEQ0cWhSY3VpcEMzZlM1TUgwWWdxNm9uSnhpNWRacHZuSzBtWUxHUXhaM29ueVk?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "Amyotrophe Lateralsklerose"
     },
     {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen - healthcare-in-europe.com",
-      "published": "2026-12-16T07:07:04+00:00",
-      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
-        }
-      ],
-      "query": "spontane Koronararteriendissektion"
-    },
-    {
-      "id": "3cfa8e6866b8",
-      "title": "Hinter geröteten Augen können auch winzige Tierchen stecken - STERN.de",
-      "published": "2026-12-19T07:07:00+00:00",
-      "summary": "Hinter geröteten Augen können auch winzige Tierchen stecken&nbsp;&nbsp;STERN.de",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHRzMWF3RE40WHNhdnQtcm0yUGg2bW5BZFFyNEZpSW1RRmJUeGJySWdSS3BmN21uTXdVZUQyNk1FMjVNOW1ueGtZanFCb0lXZjQyWU50b25vMzhnTnR3aGFLUzFoQ3JTekhBbUtOYUZWUF9KUVhBVGtKUDhMMUtZRW9lVEI3MHBSZmdWUUtiRlVhT0Q4TzlhRXdybkRCOFBySVB3dHNJdU9EaEZwZW5faDdkd3dMQQ?oc=5"
-        }
-      ],
-      "query": "trockene Augen"
-    },
-    {
-      "id": "9d3c1ce38d03",
-      "title": "HLB bringt Rivoceranib drei Monate nach FDA-Zulassung in den USA auf den Markt - 재경일보",
-      "published": "2026-12-19T01:45:15+00:00",
-      "summary": "HLB bringt Rivoceranib drei Monate nach FDA-Zulassung in den USA auf den Markt&nbsp;&nbsp;재경일보",
-      "sources": [
-        {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DSWN3a3M1M0dQalJVMHppSEo4WE5vbWcwZzd1MEwzODV3cHdTWFgtVWE1bXBwSGk3eF9YSlJQcXhLVlJlbjVpRGc2SWpGemFwcXVBeDVwVmVWTUdHUVBqSg?oc=5"
-        }
-      ],
-      "query": "trockene Augen"
-    },
-    {
-      "id": "e6b082fd3ef7",
-      "title": "Was passiert mit den Augen, wenn man nicht blinzelt? - Vietnam.vn",
-      "published": "2026-12-18T02:13:59+00:00",
-      "summary": "Was passiert mit den Augen, wenn man nicht blinzelt?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RLUJCb0dZT0JuTmpFM0xib2lYZVRDUHAwREZLclZUZVVRN2EwR1hsU1h5bUVsenBpb0N5VWpMd1prR2Q2YVFNUFFhTExSd1pucTZYM2o1UmRfU1JjYkRscEg2QTJCRVdlSmpmNGl3NnpabHpRaFE?oc=5"
-        }
-      ],
-      "query": "trockene Augen"
-    },
-    {
-      "id": "04c1405cb44c",
-      "title": "Gerötete, brennende oder juckende Augen? Parthe Apotheke startet Beratungswochen - Taucha kompakt",
-      "published": "2026-12-16T15:40:36+00:00",
-      "summary": "Gerötete, brennende oder juckende Augen? Parthe Apotheke startet Beratungswochen&nbsp;&nbsp;Taucha kompakt",
-      "sources": [
-        {
-          "name": "Taucha kompakt",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDR2N2M3NS1MZXVNN0NGRUV2OEY1X0hScVpMTFpjaFVzYnZkTWQtTV9raXJqY192RF8xdnF4ejBTdTlVWGRyTU9EZFRra0FBdmJMWGxTUHB0YWQ1dlFvamVzaGdKRk9FMnZua3hGZEt4ZFBrWm5qSV96M3FYb0YyVWUtMk1Bd3dHNk1UMlgyYS1rOU5NaXhNb24xSFNMcG9Ka2pSTlFMX3Uzb251aEpZ?oc=5"
-        }
-      ],
-      "query": "trockene Augen"
-    },
-    {
-      "id": "91edb1842b9f",
-      "title": "Asymmetrie des Mundes nach dem Aufwachen: Ärzte warnen davor, dass dieses Phänomen in der kalten Jahreszeit häufig vorkommt. - Vietnam.vn",
-      "published": "2026-12-15T06:19:44+00:00",
-      "summary": "Asymmetrie des Mundes nach dem Aufwachen: Ärzte warnen davor, dass dieses Phänomen in der kalten Jahreszeit häufig vorkommt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEpxY0paSUhwYUZEeFd2cE9CN2tzek9FREkyMzZRTTRqNjRMbTVpUlI2anR1a0RXYjl6YXBydjBlLVI3WkUzVU5ZRlAwcHFNM0FDT2NjdmFhUE1XdVlPWUxlUFdDUzQ5VXpMMF9BWFlWTld0QmVSSHNMaVFlVGU3cWlMVjZZUkp0cUo1em10SUN6TnF3U2xqVGhPcXVXZw?oc=5"
-        }
-      ],
-      "query": "trockene Augen"
-    },
-    {
-      "id": "f602ac4d34f8",
-      "title": "SSA Antikörper Positiv: Ergebnisse, Risiken und nächste Schritte - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "SSA Antikörper Positiv: Ergebnisse, Risiken und nächste Schritte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDFvRnBYV0pKOFJCMkhNZHZZQmlxQUtEMnlfVFhWZ0dpdUpCbi16VWNxQ2VFRm5wWF9SdHNmNUhETF9NbVFpODFoc2ExaUo4SzZaODFDNGVtSW5jMjBUUVhOVVlqWHhlb0hTWU1ZYWRWQVNGSmh4MVhyQ0lnSENmUXdsX3B6azh4eXg0amMxVVBJVGM?oc=5"
-        }
-      ],
-      "query": "trockene Augen"
-    },
-    {
-      "id": "cc195b26409e",
-      "title": "LDL-Cholesterin offenbar kein wesentlicher Risikofaktor für venöse Thromboembolien - Biermann Medizin",
-      "published": "2026-12-18T14:55:47+00:00",
-      "summary": "LDL-Cholesterin offenbar kein wesentlicher Risikofaktor für venöse Thromboembolien&nbsp;&nbsp;Biermann Medizin",
+      "id": "df04b82af2d6",
+      "title": "Doch keine ALS? Neue Autoantikörper weisen auf seltene immunvermittelte Neuropathie hin - Biermann Medizin",
+      "published": "2026-12-18T08:21:53+00:00",
+      "summary": "Doch keine ALS? Neue Autoantikörper weisen auf seltene immunvermittelte Neuropathie hin&nbsp;&nbsp;Biermann Medizin",
       "sources": [
         {
           "name": "Biermann Medizin",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGFUTnFMZ0FQZ2o4TnRvbVNYdUx1ekNIeXRTUFhrdUxYTGdzTlVGbHAxRVNzemhXeDJJVGZuM0FJZkdVYW9ET0hkM3VJby1PSTRrdXhaLUlsZnA0a3piZlNYeG55N1M3YjRxcFphdFY0bWh6U08wSURCR0Z5eThxS2pFUXdjMWpFMUdnbmM3VWFreklPTGpWMW56TlNmYjl6STdSdlo3b0lqdlBFYTVkNGtDNA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0pNc3N4TlRqOG5CNVQ3MDhEenNmSGtIRGlOX1hyM2VialUyM0x3RlM5c1VDUHNTZmxWQVNQc21HSnh1VTVNb1VlbFQ2VXVCblVONGF6ckpLcmVXSk1SUE1yd3lRSXJpQUlfUWFxQS1veVRjSjdsTTZGdTFQNGVDOHV6NUQycjBvd1pfaXJTTk82WkY3NW43TXdnRmdscUxJd0M0ZlpVMFdHMWdVTEtWc2VNc25reWc?oc=5"
         }
       ],
-      "query": "venöse Thromboembolie"
+      "query": "Amyotrophe Lateralsklerose"
     },
     {
-      "id": "b173453aee75",
-      "title": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen - Augsburger Allgemeine",
-      "published": "2026-12-16T17:01:08+00:00",
-      "summary": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen&nbsp;&nbsp;Augsburger Allgemeine",
+      "id": "ea9b652a3f88",
+      "title": "Internationale Zusammenarbeit für mehr Sicherheit in der Geburtshilfe - MedUni Wien",
+      "published": "2026-12-21T06:56:24+00:00",
+      "summary": "Internationale Zusammenarbeit für mehr Sicherheit in der Geburtshilfe&nbsp;&nbsp;MedUni Wien",
       "sources": [
         {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOXhGU2cyMEZkcTFpamUtS3lVcVFVdjdSMEt4MF9KWHVQSVpjYlp1Mm1WZ2dsMDJhWnpYY0t6bVo3SS03WFNmekRLdGhvZnFITlNRZmJjVU51VUVudGQzTDU1ZnozRXpwQ2lDczlqZGdjUGJaOC05Mkt4am5kV19wQWVWXzVhQmI3Z0tzMVVsVkxkRFdwWU9vM042OHB2cHFlU2pqc0g4ak5qb2E4b1hFU3dOTENpT01nTTVpb2RXdy1uWGVJNzJrUWh6a1VJWVlfcGdn?oc=5"
+          "name": "MedUni Wien",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ2d2MTVjb2FpODJaOWl5Nl9yMG84OWpndG4wazdERzU4dlBRSDI1Z1JrblJMMENJUml5T2lWbGM5OUdrMXBzR1NReFYzc2hINk0yRzhzVlpGekYzZ3E3cVRMYi1NSmRqalBDeVk2QlZYU2tsRGdhMC00OUozTXlpaEtORUdNVHZFLVJwUlpnVmF2YzRHMnNZX2pmaW9yRUw2UGhBc1B4Z3FwZ1BIVjdSaHoxaWd2aWpxTGwxTEo4NmRIdkQ3QWRUcEdXeUN3eVZ5WGJ0d1FqWDdMUXF6cXVR?oc=5"
         }
       ],
-      "query": "venöse Thromboembolie"
+      "query": "Anaphylaxie"
+    },
+    {
+      "id": "86b5f4f96e7f",
+      "title": "Dreifacher Vater isst Rindfleisch-Sandwich: Stunden später ist er tot - KOSMO | Eine starke Verbindung!",
+      "published": "2026-12-17T12:50:52+00:00",
+      "summary": "Dreifacher Vater isst Rindfleisch-Sandwich: Stunden später ist er tot&nbsp;&nbsp;KOSMO | Eine starke Verbindung!",
+      "sources": [
+        {
+          "name": "KOSMO | Eine starke Verbindung!",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3V3Qjd6SkhZUnVxYnBRMl9WRml6azRoeWtISkYyMzZJRlF2OTdmRnVkU3liaEYzejZwMzQ0X3FBRTcwcTc2T0xSWGFvMXpyc2F2N0dLejFUdDBtLXI5R0lGS28zYUxoYkQ5Z0hzN3VaRmg4UE9sZUNpRDJpbDJqcE9VaTM3UnRDQnB4UGtzbVI4VGdMX2c?oc=5"
+        }
+      ],
+      "query": "Anaphylaxie"
+    },
+    {
+      "id": "feb3a43f756d",
+      "title": "Tryptase-Testzeitpunkt: Hohe Werte und Mastzellen - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Tryptase-Testzeitpunkt: Hohe Werte und Mastzellen&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXNqUmFTT1BQbWI4dEI3Vm1RYVZMMG1xX2JWYUMzajYzUkJDRXdtSHNsYTEyampqeF9NZ0J0ZkhNbDdpZjQ5dGs0NmkzRXJoVFVkZmJybXN2VV91SUI1dlNfRVBkWDd3ZkZxV0hEMDlsVlZYNjdFOVdldVNCTGpCS0x6UC1aSmJBdUE3NnpGSHFjYlF4WmNFY1F0NEIyVVhBS1RqTVVQeWV4a0JkWHZUNHJXOUxTaWc?oc=5"
+        }
+      ],
+      "query": "Anaphylaxie"
+    },
+    {
+      "id": "8f52c9d1b9a1",
+      "title": "Arbeitsausfälle: Massive Zunahme wegen psychischer Erkrankungen - Deutsches Ärzteblatt",
+      "published": "2026-12-20T18:47:47+00:00",
+      "summary": "Arbeitsausfälle: Massive Zunahme wegen psychischer Erkrankungen&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMEZNTVlSemEwdmJ6dmNvQzNJV2xnM0dDQlN3bUp5cnFTdS1oMjFtd2FZVXo0dFN3WHR3Tnl5T0pRcC04QlVxZzA5NXhvTTZPN05FclRacy1EVDFsRzJpeVVUS3NnWE10bF9UUHhjOEpWMWpOSnEwbkR1Z3RYeFd0SER3SEJ2NzNFb0l5ZjQyc0JncGJNUmFXMXIzTm1vakJ4ZzFHS2NGQm9hWVFIVjdGWlUzWW5VdzRfd3cyZ2lDc2FUeUg2WHUxNWFXMS1ZaG8?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "1b0961cd379e",
+      "title": "Moderne Warnung zur psychischen Gesundheit – Teil 3: Millionen leiden still unter psychischen Störungen - Vietnam.vn",
+      "published": "2026-12-20T08:19:31+00:00",
+      "summary": "Moderne Warnung zur psychischen Gesundheit – Teil 3: Millionen leiden still unter psychischen Störungen&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUZVRWU3aUllZkdyaDRyR0ROUXN2OFpzdHdYYWdJaTlBVjBiMkRoVkhKRkpKd0tkZEo3SjFyTDRFWU5lV0lQTVVlM291dzRtSmFYN2FGakh2ZGktLWdVWHYxVlRFNDdOcjc2bG1KSnZ0YVBvRTNRUmZ2aEdsUGhUYU9LeVNQOXM4bEdfWjZxYVpTbElyYTg3a1BoNW5mcjJUWllfOENldkxUUlRoWEpSa19Pc1U1UUwwZnQzNXVwczUtdm9iUXN3RG9RV2tPQQ?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "b199906ad1fe",
+      "title": "Krisenjahr 2026: Wie geht es der Jugend seelisch? - Aachener Zeitung",
+      "published": "2026-12-20T06:15:05+00:00",
+      "summary": "Krisenjahr 2026: Wie geht es der Jugend seelisch?&nbsp;&nbsp;Aachener Zeitung",
+      "sources": [
+        {
+          "name": "Aachener Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY056emVzS1VOektuT2tvenJQeHN4STc0Z21raklPTndHVWRoZUdsS0NmczI0U05ZY3lmRjc3c0VSTVNUXzROTkZGTGtQZFBRQXJzc0FfS3NBbndaclFUUUpkYy1WR01zV21sdS1NdWEySHhyTjRBNWlkZ2N5VExwLTNwSnAtQXc3OFE4V3Vnb1RDQjJhS19nRWt2OEdPWUZJZDFGeEV5MHE?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "3013650d0c93",
+      "title": "Ärztin Lisa Federle: Warum Krisen unsere Ängste dauerhaft verstärken - Dosya Haber",
+      "published": "2026-12-19T12:22:03+00:00",
+      "summary": "Ärztin Lisa Federle: Warum Krisen unsere Ängste dauerhaft verstärken&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHF3VWNPWTJxWWZvT2RkZnBSSi1Td3ltUlczRnVISEx5UVd2d3NlLWstQ1R6aE9zSVMwU01tUVhpNHowdlN1RUZZd2xBWUJqdXlZR3FpVzRoSUxtX3FIbk1nVGQtbFl4Yk5jQTF4WDRsdjNlWkRLTDJiUTJQWTFFaHlNeGhOX0VUZzdDUlFwOGJfVTBTVVNzM2xKT3VXckFWSmxka2gyMm5Sd1R5YjlEM0tyWQ?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "7048e8b058d7",
+      "title": "Paracetamol-Challenge auf TikTok: Warum Jugendliche für Likes ihre Gesundheit aufs Spiel setzen - Frankfurter Rundschau",
+      "published": "2026-12-17T16:49:00+00:00",
+      "summary": "Paracetamol-Challenge auf TikTok: Warum Jugendliche für Likes ihre Gesundheit aufs Spiel setzen&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXZ4MGQ0cXdncjR6Z285WFQzd05Iek5WOTNjdzIzWXZ6cnlzQlpsdlFiR2RxdFVmdHU2cm45SnVwOVkyaFZKbGZobng5emZsODhUd1RKYXFKSVJQOFZ4SElyRWRydDZiZ3NuWWs4VEIyQzVfalcxTFdHUVZubERBRElxM3V2VkV5TGRGTVNhMS0zYS1HejJNTHQ5U2h4Qi1HajhVZVFSbHRoQQ?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "cd74c1ab2524",
+      "title": "Die Spielsucht bestimmte sein Leben: „Dann passiert was Schlimmes“ - Merkur.de",
+      "published": "2026-12-17T15:36:12+00:00",
+      "summary": "Die Spielsucht bestimmte sein Leben: „Dann passiert was Schlimmes“&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHZMM3hfbUxBZXBSWncxbjZ3VzI0UGpMY3hpREM1RVN0VFhtRXJGalV0OG5MdDJaellpcVp5RDd3d2FCMVg4VFRsUy0wbXZEdzBTbng1WEk1ajlpc0FIZmN1Z3lxdnNSRWVaSl83NmZBYVlQcWhNSVJ5YmozTC00Zm9Id3FOeU9YOFhvQlZzNWR0dEl3M1RkTGx1RTFwaXpQSFVHV1FwLUpYOFpORlhiLXBHaVZKY2NnSWRwYVNhSF9wc0g3N0ln?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "a81f8888f904",
+      "title": "Schweizer Forscher finden Gehirnsignal, das Wechsel zwischen Ruhe und Konzentration zeigt - Watson",
+      "published": "2026-12-16T19:00:00+00:00",
+      "summary": "Schweizer Forscher finden Gehirnsignal, das Wechsel zwischen Ruhe und Konzentration zeigt&nbsp;&nbsp;Watson",
+      "sources": [
+        {
+          "name": "Watson",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa3RzLTRNM3E4TTVhU0laYUZoOXF5b3BRenpFNi01Z3BYZ0llM0xxb2w2a3dBc214ZmRBa3BVc0RhRFpMdEJGU2lhOEhqT3gzc3J2a0xkLTRvRGhUZmxWOHVxazU0eXNaZVdwcHdXYU5ZRXd4Z3FRelMxRDQtNDV3Y09PRXcwT0hYeXVVTHEwbDc3NTRoMzZSdm1EZ3lGSDBoV2lHQUp6RVRXTTlpTVpERlZB?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "5b5fbfd266a9",
+      "title": "Herforder Praxis zeigt, was Ergotherapie kann - Westfalen-Blatt",
+      "published": "2026-12-16T17:11:00+00:00",
+      "summary": "Herforder Praxis zeigt, was Ergotherapie kann&nbsp;&nbsp;Westfalen-Blatt",
+      "sources": [
+        {
+          "name": "Westfalen-Blatt",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzN6UF91RVpZUzRwYTVXY3NseG42R3lXNFRMV1AyY3RXNmJRTE9sMndNRFZZQ2RlOGtucFRFYnVvVWJxVjgyZ2JnMDFiWkR4UUNiVjhxUDBqcWVVTzljTDJBVjc1Slk2OHpJdXI5anhYWTRFUjhlVkpZOXhwMnR5XzF3TE1ZdG9JY3pTNkxWQnlUUHBqRjVTYnJrZ3JpbDB1a29rek91UVctaG15UFVPME5VRE5XbDVSZm1xOWhBNDUwVW5XNnQ5dTJJLUdqWjJIZWUzbg?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "8d00946de578",
+      "title": "Psychische Erkrankungen: Studie zeigt Wirkung psychedelischer Substanzen - SRF",
+      "published": "2026-12-16T04:53:09+00:00",
+      "summary": "Psychische Erkrankungen: Studie zeigt Wirkung psychedelischer Substanzen&nbsp;&nbsp;SRF",
+      "sources": [
+        {
+          "name": "SRF",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajB5T1hIRmItYnFISTBTdTloWkhrU0FuWlpac0w4X3hCMzBWbGRqY2xjZENWOTNQOUFySHJja2VVaThmOFpyd3VWMkxva3luZ0EtZ2NaSEpzOTNHd25qYldLdnRTaFU3czBWTmdzcUtaaGZ2MzFTWVZXYXJkb2VCZThkWFlLYzduOFJmSC1VOEY0NnFWWWt3N3BWQkhBUlIwaTY4R1JFbVFfYmRsN2puQ0c2RTRZVUExeEpZNw?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
+    },
+    {
+      "id": "098a45a97c01",
+      "title": "Gedeon Richter hat eine klinische Studie mit einem neuen Wirkstoffkandidaten zur Behandlung der sozialen Angststörung begonnen - TradingView",
+      "published": "2026-12-15T13:30:00+00:00",
+      "summary": "Gedeon Richter hat eine klinische Studie mit einem neuen Wirkstoffkandidaten zur Behandlung der sozialen Angststörung begonnen&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MNUxhZlF3XzF3X0tLTmNzckh5RzJYU0xMZGNyRTZZaDVIeTVQRlZJcGJEeE14RC1xX0I2MENDaGtNQU9PTnB6a3k0MDdlODI0RnlYTGRvNHptOUJQZ0F3UEota0ROWjVnOFE?oc=5"
+        }
+      ],
+      "query": "Angststörungen"
     }
   ]
 }

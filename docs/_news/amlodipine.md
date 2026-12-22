@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Amlodipine. 9 vorhergesagte Indikationen."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Amlodipine?">
-<strong>Amlodipine</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Amlodipine</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Amlodipine mit den
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (15)
+
+### [Computer bewertet Operationsindikation bei portaler Hypertension - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Bezug: “hypertension” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
+
+---
+
+### [Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
+
+---
+
+### [Hirnblutung! Tierschützer und TV-Star Alex Panknin stirbt während Dreharbeiten](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVy1yd2dvUUNWMnd2RHNxeG5Qd1pLZlgzbkhaMGlpeGUwMmN0WEZFRWdsQVJuMDd4ZWdzYjU5WG1FblpvTGZHT3dWa2xRQURYSXllTnJLSWJnSlZvcG85ZWNZZll2WUFWSnlZVm1OVm5aVU9jNkpZUXgwQ0Rla2ZYM1pXb0VJcUR6WmxYZjVkN0ZsYUxfS2NoeWlpRG5TVXptTGJDOFZuTUJjUE1ZbWktckhQdm95MlZQY285UG1HeFFzc2dncmpkYg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVy1yd2dvUUNWMnd2RHNxeG5Qd1pLZlgzbkhaMGlpeGUwMmN0WEZFRWdsQVJuMDd4ZWdzYjU5WG1FblpvTGZHT3dWa2xRQURYSXllTnJLSWJnSlZvcG85ZWNZZll2WUFWSnlZVm1OVm5aVU9jNkpZUXgwQ0Rla2ZYM1pXb0VJcUR6WmxYZjVkN0ZsYUxfS2NoeWlpRG5TVXptTGJDOFZuTUJjUE1ZbWktckhQdm95MlZQY285UG1HeFFzc2dncmpkYg?oc=5)
+
+---
+
+### [Noch nicht bei 100 Prozent – Kitz-Sieger nach Hirnblutung: "Habe immer noch Zweifel"](https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2MxVmJYWXU1MXNFWGp2WnhXblVxUXlOMl8ybVhBU2NOd3RLRjE4R0ItZHdTY1NWZlJtTTA2MS1rcDc1NjByVVVqZUM2SU41Znd3OHFGZ2cxLVkxRHZuUGNRZ1dUOEhqUnVNR05Vb1VyYVg3emFGcnBrSm5sMElHb20xc3c1V0NRLVlhVkh3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2MxVmJYWXU1MXNFWGp2WnhXblVxUXlOMl8ybVhBU2NOd3RLRjE4R0ItZHdTY1NWZlJtTTA2MS1rcDc1NjByVVVqZUM2SU41Znd3OHFGZ2cxLVkxRHZuUGNRZ1dUOEhqUnVNR05Vb1VyYVg3emFGcnBrSm5sMElHb20xc3c1V0NRLVlhVkh3?oc=5)
+
+---
 
 ### [Beliebte Greifswalder Späti-Betreiberin erleidet Hirnblutung - ihr Lebenswerk steht vor dem Aus - Ostsee Zeitung](https://news.google.com/rss/articles/CBMiowJBVV95cUxNek5KdDlsbmNjVW9tWlRVLUZiTFBUUFlFRnpVajNROTRoR0tSSnVxVC1lQS1CRFNuMUwyY1BYbHYxN0RBRFppY2djR05IY2VMcTFCT0p2S1ZReDhndEZOc0RRWnVrQ1YySndxZVBQUVRmV3VVRE9WUEl4eEg1VGdCTmJSQmlsSWRkUzBFUS1vdGZEM0Z4X0haMWZOY0tGdEJqZEtvSVZPMUI0UERWQVM2MjZBNjZRN0VIaDVGMjVqM2RXMnRodkUxOVA5el9fZi1GS041NDQ5RXM0Sm5CbWtvVUZvdDZhcHlWbUJLbURVbTlGeFFHMEZLd3VURUpiZlhGUFZLRzNFaVJOdG11SzV3THhLOXJ0cmJGSEF5MkRMNW5QNVHSAb8CQVVfeXFMTUlwOGxzTW1mXzBHenlwRk1lUlpzSG43YmlMcnd1RVBiVDlEYzJ1Vm5VNTR0V0xvVVpxNjlJdTgtSWpwTmxFR2RadENoc3lCUFJIZDhkSW9ZNXJTUWR4Q2k4ZHdPdUxZUlBYdm40MXo1U1JIejVHQnJEYk83VFkxUFJuX1pFWmFzRXY4TXk5QURXMU05dlRjRjJhcmwzaVctYllmVEVMQU5qTUV1c2ZUdkdOWllTNVprMERyMUU1Uzl1NFJuUkpKVzRuRndXbFZpWmY1LWIwWkFPWDBQRXNMYWFPTF9NLVVWUUFNN3otak9EeEIzbDdYbkVxd3IyNmdiRmtQNDNsdFlDYjVrOGNEMUtQZHJhc3RZN21FeGpzQk9aRk4wbkY5Q25JcUQ4WnQ2MURxVnY3WFZhMTRrNzAyVQ?oc=5)
 
