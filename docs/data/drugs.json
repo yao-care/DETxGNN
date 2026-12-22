@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 558,
+  "total_count": 550,
   "source": "DETxGNN",
   "drugs": [
     {
@@ -746,7 +746,7 @@
     {
       "slug": "bupropion-hydrochloride",
       "name": "Bupropion Hydrochloride",
-      "evidence_level": "L5",
+      "evidence_level": "L2",
       "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
@@ -1076,7 +1076,7 @@
     {
       "slug": "clomipramine-hydrochloride",
       "name": "Clomipramine Hydrochloride",
-      "evidence_level": "L5",
+      "evidence_level": "L3",
       "indication_count": 8,
       "original_indication": "",
       "predicted_indication": "",
@@ -1332,16 +1332,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/degarelix/"
-    },
-    {
-      "slug": "degarelix-acetate",
-      "name": "Degarelix Acetate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/degarelix-acetate/"
     },
     {
       "slug": "delamanid",
@@ -2014,16 +2004,6 @@
       "url": "/drugs/fentanyl/"
     },
     {
-      "slug": "fentanyl-citrate",
-      "name": "Fentanyl Citrate",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fentanyl-citrate/"
-    },
-    {
       "slug": "ferric-maltol",
       "name": "Ferric Maltol",
       "evidence_level": "L5",
@@ -2152,16 +2132,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ganirelix/"
-    },
-    {
-      "slug": "ganirelix-acetate",
-      "name": "Ganirelix Acetate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ganirelix-acetate/"
     },
     {
       "slug": "gefitinib",
@@ -2524,16 +2494,6 @@
       "url": "/drugs/indacaterol/"
     },
     {
-      "slug": "indacaterol-acetate",
-      "name": "Indacaterol Acetate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/indacaterol-acetate/"
-    },
-    {
       "slug": "inotersen-sodium",
       "name": "Inotersen Sodium",
       "evidence_level": "L5",
@@ -2682,16 +2642,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ivabradine/"
-    },
-    {
-      "slug": "ivabradine-hydrochloride",
-      "name": "Ivabradine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ivabradine-hydrochloride/"
     },
     {
       "slug": "ivosidenib",
@@ -3134,16 +3084,6 @@
       "url": "/drugs/memantine/"
     },
     {
-      "slug": "memantine-hydrochloride",
-      "name": "Memantine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/memantine-hydrochloride/"
-    },
-    {
       "slug": "mepolizumab",
       "name": "Mepolizumab",
       "evidence_level": "L5",
@@ -3292,16 +3232,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/miconazole/"
-    },
-    {
-      "slug": "miconazole-nitrate",
-      "name": "Miconazole Nitrate",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/miconazole-nitrate/"
     },
     {
       "slug": "midazolam",
@@ -3752,16 +3682,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/palonosetron/"
-    },
-    {
-      "slug": "palonosetron-hydrochloride",
-      "name": "Palonosetron Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/palonosetron-hydrochloride/"
     },
     {
       "slug": "panitumumab",

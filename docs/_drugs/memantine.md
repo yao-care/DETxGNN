@@ -5,6 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 289
 evidence_level: L5
 indication_count: 4
+drugbank_id: DB01043
 monitor_inn: "MEMANTINE"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
 last_modified_at: 2026-11-24

@@ -5,6 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 194
 evidence_level: L5
 indication_count: 2
+drugbank_id: DB00813
 last_modified_at: 2026-11-24
 description: "Fentanyl: vorhergesagte neue Indikation Nephrogenes Syndrom der inadäquaten Antidiurese (Evidenzstufe L5). Ursprüngliche Indikation: Schmerz"
 monitor_inn: "FENTANYL"

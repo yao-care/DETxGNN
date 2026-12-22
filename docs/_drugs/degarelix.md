@@ -5,6 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 139
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB06699
 last_modified_at: 2026-11-24
 description: "Degarelix: vorhergesagte neue Indikation Hypertrichose (Evidenzstufe L5). Ursprüngliche Indikation: Prostatakarzinom (Prostatic Neoplasms)"
 monitor_inn: "DEGARELIX"

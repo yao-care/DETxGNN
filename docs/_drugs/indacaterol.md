@@ -5,6 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 238
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB05039
 monitor_inn: "INDACATEROL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "headache disorder", "trigeminal autonomic cephalalgia", "paratenonitis", "calcific tendinitis", "hypertrichosis (disease)", "bronchial disease", "myositis", "anaphylaxis", "Ambras type hypertrichosis universalis congenita"]
 last_modified_at: 2026-11-24

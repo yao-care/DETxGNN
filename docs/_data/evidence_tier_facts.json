@@ -935,14 +935,14 @@
   }
  },
  "low": {
-  "count": 463,
+  "count": 455,
   "by_level": {
-   "L5": 463
+   "L5": 455
   },
-  "with_current": 439,
+  "with_current": 432,
   "none_current": 5,
-  "without_data": 20,
-  "with_reviews": 445,
+  "without_data": 19,
+  "with_reviews": 438,
   "rows": [
    {
     "t": "Denosumab",
@@ -1187,17 +1187,6 @@
     "x": 0
    },
    {
-    "t": "Indacaterol Acetate",
-    "u": "/drugs/indacaterol-acetate/",
-    "l": "L5",
-    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
-    "lt": 10,
-    "lv": 8,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
-    "x": null
-   },
-   {
     "t": "Memantine",
     "u": "/drugs/memantine/",
     "l": "L5",
@@ -1207,17 +1196,6 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
-   },
-   {
-    "t": "Memantine Hydrochloride",
-    "u": "/drugs/memantine-hydrochloride/",
-    "l": "L5",
-    "i": "Pulmonale Hypertonie",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Telmisartan",
@@ -1539,17 +1517,6 @@
     "x": 0
    },
    {
-    "t": "Ivabradine Hydrochloride",
-    "u": "/drugs/ivabradine-hydrochloride/",
-    "l": "L5",
-    "i": "Hypertrichose",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Miglustat",
     "u": "/drugs/miglustat/",
     "l": "L5",
@@ -1869,17 +1836,6 @@
     "x": 0
    },
    {
-    "t": "Fentanyl Citrate",
-    "u": "/drugs/fentanyl-citrate/",
-    "l": "L5",
-    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Golimumab",
     "u": "/drugs/golimumab/",
     "l": "L5",
@@ -1911,17 +1867,6 @@
     "r": 5,
     "rs": "„Alle drei gültig (3 von 3); im Handel“ → Verweis auf Tabelle",
     "x": 0
-   },
-   {
-    "t": "Palonosetron Hydrochloride",
-    "u": "/drugs/palonosetron-hydrochloride/",
-    "l": "L5",
-    "i": "Migräne",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Pantoprazole",
@@ -2309,17 +2254,6 @@
     "x": 0
    },
    {
-    "t": "Degarelix Acetate",
-    "u": "/drugs/degarelix-acetate/",
-    "l": "L5",
-    "i": "Hypertrichose",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
-   },
-   {
     "t": "Dexamethasone",
     "u": "/drugs/dexamethasone/",
     "l": "L5",
@@ -2406,17 +2340,6 @@
     "r": 2,
     "rs": "Entfernt: „Zudem sind beide deutschen Zulassungen erloschen“",
     "x": 0
-   },
-   {
-    "t": "Ganirelix Acetate",
-    "u": "/drugs/ganirelix-acetate/",
-    "l": "L5",
-    "i": "Hypertrichose",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-    "x": null
    },
    {
     "t": "Glucagon",
@@ -5926,17 +5849,6 @@
     "r": 4,
     "rs": "„alle Zulassungen aufgehoben“ → keine zentrale EU-Zulassung für Menschen, 16 gültige für Tierarzneimittel",
     "x": 0
-   },
-   {
-    "t": "Miconazole Nitrate",
-    "u": "/drugs/miconazole-nitrate/",
-    "l": "L5",
-    "i": "acne (disease)",
-    "lt": 0,
-    "lv": 0,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Mirtazapine",

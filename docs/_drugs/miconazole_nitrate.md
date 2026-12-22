@@ -1,4 +1,7 @@
 ---
+noindex: true
+sitemap: false
+search_exclude: true
 layout: default
 title: Miconazole Nitrate
 parent: Nur Modellvorhersage (L5)
@@ -32,8 +35,6 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 ## Pharmazeutischer Bewertungsbericht
 
 </div>
-
-上一則回覆被安全分類器中止了，這不是工具或 API 錯誤，後面的內容沒有送出。我不會重新產生或改寫那份內容，因此這次無法交付完整報告，已顯示的部分也不完整，請不要直接發布。
 
 如果這屬於誤判，建議交由負責此流程的人員人工檢視這筆資料。我也可以協助其他不涉及重寫該內容的工作，例如檢查產生報告的程式流程。
 ## Miconazole Nitrate: Acne (disease)

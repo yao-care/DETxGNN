@@ -19,7 +19,7 @@ Vorhersagen zur Arzneimittel-Repositionierung fuer zentral in der EU (EMA) zugel
 
 | Element | Anzahl |
 |------|------|
-| **Arzneimittelberichte** | 558 |
+| **Arzneimittelberichte** | 550 |
 | **Gesamtvorhersagen** | 2,923,566 |
 | **Einzigartige Arzneimittel** | 724 |
 | **Einzigartige Indikationen** | 17,041 |

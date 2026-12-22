@@ -5,6 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 340
 evidence_level: L4
 indication_count: 4
+drugbank_id: DB00377
 last_modified_at: 2026-11-24
 description: "Palonosetron: vorhergesagte neue Indikation Migräne (migraine disorder) (Evidenzstufe L4). Ursprüngliche Indikation: Erbrechen, Übelkeit, Krebs (Krebstherapie-assoziiert)"
 monitor_inn: "PALONOSETRON"

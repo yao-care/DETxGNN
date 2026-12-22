@@ -5,6 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 206
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB06785
 last_modified_at: 2026-11-24
 description: "Ganirelix: vorhergesagte neue Indikation Hypertrichose (Evidenzstufe L5). Ursprüngliche Indikation: Assistierte Reproduktionstechniken"
 monitor_inn: "GANIRELIX"
