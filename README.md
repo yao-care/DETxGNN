@@ -24,18 +24,18 @@ Vorhersagen zur Arzneimittel-Repositionierung fuer zentral in der EU (EMA) zugel
 | **Einzigartige Arzneimittel** | 724 |
 | **Einzigartige Indikationen** | 17,041 |
 | **DDI-Daten** | 160,235 |
-| **FHIR-Ressourcen** | 469 MK / 2,729 CUD |
+| **FHIR-Ressourcen** | 481 MK / 2,804 CUD |
 
 ### Verteilung der Evidenzstufen
 
 | Evidenzstufe | Berichtsanzahl | Beschreibung |
 |---------|-------|------|
-| **L1** | 10 | Mehrere Phase-3-RCTs |
-| **L2** | 19 | Einzelne RCT oder mehrere Phase-2-Studien |
+| **L1** | 13 | Mehrere Phase-3-RCTs |
+| **L2** | 21 | Einzelne RCT oder mehrere Phase-2-Studien |
 | **L3** | 18 | Beobachtungsstudien |
-| **L4** | 24 | Praeklinische / mechanistische Studien |
-| **L5** | 386 | Nur computationale Vorhersage |
-| **N/A** | 12 | Nur bekannte Anwendungen (keine neuen Vorhersagen) |
+| **L4** | 26 | Praeklinische / mechanistische Studien |
+| **L5** | 465 | Nur computationale Vorhersage |
+| **N/A** | 15 | Nur bekannte Anwendungen (keine neuen Vorhersagen) |
 
 ### Nach Quelle
 
