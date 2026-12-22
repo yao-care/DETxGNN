@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 41 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 44 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>41 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>44 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,31 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (41)
+## Verwandte Nachrichten (44)
+
+### [Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
+
+2026-12-21
+
+Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
+
+---
+
+### [Ins Gymi mit ADHS](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QajllN200WVRsbXFtd25iLU1hQkVGeXp4dGY2c3dMNHBKWm85Mzh4VXp4eFdHLWNwal9ma0FmZGZaeVhqd0RJUjM5V2dmQ2dKbWdMS09lb1N2cjlGZm5CdU1R?oc=5)
+
+2026-12-21
+
+Quelle: [Aarau24](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QajllN200WVRsbXFtd25iLU1hQkVGeXp4dGY2c3dMNHBKWm85Mzh4VXp4eFdHLWNwal9ma0FmZGZaeVhqd0RJUjM5V2dmQ2dKbWdMS09lb1N2cjlGZm5CdU1R?oc=5)
+
+---
+
+### [Haßfurt: Mit Oxycodon gegen ADHS – 19-Jähriger am Amtsgericht verurteilt](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5)
+
+2026-12-21
+
+Quelle: [Main-Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5)
+
+---
 
 ### [Gesundheits-Check im Naheland: ADHS als Modediagnose? Was betroffene Familien erleben](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzh0bWVmTkxBTER3TnZtRVA0OS1JUW5RazBsN05tVVNXRWwtNmU1SzNmMXdKWXV4bHBOVHNQMUY3RUlWN1BTNUd3MlZxZXFSZDBmUTNMT1lMTDAtbGRtanhOOGZYVVJmZ3ZpZWZqRlFSWU1xc2ZqanV2VXpfZjFidlFvN1VXYzV1T2RPakl5RFNTOE9LVTVkblB0WUFXQ3ZXeFNkZ3pfOHhRb1kyQ0M4dVRWWnlwbDI2c25zWlM1QjU1dU9JcmxUZHhWTQ?oc=5)
 

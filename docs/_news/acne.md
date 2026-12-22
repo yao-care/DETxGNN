@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Akne (acne)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Akne (acne). 6 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Akne (acne). 7 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/acne/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Akne (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Akne (acne)?">
-<strong>Akne (acne)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Akne (acne)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Akne“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5)
+
+2026-12-21
+
+Quelle: [soundchecker.koeln](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5)
+
+---
 
 ### [4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.](https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5)
 
