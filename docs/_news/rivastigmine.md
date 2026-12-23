@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigmine?">
-<strong>Rivastigmine</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigmine</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (20)
+
+### [THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
+
+---
 
 ### [Neuer Forschungsansatz gegen Schlaganfälle, Demenz und Tumore](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFNWFMyb2pYczBpQUd6LVo4VkZqZVVTTjhWVXBzR2VhV0JCV2pkU2MtU0gzZjZ6bGJfQlFxVVlFSDRMaWs2QzYxemk4UkNqSHVCZ3U4QmVoZUR0bGh5R2pNU0h2ZGRsY2huZGhrbHlRMzZ1VHFHZGtLTk9VSjBnc3VlS1FyQlpWSXFLR0NaY3pFNzhzVWFzLVZzNU9UVy1uSExuV2xtMzFycUIxT0lLNw?oc=5)
 

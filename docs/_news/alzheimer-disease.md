@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 15 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 16 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (16)
+
+### [THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
+
+2026-12-23
+
+Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
+
+---
 
 ### [Neuer Forschungsansatz gegen Schlaganfälle, Demenz und Tumore](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFNWFMyb2pYczBpQUd6LVo4VkZqZVVTTjhWVXBzR2VhV0JCV2pkU2MtU0gzZjZ6bGJfQlFxVVlFSDRMaWs2QzYxemk4UkNqSHVCZ3U4QmVoZUR0bGh5R2pNU0h2ZGRsY2huZGhrbHlRMzZ1VHFHZGtLTk9VSjBnc3VlS1FyQlpWSXFLR0NaY3pFNzhzVWFzLVZzNU9UVy1uSExuV2xtMzFycUIxT0lLNw?oc=5)
 

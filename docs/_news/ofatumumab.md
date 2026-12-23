@@ -38,6 +38,66 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ofatumumab mit den
 
 ## Verwandte Nachrichten (50)
 
+### [Tumor-Diagnose schockt Familie im Kreis Pinneberg: Gibt es ein Wunder für Hündin Käte? - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT29sWFpjZ0xBeHVXMUI2OHBSTkIwT1gtNDR3YmFNU3c4b1lxM1NpMlFaV1lxWk80TmJud2JMUGZ4Y3RENVp0Vl8xMG9QMzhNREYtS1M0M3hMVUtwMnlYSFdaY285bkpSR2I2aG02ZzBBM2FuNGNoaGR6N1k0ZzBSU1c3MnhIeDlvaC1aa29QNUwxcFhVTjJNTHdQa3ZJNUU0SEdjWlRaU1dJQmpTd2pySDh4MHljRGU3Z1JmVGw5Zlo2RDQwMlZkT29mWjY3eTlYV0JybkQydEFVUlE5YVU1UUFwLUQwN2V3alUtNGxMN1E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT29sWFpjZ0xBeHVXMUI2OHBSTkIwT1gtNDR3YmFNU3c4b1lxM1NpMlFaV1lxWk80TmJud2JMUGZ4Y3RENVp0Vl8xMG9QMzhNREYtS1M0M3hMVUtwMnlYSFdaY285bkpSR2I2aG02ZzBBM2FuNGNoaGR6N1k0ZzBSU1c3MnhIeDlvaC1aa29QNUwxcFhVTjJNTHdQa3ZJNUU0SEdjWlRaU1dJQmpTd2pySDh4MHljRGU3Z1JmVGw5Zlo2RDQwMlZkT29mWjY3eTlYV0JybkQydEFVUlE5YVU1UUFwLUQwN2V3alUtNGxMN1E?oc=5)
+
+---
+
+### [Aus Nürtingen bis nach Newcastle - Wie Trainer Matthias Jaissle nach Tumor und Sportinvalidität durchstartete](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXctbTJIeWpxS01scXFWYWg5S1QyckFuUjhCbkxfSkZ2cDlnYTN1YUl5TWNGNXBvdFZiMUp6a202UW80RmtRTFhJLUp2MTNVWHZubFBxbXJDTENfcVMyNzR3OWZHbl9BcWE5WnVqdnI2UXNNSm5LOWJ1MEQ4QWNjSmxYbW45OVlmRGlBTWJ1ZHpjUFNmN0JEVmI0czZZMWtlR29CX0syNDc5VmdCeVNN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXctbTJIeWpxS01scXFWYWg5S1QyckFuUjhCbkxfSkZ2cDlnYTN1YUl5TWNGNXBvdFZiMUp6a202UW80RmtRTFhJLUp2MTNVWHZubFBxbXJDTENfcVMyNzR3OWZHbl9BcWE5WnVqdnI2UXNNSm5LOWJ1MEQ4QWNjSmxYbW45OVlmRGlBTWJ1ZHpjUFNmN0JEVmI0czZZMWtlR29CX0syNDc5VmdCeVNN?oc=5)
+
+---
+
+### [Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+---
+
+### [Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHFOcmN2bV9GeEN4cnp4aGxwZS1zWFEtbDg1QzlMMHFOMmdOdzN5ZEZkNE5KTi0xQlpuS0U3bEVsS3dFSlNFOXpMNkdTaFdFeDlLU3MwQUpYX3p5YThxb25hb2c0NkVaZlQyUmtQU1BQaE8yY1pHQnRIS3dwemFPN0Jueks5djc3Ykxxd3RRNDQyZ2VCcFdhczhUbFFlZm1yVm9tYVJXTUQyTjFUbVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHFOcmN2bV9GeEN4cnp4aGxwZS1zWFEtbDg1QzlMMHFOMmdOdzN5ZEZkNE5KTi0xQlpuS0U3bEVsS3dFSlNFOXpMNkdTaFdFeDlLU3MwQUpYX3p5YThxb25hb2c0NkVaZlQyUmtQU1BQaE8yY1pHQnRIS3dwemFPN0Jueks5djc3Ykxxd3RRNDQyZ2VCcFdhczhUbFFlZm1yVm9tYVJXTUQyTjFUbVE?oc=5)
+
+---
+
+### [Sat.1 NRW - Hoffnung für Hannelore: Immuntherapie schrumpft ihren Tumor](https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0c2dmEtQ1hYM21URl80SER0ZlZyVmZTeHhpV0pLWW5nWThCTEdXMWYtTzhyVTZKcnhCUU9JdlgtZDRDLXl1SWhFRmZGd1NFQUJDY0g5V1R1QnJzNVVpNkVtSFRsZDhHMVZKUWtFeHV5RUh1dGgxbHlaWlQ0X1BhcmhocDFydWZ1QWd1dm5DMTE4VzhJMWNHekV2eWVjTEN6TzU3QWNaWDBFLThSd2EzYzEzTGllZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0c2dmEtQ1hYM21URl80SER0ZlZyVmZTeHhpV0pLWW5nWThCTEdXMWYtTzhyVTZKcnhCUU9JdlgtZDRDLXl1SWhFRmZGd1NFQUJDY0g5V1R1QnJzNVVpNkVtSFRsZDhHMVZKUWtFeHV5RUh1dGgxbHlaWlQ0X1BhcmhocDFydWZ1QWd1dm5DMTE4VzhJMWNHekV2eWVjTEN6TzU3QWNaWDBFLThSd2EzYzEzTGllZw?oc=5)
+
+---
+
+### [European League: Tumor-Op bei Torrelavegas Fernandez](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnAwM3RDdjZyNXJDSFF3NGs2YVM5c1FoY3FmUjlFZkZBVkpoQ1pXMHRqRGc4NVhDVlJFalNQLWlBWUJ3Y3h3VFY3N3FEZ2ZFZWYzRUtIMkNYcVZrVnhnRlR1R2lOZE5OVXpIMjFWMDUyNUdCMEhuNWRZcGl2SWFYWks4dEl6OE1vaTQ5SWZ1OXU1VFhHUVFBVGZkYkdMbV9r?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Handball-World](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnAwM3RDdjZyNXJDSFF3NGs2YVM5c1FoY3FmUjlFZkZBVkpoQ1pXMHRqRGc4NVhDVlJFalNQLWlBWUJ3Y3h3VFY3N3FEZ2ZFZWYzRUtIMkNYcVZrVnhnRlR1R2lOZE5OVXpIMjFWMDUyNUdCMEhuNWRZcGl2SWFYWks4dEl6OE1vaTQ5SWZ1OXU1VFhHUVFBVGZkYkdMbV9r?oc=5)
+
+---
+
 ### [Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Krebs</span>
@@ -475,66 +535,6 @@ Quelle: [Le Temps](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ3Vla2pL
 <span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
-
----
-
-### [Amaroq Therapeutics ernennt die ehemalige Takeda-Onkologie-Führungskraft Dr. Rachael Brake zur CEO, um die Entwicklung präziser Krebsmedikamente voranzutreiben, die auf das regulatorische Genom abzielen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
----
-
-### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Hodgkin-Lymphom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
-
----
-
-### [Multiple Sklerose - Sturz mit E-Rollstuhl: Polizei forderte Alkotest - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lM0JJa29FeGhFU0FQdzdXdTI2b2NacExmZzVGZTFQWTRrUnpSaXhsSU1CMTNNelBtVzZYdUw4UGNJdw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Multiple Sklerose</span>
-
-<span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
-
-Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lM0JJa29FeGhFU0FQdzdXdTI2b2NacExmZzVGZTFQWTRrUnpSaXhsSU1CMTNNelBtVzZYdUw4UGNJdw?oc=5)
-
----
-
-### [:newstime - Lindsey Vonn meldet sich nach Krebs-OP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5) · [GMX](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkl3TWw1WG1hODVqUFVMTmlZc1RYdFBqdEhKMXZ4RXpEb2Y0R3JNWEFKYW9RVy1UOEpzdUFXQm9hZVFoQUJaZmY4elRCRnhVSXMydmdXT3lkRmpYc3BwYTB3a19raFRIRE1oNmI0NVJVRHdCa1FkenRaNzJEVlZ6RzBiTE5xV2lUVW1XRVhobkZ4dTVFNUpR?oc=5)
-
----
-
-### [Viermal Krebs und zwölf Operationen: Mindenerin kämpft sich mit pinkem Crêpes-Mobil zurück ins Leben - Mindener Tageblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVDFQejZOTGM4Yy1zVWtwdVIyTGZTLUw2SkVsNmlOeUdaWE4xcWo1Yldvd1VkQWFkRHBlNVcwaHJLTXlSYTlkNnlwRnFjUzAwWHV4ek16UXhiZllQSV9paFZVWnExeU5OZjFQVTVrZW9wdHFCazNTMklGRDZERmoxME4wOGp3UXU3eXZLX1pHWUQ2S1lhRmFnT04yc1czRTFIdmVHcGZ3TGlNVGZoaUJMcUVzbWQ4cVc2Q3FDNGNnQ1JaakN4WVVIVUtIc3B3UmVMZlZLZ2FLVHNWeFRIbEowQm53?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Mindener Tageblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVDFQejZOTGM4Yy1zVWtwdVIyTGZTLUw2SkVsNmlOeUdaWE4xcWo1Yldvd1VkQWFkRHBlNVcwaHJLTXlSYTlkNnlwRnFjUzAwWHV4ek16UXhiZllQSV9paFZVWnExeU5OZjFQVTVrZW9wdHFCazNTMklGRDZERmoxME4wOGp3UXU3eXZLX1pHWUQ2S1lhRmFnT04yc1czRTFIdmVHcGZ3TGlNVGZoaUJMcUVzbWQ4cVc2Q3FDNGNnQ1JaakN4WVVIVUtIc3B3UmVMZlZLZ2FLVHNWeFRIbEowQm53?oc=5)
-
----
-
-### [Tageshoroskop Krebs für den 14.12.2026 - Siegener Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxObURJbk02RzBBSnRrZzlnYlV5RGo1dkQyU2owVnhacDRiU1JiUzdqNjBjeEl1dERBbWJQX0lIZDdtaVJNeng3Qng4QU8yX3dNdVp6OWx3TlBRanJ6RWdMNDAwOEhpdzhMUTJ3RUJHMWVlWXZ1NEtWRzVrbW1jQXVtWmR1STJrcElaNnp3UjlSRGxDMklWelNLU1VYYkFzV0hEd1dpc3Z3bFpsbkRHN3hSNmp0TdIBzwFBVV95cUxQc2JsWTdsaUhESDFUc1duZklycUxxYVdNcG5qck5oVUhtU1hEblZlWGZPX1VWT2ZtVl9YT3owRnpIRDRmOEdadXJOWGFRWFRXdG5ObVZLclhhOVpBTHA5djFiQ2pIYUZja0ZWdnZaS2cxSEVmcTNlSDN4UWExaG9FSGtKeE8tTnh5QTBFbk4wVXZiSEVBZklfNUc3M0Yta2JFRFZHeDdyQVFUU19XSVNfM3dhYXZVcFp0XzNVNC1fTDJpWXhQWjljUTZrMkdUNjg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Siegener Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxObURJbk02RzBBSnRrZzlnYlV5RGo1dkQyU2owVnhacDRiU1JiUzdqNjBjeEl1dERBbWJQX0lIZDdtaVJNeng3Qng4QU8yX3dNdVp6OWx3TlBRanJ6RWdMNDAwOEhpdzhMUTJ3RUJHMWVlWXZ1NEtWRzVrbW1jQXVtWmR1STJrcElaNnp3UjlSRGxDMklWelNLU1VYYkFzV0hEd1dpc3Z3bFpsbkRHN3hSNmp0TdIBzwFBVV95cUxQc2JsWTdsaUhESDFUc1duZklycUxxYVdNcG5qck5oVUhtU1hEblZlWGZPX1VWT2ZtVl9YT3owRnpIRDRmOEdadXJOWGFRWFRXdG5ObVZLclhhOVpBTHA5djFiQ2pIYUZja0ZWdnZaS2cxSEVmcTNlSDN4UWExaG9FSGtKeE8tTnh5QTBFbk4wVXZiSEVBZklfNUc3M0Yta2JFRFZHeDdyQVFUU19XSVNfM3dhYXZVcFp0XzNVNC1fTDJpWXhQWjljUTZrMkdUNjg?oc=5)
 
 ---
 

@@ -44,6 +44,66 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanib mit den
 
 ## Verwandte Nachrichten (50)
 
+### [Tumor-Diagnose schockt Familie im Kreis Pinneberg: Gibt es ein Wunder für Hündin Käte? - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT29sWFpjZ0xBeHVXMUI2OHBSTkIwT1gtNDR3YmFNU3c4b1lxM1NpMlFaV1lxWk80TmJud2JMUGZ4Y3RENVp0Vl8xMG9QMzhNREYtS1M0M3hMVUtwMnlYSFdaY285bkpSR2I2aG02ZzBBM2FuNGNoaGR6N1k0ZzBSU1c3MnhIeDlvaC1aa29QNUwxcFhVTjJNTHdQa3ZJNUU0SEdjWlRaU1dJQmpTd2pySDh4MHljRGU3Z1JmVGw5Zlo2RDQwMlZkT29mWjY3eTlYV0JybkQydEFVUlE5YVU1UUFwLUQwN2V3alUtNGxMN1E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT29sWFpjZ0xBeHVXMUI2OHBSTkIwT1gtNDR3YmFNU3c4b1lxM1NpMlFaV1lxWk80TmJud2JMUGZ4Y3RENVp0Vl8xMG9QMzhNREYtS1M0M3hMVUtwMnlYSFdaY285bkpSR2I2aG02ZzBBM2FuNGNoaGR6N1k0ZzBSU1c3MnhIeDlvaC1aa29QNUwxcFhVTjJNTHdQa3ZJNUU0SEdjWlRaU1dJQmpTd2pySDh4MHljRGU3Z1JmVGw5Zlo2RDQwMlZkT29mWjY3eTlYV0JybkQydEFVUlE5YVU1UUFwLUQwN2V3alUtNGxMN1E?oc=5)
+
+---
+
+### [Aus Nürtingen bis nach Newcastle - Wie Trainer Matthias Jaissle nach Tumor und Sportinvalidität durchstartete](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXctbTJIeWpxS01scXFWYWg5S1QyckFuUjhCbkxfSkZ2cDlnYTN1YUl5TWNGNXBvdFZiMUp6a202UW80RmtRTFhJLUp2MTNVWHZubFBxbXJDTENfcVMyNzR3OWZHbl9BcWE5WnVqdnI2UXNNSm5LOWJ1MEQ4QWNjSmxYbW45OVlmRGlBTWJ1ZHpjUFNmN0JEVmI0czZZMWtlR29CX0syNDc5VmdCeVNN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXctbTJIeWpxS01scXFWYWg5S1QyckFuUjhCbkxfSkZ2cDlnYTN1YUl5TWNGNXBvdFZiMUp6a202UW80RmtRTFhJLUp2MTNVWHZubFBxbXJDTENfcVMyNzR3OWZHbl9BcWE5WnVqdnI2UXNNSm5LOWJ1MEQ4QWNjSmxYbW45OVlmRGlBTWJ1ZHpjUFNmN0JEVmI0czZZMWtlR29CX0syNDc5VmdCeVNN?oc=5)
+
+---
+
+### [Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+---
+
+### [Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHFOcmN2bV9GeEN4cnp4aGxwZS1zWFEtbDg1QzlMMHFOMmdOdzN5ZEZkNE5KTi0xQlpuS0U3bEVsS3dFSlNFOXpMNkdTaFdFeDlLU3MwQUpYX3p5YThxb25hb2c0NkVaZlQyUmtQU1BQaE8yY1pHQnRIS3dwemFPN0Jueks5djc3Ykxxd3RRNDQyZ2VCcFdhczhUbFFlZm1yVm9tYVJXTUQyTjFUbVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHFOcmN2bV9GeEN4cnp4aGxwZS1zWFEtbDg1QzlMMHFOMmdOdzN5ZEZkNE5KTi0xQlpuS0U3bEVsS3dFSlNFOXpMNkdTaFdFeDlLU3MwQUpYX3p5YThxb25hb2c0NkVaZlQyUmtQU1BQaE8yY1pHQnRIS3dwemFPN0Jueks5djc3Ykxxd3RRNDQyZ2VCcFdhczhUbFFlZm1yVm9tYVJXTUQyTjFUbVE?oc=5)
+
+---
+
+### [Sat.1 NRW - Hoffnung für Hannelore: Immuntherapie schrumpft ihren Tumor](https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0c2dmEtQ1hYM21URl80SER0ZlZyVmZTeHhpV0pLWW5nWThCTEdXMWYtTzhyVTZKcnhCUU9JdlgtZDRDLXl1SWhFRmZGd1NFQUJDY0g5V1R1QnJzNVVpNkVtSFRsZDhHMVZKUWtFeHV5RUh1dGgxbHlaWlQ0X1BhcmhocDFydWZ1QWd1dm5DMTE4VzhJMWNHekV2eWVjTEN6TzU3QWNaWDBFLThSd2EzYzEzTGllZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0c2dmEtQ1hYM21URl80SER0ZlZyVmZTeHhpV0pLWW5nWThCTEdXMWYtTzhyVTZKcnhCUU9JdlgtZDRDLXl1SWhFRmZGd1NFQUJDY0g5V1R1QnJzNVVpNkVtSFRsZDhHMVZKUWtFeHV5RUh1dGgxbHlaWlQ0X1BhcmhocDFydWZ1QWd1dm5DMTE4VzhJMWNHekV2eWVjTEN6TzU3QWNaWDBFLThSd2EzYzEzTGllZw?oc=5)
+
+---
+
+### [European League: Tumor-Op bei Torrelavegas Fernandez](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnAwM3RDdjZyNXJDSFF3NGs2YVM5c1FoY3FmUjlFZkZBVkpoQ1pXMHRqRGc4NVhDVlJFalNQLWlBWUJ3Y3h3VFY3N3FEZ2ZFZWYzRUtIMkNYcVZrVnhnRlR1R2lOZE5OVXpIMjFWMDUyNUdCMEhuNWRZcGl2SWFYWks4dEl6OE1vaTQ5SWZ1OXU1VFhHUVFBVGZkYkdMbV9r?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Handball-World](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnAwM3RDdjZyNXJDSFF3NGs2YVM5c1FoY3FmUjlFZkZBVkpoQ1pXMHRqRGc4NVhDVlJFalNQLWlBWUJ3Y3h3VFY3N3FEZ2ZFZWYzRUtIMkNYcVZrVnhnRlR1R2lOZE5OVXpIMjFWMDUyNUdCMEhuNWRZcGl2SWFYWks4dEl6OE1vaTQ5SWZ1OXU1VFhHUVFBVGZkYkdMbV9r?oc=5)
+
+---
+
 ### [Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Krebs</span>
@@ -481,66 +541,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxON3FoRU
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Le Temps](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ3Vla2pLZXZEeC1TcnVxeHNQRnY0SkpyOGN2dXRQZGIyN3NFLWJzV0t6WVR5NmhwSlJvZ0txSTVXWXJmeU1fVkR3MFZrQU9vWUJJZXlWb2wzNlFxQmMtY2xhbDkxeWNoLWhPaXI2WXZmNFhqWVVSQWNjM3NaYWNsMDVmWGNjeUFGT2ZVMUZzTndGeEtyRkNBMXhmTGdWYVRoUzNxWWpJdjZxekNuODU5MEEzSnlPR05ZcDRDckJzS3NOSThzZjJoSkZxTjV3dEx4UDFLY1VwSzYxQ0VYak9faFRxX0lCeXhMZm9JWGdfLXFBTllZSkRCU0cyTWhFR3BrbTJR?oc=5)
-
----
-
-### [Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Karzinom</span>
-
-<span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
-
----
-
-### [Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ0NLUU4zWmxmUGh4T2ZDSDNob1ZpSlJfMHh3aXMtVzRoeTI0ZVg0Tm9jdHZyTmlWd3ZKWG5scE1QdTdJV0txQjl0dE5qNVRYZXREbkV1MTlEUlVZcGd5X2piU2p6a0RMMkRVWkpfbUdLa3c3ZGRCVlFCbWNQRHNYdS1ZNVBHSU8wNTNaUWRpLVdONW5uS2xJUlFkZWRiQlhicl9EbXMzY09FQmZvMFh1M3pBZVJhaXQ5VGF3dGR6bkcyYnd3Uy1yT2FBNmxCa2x4RjBqcWkxSm5NUHlWTXJnYUtNbXJJeG4wYXJsNDR4NzE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ0NLUU4zWmxmUGh4T2ZDSDNob1ZpSlJfMHh3aXMtVzRoeTI0ZVg0Tm9jdHZyTmlWd3ZKWG5scE1QdTdJV0txQjl0dE5qNVRYZXREbkV1MTlEUlVZcGd5X2piU2p6a0RMMkRVWkpfbUdLa3c3ZGRCVlFCbWNQRHNYdS1ZNVBHSU8wNTNaUWRpLVdONW5uS2xJUlFkZWRiQlhicl9EbXMzY09FQmZvMFh1M3pBZVJhaXQ5VGF3dGR6bkcyYnd3Uy1yT2FBNmxCa2x4RjBqcWkxSm5NUHlWTXJnYUtNbXJJeG4wYXJsNDR4NzE?oc=5)
-
----
-
-### [Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUENKNmh6QnlmdEo3U29zWjBmREtGODlmcC1oSjVYVjBCbE1KX2NwbURGcEtVcXpSU1lOZGlCMXd4amNoTkJwVnRyemlYMmhKWWhDQVkxeHphNS1LMTVNRUNVVTA5Y1NlVlVGR1RHQmdSWl9ZcHc1YkZYMlBrYjFoa011aV9aUFUySjdObEZTZm42Qm1vbi1iTHFrbE81amxYQ1E5M2NueEp2MVhsUktRMy15c1k5V3lnclAwV2E4SUhiMUFuVUdEcXRDandqZ29wRjRNbjg4QmtaTVdPWnkta1hVZFpBUjhsQW5oMm5WdjM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUENKNmh6QnlmdEo3U29zWjBmREtGODlmcC1oSjVYVjBCbE1KX2NwbURGcEtVcXpSU1lOZGlCMXd4amNoTkJwVnRyemlYMmhKWWhDQVkxeHphNS1LMTVNRUNVVTA5Y1NlVlVGR1RHQmdSWl9ZcHc1YkZYMlBrYjFoa011aV9aUFUySjdObEZTZm42Qm1vbi1iTHFrbE81amxYQ1E5M2NueEp2MVhsUktRMy15c1k5V3lnclAwV2E4SUhiMUFuVUdEcXRDandqZ29wRjRNbjg4QmtaTVdPWnkta1hVZFpBUjhsQW5oMm5WdjM?oc=5)
-
----
-
-### [Amaroq Therapeutics ernennt die ehemalige Takeda-Onkologie-Führungskraft Dr. Rachael Brake zur CEO, um die Entwicklung präziser Krebsmedikamente voranzutreiben, die auf das regulatorische Genom abzielen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
----
-
-### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Hodgkin-Lymphom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
-
----
-
-### [:newstime - Lindsey Vonn meldet sich nach Krebs-OP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5) · [GMX](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkl3TWw1WG1hODVqUFVMTmlZc1RYdFBqdEhKMXZ4RXpEb2Y0R3JNWEFKYW9RVy1UOEpzdUFXQm9hZVFoQUJaZmY4elRCRnhVSXMydmdXT3lkRmpYc3BwYTB3a19raFRIRE1oNmI0NVJVRHdCa1FkenRaNzJEVlZ6RzBiTE5xV2lUVW1XRVhobkZ4dTVFNUpR?oc=5)
 
 ---
 
