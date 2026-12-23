@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bimatoprost. 10 vorhergesagte Indikationen."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Bimatoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bimatoprost?">
-<strong>Bimatoprost</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bimatoprost</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprost mit de
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (18)
+
+### [Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+---
+
+### [Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5)
+
+---
 
 ### [Computer bewertet Operationsindikation bei portaler Hypertension - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
 

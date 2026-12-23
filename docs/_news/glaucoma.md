@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Grüner Star (glaucoma)"
+title: "Nachrichten zu Glaukom (glaucoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Grüner Star (glaucoma). 3 Beiträge, 5 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Glaukom (glaucoma). 5 Beiträge, 5 verwandte Arzneimittel."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# Nachrichten zu Grüner Star (glaucoma)
+# Nachrichten zu Glaukom (glaucoma)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Grüner Star (glaucoma)?">
-<strong>Grüner Star (glaucoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Glaukom (glaucoma)?">
+<strong>Glaukom (glaucoma)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Grüner Star“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Glaukom“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Grüner Star“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (5)
+
+### [Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+2026-12-21
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+---
+
+### [Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5)
+
+2026-12-20
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5)
+
+---
 
 ### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
 

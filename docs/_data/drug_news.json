@@ -97,12 +97,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Nachrichten zu Amifampridine",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Grüner Star (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 5
     }
   ],
   "/drugs/amlodipine/": [
@@ -227,7 +227,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/alopecia/",
@@ -235,13 +235,13 @@
       "count": 10
     },
     {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 5
     },
     {
-      "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 3
     }
   ],
@@ -249,17 +249,17 @@
     {
       "url": "/news/bosentan/",
       "title": "Nachrichten zu Bosentan",
-      "count": 6
+      "count": 8
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 3
-    },
-    {
-      "url": "/news/gout/",
-      "title": "Nachrichten zu Gicht (gout)",
-      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -392,12 +392,12 @@
     {
       "url": "/news/carprofen/",
       "title": "Nachrichten zu Carprofen",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/ciclosporin/": [
@@ -522,12 +522,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "Nachrichten zu Daptomycin",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/darolutamide/": [
@@ -766,12 +766,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Nachrichten zu Empagliflozin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/entacapone/": [
@@ -921,12 +921,12 @@
     {
       "url": "/news/febuxostat/",
       "title": "Nachrichten zu Febuxostat",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/fenbendazole/": [
@@ -1049,24 +1049,24 @@
     {
       "url": "/news/glimepiride/",
       "title": "Nachrichten zu Glimepiride",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/glucagon/": [
     {
       "url": "/news/glucagon/",
       "title": "Nachrichten zu Glucagon",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1392,12 +1392,12 @@
     {
       "url": "/news/latanoprost/",
       "title": "Nachrichten zu Latanoprost",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Grüner Star (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 5
     }
   ],
   "/drugs/ledipasvir/": [
@@ -1576,12 +1576,12 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1639,12 +1639,12 @@
     {
       "url": "/news/metformin/",
       "title": "Nachrichten zu Metformin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/methionine/": [
@@ -2035,12 +2035,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Nachrichten zu Pioglitazone",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/pitolisant/": [
@@ -2279,12 +2279,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Nachrichten zu Rivaroxaban",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2296,17 +2296,17 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Grüner Star (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 5
     }
   ],
   "/drugs/ropinirole/": [
@@ -2725,16 +2725,16 @@
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 7
+      "count": 9
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Grüner Star (glaucoma)",
       "count": 3
     },
     {
@@ -2942,12 +2942,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Nachrichten zu Vildagliptin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nachrichten zu Diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/vortioxetine/": [
