@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ropinirole. 10 vorhergesagte Indikationen."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Ropinirole
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ropinirole mit den
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Theaterstück zu Schizophrenie im Vinzenz von Paul Hospital Rottweil](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3ZnRURfMUcyTWxtRlJzdXYtY2Vvc0YwWW5YMndyMjRWbnpHSWhqSTU4WFpiRzNOMk5WR0JPbFBnVTNIUy1pSU4wZkkwS3hQQmVDR1BFZGc3V0Q2M2dvQU9Hc2V1UzBxTkJtWnYtXzlTbFR1aFJ4RG1BRmN2d1Qyam1vY1NadFpfeTlJbXRic1JkejhtRXE4RmVISHhjREJfdWE1UUhoSEhSbzJoNE10NUMtZ1Y3UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [NRWZ.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3ZnRURfMUcyTWxtRlJzdXYtY2Vvc0YwWW5YMndyMjRWbnpHSWhqSTU4WFpiRzNOMk5WR0JPbFBnVTNIUy1pSU4wZkkwS3hQQmVDR1BFZGc3V0Q2M2dvQU9Hc2V1UzBxTkJtWnYtXzlTbFR1aFJ4RG1BRmN2d1Qyam1vY1NadFpfeTlJbXRic1JkejhtRXE4RmVISHhjREJfdWE1UUhoSEhSbzJoNE10NUMtZ1Y3UQ?oc=5)
+
+---
 
 ### [Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
 
@@ -531,16 +541,6 @@ Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR
 <span class="news-basis">Bezug: “Restless-Legs-Syndrom” → ursprüngliche Indikation</span>
 
 Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
-
----
-
-### [ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L3)</span>
-
-Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
 
 ---
 

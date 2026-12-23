@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumab. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Ofatumumab
@@ -278,6 +278,16 @@ Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV9
 
 ---
 
+### [Etavopivat - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
+
+---
+
 ### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Krebs</span>
@@ -525,16 +535,6 @@ Quelle: [Mindener Tageblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cU
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Siegener Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxObURJbk02RzBBSnRrZzlnYlV5RGo1dkQyU2owVnhacDRiU1JiUzdqNjBjeEl1dERBbWJQX0lIZDdtaVJNeng3Qng4QU8yX3dNdVp6OWx3TlBRanJ6RWdMNDAwOEhpdzhMUTJ3RUJHMWVlWXZ1NEtWRzVrbW1jQXVtWmR1STJrcElaNnp3UjlSRGxDMklWelNLU1VYYkFzV0hEd1dpc3Z3bFpsbkRHN3hSNmp0TdIBzwFBVV95cUxQc2JsWTdsaUhESDFUc1duZklycUxxYVdNcG5qck5oVUhtU1hEblZlWGZPX1VWT2ZtVl9YT3owRnpIRDRmOEdadXJOWGFRWFRXdG5ObVZLclhhOVpBTHA5djFiQ2pIYUZja0ZWdnZaS2cxSEVmcTNlSDN4UWExaG9FSGtKeE8tTnh5QTBFbk4wVXZiSEVBZklfNUc3M0Yta2JFRFZHeDdyQVFUU19XSVNfM3dhYXZVcFp0XzNVNC1fTDJpWXhQWjljUTZrMkdUNjg?oc=5)
-
----
-
-### [Vitamin D und Krebs: Was eine neue DKFZ-Studie zum Sterberisiko zeigt](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDNQSlZJVFpkb1kwMGt0UWFMLUZJTm1qckpMMjFzdkVWSndaTHlCa3F2VmxsSWxQMWNsaHV2YzFxQ2dyOEotdTI0M1BxUHZrUUo5UzZlcGh3U00zWXhCNUpQZ25SdDNEWjRSM0JQeWtvUm10SHFyX0ZUZ0ItRTd4b2xzRE5RTE53TmcwVWE5VXQ1NHFVMlNWQkVXWFVJVWpPdUN0T195UEF4Mnh5QVhTa3dfVQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [T-Online](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDNQSlZJVFpkb1kwMGt0UWFMLUZJTm1qckpMMjFzdkVWSndaTHlCa3F2VmxsSWxQMWNsaHV2YzFxQ2dyOEotdTI0M1BxUHZrUUo5UzZlcGh3U00zWXhCNUpQZ25SdDNEWjRSM0JQeWtvUm10SHFyX0ZUZ0ItRTd4b2xzRE5RTE53TmcwVWE5VXQ1NHFVMlNWQkVXWFVJVWpPdUN0T195UEF4Mnh5QVhTa3dfVQ?oc=5)
 
 ---
 

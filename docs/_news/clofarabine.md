@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clofarabine. 8 vorhergesagte Indikationen."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Clofarabine
@@ -259,6 +259,16 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHh
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L1), vorhergesagte Indikation „neuroblastoma“ (L4)</span>
 
 Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
+
+---
+
+### [Etavopivat - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L1), vorhergesagte Indikation „neuroblastoma“ (L4)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L1), vorhergesagte Indikation „neuroblastoma“ (L4)</span>
 
 Quelle: [Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
-
----
-
-### [Krebs: Sarah Kuttner zeigt ihre Chemotherapie öffentlich - AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L1), vorhergesagte Indikation „neuroblastoma“ (L4)</span>
-
-Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
 
 ---
 

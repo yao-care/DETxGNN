@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cabazitaxel. 10 vorhergesagte Indikationen."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Cabazitaxel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cabazitaxel?">
-<strong>Cabazitaxel</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Cabazitaxel</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cabazitaxel mit de
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schilddrüsenüberfunktion</span>
+
+<span class="news-basis">Bezug: “Schilddrüsenüberfunktion” → vorhergesagte Indikation „Hyperthyreose (hyperthyroidism)“ (L5)</span>
+
+Quelle: [RP Online](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5)
+
+---
 
 ### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 

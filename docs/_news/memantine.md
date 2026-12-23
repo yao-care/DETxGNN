@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Memantine. 4 vorhergesagte Indikationen."
 permalink: /news/memantine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Memantine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantine?">
-<strong>Memantine</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantine</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantine mit den 
 <p><a href="{{ '/drugs/memantine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (20)
+
+### [Neuer Forschungsansatz gegen Schlaganfälle, Demenz und Tumore](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFNWFMyb2pYczBpQUd6LVo4VkZqZVVTTjhWVXBzR2VhV0JCV2pkU2MtU0gzZjZ6bGJfQlFxVVlFSDRMaWs2QzYxemk4UkNqSHVCZ3U4QmVoZUR0bGh5R2pNU0h2ZGRsY2huZGhrbHlRMzZ1VHFHZGtLTk9VSjBnc3VlS1FyQlpWSXFLR0NaY3pFNzhzVWFzLVZzNU9UVy1uSExuV2xtMzFycUIxT0lLNw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFNWFMyb2pYczBpQUd6LVo4VkZqZVVTTjhWVXBzR2VhV0JCV2pkU2MtU0gzZjZ6bGJfQlFxVVlFSDRMaWs2QzYxemk4UkNqSHVCZ3U4QmVoZUR0bGh5R2pNU0h2ZGRsY2huZGhrbHlRMzZ1VHFHZGtLTk9VSjBnc3VlS1FyQlpWSXFLR0NaY3pFNzhzVWFzLVZzNU9UVy1uSExuV2xtMzFycUIxT0lLNw?oc=5)
+
+---
+
+### [Gegen Schlaganfälle und Demenz: Forscher öffnen Schutzmauer des Gehirns](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjA5RHRQenZtVm9sX1JlOWVFc2pTc2RncUlHQmx0TDUzdlFxTS1OMmVDY20xQ1RhMGIxRUNlSldfQmtXYkNoVHJMVEJGbHB3ZDE4RHgwMHNiUjhWVXBaSlhadFExemIzN0t6MVpTQ0ZTQkhld21mcDBpWWYtY2x3WUFCX3paU2l3NlhSS3RQMUZxMGxEYTFiXzNqdWplTjVhdVgwS0p4ckdYMkRmdktlV0Via3d6UUwwdHdUbVVYbTVfZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjA5RHRQenZtVm9sX1JlOWVFc2pTc2RncUlHQmx0TDUzdlFxTS1OMmVDY20xQ1RhMGIxRUNlSldfQmtXYkNoVHJMVEJGbHB3ZDE4RHgwMHNiUjhWVXBaSlhadFExemIzN0t6MVpTQ0ZTQkhld21mcDBpWWYtY2x3WUFCX3paU2l3NlhSS3RQMUZxMGxEYTFiXzNqdWplTjVhdVgwS0p4ckdYMkRmdktlV0Via3d6UUwwdHdUbVVYbTVfZw?oc=5) · [WEB.DE](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV194cnRIZHNHT3N1UGJac1VBUDZVd0x5V0UtMHROTUZvampNQU52aWdZRVlSbFVlc1c4M2JDVk5SLWVtaTNwaWIxWXNYZDR4VFRNMDFaRnpkQXM3cVltZTltQUJiWE52RUZJaG55a2hmcE91S3J1d3pjM0NyWks1ZW5pN3VNVC1hWDV6TndrTFZzOFZHaXROMlg2bmVjRHpXWGV2ZHQzYlA5Z2lXaFNLNkc3OGxoWXNuSEpr?oc=5)
+
+---
 
 ### [Demenz und Parkinson – an dieser Komplikation sterben viele Betroffene](https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5)
 

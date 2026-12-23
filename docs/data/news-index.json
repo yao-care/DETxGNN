@@ -1,7 +1,528 @@
 {
-  "generated": "2026-12-22T22:27:00.411948+00:00",
-  "count": 449,
+  "generated": "2026-12-23T02:55:31.391134+00:00",
+  "count": 460,
   "news": [
+    {
+      "id": "164b07f5a04d",
+      "title": "Gegen Schlaganfälle und Demenz: Forscher öffnen Schutzmauer des Gehirns",
+      "published": "2026-12-22T09:14:16+00:00",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjA5RHRQenZtVm9sX1JlOWVFc2pTc2RncUlHQmx0TDUzdlFxTS1OMmVDY20xQ1RhMGIxRUNlSldfQmtXYkNoVHJMVEJGbHB3ZDE4RHgwMHNiUjhWVXBaSlhadFExemIzN0t6MVpTQ0ZTQkhld21mcDBpWWYtY2x3WUFCX3paU2l3NlhSS3RQMUZxMGxEYTFiXzNqdWplTjVhdVgwS0p4ckdYMkRmdktlV0Via3d6UUwwdHdUbVVYbTVfZw?oc=5"
+        },
+        {
+          "name": "WEB.DE",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV194cnRIZHNHT3N1UGJac1VBUDZVd0x5V0UtMHROTUZvampNQU52aWdZRVlSbFVlc1c4M2JDVk5SLWVtaTNwaWIxWXNYZDR4VFRNMDFaRnpkQXM3cVltZTltQUJiWE52RUZJaG55a2hmcE91S3J1d3pjM0NyWks1ZW5pN3VNVC1hWDV6TndrTFZzOFZHaXROMlg2bmVjRHpXWGV2ZHQzYlA5Z2lXaFNLNkc3OGxoWXNuSEpr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "54f2233ac195",
+      "title": "Neuer Forschungsansatz gegen Schlaganfälle, Demenz und Tumore",
+      "published": "2026-12-22T18:38:23+00:00",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFNWFMyb2pYczBpQUd6LVo4VkZqZVVTTjhWVXBzR2VhV0JCV2pkU2MtU0gzZjZ6bGJfQlFxVVlFSDRMaWs2QzYxemk4UkNqSHVCZ3U4QmVoZUR0bGh5R2pNU0h2ZGRsY2huZGhrbHlRMzZ1VHFHZGtLTk9VSjBnc3VlS1FyQlpWSXFLR0NaY3pFNzhzVWFzLVZzNU9UVy1uSExuV2xtMzFycUIxT0lLNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b554703ce102",
+      "title": "Schlaganfall bei Geburt: Was Vonn von ihrer Mutter lernte",
+      "published": "2026-12-22T13:12:55+00:00",
+      "sources": [
+        {
+          "name": "SportNews.bz",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDV5eUNONFdwdUdUMWZHWTJkeEQwT0x0TlE0SDV6NDlWUWlHeU5zWXFuWF9LS3hKZlk0LV9RczJNVTQ3WGFXWldGV2hUNjNjMG8waE1iZm1LcHd2ZldWcXEwNWtVdmpFX2NNRTFmMUhydFVHZG1FbWlyMU9lVm12a25sTWx4cHl1STJmU0F2UVNWdS1qc3F3OVhIeDJvaTVyUDRWRmV1cDQzYmFXQm1HRQ?oc=5"
+        },
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFJKSFFxRWRmNlRKMjNaX2ZSd3JacDVMeGJZd2tLeXptNm1PYlJZWHFEYWRHd3hHLXo0OGxyaFhGdHNVRmczNDRCT0FTV1NsaDVYcDN4RWtzcnVwVGZSQlNtQk1NZlFUWmRobnB6YmZqWnY0QmJkc2YtQV9ua3hVa0pOb29pazBLYjNPZFdaeU96bm91?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38a50cd04551",
+      "title": "Schlaganfall bei Geburt: Ski-Queen Lindsey Vonn verwandelte Schicksalsschlag der eigenen Mutter in Motivation",
+      "published": "2026-12-22T13:02:20+00:00",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUN3Zkp5b0xWWFBNUk44eFczUU9vV2NHM0s0dG15aWV6a3Zza2oyX0xDUkdDOEFjMEtxTXhqdlhIWk03eDBDWm9xNmRxSjUtZ0NTbjZjMFBsVVNuVTAtSXZfbVRZYXFSdE1GX3Z3TDBGV2ZZMlpKTHdTd1N5S25penA1OXJIV2l6U1lPME1YaFdocmx6bGZZTHlJWjlLZGxTbGFhdktLeU1GUlpqRzBkcjctbnJBVHVhc0RodmhNLUZIa3BI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74a2da513b0a",
+      "title": "Ski Alpin: Schlaganfall der Mutter bei Geburt prägte Lindsey Vonn",
+      "published": "2026-12-22T11:33:55+00:00",
+      "sources": [
+        {
+          "name": "Tagesspiegel",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaHRHejFjRXpHTDhXSFE4TldvN1lQX05BMXd0VEdlYXJiSFBqZVVfY2dfZ0h5RkZBcEtZbkc4bUN1X3BTY0NDU1pOV1lmZktrM2FuaUcwdUNtUUtOVExSc2Y2bFVoajljVkU1UmdKa3ZlRFdZcFFRZjBza0UycHJMc1dXMDAwd2ViQUhUMDZKNEluSGpRUDRtZjgwdVI1cktpRnpUN29JVjBBNm9yMm5fX2NyMzljZWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee644fada376",
+      "title": "Eisvogel mit Schnupfen ...",
+      "published": "2026-12-22T11:19:00+00:00",
+      "sources": [
+        {
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "Schnupfen",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd00853d45a8",
+      "title": "Nach schwerem Schlaganfall – Antonia aus Tirol: Bangen nach lebensgefährlicher OP",
+      "published": "2026-12-22T07:55:00+00:00",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlZPSGFUOUd5QjFwZWRjNDlRQ0hvakJkamZsQUZGOS0tb0U1bDZON2VkM0t2c2NaaHlzVENvYkN0WGYzNkZzUFZGN2xBOXQxNmZzRGoyVkVpYk9pdThOdF9DVUVjRzRmVFhDY0x2NFdCZ0xlQmRlQlVrRUJQVEpIdTNHX3gzdkZ6bDE4NHNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "Schlaganfall",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a51226904204",
+      "title": "Theaterstück zu Schizophrenie im Vinzenz von Paul Hospital Rottweil",
+      "published": "2026-12-22T06:15:32+00:00",
+      "sources": [
+        {
+          "name": "NRWZ.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3ZnRURfMUcyTWxtRlJzdXYtY2Vvc0YwWW5YMndyMjRWbnpHSWhqSTU4WFpiRzNOMk5WR0JPbFBnVTNIUy1pSU4wZkkwS3hQQmVDR1BFZGc3V0Q2M2dvQU9Hc2V1UzBxTkJtWnYtXzlTbFR1aFJ4RG1BRmN2d1Qyam1vY1NadFpfeTlJbXRic1JkejhtRXE4RmVISHhjREJfdWE1UUhoSEhSbzJoNE10NUMtZ1Y3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fa6b260c68b",
+      "title": "Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll",
+      "published": "2026-12-19T20:18:25+00:00",
+      "sources": [
+        {
+          "name": "Psoriasis-Netz",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73fec4b20a3e",
+      "title": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS",
+      "published": "2026-12-19T07:30:32+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "Spondylitis ankylosans",
+          "related_drugs": [
+            {
+              "slug": "abatacept",
+              "name": "Abatacept",
+              "url": "/drugs/abatacept/"
+            },
+            {
+              "slug": "diflunisal",
+              "name": "Diflunisal",
+              "url": "/drugs/diflunisal/"
+            },
+            {
+              "slug": "tocilizumab",
+              "name": "Tocilizumab",
+              "url": "/drugs/tocilizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6b2317e21af",
+      "title": "Etavopivat - JOURNAL ONKOLOGIE",
+      "published": "2026-12-19T00:09:45+00:00",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fbcc1e315d2",
+      "title": "Die Schizophrenie des Interventionisten Howard Lutnick",
+      "published": "2026-12-17T17:15:00+00:00",
+      "sources": [
+        {
+          "name": "Börsen-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce7175aef1e7",
+      "title": "Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online",
+      "published": "2026-12-17T06:54:00+00:00",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "Schilddrüsenüberfunktion",
+          "related_drugs": [
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c38cb70b674d",
+      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
+      "published": "2026-12-16T07:07:04+00:00",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "cc19c2d48f3e",
       "title": "Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online",
@@ -1007,56 +1528,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9c37a5276a6a",
       "title": "Beeinflusst die Körpermasse das Blasenkrebs-Risiko? - Ärzte Zeitung",
       "published": "2026-12-22T09:12:00+00:00",
@@ -1844,31 +2315,6 @@
               "slug": "fenbendazole",
               "name": "Fenbendazole",
               "url": "/drugs/fenbendazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
-      "published": "2026-12-16T07:07:04+00:00",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -4568,41 +5014,6 @@
       ]
     },
     {
-      "id": "73fec4b20a3e",
-      "title": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS",
-      "published": "2026-12-19T07:30:32+00:00",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "Spondylitis ankylosans",
-          "related_drugs": [
-            {
-              "slug": "abatacept",
-              "name": "Abatacept",
-              "url": "/drugs/abatacept/"
-            },
-            {
-              "slug": "diflunisal",
-              "name": "Diflunisal",
-              "url": "/drugs/diflunisal/"
-            },
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9196bfab825f",
       "title": "Auf einmal war da ein Tumor: Diese Frau lebt mit einer extrem seltenen Krebserkrankung - Augsburger Allgemeine",
       "published": "2026-12-19T05:16:36+00:00",
@@ -6978,36 +7389,6 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4fbcc1e315d2",
-      "title": "Die Schizophrenie des Interventionisten Howard Lutnick",
-      "published": "2026-12-17T17:15:00+00:00",
-      "sources": [
-        {
-          "name": "Börsen-Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie",
-          "related_drugs": [
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }

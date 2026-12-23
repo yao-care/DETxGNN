@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Natalizumab. 5 vorhergesagte Indikationen."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Natalizumab?">
-<strong>Natalizumab</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Natalizumab</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumab mit de
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (15)
 
 ### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
 
@@ -56,6 +56,16 @@ Quelle: [Anwalt.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU
 <span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
 
 Quelle: [Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3hSX0IxdnZIejJzSEcwMllabGRqU3d0ZWV2V3NmOUVBbmJpMUVKOGJWVS1fVXVjdHhtaHpGcWJCZUI0dkJOTjZYT0RnODdGTTJ1ZWFEOFVGSHp5blB6LWl5bXFEVnZSeFlNcDlqSzY4cy1HMEt1LXdXeWtqS1NnQ19rRHVBYkZUZlFzMzY3NzIyWWNsWi1BOUVWUVZ6NlFTak9rVFY3M3hzLU1lc2dSak9pSVl0dw?oc=5)
+
+---
+
+### [Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → vorhergesagte Indikation „psoriasis“ (L5)</span>
+
+Quelle: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
 
 ---
 

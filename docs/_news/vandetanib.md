@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanib. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Vandetanib
@@ -284,6 +284,16 @@ Quelle: [Börse Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVn
 
 ---
 
+### [Etavopivat - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
+
+---
+
 ### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Krebs</span>
@@ -531,16 +541,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rd
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Joyn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5) · [GMX](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkl3TWw1WG1hODVqUFVMTmlZc1RYdFBqdEhKMXZ4RXpEb2Y0R3JNWEFKYW9RVy1UOEpzdUFXQm9hZVFoQUJaZmY4elRCRnhVSXMydmdXT3lkRmpYc3BwYTB3a19raFRIRE1oNmI0NVJVRHdCa1FkenRaNzJEVlZ6RzBiTE5xV2lUVW1XRVhobkZ4dTVFNUpR?oc=5)
-
----
-
-### [Viermal Krebs und zwölf Operationen: Mindenerin kämpft sich mit pinkem Crêpes-Mobil zurück ins Leben - Mindener Tageblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVDFQejZOTGM4Yy1zVWtwdVIyTGZTLUw2SkVsNmlOeUdaWE4xcWo1Yldvd1VkQWFkRHBlNVcwaHJLTXlSYTlkNnlwRnFjUzAwWHV4ek16UXhiZllQSV9paFZVWnExeU5OZjFQVTVrZW9wdHFCazNTMklGRDZERmoxME4wOGp3UXU3eXZLX1pHWUQ2S1lhRmFnT04yc1czRTFIdmVHcGZ3TGlNVGZoaUJMcUVzbWQ4cVc2Q3FDNGNnQ1JaakN4WVVIVUtIc3B3UmVMZlZLZ2FLVHNWeFRIbEowQm53?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Mindener Tageblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVDFQejZOTGM4Yy1zVWtwdVIyTGZTLUw2SkVsNmlOeUdaWE4xcWo1Yldvd1VkQWFkRHBlNVcwaHJLTXlSYTlkNnlwRnFjUzAwWHV4ek16UXhiZllQSV9paFZVWnExeU5OZjFQVTVrZW9wdHFCazNTMklGRDZERmoxME4wOGp3UXU3eXZLX1pHWUQ2S1lhRmFnT04yc1czRTFIdmVHcGZ3TGlNVGZoaUJMcUVzbWQ4cVc2Q3FDNGNnQ1JaakN4WVVIVUtIc3B3UmVMZlZLZ2FLVHNWeFRIbEowQm53?oc=5)
 
 ---
 

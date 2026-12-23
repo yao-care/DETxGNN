@@ -1,90 +1,114 @@
 {
-  "last_updated": "2026-12-22T22:27:00.218933+00:00",
-  "total_count": 488,
-  "matched_count": 449,
+  "last_updated": "2026-12-23T02:55:31.192461+00:00",
+  "total_count": 524,
+  "matched_count": 460,
   "news": [
     {
-      "id": "045fdd04e017",
-      "title": "Royal-Wirbel um Meghan: Rabattcode auf Portal, das gegen Kate schießt",
-      "published": "2026-12-22T18:53:32+00:00",
-      "summary": "Royal-Wirbel um Meghan: Rabattcode auf Portal, das gegen Kate schießt&nbsp;&nbsp;RTL.de",
+      "id": "01975d76964c",
+      "title": "ABDA begrüßt geplantes Gutachten zu Praktiken ausländischer Versandapotheken",
+      "published": "2026-12-22T23:14:35+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "RTL.de",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTXgxeTMwdWpFSjBTbTNaQ2ExaklrTkxPMTZoa0RHcm45c1ZHTVhWWTBBUXRuQjFoSmFGUENjaGoyaVp1QlBkeVVoSmNpQm9JVFRhdXRZSVkteDBGUS1lcUZYaGdhV28xenJzeDBqalJYMDR2cU15TG5GdURlamFJblRmcmJNeElLUXJETC1Yb0EtdUVEQ2ZQdmZOZjdESm9DaXA3UFZpMGtCLUtvLWNDQXFYR0dtbDJWcFN6cVJPR2RVYUQ2UDhWUE9mVFM?oc=5"
+          "name": "MedLabPortal",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFdmakl1Sl9RWEpTNVl0NGFNaWthUGVibEtoQWthTTJWR3dXdzM0YnQ4SHk2alZsc0VxUmdMU1F3c3RfWVVoRTRITUtxNTZFcGdqOVF0QUJhUV9iNEt2dTN4UmEtM253RW5HUExXTk1FOTFBQ1hIT3V3azUzXzlKTU9vay1LbXZYTDJaYVhJMDZfWVNnTktYRUlPamJZc0lheDdfTm9zSQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b688f1bb9cb4",
-      "title": "Stiften statt Spenden: Stiftungen sind nicht nur für Reiche",
-      "published": "2026-12-22T18:13:16+00:00",
-      "summary": "Stiften statt Spenden: Stiftungen sind nicht nur für Reiche&nbsp;&nbsp;WAZ",
+      "id": "89ca2d237a8c",
+      "title": "Supermond zu Weihnachten: Dieses Himmelsspektakel erwartet uns an Heiligabend",
+      "published": "2026-12-22T21:52:48+00:00",
+      "summary": "Supermond zu Weihnachten: Dieses Himmelsspektakel erwartet uns an Heiligabend&nbsp;&nbsp;Watson.de",
       "sources": [
         {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUm9SQ2RYXzNhQlhSRlg5eHVjYzBicnA2VXNUNVdVTUl3dDRTS0RMYTItQTZrbFdIM3IxU3FvTHpXaWZiemhGZHFva0RLUGFiekc3VGdfV0dQVXFVLTBLQnVsTjUwelR1UG5RVTdFalJtR3RSeTh3NUhGSkFEUVNzc042eE1DbXZuR1V1M21Ea3dOZVR0YnJHNXJLaDQ2OWpsVWgwSGI2U1pESDdSTkEyS0Y4Rl9QUGwyZWh6bzRYdl9IaWdHUlc3SmkyZjc?oc=5"
+          "name": "Watson.de",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZlVicmkzOTZuY2lUM3FRRGFobG0wNnZwcWpMbkhnWXRHM01KWXc0SFJHZW1QajJyR0pvd3oydUhxX0NuYmdjZ1FtNXVZRkxtRVNKSzZUcnMtSzA5VTRxc0k5WVlJaWFGZWlKXzE1UFlrNzhmR08yOXd0QldMWVFxanF0Nl9uLWMyX0RRTmZqeEd3bVRSYWhhRHFJRkk5VlVxcnAyeEVKaXd5Tkh1dTNiRGxWV0NRN1l1SmxPVU1PSk5vMzlwQ2c?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "cc19c2d48f3e",
-      "title": "Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online",
-      "published": "2026-12-22T16:00:00+00:00",
-      "summary": "Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten&nbsp;&nbsp;Börse Online",
+      "id": "164b07f5a04d",
+      "title": "Gegen Schlaganfälle und Demenz: Forscher öffnen Schutzmauer des Gehirns",
+      "published": "2026-12-22T09:14:16+00:00",
+      "summary": "Gegen Schlaganfälle und Demenz: Forscher öffnen Schutzmauer des Gehirns&nbsp;&nbsp;GMX",
       "sources": [
         {
-          "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5"
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjA5RHRQenZtVm9sX1JlOWVFc2pTc2RncUlHQmx0TDUzdlFxTS1OMmVDY20xQ1RhMGIxRUNlSldfQmtXYkNoVHJMVEJGbHB3ZDE4RHgwMHNiUjhWVXBaSlhadFExemIzN0t6MVpTQ0ZTQkhld21mcDBpWWYtY2x3WUFCX3paU2l3NlhSS3RQMUZxMGxEYTFiXzNqdWplTjVhdVgwS0p4ckdYMkRmdktlV0Via3d6UUwwdHdUbVVYbTVfZw?oc=5"
+        },
+        {
+          "name": "WEB.DE",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV194cnRIZHNHT3N1UGJac1VBUDZVd0x5V0UtMHROTUZvampNQU52aWdZRVlSbFVlc1c4M2JDVk5SLWVtaTNwaWIxWXNYZDR4VFRNMDFaRnpkQXM3cVltZTltQUJiWE52RUZJaG55a2hmcE91S3J1d3pjM0NyWks1ZW5pN3VNVC1hWDV6TndrTFZzOFZHaXROMlg2bmVjRHpXWGV2ZHQzYlA5Z2lXaFNLNkc3OGxoWXNuSEpr?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "alzheimer disease",
+          "keyword": "Demenz"
         }
       ]
     },
     {
-      "id": "c682611f772f",
-      "title": "Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand - Bild der Frau",
-      "published": "2026-12-22T15:48:20+00:00",
-      "summary": "Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand&nbsp;&nbsp;Bild der Frau",
+      "id": "54f2233ac195",
+      "title": "Neuer Forschungsansatz gegen Schlaganfälle, Demenz und Tumore",
+      "published": "2026-12-22T18:38:23+00:00",
+      "summary": "Neuer Forschungsansatz gegen Schlaganfälle, Demenz und Tumore&nbsp;&nbsp;GMX",
       "sources": [
         {
-          "name": "Bild der Frau",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5"
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFNWFMyb2pYczBpQUd6LVo4VkZqZVVTTjhWVXBzR2VhV0JCV2pkU2MtU0gzZjZ6bGJfQlFxVVlFSDRMaWs2QzYxemk4UkNqSHVCZ3U4QmVoZUR0bGh5R2pNU0h2ZGRsY2huZGhrbHlRMzZ1VHFHZGtLTk9VSjBnc3VlS1FyQlpWSXFLR0NaY3pFNzhzVWFzLVZzNU9UVy1uSExuV2xtMzFycUIxT0lLNw?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "alzheimer disease",
+          "keyword": "Demenz"
         }
       ]
     },
     {
-      "id": "e1edc3bf7216",
-      "title": "Krebs im Blut erkennen: Was der Galleri-Test wirklich kann",
-      "published": "2026-12-22T15:48:04+00:00",
-      "summary": "Krebs im Blut erkennen: Was der Galleri-Test wirklich kann&nbsp;&nbsp;SRF",
+      "id": "f540290e041c",
+      "title": "3 thay đổi nhỏ mỗi ngày giúp giảm nguy cơ đau tim, đột quỵ",
+      "published": "2026-12-22T18:19:34+00:00",
+      "summary": "3 thay đổi nhỏ mỗi ngày giúp giảm nguy cơ đau tim, đột quỵ&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "SRF",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNakZEa05sSGFzMHF2Y2Q5Y3VaNS1XZkVHVGkwRDZ3R2Nway0zaFVXWG5vejFETXVyZUpOT3diSjh0bjRHTm1mOVhKWEtFcExqbTI4N3FOOHNnNDJVUGd2dGlNZHlYX0xqbmNQWjdMc2xZa29fOVJqMVFycWVySkdfUUV4eFU5TTNEUFY4?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "0eeae99ebec5",
+      "title": "Nach Taxi-Diebstahl – 24-Jähriger darf mit Vater nach Rumänien heimreisen - RP Online",
+      "published": "2026-12-22T16:25:00+00:00",
+      "summary": "Nach Taxi-Diebstahl – 24-Jähriger darf mit Vater nach Rumänien heimreisen&nbsp;&nbsp;RP Online",
+      "sources": [
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTDhPNFVEZ3cwb0tqOTNraUlpUV9zZHNLc0pUN0F0aU85dVNrQWMxLXpmUFhpYmh3YnVaZFkyUFhHMEVrYUdOeUMyajdQdHRmc2N5WWcwTWw1YzdMSEJGdjJfT2xHcGtpTjNLQ09KZnVzbmVZZUdPMl9rc1JoU2Q4V3Jfc3FXcmY1aG4taWJmZ21qNTJBbjlsN1VQejVGdE8wdGJ2czZ4Vll3RWhydEpYR0dnaEoySlNHc2c?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bc152b1af5c5",
+      "title": "\"Leuchte Licht mit hellem Schein\" – Tiere und Pflanzen hätten's gern etwas dezenter",
+      "published": "2026-12-22T15:34:36+00:00",
+      "summary": "\"Leuchte Licht mit hellem Schein\" – Tiere und Pflanzen hätten's gern etwas dezenter&nbsp;&nbsp;MDR.de",
+      "sources": [
+        {
+          "name": "MDR.de",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWlBjdmk2VWRaUVo1NkV3ZzNCVF9Sc1A2REhCd2RjMVBUWnl4Q0VibkI1RnExb3BHNDJUVUJlc04zVHo3ajdqSHRZdGdLTnlYRGdXOUZqUUd6SzFGSVJka2lVQm5NOTdiSHdWWGRqeTNCYlMxNko0cVRtUkFTMzhKOVpmbFFkRGVVQzctbjd5RklsLW9QRlpweDNZcm1QMC1JcFB2MG9GVVg2dkFiX1JCMVZwcnVGZjVDQ0g5dm1PSnZyZW5SVVZyeA?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "6d867678bada",
@@ -100,55 +124,124 @@
       "matched_keywords": []
     },
     {
-      "id": "355755d6da62",
-      "title": "„Niemand weiß, wie viel Zeit er hat“ - RP Online",
-      "published": "2026-12-22T13:35:00+00:00",
-      "summary": "„Niemand weiß, wie viel Zeit er hat“&nbsp;&nbsp;RP Online",
+      "id": "c76004270b50",
+      "title": "Neues ME/CFS-Zentrum soll „Odyssee“ durchs Gesundheitssystem beenden - NÖN.at - Niederösterreichische Nachrichten",
+      "published": "2026-12-22T15:00:00+00:00",
+      "summary": "Neues ME/CFS-Zentrum soll „Odyssee“ durchs Gesundheitssystem beenden&nbsp;&nbsp;NÖN.at - Niederösterreichische Nachrichten",
       "sources": [
         {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRWx0Tk9qSVkzdFFXM2oxcExyWXNLTXZwZ2ozRnZOUDFiNkN4dmFuQlRDWEJ6WEp0alpHcDhydTZUc3I5MzhHVFBid1dDajF3c3FIUERHVi1NOFY1N2hWLVZkamhUQXMyU3Z6YS11SGFEdkdBeUp6OTBwQXdveDN5MkhFVVByTlFnanJLQ05GV2EyUzRDalEwUUlMRHdMZ0V3YmdSaXdsQThtX2ljMUpqa3hiM25SdmV3NWV3YklLUTc0UWt4elpTb1Uzc0ZqemZtSzZzU1A2cHZhX0dUQm1jWWJqRQ?oc=5"
+          "name": "NÖN.at - Niederösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTl9zaVF2ZjNvWF9ReXpGbHZXZlBpbm1STXJ1aXNFU1NGUDBaV25RNS1wNURueFg3U3o4OGdra0xKRlNFUWxLMzh0aURiaWx3a3JwXzg0R3pKS1FRSnA1UzEyS0pSNmszQmFMbHU4UXVENS1RYXZTTEJkRnNmc1l5Yk90S1NBYnc5QUc4SE1XcnFOZk1lcGtQaWZUSE5LMXpjc21CUEJ6VklKNzc0eTFlTDVTZFRycE5sVDFSVE5LN0NmejhkMzlVaXlZOXJOTFpvQ0NFckNaQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "133a1bfafa54",
-      "title": "Social Media als Stütze im Kampf gegen Krebs - ORF ON",
-      "published": "2026-12-22T13:09:58+00:00",
-      "summary": "Social Media als Stütze im Kampf gegen Krebs&nbsp;&nbsp;ORF ON",
+      "id": "5dcd84449507",
+      "title": "Entspannte Nächte: Die Folgen der Zeitumstellung für den Schlaf – und was hilft - RP Online",
+      "published": "2026-12-22T14:24:00+00:00",
+      "summary": "Entspannte Nächte: Die Folgen der Zeitumstellung für den Schlaf – und was hilft&nbsp;&nbsp;RP Online",
       "sources": [
         {
-          "name": "ORF ON",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5"
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRFZwTWt3bm5vdGRpNVdGOFBtRi04bjc4WWZnSkJRa0sxV0JsaTRuYW41WXBYdHFMbVVFT0cySFN5N3diVDRVQUZXZGJ6T1hKWTFIQnZLWE1WeDBvVEZ6cmVvZldWSnkwU0UyN1hHTV9GSERTeFBBY3NaR1MyM1IxTThNa0lvSWpLQW9MUlFoQ2tXTTkzRE00cDhtVnlvTEhMaXp4RVFUZXZSSGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b554703ce102",
+      "title": "Schlaganfall bei Geburt: Was Vonn von ihrer Mutter lernte",
+      "published": "2026-12-22T13:12:55+00:00",
+      "summary": "Schlaganfall bei Geburt: Was Vonn von ihrer Mutter lernte&nbsp;&nbsp;SportNews.bz",
+      "sources": [
+        {
+          "name": "SportNews.bz",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDV5eUNONFdwdUdUMWZHWTJkeEQwT0x0TlE0SDV6NDlWUWlHeU5zWXFuWF9LS3hKZlk0LV9RczJNVTQ3WGFXWldGV2hUNjNjMG8waE1iZm1LcHd2ZldWcXEwNWtVdmpFX2NNRTFmMUhydFVHZG1FbWlyMU9lVm12a25sTWx4cHl1STJmU0F2UVNWdS1qc3F3OVhIeDJvaTVyUDRWRmV1cDQzYmFXQm1HRQ?oc=5"
+        },
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFJKSFFxRWRmNlRKMjNaX2ZSd3JacDVMeGJZd2tLeXptNm1PYlJZWHFEYWRHd3hHLXo0OGxyaFhGdHNVRmczNDRCT0FTV1NsaDVYcDN4RWtzcnVwVGZSQlNtQk1NZlFUWmRobnB6YmZqWnY0QmJkc2YtQV9ua3hVa0pOb29pazBLYjNPZFdaeU96bm91?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "stroke",
+          "keyword": "Schlaganfall"
         }
       ]
     },
     {
-      "id": "d0320ad3d2e4",
-      "title": "Katy Karrenbauer schildert ihren Kampf gegen den Krebs",
-      "published": "2026-12-22T12:57:22+00:00",
-      "summary": "Katy Karrenbauer schildert ihren Kampf gegen den Krebs&nbsp;&nbsp;1&1",
+      "id": "38a50cd04551",
+      "title": "Schlaganfall bei Geburt: Ski-Queen Lindsey Vonn verwandelte Schicksalsschlag der eigenen Mutter in Motivation",
+      "published": "2026-12-22T13:02:20+00:00",
+      "summary": "Schlaganfall bei Geburt: Ski-Queen Lindsey Vonn verwandelte Schicksalsschlag der eigenen Mutter in Motivation&nbsp;&nbsp;Merkur.de",
       "sources": [
         {
-          "name": "1&1",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5"
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUN3Zkp5b0xWWFBNUk44eFczUU9vV2NHM0s0dG15aWV6a3Zza2oyX0xDUkdDOEFjMEtxTXhqdlhIWk03eDBDWm9xNmRxSjUtZ0NTbjZjMFBsVVNuVTAtSXZfbVRZYXFSdE1GX3Z3TDBGV2ZZMlpKTHdTd1N5S25penA1OXJIV2l6U1lPME1YaFdocmx6bGZZTHlJWjlLZGxTbGFhdktLeU1GUlpqRzBkcjctbnJBVHVhc0RodmhNLUZIa3BI?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "stroke",
+          "keyword": "Schlaganfall"
         }
       ]
+    },
+    {
+      "id": "2066ffb4bd39",
+      "title": "Covid, Grippe oder Erkältung: So zeigen sich die Symptome",
+      "published": "2026-12-22T13:00:00+00:00",
+      "summary": "Covid, Grippe oder Erkältung: So zeigen sich die Symptome&nbsp;&nbsp;Beobachter",
+      "sources": [
+        {
+          "name": "Beobachter",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc0xSbU9pSjVrNUdUZ1ktV1B6QnczTVM2aFA3eGNsUjF4dHBwRXpfYzhLMXNBRkhhMU50SlRiR2FFeU1BaU44WmpsU0JqX1MwcEg5LW5pcTIwRUpkQzRVenJHcUF4Z0l3MUtGVlBUb051RUJ5UEZad2RrTmt3U2U5aExZM0VSbHdXTnlseXV4YktTUjZqV3lDc3E4Y3VBVUZjM0xNM3hqRlpTY0NhbHhpdlBmYmhyZnM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "960d5ed4fdbb",
+      "title": "Frühes NSCLC: Wie gut kann die Bestrahlung mit der Operation mithalten? - Ärzte Zeitung",
+      "published": "2026-12-22T12:46:00+00:00",
+      "summary": "Frühes NSCLC: Wie gut kann die Bestrahlung mit der Operation mithalten?&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0ZaVU5pR0JCcGtSQkM5NnJhMlE0TjBTVG05cFlfNEg1dWFvMWlwYXdYWGc0bHdaQURoSWZxcmw3UHpmWFA1aGMzYzluQ1JIWHoxdFA1TFh6cnRBTTdIcUE2Q19SUzgyQVdnWUphMDNpamZlUFhVUkw4cEJKNXdoLTJMOERYcDQzT3JXVW9odkdCcjgyNHEtNWwtSnQ5OHMzUnZWcGxDbWlocXVTR3FwNmxkbWFmM3E4d3JZ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bb1ba1b797a6",
+      "title": "Erkältung, Grippe oder Corona? So unterscheiden sich die Symptome",
+      "published": "2026-12-22T12:05:00+00:00",
+      "summary": "Erkältung, Grippe oder Corona? So unterscheiden sich die Symptome&nbsp;&nbsp;RND.de",
+      "sources": [
+        {
+          "name": "RND.de",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUTQwa1A5WlBmSjVJS1ozd1dOUEx4X1FjUzBzV2lzRzFNcFNaOVpYX1VRUHRVUmRRNHZRZXUxUnhxQ0JzRURaTzZ6dmE3bUlNWDFQTU4ydjlhdnpETHFRamZ5a0NxOGEzRV95WUE5c2FfVzY1d0ZtbHk0cmFxOThYbjFGSi0xZXdaQmNaUnMwWGg5ZnAwN2ZRMEFhQmdyN3RlVm5lWWE3dlQ0UER0NmpCd0F5M2cydkZKUk9KbnlLekl0X3dPUzhFSVJlOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dae0cb232cb7",
+      "title": "Bei sehr kaltem Wetter steigt das Schlaganfallrisiko.",
+      "published": "2026-12-22T11:40:39+00:00",
+      "summary": "Bei sehr kaltem Wetter steigt das Schlaganfallrisiko.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZ0lEMlJnbVZlWVZTc3c3Nm1CM2FjMFZXXzg1cjY2VklWaEQ4TkVPMUJWa3VXWXBWQ3R5cXhtSGc2U05ZZm1MTWdlMDBqMEE0Zkd4ZUFySFhkc041eTF2M1ByS1ppSlNNS0V6NTM0eEozQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "0315c78ce663",
@@ -164,42 +257,68 @@
       "matched_keywords": []
     },
     {
-      "id": "b3659a6c96fc",
-      "title": "Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten",
-      "published": "2026-12-22T11:18:00+00:00",
-      "summary": "Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit&nbsp;&nbsp;Ruhr Nachrichten",
+      "id": "74a2da513b0a",
+      "title": "Ski Alpin: Schlaganfall der Mutter bei Geburt prägte Lindsey Vonn",
+      "published": "2026-12-22T11:33:55+00:00",
+      "summary": "Ski Alpin: Schlaganfall der Mutter bei Geburt prägte Lindsey Vonn&nbsp;&nbsp;Tagesspiegel",
       "sources": [
         {
-          "name": "Ruhr Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5"
+          "name": "Tagesspiegel",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaHRHejFjRXpHTDhXSFE4TldvN1lQX05BMXd0VEdlYXJiSFBqZVVfY2dfZ0h5RkZBcEtZbkc4bUN1X3BTY0NDU1pOV1lmZktrM2FuaUcwdUNtUUtOVExSc2Y2bFVoajljVkU1UmdKa3ZlRFdZcFFRZjBza0UycHJMc1dXMDAwd2ViQUhUMDZKNEluSGpRUDRtZjgwdVI1cktpRnpUN29JVjBBNm9yMm5fX2NyMzljZWM?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "stroke",
+          "keyword": "Schlaganfall"
         }
       ]
     },
     {
-      "id": "9cfc227c1d0b",
-      "title": "Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern",
-      "published": "2026-12-22T11:08:00+00:00",
-      "summary": "Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern&nbsp;&nbsp;RegioTrends.de",
+      "id": "0f6033de420c",
+      "title": "Vier Tage fettreiche Ernährung lassen das Immunsystem von Mäusen heftiger reagieren - Frankfurter Rundschau",
+      "published": "2026-12-22T11:31:45+00:00",
+      "summary": "Vier Tage fettreiche Ernährung lassen das Immunsystem von Mäusen heftiger reagieren&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
-          "name": "RegioTrends.de",
-          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5"
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFNzdXhSNkVPVzN2dElidWU4aGpmSFZpczB4VjJjWWVBQ2Utc3hZZ2kwSTVMNHFCLXIzM1J3d0NVMlI4Y0J3NWExcHpwZnAtbTFNWnZZbjNIV2g2Nms4SkQxaThFbkJVVDNzbDBqSDdQX3RKa2N1c0FxdVQ1Vl81Q3hIWHNUTllGY052alppUmJINV9XZUc4bVdQNXl0RjdDX3VTeTgwNGIyWjVkbFhEeW93Q0RkTDNVdG5peUxvWDdVb0hQSFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ee644fada376",
+      "title": "Eisvogel mit Schnupfen ...",
+      "published": "2026-12-22T11:19:00+00:00",
+      "summary": "Eisvogel mit Schnupfen ...&nbsp;&nbsp;MeinBezirk.at",
+      "sources": [
+        {
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "rhinitis",
+          "keyword": "Schnupfen"
         }
       ]
+    },
+    {
+      "id": "607f66eb9237",
+      "title": "Weihnachtsbeleuchtung: Leibniz-Institut warnt vor Folgen für Tiere und Pflanzen",
+      "published": "2026-12-22T11:17:00+00:00",
+      "summary": "Weihnachtsbeleuchtung: Leibniz-Institut warnt vor Folgen für Tiere und Pflanzen&nbsp;&nbsp;Spiegel",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQmpTXzhLZXpGV1ZBNWhNeXA3d2xYQnhYbGFyQ0xiLTFlSk9ueWNsVV9selRWRnpHbzNySnhTdjB3NkRYcDNwN01oQWFuRGdPUXhXM0Y1N1JfdGkwVVdtMHBxRm45cWtZX3ZRWW5WOXlIVzQ1NXozYmhkc0J1cnhOelRHTWlJeHRuejdTQ3lwbW9LSEJpQm1ZQlhjTzA2Y0NDc3lTTzFxTXRWS2F5MG94RHo3WUR2NWtadC12bnZPMmo5TnJGRVVicGpUWWJuY01qMWMxMTJsT1dLOUVzcmdGTU9wQTQ5b2FweHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "4857ae69ebd9",
@@ -228,23 +347,49 @@
       "matched_keywords": []
     },
     {
-      "id": "827d5ad03d95",
-      "title": "Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie - Oberhessische Presse",
-      "published": "2026-12-22T08:17:54+00:00",
-      "summary": "Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie&nbsp;&nbsp;Oberhessische Presse",
+      "id": "9ff4c1cb7e37",
+      "title": "Rückruf bei Scottopect-Gelee",
+      "published": "2026-12-22T08:43:19+00:00",
+      "summary": "Rückruf bei Scottopect-Gelee&nbsp;&nbsp;TARA24",
       "sources": [
         {
-          "name": "Oberhessische Presse",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5"
+          "name": "TARA24",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oWWg3SU1OMlMtOXpGb0tqZmh5RmhBNVJGOVJObFFtdDFmRWZLRXFCUUg4a3VNQTNrYzFhTWRqVU0zZVpNLTVHSzRXQWlfTVpmTnlVenR5X0RBS0ZzOTFzdk04T0Jfa2tod3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bd00853d45a8",
+      "title": "Nach schwerem Schlaganfall – Antonia aus Tirol: Bangen nach lebensgefährlicher OP",
+      "published": "2026-12-22T07:55:00+00:00",
+      "summary": "Nach schwerem Schlaganfall – Antonia aus Tirol: Bangen nach lebensgefährlicher OP&nbsp;&nbsp;Heute",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlZPSGFUOUd5QjFwZWRjNDlRQ0hvakJkamZsQUZGOS0tb0U1bDZON2VkM0t2c2NaaHlzVENvYkN0WGYzNkZzUFZGN2xBOXQxNmZzRGoyVkVpYk9pdThOdF9DVUVjRzRmVFhDY0x2NFdCZ0xlQmRlQlVrRUJQVEpIdTNHX3gzdkZ6bDE4NHNB?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "stroke",
+          "keyword": "Schlaganfall"
         }
       ]
+    },
+    {
+      "id": "942b90cc5907",
+      "title": "Haemophilus parainfluenzae: Keine Belege für Schlappheitswelle",
+      "published": "2026-12-22T07:30:00+00:00",
+      "summary": "Haemophilus parainfluenzae: Keine Belege für Schlappheitswelle&nbsp;&nbsp;BILD",
+      "sources": [
+        {
+          "name": "BILD",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkQwcHhyREw5cDNEaXNJOEVFUW1yMHpNSWRNWlFqSlcxdzBaMWt1REs5X21lSENlZjA3MjVWdF9WT0dlZU1fY244azVQODlpU0poR2hXTzdHZnpIX2I4d0ZIZUg2UmNhWmxKNkJIMGc0M1diSzBLVkJvTHM1bWRrbWZhTTZTcXkxQktlRkxQaS1aYmdpVnVXVFM5U0JwUlFiWEVvU0pFQXpzaUVodkhiRm13MGFCaEdxbU95Vg?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "b36243aafe23",
@@ -255,6 +400,129 @@
         {
           "name": "FAZ",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT002QWdWTVdXeU83N3JXamdsNjJHczd1ZktrWmtmZzEzMEx3LTZxM3RGTjRSY1lhWVFrVTZvWkJXQlhqSTEyTWg4VFJHalM2QzBPZHJYSFlBMHpkS3lMOFBKTGVuNDgwMEdFaVBCRl9SeUhOaUMxeGlrV0RBWVhlUm9Dd1pNOFVhX3k4ZHJ0Rkc1XzQ5LTM2M0J4TDJZeEtTTEZLU0NtTldFczEtQndUaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a51226904204",
+      "title": "Theaterstück zu Schizophrenie im Vinzenz von Paul Hospital Rottweil",
+      "published": "2026-12-22T06:15:32+00:00",
+      "summary": "Theaterstück zu Schizophrenie im Vinzenz von Paul Hospital Rottweil&nbsp;&nbsp;NRWZ.de",
+      "sources": [
+        {
+          "name": "NRWZ.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3ZnRURfMUcyTWxtRlJzdXYtY2Vvc0YwWW5YMndyMjRWbnpHSWhqSTU4WFpiRzNOMk5WR0JPbFBnVTNIUy1pSU4wZkkwS3hQQmVDR1BFZGc3V0Q2M2dvQU9Hc2V1UzBxTkJtWnYtXzlTbFR1aFJ4RG1BRmN2d1Qyam1vY1NadFpfeTlJbXRic1JkejhtRXE4RmVISHhjREJfdWE1UUhoSEhSbzJoNE10NUMtZ1Y3UQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie"
+        }
+      ]
+    },
+    {
+      "id": "793e2b74d0d8",
+      "title": "Long Covid: Symptome, Ursachen, Dauer und Behandlung - Forschung und Wissen",
+      "published": "2026-12-22T05:32:25+00:00",
+      "summary": "Long Covid: Symptome, Ursachen, Dauer und Behandlung&nbsp;&nbsp;Forschung und Wissen",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWFseEZSa0tZMGRJWVJMV0kyVFJTNzlfWXB4T2x1M2dkUENrTnhuai10UEN0Q1VnQmhzbEU2QjJXRThvZm9pN1NyNU5aTmVURDdkQ0FkbS1tMnFMRTFYRlZNSQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fcaa6618ba5f",
+      "title": "Grippewelle rollt: So bekommt ihr die Krankschreibung per Telefon - ohne Wartezimmer",
+      "published": "2026-12-22T05:15:00+00:00",
+      "summary": "Grippewelle rollt: So bekommt ihr die Krankschreibung per Telefon - ohne Wartezimmer&nbsp;&nbsp;Netzwelt",
+      "sources": [
+        {
+          "name": "Netzwelt",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnBDOG5rdG5mTW9VTS1SN2pQZkJfbDNleVlMYlBXa05NSExiSzg4cGZIblVwcVhQZTFOSnBac2pGWUMwQWlfUlJIX0hKX1kxVHppYkQ0SE44TEFlOENXckNGY1U2VndhYzhkY3owSllfUHhfVlFuRTRvUEpRazZVNlJYY2RaelloZk9xRGg2SjU1WVhSeFpjN24tUFVnbTd2bkhtVkZDT1cycE1UUlRYNEhXTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b87a7035c80e",
+      "title": "Festtagsdekoration: Wie Weihnachtsbeleuchtung Tiere und Pflanzen verwirrt",
+      "published": "2026-12-22T03:30:05+00:00",
+      "summary": "Festtagsdekoration: Wie Weihnachtsbeleuchtung Tiere und Pflanzen verwirrt&nbsp;&nbsp;Handelsblatt",
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUjRsUlV5WXBWaFd3Y1Z2eXVUb205YjVCSXJXS3Axa3FkSVZ2VC1oRXhDSWlCODVRdUFFR0JBY0pqWFF4MGNSNU1xVUxIX2luTF92WHU1Qm9qaDl5Z2VvQnN4ZUhYU1h2Q1NHc2NiVk5wUEIzMFdpOUlSOXh6OTlWWWlOcnVOdVFyY2E5V0RTSGtZTlgzRGdodGhmNjJ4LXBoOEcxYkFlXzJUYkg3X1VCSHRkWFZrZVk4WmNsWE5Xc00wN0Y3Y25sbnB6dWwwSmFkQW1jcmdLNVdYZzZ5aFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "eb176a310bdc",
+      "title": "Vorschlag zur Einbeziehung der Schlafgesundheitsversorgung in den Krankenversicherungsschutz.",
+      "published": "2026-12-22T02:16:50+00:00",
+      "summary": "Vorschlag zur Einbeziehung der Schlafgesundheitsversorgung in den Krankenversicherungsschutz.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGFMd3VNdE1BcDRXU0x6bFFub1NqeERsRmJyZWJDcW1SQ1VCektOd25tMnZBbHhaYXBiR0VRZzFESnhIZ2lJOVo0SW5Mc2NNLUFjd1NXWGl2Z0FZWGI5QWFYMTl2VGdtbm9zaFViZTlyOGdSbHBoQ04td21Qc2ozV21pc3lyQ1BpQ0N2cFhrdXY1a2E2?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a11bd5825ba3",
+      "title": "Verzweifelte Suche - Burgenländer fährt zu neuem Hausarzt 100 Kilometer - Kronen Zeitung",
+      "published": "2026-12-21T18:20:11+00:00",
+      "summary": "Verzweifelte Suche - Burgenländer fährt zu neuem Hausarzt 100 Kilometer&nbsp;&nbsp;Kronen Zeitung",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9rZlVLMUtMT0djaFhFdWpjcWF5R3NwVnk1R2MyYXBiNU05b1MwbFd4N05ybkhRTHpTSmVwVy1udEZMQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0331ed37cad5",
+      "title": "Rückruf bei Rapunzel: Zwei Chargen Pinienkerne wegen Salmonellen nicht essen",
+      "published": "2026-12-21T18:02:28+00:00",
+      "summary": "Rückruf bei Rapunzel: Zwei Chargen Pinienkerne wegen Salmonellen nicht essen&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekRjejc2MU90MG9jbmpCU1BqYklnOGpxWHJxTFFsejB5SDdvWmpweTNNUkhwanVaVG1xZ2xDNlc2UlFIcnNVWEZGRWFnTG5ZcE9HbWpHYzNPQ2k1UUx6cE44ZlpJUDVLOWtQZzlWWjRwZmZjWlhERXNCaWRhOXIxeTZNYU1JV0Qwd0llSGpOQTd4NUI5NEFFWnRaNTBCU1VNa0NsQw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d79a7d07de1d",
+      "title": "Insomnie: Nutzen von medizinischem Cannabis noch nicht gesichert",
+      "published": "2026-12-21T17:56:36+00:00",
+      "summary": "Insomnie: Nutzen von medizinischem Cannabis noch nicht gesichert&nbsp;&nbsp;mgb-medizin.de",
+      "sources": [
+        {
+          "name": "mgb-medizin.de",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRlRwTEZZeVJ2VXR3OGtubXdocDl6YU5BdTd4cTNBY3VmY3pRZGE3cXQtSmo3dnhaY2hVUUlzODQ2aklaSmxuQ1VaQkIyWWJQb1kyZ3hrU3Jhb3ZuVWVRYWcwaGJXRmV6bDBESVhJU01Ia1RBZnQwOHgwb0U3azNCVjBYNU1QSWg4bkhjMmZrYlZVQWY3OVlOWGI4cURHMVlvXzRLNy1PajFuY3BnVF9jNC1fS2M?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "32b0a148bc86",
+      "title": "Bombendrohung, Messer, Erpressung: Warum der Beschuldigte als freier Mann das Gericht in Cottbus verlässt - Lausitzer Rundschau",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "Bombendrohung, Messer, Erpressung: Warum der Beschuldigte als freier Mann das Gericht in Cottbus verlässt&nbsp;&nbsp;Lausitzer Rundschau",
+      "sources": [
+        {
+          "name": "Lausitzer Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOczJkWkpEOXRUZVBPR1pIYng3dlNBRkdKaV9fSHV0MHE3dzlwWDhZMHRMWmJQTDBoaC1CRXRSWW0xWWlKTmVEd1VpT0RKQmNQZHRINFFMMElXU2NIakg3azYteTRrQnpabkQ0Z0RJOEpQUlRMOF96SWhmalU3YTRhYVhZOHQzYzg5MFNoRWczT2xmSTM2c29VYkR6Q3Jid25tRUJBcHpyR3A4R2QzMzA5aF8wSnlzVzl6Tnoxemd6b2M0d09BMl9hTU1DYnRHRkI5QjluWmtteGZEY0VWUjl1djBHY0VhZVBhOURPQ0tFWjYxQTg0VmE3NGVB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -273,6 +541,19 @@
       "matched_keywords": []
     },
     {
+      "id": "f4b01f049435",
+      "title": "Grippe, Erkältung oder Corona? Diese Symptome machen den Unterschied",
+      "published": "2026-12-21T14:30:20+00:00",
+      "summary": "Grippe, Erkältung oder Corona? Diese Symptome machen den Unterschied&nbsp;&nbsp;Joyn",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakNsejhJQVpSME9yYV9XRVBiSlM2UGk2d0o1TklSN3RUeVhmYnZiVThQSXNDLUUwLTJHdTVpX2RvdGFPUG9xM0dhZ0VnUzhDeXdGNWw4RUFPbHduY1c1UnFVeWQtUlp3enJPenFyM2RhRUs1V1RBNUE1M2FIdmR0c0NDRUhMTkI3VUp5S1F5YVMzclVaU3pkMGF3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "7b86065722e5",
       "title": "Volle Praxen, Hamsterkäufe in den Apotheken – „Die Leute versuchen vorzukaufen“ - RP Online",
       "published": "2026-12-21T12:48:00+00:00",
@@ -286,14 +567,57 @@
       "matched_keywords": []
     },
     {
-      "id": "bb318eaee4df",
-      "title": "Diese Wurmart vermehrt sich im Körper und kann lebenslang überleben.",
-      "published": "2026-12-21T07:15:23+00:00",
-      "summary": "Diese Wurmart vermehrt sich im Körper und kann lebenslang überleben.&nbsp;&nbsp;Vietnam.vn",
+      "id": "703097961c91",
+      "title": "Grippe, Erkältung oder Corona: Die Unterschiede",
+      "published": "2026-12-21T12:05:51+00:00",
+      "summary": "Grippe, Erkältung oder Corona: Die Unterschiede&nbsp;&nbsp;WEB.DE",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDVXVDFPZlNlT0YxblE1S25FaFkyaDBPeEJ3d0hDajdNS2hxNUdPUFlsd0pyc1N6ODFfUlQyOWlrWE5oU2UteERQMjdyeVBiaWliVmZueUdSaGlZSWtwNXFIRFd1Ylp6czZVMS1EWlFpX2VlbUltSEV1SnhMV1NzX3ZwVkNveW4zRmxQWg?oc=5"
+          "name": "WEB.DE",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGZmVmZGS3drd2ZuUTU3SUdXUTVNaDNnTTNBQkZCNUVBa01SQlZack1VN0ltM3dUZERrUm1acFRxME9EUmVieTNlWkt2RWRBbHZXZkRKdTlILWVXMklvbTZoeDlHN0xBTWxqTUpSRUpRMl9rRFhoOURvTmduRWgzZkw4RnRkV0tOZGpiZ0l1bkhjQQ?oc=5"
+        },
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdEtRZ1BTalotUzNqWkpoUnNZczI4YXhPaTNmTUsyT1pqSURmVElQN0RXNDdGNVRKNl9oeUh3MUdVdHoyTEdDbHBrRjRUX0ZFQ1cwc2xZRnZkZFVKc1lMQlNjVUZReXBrM0pWQ3dYS1hEMlJyVEViLTQ1RzQ1MGI0RDMtNml4WEFzdzdXUTRldlYyekJVVmpFQ1RZdG1fdDVMY1JYbw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6dd636b9a775",
+      "title": "Spruce Biosciences: H.C. Wainwright bekräftigt Kaufempfehlung nach BLA-Einreichung - Investing.com Deutsch",
+      "published": "2026-12-21T11:58:00+00:00",
+      "summary": "Spruce Biosciences: H.C. Wainwright bekräftigt Kaufempfehlung nach BLA-Einreichung&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMjdZYTZRX2dsSGU3RnRDemlZR3hYMS16NDdHWG9hczJib0tuRzZXNlpUN2lEcG9ySUJxUDZZWFBDbTBRNmItbFFORGx3TWlBU0U5SHBPS1hlWkFBV3A4Z2hiRGdVbE02ajR1bExYQV9ES001NUdYYzZkNzc0Um5aVmlfVWpoSi11LVFMMWxROHRfb2dzbzI2WXMxWmNYc2k1R2pNMlRMc2VsSDFndm9JaU9mSnROYjJKLVZCUlVjOElZQVJPWi1KM3FXRWhJQ3RvVHBz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cadaefac702f",
+      "title": "Program tv dla In aller Freundschaft 13 - Pilot WP",
+      "published": "2026-12-21T11:20:00+00:00",
+      "summary": "Program tv dla In aller Freundschaft 13&nbsp;&nbsp;Pilot WP",
+      "sources": [
+        {
+          "name": "Pilot WP",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU9MTzhUZ1E3Ym8xN2sxdjhJV3Y0WjAzR2NNcFN1cVN0Tm5HT2t5bzJPN2pZVzEtWWp5VHNqY3lRWHg2bmNibWF0Z0xHVlJ5TkxQWHRCbWlhUTBpRkIxQUpTYkU5eFg2aTNhT1JLaU5tajNNLXJQM0Q4d3pwbEU3UUE4aE41alQ5MktBTUZ2N2Q4bmJIOENzTEhIbzM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "102353d8a017",
+      "title": "Dexamethason: BfArM ergänzt Sicherheitshinweise um zwei seltene Risiken - AD HOC NEWS",
+      "published": "2026-12-21T07:48:11+00:00",
+      "summary": "Dexamethason: BfArM ergänzt Sicherheitshinweise um zwei seltene Risiken&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUxyQ2Y1LVYyYmI4T2c5aVZURU50YzB5VEx0V09JMk43NjN6OEZGUUhQaTRaQ3RXNUZqaGZGZzZRazlXUDA0UVJ2b1JxdWcxdjhWZ0ZyOC1hVjFxRXE1UTBJOHVYT2lYZzQ2MVZJRU1OZmtRZVZtMk1wRDRZbTRVRnVHQXRZOU16bW5zNDYzRlB3Q19qWUFxOFFWaHlHMjExT1JPQXloNnQ1NWFKOVNreGFLWkZGemducXVjVg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -312,36 +636,30 @@
       "matched_keywords": []
     },
     {
-      "id": "eab7bc1627ca",
-      "title": "Wie die Verabreichung der ersten Dosis an einen Sarkom-Patienten bei Iovance Biotherapeutics (IOVA) das Investitionspotenzial des Unternehmens verändert hat - Simply Wall St",
-      "published": "2026-12-20T21:10:25+00:00",
-      "summary": "Wie die Verabreichung der ersten Dosis an einen Sarkom-Patienten bei Iovance Biotherapeutics (IOVA) das Investitionspotenzial des Unternehmens verändert hat&nbsp;&nbsp;Simply Wall St",
+      "id": "6757359e47b6",
+      "title": "Studie: Bitte mehr Selbstbewusstsein! - Deutsches Ärzteblatt",
+      "published": "2026-12-20T20:47:33+00:00",
+      "summary": "Studie: Bitte mehr Selbstbewusstsein!&nbsp;&nbsp;Deutsches Ärzteblatt",
       "sources": [
         {
-          "name": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUW1nSWx4dXhOU1p5Y0xDNkpSOFkyRnVsSWljV1B3dV9HUTNLUEQ1UVVVRHRtc1JGandXQWN1bkswMmZ0MTJhQTBINFJrVWxqdW85SFVvRTZsSjh6UEZWOWRoRnZUYWNGOWV4aGw0V1hOdHVfWi1OdG8zaUVKRVBsZnZBYzRpYWRLMURkSlBHOUJUSm5SR0txYzhnRmM3TGxNbXNBRURQRzdaQk45cXQ4bExXZWdPYTlUaTBrb0RTTlg5WHlhS0VfWkl6ZHVUbkhEZS1sRTdBRG9feEt5T2ZwUVRUSnFFN1VzVl8tUFJGdndRQdIB9wFBVV95cUxPTTh4Z3ltc1NlX2tnQkE2R0c2MzF4VHlsSzFfYWlEYWFWcHpEdmNKMmR0S20yQXR2bmd6WkZ6RHdCbTNaM3hhLUs5MWxnODFzTlBBYTlmcUl1TDdncnFmZXc5WVBpemVNUDdSSlpIZzJGMGE4U2U1TUwyblMxY2k1eEk5d3VkRUdadFo3ZVg1azRpbzFMUGJoVWktemFZZGJiTVNheTNjdmNKR2M2TF82dHZwM0lQcENrS3lMOC11a1hMcGtDZXVEeG5pVHJUQUlJaTFtY2N1bjhkOTJwZmx6RWM2Q2IwZjZIMFVfRXRuTUc4Tm5lVVpn?oc=5"
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDdrY2JnTFRlaXdVb3ZNLWhQWXlUZXRZUjVVamdIU211M2RselZrV1AxX2V4QmFrRjNCalVWSGVFQWlnc1Ztc0FZSXFYamY2V2ZmX3RmcW9FcnhYSERiZVI2QlA1S25PQmY5SVpDTjlmZTVpNGxOX2NtaVRPZ0RVSHpvOGI2RmlYTlM1bjllbXNvWTFMRUdYTlYtM0dGOEVQOWpnQzN5SE12QQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d168e88cf757",
-      "title": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz - Franken Fernsehen",
-      "published": "2026-12-20T16:16:47+00:00",
-      "summary": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz&nbsp;&nbsp;Franken Fernsehen",
+      "id": "11ac80d40083",
+      "title": "Fotokunst in Leibnitz: Vom Luxus, genauer hinzuschauen - Kleine Zeitung",
+      "published": "2026-12-20T12:00:00+00:00",
+      "summary": "Fotokunst in Leibnitz: Vom Luxus, genauer hinzuschauen&nbsp;&nbsp;Kleine Zeitung",
       "sources": [
         {
-          "name": "Franken Fernsehen",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xdlBlU180NTJYWHFxN0xXV1Exb3p6VHZDUzRkNzNVdC0xa3dmWHVqZTUtYVoxSHlzdUdyX2duTDFBNkRibmRucVBjWFNldWNPa3pWRjNQWWlVam83TmMtT3BzTWdaYXRBdHZLenkyQUlybi0yUjB3bzJmcko?oc=5"
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2g3VTBIYm8wS3lPdVFKd0taMEZ2a0wwMWdvSWRqOEV1eFZNWWUzZFRwOGg3SWtPSGdWa1NmbnVCd3gtc3QwdFF4X0NNcjFlQTRIX1RyM2RLSzNMUjZjRVE3UE1hYlczZ1BKNGd5bTZYSTJuZ1Y1MU1jc3NhUW9qVzEzcHlfNkVBMUZtUWc1NFh3LXR0SUZIT1BGcjZ6UDQ?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "sanfilippo syndrome",
-          "keyword": "Kinderdemenz"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "895a8fcdd524",
@@ -357,14 +675,40 @@
       "matched_keywords": []
     },
     {
-      "id": "171b4909303d",
-      "title": "Hautbiopsien zeigen fortschreitende Pathologie bei iRBD",
-      "published": "2026-12-20T05:00:00+00:00",
-      "summary": "Hautbiopsien zeigen fortschreitende Pathologie bei iRBD&nbsp;&nbsp;medonline",
+      "id": "d291133e93ce",
+      "title": "Beam Therapeutics klettert nach Unterbewertungssignal von InvestingPro um über 63 % Von Investing.com - Investing.com Deutsch",
+      "published": "2026-12-20T11:13:00+00:00",
+      "summary": "Beam Therapeutics klettert nach Unterbewertungssignal von InvestingPro um über 63 % Von Investing.com&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTXVmZFhmNjRoeEFZdm5VbkVIc0ZZSVJGR0x5cmxtWVNib2ozVTV3a3FtUm8yeENXdEFmTnZMNmV1R0NnblVnR2E5Z1lTOVBlMVItWXd0WnZsYVVRQllsQV9adWtONWVDY3U0OHBXbExwc3lidWdma3Y1aEx5NUQ0OUEtc1ptSmtGc1VkLWRJdVZiaVVGdThIYVdFbVB2cmF5ejF3?oc=5"
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRlBjTmxWQm5ndnFOeEhuMHZRN25DODRSRVBTTUl3bmNRM0V2SUdMYXRPYVJDQkxKUHIxT3RKempoZkNPeVJ5Rjdkb00zRzl2bUZkSHpGUDJnODVuXzl5TjFNSVY1ckNmRFRNeG9oSmNPUmIxdExzQXpQTWM1aEdEUm8tMUpkUnh6VVRFdjI5MTFfQ1VEcGJkSjA0c2hPSFU4Rl9HOUFhQVVMSkNpTmVjdHBONWMzc3pRaldCSVh4MGNRZFVMSHNGOURVSXByUWJjaFJURS1jMFpfdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fe6f09201ced",
+      "title": " Luis aus Südtirol: „Nemms es mit Humor und lochts drüber“",
+      "published": "2026-12-20T10:55:19+00:00",
+      "summary": " Luis aus Südtirol: „Nemms es mit Humor und lochts drüber“&nbsp;&nbsp;stol.it",
+      "sources": [
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDZ4dDB6MzQzRXZscEVXWGcwUE9qTURCaF9oTWJpcTVreDk4emZEX0FlUXFMYVFMY1pRNTg4ZlIxbm5BaDRPTlJSVHlCU1RyRHFKYmk0bXZTNzlyeTVlRUJfWWFPa2s0WE9HdWlVNi14QmYtWXM4blVnMXhJS19jT3lyYzBqZnFrMnZ3TGtlaHNxOWVmVk1iYjRsUHZqZmphSFJsMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c9785a833aad",
+      "title": "Berufliches Schulzentrum Wangen feiert Novembermarkt - Schwäbische Zeitung",
+      "published": "2026-12-20T10:01:00+00:00",
+      "summary": "Berufliches Schulzentrum Wangen feiert Novembermarkt&nbsp;&nbsp;Schwäbische Zeitung",
+      "sources": [
+        {
+          "name": "Schwäbische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkpyR1JGX1ZMQW05c1lYQ0pQNGR1MEtOTkJFZTVobVR4MXNLbVdJdGNSd05PZTVuRFh1cDFXbElkV3lYYkI0YUJPY2xLNWtNczRGb2RnaENlUzF1S1VlTnZjWGNqdVlsWnltem9wNE5YRzRONEQ0bE9qTDQ3QXc3c1NOci1UeTFGbzhsUjBmMHRzY2tGNEFYNXV3eVdjN1U3SjNQNFVrS1RMLWZIOUlSSGln?oc=5"
         }
       ],
       "matched_keywords": []
@@ -400,56 +744,113 @@
       "matched_keywords": []
     },
     {
-      "id": "a45ce8d0017f",
-      "title": "Replik - Militärkommandant Dialer schießt scharf zurück - Kronen Zeitung",
-      "published": "2026-12-19T17:55:00+00:00",
-      "summary": "Replik - Militärkommandant Dialer schießt scharf zurück&nbsp;&nbsp;Kronen Zeitung",
+      "id": "112b03661efd",
+      "title": "Warnung: Das RSV-Virus verursacht Lungenentzündung und schweres Atemversagen: Über 80 % der Kinder sind anfällig.",
+      "published": "2026-12-19T23:17:15+00:00",
+      "summary": "Warnung: Das RSV-Virus verursacht Lungenentzündung und schweres Atemversagen: Über 80 % der Kinder sind anfällig.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VOEZ0aHFMeURmTGVBdEcyTnZrdzZxTTJ5S3FrVmc2ejA4bTEzcE44R01id0ZaeFo3Q0cweDJYeTkyQQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQXMtMGt2NVI2ajExVU85M0VxSVRkcWVjaV9pMnlQdW1OVloyMmpCaFY5M3NreF8xVjA2NS1PaGY5Qndhak1XcWZtMXRCY1Bzc1pMMmdEa0xlbE9EREswTFpicFpvRkRZU1BnVjV4SklkdGlvcll5SUF0RUNhaDhBek1kM1owZmFMWW9fWW40T08xTnNJSlln?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "45c8f722aaaa",
-      "title": "Valletta FC",
-      "published": "2026-12-19T09:20:01+00:00",
-      "summary": "Valletta FC&nbsp;&nbsp;Transfermarkt",
+      "id": "3fa6b260c68b",
+      "title": "Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll",
+      "published": "2026-12-19T20:18:25+00:00",
+      "summary": "Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll&nbsp;&nbsp;Psoriasis-Netz",
       "sources": [
         {
-          "name": "Transfermarkt",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFJFVWp0UlBRVmZKNkZvd2d5aDVoaXA1clctdlBVZEJCckxBZUhreGhzZUxoVUgzdnc1cEM3OS12T0R5WEE0NDVpb3NUNnpEd1dTX0dxWkFBLUdSaDdVWG1WUHhOcl9kazlabnl2VlprQ1lPSTNiQlJ3OURHSHJHeDhhOW5vZEdnMlZUeExWbjU5eFk3MUE?oc=5"
+          "name": "Psoriasis-Netz",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis"
+        }
+      ]
+    },
+    {
+      "id": "d72f74c0aa3f",
+      "title": "Tiroler Ambulanz will Risikoschwangerschaftspätfolgen senken - Kleine Zeitung",
+      "published": "2026-12-19T19:03:00+00:00",
+      "summary": "Tiroler Ambulanz will Risikoschwangerschaftspätfolgen senken&nbsp;&nbsp;Kleine Zeitung",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1JvVXpKOWN1TFZ0ZmNaeVVXRzVSWGlpNDY2cDF5QmJzY05MUGU5OXhTXzlCcExRUWhHTExuQ0l5SzlKYU84ODFob1MxSTF4MU1Qc2V5WGluX2VYVEhyUU9LNmV3VVBLWjNibE9MUDNSOGd1OTlQMlF3UjlKcVpoeGk2OTdEWVAwLVZ5NDBlY0hZa3BwdDZaMHFhcWFZQkxYNlp1RFAxVjZjYlE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "763eb92fbeff",
-      "title": "Kräutergarten: Brennnessel im TV Programm: 22.12. - 19:25 - BonGusto",
-      "published": "2026-12-18T23:46:06+00:00",
-      "summary": "Kräutergarten: Brennnessel im TV Programm: 22.12. - 19:25 - BonGusto&nbsp;&nbsp;HÖRZU",
+      "id": "c27e7447e9e0",
+      "title": "Novo Nordisk Aktie: Wegovy-Tablette zieht nach Dänemark!",
+      "published": "2026-12-19T16:25:50+00:00",
+      "summary": "Novo Nordisk Aktie: Wegovy-Tablette zieht nach Dänemark!&nbsp;&nbsp;Kapitalmarktexperten",
       "sources": [
         {
-          "name": "HÖRZU",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUjdQUmpFa3hfR2E5X04teUVoZjFfeTF1RlFFd1d1bkVqQ295TjJXb3g2WmRIaExMVnJ3VGNYQVU0bk11WHRfREJ0ZkdBazkyVGJPbGI5d0QydE1RZzV6Q3liaUxzLUZITkZEdVVPZVlLdzJFYU9RQUl5djhZVHR0Uw?oc=5"
+          "name": "Kapitalmarktexperten",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2s2QklHSDJ4TU9WRzNoM0xuOGhuekFSSnlmR2ZGSXNIVlZIY1I4Y1pNUHkzWGV6MGRQeVRVZlB1a3ZqQUdlRVpTamptT2hGZlpLWDZGano4ZmJ6c3FwMlVyVURqSkNQa3ZOT2c1UXl6TGZRU3FpYzJQallUbHlOc3J0VnlCeDhvamlhY2dqcFFQYWw5WV80?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6f46008f8667",
-      "title": "Der kleine Lord: Was wurde aus den Schauspielern? Ricky Schroder heute und die Besetzung von 1980",
-      "published": "2026-12-18T19:20:20+00:00",
-      "summary": "Der kleine Lord: Was wurde aus den Schauspielern? Ricky Schroder heute und die Besetzung von 1980&nbsp;&nbsp;Nacionale",
+      "id": "8115ea11c0f8",
+      "title": "Newsletter",
+      "published": "2026-12-19T15:12:52+00:00",
+      "summary": "Newsletter&nbsp;&nbsp;punkt4.info",
       "sources": [
         {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzJkNThHYUR4b2JVTFFWRmdGRklYUmNJWmlWRFVFSm5wRms3Zk51NXY2VWZFbkpuZVFOb2otMWlqeVhqR2xMVE00dE1aeXVLSnczTG9RSThobUpXakJpWWgxOFpLdnNqLTl6T1dJS1ZOanNTOEpCNnE0dm01S05iTVpUZVd6UTgyVzN4Zm5hdld3dVJpU08ySm9yUVJzeWVTc1lBRzhKOXBCS0RaWHFVeg?oc=5"
+          "name": "punkt4.info",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOX3dtZ3RxUUdxT0VhRXJUcjV0MTBqVmhMamtUak5hOEZscHlWYVpHOFRZX3VLeVZRQ2R1VHBVZ0JrSWcwa3ZpaEpPdVVwNmlPRzRYVHZfNXNEVVItWjNCSXdnTHYwVGVoNnZoaEE5NVdzaVhJZk1qcWJBM1lHZjR2bTIwQVBFdldrMWNmdGRISTFuUUxVX3hqdUFoX0E2V1VwWEw2ejBtX1hLczZuT0MyUlgzc09IQWFFMHJHR0x2Q1lSbldmWWdwUG1aTkR6Tm5FNmJhUjRpSEFuUHpTNHFKYld3ZUNNdXMzS2M2cXRYYW04dTU3N0xwc3czdFdBWnFTYVExWEpWOA?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "73fec4b20a3e",
+      "title": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS",
+      "published": "2026-12-19T07:30:32+00:00",
+      "summary": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "Spondylitis ankylosans"
+        }
+      ]
+    },
+    {
+      "id": "b6b2317e21af",
+      "title": "Etavopivat - JOURNAL ONKOLOGIE",
+      "published": "2026-12-19T00:09:45+00:00",
+      "summary": "Etavopivat&nbsp;&nbsp;JOURNAL ONKOLOGIE",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie"
+        }
+      ]
     },
     {
       "id": "e6b31c2878f0",
@@ -460,38 +861,6 @@
         {
           "name": "CHIP",
           "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbEE2bnY2VFh2djRBdzZtcFdibFpwaF9BQmVZWm85VXRuZG5VUEdUV29ZOEticHZxUzZybGdSUzFHbElnb3h3MWJ3NEFpRXRPdGdTcGwyNnNpei05VU5FY0FBNThCUHlsUjhrMmVra2dKMEk0a29ReEg0ZkNocjluMnJpc0tYOThja0FPbC1PMTVhLU1maWlxeHhwU0RWWG43SWx1clFrU3h2dDFNUjFnUU1uWnZ6UklDdmxlWGh4UVNHc3ZTY1FLYXpwSG9DN0NKclRYczVKQUh4Uk5adlNwanpuQktHZG1GbzZxemYwdVRNSWpMb0p0SEM1UlkzRWxMYlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dd63b1fec057",
-      "title": "Demenz und Parkinson – an dieser Komplikation sterben viele Betroffene",
-      "published": "2026-12-18T15:31:23+00:00",
-      "summary": "Demenz und Parkinson – an dieser Komplikation sterben viele Betroffene&nbsp;&nbsp;GMX",
-      "sources": [
-        {
-          "name": "GMX",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz"
-        }
-      ]
-    },
-    {
-      "id": "b7d78ce0f7d3",
-      "title": "Medientermine der Woche vom 21. bis 27. Dezember | Tourismus | Aktuelle Pressemitteilungen und News - Provinz Bozen",
-      "published": "2026-12-18T12:15:00+00:00",
-      "summary": "Medientermine der Woche vom 21. bis 27. Dezember | Tourismus | Aktuelle Pressemitteilungen und News&nbsp;&nbsp;Provinz Bozen - Südtirol",
-      "sources": [
-        {
-          "name": "Provinz Bozen - Südtirol",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXZsNjdvZnhDcnZQN2pwekk0T2V0c19rXzZkcUxnTEwtRmRrX0lFS0J6RVJuZUFJVWVjd0dwd1prTWFfRlJOMzVPZkQ0Q2J0OGNyTi1JeFZUaVR2Nk4xbDJvRDNBT05XWmhoMURvYkg2c0hZN082MjF3dzQ4ZE1sR3FQclg5RWNNaUJBNThjTQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -510,14 +879,33 @@
       "matched_keywords": []
     },
     {
-      "id": "fa253eb0053a",
-      "title": "BRF1-Reisequiz - BRF1 Radio",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "BRF1-Reisequiz&nbsp;&nbsp;BRF1 Radio",
+      "id": "4fbcc1e315d2",
+      "title": "Die Schizophrenie des Interventionisten Howard Lutnick",
+      "published": "2026-12-17T17:15:00+00:00",
+      "summary": "Die Schizophrenie des Interventionisten Howard Lutnick&nbsp;&nbsp;Börsen-Zeitung",
       "sources": [
         {
-          "name": "BRF1 Radio",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZOUNQVEp0dnNhX0pHT0dpZ0huc1NCck4xQ25IX2hid0Q2TlE1N0xJazNRc3h5V1Vpd096eTNSTGxMUzdrOVJORk5R?oc=5"
+          "name": "Börsen-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie"
+        }
+      ]
+    },
+    {
+      "id": "500fa9918017",
+      "title": "Erfolg mit der CRISPR-Genschere: Neue Langzeitdaten belegen Heilung zweier Blutkrankheiten - Frankfurter Rundschau",
+      "published": "2026-12-17T13:55:56+00:00",
+      "summary": "Erfolg mit der CRISPR-Genschere: Neue Langzeitdaten belegen Heilung zweier Blutkrankheiten&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1htZGc1c1dET0RYRnpHMGpSR1hpdmtYY3RKY3NtemhBMlZnbnViRXVmYW1LZnU0Yld0bVNJWFExX1dEZWxsUDMzRndteFRONEdQeVJWb25VaU05Ukl1Y3h6WjEyUnJsQmgxdjh5SzBSNUs2ZGt3Z1NvanNYR3BfUmkwdTZqendlemFQemJHUklSeVBOLW5fc2d0QWlNaHc5YXc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -536,27 +924,46 @@
       "matched_keywords": []
     },
     {
-      "id": "162478d8b628",
-      "title": "Große Sorge um Christina Applegate: Rollator & Schmerzen",
-      "published": "2026-12-17T08:03:49+00:00",
-      "summary": "Große Sorge um Christina Applegate: Rollator & Schmerzen&nbsp;&nbsp;oe24",
+      "id": "ce7175aef1e7",
+      "title": "Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online",
+      "published": "2026-12-17T06:54:00+00:00",
+      "summary": "Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten&nbsp;&nbsp;RP Online",
       "sources": [
         {
-          "name": "oe24",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWFwZy1yeVRZemh1ektma2VTRW15QjJzcDQ4eE11ZWFkeGVlazdCVGdlZUpqeVRUczJqXzlHOHFKbXlTNGFMRzFHS3BkRWdzNGRuLXNRbzE0azNZdmE4bFdLVmVybVRKZmVXeTFCZWdVX2RNN3pUQnlzLUl4RGRkOHdmS1k0MVZrN2hSejBld9IBlAFBVV95cUxQeWw5aVUzSUQ1ak1yRXBGTkNWYW10bGtZQjlHTFhUTkJmbHVKa211SVNGRUFNVXpOQlYtM0p6U19fNWo2aThvZDRhZ29jeE9iWEFHRFVsT0ZhWm9oTmN3V0t6UmlOR3U3bzZRUWZ2UWRFeGlqNVl5Yi1qNXBZQWthcG53N0pmUnNQWU02ckNtNXlhdjV3?oc=5"
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "Schilddrüsenüberfunktion"
+        }
+      ]
+    },
+    {
+      "id": "def99bc18909",
+      "title": "»Im Wahn entwickelt unser Sohn eine wahnsinnige Kraft. Auch mein Mann konnte ihn nicht bändigen«",
+      "published": "2026-12-17T04:30:26+00:00",
+      "summary": "»Im Wahn entwickelt unser Sohn eine wahnsinnige Kraft. Auch mein Mann konnte ihn nicht bändigen«&nbsp;&nbsp;Spiegel",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd3hHU0ROaVE4aUs1cjV3VUNMM05WV1AwR1ZMLTRpZ051OUhEbFFhUHB3YTNyWVlmZFhxbzE2a2VQMENURm1ydXdVeThJWnI1UVRFYS1YZlpOYm9XeUpPS21JakhIREpZRm9uYXE3ZldPZTZ0R3JxVkNJaFRoYWRSRHBLd3g2WEFNMWIxU1ZVVVc4bW1GSDBEMV9fSlNlbVZvUW16WU1WeFB5SDR3ak11YUU2aDlrbjNYSnoxcG5PbzBmalhkZjM4ZFBFRDZXRWcxeFUzUXRBLU5pcUVJZWZRdkE1a2gyMFNNejJ3MkU2UDVySGxFMlE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "febefa67d73c",
-      "title": "Kida Ramadan: „Mein nächstes Ziel ist es, Bürgermeister von Berlin zu werden“ - Berliner Zeitung",
-      "published": "2026-12-17T07:00:00+00:00",
-      "summary": "Kida Ramadan: „Mein nächstes Ziel ist es, Bürgermeister von Berlin zu werden“&nbsp;&nbsp;Berliner Zeitung",
+      "id": "8d1051570f40",
+      "title": "Video: So können Sie beim Heizen sparen - Saarbrücker Zeitung",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "Video: So können Sie beim Heizen sparen&nbsp;&nbsp;Saarbrücker Zeitung",
       "sources": [
         {
-          "name": "Berliner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2ZGYU8zQjNkT0VlNlhIQjlzS1hLMXZoUEZmN1NobDI2VUlyeVViVmdrcVlFRnZlOGF4VkpwbGFzV2pSTU9DOUJic2JfSzg4endjR29vXzlRc2VlNnNmWmlnUmwtdzBmcWtDZjRHTjhwNUtOUUVFNS1YcmV3aVh0dVV4eUJ6RjNWQllUYml2am1QdFE1Qm1vbmF3RDN4b1hGODZJeFlwUHZtTHNtbHlpVVdUYkJ3YUhjUllCOExLN1J3dw?oc=5"
+          "name": "Saarbrücker Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3VUU2dkbVE1YTZDcHdRYzZNUElUdHNhMVRKTDA1MEdVU21paFhDV3owQzdjTWZSb0ZXOHlwS1lYandsY1lKRzZ5Q05YOVVjR2JaZEJsSWNHa19kbG5VSW1DQU5KdnpuOVoxV201Z1dESDZNYmN0TlphN1plc3BpdWN1ZUlmLWVnWHM0TDRGQ1hCa1c5ZTV4ag?oc=5"
         }
       ],
       "matched_keywords": []
@@ -575,40 +982,59 @@
       "matched_keywords": []
     },
     {
-      "id": "861769b05219",
-      "title": "Christina Applegate 'schreit mehrmals täglich vor Schmerzen' – Ärzte suchen nach Antworten",
-      "published": "2026-12-16T09:00:00+00:00",
-      "summary": "Christina Applegate 'schreit mehrmals täglich vor Schmerzen' – Ärzte suchen nach Antworten&nbsp;&nbsp;klatsch-tratsch.de",
+      "id": "b60c71c4b683",
+      "title": "„Noch hochgefährlich“ - Lebenslang und Einweisung für Linzer Amokläufer - Kronen Zeitung",
+      "published": "2026-12-16T14:08:00+00:00",
+      "summary": "„Noch hochgefährlich“ - Lebenslang und Einweisung für Linzer Amokläufer&nbsp;&nbsp;Kronen Zeitung",
       "sources": [
         {
-          "name": "klatsch-tratsch.de",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVp1UWFKY1dXX3V1QzJ4WWRaeVc0V0haSWxhY3FEeEVJY1RRNEU3eWkycUpCLVRnbWNMQzJlZzZWaW9IdXFuajhfN1BadDdiQmYxanBGM3lXeGljSjI5T2djQ3Buem1yWmR2UE5QanpSRlJ2T2g1SW1kUTVuS1VKRkxGWFl5R0hvVk1wUDVFc01sQTFWd0NBWTRHOTJKakJUbVYyWnliTUJ5V0lkeF9NWWJELWlmdUdzRUNqX09pdW15XzBCY0FmNmh5M3pNbjY3ZEZZRQ?oc=5"
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhWjRCMDZTUkZWamVXOVJEUGtZS29DVTBDT0FZMnYzbVpyUzQzMnJNbGtnTmpGLWNmUHppWjVKVHhmUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0ae84373d708",
-      "title": "Was ist das Charles-Bonnet-Syndrom, über das Isolde Barth sprach? Trugbilder nach Sehverlust",
-      "published": "2026-12-16T00:28:22+00:00",
-      "summary": "Was ist das Charles-Bonnet-Syndrom, über das Isolde Barth sprach? Trugbilder nach Sehverlust&nbsp;&nbsp;Nacionale",
+      "id": "17dd0a0db34a",
+      "title": "Mordprozess Linz: Gutachterin attestiert Zurechnungsfähigkeit",
+      "published": "2026-12-16T10:41:12+00:00",
+      "summary": "Mordprozess Linz: Gutachterin attestiert Zurechnungsfähigkeit&nbsp;&nbsp;austria.com",
       "sources": [
         {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0Q2MU52OVMtcjNFZHRCdjQyaEU0M2NBdWFneGtjZGo5R3o3Z0xkUFNxeEt2QXBJQ2ZySmttcWhESFhSNm5UVzhpLVRzbUUzS01WelJjSnV2TTRST2RuZGtxTmhPYzFqUnk1U3c0a0ZkTmh3Z3Buc3ZuMzBiUVJQUy1ncUVVbWE2?oc=5"
+          "name": "austria.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFBZWnBHWnItaUZwTlJGZHo2Vm1JMVNYQXdBVEpNNE9YbkhucFA5RzRVXzVEM0F2NFV0eEZDcVJsVFhmeEpkV21od1lTR1JLN1Z2NmdKRTdYUmdfNjFfMVpSM0FlMEhDcmFaQnBMNXVGaTNrTkh3SHhoUWpwS09ZSGp3b19mRlVuVGg3S2F5WVdiWkNaQU05Q2ZjS1VMNWM3UGhWcw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f27509be7719",
-      "title": "Neues Verfahren zur Varizenbehandlung in M-V. | Die Techniker - Presse & Politik - Techniker Krankenkasse",
-      "published": "2026-12-15T23:00:00+00:00",
-      "summary": "Neues Verfahren zur Varizenbehandlung in M-V. | Die Techniker - Presse & Politik&nbsp;&nbsp;Techniker Krankenkasse",
+      "id": "c38cb70b674d",
+      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
+      "published": "2026-12-16T07:07:04+00:00",
+      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
       "sources": [
         {
-          "name": "Techniker Krankenkasse",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2ZHZVhRNk9La1JldU8yLThKMUZuUmVxZGYxSWJ4c0ZxMW9DMzljNXBySlI5bHNqYkEtdlctZjR5S0NRcjE4c2RCa05qYjMtNkI4Wl96WlVBT3hhWGs3Y3oxd1VEUzJkek9JbEZhcXZMeHUySWpOX20wUVYwQ04wbkpoeGtNbmt2cTUwR2pZbHZ4YWNuNTZJNUVfaHh1WFpVd1l0M2szeGVnM1BUVVlyQ1ItSG12cGRUSXNHY1ZweC1LUlNZYkVPWTRodHE?oc=5"
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD"
+        }
+      ]
+    },
+    {
+      "id": "3e2386c6d03b",
+      "title": "Rose - Eine unvergessliche Reise nach Paris im Cineplex Königsbrunn",
+      "published": "2026-12-16T04:31:41+00:00",
+      "summary": "Rose - Eine unvergessliche Reise nach Paris im Cineplex Königsbrunn&nbsp;&nbsp;www.cineplex.de",
+      "sources": [
+        {
+          "name": "www.cineplex.de",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2dIVjM1SUJUdHZURElMNVdEczlwR2RQc3NOdmdWUGFzMU52SWh6bXVHZnpFdTdJN2FmbWlMWGlYZW4xcDBhZXNNSEFJZDJUVzlyWDF1eUFxYVZOX2hzWF9pQnZuVXJjMkFqMTZjVmh0MzJDcmJyUm5vZ01MNW5oNDh5WHdYckNjYXlEMmQ0MjdsOXo4U1A3M2lNY2VsakE0WHZTRg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -672,19 +1098,6 @@
       "matched_keywords": []
     },
     {
-      "id": "36e0e7f86c92",
-      "title": "Rezeptgebühr 2027 sparen: Jetzt Zuzahlungsbefreiung beantragen",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUxLUU5OamVFUXM0OFg0RGNFQVFnZkljMHRBMUNxclR3X3JDZWlWUzUxZTF3SV9ja25CNFQtYmZ5Q3FvNzZySllmVHlwdHl6RDhEa0VLTnlUUlg3MWJQcGp6RDlua1JPY0stUzI2MzRVRmlsZHVGWFB6Mm85eE0zYkloU2lDTzNZNmlUQ2FCekNndGotWUN5NndmVjk5bFk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "3089f99604d6",
       "title": "Fünf Medikamente oder mehr? Wann die Therapie zum Risiko werden kann",
       "published": "2026-12-08T08:00:00+00:00",
@@ -722,6 +1135,196 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "cc19c2d48f3e",
+      "title": "Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten&nbsp;&nbsp;Börse Online",
+      "sources": [
+        {
+          "name": "Börse Online",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "c682611f772f",
+      "title": "Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand - Bild der Frau",
+      "published": "2026-12-22T15:48:20+00:00",
+      "summary": "Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand&nbsp;&nbsp;Bild der Frau",
+      "sources": [
+        {
+          "name": "Bild der Frau",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "e1edc3bf7216",
+      "title": "Krebs im Blut erkennen: Was der Galleri-Test wirklich kann",
+      "published": "2026-12-22T15:48:04+00:00",
+      "summary": "Krebs im Blut erkennen: Was der Galleri-Test wirklich kann&nbsp;&nbsp;SRF",
+      "sources": [
+        {
+          "name": "SRF",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "133a1bfafa54",
+      "title": "Social Media als Stütze im Kampf gegen Krebs - ORF ON",
+      "published": "2026-12-22T13:09:58+00:00",
+      "summary": "Social Media als Stütze im Kampf gegen Krebs&nbsp;&nbsp;ORF ON",
+      "sources": [
+        {
+          "name": "ORF ON",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "d0320ad3d2e4",
+      "title": "Katy Karrenbauer schildert ihren Kampf gegen den Krebs",
+      "published": "2026-12-22T12:57:22+00:00",
+      "summary": "Katy Karrenbauer schildert ihren Kampf gegen den Krebs&nbsp;&nbsp;1&1",
+      "sources": [
+        {
+          "name": "1&1",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "b3659a6c96fc",
+      "title": "Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten",
+      "published": "2026-12-22T11:18:00+00:00",
+      "summary": "Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit&nbsp;&nbsp;Ruhr Nachrichten",
+      "sources": [
+        {
+          "name": "Ruhr Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "9cfc227c1d0b",
+      "title": "Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern",
+      "published": "2026-12-22T11:08:00+00:00",
+      "summary": "Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern&nbsp;&nbsp;RegioTrends.de",
+      "sources": [
+        {
+          "name": "RegioTrends.de",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "827d5ad03d95",
+      "title": "Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie - Oberhessische Presse",
+      "published": "2026-12-22T08:17:54+00:00",
+      "summary": "Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie&nbsp;&nbsp;Oberhessische Presse",
+      "sources": [
+        {
+          "name": "Oberhessische Presse",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "d168e88cf757",
+      "title": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz - Franken Fernsehen",
+      "published": "2026-12-20T16:16:47+00:00",
+      "summary": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz&nbsp;&nbsp;Franken Fernsehen",
+      "sources": [
+        {
+          "name": "Franken Fernsehen",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xdlBlU180NTJYWHFxN0xXV1Exb3p6VHZDUzRkNzNVdC0xa3dmWHVqZTUtYVoxSHlzdUdyX2duTDFBNkRibmRucVBjWFNldWNPa3pWRjNQWWlVam83TmMtT3BzTWdaYXRBdHZLenkyQUlybi0yUjB3bzJmcko?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sanfilippo syndrome",
+          "keyword": "Kinderdemenz"
+        }
+      ]
+    },
+    {
+      "id": "dd63b1fec057",
+      "title": "Demenz und Parkinson – an dieser Komplikation sterben viele Betroffene",
+      "published": "2026-12-18T15:31:23+00:00",
+      "summary": "Demenz und Parkinson – an dieser Komplikation sterben viele Betroffene&nbsp;&nbsp;GMX",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz"
+        }
+      ]
     },
     {
       "id": "9c37a5276a6a",
@@ -1157,25 +1760,6 @@
           "type": "indication",
           "name": "urinary bladder carcinoma",
           "keyword": "Blasenkrebs"
-        }
-      ]
-    },
-    {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
-      "published": "2026-12-16T07:07:04+00:00",
-      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD"
         }
       ]
     },
@@ -2243,25 +2827,6 @@
       ]
     },
     {
-      "id": "73fec4b20a3e",
-      "title": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS",
-      "published": "2026-12-19T07:30:32+00:00",
-      "summary": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "Spondylitis ankylosans"
-        }
-      ]
-    },
-    {
       "id": "9196bfab825f",
       "title": "Auf einmal war da ein Tumor: Diese Frau lebt mit einer extrem seltenen Krebserkrankung - Augsburger Allgemeine",
       "published": "2026-12-19T05:16:36+00:00",
@@ -3125,25 +3690,6 @@
           "type": "indication",
           "name": "insomnia",
           "keyword": "Schlafstörungen"
-        }
-      ]
-    },
-    {
-      "id": "4fbcc1e315d2",
-      "title": "Die Schizophrenie des Interventionisten Howard Lutnick",
-      "published": "2026-12-17T17:15:00+00:00",
-      "summary": "Die Schizophrenie des Interventionisten Howard Lutnick&nbsp;&nbsp;Börsen-Zeitung",
-      "sources": [
-        {
-          "name": "Börsen-Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie"
         }
       ]
     },

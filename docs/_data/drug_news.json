@@ -162,12 +162,12 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Nachrichten zu Aripiprazole",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/atosiban/": [
@@ -271,12 +271,12 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/eye-disease/",
@@ -334,6 +334,11 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "Nachrichten zu Cabazitaxel",
+      "count": 2
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)",
       "count": 1
     },
     {
@@ -587,12 +592,12 @@
     {
       "url": "/news/desloratadine/",
       "title": "Nachrichten zu Desloratadine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/diflunisal/": [
@@ -645,12 +650,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nachrichten zu Dronedarone",
-      "count": 37
+      "count": 41
     },
     {
       "url": "/news/stroke/",
       "title": "Nachrichten zu Schlaganfall (stroke)",
-      "count": 37
+      "count": 41
     }
   ],
   "/drugs/duloxetine/": [
@@ -868,12 +873,12 @@
     {
       "url": "/news/etanercept/",
       "title": "Nachrichten zu Etanercept",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/arthritis/",
@@ -1187,12 +1192,12 @@
     {
       "url": "/news/iloperidone/",
       "title": "Nachrichten zu Iloperidone",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/iloprost/": [
@@ -1484,24 +1489,24 @@
     {
       "url": "/news/loxapine/",
       "title": "Nachrichten zu Loxapine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lurasidone/": [
     {
       "url": "/news/lurasidone/",
       "title": "Nachrichten zu Lurasidone",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lurbinectedin/": [
@@ -1571,12 +1576,12 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1658,12 +1663,12 @@
     {
       "url": "/news/methotrexate/",
       "title": "Nachrichten zu Methotrexate",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/arthritis/",
@@ -1757,16 +1762,16 @@
     {
       "url": "/news/natalizumab/",
       "title": "Nachrichten zu Natalizumab",
-      "count": 14
-    },
-    {
-      "url": "/news/multiple-sclerosis/",
-      "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
+      "count": 8
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
       "count": 7
     }
   ],
@@ -1827,12 +1832,12 @@
     {
       "url": "/news/olanzapine/",
       "title": "Nachrichten zu Olanzapine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",
@@ -1844,12 +1849,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Nachrichten zu Omalizumab",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/asthma/",
@@ -1898,16 +1903,28 @@
       "count": 5
     }
   ],
+  "/drugs/palbociclib/": [
+    {
+      "url": "/news/palbociclib/",
+      "title": "Nachrichten zu Palbociclib",
+      "count": 1
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)",
+      "count": 1
+    }
+  ],
   "/drugs/paliperidone/": [
     {
       "url": "/news/paliperidone/",
       "title": "Nachrichten zu Paliperidone",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/palonosetron/": [
@@ -2093,12 +2110,12 @@
     {
       "url": "/news/prilocaine/",
       "title": "Nachrichten zu Prilocaine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2127,12 +2144,12 @@
     {
       "url": "/news/pseudoephedrine/",
       "title": "Nachrichten zu Pseudoephedrine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/rasagiline/": [
@@ -2216,12 +2233,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Nachrichten zu Risankizumab",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/arthritis/",
@@ -2250,12 +2267,12 @@
     {
       "url": "/news/risperidone/",
       "title": "Nachrichten zu Risperidone",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -2279,12 +2296,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/glaucoma/",
@@ -2306,7 +2323,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2328,7 +2345,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2621,12 +2638,12 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "Nachrichten zu Tildrakizumab",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/tocilizumab/": [
@@ -2764,12 +2781,17 @@
     {
       "url": "/news/tyrosine/",
       "title": "Nachrichten zu Tyrosine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
       "count": 2
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/upadacitinib/": [
@@ -2788,12 +2810,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Nachrichten zu Ustekinumab",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/arthritis/",

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Carfilzomib
@@ -256,6 +256,16 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHh
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
+
+---
+
+### [Etavopivat - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Quelle: [Discover SWNS](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3F
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Neue Presse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSTBNN19GYTgxN1ozT3lXTVI2NTFuMGtvWTB6LTJzNkhiVnBxMk9FVTZGWkVnWnJPbDJMVW54QWZscmplSXBtQ3ZGY21ETjAzWEx0cjNOaHV3NDRjSjJYdFRpWDZtUmM5ZzVMSC1UQ01yUW5hQzFJR19XV1gxNjhzeHB2cEQ2ZEw3UTJRZmtIZW4tcW82bFFCbWJ6eXhtODVTWWh4U2JmQ08xZmNVNmJOSEZzT0w3OEVqR3JXNE5EUWRhQ1hiSE1HUkNVM0c3V3oyWnpqdFNB?oc=5)
-
----
-
-### [Ziftomenib und Gilteritinib bei NPM1/FLT3-mutierter R/R-AML - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUxOR0pyalJPU1BXRlFtdlN3cDRxYS1WUHNKY1ZCdTNBaUNXZ0lpVXJzcWhaNVpvM1lWaUN2RndHXzlKUTg2Q0hoOV9BU2xKZGpOMXVaS3hxdDRDVFdFRmF3UTc1MWR2RmltbWwzLTlOMllfb1Qyc0lVSDVmWko0MVdkRTgzMkVHQksxU0RmaGpfZmEzUVVrOGc2X1RFRHljYzV3YVlXNDBueEhaLWtUMVNqbDlpQ0ZXV3pha0pxZzQtSQ?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Gilteritinib</span> <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUxOR0pyalJPU1BXRlFtdlN3cDRxYS1WUHNKY1ZCdTNBaUNXZ0lpVXJzcWhaNVpvM1lWaUN2RndHXzlKUTg2Q0hoOV9BU2xKZGpOMXVaS3hxdDRDVFdFRmF3UTc1MWR2RmltbWwzLTlOMllfb1Qyc0lVSDVmWko0MVdkRTgzMkVHQksxU0RmaGpfZmEzUVVrOGc2X1RFRHljYzV3YVlXNDBueEhaLWtUMVNqbDlpQ0ZXV3pha0pxZzQtSQ?oc=5)
 
 ---
 

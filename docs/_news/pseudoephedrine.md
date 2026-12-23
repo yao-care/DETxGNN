@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pseudoephedrine. 2 vorhergesagte Indikationen."
 permalink: /news/pseudoephedrine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Pseudoephedrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pseudoephedrine?">
-<strong>Pseudoephedrine</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Pseudoephedrine</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pseudoephedrine mi
 <p><a href="{{ '/drugs/pseudoephedrine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [Eisvogel mit Schnupfen ...](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → ursprüngliche Indikation</span>
+
+Quelle: [MeinBezirk.at](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5)
+
+---
 
 ### [„Mit Schnupfen sollte man sich von geschwächten Menschen fernhalten“ - NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTG9DQzBYYmhXM2x2WkR2bVJrOHExaV9OVmF2WHc1ZWhGZkdfaFpOVmc4bXB5ZWdFdDlidjM5T3ZJRFRCUnk3SWhJVUl6YlI1eklZUXkxVWRvWWp6d1ZzdDA1SDBPVzZvS3lVX290bWtEalNsaFlNdG5MZ3pjOTU3LVRwS0dnV3VXeEpxTkZ0TzlJZnpQWlRiSGlWY0F4TGRqYkRWUnl0OGtYRDl2TnMzanZkRFJCNlVhNEpoQVdka2l0MzhISVdGSG5sbHJvR21iQUpST3NHTDl0WndSN1Zz?oc=5)
 
