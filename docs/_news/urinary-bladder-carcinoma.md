@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 26 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 29 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Blasenkrebs (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (26)
+## Verwandte Nachrichten (29)
+
+### [Relmada Therapeutics reicht IND-Antrag für Blasenkrebs-Kandidaten ein – Aktie legt nachbörslich zu - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHM0TXdRYzZwNTFaSXNHQ1B0S250Q1hjbjBQeHFjVWFBUFNTRUpFZmk3N1RxaDdDYTZWb0Z5VHcyaEhqdGdPMC0xaGFWWGRreXMtMzVaM1A4QThLdFVRTE1ZSWJXTFlsUVhudlBtLWdnVVFqSC1XZy1FeTJadk5VamJSS0g0Rkgzd3ljM01USWRkVi04d3VGLVZuay1KSlpSaTkxT3o3SndIaGVpRlI2MjN6RU8tbmQySDJMYjNtOUJ0TjJrNDA4eERwRnNNUkZQNER5c0M1MmxkTEc0M3Z6dW1ISS01UQ?oc=5)
+
+2026-12-23
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHM0TXdRYzZwNTFaSXNHQ1B0S250Q1hjbjBQeHFjVWFBUFNTRUpFZmk3N1RxaDdDYTZWb0Z5VHcyaEhqdGdPMC0xaGFWWGRreXMtMzVaM1A4QThLdFVRTE1ZSWJXTFlsUVhudlBtLWdnVVFqSC1XZy1FeTJadk5VamJSS0g0Rkgzd3ljM01USWRkVi04d3VGLVZuay1KSlpSaTkxT3o3SndIaGVpRlI2MjN6RU8tbmQySDJMYjNtOUJ0TjJrNDA4eERwRnNNUkZQNER5c0M1MmxkTEc0M3Z6dW1ISS01UQ?oc=5)
+
+---
+
+### [Blasenkrebs: mRNA-Impfstoff zeigt weiteren Erfolg - PTA IN LOVE](https://news.google.com/rss/articles/CBMiggFBVV95cUxQc2wwSVE4VE5Pa0U3Ul9ISzRjcy1sTzJmTHRDbFdZN0RTZkNzSi1Pc3lucDFpd0JxSFpwR1lRWXpDaTFaVFF4TWR0S1RHaUtUMzBPNFZMY1ZNeTNUdmtRaHFqNHg3bV83T051NEV3Y3o5TUpDaVRMLTlSR250YUIxaHN3?oc=5)
+
+2026-12-23
+
+Quelle: [PTA IN LOVE](https://news.google.com/rss/articles/CBMiggFBVV95cUxQc2wwSVE4VE5Pa0U3Ul9ISzRjcy1sTzJmTHRDbFdZN0RTZkNzSi1Pc3lucDFpd0JxSFpwR1lRWXpDaTFaVFF4TWR0S1RHaUtUMzBPNFZMY1ZNeTNUdmtRaHFqNHg3bV83T051NEV3Y3o5TUpDaVRMLTlSR250YUIxaHN3?oc=5)
+
+---
+
+### [mRNA-Impfstoffe: Weitere Hoffnung bei der Verhinderung des Wiederauftretens von Blasenkrebs.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWEyTHdXLWlMREx6ZWVqUldEanQ5Tm1JdXg2Vmx1bDhieUZTTm5LNW16NHpreXE2UmtqQkpsa3UxNEM4TzNKbzkxTlJaOFdBYUVCR1VOWlJ6VGFHTWFqQmVmZWFQaG1KMHVEelN5eDRKYWRwME9aV2tCcVhGYWw0WWF1S2JhdVNGVjN6dA?oc=5)
+
+2026-12-23
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWEyTHdXLWlMREx6ZWVqUldEanQ5Tm1JdXg2Vmx1bDhieUZTTm5LNW16NHpreXE2UmtqQkpsa3UxNEM4TzNKbzkxTlJaOFdBYUVCR1VOWlJ6VGFHTWFqQmVmZWFQaG1KMHVEelN5eDRKYWRwME9aV2tCcVhGYWw0WWF1S2JhdVNGVjN6dA?oc=5)
+
+---
 
 ### [Beeinflusst die Körpermasse das Blasenkrebs-Risiko? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzhuUXRiTVRSNkV3aFlCQUtLTHQtdkVfLVcwV2pCT25RZVA2ODRJQ3NvVGlwMkx0eUEyYVo2Wk9mR0RVN0FMdTFJVXdaVFVrY3lLSEYyUmJ3b2tnVmYzdnNRMm01QjdMTXVQa0kzSmVxbTBpQWhXN0hsRW4zU2pPZWlzTzZWaVhZLVFwaDk2YzAzd2lzWnNUTEJxbEw1NXdn?oc=5)
 

@@ -1,408 +1,226 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-23T18:12:13.864524+00:00",
-  "count": 40,
+  "fetched_at": "2026-12-23T23:29:19.655109+00:00",
+  "count": 26,
   "queries": [
-    "Thrombophilie",
-    "Thrombozytopenie",
-    "Thrombozytopenie durch Immunzerstörung",
-    "Tourette",
-    "Tourette-Syndrom",
-    "Trachealstenose",
-    "Transaldolase-Mangel",
-    "Translokationsnierenzellkarzinom",
-    "Trichotillomanie",
-    "Trigeminusneurinom",
-    "Trigeminusschwannom",
-    "Trockenes Auge",
-    "Trockenes-Auge-Syndrom",
-    "Truncus-coeliacus-Kompressionssyndrom",
-    "Tränendrüsenprolaps",
-    "Tubargravidität",
-    "Tumor",
-    "Turner-Syndrom",
-    "Typhus",
-    "Typhus abdominalis",
-    "Ulcus duodeni",
-    "Ulerythema ophryogenes",
-    "Ulkuskrankheit",
-    "Ullrich-Turner-Syndrom",
-    "Ureaplasma-Urethritis",
-    "Ureter-Tuberkulose",
-    "Urogenitaltuberkulose",
-    "Urothelkarzinom",
-    "Urothelkarzinom der prostatischen Harnröhre",
-    "Vaginalmykose",
-    "Varikose",
-    "Varizen",
-    "Varizenblutung",
-    "Venookklusive Lebererkrankung",
-    "Ventrikelseptumaneurysma",
-    "Ventrikelseptumdefekt",
-    "Vibrio-Infektion",
-    "Vibrionen-Infektion",
-    "Villöses Adenom des Zäkums",
-    "Viszerale Kalziphylaxie",
-    "Vitamin-D-Defizit",
-    "Vitamin-D-Mangel",
-    "Vitamin-D-Unterversorgung",
-    "Vitamin-K-Mangelblutung",
-    "Vitaminmangel",
-    "Vitaminüberdosierung",
-    "Vulvovaginale Candidose",
-    "Vulväre invertierte follikuläre Keratose",
-    "WHIM-Syndrom",
-    "Wangenbrand",
-    "Weichteilrheuma",
-    "Weitwinkelglaukom",
-    "Weißfingerkrankheit",
-    "Wernicke-Korsakow-Syndrom",
-    "Wiesengräserdermatitis",
-    "Wildervanck-Syndrom",
-    "Willis-Ekbom-Krankheit",
-    "Winkelblockglaukom",
-    "Wurmfortsatzentzündung",
-    "X-chromosomal rezessive Ichthyose"
+    "Badeotitis",
+    "Bakterielle Arthritis",
+    "Basilarismigräne",
+    "Bauchfellentzündung",
+    "Bauchfellmesotheliom",
+    "Bauchhöhlenschwangerschaft",
+    "Bauchspeicheldrüsenentzündung",
+    "Bauchtyphus",
+    "Beckenvarizen",
+    "Beckenvenensporn",
+    "Beckenvenensyndrom",
+    "Benigne paroxysmale Tortikollis des Säuglingsalters",
+    "Benigner paroxysmaler Torticollis des Säuglingsalters",
+    "Berufsdermatose",
+    "Beta-Ketothiolase-Mangel",
+    "Bewegungsstörung",
+    "Bindehautentzündung",
+    "Bland-White-Garland-Syndrom",
+    "Blasenbilharziose",
+    "Blasenkarzinom",
+    "Blasenkrebs",
+    "Blasentumor",
+    "Blastenkrise",
+    "Blastenschub",
+    "Blau-Syndrom",
+    "Blinddarmentzündung",
+    "Blue-Toe-Syndrom",
+    "Bluterkrankheit",
+    "Blutgruppeninkompatibilität",
+    "Blutgruppenunverträglichkeit",
+    "Borkenflechte",
+    "Borreliose",
+    "Bovines Herpesvirus 1",
+    "Brachydaktylie-Syndaktylie-Syndrom",
+    "Brachyolmie",
+    "Brenner-Tumor",
+    "Bulbäre Poliomyelitis",
+    "Bösartiges Katarrhalfieber",
+    "C1-Inhibitor-Mangel",
+    "CETP-Mangel",
+    "CMV-Infektion",
+    "CRION",
+    "Candida-Infektion",
+    "Candida-Ösophagitis",
+    "Candidose",
+    "Cataracta matura",
+    "Cauda-equina-Syndrom",
+    "Central-Core-Krankheit",
+    "Central-Core-Myopathie",
+    "Chagas-Kardiomyopathie",
+    "Cholesterinester-Speicherkrankheit",
+    "Cholesterinester-Transferprotein-Mangel",
+    "Chondroides Hamartom",
+    "Chondrom",
+    "Chondromyxoidfibrom",
+    "Choroideremie",
+    "Chronische Hepatitis-C-Virusinfektion",
+    "Chronische Polyarthritis",
+    "Conjunctivitis lignosa",
+    "Cystinose"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "f19e625211ae",
-      "title": "Börsen in Europa: Euro-Stoxx-50 mit 0,65% Plus - trend.at",
-      "published": "2026-12-21T18:12:00+00:00",
-      "summary": "Börsen in Europa: Euro-Stoxx-50 mit 0,65% Plus&nbsp;&nbsp;trend.at",
-      "sources": [
-        {
-          "name": "trend.at",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOEFLazh1M3hLdVNLbGtJVVFWQS1nRWdkamg1Q0JGV253c3JMNF9oUmF2RVZLSjZkaUtkQmNLVjY2ck55X21yRG03RDJpclNpbkZ0U0dKaHBOODVsX05QQVh3dVR2RktkWWU4bzRSQ2FneWlkeGZ3ZUJXQTBKSlQ1QzJXOWNRQQ?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "4f70e270bc23",
-      "title": "Europa-Schluss: Anleger bleiben in Kauflaune - Moneycab",
-      "published": "2026-12-21T17:10:00+00:00",
-      "summary": "Europa-Schluss: Anleger bleiben in Kauflaune&nbsp;&nbsp;Moneycab",
-      "sources": [
-        {
-          "name": "Moneycab",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV2ppbDdMdVlWbFRreGdtMlNZTWFVVVNTcF9LdGxHUXFvaHdFVDE5bmpadzFITklET2hzQlIxM1p3bkR3c2tfTlBmTXo3VVVRWW9NN1U3dnRMVUxtZG1yazhLS3lLZWVUZ0E3SlNlN2YyY2tIeWNtTkdGU21kaF81UlVTRdIBiAFBVV95cUxNOTdLOVRQZkJsTkFyYkFFYzlQRkRQVTd6dXVHZ1JkWHEwNVN0b2Y4WlI2YjQ0Q0R6SkNheEFTdExNOHREVnVQamJiV2FJb1JuSDVDRmFCSUliMkl6aDJYclJHUHYzSVMyaG1ua3dYMm1ZWE9yNFBKWHNqNGE1bnR3SUN1VWlGa3Fy?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "4b84474897ca",
-      "title": "Europas Börsen steigen trotz ruhigem Handel - trend.at",
-      "published": "2026-12-21T15:12:00+00:00",
-      "summary": "Europas Börsen steigen trotz ruhigem Handel&nbsp;&nbsp;trend.at",
-      "sources": [
-        {
-          "name": "trend.at",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00SzNWMThSdVNabUZsVnF4SWN3d2J2WE02VkVFdkxLT1VJUGt3MFp0a1FFcFFjTmNRUGQtY3o2VU04dGlBUkNUZHZBQ05iRnRMcHZGcG9MekFDMWVTc2o1ODY5ekRnZ1N3WkNzVzFCR3EzM09fX3c?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "9c8e7950e8b3",
-      "title": "dpa-AFX-Überblick: UNTERNEHMEN vom 21.12.2026 - 15.15 Uhr - Onvista",
-      "published": "2026-12-21T14:20:00+00:00",
-      "summary": "dpa-AFX-Überblick: UNTERNEHMEN vom 21.12.2026 - 15.15 Uhr&nbsp;&nbsp;Onvista",
-      "sources": [
-        {
-          "name": "Onvista",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjlqaHFmSFBVNzMyYWRvZ3MzcFdfQ1FfdkJTdnJSU3hwbU05Q01MMGk5ckl6ajJDakwtWjJUUnFQQzI5QmtTQjhRZnZDRm9uMFAyWUxoWGZPdDBpMVZJcGlSWERjZERKNllyYlp5OGhhd29ud2Uxa0ZMeDFsU3l6YTB4MkkxbDhYVDR4SjhYMWRERkJVSUxMdDFvbFhkMGVlTXFpTXFIblRuN2w1?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "d1c12d4126bf",
-      "title": "Börsennachrichten & Aktienanalysen - Börse Online",
-      "published": "2026-12-21T10:18:00+00:00",
-      "summary": "Börsennachrichten & Aktienanalysen&nbsp;&nbsp;Börse Online",
-      "sources": [
-        {
-          "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2M3NFJvMFkzVkU1UHNkUmZYc0ZCMnREdWVka2tpSmJqeVh4d2hEUU9yQndxaERLWUNRVVlMYmpLcFdDamR6RkRRSXFZdFlmTEZDcDBSNEpyNjNQcVJ4THllM0l4YV9tUGg4RUJCcDdtSlBIZlUtdTd0T3JnMG9heWQtWE1iay1HblhPeDZ1TU1FUFdIWmc?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "4446416cb610",
-      "title": "Börsennachrichten & Aktienanalysen - Börse Online",
-      "published": "2026-12-21T07:50:00+00:00",
-      "summary": "Börsennachrichten & Aktienanalysen&nbsp;&nbsp;Börse Online",
-      "sources": [
-        {
-          "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMjA2WE01Rnp3MDFXeEQyZG12SXhEZDN5RmQxd3FpS1F4MG44Nm1VTWt4TXp1WDRnMXk3SUZLVHNMSG1WSUxqTENSX1lrUkRJajRDcGhNYjUwRjFmb01sZ1V4TE5sbk1lVWhHdDRQb205eFlBd25NSTZXOC1CVXBzdDNXTFI1bWF6dGhjMXpXUlRCSkZDaVFtb2lfNlhpQ0taOFpNQTExUWVkSHNyaTJEUTVBMUQyY2RZZEE0?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "2103fe87e9fb",
-      "title": "Soldat im Gefangenenlager Nr. 1 spendet Blutplättchen, um einen Patienten in kritischem Zustand zu retten. - Vietnam.vn",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Soldat im Gefangenenlager Nr. 1 spendet Blutplättchen, um einen Patienten in kritischem Zustand zu retten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "bea250b7badd",
+      "title": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch. - Vietnam.vn",
+      "published": "2026-12-23T14:59:33+00:00",
+      "summary": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV25HWUg2ZGxRVGZ1cVZfNlVFNXRHRGZ6b0hwRno5Q2NKa2h0dDZkRGg2eU9iV1NScGVwTlNweDVQS29LWjhqQ05zMXFUc0tJNUlZTk1LUFhKM04zTWZTSm5UczQyaUotLV9Yb0NBMUxSRmY3UDN4R1lUZU5SV2duTUpxcVgxam95dHFIQVV5ZDJoc1YxT3A5cDdGYzJ3aWhV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1TTzN0NXl6eWNfNjBUUjN3VXhGQ2tOb0hFU2g3eXdXQ1QtQS1ueUM5UkNZZGl0c2dyMmZqUmZna201ajhMby02aDZsMl9fWkV5aDdYeWhhYTJlT0xyU3A5RGJsRnB0VTNjY2tKOThiR0FfYnZqUkRCVGZ3eWN6ZzBVUWNfWnA5WWc?oc=5"
         }
       ],
-      "query": "Thrombozytopenie"
+      "query": "Bauchfellentzündung"
     },
     {
-      "id": "9f89874ee53f",
-      "title": "Schwangere Frau erleidet kurz vor dem errechneten Geburtstermin Krampfanfälle und fällt ins Koma: Rettungskräfte retten Mutter und Kind das Leben. - Vietnam.vn",
-      "published": "2026-12-18T05:53:49+00:00",
-      "summary": "Schwangere Frau erleidet kurz vor dem errechneten Geburtstermin Krampfanfälle und fällt ins Koma: Rettungskräfte retten Mutter und Kind das Leben.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ff04f25178cd",
+      "title": "Ein 22 cm langer Fremdkörper steckte im Rektum eines 31-jährigen Mannes, der daraufhin ins Krankenhaus eingeliefert wurde. - Vietnam.vn",
+      "published": "2026-12-20T08:15:37+00:00",
+      "summary": "Ein 22 cm langer Fremdkörper steckte im Rektum eines 31-jährigen Mannes, der daraufhin ins Krankenhaus eingeliefert wurde.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFSRTdmVHN4SXFvSE93Yk4tTGpYeWxMcUlRTWk5X1lHb0tuWmVGYkZiR2tOQjRlbjV4eFlqRzM2MVU1TXROM1RxQWlNRlZNUzJJeThPQk1yMXZENWt5bmRKRnB0U01QSGlZaVNUNmNjVnRKWU40V1lGQXdUWUd3b0t6Y2tNZGRsOVlUaHROMzhMX3RhZXRJQnJ2d3R6bG8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkN0VktvUDFOTzlEMDNYbDBkMHBwZUt3bzJ5dkJmVlk1RWRHQjhiQUNXdkRoMXVIbDdTZGZaZkZNTDRZbmpkc2MwZ2RXZGhRb3dPR1lmSm5zX0FLNU1XT1hrRG9QenJKX3hpcXc4dVQzNmNzNlNESmRBS0ctWDRSb3lqeGdkMUJCUnhQQjhRSzhzTnRvaUc0cDhybE9kZFZu?oc=5"
         }
       ],
-      "query": "Thrombozytopenie"
+      "query": "Bauchfellentzündung"
     },
     {
-      "id": "51e6b8af38ff",
-      "title": "Reichinnek, Banaszak, Göring-Eckardt und AfD: Verlogener \"antifaschistischer Widerstand\" - NZZ",
-      "published": "2026-12-22T04:35:00+00:00",
-      "summary": "Reichinnek, Banaszak, Göring-Eckardt und AfD: Verlogener \"antifaschistischer Widerstand\"&nbsp;&nbsp;NZZ",
-      "sources": [
-        {
-          "name": "NZZ",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdnlMWExiSmUyeEVIaHlJS25Iam53T0o2b3pSUExNdUZ1MkVTV3V6LV9lMTBsYldhTEp4ZFF2UWdDTmFYaWhCUVNGZ3JCLXNuWVNXUkJIRGhVSTd5WmNBNzRxaE81a1NsZjZxanZGbUJNd2QycUpoOGE4eWtzWFZ3VnpxbU5aQjFjNXZvbDduOTlMamYwcnhCbDExdkZ4cXdYdEdYeEgyeTVzajg5Ml96MDZmVDktYlNrdUoxb2dRXzdGZld0RXpRamFVa1NLUnNnOHFHbzRVbmtZZXNO?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "9acf4fa0d3c6",
-      "title": "Verflucht normal (Drama) – Stream: wo läuft der Film? - tele.at",
-      "published": "2026-12-17T16:19:22+00:00",
-      "summary": "Verflucht normal (Drama) – Stream: wo läuft der Film?&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNMmRiSTVEVS04YzliWmJJbDBDcU9YQ3lqWU5oaUV1emgzeUdSRWhINkc4MVFTOHYzcHhjY015X3ZSejl0Z3NyX29PRlRtMGJuZXpTb2prWWxpMlBWU0JkeGN3?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "da3ca8accc30",
-      "title": "Die „Söhne“ von Quang Tri leisten im Stillen einen wertvollen Beitrag zur Gemeinschaft. - Vietnam.vn",
-      "published": "2026-12-23T09:02:11+00:00",
-      "summary": "Die „Söhne“ von Quang Tri leisten im Stillen einen wertvollen Beitrag zur Gemeinschaft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnotLWxDMEhIUU1CSUNIdE50WTlyMVU1WjlNWjcwSTM4dTRwcHVMSDBOal9VQ3JuNGp3eDNKdDZjWVE0UTZMbVRqb3ZuUzRxeWhkUHJiMVRqeXJYMVBUcW1GeEMzWFhhb1dWbll6MzRnNXhzS20xeWE0dkZXUVI0eEg1dU05eHZFOGVrSmgyc2N3RkR2VE0yTg?oc=5"
-        }
-      ],
-      "query": "Tourette-Syndrom"
-    },
-    {
-      "id": "fe9720e8f5f7",
-      "title": "THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten - FinanzNachrichten.de",
-      "published": "2026-12-23T05:19:00+00:00",
-      "summary": "THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten&nbsp;&nbsp;FinanzNachrichten.de",
-      "sources": [
-        {
-          "name": "FinanzNachrichten.de",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5"
-        }
-      ],
-      "query": "Tourette-Syndrom"
-    },
-    {
-      "id": "b7de27ceda92",
-      "title": "„Schulkinowochen NRW“: Über 3400 Anmeldungen für die Gelsenkirchener „Schauburg“ - WAZ",
-      "published": "2026-12-19T12:04:00+00:00",
-      "summary": "„Schulkinowochen NRW“: Über 3400 Anmeldungen für die Gelsenkirchener „Schauburg“&nbsp;&nbsp;WAZ",
-      "sources": [
-        {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTC1SMXJzMkRGT2FaTkNuaW9SSkF2c19NR1l5dUV4Q0wyeTNTM0RZUVJTRGlsSlNKWE1wTUxNOTlfcTdLUDBQcHcyZXFXU0JSVW1YRWRjWDRLRjZaQzlIX1hNQ1dzdVUweFZfNGNhaXloSk1icjExRkI4dGRreXM2YjAyRG1DZkFvd0otWE1HVDN5M3NPNGd5dVUxYmw0ZFhrdk1UaEl3eWhkVjktOVg5UmJ2dHg0RkZTSWY2M1BuQ0ozVzN0QXF1RVZRS2VVZmRCdkZTcFJaVQ?oc=5"
-        }
-      ],
-      "query": "Tourette-Syndrom"
-    },
-    {
-      "id": "3cfa8e6866b8",
-      "title": "Hinter geröteten Augen können auch winzige Tierchen stecken - STERN.de",
-      "published": "2026-12-19T07:07:00+00:00",
-      "summary": "Hinter geröteten Augen können auch winzige Tierchen stecken&nbsp;&nbsp;STERN.de",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHRzMWF3RE40WHNhdnQtcm0yUGg2bW5BZFFyNEZpSW1RRmJUeGJySWdSS3BmN21uTXdVZUQyNk1FMjVNOW1ueGtZanFCb0lXZjQyWU50b25vMzhnTnR3aGFLUzFoQ3JTekhBbUtOYUZWUF9KUVhBVGtKUDhMMUtZRW9lVEI3MHBSZmdWUUtiRlVhT0Q4TzlhRXdybkRCOFBySVB3dHNJdU9EaEZwZW5faDdkd3dMQQ?oc=5"
-        }
-      ],
-      "query": "Trockenes Auge"
-    },
-    {
-      "id": "6a0b60e263ed",
-      "title": "Tumor-Diagnose schockt Familie im Kreis Pinneberg: Gibt es ein Wunder für Hündin Käte? - Hamburger Abendblatt",
-      "published": "2026-12-23T17:05:00+00:00",
-      "summary": "Tumor-Diagnose schockt Familie im Kreis Pinneberg: Gibt es ein Wunder für Hündin Käte?&nbsp;&nbsp;Hamburger Abendblatt",
-      "sources": [
-        {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT29sWFpjZ0xBeHVXMUI2OHBSTkIwT1gtNDR3YmFNU3c4b1lxM1NpMlFaV1lxWk80TmJud2JMUGZ4Y3RENVp0Vl8xMG9QMzhNREYtS1M0M3hMVUtwMnlYSFdaY285bkpSR2I2aG02ZzBBM2FuNGNoaGR6N1k0ZzBSU1c3MnhIeDlvaC1aa29QNUwxcFhVTjJNTHdQa3ZJNUU0SEdjWlRaU1dJQmpTd2pySDh4MHljRGU3Z1JmVGw5Zlo2RDQwMlZkT29mWjY3eTlYV0JybkQydEFVUlE5YVU1UUFwLUQwN2V3alUtNGxMN1E?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "2233b8d7a696",
-      "title": "Hunde-Opa Jamie sucht kein Mitleid, sondern ein neues Zuhause in Frankfurt - t-online – Frankfurt",
-      "published": "2026-12-23T16:29:00+00:00",
-      "summary": "Hunde-Opa Jamie sucht kein Mitleid, sondern ein neues Zuhause in Frankfurt&nbsp;&nbsp;t-online – Frankfurt",
-      "sources": [
-        {
-          "name": "t-online – Frankfurt",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbl85Y2ZIeUs5Zk1FYng2QmpscGtOSEl0QmhsYS1tNTZDcGJRUjdzdDZiWi1QWktTb2xMUlliV2NlNTJlTkg4X3dLTTZtVDFPNmhLeDNfS2V5MFZVZjlZRGVHdFBmMTBNV3BFZzBtUmNnWkEwSkUzNXZUR0NuVldydEctTXRFZjBxRUJYZ2pyUHdpQl9mOGNFZG0tTHlWYXo1a1gyZXhjWlZWaGs5ZXZHX1NzOU1LRXdieC1oUi14MFo1M1dkblQ5cW9OUUpIdmNHZlU5UA?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "4f1e218a16ed",
-      "title": "Palinopsie: Warum ein Mann lebensechte Visionen seiner Frau sah - Around Prague",
-      "published": "2026-12-23T14:22:50+00:00",
-      "summary": "Palinopsie: Warum ein Mann lebensechte Visionen seiner Frau sah&nbsp;&nbsp;Around Prague",
-      "sources": [
-        {
-          "name": "Around Prague",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3dqRGV0M1QwNG5sS2VrenM2ZkRmdE5WOWd1TjZzYUZhWEFOWUlTdkpKeUh3YzRKeVdEZTM1S1JmVFVzd0VjZDcxaVNORFhjc2V4cGVOZHZhOTlSQTFyS29MTC1MMGhhSThjeEYwZkFVZFp3QlMzbVZHVUFyVEhheEQ0ZFlweVZfSEJNRE1NeW1mck1jOFNTLWczZEhvZDNZLTRUeGdtY2tnRmhsS09TMA?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "746dcf210f35",
-      "title": "Aus Nürtingen bis nach Newcastle - Wie Trainer Matthias Jaissle nach Tumor und Sportinvalidität durchstartete - SWR",
-      "published": "2026-12-23T08:37:40+00:00",
-      "summary": "Aus Nürtingen bis nach Newcastle - Wie Trainer Matthias Jaissle nach Tumor und Sportinvalidität durchstartete&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXctbTJIeWpxS01scXFWYWg5S1QyckFuUjhCbkxfSkZ2cDlnYTN1YUl5TWNGNXBvdFZiMUp6a202UW80RmtRTFhJLUp2MTNVWHZubFBxbXJDTENfcVMyNzR3OWZHbl9BcWE5WnVqdnI2UXNNSm5LOWJ1MEQ4QWNjSmxYbW45OVlmRGlBTWJ1ZHpjUFNmN0JEVmI0czZZMWtlR29CX0syNDc5VmdCeVNN?oc=5"
-        }
-      ],
-      "query": "Tumor"
-    },
-    {
-      "id": "84c47f9157d3",
-      "title": "Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei - Merkur.de",
-      "published": "2026-12-23T06:00:00+00:00",
-      "summary": "Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei&nbsp;&nbsp;Merkur.de",
+      "id": "2f797171deb8",
+      "title": "Tote Tauben entdeckt: Hochansteckendes Virus nachgewiesen – Behörde mahnt zur Vorsicht - Merkur.de",
+      "published": "2026-12-22T11:20:45+00:00",
+      "summary": "Tote Tauben entdeckt: Hochansteckendes Virus nachgewiesen – Behörde mahnt zur Vorsicht&nbsp;&nbsp;Merkur.de",
       "sources": [
         {
           "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWJiZ2hSdTNrZEI0TGljZ3Fud05XRmF5TnJ3cmZRdkNTNEZiOGJxRXljQnVWOWNHQmdqTEx3cEtsaHVSQW5UWUxYWnJvV3h2Y1BnSXlhMjJmZlJxT0MzUTdtZWtxSUdIMHAyTm1XcURGakFfZVFDbHQ4c2FiSVBHTk5rN2RPMzd0YV9Hb1FfQ0pRTldpNGpQLVpuSEY?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Bindehautentzündung"
     },
     {
-      "id": "ce47bdb67660",
-      "title": "JLP Health GmbH – Investment in die Therapie unheilbarer Gehirntumore - medianet.at",
-      "published": "2026-12-22T20:47:05+00:00",
-      "summary": "JLP Health GmbH – Investment in die Therapie unheilbarer Gehirntumore&nbsp;&nbsp;medianet.at",
+      "id": "741b3ee9da6f",
+      "title": "Newcastle-Krankheit bei Wildtauben in Amberg nachgewiesen - Oberpfalz TV",
+      "published": "2026-12-18T09:33:00+00:00",
+      "summary": "Newcastle-Krankheit bei Wildtauben in Amberg nachgewiesen&nbsp;&nbsp;Oberpfalz TV",
       "sources": [
         {
-          "name": "medianet.at",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemcyQWtWYzY5SVlneFREbnVIWEQwM1VlM0VrQXBDdmQwbDFIdlNKX2Y2QmpHZzdKQ2dyZ2IwRzVHR2N2bHJsVmFKRTRsQ25WaGltM1dXY0JZc1hyZnBSSFlXaXRiSWZYd003Rnkxckktdi00V01yZXAtY3FiUjhBR2J3SHRDWTREcW4wRVpGYzZyd29zb3lRZ1gyQWU?oc=5"
+          "name": "Oberpfalz TV",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbU5ZSUVkU0dXWEY2Y1VfeGxab2lYNWVpZm8zOTBseDlJdkpON2tCQ0JFWmNYRkFGa1hma3dVRXdvMC03THIxRjZ4WTAwa0hGUE5UUm9ZV0lxZzV5T2Qyd3ZOVm5IbGFlSlhZNWJKUHNwWXUydDdTaWVPQ2VHaTE2X1RJeFpnZzlUZ2RVeg?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Bindehautentzündung"
     },
     {
-      "id": "71767414fea0",
-      "title": "Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib - Merkur.de",
-      "published": "2026-12-22T19:46:11+00:00",
-      "summary": "Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib&nbsp;&nbsp;Merkur.de",
+      "id": "61bea0b20a7e",
+      "title": "Kurz informiert - Deutsches Ärzteblatt",
+      "published": "2026-12-21T07:19:13+00:00",
+      "summary": "Kurz informiert&nbsp;&nbsp;Deutsches Ärzteblatt",
       "sources": [
         {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHFOcmN2bV9GeEN4cnp4aGxwZS1zWFEtbDg1QzlMMHFOMmdOdzN5ZEZkNE5KTi0xQlpuS0U3bEVsS3dFSlNFOXpMNkdTaFdFeDlLU3MwQUpYX3p5YThxb25hb2c0NkVaZlQyUmtQU1BQaE8yY1pHQnRIS3dwemFPN0Jueks5djc3Ykxxd3RRNDQyZ2VCcFdhczhUbFFlZm1yVm9tYVJXTUQyTjFUbVE?oc=5"
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWs5RF9BSVExZTNkOE9SVVNvVGIxU25RTThMc0k0RFlXekFUSkthSk1aNmgxX252N1RCLTBkd3V4dGtwcXl2Y01YY3pVcG9Sd0JhMHpVU1dMeTZLbG9GUldZclc2Mmw4VXl2NlcxTTh3aXFwaXZMeE5MRGJ6VlBaUlhqaS1BYkMyUnlLS29XOA?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Blasenkarzinom"
     },
     {
-      "id": "8fce09d4a773",
-      "title": "Sat.1 NRW - Hoffnung für Hannelore: Immuntherapie schrumpft ihren Tumor - Joyn",
-      "published": "2026-12-22T18:25:08+00:00",
-      "summary": "Sat.1 NRW - Hoffnung für Hannelore: Immuntherapie schrumpft ihren Tumor&nbsp;&nbsp;Joyn",
+      "id": "cd12704ede47",
+      "title": "Relmada Therapeutics reicht IND-Antrag für Blasenkrebs-Kandidaten ein – Aktie legt nachbörslich zu - Investing.com Deutsch",
+      "published": "2026-12-23T22:03:00+00:00",
+      "summary": "Relmada Therapeutics reicht IND-Antrag für Blasenkrebs-Kandidaten ein – Aktie legt nachbörslich zu&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0c2dmEtQ1hYM21URl80SER0ZlZyVmZTeHhpV0pLWW5nWThCTEdXMWYtTzhyVTZKcnhCUU9JdlgtZDRDLXl1SWhFRmZGd1NFQUJDY0g5V1R1QnJzNVVpNkVtSFRsZDhHMVZKUWtFeHV5RUh1dGgxbHlaWlQ0X1BhcmhocDFydWZ1QWd1dm5DMTE4VzhJMWNHekV2eWVjTEN6TzU3QWNaWDBFLThSd2EzYzEzTGllZw?oc=5"
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHM0TXdRYzZwNTFaSXNHQ1B0S250Q1hjbjBQeHFjVWFBUFNTRUpFZmk3N1RxaDdDYTZWb0Z5VHcyaEhqdGdPMC0xaGFWWGRreXMtMzVaM1A4QThLdFVRTE1ZSWJXTFlsUVhudlBtLWdnVVFqSC1XZy1FeTJadk5VamJSS0g0Rkgzd3ljM01USWRkVi04d3VGLVZuay1KSlpSaTkxT3o3SndIaGVpRlI2MjN6RU8tbmQySDJMYjNtOUJ0TjJrNDA4eERwRnNNUkZQNER5c0M1MmxkTEc0M3Z6dW1ISS01UQ?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Blasenkrebs"
     },
     {
-      "id": "91bb26e4b8ae",
-      "title": "European League: Tumor-Op bei Torrelavegas Fernandez - Handball-World",
-      "published": "2026-12-22T16:26:24+00:00",
-      "summary": "European League: Tumor-Op bei Torrelavegas Fernandez&nbsp;&nbsp;Handball-World",
+      "id": "93072bf845f5",
+      "title": "Blasenkrebs: mRNA-Impfstoff zeigt weiteren Erfolg - PTA IN LOVE",
+      "published": "2026-12-23T09:04:15+00:00",
+      "summary": "Blasenkrebs: mRNA-Impfstoff zeigt weiteren Erfolg&nbsp;&nbsp;PTA IN LOVE",
       "sources": [
         {
-          "name": "Handball-World",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnAwM3RDdjZyNXJDSFF3NGs2YVM5c1FoY3FmUjlFZkZBVkpoQ1pXMHRqRGc4NVhDVlJFalNQLWlBWUJ3Y3h3VFY3N3FEZ2ZFZWYzRUtIMkNYcVZrVnhnRlR1R2lOZE5OVXpIMjFWMDUyNUdCMEhuNWRZcGl2SWFYWks4dEl6OE1vaTQ5SWZ1OXU1VFhHUVFBVGZkYkdMbV9r?oc=5"
+          "name": "PTA IN LOVE",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc2wwSVE4VE5Pa0U3Ul9ISzRjcy1sTzJmTHRDbFdZN0RTZkNzSi1Pc3lucDFpd0JxSFpwR1lRWXpDaTFaVFF4TWR0S1RHaUtUMzBPNFZMY1ZNeTNUdmtRaHFqNHg3bV83T051NEV3Y3o5TUpDaVRMLTlSR250YUIxaHN3?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Blasenkrebs"
     },
     {
-      "id": "355755d6da62",
-      "title": "„Niemand weiß, wie viel Zeit er hat“ - RP Online",
-      "published": "2026-12-22T13:35:00+00:00",
-      "summary": "„Niemand weiß, wie viel Zeit er hat“&nbsp;&nbsp;RP Online",
+      "id": "202cd91c7168",
+      "title": "mRNA-Impfstoffe: Weitere Hoffnung bei der Verhinderung des Wiederauftretens von Blasenkrebs. - Vietnam.vn",
+      "published": "2026-12-23T02:43:51+00:00",
+      "summary": "mRNA-Impfstoffe: Weitere Hoffnung bei der Verhinderung des Wiederauftretens von Blasenkrebs.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRWx0Tk9qSVkzdFFXM2oxcExyWXNLTXZwZ2ozRnZOUDFiNkN4dmFuQlRDWEJ6WEp0alpHcDhydTZUc3I5MzhHVFBid1dDajF3c3FIUERHVi1NOFY1N2hWLVZkamhUQXMyU3Z6YS11SGFEdkdBeUp6OTBwQXdveDN5MkhFVVByTlFnanJLQ05GV2EyUzRDalEwUUlMRHdMZ0V3YmdSaXdsQThtX2ljMUpqa3hiM25SdmV3NWV3YklLUTc0UWt4elpTb1Uzc0ZqemZtSzZzU1A2cHZhX0dUQm1jWWJqRQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWEyTHdXLWlMREx6ZWVqUldEanQ5Tm1JdXg2Vmx1bDhieUZTTm5LNW16NHpreXE2UmtqQkpsa3UxNEM4TzNKbzkxTlJaOFdBYUVCR1VOWlJ6VGFHTWFqQmVmZWFQaG1KMHVEelN5eDRKYWRwME9aV2tCcVhGYWw0WWF1S2JhdVNGVjN6dA?oc=5"
         }
       ],
-      "query": "Tumor"
+      "query": "Blasenkrebs"
     },
     {
-      "id": "4e16704a82a5",
-      "title": "Psychologie für alle: Hans-Dieter Zoch im Alter von 85 Jahren verstorben - RP Online",
-      "published": "2026-12-22T14:30:00+00:00",
-      "summary": "Psychologie für alle: Hans-Dieter Zoch im Alter von 85 Jahren verstorben&nbsp;&nbsp;RP Online",
+      "id": "9c37a5276a6a",
+      "title": "Beeinflusst die Körpermasse das Blasenkrebs-Risiko? - Ärzte Zeitung",
+      "published": "2026-12-22T09:12:00+00:00",
+      "summary": "Beeinflusst die Körpermasse das Blasenkrebs-Risiko?&nbsp;&nbsp;Ärzte Zeitung",
       "sources": [
         {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdDZseWRtQmtad3FmWTF1aXpQSDVDUWRhQmZMc1NTMTdneGVWQjhRRWpJaGpQai1rdFRScDdLQTVDVjI4WnRXc2hxU0l3enpLRXJqenpGUUN5UjZ4NXhzRnd0Q1A2NjVNd0Jld1FCOHUwbUFIVXl6dzhFNjJFdzlwNC1kYV9DS2g1VmJBRGZMbFMtWTZhU1ZfLW1mTU5tSmJpRzRlZWoyWDJDd2hMRnlvbA?oc=5"
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzhuUXRiTVRSNkV3aFlCQUtLTHQtdkVfLVcwV2pCT25RZVA2ODRJQ3NvVGlwMkx0eUEyYVo2Wk9mR0RVN0FMdTFJVXdaVFVrY3lLSEYyUmJ3b2tnVmYzdnNRMm01QjdMTXVQa0kzSmVxbTBpQWhXN0hsRW4zU2pPZWlzTzZWaVhZLVFwaDk2YzAzd2lzWnNUTEJxbEw1NXdn?oc=5"
         }
       ],
-      "query": "Turner-Syndrom"
+      "query": "Blasenkrebs"
     },
     {
-      "id": "8347551f1a72",
-      "title": "Novo Nordisk Aktie: FDA gibt grünes Licht für Glemway - Börse Global",
-      "published": "2026-12-18T03:47:20+00:00",
-      "summary": "Novo Nordisk Aktie: FDA gibt grünes Licht für Glemway&nbsp;&nbsp;Börse Global",
+      "id": "6646508436cd",
+      "title": "Moderna Aktie: Blasenkrebs-Studie erreicht Zwischenziel, Analysten bleiben vorsichtig - Goldesel.de",
+      "published": "2026-12-21T16:38:18+00:00",
+      "summary": "Moderna Aktie: Blasenkrebs-Studie erreicht Zwischenziel, Analysten bleiben vorsichtig&nbsp;&nbsp;Goldesel.de",
       "sources": [
         {
-          "name": "Börse Global",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnZxR1pMNjZqTzY0Vm9tQ3Q4UjVNLWpNdmQwQUhCOGxibl9qTWI0OVNwV0U0RmNZZHlwVVEtcGk0RUZKbFEtbk9sRTMtNGIxUHZrN3VDenVUa0k3VjhZSXEtLUItVk1mOVlsenU5QVlFNlliWWlyalJkbndJblY1aGRUNlRVVXAtbXpGQkx2dlJoWnhU?oc=5"
+          "name": "Goldesel.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWTR4b2VxN09ka0tyaF9YWGlNZEJMeVFWb3Z1RXUzZENFRFpVVzNFN2xIcVowRGNkZzJOMWxpYlpsQnR5ZlZMQUhzbDdLZkM5Tlp3endjdU5BU0hfbjl4eEw2a0VwWHRUck5iX2syNkFKaTRRRVloR1h6b2d0bi1FM180d1lGOG9NT1hJWFRvUnhWdnpqcUxtV0ozYzFHZE5DZHBVbkdFMTlEUEpxcW43R3RWOERCZw?oc=5"
         }
       ],
-      "query": "Turner-Syndrom"
+      "query": "Blasenkrebs"
+    },
+    {
+      "id": "f4a454f224e4",
+      "title": "mRNA-Impfstoff von Moderna besteht ersten Härtetest bei Blasenkrebs - Forschung und Wissen",
+      "published": "2026-12-21T06:42:20+00:00",
+      "summary": "mRNA-Impfstoff von Moderna besteht ersten Härtetest bei Blasenkrebs&nbsp;&nbsp;Forschung und Wissen",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM01MSk9GWGZwNlhCMldDaHlOUkhxUzhlR2VNcHY4UTVBNGE2TFlrOTdrU3RoXzNsbXk0MU5CdERWOUFsWW9OWWJyY05HZVBlYTlQU2FMcU5iTFFiUkp4M1NIbHZHQ2JxNU81YVVrVEtsNXFDZWNYZTBqTy04ZHNwYjdsYmtuZGZjN0ozbTFnZURNbDZvV3ZqUVloc2QwNDQ4N000NHJrZkpWZ0duaksxSjRTbDFIRHdIekxQbkN5c2doZ0xfOEhza1JDY1JlZ3c?oc=5"
+        }
+      ],
+      "query": "Blasenkrebs"
+    },
+    {
+      "id": "0e449569716c",
+      "title": "Moderna Aktie: Blasenkrebs-Studie hat die Schwelle geknackt - Börse Express",
+      "published": "2026-12-20T13:29:04+00:00",
+      "summary": "Moderna Aktie: Blasenkrebs-Studie hat die Schwelle geknackt&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHUwdUJhOEdaQ08wT2h6b0tRd09XcjFwMVAxMjRnQU5oQWpKbVA4R01ZU05YMXBvbFZSWGZSWDE1S3hqbDh3NmV4MEJ1Xy1wWDFZeGxDOXJkYkl2WEx3eGtFZFdSOGdULTFQcVhDTEJsMjhmNm9ZU3VsaEE4UUFrTGtqLVRDb01KQW9xXzdPYmZqQXlLdlFNSXVlVzNLd2tkMjg5SDRQa1BKeU5aTUdV?oc=5"
+        }
+      ],
+      "query": "Blasenkrebs"
     },
     {
       "id": "652dbccb7153",
@@ -415,176 +233,176 @@
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5"
         }
       ],
-      "query": "Urothelkarzinom"
+      "query": "Blasenkrebs"
     },
     {
-      "id": "4602e8b2aed1",
-      "title": "Moderna-Aktie mit Kursfeuerwerk – doch es gibt Fragen - Der Aktionär",
-      "published": "2026-12-18T09:22:00+00:00",
-      "summary": "Moderna-Aktie mit Kursfeuerwerk – doch es gibt Fragen&nbsp;&nbsp;Der Aktionär",
-      "sources": [
-        {
-          "name": "Der Aktionär",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzh4N0NIU2N3TTB4Q0ZLeTlMaXJEQzNDMnNhOHdJT21mZVJqM05MTlJUQ2pEYUl2X0pwVnRNME51VDR5ZE9SZlBLdlFQd1ZWZTdSQ3l2eW1hM0twWXU4MjZDdDRBeGdIZ1JWT0UzeTlYeVdTbDNmb2xaNUFkeEJaRXd1ZHowWkFBZDBXQTZKcGRPUGU2WE9fSUVrcjY1NmhEOXVWVklmZGx3eTRQa0JBRll2VXRDR2M?oc=5"
-        }
-      ],
-      "query": "Urothelkarzinom"
-    },
-    {
-      "id": "fc85e9aca5dd",
-      "title": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse - aktien.news",
-      "published": "2026-12-18T08:36:17+00:00",
-      "summary": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse&nbsp;&nbsp;aktien.news",
-      "sources": [
-        {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5"
-        }
-      ],
-      "query": "Urothelkarzinom"
-    },
-    {
-      "id": "bf02316eff73",
-      "title": "Fallbericht: Unklare rektale Blutung bei Leberzirrhose - Medical Tribune",
-      "published": "2026-12-17T12:46:12+00:00",
-      "summary": "Fallbericht: Unklare rektale Blutung bei Leberzirrhose&nbsp;&nbsp;Medical Tribune",
-      "sources": [
-        {
-          "name": "Medical Tribune",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnh0OUNNb3E5S3p5aUxjTEFLdjlPeTZwQTlleGx2QlBJdjlxQ3hiYkk0Ymt2alpRX0hvU0RONGs2TkVyZW5ET2FUR1B1dHE3cFQxVVJ1THlWUC1fczh0cDJvVnN0cDVYOTBOSFpidC13Q3pJdm15cTNmTGlTdGljV3Q4MG9kR1VkMXVlLXpad3NpaXVUcEpGQUk5Zl9vQmhHNlBiZGNFNUFJOXdGOXpGaTlhWWNuTDdOUm5tLWs2dXZodDNTdDVjb1lORjh3RW42c2kyblVaSzFrSTJo?oc=5"
-        }
-      ],
-      "query": "Varizen"
-    },
-    {
-      "id": "d7c8cca8bde0",
-      "title": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind - aponet.de",
-      "published": "2026-12-23T15:23:33+00:00",
-      "summary": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind&nbsp;&nbsp;aponet.de",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVJUM3JCTFVUSWhFemZNOHJGcTl0TlpVRW9zejFQVkpFcV93RFRhYnZSQmN0TGVMNHhvd3pEQjFmUnFXMTdvc1hnblprTFdaRGFaaWhkZTZfd2tQdk1QNklNWTlKSW8tTUF0VEhnRkdYemlvanp4a2ZFY19wV2w4VFpYT2dNYldzeVZEV1YwZy1RemtCbnNxNzU3eW1HN0t2LVg1dTlGYw?oc=5"
-        }
-      ],
-      "query": "Vitamin-D-Mangel"
-    },
-    {
-      "id": "d492a03a27fe",
-      "title": "Ich bin Vitamin-D-Experte – diese tägliche Dosis braucht ihr mit 50 wirklich - Business Insider Deutschland",
-      "published": "2026-12-23T10:49:00+00:00",
-      "summary": "Ich bin Vitamin-D-Experte – diese tägliche Dosis braucht ihr mit 50 wirklich&nbsp;&nbsp;Business Insider Deutschland",
-      "sources": [
-        {
-          "name": "Business Insider Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOelZJNVVqTGd0VWpHLUlQQkZiMUI5eXBiNHlmUWNJaTF5SU1idDJuTXRCMUYyakpCaGxVcGhkdDlpTUZXZ0o3U1dKVkhGNDNHTzc3WS1rbTRqS0VJU3h0enNWazVyU3JpNUdFUmxlRS1PelRfRHhEV1RZZU1sZFQ2M2ozMzlUTHMyc19hRmxCWGFUZU1QY0ZiOWV1TEpwRFVxN19yMFBVa1JRTGIxQjg2RkhGaG81TF92V0NnM3hUWHY5ai1LZGJLbS1aWjhDY1Q4?oc=5"
-        }
-      ],
-      "query": "Vitamin-D-Mangel"
-    },
-    {
-      "id": "eb5ec827bd9b",
-      "title": "Vitamin D und Calcium kombinieren? Mediziner rät dringend davon ab - Hamburger Abendblatt",
-      "published": "2026-12-22T07:24:00+00:00",
-      "summary": "Vitamin D und Calcium kombinieren? Mediziner rät dringend davon ab&nbsp;&nbsp;Hamburger Abendblatt",
-      "sources": [
-        {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHkxMV9faDhWWktvVXZHNmo1ODRtWXNEZnpjXzNFcXFZOHdQVnhaa3g1M0JWRlJIMFZQZjdvQ1IzMERFSXdWR2dVSkdGcnVIWllfeVFXNU9WMU5zVjRCRG9UbnQ5MXFtdHZKMzAwdEx1dU5YN3FwcmJCb3gwQ1c1cDc2dy1FbkExZGIzUFgtSmdJY0xMOUliNlhxSmJDUGprVlYyVzJPSTV1eGFuNnBMbWJrdWstTnBr?oc=5"
-        }
-      ],
-      "query": "Vitamin-D-Mangel"
-    },
-    {
-      "id": "46cbd86ce3a3",
-      "title": "Vitamin D und Magnesium: So wirken sie zusammen - Augsburger Allgemeine",
-      "published": "2026-12-21T05:33:31+00:00",
-      "summary": "Vitamin D und Magnesium: So wirken sie zusammen&nbsp;&nbsp;Augsburger Allgemeine",
-      "sources": [
-        {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmtHRDl5NXVrb2ROTnNnb0JKYmNEZ19KczFXanE3RDVoSjF6ZUJaU09wRXUxX2ZxR1dNa0dCdmhzUnJfS1Y4Wi1ZQlNCRGdoVEp0cjg2MDNsb2Rha0VUeXVWQmpkUFhzMlhMMy1nREw5VVhzTk84emZodXozTWVwcnFqUVQ3NWY5enNfa25QX0JId2RSVUZ2NGJrdTZyN0JTMlVSTDRFNDhoQlU?oc=5"
-        }
-      ],
-      "query": "Vitamin-D-Mangel"
-    },
-    {
-      "id": "fd6df68c1eb1",
-      "title": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann - DerWesten",
-      "published": "2026-12-20T21:45:15+00:00",
-      "summary": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann&nbsp;&nbsp;DerWesten",
-      "sources": [
-        {
-          "name": "DerWesten",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXlXUk1GVEpReVE1NDZKemNoTmE3QUtheGc0eTRHMWV4TWhqYmhKWHZqM0lfbU9ITDE3S01kOFJEajhVM20zZDRfZHdTWVpmZnBVb19JeXhINGJpcVlZYjZqSE0wdXRmMXpBNE5jUGd6ZHRPdXFNWV9seDkyQU90NUh6TXBQdmhmRFVweGNaazVZWnN4d0NyZDFFZUFzWFptSTJRVmt0bHZrU3lwMW1DY2N3?oc=5"
-        }
-      ],
-      "query": "Vitamin-D-Mangel"
-    },
-    {
-      "id": "20b46d0b36f5",
-      "title": "Vitamin D: Nur 10 bis 20 Prozent unseres Bedarfs decken wir über die Ernährung - Joyn",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "Vitamin D: Nur 10 bis 20 Prozent unseres Bedarfs decken wir über die Ernährung&nbsp;&nbsp;Joyn",
-      "sources": [
-        {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazlkV3ozQ1RkNHh6NzRaX1EyMkhIMXlIeXdNVU53NkZIdkNaTHJDeWJoLTZ5SzhWUmhHTk5FQ0RQTWJRVkhvSW9IUnFKOXJaUFBybUVCMGp3TDJVc01CSUY3OW1oZHdfU0dOeUVJNHF3eE0tcTdsNTVodHhuaG1vbGVqYlpaN0w0SnJ4M0FUM1ZndThkQWxiZUxKVm42eEpjSTV4S0NPN0tES0hl?oc=5"
-        }
-      ],
-      "query": "Vitamin-D-Mangel"
-    },
-    {
-      "id": "9f8560ca04cc",
-      "title": "Vitamin D bei Kindern: Warum Sonne in Indien nicht vor Mangel schützt - AD HOC NEWS",
-      "published": "2026-12-19T08:04:11+00:00",
-      "summary": "Vitamin D bei Kindern: Warum Sonne in Indien nicht vor Mangel schützt&nbsp;&nbsp;AD HOC NEWS",
+      "id": "2e75b69361db",
+      "title": "Moderna Inc.-Aktie: Krebsimpfstoff erreicht Zwischenziel bei Blasenkrebs - AD HOC NEWS",
+      "published": "2026-12-19T11:06:44+00:00",
+      "summary": "Moderna Inc.-Aktie: Krebsimpfstoff erreicht Zwischenziel bei Blasenkrebs&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
           "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUh1ZU1jMVVvdXduM2RORFloNE5nZ2w1bzhXWjROM2h1MExyNERYVTk5TG1hcy1HUU82YlExTHRlb09TaWxjRFNoU19CYjVnOHZDZEZPejlyNlNXQ29ZZjYyN2JVMV9LZ3lPMmVvQmo5clZteWE4dWRuMzZjT3VRSElXU3lDSmlUbEtFTEVfenpMYy1ld0xsVmpqUmNySlQwNUtSSVNjelhzZ0NmQ1dkQTBoak1CcFJTWmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPazF2ZVpMb044VXFzbFhDcmZCNXhsR2h2M21oZUJOMjU1MFRyVlpLTG5aR0c2d1ZHSWpDdGtTSE5jMzFYNVNQZERqNjVLRHJ4eWhqV1FoQ2dEZk5iNXZCdER4QlgxckZmVmQ1MExqRGsxSTN2UHpzcnA4NU5maDh2Snpvd0FfUXZmSjEtdFhwWnRMa0dyM29yZm1aMk8xVzdnMzBmeTRLbEVMaVFVRW5wR1NBLV91SFB6U2F5YTNqQzRDalc5V3pMOEJ5RDVFUQ?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Blasenkrebs"
     },
     {
-      "id": "a4b2a6967401",
-      "title": "Vitamin D im Winter: BfR rät Gesunden von pauschalen Präparaten ab - AD HOC NEWS",
-      "published": "2026-12-16T20:22:01+00:00",
-      "summary": "Vitamin D im Winter: BfR rät Gesunden von pauschalen Präparaten ab&nbsp;&nbsp;AD HOC NEWS",
+      "id": "ed8eea294ffd",
+      "title": "Forschung - mRNA-Impfstoff von Moderna und Merck zeigt Wirkung bei Blasenkrebs - Deutschlandfunk",
+      "published": "2026-12-19T09:41:20+00:00",
+      "summary": "Forschung - mRNA-Impfstoff von Moderna und Merck zeigt Wirkung bei Blasenkrebs&nbsp;&nbsp;Deutschlandfunk",
       "sources": [
         {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFdyWF81YXZwSGoyWlJLN1BiMHFJVDUyYlJmWm1ha2VYUkJXRmN5dTJzVVNpRU9WSXMwQzI1eWtUdTFRYWU5QzROSlIwdUhRdm16UzN6X1VCNnZsa1hBOGxGTnY3djYxbzliU0Y4VGstYzlYNnRVSldLZUNaaTh2amp2ZVVGSHplTUh5YXN4WG04c2hKb195dUY5YlZXMjlsVUZFQjZkbUJxTldSQzRsenVDRGZSZzA?oc=5"
+          "name": "Deutschlandfunk",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkZiREFQOTJ4RUZkdjg3WVJWRHNaX0hLRWNtclUyTEdIR1JhWmE4SmUtUEF4dW5rdG9wUGVfcnVUakNpWmRMTy1fMC1SLU1TYWRuVnZ0YVJiZnUyaGdfMWt5S0otZ2FyLXhEaVg3Sy1qVVlfUzF2VGJkSlVKZm1hd0NHZXltSE1LVkEtVnZfcEgzZjlMVE1OcG9NeVBEc0JnWGd2TjN5QnFHdw?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Blasenkrebs"
     },
     {
-      "id": "e1d8b9f60f6d",
-      "title": "Welches Vitamin fehlt bei Heißhunger auf Süßes? - Augsburger Allgemeine",
-      "published": "2026-12-19T04:01:32+00:00",
-      "summary": "Welches Vitamin fehlt bei Heißhunger auf Süßes?&nbsp;&nbsp;Augsburger Allgemeine",
+      "id": "cc76f50379f5",
+      "title": "In aller Freundschaft - BR",
+      "published": "2026-12-20T23:21:39+00:00",
+      "summary": "In aller Freundschaft&nbsp;&nbsp;BR",
       "sources": [
         {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnZoaWVzWE1Sa3Y0WlhyaXNzWEdCWEhaOUs5R3ZieXdJb2hyeW1GWEZkaFgzSkdwMWZNREdJVm5XM24zWk5nNTg4ckQ3RUNpb3NyZDgxdFBVZ3BOSVVxeXNwVERncHYzcGx0TUxuaUFYTjk2Mnh4LW84eHdFUGlBdWU0b0phVGR4VkwzRXJnaUFON1Y2S3JWdm5XcFV6UzBWTFUxTHJsQU5ZVmg1NVEw?oc=5"
+          "name": "BR",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UUUF6VVgxVGJzc0h0UVZqMEFWdFpxVmhqQ0dWN3JhNjBCUFk3MTE1MFcwVjJnQm00ZkxEblNLQnhkNmdkR0dpU3ZleXQ1dXN4T0pfMDhMcEIyaWdPNjhOY1RyRTB3TVZ1RVVLa0o0bGxEbkdPUGJBYk5PQWMwZw?oc=5"
         }
       ],
-      "query": "Vitaminmangel"
+      "query": "Blasentumor"
     },
     {
-      "id": "24587627f883",
-      "title": "BBC-Reporter liess sich beide Augen entfernen - Nau.ch",
-      "published": "2026-12-22T03:10:58+00:00",
-      "summary": "BBC-Reporter liess sich beide Augen entfernen&nbsp;&nbsp;Nau.ch",
+      "id": "3923617a3047",
+      "title": "Gesundheitszustand von Ngoc Trinh - Vietnam.vn",
+      "published": "2026-12-22T12:58:25+00:00",
+      "summary": "Gesundheitszustand von Ngoc Trinh&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Nau.ch",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3FFSlFJZTFkWTZna19Bb1REOWxfeXV0cnlTUkJMRVB6cnZKSWVHOTZGTkkzdnJYdDlxaWl1aVFnckIwUF9hMVRoTVlteG13SEY2Y04yLXhqN0VBTjFNZk45Z0l3TzZyTWxERjI2LWJzUzcwd2MteEl4TXl4N0dBRFl3eFpVUmtmQ0tJTnl3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QOXg4WTJjNHNtbVBKb1lieDc5QkVmbGYtYUNmbHRWUHZUQ2Q2THZWbWMtS2VhRkNBaEFvWVlSY0ZtVjMxZjBYT2c1VEtXc0N6WkFUcWdmZ1lrWVNnTFVmRERfUzA0d25yUGxJTQ?oc=5"
         }
       ],
-      "query": "Winkelblockglaukom"
+      "query": "Blinddarmentzündung"
+    },
+    {
+      "id": "8d9cc0272ce6",
+      "title": "Bei einem 14-jährigen Mädchen wurden Bauchschmerzen und allgemeine Schwellungen diagnostiziert – die gefährliche Krankheit Lupus erythematodes. - Vietnam.vn",
+      "published": "2026-12-17T07:00:39+00:00",
+      "summary": "Bei einem 14-jährigen Mädchen wurden Bauchschmerzen und allgemeine Schwellungen diagnostiziert – die gefährliche Krankheit Lupus erythematodes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2dBcVF3QzIyNmxpakJmRjZyZDJxbW5pdVR0VzNlU1ZnNXgtLVA4WWtCbXdodmtmZC1FbFF0cUpTaHczOGlhX0gwMTBZMHdYZnJsZl9SUTVSRDZyemFuTXdHbjc5YV9uS0d4ZnNpRUhkMzdvd0ZkLXJySk9SMEphODFlUTFxaHZjRXFhX2t3c3I5VTFBNEEzb1oydzBXdDJBZ2c?oc=5"
+        }
+      ],
+      "query": "Blinddarmentzündung"
+    },
+    {
+      "id": "bc7906e7fe3c",
+      "title": "Medizinische Nachrichten vom 19. Dezember: Militärärzte beherrschen fortgeschrittene Techniken und verbessern so die Überlebenschancen der Patienten. - Vietnam.vn",
+      "published": "2026-12-19T04:53:35+00:00",
+      "summary": "Medizinische Nachrichten vom 19. Dezember: Militärärzte beherrschen fortgeschrittene Techniken und verbessern so die Überlebenschancen der Patienten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkdBNUgyVmJlcTdWYXZ6aGZnaC1xRldFNUwxVE56UmRPN2xRNEQ4UDRzWU4tenk2cmV1Y0NBRHdyYVkyUDA4bkRfbG1kNEV6bHJab1NIaG9VLWZSdWhrdGxWLUJ0ajkwZU5ldHNVX19nZnVCcUNsLTFRWmdaWWIyRmxYZ1NwVlh6OWdBMURSUDlFelJmVlJxVHE4V1VpaHhHNUhBRXZvU1BNeWxWdnVRdC1EYmJfb1pGaVBGWlJuSFdGWTAt?oc=5"
+        }
+      ],
+      "query": "Blutgruppenunverträglichkeit"
+    },
+    {
+      "id": "3e7c6d341371",
+      "title": "Die private Krankenversicherung - Deutsches Ärzteblatt",
+      "published": "2026-12-22T05:09:22+00:00",
+      "summary": "Die private Krankenversicherung&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMThDV1BKT0NFeEZvcXprSFl6RjNYSTlsb3hPNUlXZnQ3R1JXa3k3a1otdHdEaktBXzFNdFBTR01ic0hyWjlhaXVXTXZJZjNXM1F6cUJMWVpiblNCdDRxQ09kdUtkMTdfS3h1OXpwQUlteXZJam1zX3ZhakdVOGtXeWgteTg1TE1jVW5ldXhNODhKSHZ0TXdvaHlIRVpDVzFiOG1Neg?oc=5"
+        }
+      ],
+      "query": "Borreliose"
+    },
+    {
+      "id": "048c87c78a4a",
+      "title": "Gesetzliche Krankenversicherung: Vereinte fordert neues Finanzierungssystem - Deutsches Ärzteblatt",
+      "published": "2026-12-21T11:48:50+00:00",
+      "summary": "Gesetzliche Krankenversicherung: Vereinte fordert neues Finanzierungssystem&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRUVIeFZuRDk3TExmV1FONWF4ZG1hVDB3WHlJNkFYTGdXNGU2NjlEdWNBQ2x3czZuVkhmc2hvXy1YNkNkbE04NWpkN0hqYTRNdGVkVGd0OHpTMkt6SG1kN1V6SE5LdXczRHVtU3VuRnZKQjNweUczSHN0a3ZBRExxWHJiSGh4N0poRXk5dU5YV19CcWFjaGhnX1YxUFZ1dm1yclJaSFkxaC01Uzh6d1VKRURZNzR1M3Rham9HTVhxcnpEM1NuYThhbkc4cWxPREhucTkyNUc4M190bzFwVFE?oc=5"
+        }
+      ],
+      "query": "Borreliose"
+    },
+    {
+      "id": "0ec33025f276",
+      "title": "Lebensversicherung (I): Verkauf statt Storno - Deutsches Ärzteblatt",
+      "published": "2026-12-20T21:35:23+00:00",
+      "summary": "Lebensversicherung (I): Verkauf statt Storno&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUlEUl91Q1hQMVEycDNCT0prTEpVbVA0R0M4Q2Q3a0MyRndSOFRIcEotX2xKVy1sbGpCU1piMkhITFpwYy1kTzdNR1hkYUF1ZzgzYjRGWE1ZeUdYNzQ3ODJmbDV1c0dfSlQxT3hnSUEyTS1GVW1xMVdZaWtLajZTVGRISFB0YjRjSllLZTItQnprN2xXYXZuUS1zRWRfZGxLU2MwTnVGOXRLeXNhLUxRZ1d3?oc=5"
+        }
+      ],
+      "query": "Borreliose"
+    },
+    {
+      "id": "91e55c322a66",
+      "title": "Valneva Aktie: Kursziel rutscht auf 13 Dollar! - Finanztrends",
+      "published": "2026-12-19T21:01:05+00:00",
+      "summary": "Valneva Aktie: Kursziel rutscht auf 13 Dollar!&nbsp;&nbsp;Finanztrends",
+      "sources": [
+        {
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkJOR2dpdDZWX2p0a2RndEpKbjA0bjZqdjM0SFRlYmFzQVRtTUJZa2c2dGVkUW52WDk1TDF5aFNXaGdQRzVnN1N2ai1EbERYbFhvU0NiV2x2aDNaNkRVbFpud3JFX04xbE9TWFlCdS1KbWEzMUFQUUhFVl9fdnJKSFFYNEs?oc=5"
+        }
+      ],
+      "query": "Borreliose"
+    },
+    {
+      "id": "073ec7621711",
+      "title": "Valneva Aktie: Wainwright sagt weiter Kaufen! - Börse Express",
+      "published": "2026-12-18T13:46:08+00:00",
+      "summary": "Valneva Aktie: Wainwright sagt weiter Kaufen!&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREhaX003N21aOTRQczhNZHlzVWFUSTA0X0ZBTHVGLTR5YzdZRTk0eGJ4dmptRURObUs5SF80X3ZFV3k1cno0cTZwbzRtMG8tUi12R1VTdDBINFoxSm5vSmVWODhWeGxnSFVYN2lHQjJ3MjdnZUd0bHNETGtpUF9pbzlEdW13UzZHSzN4Y2RIa01lZnZpYmtCb1dkUQ?oc=5"
+        }
+      ],
+      "query": "Borreliose"
+    },
+    {
+      "id": "90c86066109b",
+      "title": "Tabelle 46-21: Anti-Gangliosid Antikörper beim Guillain-Barré-Syndrom /74/ - MedLabPortal",
+      "published": "2026-12-17T17:32:03+00:00",
+      "summary": "Tabelle 46-21: Anti-Gangliosid Antikörper beim Guillain-Barré-Syndrom /74/&nbsp;&nbsp;MedLabPortal",
+      "sources": [
+        {
+          "name": "MedLabPortal",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxMVpHNVFGREJZMlNEUFZxdUJWSUlvaDNfdXBVYXZpR2JmUS10cHA3LWhNVE0wWmozNXNrLTRqVXhGb2R2R0Zvd21MN0U4Y0U4aV9STUZobWNQTnBHM0RWWlpDUVFaWUt2c0pCNElR?oc=5"
+        }
+      ],
+      "query": "CMV-Infektion"
+    },
+    {
+      "id": "4996e96a6b87",
+      "title": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt - Exxpress",
+      "published": "2026-12-19T06:00:23+00:00",
+      "summary": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt&nbsp;&nbsp;Exxpress",
+      "sources": [
+        {
+          "name": "Exxpress",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2oyQ2lNVzVUNDZKNTdjajJzSlBZc0JaRzUyR1Q5T0RyVHNadkpqU1ZFMERvMkVtSDZlSXZIUFZMYWx2M2t1ZlNIZFhBM2VFWEpMTk5iUWdPOVY1UmRILVh0ejRPdDN6dDByMHpCXzJnLVRaNmx2OW1WM21JVS0tUjdxMm9HUXJSdDY4cVpB?oc=5"
+        }
+      ],
+      "query": "Chronische Polyarthritis"
     }
   ]
 }
