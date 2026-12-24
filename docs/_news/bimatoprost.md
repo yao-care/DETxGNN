@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bimatoprost. 10 vorhergesagte Indikationen."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Bimatoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bimatoprost?">
-<strong>Bimatoprost</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bimatoprost</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprost mit de
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (19)
+
+### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Hypertonie</span>
+
+<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+---
 
 ### [Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
 

@@ -504,6 +504,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZk
 
 ---
 
+### [Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
+
+---
+
 ### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
 
 2026-12-17 <span class="news-indication-tag">Krebs</span>
@@ -531,16 +541,6 @@ Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGtHb
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
-
----
-
-### [Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
 
 ---
 

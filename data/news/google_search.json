@@ -1,84 +1,71 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-24T03:41:35.798841+00:00",
-  "count": 32,
+  "fetched_at": "2026-12-24T11:55:26.501171+00:00",
+  "count": 29,
   "queries": [
-    "Impetigo contagiosa",
-    "Infektion mit dem Simianen Immundefizienzvirus",
-    "Infektiöse Anämie der Einhufer",
-    "Infektiöse Bovine Rhinotracheitis",
-    "Inhalationsbotulismus",
-    "Innenschielen",
-    "Intrakranielle Arteriosklerose",
-    "Kaliummangel",
-    "Kaliummangelerkrankung",
-    "Kalkablagerung in der Schulter",
-    "Kalkschulter",
-    "Kammerscheidewanddefekt",
-    "Kaposi's sarcoma",
-    "Karzinom",
-    "Katzen-Aids",
-    "Kaudasyndrom",
-    "Kehldeckelentzündung",
-    "Kehlkopfentzündung",
-    "Keratitis e lagophthalmo",
-    "Keratoconjunctivitis epidemica",
-    "Keratoconjunctivitis punctata",
-    "Keratoconjunctivitis sicca",
-    "Kernkatarakt",
-    "Kieferzyste",
-    "Kinderdemenz",
-    "King-Denborough-Syndrom",
-    "Klebsiella-Infektion",
-    "Klebsiellen-Infektion",
-    "Knochenauswuchs",
-    "Kohlschütter-Tönz-Syndrom",
-    "Koinfektion",
-    "Kokzygodynie",
-    "Kolobomatöse Mikrophthalmie-rhizomele-Dysplasie-Syndrom",
-    "Kolonadenokarzinom",
-    "Konjunktivitis",
-    "Kontaktdermatitis",
-    "Kontaktekzem",
-    "Kopfschmerzerkrankung",
-    "Koronaranomalie",
-    "Koronarstenose",
-    "Korsakow-Syndrom",
-    "Kortison-Osteoporose",
-    "Kostmann-Syndrom",
-    "Krabbe-Krankheit",
-    "Krampfadern",
-    "Krebs",
-    "Kryptokokken-Meningitis",
-    "Kryptokokkenmeningitis",
-    "Kusskrankheit",
-    "Kyasanur-Wald-Fieber",
-    "Kyasanur-Waldkrankheit",
-    "Kälteallergie",
-    "Kälteurtikaria",
-    "Kümmell-Krankheit",
-    "Lagophthalmus",
-    "Langerhans-Zell-Histiozytose",
-    "Langerhanszell-Histiozytose",
-    "Laubry-Pezzi-Syndrom",
-    "Leberangiosarkom",
-    "Leberegelbefall"
+    "kindlicher Lupus",
+    "klarzelliges Nierenzellkarzinom",
+    "klassischem Stiff-Person-Syndrom",
+    "kleinzelligem Lungenkarzinom",
+    "kleinzelliger Lungenkrebs",
+    "kleinzelliges Lungenkarzinom",
+    "kongenitale ichthyosiforme Erythrodermie",
+    "koronare Herzerkrankung",
+    "koronare Herzkrankheit",
+    "kreisrunder Haarausfall",
+    "lumbale Spinalkanalstenose",
+    "maligne Nephrosklerose",
+    "malignes Glaukom",
+    "malignes Melanom",
+    "mediane Halszyste",
+    "megaloblastic anemia",
+    "mitral valve prolapse",
+    "monoklonale Gammopathie",
+    "multifokale Choroiditis",
+    "muskelinvasiver Blasenkrebs",
+    "muskelinvasives Urothelkarzinom",
+    "mutierte CLL",
+    "myofasziales Schmerzsyndrom",
+    "neonatale Hämochromatose",
+    "nephrogenem Syndrom der inadäquaten Antidiurese",
+    "nephrogener Diabetes insipidus",
+    "nephrotisches Syndrom",
+    "neurotrophe Keratopathie",
+    "nicht-muskelinvasiver Blasenkrebs",
+    "niedriggradiges fibromyxoides Sarkom",
+    "oberflächlicher Blasenkrebs",
+    "obsolete hypertelorism",
+    "obsolete hyperuricemia",
+    "obsolete neurogenic bladder",
+    "odontogene Zyste",
+    "orale Candidose",
+    "papilläre Konjunktivitis",
+    "paranasal sinus neoplasm",
+    "paranoide Persönlichkeitsstörung",
+    "peptisches Ulkus",
+    "periodische Lähmung",
+    "persistierende fetale Zirkulation",
+    "persistierende pulmonale Hypertonie des Neugeborenen",
+    "phobische Störung",
+    "phototoxische Dermatitis",
+    "phototoxische Reaktion",
+    "postinfektiöse Vaskulitis",
+    "postinfektiöses Syndrom",
+    "posturales Tachykardiesyndrom",
+    "posturales orthostatisches Tachykardiesyndrom",
+    "primäre Amyloidose",
+    "primäre Hyperoxalurie",
+    "primärem kutanem B-Zell-Lymphom",
+    "primäres pulmonales Lymphom",
+    "pulmonalem Blastom",
+    "reifer Star",
+    "renaler Diabetes insipidus",
+    "rhabdomyosarcoma",
+    "schubförmige MS",
+    "schwangerschaftsassoziierte Osteoporose"
   ],
-  "failed": 3,
+  "failed": 2,
   "news": [
-    {
-      "id": "7597e0fe2413",
-      "title": "Prostatakrebs: Jede Art von Therapie stört die Sexualfunktion - Ärzte Zeitung",
-      "published": "2026-12-23T03:20:00+00:00",
-      "summary": "Prostatakrebs: Jede Art von Therapie stört die Sexualfunktion&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWm11eEZURXNTSE01SjdvaXJ3el9wQkxMX1Z0TllJb3pMTTRRUzNUcEtGajFOaHlLejBNamdOMjdET0RCa2tVVU1KQ0I3bm1Gbm01UFdONmtMM2RRVC1rRjhPNmxNNUJGbXRYY09EM2NEbmoxQXZBbE5Eb3E0UE9WYXMxY1ducjByV0Fnc0dqSWVQMEgxMkZxekFqaDVYaktZSWdIX2hKcEZiMUxteW9z?oc=5"
-        }
-      ],
-      "query": "Karzinom"
-    },
     {
       "id": "960d5ed4fdbb",
       "title": "Frühes NSCLC: Wie gut kann die Bestrahlung mit der Operation mithalten? - Ärzte Zeitung",
@@ -90,397 +77,371 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0ZaVU5pR0JCcGtSQkM5NnJhMlE0TjBTVG05cFlfNEg1dWFvMWlwYXdYWGc0bHdaQURoSWZxcmw3UHpmWFA1aGMzYzluQ1JIWHoxdFA1TFh6cnRBTTdIcUE2Q19SUzgyQVdnWUphMDNpamZlUFhVUkw4cEJKNXdoLTJMOERYcDQzT3JXVW9odkdCcjgyNHEtNWwtSnQ5OHMzUnZWcGxDbWlocXVTR3FwNmxkbWFmM3E4d3JZ?oc=5"
         }
       ],
-      "query": "Karzinom"
+      "query": "kleinzelligem Lungenkarzinom"
     },
     {
-      "id": "9c37a5276a6a",
-      "title": "Beeinflusst die Körpermasse das Blasenkrebs-Risiko? - Ärzte Zeitung",
-      "published": "2026-12-22T09:12:00+00:00",
-      "summary": "Beeinflusst die Körpermasse das Blasenkrebs-Risiko?&nbsp;&nbsp;Ärzte Zeitung",
+      "id": "1c3d19a10ba9",
+      "title": "Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900 - Investing.com Deutsch",
+      "published": "2026-12-17T22:42:00+00:00",
+      "summary": "Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5"
+        }
+      ],
+      "query": "kleinzelligem Lungenkarzinom"
+    },
+    {
+      "id": "f7e10e2acc65",
+      "title": "Glück trotz langer Leidensgeschichte - nnz-online",
+      "published": "2026-12-23T21:00:00+00:00",
+      "summary": "Glück trotz langer Leidensgeschichte&nbsp;&nbsp;nnz-online",
+      "sources": [
+        {
+          "name": "nnz-online",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjYWJSNXBqNmVYVzB5d05TSGhuMzQyXy1DN29OUmQwZEVwdW1SMU1BY3R0djU0QW9QQ2RSVFZHeFNDYjYzRlptMjA2cWdnYm1FbWZhVjZTVWlXMklycXBVNzZSQQ?oc=5"
+        }
+      ],
+      "query": "koronare Herzerkrankung"
+    },
+    {
+      "id": "4886c2f7f5d5",
+      "title": "KHK plus Depression: Psychologische Online-Intervention verspricht Hilfe - springermedizin.de",
+      "published": "2026-12-22T15:18:18+00:00",
+      "summary": "KHK plus Depression: Psychologische Online-Intervention verspricht Hilfe&nbsp;&nbsp;springermedizin.de",
+      "sources": [
+        {
+          "name": "springermedizin.de",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkpsbktvVGdGWjFYaExMQzE1NGZ5S0NrNl9HaEo4VElwcVdVUldiU2s2RzU1bEU3OHY0YTVnSmpiLWhEM3dmRkotN1RBdmxzZlh6MzFEZ3dSM0FpLW5ndXFXVTdMN2pCaFBvaEJQQk15UVJqZFpocUNyVFNoTzh0bkkwWGtyQVlqZmJJcUpZNmJ1M1pRTGk5dm5VcFdjY0xETWNYQ1dRbjU2TU5HQ195Wm1fZ0xEcnptRzMtbDI0OGhiMmtaWGpYLU5ZWmN1Umx6elNEY0YzZlpWVFJTZ0M2enduclJqN3FNeWx2MGJn?oc=5"
+        }
+      ],
+      "query": "koronare Herzerkrankung"
+    },
+    {
+      "id": "7f74bba63934",
+      "title": "„Mein Rat als Herzchirurgin: Lassen Sie sich vor einer Krebstherapie auf Herzrisiken untersuchen“ - WELT",
+      "published": "2026-12-22T11:46:10+00:00",
+      "summary": "„Mein Rat als Herzchirurgin: Lassen Sie sich vor einer Krebstherapie auf Herzrisiken untersuchen“&nbsp;&nbsp;WELT",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPenpVbXRoUzBYUllrNUwtTjFiVmoybkRiekxELU9uT0h5QU1FMlhPcGtFUWFGOEZtVlNhLUVITTY4NDRsYWYxU0pfWndVTFB0RjczeW9fXzlydnpGRm1rSE9LWnR1VXFfM2hROE80ZTVTMDk2ZmsyVTBHaFNCNjdFYmhjbXRrc0dLeXNnbk1ldXRwSW1Gak4tOHdrVWRhR2ZIQUFONlJTaVd6MHpILUpsTUJNLVJzWXRwa2FsYTJ5VXRqMHZmUVBYSUJZWHExTG04ZnJnN3hXc1FhWnlBVnkxaDhkQWRNY1Z2eWFkWTZLajBtejRqZjBR?oc=5"
+        }
+      ],
+      "query": "koronare Herzerkrankung"
+    },
+    {
+      "id": "0b78d08a4e09",
+      "title": "Herzinfarkt: Warum das Risiko ausgerechnet an Weihnachten steigt - Frankfurter Rundschau",
+      "published": "2026-12-18T11:26:00+00:00",
+      "summary": "Herzinfarkt: Warum das Risiko ausgerechnet an Weihnachten steigt&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdms3bE1GLUJHRXRZMkFCMnVFRUFLNS15U01VX2tqY21KWnZ6NFJtRnZ6WlVfUngyU25OVmRiUkNYTFlET0oxTWFyN3hlZEk2dE02LW91bU9FSEJFTFBrd1N4T2praXBOYjdCV01KajBlbGl0UWJpM0lOeHduaW1pT3R5WktONDhvb3J2cmN1RFBPem9BeXdROEduZGV5UTdETmFFOHdoMTQ?oc=5"
+        }
+      ],
+      "query": "koronare Herzerkrankung"
+    },
+    {
+      "id": "5f01e8872175",
+      "title": "Vier ungewöhnliche Anzeichen, die auf Herz- und Kreislaufprobleme hinweisen könnten - Gazeta Express",
+      "published": "2026-12-23T18:43:00+00:00",
+      "summary": "Vier ungewöhnliche Anzeichen, die auf Herz- und Kreislaufprobleme hinweisen könnten&nbsp;&nbsp;Gazeta Express",
+      "sources": [
+        {
+          "name": "Gazeta Express",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOE5VTGFNYVJUQXdRbF9kejFTQXZacWM5aVMzZ2R6Y2JFTEw2X0pqS3B6dVVVWjVPamhEVXNGQzA2UlREYlVDSUpxZUlKZ3ZRSUR6MVR4VEtnLUJ5emxGX3lfNzZUMU5vdGJEMWRPeE5iSzhKWGY0RFhENXNDOTRjNWwtUzFQUEt6dWZDeS1GX3o3a2lJVzJYbkFVOVFWYmc0WldpX0hYeHhRNld3a0lWZkpJLWRvUmpTcUtCMzJEOWZodktNMWc?oc=5"
+        }
+      ],
+      "query": "koronare Herzkrankheit"
+    },
+    {
+      "id": "facb0ec94b20",
+      "title": "Herzgesund durch die Festtage: Fünf Tipps der Deutschen Herzstiftung - food-monitor",
+      "published": "2026-12-23T17:16:00+00:00",
+      "summary": "Herzgesund durch die Festtage: Fünf Tipps der Deutschen Herzstiftung&nbsp;&nbsp;food-monitor",
+      "sources": [
+        {
+          "name": "food-monitor",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDBXT1lxNFBOZUhWVlR2YlVTaTZXTWJIbUg4R05CaE9XZksyV2lKd2ZBQjNsSWhEQ2wtR2xtZWNienJLTl8tNi1zY2MwektfQ0hSOGp2V2lSR2JNQ2lqTlB6S01Sd19hQ2lZMkhZZmFBX3FTLXJvSDBPNUxSSEUxSE1lT050alV0ZjVJXzk4NTlmbFRDWFBhUHlkYjlldjlRQ3lQTGhScUI?oc=5"
+        }
+      ],
+      "query": "koronare Herzkrankheit"
+    },
+    {
+      "id": "e2d346ae649a",
+      "title": "Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung",
+      "published": "2026-12-23T03:10:00+00:00",
+      "summary": "Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht?&nbsp;&nbsp;Ärzte Zeitung",
       "sources": [
         {
           "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzhuUXRiTVRSNkV3aFlCQUtLTHQtdkVfLVcwV2pCT25RZVA2ODRJQ3NvVGlwMkx0eUEyYVo2Wk9mR0RVN0FMdTFJVXdaVFVrY3lLSEYyUmJ3b2tnVmYzdnNRMm01QjdMTXVQa0kzSmVxbTBpQWhXN0hsRW4zU2pPZWlzTzZWaVhZLVFwaDk2YzAzd2lzWnNUTEJxbEw1NXdn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5"
         }
       ],
-      "query": "Karzinom"
+      "query": "koronare Herzkrankheit"
     },
     {
-      "id": "79a9d3a25642",
-      "title": "Ovarial-Karzinom: Taxol-Platin gilt nun als Standardtherapie - Deutsches Ärzteblatt",
-      "published": "2026-12-21T23:10:49+00:00",
-      "summary": "Ovarial-Karzinom: Taxol-Platin gilt nun als Standardtherapie&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "id": "ff1d91c49224",
+      "title": "Herzmuskelschwäche nach Infarkt: 1,3 Millionen Daten zeigen Genrisiko - AD HOC NEWS",
+      "published": "2026-12-22T20:39:48+00:00",
+      "summary": "Herzmuskelschwäche nach Infarkt: 1,3 Millionen Daten zeigen Genrisiko&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0Rzam8zbElZdXdWRnFOZXlPenRfd0xMZmotNUN5VEx3MHV1cDZRQ044Q3djNEVxNE9OcThiUFpRZG9GMjd6QUFaYWtVLV9VaGlWeTVJaUtlSExncU1oUjdjbWtoeVkyN0owM1NNdUc1bS1OdVNPX1RTMG1EYkxOb0hjZWRCVlZJdTRjdEdmMjRJRFk2TGhyVURaT2ZhOUM5NG1odkdkbmJxbmpKSzB3NnJodmszdWJGWXc?oc=5"
+        }
+      ],
+      "query": "koronare Herzkrankheit"
+    },
+    {
+      "id": "a8b2152b62d2",
+      "title": "Drei Mers-Fälle in China: Was die Krankheit ausmacht – und wie sie sich von Corona unterscheidet - Frankfurter Rundschau",
+      "published": "2026-12-22T12:22:59+00:00",
+      "summary": "Drei Mers-Fälle in China: Was die Krankheit ausmacht – und wie sie sich von Corona unterscheidet&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcG81ampBUGllc0JkNVJURGdBWnRDbVRtdFI0M0loWVdGbWZfbC1PYk1EVW1IRUZ5LXg0ZHBLbHVTUDA0VTZUbzdsS3hWSF8wTHJIb1laSW4yclliVTQ1M1BkWDVWWDVfYVlyZlJ5a3VpUHJybE9ob2EwSW95c0ZHeHA5NUstV0twMW1yancydk9lY29lNGpweUVDTWFIRXpxNGpINFBQVFlTelZTYXpvZ2VNaEJzbTZKcTRzdjRvZGZ3Yk1ZRFpJYmlFaHNFbDVjc0lRdnk5X3pGWjF3?oc=5"
+        }
+      ],
+      "query": "koronare Herzkrankheit"
+    },
+    {
+      "id": "d844553c23a5",
+      "title": "Infarkt zum Fest? Was das Herz zu Weihnachten schützt - News.at",
+      "published": "2026-12-22T06:12:00+00:00",
+      "summary": "Infarkt zum Fest? Was das Herz zu Weihnachten schützt&nbsp;&nbsp;News.at",
+      "sources": [
+        {
+          "name": "News.at",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamN4SkhPaExmSjEzR0lfcXFHcmdZOTR4RjZybDM0Ym5EdzRXYTJrMzBJTXRJWkRtSExjMXFCeHJ6c0hrS1hqQWl1VFdNWUwtV21jSzVGOHhkSUhUMGZYbnJkamU5SE80ZHR0Wk1KbUExYWtCSzVSamxKUzd1ejdvY1g3bWNRY1ZBWk04?oc=5"
+        }
+      ],
+      "query": "koronare Herzkrankheit"
+    },
+    {
+      "id": "98b745d19b33",
+      "title": "Fixkombinationen – - Deutsches Ärzteblatt",
+      "published": "2026-12-21T18:54:29+00:00",
+      "summary": "Fixkombinationen –&nbsp;&nbsp;Deutsches Ärzteblatt",
       "sources": [
         {
           "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3Y4Z014YVRLYnlJYkRrQldoRVcyWG5ENlpJNF9VWGVPZEdpUThDeXl3ZUotdGUwSXV3RkxvV2ZGYjlMVFZSQllNNWhFY2w1S2lqWXN1Y3hIeWlieHRSSEV6WlcxcFhEenU5V0dxZjJVYVBWTDdpbm53Z1VSOWhuT09obTd2VmR2OHNCSUpQODNCUTRxYllIVGFrcTY4T0dHckpFMm9QMzFoOG1LY3hQakZTbm0wVVVJYV9XWWUxel9wYnRfMzlFc3Z3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0ktT2RJa0U5RE15U2NmNVNYYXdnazNvc1lJNkVHZUlidVV2MmZQZW1CVEZSR0lIdlNNbGR2WUl2bWRtOXNPN2dJWTVKM2JfczVOVDZkTkMwV2J4TGRZdTdYMTNnTG9RV09RR0xfbjl2WGlhdy1EcHRyWktvUk5kRTRuaXZON2dBMHRJUUFMdGY?oc=5"
         }
       ],
-      "query": "Karzinom"
+      "query": "koronare Herzkrankheit"
     },
     {
-      "id": "9b373fe31595",
-      "title": "Coburger Radiomoderator: Wie Thomas Apfel sein Jahr mit Lungenkrebs meisterte - Neue Presse Coburg",
-      "published": "2026-12-21T08:00:00+00:00",
-      "summary": "Coburger Radiomoderator: Wie Thomas Apfel sein Jahr mit Lungenkrebs meisterte&nbsp;&nbsp;Neue Presse Coburg",
+      "id": "7ffc460d99b5",
+      "title": "„Christmas Holiday Effect“: Infarkt zum Fest? Was das Herz an Weihnachten schützt - Handelsblatt",
+      "published": "2026-12-21T11:57:08+00:00",
+      "summary": "„Christmas Holiday Effect“: Infarkt zum Fest? Was das Herz an Weihnachten schützt&nbsp;&nbsp;Handelsblatt",
       "sources": [
         {
-          "name": "Neue Presse Coburg",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQajVpWmhpVVZhVU1kaUIxYWdJak13NHltMUhfMFVyZVJLdFFwZmVwbTZ6N3hUaFFiaERxNFI3d2JLV0V6SFh2Y3VOLVVRNS1jdmpLVl9OREdpcWRTMllOUG42dDdIRHZ2VnhSV3BkUTg0Q042aUhEYkRRVm4xakdMR2dxN2VWdWtfT3V4NFB1Qll2RXBaWVdaZ1FZN1pub1VQMGxKTV9GVDRfTUF1RTZVbzZ6UEdPU3poV2lveVVvZ3d1R0FxZWtkcFVRcFQ0U2w0Z2NGYlBzeTlJaHlBNUEtOFh1NF8?oc=5"
+          "name": "Handelsblatt",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS2xjRE4zTWxYeG1RakJGUWxQa2hIWVM0NmRZX0pySmV2RWc0cGNjYnZRakQ1LTBvc3g3eTNpWGpscWg4U0xFOGJSczNIc1BOd2Z4aldIMnkzNXZIaW5LVlM4YURucHdyTkVuV1NGNHpXSFRwTkxOSHlBUjhyUGpXckc4ckdZM0M0ZURqWVREY2NRS1lfd0E5MlY1aFU0b0J5LUliWTJTNDdudDdPbkcxT09ZeWtxbnJicmtRVVV4THFMVS1vVnh6c2NDTXhUOE1XRHFoZQ?oc=5"
         }
       ],
-      "query": "Karzinom"
+      "query": "koronare Herzkrankheit"
     },
     {
-      "id": "fdd3e8df46eb",
-      "title": "Mammografie-Screening: Detektion von relevanten Brustkrebsformen - Deutsches Ärzteblatt",
-      "published": "2026-12-21T07:42:50+00:00",
-      "summary": "Mammografie-Screening: Detektion von relevanten Brustkrebsformen&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb3p1TjduTnhDczFQRmFybGpIdGRPOVlteGV4TjViX2dMbjYyWEZuSW9wVU4tTHVsNE9wdm1aX3Nfd2lmbUV6T3FNWWpwTTYyb0tUU0d3RjZlWGxkeS0xUFEyMjZnUEY2Ny03QzhZT0VqXy1SdWlNZktWc1h5S01ZYXVoZmd3d3BVQkx3dTRKMlg2ak9JdUhzUnhxN2dUQ09vVl83cWVLdnVneWRBS29PVUNMSlJkbUVnblV5aTJEeHQ3QVNxa3FNaU9sX0tyaGc?oc=5"
-        }
-      ],
-      "query": "Karzinom"
-    },
-    {
-      "id": "2a6d661c5242",
-      "title": "Magenkrebs: Was bringt Durvalumab zusätzlich zu FLOT? - Ärzte Zeitung",
-      "published": "2026-12-17T06:28:00+00:00",
-      "summary": "Magenkrebs: Was bringt Durvalumab zusätzlich zu FLOT?&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXlNSXJiRExOLUgwMFZiWFhsZkI2SUFhZGxGLVh2RjRxNUFYZDZ2MVkzeG1VS1JFS2JCd0JMODh1S19vQktaTzBJaGFGT2hRV21VOWRBX1ZNaFpzN2dJVHBZcTBjTTJIRDRvODlJdmRVbzNsZlZiNDI0bkxfN1RnaGdEYk1JUERJWlh4TXJra3BxQ3BwWGJPendDNnh5cjRXeHFmVDEzYw?oc=5"
-        }
-      ],
-      "query": "Karzinom"
-    },
-    {
-      "id": "820b3a1f7a7f",
-      "title": "Katze aus dem Tierheim: Vernachlässigter Kater Garfield findet sein Happy End - MOZ.de",
-      "published": "2026-12-23T10:00:00+00:00",
-      "summary": "Katze aus dem Tierheim: Vernachlässigter Kater Garfield findet sein Happy End&nbsp;&nbsp;MOZ.de",
-      "sources": [
-        {
-          "name": "MOZ.de",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPblp4N3R4LWlDNFN6UGMwcEV5a2NydVRUUGlTVWxMVmwzc09rYmtFa0R0V0FZWGI3cUlGR1ZDdkIzMEhvMFgyTW1FNmV2TkdfYmtrdS1EZHAtXzdSQ0FKU3FoMlEyNDdKSlZ6Sm04blJVRWhDU05pX1I0cWk2RVcyUGJETGktRTRuN1V4Y0k5YlBFZWExdmIzbDl5ZDN6UXJyUnNacjluNHBNUGdRLXljNUhRcEhzQUgyMFp1dWtPUE5hS19DX1FN?oc=5"
-        }
-      ],
-      "query": "Katzen-Aids"
-    },
-    {
-      "id": "7353c9a671e4",
-      "title": "„Klubbb3“-Star bei Silberhochzeit von Willem-Alexander und Máxima - Merkur.de",
-      "published": "2026-12-19T17:36:32+00:00",
-      "summary": "„Klubbb3“-Star bei Silberhochzeit von Willem-Alexander und Máxima&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVZCUGw0TU5nNEUyTnQwbzUxc1JhaHdrNEcwZ0dFQ2gyRVJSaE5DM2xpZV9qbVRwN2RoY3hnTWhDY3VDNjhHWFA2dUxIZlN4a1RNdzJxb3R4Q3RjX1Jqb3MwN0c2Z0lZVU5UdzN1WWcwS0p4dk9WQmNPZzhPRXljUW1ydWJWZ1JJd09JUWVjWjBSZUpyT3ZiNnVHcnRhWnRrc2labDA5VGZIbEpQaUE?oc=5"
-        }
-      ],
-      "query": "Kehlkopfentzündung"
-    },
-    {
-      "id": "67ecaec594de",
-      "title": "Anhaltende Heiserkeit: Ein Warnzeichen für Kehlkopfkrebs. - Vietnam.vn",
-      "published": "2026-12-17T09:18:31+00:00",
-      "summary": "Anhaltende Heiserkeit: Ein Warnzeichen für Kehlkopfkrebs.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b91ebe9594a5",
+      "title": "Passivrauchen: Eine stille Gesundheitsgefahr. - Vietnam.vn",
+      "published": "2026-12-17T14:13:06+00:00",
+      "summary": "Passivrauchen: Eine stille Gesundheitsgefahr.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSWZkYndCdE5ZeDV0TmRqSVVJTTFvamN1MTRRWDdhclNzZ3ZXR0VENzI1V0JSWnB0M1A1cGFRVTZDTjlpUk1Mb3EyTFVEbjgwMURuX3ZLZzFEeFIwc21Vbm5WRmRUd1FKM09tdFpjdzd0UFJYZjFWMTBwaG9aMWd3V0xYVHYtdWZH?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTGoyMDdpOFQ4VGdRTmRLNk1CbE85RVlMZnBKMlQ2TzRBNGpvQ2pvZE93QUF0ZEU1YmZfSTRPTTlJYV9PVGctS0pZV1k1bnlsTXY5MXc2aUtCRVZJOEJIbzRtTVRGWE9EVjhTYlNRRmxVbUJnOVpRRnNPendibHNpUEY4dw?oc=5"
         }
       ],
-      "query": "Kehlkopfentzündung"
+      "query": "koronare Herzkrankheit"
     },
     {
-      "id": "e1b2237da114",
-      "title": "Bamberg: Ein leuchtender Weihnachtskäfer für den kleinen Charlie - Fränkischer Tag",
-      "published": "2026-12-23T13:48:00+00:00",
-      "summary": "Bamberg: Ein leuchtender Weihnachtskäfer für den kleinen Charlie&nbsp;&nbsp;Fränkischer Tag",
+      "id": "35db8024877f",
+      "title": "Primärer Hyperparathyreoidismus: Nutzen der Parathyreoidektomie - esanum",
+      "published": "2026-12-19T09:07:36+00:00",
+      "summary": "Primärer Hyperparathyreoidismus: Nutzen der Parathyreoidektomie&nbsp;&nbsp;esanum",
       "sources": [
         {
-          "name": "Fränkischer Tag",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVJtdlM3UWR1WmozaUNUbllmU09XbEsxRUpFeklJOWk2S3gtamYzQ29Uc3RwcndmVkF6RGxYN1BCZWh4c3FyY3FJX2JIckZ3NURfNkJ2V3J0dGY5bU1WOGJpYzdWckdhb1djLVlNMlpnTWJsdl8zcnhnZGd6QW1tcFJuX1VlOU0yTUZpckwta3psVDVXeWRtMVAzX3hXNDhRZGk4OXZKLUd5cUZrZUxTM2JxYzdxQ01oLWpYWnV3?oc=5"
+          "name": "esanum",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU2hBdDc0R0FEUExkSGZFLUw4alFzRS1JUTFsT2kxTkFkQ3lLMXBOM2YzSHAxblM4ck1fOV9TaFpVRGdLSjNDNHVDVXY5SEJWLVBlaThzdV8yTmc4dVpwS2dldlR2bnVnSDlZZGp5bWZBXzRVMDU2LTRGNEFUZ3AtZ0Q3X0cwV0JBOVBHekQ0TF9ieU4zdHBMT1FOZ0RvSHdiRWFXd3VHT01ULWJkUmNPZmxGLUQ3OVhfWjZ4enR1NmxTRHBDWEowcE9fNERLb3lhOUNEMFJaYW5tWDZaNUM1V25ES0U1SFRYTmZ2blhQajRIbGJsQmVBSDJB?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "malignes Melanom"
     },
     {
-      "id": "b688f1bb9cb4",
-      "title": "Stiften statt Spenden: Stiftungen sind nicht nur für Reiche - WAZ",
-      "published": "2026-12-22T18:13:16+00:00",
-      "summary": "Stiften statt Spenden: Stiftungen sind nicht nur für Reiche&nbsp;&nbsp;WAZ",
+      "id": "8c73c4b7d5a8",
+      "title": "Moderna Aktie: Krebsmittel schlägt bei 45 % an! - Börse Express",
+      "published": "2026-12-20T02:47:08+00:00",
+      "summary": "Moderna Aktie: Krebsmittel schlägt bei 45 % an!&nbsp;&nbsp;Börse Express",
       "sources": [
         {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUm9SQ2RYXzNhQlhSRlg5eHVjYzBicnA2VXNUNVdVTUl3dDRTS0RMYTItQTZrbFdIM3IxU3FvTHpXaWZiemhGZHFva0RLUGFiekc3VGdfV0dQVXFVLTBLQnVsTjUwelR1UG5RVTdFalJtR3RSeTh3NUhGSkFEUVNzc042eE1DbXZuR1V1M21Ea3dOZVR0YnJHNXJLaDQ2OWpsVWgwSGI2U1pESDdSTkEyS0Y4Rl9QUGwyZWh6bzRYdl9IaWdHUlc3SmkyZjc?oc=5"
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0p0dHFXSU1SOE9CUkw3OEs2cGRCOU5kdTEwVDhaaDdfYVkwMExVWmtCU2VqUmRLbG1BazIwRFdONXZMaU1rM1JRRUk0NHZxd1FFZlNaR3ZHNmhSWExqTk9aR3VmV3VhR2pYNTBsZkZZU0paNEl4eXJEcGdzSDlPYnhaR09YaWZjNGJlTmo0eUo4NXM4T0ZFYXlrcnU?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "d168e88cf757",
-      "title": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz - Franken Fernsehen",
-      "published": "2026-12-20T16:16:47+00:00",
-      "summary": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz&nbsp;&nbsp;Franken Fernsehen",
+      "id": "c72ba783ee8d",
+      "title": "Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom - Frankfurter Rundschau",
+      "published": "2026-12-18T13:57:26+00:00",
+      "summary": "Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
-          "name": "Franken Fernsehen",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xdlBlU180NTJYWHFxN0xXV1Exb3p6VHZDUzRkNzNVdC0xa3dmWHVqZTUtYVoxSHlzdUdyX2duTDFBNkRibmRucVBjWFNldWNPa3pWRjNQWWlVam83TmMtT3BzTWdaYXRBdHZLenkyQUlybi0yUjB3bzJmcko?oc=5"
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "ee6a2e2eda8e",
-      "title": "Warnung: Es besteht die Gefahr einer lebenslangen Infektion mit Strongyloides-Würmern. - Vietnam.vn",
-      "published": "2026-12-21T07:17:45+00:00",
-      "summary": "Warnung: Es besteht die Gefahr einer lebenslangen Infektion mit Strongyloides-Würmern.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3397468ed23d",
+      "title": "Moderna Aktie: Sprung auf Fünf-Jahres-Hoch - AktienCheck.de",
+      "published": "2026-12-18T00:44:06+00:00",
+      "summary": "Moderna Aktie: Sprung auf Fünf-Jahres-Hoch&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzh2VUtmRjR0SlAzLU90WEh5SDEyTmh5NVduU2lXaUhIRXdQNjlpVnFXT1ZGM19GVm9mM3Rrcm9SRWVkQjgtaVNKNmlEbTdsU1h5YmxvX2JUQ1hmM2hSTTJvOXp1YkJOV3pLT2VSbkdqb2RyTVB5U2ZnY3NQeTYybjdtTjZDRHRFMFYyS0VwSmQtZw?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5TGhaUjlqQ0tZYjBsejdlZkxQMFliY3NrX1RUY2o3ZXdZOGNGX0h4bUh1NHNsZlcxZHNIdHo5TlNPVWstaWo5TXlMUXBLZkZYcjFxYlUxWlREZFlLRG9UaGhseXRHX20xaHRWMWJ6ZmRiLWJRWGZDZktzcHhiZw?oc=5"
         }
       ],
-      "query": "Koinfektion"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "bb318eaee4df",
-      "title": "Diese Wurmart vermehrt sich im Körper und kann lebenslang überleben. - Vietnam.vn",
-      "published": "2026-12-21T07:15:23+00:00",
-      "summary": "Diese Wurmart vermehrt sich im Körper und kann lebenslang überleben.&nbsp;&nbsp;Vietnam.vn",
+      "id": "48b298a504fb",
+      "title": "Moderna Aktie: Krebsvakzin zeigt erstes Signal auch jenseits von Hautkrebs - AD HOC NEWS",
+      "published": "2026-12-17T18:21:21+00:00",
+      "summary": "Moderna Aktie: Krebsvakzin zeigt erstes Signal auch jenseits von Hautkrebs&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDVXVDFPZlNlT0YxblE1S25FaFkyaDBPeEJ3d0hDajdNS2hxNUdPUFlsd0pyc1N6ODFfUlQyOWlrWE5oU2UteERQMjdyeVBiaWliVmZueUdSaGlZSWtwNXFIRFd1Ylp6czZVMS1EWlFpX2VlbUltSEV1SnhMV1NzX3ZwVkNveW4zRmxQWg?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVM4M3p0Rk1CUHIzQ1p2MXo5VS1JTVRtTWlRQ0Q3MWY4SGY0TzdzRFZxMHRIRDRXc2syUTVDSE5mMUNJOW0xVGtrYmhzTWF6aW9OSzZUZlZRbkZBUjRWcnlQQ01VTzM3Y19oZjJXVVZRNjl6ek00TjhURldsX0hxMEN6WGp1SWs3N1pBbGpYNDBMZGpvMVNrRzFYbmIzV2lSclpwbmpvRzQ1TUVoNzlfWWVNbUNiUUZjVlUtd1VQQmZzRFFVcFlRai1HUU9hSlQ0OFM4cDhfZloyUjlxbFE?oc=5"
         }
       ],
-      "query": "Koinfektion"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "83b35b99174d",
-      "title": "Kräutergarten: Brennnessel im TV Programm: 25.12. - 08:55 - BonGusto - HÖRZU",
-      "published": "2026-12-22T11:53:11+00:00",
-      "summary": "Kräutergarten: Brennnessel im TV Programm: 25.12. - 08:55 - BonGusto&nbsp;&nbsp;HÖRZU",
+      "id": "02b844240ee3",
+      "title": "Moderna Aktie: Blasenkrebs-Signal für Krebsvakzin - AktienCheck.de",
+      "published": "2026-12-17T15:43:06+00:00",
+      "summary": "Moderna Aktie: Blasenkrebs-Signal für Krebsvakzin&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "HÖRZU",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcmNKbHdnN2E1V2xQVVRPR3E1OFZROVhIM09oeVc2MjBTbFcxbXZZekVaT2prWVF6QW1ldEgwSGN4R0dVNjVGX0hUcmFzU1I3dWVhMW5IQzI0bUFMNVJuc0dVLVNLM1ROY3d2QmpTWTBoZXpFd0dUM2dsVXVOSkVRWQ?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkVIWkpQQWZWS2F2QUF1aks3NFY3YktONUZteUVCSWRKZ3FIWjg0bjVweHJuSjhwNFRTNjdqRUZCbXpsa1Fmekpxa3MxYU13NjVtMkotQ1hWcDJMUlItcHBaUnJlczNkMVpyQzA2OGFJblNiLTFuQ2QyY3gzbldwU05jd2NmYjg?oc=5"
         }
       ],
-      "query": "Krampfadern"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "a45ce8d0017f",
-      "title": "Replik - Militärkommandant Dialer schießt scharf zurück - Kronen Zeitung",
-      "published": "2026-12-19T17:55:00+00:00",
-      "summary": "Replik - Militärkommandant Dialer schießt scharf zurück&nbsp;&nbsp;Kronen Zeitung",
+      "id": "4b060bf0d2a6",
+      "title": "Moderna Aktie: Merck-Kombi nimmt die Blasenkrebs-Hürde - Börse Global",
+      "published": "2026-12-17T14:27:20+00:00",
+      "summary": "Moderna Aktie: Merck-Kombi nimmt die Blasenkrebs-Hürde&nbsp;&nbsp;Börse Global",
       "sources": [
         {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VOEZ0aHFMeURmTGVBdEcyTnZrdzZxTTJ5S3FrVmc2ejA4bTEzcE44R01id0ZaeFo3Q0cweDJYeTkyQQ?oc=5"
+          "name": "Börse Global",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNuRGVxMnFPcTdnbVlWamp3OVAxU25IY19oYkF4Tm9lSmx3aEJ0MmpVV3lZdVo5NkN6UkFLQzNjMnZWZFhsSFp6OERGWTJ1RUZnc05RSEVRWXk0VGczR253S0lFcThGbEFrclZPWkhCUTR1TllNY0N5LWpBdkxvNVVtb1lxSVRDYTdLV3h1elpPRWJp?oc=5"
         }
       ],
-      "query": "Krampfadern"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "3c7da61c241b",
-      "title": "Kompressionsstrümpfe Test 2026: Die besten Modelle im Vergleich - RTL.de",
-      "published": "2026-12-19T08:00:00+00:00",
-      "summary": "Kompressionsstrümpfe Test 2026: Die besten Modelle im Vergleich&nbsp;&nbsp;RTL.de",
+      "id": "feff8b167cbe",
+      "title": "Moderna Aktie: Krebsimpfstoff hievt den Kurs zweistellig - AktienCheck.de",
+      "published": "2026-12-17T13:53:40+00:00",
+      "summary": "Moderna Aktie: Krebsimpfstoff hievt den Kurs zweistellig&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "RTL.de",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2X0M3RTIyN2NPQjNOTFBGU0JTV2tHU09TSm1wbTU2N3haaUFDQ1hSQlVRbXZyU2JLUzZmRmJYdHp5OFRIV09Tdm53dFhUekQ5Wl9vQTVuWjFZRkl0S0NZeVEtZ2tIaU9ZV1BTZ3F1VWZRUQ?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUlJvQXhhLVpISjJnSDBDQndOYWNxOGc4VGdUZl8wdDdmb0FQVEs0cmJ6OXExOW45VExTeE5qZXExMU1QXzV2M05XSVFOYk5sMTdpeUpGLXdfTk9FS24yVmctTXlNN1NFRzJWRDFmSU1wRk9nazZjeG9DR3lIZWV1d1ZuMG4wYUNveTJmMkRnYjJOSXZJR1d3ZF9rRWpBOTlxcXpZSDQzaUJGX2dZ?oc=5"
         }
       ],
-      "query": "Krampfadern"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "d7777adaa9d4",
-      "title": "Test: Die besten Kompressions­strümpfe - FAZ",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Test: Die besten Kompressions­strümpfe&nbsp;&nbsp;FAZ",
+      "id": "ed501a8a2739",
+      "title": "Warum steigt die Moderna-Aktie am Donnerstag vorbörslich um 22 %? - TradingView",
+      "published": "2026-12-17T13:09:01+00:00",
+      "summary": "Warum steigt die Moderna-Aktie am Donnerstag vorbörslich um 22 %?&nbsp;&nbsp;TradingView",
       "sources": [
         {
-          "name": "FAZ",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkWE9XTGtrZnAxX2dQUmhLcFJ5WjdhX2J5by14VW5jUzdPY3cwX3AwbFVxcTNxNHE0VTBXNHI2ekFBOGdrbkwzRUdaamtYT09aRjZYSlhEV2RnY2RDb3ZFSEpvck9hc1FRY1lweUFrYzM0NGhzMUExWGtB?oc=5"
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0bGZoTTVXV1NOQVZEaFVfVjBmOFVneVBvbk5HSHMyOVhkeExvSGRwbnRwdmo1ZlRmbDQ3RElFbE42ZnBnQ1REV2NPRXJqV0dJdmhjSFdtVUdXU2ZieEk3akJMeEkwV3c?oc=5"
         }
       ],
-      "query": "Krampfadern"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "febefa67d73c",
-      "title": "Kida Ramadan: „Mein nächstes Ziel ist es, Bürgermeister von Berlin zu werden“ - Berliner Zeitung",
-      "published": "2026-12-17T07:00:00+00:00",
-      "summary": "Kida Ramadan: „Mein nächstes Ziel ist es, Bürgermeister von Berlin zu werden“&nbsp;&nbsp;Berliner Zeitung",
+      "id": "e200b3bb1c31",
+      "title": "Moderna: mRNA-Impfstoff gegen Blasenkrebs im Test 2026 - KarloBag.eu",
+      "published": "2026-12-17T12:33:53+00:00",
+      "summary": "Moderna: mRNA-Impfstoff gegen Blasenkrebs im Test 2026&nbsp;&nbsp;KarloBag.eu",
       "sources": [
         {
-          "name": "Berliner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2ZGYU8zQjNkT0VlNlhIQjlzS1hLMXZoUEZmN1NobDI2VUlyeVViVmdrcVlFRnZlOGF4VkpwbGFzV2pSTU9DOUJic2JfSzg4endjR29vXzlRc2VlNnNmWmlnUmwtdzBmcWtDZjRHTjhwNUtOUUVFNS1YcmV3aVh0dVV4eUJ6RjNWQllUYml2am1QdFE1Qm1vbmF3RDN4b1hGODZJeFlwUHZtTHNtbHlpVVdUYkJ3YUhjUllCOExLN1J3dw?oc=5"
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkNqaUthYkxwcjNpXzVvUWlBenNQVU1fS09rNzhTSjZ4djkxdnJmVEZYVXhDZUZjd0oteXFYSjNid3RrdndmdU5hamkydUNkTlBuU0xBUkc3elF6NEwwS0paaDNrWm8xNlpfSV91RkdIbWd6SXVwWDV3NTRJUzBMQUFXcG80dE9JN0NoWXhLSFJNVHZ4Tk5IdlJSRGk2a3hUc3JINjhwSXNaSWNsdnpjNEYtQUFBai01c3c?oc=5"
         }
       ],
-      "query": "Krampfadern"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "024e31a3de90",
-      "title": "Tageshoroskop Krebs für den 24.12.2026 - Siegener Zeitung",
-      "published": "2026-12-23T23:08:00+00:00",
-      "summary": "Tageshoroskop Krebs für den 24.12.2026&nbsp;&nbsp;Siegener Zeitung",
+      "id": "1a314d2fdb52",
+      "title": "Moderna Aktie: Zwischenanalyse beflügelt Krebsimpfstoff - Börse Express",
+      "published": "2026-12-17T12:23:08+00:00",
+      "summary": "Moderna Aktie: Zwischenanalyse beflügelt Krebsimpfstoff&nbsp;&nbsp;Börse Express",
       "sources": [
         {
-          "name": "Siegener Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFIzOFYzQWNkWERuN01SbVAtRnBTUzM1SFFWNE0xWWEwaVc0bHRsTzAyOG5GX0F4ek85WmFpRjFKaFpPLTJGelhJM1FETW9PLXZNdF9EbVdpbDlOd1Y1Mm1MZUFfUktzalZzSHJjRmc3QklVX0hxU0stTDFhdEtlRkhlaFl6cm54Yl91RGxvSzhBTkhEM3FodkJtMEoyRWg4T0NaV1RiZFdkSVVFSnJkRmRUY9IBzwFBVV95cUxQZWRyOERuclRYR3U2LWJYd19MVDVrSFplZExBb0FjU3lNdXhjdExhZmhqSkZXSlNsR0NsdUNPeDJqNEdCZGlITk16Z0t0VTlLRnlqbUxzTnk0djdobk5sQjlXNjBjRVVHNWZCdU1WZzhTT0U0U3RzeUVwT0J1VHBwTV9MRm43N1VyaDZxNTB4bEM5a3dHRjlTaHI4WWxiZXZPa2xoSVZqa0VLVGh0em5Dbm82VGlBbWstSWNsc005R2pqX0k1VGluLWU3VUVOd2M?oc=5"
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVF2WHpLMks1OTBHb09HWlpPRlcwYy11YTJxOWRLdUk4dzdLV2JNcWxLekNtUzVtWDMzdFpaNVVTYzFGdDdNa2pWX2VQcG9neUl6UWdNRUdXaDFKMWU2c0JQbmV2MldXM19qVWY1dWRZakxRNnpGX09NamdFQUwwZ0oyRHl6Z3BpVUFwNVY0bGw3SmRwRmtKblI5c21paWxoVHZXRDRPM296aEU?oc=5"
         }
       ],
-      "query": "Krebs"
+      "query": "muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "f887a560264f",
-      "title": "Abendschau - Kinder mit Krebs: Bescherung in traurigen Zeiten - hier anschauen - ARD Mediathek",
-      "published": "2026-12-23T22:10:13+00:00",
-      "summary": "Abendschau - Kinder mit Krebs: Bescherung in traurigen Zeiten - hier anschauen&nbsp;&nbsp;ARD Mediathek",
+      "id": "fc85e9aca5dd",
+      "title": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse - aktien.news",
+      "published": "2026-12-18T08:36:17+00:00",
+      "summary": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse&nbsp;&nbsp;aktien.news",
       "sources": [
         {
-          "name": "ARD Mediathek",
-          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNZzJNZXc1cDhpMXF1SnJrMi00X3UtekZxMFNvYmVCY3A5OFVwb2hySVRSUm1GSV9KYmZsQTZpaU1lM2tPZDZRY1p0VldiWXVnNEY2OVlTWWNVck92UjBUenJBNFJsLUVOaDZwT2xHV2tZN0N1SE05RW9ZNnJ5NlJYRFFCRXZ5TThVY1EzY1hreHZzOE91SWp3RE9iREZrY2JqVnBXQUZfempmVmM5RG1DZjZ2Szk3OTNBZ1pibVBFdGd6ZWVkbndhcUhpTUpTZklEWnRzMEFveDRidFdZdE5UNWM3XzU5WDVTZHdZNjlUbXZDODVIN3NMUDVRam1oQ19PWk5TY0pTVXNFNUFnOEMyX1MydkNILXhHdFdwenlRU2gyMk1HOGVXNUl1T2N1cmVy?oc=5"
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5"
         }
       ],
-      "query": "Krebs"
+      "query": "muskelinvasives Urothelkarzinom"
     },
     {
-      "id": "8255974c9fce",
-      "title": "Familienvater kämpft gegen Schicksalsschlag: Hunderte helfen Krebs-Patient aus Werther - Neue Westfälische",
-      "published": "2026-12-23T16:30:00+00:00",
-      "summary": "Familienvater kämpft gegen Schicksalsschlag: Hunderte helfen Krebs-Patient aus Werther&nbsp;&nbsp;Neue Westfälische",
+      "id": "85718b61e7da",
+      "title": "Relmada-Aktie steigt 10,5 Prozent nach IND-Einreichung für Blasenkrebsprogramm - aktien.news",
+      "published": "2026-12-24T08:04:13+00:00",
+      "summary": "Relmada-Aktie steigt 10,5 Prozent nach IND-Einreichung für Blasenkrebsprogramm&nbsp;&nbsp;aktien.news",
       "sources": [
         {
-          "name": "Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbVd4bDE0eXBYLTV0b3JaOWdVeDVZN0tNcE9JT3gydWxVNFJ2MktxTlc5cmFDTmgwUG1Oa2dGMUFvYXRKRk15V3NQX2kzS095MFBhSFI0eVhvdERvM3JrcGlIUS1fSndNYWtmUkdwVl9XS21adnpQUDFSaDE3cWRyS0FBNTBfLW84ZU5uSm5aMXhEWmtjNFU0SEhGVHlYRFVsbzZPaFFTQUoyQm1uVGJ3YXBfUUl3NTM1UlVWWnd0dU1oNTZHaVNVdTllalRIalZ5TU5kWjhDTnNTSkZKclhuVVAxaw?oc=5"
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0Q4b1FoNGtFT1Y4LTJBRURxazc1X09NZUdSQ3pwa3dXLUdySGpUOGlVZWI4cWRLREJOZEt4SmFOR0dEYm1wX1dhRTRRNEZ2VmVhb3hseERDb3dzcl9nVVJuWVBhbEVZUWZYVnpHeDRXZ3ZqZ0hRMF9uN2plZEx5Nnc2QXZkME9OY1BPTmNNdVBOVmZsTXJja3J3N0Vha2RKS2Jn?oc=5"
         }
       ],
-      "query": "Krebs"
+      "query": "nicht-muskelinvasiver Blasenkrebs"
     },
     {
-      "id": "015f34eb990a",
-      "title": "Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden - Merkur.de",
-      "published": "2026-12-23T15:34:40+00:00",
-      "summary": "Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden&nbsp;&nbsp;Merkur.de",
+      "id": "4e4319a830e2",
+      "title": "Wie floh Kaan H. aus der Forensik in Bremen-Ost? Bericht: über ein Bürofenster aufs Dach - Nacionale",
+      "published": "2026-12-22T15:23:13+00:00",
+      "summary": "Wie floh Kaan H. aus der Forensik in Bremen-Ost? Bericht: über ein Bürofenster aufs Dach&nbsp;&nbsp;Nacionale",
       "sources": [
         {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5"
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVpZMkpILUR0VTdhSXJpMlNMRjc5VzhCd0pOcUhPQ0R4R2NWZDF5M1I3cFdyZ3I4MXRMTXlXaVU2Tm1CcnNRZDN4aG9PYU92S25YRENqdl9fWmI3TEdLTl9idGlQNGh5Y1FlTU1GQTdPclJyQTBpVzJ5RkdYNmUtUFlmWHRMYkFlU2ZVMVYwMFEzcThRZjk1aERpdGg4Y1N6YVVzSXVsZ2NwVDdUcG9KQw?oc=5"
         }
       ],
-      "query": "Krebs"
-    },
-    {
-      "id": "4f93b310645b",
-      "title": "Erst Krebs, jetzt ME/CFS: Sportlerin aus dem Kreis Gütersloh kämpft gegen Schicksalsschläge - Neue Westfälische",
-      "published": "2026-12-23T15:01:18+00:00",
-      "summary": "Erst Krebs, jetzt ME/CFS: Sportlerin aus dem Kreis Gütersloh kämpft gegen Schicksalsschläge&nbsp;&nbsp;Neue Westfälische",
-      "sources": [
-        {
-          "name": "Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOZkg2eVQ4VUxSVmdxRkNMQU1xZ09WV3JpNmtGVTRhMDFBV0NEclZhOU5qRVVTMFpzVDNwYzV3Nk1XLXRXR1RCUk9nTlNPM3FJZmpJY2ZFaWRuRldNUGRJYm1RamllLTluanNqWklnSTNQWTVxS3lHVDdZT0JQNVdHeXRJRjAyMTltaGVRbHlhSWNPNHJ0SmRPRTdELVlEaEVZN2VOQmJ2eXRqNHI0RFpOZ0ViV1ZrWTAxNFJob0N6VlJaaFFITFBHZkR5NllCMV8tTzJHckJvcVExNUpFT0J3eTM5Y3NiU3U4dG9XYjdNVGx0UDZzREUtX0dWWlJ5X0pXRDNQTU5iby1ub2RuTlZRSGhlUTl6QQ?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "19afc197fdfb",
-      "title": "Tageshoroskop Krebs für den 23.12.2026 - Siegener Zeitung",
-      "published": "2026-12-23T14:27:39+00:00",
-      "summary": "Tageshoroskop Krebs für den 23.12.2026&nbsp;&nbsp;Siegener Zeitung",
-      "sources": [
-        {
-          "name": "Siegener Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmtHalU1OUQ5UDNnM2NDQ0J5OTZCRVdIMlVQMWRNc2ExOUZrOHAzaG9ab0Zfb1Z0RkFiSmQzTmR6STdJUnFHNk1ZUDBLT0ZYR3ZMdmh0OVROdFBZLVJGNUVmRzE2M1haUDBTSjQ1WU55Zm9BOUhLZWg5c2tzZHJXa2VWZmxZSFVZdmx4WTktRUp3ampXWU9XU0xtdEJKYV91SEZJaTZBQ1d3eGRvOE5LXzFiTdIBzwFBVV95cUxOLWlyXzJsX1NBS2lBSmhjQldxaDdZWGVjZ2N4ckx3dENRUkxQVFZPOW9RTnlxUWVHYUVhdEhqUkw1UFBuUUhydlItY3I2NE56QlozeGswZ0pDTWp0WDJBd0VvbzNhNmM4d0xiWkdzUHYzbkFraVF1dEhJVkFzQ0FlYkVXdWtSYy0xeU15ZU5TQmxYLUtPa0VnSFhYbW9LRVVld2IzUkVwMy05SzdSWXQ5OWVSYUxZeFpfOFRWN1lGTlo4MGl1dmRYb0hxYlphUFU?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "66cc3891fd6a",
-      "title": "Verstärkung im Kampf gegen Krebs: Kreiskliniken holen Spezialisten aus München - Ludwigsburger Kreiszeitung",
-      "published": "2026-12-23T14:05:00+00:00",
-      "summary": "Verstärkung im Kampf gegen Krebs: Kreiskliniken holen Spezialisten aus München&nbsp;&nbsp;Ludwigsburger Kreiszeitung",
-      "sources": [
-        {
-          "name": "Ludwigsburger Kreiszeitung",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWFpbkVFSmNSZXZsbS1qc3Z0ZnVLSmc2aXF4QXRPdzVDY3lSOXBoTUk3NDY1NmJpSEcxaGtnVWdfZkNnMGkwUC04MXBnUk5JVmY2bHE1QWhOUG9Jamk5bjVMd2RIMnl3dHRlM1JzbFZOa25reWdLT0tyWDROT1gtdWVLdWtkeVB6emliZ096c0R3TFV6U1dOMS1rNWVqSENzOWxrSmZvSmhvNmxNNGZlVlhXNGZSRE45TVhVSUJaY3VlQlE2dWdDVUMyZWZGSGE2Qk5pMWZDRVZ5dFpuN242X0ZpaVJtSVl0SDNR?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "c99b49d00fd8",
-      "title": "Patrice Aminati über Krebs: „Ich hatte das Glück, an einer Studie teilzunehmen“ - Berliner Morgenpost",
-      "published": "2026-12-23T13:42:02+00:00",
-      "summary": "Patrice Aminati über Krebs: „Ich hatte das Glück, an einer Studie teilzunehmen“&nbsp;&nbsp;Berliner Morgenpost",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEp0OElkX1NTUWw3czRIVEpFVnR4VkFZekdRVXA0U0M2cE9TajJ6aUkwZElXOEFpVXp4dWl5TG5fQXg2Vk0yYzVOeG5pcF9pUjJHc0RkQTZBUFJ6Yl9xM0dOQ3hoLVpXcG5nSDlrWjBod09wNDhLUElmTHNVV2h6anhCWllmdDEyUlhoVGVkRlFuaTJKOWlOeVpVOHRCTUNkSFlsWFdjQ3ZSR0tBUUdUU00wbVk5WldkcGY5UmFDS05pLUxhZkZoekpycEZKZDA?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "1358a6a617b0",
-      "title": "Krebs-Horoskop verrät: Darum blüht das Sternzeichen als Ehrenamtler auf - HNA",
-      "published": "2026-12-23T12:48:35+00:00",
-      "summary": "Krebs-Horoskop verrät: Darum blüht das Sternzeichen als Ehrenamtler auf&nbsp;&nbsp;HNA",
-      "sources": [
-        {
-          "name": "HNA",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEs4YnhwQzJKbFk5OU80YUZ0RTNyeUI1MlFyUkNES3RNLU4xdjJNZ0hWdjIzbHlaSTE0WWNoUTZITlhYSDJpbVk5MUxKQktveGZFenk1VlZFb0hoT01Kci1xRjZvaXVHVXIzT19uUmVYT3EzQlFKRk9iazRJWnNKV3V4ZGlpVll5NGkwQU9aa19qcmF0NHRrWg?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "1fb60877c5ef",
-      "title": "Gesundes Baby trotz Brustkrebs-Behandlung – „Das ist ein doppeltes Wunder“ - RP Online",
-      "published": "2026-12-23T11:37:00+00:00",
-      "summary": "Gesundes Baby trotz Brustkrebs-Behandlung – „Das ist ein doppeltes Wunder“&nbsp;&nbsp;RP Online",
-      "sources": [
-        {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbVhHTHBoamM3NG9qODNiZGUyelplOVdWN042akgyUVBHV25LQXNBNG5LQjBkZHJ2a0JTNFVaMkRPaDZVLWs2Ri1FdFlzSFNBT0w1eUpJb1hhcldRaDNVMEZtWjNEekhKcVBwNDVDNmszOThTMXRYODVyMFN3aG8xUHAxQngycWJxNEpRQWYzRFctS0M1Z05uSEVHYktiTlhPSVN3TGlZR1ljSnpNWEpRenVTTjV5azY5ZTB3SkJiZG1tQmRpSmhIRGZvNHdCeVZ0NXYwTnRiRzNhT2VOcUFzTVIzRVNBeWFFTjRoMHRtX19VaXJRQzR3?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "dcab0cc432fc",
-      "title": "Achten Sie bei extrem kaltem Wetter besonders auf Autoimmunerkrankungen und chronische Allergien. - Vietnam.vn",
-      "published": "2026-12-23T23:55:13+00:00",
-      "summary": "Achten Sie bei extrem kaltem Wetter besonders auf Autoimmunerkrankungen und chronische Allergien.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcU9HMGlrZGZJeXFWZ3M4WTk3T1c5aE11Vkd6UmhHWkw1UFBwZkZwb2pkeVhRNTR0YjBJbzREWlAzbW9VY2lJRjRqWEVDQWlDOUwwMTJlT1ZyMDRpOHdnU1ltcG1WOC1xSTBGZURUaGYzSlBvelZTQzdSb2NPYUFEc01sUm5nNmth?oc=5"
-        }
-      ],
-      "query": "Kälteurtikaria"
-    },
-    {
-      "id": "ce78f0a53791",
-      "title": "Extreme Kälte kann bei Menschen mit Autoimmunerkrankungen zu Akronekrose der Extremitäten und anaphylaktischem Schock führen. - Vietnam.vn",
-      "published": "2026-12-23T13:20:27+00:00",
-      "summary": "Extreme Kälte kann bei Menschen mit Autoimmunerkrankungen zu Akronekrose der Extremitäten und anaphylaktischem Schock führen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0FTd19UWlJVM1F2Ry1oLXBvOHJ6S3NtUEZyYjNGUGRuVkFMUGo3blYtbXI2OGkxN0RoSjNHQlNGYTlUSGJVU2dSaWw1UDZPOWJrcndVY09QSjcwdF9MUFFxQm1LMXNwbTFlaF92dW83RTJTbE04V2hjaTg0bHp5MEFBa3RJbVJoRHM5UkF2RUF5THdpNlhtWlBTNlQ4dw?oc=5"
-        }
-      ],
-      "query": "Kälteurtikaria"
+      "query": "paranoide Persönlichkeitsstörung"
     }
   ]
 }

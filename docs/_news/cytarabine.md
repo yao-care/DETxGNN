@@ -483,6 +483,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZk
 
 ---
 
+### [Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „kleinzelligem Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
+
+---
+
 ### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
 
 2026-12-17 <span class="news-indication-tag">Krebs</span>
@@ -530,16 +540,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOT
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „kleinzelligem Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
 
 Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHZvZHZLTkFocnlTTnhoOVkwdFI3WUZBOExuWWdwMTRIb1diVXc1OVpTVGJwZVpMM0REVVlKaV9ZZ0FTR25RcVJrR0JHVHZPUGhMM1ZtZzUyUnBoOXc4QXMtNUp1Zk5hczk0eXhmMzdjRVlJc3lRY1h3bllaU0ZGRjAzTFN0aWNQcnlR?oc=5)
-
----
-
-### [Doskozils Krebs: Tumor offenbar binnen drei Monaten aggressiver geworden](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „kleinzelligem Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
-
-Quelle: [exxpress](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5)
 
 ---
 

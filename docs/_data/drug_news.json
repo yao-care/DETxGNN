@@ -56,12 +56,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Nachrichten zu Aliskiren",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/alpelisib/": [
@@ -80,12 +80,12 @@
     {
       "url": "/news/ambrisentan/",
       "title": "Nachrichten zu Ambrisentan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -109,7 +109,7 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nachrichten zu Amlodipine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -118,8 +118,8 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/anakinra/": [
@@ -227,7 +227,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
@@ -241,25 +241,25 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Nachrichten zu Bosentan",
-      "count": 8
+      "count": 9
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
       "count": 4
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1204,12 +1204,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Nachrichten zu Iloprost",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1298,12 +1298,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Nachrichten zu Irbesartan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/iron/": [
@@ -2503,12 +2503,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Nachrichten zu Sotatercept",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     },
     {
       "url": "/news/transitional-cell-carcinoma/",
@@ -2544,12 +2544,12 @@
     {
       "url": "/news/tadalafil/",
       "title": "Nachrichten zu Tadalafil",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/tasimelteon/": [
@@ -2580,7 +2580,7 @@
     {
       "url": "/news/telmisartan/",
       "title": "Nachrichten zu Telmisartan",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -2589,8 +2589,8 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/teprotumumab/": [
@@ -2725,7 +2725,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/glaucoma/",
@@ -2734,8 +2734,8 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -2747,12 +2747,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Nachrichten zu Treprostinil",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2832,7 +2832,7 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/heart-disease/",
@@ -2841,8 +2841,8 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nachrichten zu Bluthochdruck (hypertension)",
-      "count": 3
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/vandetanib/": [
