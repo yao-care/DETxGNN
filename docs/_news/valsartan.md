@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Valsartan?">
-<strong>Valsartan</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Valsartan</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Valsartan mit den 
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (21)
+## Verwandte Nachrichten (22)
 
 ### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
 
@@ -67,6 +67,16 @@ Quelle: [Scinexx](https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBzLUFjY
 <span class="news-basis">Bezug: “Herzerkrankung” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcjcxZGdMZGtSWEQ3MGl4eU4zaUpFakN1bXJ5ZVZEdDFJVjFVRzRFN1lwOFJqa1VJbWgyN0dDdHYyTEtscWpWZlgxVmJVM01SQ2VRWDdTa0NtMENGYmFIaHJVQ24wWldZU1IzZXM3MnZ4LWpOYWlzU2pDLS0tOXloRHE4TDJya3RpdmtUT0RYOVp0TDZINWk4UE84QmVKdF92aHZoT1BMZFNqT25OZzBpUDNwSXI0R2ZpdmFaeVhaSWVzd1BjOUhmQg?oc=5)
+
+---
+
+### [Natürlich stark: die Therapie der Natur-Docs gegen Bluthochdruck, Schmerzen und Stress](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEY0dzM2T09VWnUtRGc1eUtjYzZiT3FjTHk1ZDlONHRLeVNUQ2pjYU9kazIwQ2YxNmh2MklrMUZTVFY5QWduNTN1N0xFdFhjUWZvRzlPQUx1NHhGdUI0MV9TdE1uTHhrUWk0V3dSWW1sWC1sVnI4UVpwUHIzTUdsRlFrYW45MHV1MDEwNUNjdTNJUUEwdG5xNHVzUTBUT255bG5BQUF1LWRDOHVralVoWHBsc3NJUFR2Y1BpRkRFWGx1UG11S0JMUFAwWm5uOFg0VE5URWg1amJjY19oblBrNURB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Bezug: “Bluthochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [tele.at](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEY0dzM2T09VWnUtRGc1eUtjYzZiT3FjTHk1ZDlONHRLeVNUQ2pjYU9kazIwQ2YxNmh2MklrMUZTVFY5QWduNTN1N0xFdFhjUWZvRzlPQUx1NHhGdUI0MV9TdE1uTHhrUWk0V3dSWW1sWC1sVnI4UVpwUHIzTUdsRlFrYW45MHV1MDEwNUNjdTNJUUEwdG5xNHVzUTBUT255bG5BQUF1LWRDOHVralVoWHBsc3NJUFR2Y1BpRkRFWGx1UG11S0JMUFAwWm5uOFg0VE5URWg1amJjY19oblBrNURB?oc=5)
 
 ---
 

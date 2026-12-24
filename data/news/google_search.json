@@ -1,447 +1,668 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-24T11:55:26.501171+00:00",
-  "count": 29,
+  "fetched_at": "2026-12-24T19:13:34.078718+00:00",
+  "count": 46,
   "queries": [
-    "kindlicher Lupus",
-    "klarzelliges Nierenzellkarzinom",
-    "klassischem Stiff-Person-Syndrom",
-    "kleinzelligem Lungenkarzinom",
-    "kleinzelliger Lungenkrebs",
-    "kleinzelliges Lungenkarzinom",
-    "kongenitale ichthyosiforme Erythrodermie",
-    "koronare Herzerkrankung",
-    "koronare Herzkrankheit",
-    "kreisrunder Haarausfall",
-    "lumbale Spinalkanalstenose",
-    "maligne Nephrosklerose",
-    "malignes Glaukom",
-    "malignes Melanom",
-    "mediane Halszyste",
-    "megaloblastic anemia",
-    "mitral valve prolapse",
-    "monoklonale Gammopathie",
-    "multifokale Choroiditis",
-    "muskelinvasiver Blasenkrebs",
-    "muskelinvasives Urothelkarzinom",
-    "mutierte CLL",
-    "myofasziales Schmerzsyndrom",
-    "neonatale Hämochromatose",
-    "nephrogenem Syndrom der inadäquaten Antidiurese",
-    "nephrogener Diabetes insipidus",
-    "nephrotisches Syndrom",
-    "neurotrophe Keratopathie",
-    "nicht-muskelinvasiver Blasenkrebs",
-    "niedriggradiges fibromyxoides Sarkom",
-    "oberflächlicher Blasenkrebs",
-    "obsolete hypertelorism",
-    "obsolete hyperuricemia",
-    "obsolete neurogenic bladder",
-    "odontogene Zyste",
-    "orale Candidose",
-    "papilläre Konjunktivitis",
-    "paranasal sinus neoplasm",
-    "paranoide Persönlichkeitsstörung",
-    "peptisches Ulkus",
-    "periodische Lähmung",
-    "persistierende fetale Zirkulation",
-    "persistierende pulmonale Hypertonie des Neugeborenen",
-    "phobische Störung",
-    "phototoxische Dermatitis",
-    "phototoxische Reaktion",
-    "postinfektiöse Vaskulitis",
-    "postinfektiöses Syndrom",
-    "posturales Tachykardiesyndrom",
-    "posturales orthostatisches Tachykardiesyndrom",
-    "primäre Amyloidose",
-    "primäre Hyperoxalurie",
-    "primärem kutanem B-Zell-Lymphom",
-    "primäres pulmonales Lymphom",
-    "pulmonalem Blastom",
-    "reifer Star",
-    "renaler Diabetes insipidus",
-    "rhabdomyosarcoma",
-    "schubförmige MS",
-    "schwangerschaftsassoziierte Osteoporose"
+    "Lymphangiektasie",
+    "Lymphangioleiomyomatose",
+    "Lymphangiomyom",
+    "Lymphosarkom",
+    "Lysosomale Speicherkrankheit mit Skelettbeteiligung",
+    "MALS",
+    "MEN-Syndrom",
+    "MGUS",
+    "MPS I",
+    "Magenadenokarzinom und proximale Polyposis des Magens",
+    "Magengeschwür",
+    "Magenlähmung",
+    "Malan-Syndrom",
+    "Malaria tropica",
+    "Maligne hypertensive Nierenerkrankung",
+    "Mammakarzinom der Frau",
+    "Manische bipolare affektive Störung",
+    "Mantelzell-Lymphom",
+    "Mantelzelllymphom",
+    "Marcothrombozytopenie mit Mitralklappeninsuffizienz",
+    "May-Thurner-Syndrom",
+    "Mediasklerose",
+    "Medikamenteninduzierte Osteoporose",
+    "Medulloblastom mit ausgeprägter Nodularität",
+    "Megaloblastenanämie",
+    "Megaloblastäre Anämie",
+    "Melanom",
+    "Meningokokken",
+    "Meningokokken-Erkrankung",
+    "Meningokokken-Infektion",
+    "Meningokokken-Meningitis",
+    "Meningokokken-Sepsis",
+    "Meningokokkensepsis",
+    "Mesenchymom",
+    "Metachromatische Leukodystrophie",
+    "Methämoglobinreduktase-Mangel",
+    "Methämoglobinämie",
+    "Migräne",
+    "Migräne mit Hirnstammaura",
+    "Miller-Dieker-Syndrom",
+    "Mitralklappenerkrankung",
+    "Mittelohrpolyp",
+    "Mondscheinkrankheit",
+    "Mononukleose",
+    "Monosomie X",
+    "Monozytenleukämie",
+    "Morbus Bechterew",
+    "Morbus Gaucher",
+    "Morbus Hodgkin",
+    "Morbus Hurler",
+    "Morbus Krabbe",
+    "Morbus Kümmell",
+    "Morbus Paget",
+    "Morbus Raynaud",
+    "Morbus Werlhof",
+    "Morbus haemolyticus neonatorum",
+    "Morbus haemorrhagicus neonatorum",
+    "Morbus von Gierke",
+    "Mosaik-Turner-Syndrom",
+    "Moschcowitz-Syndrom"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "960d5ed4fdbb",
-      "title": "Frühes NSCLC: Wie gut kann die Bestrahlung mit der Operation mithalten? - Ärzte Zeitung",
-      "published": "2026-12-22T12:46:00+00:00",
-      "summary": "Frühes NSCLC: Wie gut kann die Bestrahlung mit der Operation mithalten?&nbsp;&nbsp;Ärzte Zeitung",
+      "id": "4018dd2ac643",
+      "title": "Ab 2027 ohne Umsteigen über den Brenner - Unsertirol24",
+      "published": "2026-12-23T11:47:00+00:00",
+      "summary": "Ab 2027 ohne Umsteigen über den Brenner&nbsp;&nbsp;Unsertirol24",
       "sources": [
         {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0ZaVU5pR0JCcGtSQkM5NnJhMlE0TjBTVG05cFlfNEg1dWFvMWlwYXdYWGc0bHdaQURoSWZxcmw3UHpmWFA1aGMzYzluQ1JIWHoxdFA1TFh6cnRBTTdIcUE2Q19SUzgyQVdnWUphMDNpamZlUFhVUkw4cEJKNXdoLTJMOERYcDQzT3JXVW9odkdCcjgyNHEtNWwtSnQ5OHMzUnZWcGxDbWlocXVTR3FwNmxkbWFmM3E4d3JZ?oc=5"
+          "name": "Unsertirol24",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXV5ODNyd2tCZE8wcVRoMjdpS25OblRmLUZtRUdWdlVGZEIyLXZjbzdtM2ZnWUdjZHQ5QVpXY3R1RDhsSENuOVJFaUNvMmlzbzJtNXFUVTFLeWdsOFZhSHhhOVlXSWNST2pxYy1lb0VheHEwZDFIMnBuUUpxbTZSdmdVZjBPVENs?oc=5"
         }
       ],
-      "query": "kleinzelligem Lungenkarzinom"
+      "query": "MALS"
     },
     {
-      "id": "1c3d19a10ba9",
-      "title": "Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900 - Investing.com Deutsch",
-      "published": "2026-12-17T22:42:00+00:00",
-      "summary": "Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "2434219bd4b3",
+      "title": "Wetter Mals: 14-Tage-Trend & Regenradar - wetter.net",
+      "published": "2026-12-20T09:26:37+00:00",
+      "summary": "Wetter Mals: 14-Tage-Trend & Regenradar&nbsp;&nbsp;wetter.net",
       "sources": [
         {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5"
+          "name": "wetter.net",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5"
         }
       ],
-      "query": "kleinzelligem Lungenkarzinom"
+      "query": "MALS"
     },
     {
-      "id": "f7e10e2acc65",
-      "title": "Glück trotz langer Leidensgeschichte - nnz-online",
-      "published": "2026-12-23T21:00:00+00:00",
-      "summary": "Glück trotz langer Leidensgeschichte&nbsp;&nbsp;nnz-online",
+      "id": "45c8f722aaaa",
+      "title": "Valletta FC - Transfermarkt",
+      "published": "2026-12-19T09:20:01+00:00",
+      "summary": "Valletta FC&nbsp;&nbsp;Transfermarkt",
       "sources": [
         {
-          "name": "nnz-online",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjYWJSNXBqNmVYVzB5d05TSGhuMzQyXy1DN29OUmQwZEVwdW1SMU1BY3R0djU0QW9QQ2RSVFZHeFNDYjYzRlptMjA2cWdnYm1FbWZhVjZTVWlXMklycXBVNzZSQQ?oc=5"
+          "name": "Transfermarkt",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFJFVWp0UlBRVmZKNkZvd2d5aDVoaXA1clctdlBVZEJCckxBZUhreGhzZUxoVUgzdnc1cEM3OS12T0R5WEE0NDVpb3NUNnpEd1dTX0dxWkFBLUdSaDdVWG1WUHhOcl9kazlabnl2VlprQ1lPSTNiQlJ3OURHSHJHeDhhOW5vZEdnMlZUeExWbjU5eFk3MUE?oc=5"
         }
       ],
-      "query": "koronare Herzerkrankung"
+      "query": "MALS"
     },
     {
-      "id": "4886c2f7f5d5",
-      "title": "KHK plus Depression: Psychologische Online-Intervention verspricht Hilfe - springermedizin.de",
-      "published": "2026-12-22T15:18:18+00:00",
-      "summary": "KHK plus Depression: Psychologische Online-Intervention verspricht Hilfe&nbsp;&nbsp;springermedizin.de",
+      "id": "ff9226f3f255",
+      "title": "„Person aus dem HSK an Malaria erkrankt“: Kreis bestätigt den Infektions-Fall - Westfalenpost",
+      "published": "2026-12-23T11:44:01+00:00",
+      "summary": "„Person aus dem HSK an Malaria erkrankt“: Kreis bestätigt den Infektions-Fall&nbsp;&nbsp;Westfalenpost",
       "sources": [
         {
-          "name": "springermedizin.de",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdkpsbktvVGdGWjFYaExMQzE1NGZ5S0NrNl9HaEo4VElwcVdVUldiU2s2RzU1bEU3OHY0YTVnSmpiLWhEM3dmRkotN1RBdmxzZlh6MzFEZ3dSM0FpLW5ndXFXVTdMN2pCaFBvaEJQQk15UVJqZFpocUNyVFNoTzh0bkkwWGtyQVlqZmJJcUpZNmJ1M1pRTGk5dm5VcFdjY0xETWNYQ1dRbjU2TU5HQ195Wm1fZ0xEcnptRzMtbDI0OGhiMmtaWGpYLU5ZWmN1Umx6elNEY0YzZlpWVFJTZ0M2enduclJqN3FNeWx2MGJn?oc=5"
+          "name": "Westfalenpost",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTAtR2NEN2RFY3h6ZVlEQ1pXQlVSSGd0Z1Rkd204aHpwYk5lSmpCVVQ3RGxmRlNGRG95VEhMcncxNXpFNHE2Z2dYQmxSUi1SWFVsRE80NkZEVGtQTFo0S2dfX3BJaTFNZ0Z2alhYMHFOa2xWVWtCTEx6Nk02cTRCZ3F1bHoxczBxdmhqdXVaV3pZQ1hDN1VEVGJnOVJYNWpSbzhhVmQ2SHlZVEduWnhwTjZNZmg3aDBvOVhXTTNudV9CbVl1?oc=5"
         }
       ],
-      "query": "koronare Herzerkrankung"
+      "query": "Malaria tropica"
     },
     {
-      "id": "7f74bba63934",
-      "title": "„Mein Rat als Herzchirurgin: Lassen Sie sich vor einer Krebstherapie auf Herzrisiken untersuchen“ - WELT",
-      "published": "2026-12-22T11:46:10+00:00",
-      "summary": "„Mein Rat als Herzchirurgin: Lassen Sie sich vor einer Krebstherapie auf Herzrisiken untersuchen“&nbsp;&nbsp;WELT",
-      "sources": [
-        {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPenpVbXRoUzBYUllrNUwtTjFiVmoybkRiekxELU9uT0h5QU1FMlhPcGtFUWFGOEZtVlNhLUVITTY4NDRsYWYxU0pfWndVTFB0RjczeW9fXzlydnpGRm1rSE9LWnR1VXFfM2hROE80ZTVTMDk2ZmsyVTBHaFNCNjdFYmhjbXRrc0dLeXNnbk1ldXRwSW1Gak4tOHdrVWRhR2ZIQUFONlJTaVd6MHpILUpsTUJNLVJzWXRwa2FsYTJ5VXRqMHZmUVBYSUJZWHExTG04ZnJnN3hXc1FhWnlBVnkxaDhkQWRNY1Z2eWFkWTZLajBtejRqZjBR?oc=5"
-        }
-      ],
-      "query": "koronare Herzerkrankung"
-    },
-    {
-      "id": "0b78d08a4e09",
-      "title": "Herzinfarkt: Warum das Risiko ausgerechnet an Weihnachten steigt - Frankfurter Rundschau",
-      "published": "2026-12-18T11:26:00+00:00",
-      "summary": "Herzinfarkt: Warum das Risiko ausgerechnet an Weihnachten steigt&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdms3bE1GLUJHRXRZMkFCMnVFRUFLNS15U01VX2tqY21KWnZ6NFJtRnZ6WlVfUngyU25OVmRiUkNYTFlET0oxTWFyN3hlZEk2dE02LW91bU9FSEJFTFBrd1N4T2praXBOYjdCV01KajBlbGl0UWJpM0lOeHduaW1pT3R5WktONDhvb3J2cmN1RFBPem9BeXdROEduZGV5UTdETmFFOHdoMTQ?oc=5"
-        }
-      ],
-      "query": "koronare Herzerkrankung"
-    },
-    {
-      "id": "5f01e8872175",
-      "title": "Vier ungewöhnliche Anzeichen, die auf Herz- und Kreislaufprobleme hinweisen könnten - Gazeta Express",
-      "published": "2026-12-23T18:43:00+00:00",
-      "summary": "Vier ungewöhnliche Anzeichen, die auf Herz- und Kreislaufprobleme hinweisen könnten&nbsp;&nbsp;Gazeta Express",
-      "sources": [
-        {
-          "name": "Gazeta Express",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOE5VTGFNYVJUQXdRbF9kejFTQXZacWM5aVMzZ2R6Y2JFTEw2X0pqS3B6dVVVWjVPamhEVXNGQzA2UlREYlVDSUpxZUlKZ3ZRSUR6MVR4VEtnLUJ5emxGX3lfNzZUMU5vdGJEMWRPeE5iSzhKWGY0RFhENXNDOTRjNWwtUzFQUEt6dWZDeS1GX3o3a2lJVzJYbkFVOVFWYmc0WldpX0hYeHhRNld3a0lWZkpJLWRvUmpTcUtCMzJEOWZodktNMWc?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "facb0ec94b20",
-      "title": "Herzgesund durch die Festtage: Fünf Tipps der Deutschen Herzstiftung - food-monitor",
-      "published": "2026-12-23T17:16:00+00:00",
-      "summary": "Herzgesund durch die Festtage: Fünf Tipps der Deutschen Herzstiftung&nbsp;&nbsp;food-monitor",
-      "sources": [
-        {
-          "name": "food-monitor",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDBXT1lxNFBOZUhWVlR2YlVTaTZXTWJIbUg4R05CaE9XZksyV2lKd2ZBQjNsSWhEQ2wtR2xtZWNienJLTl8tNi1zY2MwektfQ0hSOGp2V2lSR2JNQ2lqTlB6S01Sd19hQ2lZMkhZZmFBX3FTLXJvSDBPNUxSSEUxSE1lT050alV0ZjVJXzk4NTlmbFRDWFBhUHlkYjlldjlRQ3lQTGhScUI?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "e2d346ae649a",
-      "title": "Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung",
-      "published": "2026-12-23T03:10:00+00:00",
-      "summary": "Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht?&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "ff1d91c49224",
-      "title": "Herzmuskelschwäche nach Infarkt: 1,3 Millionen Daten zeigen Genrisiko - AD HOC NEWS",
-      "published": "2026-12-22T20:39:48+00:00",
-      "summary": "Herzmuskelschwäche nach Infarkt: 1,3 Millionen Daten zeigen Genrisiko&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0Rzam8zbElZdXdWRnFOZXlPenRfd0xMZmotNUN5VEx3MHV1cDZRQ044Q3djNEVxNE9OcThiUFpRZG9GMjd6QUFaYWtVLV9VaGlWeTVJaUtlSExncU1oUjdjbWtoeVkyN0owM1NNdUc1bS1OdVNPX1RTMG1EYkxOb0hjZWRCVlZJdTRjdEdmMjRJRFk2TGhyVURaT2ZhOUM5NG1odkdkbmJxbmpKSzB3NnJodmszdWJGWXc?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "a8b2152b62d2",
-      "title": "Drei Mers-Fälle in China: Was die Krankheit ausmacht – und wie sie sich von Corona unterscheidet - Frankfurter Rundschau",
-      "published": "2026-12-22T12:22:59+00:00",
-      "summary": "Drei Mers-Fälle in China: Was die Krankheit ausmacht – und wie sie sich von Corona unterscheidet&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcG81ampBUGllc0JkNVJURGdBWnRDbVRtdFI0M0loWVdGbWZfbC1PYk1EVW1IRUZ5LXg0ZHBLbHVTUDA0VTZUbzdsS3hWSF8wTHJIb1laSW4yclliVTQ1M1BkWDVWWDVfYVlyZlJ5a3VpUHJybE9ob2EwSW95c0ZHeHA5NUstV0twMW1yancydk9lY29lNGpweUVDTWFIRXpxNGpINFBQVFlTelZTYXpvZ2VNaEJzbTZKcTRzdjRvZGZ3Yk1ZRFpJYmlFaHNFbDVjc0lRdnk5X3pGWjF3?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "d844553c23a5",
-      "title": "Infarkt zum Fest? Was das Herz zu Weihnachten schützt - News.at",
-      "published": "2026-12-22T06:12:00+00:00",
-      "summary": "Infarkt zum Fest? Was das Herz zu Weihnachten schützt&nbsp;&nbsp;News.at",
-      "sources": [
-        {
-          "name": "News.at",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamN4SkhPaExmSjEzR0lfcXFHcmdZOTR4RjZybDM0Ym5EdzRXYTJrMzBJTXRJWkRtSExjMXFCeHJ6c0hrS1hqQWl1VFdNWUwtV21jSzVGOHhkSUhUMGZYbnJkamU5SE80ZHR0Wk1KbUExYWtCSzVSamxKUzd1ejdvY1g3bWNRY1ZBWk04?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "98b745d19b33",
-      "title": "Fixkombinationen – - Deutsches Ärzteblatt",
-      "published": "2026-12-21T18:54:29+00:00",
-      "summary": "Fixkombinationen –&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0ktT2RJa0U5RE15U2NmNVNYYXdnazNvc1lJNkVHZUlidVV2MmZQZW1CVEZSR0lIdlNNbGR2WUl2bWRtOXNPN2dJWTVKM2JfczVOVDZkTkMwV2J4TGRZdTdYMTNnTG9RV09RR0xfbjl2WGlhdy1EcHRyWktvUk5kRTRuaXZON2dBMHRJUUFMdGY?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "7ffc460d99b5",
-      "title": "„Christmas Holiday Effect“: Infarkt zum Fest? Was das Herz an Weihnachten schützt - Handelsblatt",
-      "published": "2026-12-21T11:57:08+00:00",
-      "summary": "„Christmas Holiday Effect“: Infarkt zum Fest? Was das Herz an Weihnachten schützt&nbsp;&nbsp;Handelsblatt",
-      "sources": [
-        {
-          "name": "Handelsblatt",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS2xjRE4zTWxYeG1RakJGUWxQa2hIWVM0NmRZX0pySmV2RWc0cGNjYnZRakQ1LTBvc3g3eTNpWGpscWg4U0xFOGJSczNIc1BOd2Z4aldIMnkzNXZIaW5LVlM4YURucHdyTkVuV1NGNHpXSFRwTkxOSHlBUjhyUGpXckc4ckdZM0M0ZURqWVREY2NRS1lfd0E5MlY1aFU0b0J5LUliWTJTNDdudDdPbkcxT09ZeWtxbnJicmtRVVV4THFMVS1vVnh6c2NDTXhUOE1XRHFoZQ?oc=5"
-        }
-      ],
-      "query": "koronare Herzkrankheit"
-    },
-    {
-      "id": "b91ebe9594a5",
-      "title": "Passivrauchen: Eine stille Gesundheitsgefahr. - Vietnam.vn",
-      "published": "2026-12-17T14:13:06+00:00",
-      "summary": "Passivrauchen: Eine stille Gesundheitsgefahr.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0a596723995a",
+      "title": "Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt. - Vietnam.vn",
+      "published": "2026-12-24T07:44:30+00:00",
+      "summary": "Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTGoyMDdpOFQ4VGdRTmRLNk1CbE85RVlMZnBKMlQ2TzRBNGpvQ2pvZE93QUF0ZEU1YmZfSTRPTTlJYV9PVGctS0pZV1k1bnlsTXY5MXc2aUtCRVZJOEJIbzRtTVRGWE9EVjhTYlNRRmxVbUJnOVpRRnNPendibHNpUEY4dw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5"
         }
       ],
-      "query": "koronare Herzkrankheit"
+      "query": "Melanom"
     },
     {
-      "id": "35db8024877f",
-      "title": "Primärer Hyperparathyreoidismus: Nutzen der Parathyreoidektomie - esanum",
-      "published": "2026-12-19T09:07:36+00:00",
-      "summary": "Primärer Hyperparathyreoidismus: Nutzen der Parathyreoidektomie&nbsp;&nbsp;esanum",
+      "id": "7af278c79ec1",
+      "title": "Schmerzloser dunkler Fleck an der Ferse, ein Jahr später wurde Krebs entdeckt. - Vietnam.vn",
+      "published": "2026-12-24T05:28:55+00:00",
+      "summary": "Schmerzloser dunkler Fleck an der Ferse, ein Jahr später wurde Krebs entdeckt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "esanum",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU2hBdDc0R0FEUExkSGZFLUw4alFzRS1JUTFsT2kxTkFkQ3lLMXBOM2YzSHAxblM4ck1fOV9TaFpVRGdLSjNDNHVDVXY5SEJWLVBlaThzdV8yTmc4dVpwS2dldlR2bnVnSDlZZGp5bWZBXzRVMDU2LTRGNEFUZ3AtZ0Q3X0cwV0JBOVBHekQ0TF9ieU4zdHBMT1FOZ0RvSHdiRWFXd3VHT01ULWJkUmNPZmxGLUQ3OVhfWjZ4enR1NmxTRHBDWEowcE9fNERLb3lhOUNEMFJaYW5tWDZaNUM1V25ES0U1SFRYTmZ2blhQajRIbGJsQmVBSDJB?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ014WkdZVXZxcEh0VzBReFdkMmdzVHp6MUlENjJoVEx0UjI1NnU5VUxfeVZpaUNXU3M0STl2X3FUQTRULXk0VERMNHRsR3RkRF9OclpqWEljbzlwcFdua041NDNfNUxPbTJuTmxnM1liNXhIU1V1bXkxVVBDU19nWmI3MS1lVW9mYkE2RQ?oc=5"
         }
       ],
-      "query": "malignes Melanom"
+      "query": "Melanom"
     },
     {
-      "id": "8c73c4b7d5a8",
-      "title": "Moderna Aktie: Krebsmittel schlägt bei 45 % an! - Börse Express",
-      "published": "2026-12-20T02:47:08+00:00",
-      "summary": "Moderna Aktie: Krebsmittel schlägt bei 45 % an!&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0p0dHFXSU1SOE9CUkw3OEs2cGRCOU5kdTEwVDhaaDdfYVkwMExVWmtCU2VqUmRLbG1BazIwRFdONXZMaU1rM1JRRUk0NHZxd1FFZlNaR3ZHNmhSWExqTk9aR3VmV3VhR2pYNTBsZkZZU0paNEl4eXJEcGdzSDlPYnhaR09YaWZjNGJlTmo0eUo4NXM4T0ZFYXlrcnU?oc=5"
-        }
-      ],
-      "query": "muskelinvasiver Blasenkrebs"
-    },
-    {
-      "id": "c72ba783ee8d",
-      "title": "Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom - Frankfurter Rundschau",
-      "published": "2026-12-18T13:57:26+00:00",
-      "summary": "Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5"
-        }
-      ],
-      "query": "muskelinvasiver Blasenkrebs"
-    },
-    {
-      "id": "3397468ed23d",
-      "title": "Moderna Aktie: Sprung auf Fünf-Jahres-Hoch - AktienCheck.de",
-      "published": "2026-12-18T00:44:06+00:00",
-      "summary": "Moderna Aktie: Sprung auf Fünf-Jahres-Hoch&nbsp;&nbsp;AktienCheck.de",
+      "id": "c5631bdafb48",
+      "title": "Moderna Aktie: Bewertung hinkt Melanom-Erfolg hinterher - AktienCheck.de",
+      "published": "2026-12-23T20:40:06+00:00",
+      "summary": "Moderna Aktie: Bewertung hinkt Melanom-Erfolg hinterher&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5TGhaUjlqQ0tZYjBsejdlZkxQMFliY3NrX1RUY2o3ZXdZOGNGX0h4bUh1NHNsZlcxZHNIdHo5TlNPVWstaWo5TXlMUXBLZkZYcjFxYlUxWlREZFlLRG9UaGhseXRHX20xaHRWMWJ6ZmRiLWJRWGZDZktzcHhiZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5"
         }
       ],
-      "query": "muskelinvasiver Blasenkrebs"
+      "query": "Melanom"
     },
     {
-      "id": "48b298a504fb",
-      "title": "Moderna Aktie: Krebsvakzin zeigt erstes Signal auch jenseits von Hautkrebs - AD HOC NEWS",
-      "published": "2026-12-17T18:21:21+00:00",
-      "summary": "Moderna Aktie: Krebsvakzin zeigt erstes Signal auch jenseits von Hautkrebs&nbsp;&nbsp;AD HOC NEWS",
+      "id": "494cd032f326",
+      "title": "US-Behörde beschleunigt Zulassung für mRNA-Impfstoff gegen Hautkrebs - Forschung und Wissen",
+      "published": "2026-12-23T05:37:09+00:00",
+      "summary": "US-Behörde beschleunigt Zulassung für mRNA-Impfstoff gegen Hautkrebs&nbsp;&nbsp;Forschung und Wissen",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOWg3cmw2VVFYbjc0RGtURkQ4WVZWLUFIc2pEcTk4UVNpY3M1NzVIQldlVGdocnVYQmxXd3BuY1pqMWZYX2FROXFldXJZUDFGQTdpMndMdi1vUE5Qb3RhYlFiNE9TUENCWE1JaEhuNVJKV044aUlYMFhZUzdBd3JsWlBpZUJJSEVRRlhMWEk2bFNmdlpfbXZGQ0tGQ21XWHVPNlRJTHItejJrTDl5T0txOXhQWWZycjNGTTd2QmZUVEVXT0tIYnVDODVTMExZQ1ZkOEE?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "b5cd92215f34",
+      "title": "Moderna Aktie: FDA nimmt Melanom-Antrag auf die Überholspur - Börse Express",
+      "published": "2026-12-23T02:15:09+00:00",
+      "summary": "Moderna Aktie: FDA nimmt Melanom-Antrag auf die Überholspur&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEllSDljVFlaRDdPVmRwZVNqUWdvUTIwS0tYQ1pIRmxEbEFEZ19udkxfRUpabXNrQW4tZERqelJQa3JRZWhyWkdpc200elpTNFNIZkIyaGhQNnpUYmdZSzA0RjVDYzZqSXFUbUhPbHdOM3lVWmFMYmZRVVBQZlVhQkp5MnZYVkg2ZXZ3MXZCd3VkVDlVb2pTdWJTSTQ1X2FnZXZzbkxqdW9FbVNFTVV3Mg?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "33fdd0cee1ca",
+      "title": "Merck & Co.-Aktie: FDA prüft personalisierte mRNA-Therapie - AD HOC NEWS",
+      "published": "2026-12-22T17:24:03+00:00",
+      "summary": "Merck & Co.-Aktie: FDA prüft personalisierte mRNA-Therapie&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
           "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVM4M3p0Rk1CUHIzQ1p2MXo5VS1JTVRtTWlRQ0Q3MWY4SGY0TzdzRFZxMHRIRDRXc2syUTVDSE5mMUNJOW0xVGtrYmhzTWF6aW9OSzZUZlZRbkZBUjRWcnlQQ01VTzM3Y19oZjJXVVZRNjl6ek00TjhURldsX0hxMEN6WGp1SWs3N1pBbGpYNDBMZGpvMVNrRzFYbmIzV2lSclpwbmpvRzQ1TUVoNzlfWWVNbUNiUUZjVlUtd1VQQmZzRFFVcFlRai1HUU9hSlQ0OFM4cDhfZloyUjlxbFE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcFRMU05VLURsUEtsampxbmFBZ3lHZDd2OHNFZ29lVjBWRjRfQnlFU1JEcXRYcWVRMlBsRlpISllDVF9GT1JNbktURHdMaUdqZVJfV2JWRjZvTWZhb2Fic2thYWRtVWZmUW5DcGlyUW5haWhxdlhZdllnbWdJUUs2YTZDR3BCN1VrUEFjb2d3TWFfNWV4cHNBS0JaeHhQSTJnMmtDY2hjUDBJakpSY0JSMVFNa3ZVWlNGc2hZb3Q0OA?oc=5"
         }
       ],
-      "query": "muskelinvasiver Blasenkrebs"
+      "query": "Melanom"
     },
     {
-      "id": "02b844240ee3",
-      "title": "Moderna Aktie: Blasenkrebs-Signal für Krebsvakzin - AktienCheck.de",
-      "published": "2026-12-17T15:43:06+00:00",
-      "summary": "Moderna Aktie: Blasenkrebs-Signal für Krebsvakzin&nbsp;&nbsp;AktienCheck.de",
+      "id": "be481e5827b5",
+      "title": "Moderna Aktie: FDA gibt beim Melanom Vorfahrt! - Finanztrends",
+      "published": "2026-12-22T13:43:05+00:00",
+      "summary": "Moderna Aktie: FDA gibt beim Melanom Vorfahrt!&nbsp;&nbsp;Finanztrends",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkVIWkpQQWZWS2F2QUF1aks3NFY3YktONUZteUVCSWRKZ3FIWjg0bjVweHJuSjhwNFRTNjdqRUZCbXpsa1Fmekpxa3MxYU13NjVtMkotQ1hWcDJMUlItcHBaUnJlczNkMVpyQzA2OGFJblNiLTFuQ2QyY3gzbldwU05jd2NmYjg?oc=5"
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201NTVHV0ZiMmY1RG4xVXRvV3gxRmRsaXNqOURmZF8tNHJRcmVudjVSWDE1a0E3YVdqMUhBS0Y4TjVzSWV2eEVtcFZIUEg0YzBLM2g3eGpjcWFaMmxMZVF3Y0ZESmxtWVJVT0x5aENiOWplZDVnWTMzc25uRkZIRTJfcU4?oc=5"
         }
       ],
-      "query": "muskelinvasiver Blasenkrebs"
+      "query": "Melanom"
     },
     {
-      "id": "4b060bf0d2a6",
-      "title": "Moderna Aktie: Merck-Kombi nimmt die Blasenkrebs-Hürde - Börse Global",
-      "published": "2026-12-17T14:27:20+00:00",
-      "summary": "Moderna Aktie: Merck-Kombi nimmt die Blasenkrebs-Hürde&nbsp;&nbsp;Börse Global",
+      "id": "00295314ef9b",
+      "title": "Hoffnung für Hautkrebs-Patienten: US-Behörde prüft personalisierten mRNA-Impfstoff - Finanz und Wirtschaft",
+      "published": "2026-12-22T13:10:53+00:00",
+      "summary": "Hoffnung für Hautkrebs-Patienten: US-Behörde prüft personalisierten mRNA-Impfstoff&nbsp;&nbsp;Finanz und Wirtschaft",
       "sources": [
         {
-          "name": "Börse Global",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNuRGVxMnFPcTdnbVlWamp3OVAxU25IY19oYkF4Tm9lSmx3aEJ0MmpVV3lZdVo5NkN6UkFLQzNjMnZWZFhsSFp6OERGWTJ1RUZnc05RSEVRWXk0VGczR253S0lFcThGbEFrclZPWkhCUTR1TllNY0N5LWpBdkxvNVVtb1lxSVRDYTdLV3h1elpPRWJp?oc=5"
+          "name": "Finanz und Wirtschaft",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFpFM2RLUk5rMUp0SlA5OFR0TEh3STVlOG90LUJtT0Z5a2I0Q3VXc0FMYVNoNVFVSUJmWlVuRWVkNHVvWXMzbllnNlJ6eDZKX1VfRThTQmh6c055ZkZ1Z2NDLUhGcjJKeDZvaFJobmg1YWdIaHplbTEtMnRqTTJQLUVDcndrYlB1VXkwN2YzUkVLQQ?oc=5"
         }
       ],
-      "query": "muskelinvasiver Blasenkrebs"
+      "query": "Melanom"
     },
     {
-      "id": "feff8b167cbe",
-      "title": "Moderna Aktie: Krebsimpfstoff hievt den Kurs zweistellig - AktienCheck.de",
-      "published": "2026-12-17T13:53:40+00:00",
-      "summary": "Moderna Aktie: Krebsimpfstoff hievt den Kurs zweistellig&nbsp;&nbsp;AktienCheck.de",
+      "id": "5b65b5d0feae",
+      "title": "Merck und Moderna erhalten vorrangige Prüfung im Bereich Melanom - MarketScreener Schweiz",
+      "published": "2026-12-22T13:09:21+00:00",
+      "summary": "Merck und Moderna erhalten vorrangige Prüfung im Bereich Melanom&nbsp;&nbsp;MarketScreener Schweiz",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUlJvQXhhLVpISjJnSDBDQndOYWNxOGc4VGdUZl8wdDdmb0FQVEs0cmJ6OXExOW45VExTeE5qZXExMU1QXzV2M05XSVFOYk5sMTdpeUpGLXdfTk9FS24yVmctTXlNN1NFRzJWRDFmSU1wRk9nazZjeG9DR3lIZWV1d1ZuMG4wYUNveTJmMkRnYjJOSXZJR1d3ZF9rRWpBOTlxcXpZSDQzaUJGX2dZ?oc=5"
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5"
         }
       ],
-      "query": "muskelinvasiver Blasenkrebs"
+      "query": "Melanom"
     },
     {
-      "id": "ed501a8a2739",
-      "title": "Warum steigt die Moderna-Aktie am Donnerstag vorbörslich um 22 %? - TradingView",
-      "published": "2026-12-17T13:09:01+00:00",
-      "summary": "Warum steigt die Moderna-Aktie am Donnerstag vorbörslich um 22 %?&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0bGZoTTVXV1NOQVZEaFVfVjBmOFVneVBvbk5HSHMyOVhkeExvSGRwbnRwdmo1ZlRmbDQ3RElFbE42ZnBnQ1REV2NPRXJqV0dJdmhjSFdtVUdXU2ZieEk3akJMeEkwV3c?oc=5"
-        }
-      ],
-      "query": "muskelinvasiver Blasenkrebs"
-    },
-    {
-      "id": "e200b3bb1c31",
-      "title": "Moderna: mRNA-Impfstoff gegen Blasenkrebs im Test 2026 - KarloBag.eu",
-      "published": "2026-12-17T12:33:53+00:00",
-      "summary": "Moderna: mRNA-Impfstoff gegen Blasenkrebs im Test 2026&nbsp;&nbsp;KarloBag.eu",
-      "sources": [
-        {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkNqaUthYkxwcjNpXzVvUWlBenNQVU1fS09rNzhTSjZ4djkxdnJmVEZYVXhDZUZjd0oteXFYSjNid3RrdndmdU5hamkydUNkTlBuU0xBUkc3elF6NEwwS0paaDNrWm8xNlpfSV91RkdIbWd6SXVwWDV3NTRJUzBMQUFXcG80dE9JN0NoWXhLSFJNVHZ4Tk5IdlJSRGk2a3hUc3JINjhwSXNaSWNsdnpjNEYtQUFBai01c3c?oc=5"
-        }
-      ],
-      "query": "muskelinvasiver Blasenkrebs"
-    },
-    {
-      "id": "1a314d2fdb52",
-      "title": "Moderna Aktie: Zwischenanalyse beflügelt Krebsimpfstoff - Börse Express",
-      "published": "2026-12-17T12:23:08+00:00",
-      "summary": "Moderna Aktie: Zwischenanalyse beflügelt Krebsimpfstoff&nbsp;&nbsp;Börse Express",
+      "id": "f06706c57f0d",
+      "title": "MSD Aktie: FDA beschleunigt Melanom-Prüfung - Börse Express",
+      "published": "2026-12-22T12:31:05+00:00",
+      "summary": "MSD Aktie: FDA beschleunigt Melanom-Prüfung&nbsp;&nbsp;Börse Express",
       "sources": [
         {
           "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVF2WHpLMks1OTBHb09HWlpPRlcwYy11YTJxOWRLdUk4dzdLV2JNcWxLekNtUzVtWDMzdFpaNVVTYzFGdDdNa2pWX2VQcG9neUl6UWdNRUdXaDFKMWU2c0JQbmV2MldXM19qVWY1dWRZakxRNnpGX09NamdFQUwwZ0oyRHl6Z3BpVUFwNVY0bGw3SmRwRmtKblI5c21paWxoVHZXRDRPM296aEU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZUaEU5a25aeDdfbG9tQi1jakNLQkhZTDYxMHJoRGdYVG1wSkVSQUEtNHQ4aDFYeDNfaGpmWHNPVTdwYUdlQmY0Z21hLUY3clJqdVpoOUZXSFdKRGc0U0xOZkRKQnZlT0pkanJDOE9ZVkhGY2xsZ3BDbkllWmU2ZHBkNTYtSEZtVkdndTAwaVBybkZ0VUhKcTdxVQ?oc=5"
         }
       ],
-      "query": "muskelinvasiver Blasenkrebs"
+      "query": "Melanom"
     },
     {
-      "id": "fc85e9aca5dd",
-      "title": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse - aktien.news",
-      "published": "2026-12-18T08:36:17+00:00",
-      "summary": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse&nbsp;&nbsp;aktien.news",
+      "id": "dd5febdd56ae",
+      "title": "Er hilft, wenn es ernst wird Potsdamer Notarzt Axel Mertens steht bereit für den Infektionsschutz - Tagesspiegel",
+      "published": "2026-12-23T18:55:17+00:00",
+      "summary": "Er hilft, wenn es ernst wird Potsdamer Notarzt Axel Mertens steht bereit für den Infektionsschutz&nbsp;&nbsp;Tagesspiegel",
       "sources": [
         {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5"
+          "name": "Tagesspiegel",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRTR0NklEdDV0aGZ5dllwU2k5cVhEQ2ZOR2FLanFwd2J0MHhWSW1TR082SVZfRGRtVTNXaEN1Q09hS1hHREk1RDhIUVU5ZzNQaUZoRDJyRUZ0amhFNzBDTU9XcU9Ib2p5X19iZFRQbzFKR0p1dFRHeHdCTTI0cWJaR2Q3R05tVEZXVmg2QjJ4TktNZUlnRjY0Nk0zaUhIMTRaTzdNQTVycjZuNU9nRV9pNmlVRmFpZDNYdnZURmJBY1pLOFpoOE5hdjlreFJ1ZzNEUy1DekltdUZWdnM?oc=5"
         }
       ],
-      "query": "muskelinvasives Urothelkarzinom"
+      "query": "Meningokokken"
     },
     {
-      "id": "85718b61e7da",
-      "title": "Relmada-Aktie steigt 10,5 Prozent nach IND-Einreichung für Blasenkrebsprogramm - aktien.news",
-      "published": "2026-12-24T08:04:13+00:00",
-      "summary": "Relmada-Aktie steigt 10,5 Prozent nach IND-Einreichung für Blasenkrebsprogramm&nbsp;&nbsp;aktien.news",
+      "id": "91e33b2655c0",
+      "title": "GSK-Aktie: EU genehmigt Bexsero-Auffrischung für Jugendliche - AD HOC NEWS",
+      "published": "2026-12-23T10:45:14+00:00",
+      "summary": "GSK-Aktie: EU genehmigt Bexsero-Auffrischung für Jugendliche&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0Q4b1FoNGtFT1Y4LTJBRURxazc1X09NZUdSQ3pwa3dXLUdySGpUOGlVZWI4cWRLREJOZEt4SmFOR0dEYm1wX1dhRTRRNEZ2VmVhb3hseERDb3dzcl9nVVJuWVBhbEVZUWZYVnpHeDRXZ3ZqZ0hRMF9uN2plZEx5Nnc2QXZkME9OY1BPTmNNdVBOVmZsTXJja3J3N0Vha2RKS2Jn?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcDhwNlJTcmtkZng1VWpfZnNLNGVCbDlQa2s5ZTNTRTZoYUpfOU1iSC0tX0hkUlpxbDlyYzdJQ3pGYjdwa0xqYnpraDFVYWcyRjB1Vlk1VVBiU013dVR6R2hYTTdEeThzM1NucmE4YTc2V25EekVFZG1KOUE2ejVxbVdrb2M5TWdRWmJZb3pvalJVTlBQenI0WnZsbl8taVdvZ093ZkxJUGNwQWI3ZDg1QXd1bTJCM3ZmOEdWUUgtalE?oc=5"
         }
       ],
-      "query": "nicht-muskelinvasiver Blasenkrebs"
+      "query": "Meningokokken"
     },
     {
-      "id": "4e4319a830e2",
-      "title": "Wie floh Kaan H. aus der Forensik in Bremen-Ost? Bericht: über ein Bürofenster aufs Dach - Nacionale",
-      "published": "2026-12-22T15:23:13+00:00",
-      "summary": "Wie floh Kaan H. aus der Forensik in Bremen-Ost? Bericht: über ein Bürofenster aufs Dach&nbsp;&nbsp;Nacionale",
+      "id": "86fe7c36e16b",
+      "title": "GSK erhält EU-Zulassung für einmalige Bexsero-Auffrischungsimpfung gegen Meningokokken B - MarketScreener Deutschland",
+      "published": "2026-12-22T09:13:27+00:00",
+      "summary": "GSK erhält EU-Zulassung für einmalige Bexsero-Auffrischungsimpfung gegen Meningokokken B&nbsp;&nbsp;MarketScreener Deutschland",
       "sources": [
         {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVpZMkpILUR0VTdhSXJpMlNMRjc5VzhCd0pOcUhPQ0R4R2NWZDF5M1I3cFdyZ3I4MXRMTXlXaVU2Tm1CcnNRZDN4aG9PYU92S25YRENqdl9fWmI3TEdLTl9idGlQNGh5Y1FlTU1GQTdPclJyQTBpVzJ5RkdYNmUtUFlmWHRMYkFlU2ZVMVYwMFEzcThRZjk1aERpdGg4Y1N6YVVzSXVsZ2NwVDdUcG9KQw?oc=5"
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLXdsOW4tM1dCNFlmZWxuWlNTdXFpRFpMeUJYR3YwRzdwNVZ3SU9pOHNvdmVXekVBOUhOVmhaVEVwZjdNbmJSMzBrLWt6ckdxUXdJLXY2YTZaMTRURWt5cy1XYXd6TndBeTFHT1R2ZnRjb3FUWU1aWTBwZFBSY24wYy1MU1h1R1Z5N1pNRkJoSlBaQ25xRUJKemJOa3IxOEtXRGlZZllzM0xENEwwdXhfRnk2VjV3WnI3dVBlSE1DaTJmTHVOaHJtaGpjOEp4OVQ4NjliemFfU1pMUlVQQVRzRllkV3pjRWNqbkRITw?oc=5"
         }
       ],
-      "query": "paranoide Persönlichkeitsstörung"
+      "query": "Meningokokken"
+    },
+    {
+      "id": "50708703efec",
+      "title": "GSK erhält EU-Zulassung für Meningitis-Auffrischungsimpfung mit Bexsero ab 10 Jahren - Investing.com Deutsch",
+      "published": "2026-12-22T07:43:00+00:00",
+      "summary": "GSK erhält EU-Zulassung für Meningitis-Auffrischungsimpfung mit Bexsero ab 10 Jahren&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM2xWeFlIWDdOUXFuOVdqU0pCYWZSWmZncmxnbDhSWi1VdEVOblZocjN2Rkl6T2l2SGNpcTV1RFJaUXN3WGpjQnVqZFFtTUR4WEc1VDBrLWlvTHBuR21iZjNDNzE1bmJiTllmVnREWXltR1FQUGxKSkRZc1htN1o2b2l6c3VzbzUzcFZKQnc1UUxKTWplZll4NEtiendnSGxCMnVBellqVEY0RVZNdERZd2FNQjB5blBsR2psMXVCVWtkX1QycGJvYjNQOTFTMXN0dGtpY2N2dlBILVk?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "1de4c8be1c68",
+      "title": "Unterschätzen Sie nicht das Risiko von Krankheitsausbrüchen zum Jahresende. - Vietnam.vn",
+      "published": "2026-12-21T15:53:46+00:00",
+      "summary": "Unterschätzen Sie nicht das Risiko von Krankheitsausbrüchen zum Jahresende.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NVllnYzRYME5ZYkJfcnhQT2xBbnB3azF6YmlmbDd1MV83QzV1c21mcDh5ZlJvX2FWRHlfaURoNVJNUk5DcWEyNVYwTkpsbGJnbm9wNGZRVXVJWTE0NVd2NmlWSEplN0o0d0t6V2VTYUJ5M2pZUEU3cGF4M2Utdw?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "88489739594c",
+      "title": "Von Rezeptgebühr bis Impfen: Das bringt 2027 - TARA24",
+      "published": "2026-12-21T10:00:00+00:00",
+      "summary": "Von Rezeptgebühr bis Impfen: Das bringt 2027&nbsp;&nbsp;TARA24",
+      "sources": [
+        {
+          "name": "TARA24",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaXlqb3ZtSEVsTk91RlBGSWpBTTZhY0FwSUFRWnNDT0RsNEdJR091V0w3cFMyeUhjcUQ0Szh6bUhBLWpVZW94b3FpOHJTZ1RaQnloaUdLSWk5dE5zQWJ4ZHJIeFdZT1RRY2o1TFVTaFUxRWVSMllZZVFQaWRGUXJ4Rm5fMHctUG9WZ2Q4?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "aa15607331f1",
+      "title": "Übergewicht aus neuen Blickwinkeln - Deutsches Ärzteblatt",
+      "published": "2026-12-20T17:25:35+00:00",
+      "summary": "Übergewicht aus neuen Blickwinkeln&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3dna2FiOEhSdmcwQU5JbnQ1SEEwYmZBYTBITVBXNnotaUVlOTBWeWxlVkMxbzFRNjBDUkJwTFFxWXpxRVJQVTMxempvRmdSMjdqRkpiaTFfUzd2RmVnN19TdXJnakZpUjJVdHhMVG5pWDl6a3k1NUlhZU9aOXJydmxLN3dvb3pqXzJhRmVvY3ZuY3hwUTVWZ0NrajR6cWdnb1pGSy1WU1U4Zw?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "e67bdd2a8442",
+      "title": "Die Krankheit kann lebenslange Folgen haben, selbst wenn der Patient überlebt. - Vietnam.vn",
+      "published": "2026-12-20T14:46:28+00:00",
+      "summary": "Die Krankheit kann lebenslange Folgen haben, selbst wenn der Patient überlebt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYUYwZU5TRTdoYk9WUThnZ1BCZEl3VGRVRDRBYjQwZlNBdUt2M3BFRzBWcU8tZ2I1VF9MY09PaUdxQnZqSEFjekZlaVFYV09vckcxSmdENjkxangwWTdHOUxqdU9EUHNuZXRXWDdnZzBzb0NmLVM2Vl9oajVQckNQdWtfNFMyU0RqczNZ?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "0a65adaf751b",
+      "title": "Verhindern, dass Meningokokken zu einer Bedrohung für die öffentliche Gesundheit werden. - Vietnam.vn",
+      "published": "2026-12-20T14:16:59+00:00",
+      "summary": "Verhindern, dass Meningokokken zu einer Bedrohung für die öffentliche Gesundheit werden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWN4eFRWQXdOTTVUUHVrOHdJWVZWV0R1cGdicDF3dW9ycXBYY2MxU3ZSbGdoYS1pNVdhblhmTFd0RzJxeWxUWWV5RHJIZ0pKOXBHNGI2NWhSZ0RJV2k2LU1MTWxEVFJ4cDYwb1ZxakpsdHJqdGtnY3pMWmowcWtsN3JrRHRkVjF3RHJSQXNn?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "2346034e7b30",
+      "title": "In Hanoi wurden seit Jahresbeginn über 8.700 Fälle von Denguefieber registriert. - Vietnam.vn",
+      "published": "2026-12-20T08:39:33+00:00",
+      "summary": "In Hanoi wurden seit Jahresbeginn über 8.700 Fälle von Denguefieber registriert.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOalVsaEt1UzZXT1V6MmJsMUR4NVdOaVRKS0R4M28xR05vb0xKanZSbHp1TFZxVnJkRm01M2xBemdjM3lrWTVpRXRVaVY1cnBYRXk4WVRMa2RCd2FFMU9KSk82RDNzVnMyVjItdlN3UmotVnJKeXhaZXJZRWNrdXRsVWxGYWlPUVk?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Erkrankung"
+    },
+    {
+      "id": "df31b9870062",
+      "title": "Regeneron Aktie: Blutmittel besteht die entscheidende Studie - AktienCheck.de",
+      "published": "2026-12-23T06:45:31+00:00",
+      "summary": "Regeneron Aktie: Blutmittel besteht die entscheidende Studie&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOEhsN0VidzhBZ21aQ3lhVmlla3U4S0lzcU9qLU1md2tDNEFrZ21GYk90clU1MGROTFAtYWpleURIWnQycUlFNkhKVFBNRC1TZ3FsS3RZQ3FxenRaY1N4YVdNd1hoV0ltWEdhUHk3eENlYzhpUzhjZkZLVE1DU3NPN09tMA?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Infektion"
+    },
+    {
+      "id": "bb5d47422d17",
+      "title": "Regeneron-Aktie: Cemdi-poze erreicht Phase-3-Ziele bei PNH - AD HOC NEWS",
+      "published": "2026-12-22T17:18:14+00:00",
+      "summary": "Regeneron-Aktie: Cemdi-poze erreicht Phase-3-Ziele bei PNH&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONlAwdi1vU2ZVTmZWcEt6YlB4bndKQU5KNmpJeTlDTEx4NjRDXzlkX2J5Y2Q4WlNpdUVlMWV0TWNWcG9uOHRvTmdHVlZwM2VLWnY0T184WkJTTDZlQXVibHI1T3pTcDZUU0FzZjg2X3JMN2hwSThyYkZ5SGZmamNSZmNwLTZ0YTU0dzhnUzh0OGhuR1ptbEhwX0FJWUQxejAzelc2c2VHQURuUjlhNG5PTXhROW95VjJhVDM3aw?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Infektion"
+    },
+    {
+      "id": "7ad37f6aa6a9",
+      "title": "Regeneron Pharmaceuticals Aktie: Cemdi-Poze erreicht Phase-3-Ziele bei PNH - Goldesel.de",
+      "published": "2026-12-22T12:13:47+00:00",
+      "summary": "Regeneron Pharmaceuticals Aktie: Cemdi-Poze erreicht Phase-3-Ziele bei PNH&nbsp;&nbsp;Goldesel.de",
+      "sources": [
+        {
+          "name": "Goldesel.de",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnJMdmQwNWY4QWRLaG1KMFZkS2R2ZWlpd3hOTExJWVQ3czh3ZFFPNkxLNlhRaFEweFFQaWZNV3hTUHhXalZHWlJxRkpLWFpwdUFvLUttSkJRMndJZTY0M2psVVRHZUFieTBFMVZxNUNFcXNJYlhKUkhhcDZaelN6TUZxaENYV0w2NkdkLXhTMkIxV1h2U1gxWkRUYWVDRTFKRlNfSktrYmE?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Infektion"
+    },
+    {
+      "id": "c3e07220f130",
+      "title": "Regeneron: Cemdi-Poze übertrifft Eculizumab in Phase-3-Studie bei PNH - Investing.com Deutsch",
+      "published": "2026-12-22T12:07:00+00:00",
+      "summary": "Regeneron: Cemdi-Poze übertrifft Eculizumab in Phase-3-Studie bei PNH&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcnh6a0VyRVJXNE53c1FKdmZmVGhuaXlGRVFFMV9Odlc4b0R6SENVS3dOLVRqOEJvRWowbGNETjRvcG90bmJWblNZcDRBd3h1MGlVNWt4NUJvZkk3YXpiWlFBTEphb1NJZFNHUFlmVktPaW9ESmNuQVQwQmxjVEJ5QVJfU3k2MDJuMXZEck1MVmxvZW5mdXgzR2NrWHI4bWZjN0NpUmgwcXN6MXJoZXp4b3FHYTZlaEpndjcyNFFR?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Infektion"
+    },
+    {
+      "id": "a310f53eb663",
+      "title": "Das Zentrum für Krankheitskontrolle und -prävention überwacht die Maßnahmen zur Prävention und Bekämpfung von Windpocken an der Hoang Tung Grund- und Sekundarschule. - Vietnam.vn",
+      "published": "2026-12-21T16:08:36+00:00",
+      "summary": "Das Zentrum für Krankheitskontrolle und -prävention überwacht die Maßnahmen zur Prävention und Bekämpfung von Windpocken an der Hoang Tung Grund- und Sekundarschule.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEE1bjh5QV9qWlVlN1dKTU9waHJjbDFaWWJRbnROUUVnME1kUkEwSlVjYjNuQ2oyS0dBTmU2WnBOM25Udy1qODZUQ0d2c2p4UVctTHhsYTNJTlQwemVWdEQwS3owM3BzTkUzU29XcnRJR04xdHd5R0ZDeTJLdHhwUndMTnNyZjZRNlQtOUs3YnFqejNzRmIwT3dNYy0zdVZaTUwtWVJDLTY1Z2QtOG9CNXlGZ1loM1N2dkZwQm9Id2QwUFBDOFo4Rmtwd3FWbURkQ204?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Meningitis"
+    },
+    {
+      "id": "a91232e9fe61",
+      "title": "Organisieren Sie die Überwachung und Erkennung häufiger Infektionskrankheiten während der Herbst- und Wintermonate. - Vietnam.vn",
+      "published": "2026-12-21T12:27:45+00:00",
+      "summary": "Organisieren Sie die Überwachung und Erkennung häufiger Infektionskrankheiten während der Herbst- und Wintermonate.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYklib05sOFpYWUM3Vy1vVC02SUd6WFh0TGRNVW5ncGtjckpUdlFLWGJzVWxxTmU2aXIwamxQeXZKbDZOUUtTUFp0MDBPa1BtLU5MallLdWwwTEhWTU96NUtCYmxaQjY4SHBTcl9XSWJNRlVCUWEwTTBPZG5vQ3poNG02cHpzdFhETjdTU0x1UHJVUzhhdzB5Z3E3aDlQTVZyT0M1Um42RQ?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Meningitis"
+    },
+    {
+      "id": "8314336a3a5e",
+      "title": "Coburg: Diese Geschichten haben 2026 inspiriert - Fränkischer Tag",
+      "published": "2026-12-24T14:00:00+00:00",
+      "summary": "Coburg: Diese Geschichten haben 2026 inspiriert&nbsp;&nbsp;Fränkischer Tag",
+      "sources": [
+        {
+          "name": "Fränkischer Tag",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDlPOEVJaWVFOHBlenAxOHRkV3doekJ0WHgzM3k3ckJVZFdrWHpJUl82c3lIUjIwd0RqWU9XNGlBTGdaQm9HVVluRFlQOFdxNHBnMXBuZldTV21RRGxnVzlhODhybktnMllNUzE0N29tdWVtMmxVT0VLTlU5WmdJWXQ3LTBqZms0OXk4S2VxMXNidW5ndXpVdmFfdzZMcWhkbHlSTlJaejFTUERnY0poZkhXMkZIaTZSclRfSnRsN0JPZ3M?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Sepsis"
+    },
+    {
+      "id": "2e001535871f",
+      "title": "Programm gegen chronische Kopfschmerzen bei Jugendlichen - Merkur.de",
+      "published": "2026-12-23T16:01:00+00:00",
+      "summary": "Programm gegen chronische Kopfschmerzen bei Jugendlichen&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWGhOcTJXcmhrc0dCNmUxSGE4RDN3ZFpkNjNZeHRUSlhzdjhpVUY1NWNVV3NTajdUa2kySkJHZkdNTGR6U2s0S21jVVA1cjlhSjhEMG5NV0xCejdFTFo1M3ZCaklOOF9IWDdCYldKRnNrZGM0UFNsLUxmaFk4QmVfUHFZV0piVm9pcXp2NUllMFVYcnlxTlpNa0V6a2pPWHkzX3BsTzRtdGtsbTA1cGtBSjY4OHBYb2EwSl9RdHRtckl0ZWVOckktQ3d5dDdxTjZRdGdEV2p0R0JxTUFhSHZ1M1ozaGs?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "64c7123d377d",
+      "title": "Schnell informiert: Migräne-Tablinen ohne Barbiturat - Deutsches Ärzteblatt",
+      "published": "2026-12-21T12:00:21+00:00",
+      "summary": "Schnell informiert: Migräne-Tablinen ohne Barbiturat&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "3af801ec139f",
+      "title": "Mira – Migräne-Radar: Kopfschmerz bürgerwissenschaftlich erforschen - Deutsches Ärzteblatt",
+      "published": "2026-12-21T08:52:24+00:00",
+      "summary": "Mira – Migräne-Radar: Kopfschmerz bürgerwissenschaftlich erforschen&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalRTNXJtc29NM3JSZXkyTF9uMlRwbmR3a205X3o4cDlrNllmVDFIZHE5X1BFLWhMVUNYUk9CSzU4XzgzRjhOY2MzbVkxUDZMNU9ub3pxaHBIZWxuV1p3dkpXcWoyd3lnSWczT3hXR0pfNV9zWEpQZ2pmVTE3V0ZaejZ6dFQ1TEd5ZlYwYlotTk1Td3hwRWlMc0JBdS1fS0lhMTl5cmVsaDcxTXB6aVRGZ185QVJqUmZwdjI3ZVA0ZDRKQkYtRWp5TXEtam9NR05YS1Rn?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "15e97478c3f8",
+      "title": "„Unglaublich steiniger Weg“: Neue Lebensqualität für Weinsberger Migränepatientin - Stimme",
+      "published": "2026-12-20T20:22:00+00:00",
+      "summary": "„Unglaublich steiniger Weg“: Neue Lebensqualität für Weinsberger Migränepatientin&nbsp;&nbsp;Stimme",
+      "sources": [
+        {
+          "name": "Stimme",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQlR3ZE9xS21aeDNTNnE5THdlR0xkR2tEd3lyUE1pd293NkowTnZ4MnZLN0FudGdJR3dsQmJiUEh2c1Z2eHMwTjRxM0ZWYlJ0amEzbDVjRGVtUWswNkV1VmU2anhSTV9RN2V6SER5QkNQSHNQZmNsZDRYdVFGeU41SzcyQzJnZTBtRThoTFRLWEhkd0UwMm5JYW9OdUJUYjVBYllJcWhmU3FXMFFxUGJnSTZ2Mkl0OWU1WHFrdlJmclB0cmprSUdYMk1xNmR3LW0xanpqalM3cU5ROENsUUx4UWxmM2VTbXh2?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "f175401360ef",
+      "title": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern - Osthessen|News",
+      "published": "2026-12-20T13:00:00+00:00",
+      "summary": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern&nbsp;&nbsp;Osthessen|News",
+      "sources": [
+        {
+          "name": "Osthessen|News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakdyNzVWUGdmTWhTUk9qM1BVRkVfQ25MU2NTYzhRanlIeXRhQVo5Uk1kT3NWY0FQQ0ZLeHBRZS1waUxQYzI1c052bUdwMzlwaTNyc2VrdlB6amR3MlZfcExnRXZIQTZZclJNWEkyb0dlY1djYXBDVGx2ZGxHLUN0R2NTcFgzNW9wYllreENYTVBoSjVLVmd6aUlUWmxod1pQWGx3VVdWNNIBYEFVX3lxTE9FNEhDMmZQc3E1UFhzTWhFSDItZ3ZBbnlUaGVkNlJ4b3EwZE1rUzJfZlladEtUMUo4Q0xJZVVVNnd1dnlSVjdlNEYtUDZQSmtUejdwSVZJaG9ramhvcktiOA?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "510819e9f6b1",
+      "title": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern - Osthessen|News",
+      "published": "2026-12-20T13:00:00+00:00",
+      "summary": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern&nbsp;&nbsp;Osthessen|News",
+      "sources": [
+        {
+          "name": "Osthessen|News",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0JUZVpqMlhpckVEWGxUZkpZYUgwcHhYMFdqQmR4SWlzc29TSC1pbXRuVDVGSU5UNTItQnFKejJIZjNCVXFJOTBYbmN2bnZvbTJFQUJ4cXRpWnE5N3hsR1c5d29WMXV0alkxRGcyMmtvUHJmSGZzaHd1anIzd1JXMDR3UXV2LU83dDFJYTdxLWlNUlhtbEJ0YzRrZnYybGdGY1JoRzR2WXJfMmZBLXc?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "15b205238c1d",
+      "title": "Christiane Endler fehlt gegen Fleury wegen Migräne - Tu Futbolero",
+      "published": "2026-12-20T10:11:59+00:00",
+      "summary": "Christiane Endler fehlt gegen Fleury wegen Migräne&nbsp;&nbsp;Tu Futbolero",
+      "sources": [
+        {
+          "name": "Tu Futbolero",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFZuS3lPdWUzZ2lHaHBOMWVXNEpGZ3M5bHplS1ZXUUt4ZGR3eUV1STJBekVjd3VNYkFGX2RCSEJNYnc4aWZXMHBjUFI0d3ZYT2JSOW1IcmZLSVBUV0x4R1VLTjlVT2NaVEVLcHZEaDhxSEdrdzgwOHB4eVFGOVhaNVFsTGRyc2ViNzhkWVdnelB3blF1SWFkM1BMRWNOblpZdWc?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "9e68d89e8ca6",
+      "title": "Migräne: App-Nutzer erkennen Kopfschmerztage und Medikamentengebrauch besser - EU-Schwerbehinderung",
+      "published": "2026-12-19T02:10:00+00:00",
+      "summary": "Migräne: App-Nutzer erkennen Kopfschmerztage und Medikamentengebrauch besser&nbsp;&nbsp;EU-Schwerbehinderung",
+      "sources": [
+        {
+          "name": "EU-Schwerbehinderung",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUViOUt6Q0hWdUJYUC1yUWlpZ1ZfMTdUT3ZvUHpTaHh3c2VaYkRiZWZRTTQ0c0ZFcml0SXcwVTJwV3o0c0pUMXFyQkoyc3Jual9FVVdaRjNzZnNJalVUdG9ZYW9DLUZ5YmNKV2RpampZZDZQTGVZbzBTdUpwSVZTeGVJS3VoUGphT2Z1dHJySGRPZ1B2SUtaZ3NUZXhZWjZOZ244eG5YaWM2ZGpoWEd2bVRBQkVnS1RTdUEtXy1rVXMxTVhUcXZMOFZHbFU3dkFqQjhXVHdVcGU?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "00129d10e194",
+      "title": "Leben mit vestibulärer Migräne: Wenn Schwindel den Alltag bestimmt - Franken Fernsehen",
+      "published": "2026-12-18T22:11:16+00:00",
+      "summary": "Leben mit vestibulärer Migräne: Wenn Schwindel den Alltag bestimmt&nbsp;&nbsp;Franken Fernsehen",
+      "sources": [
+        {
+          "name": "Franken Fernsehen",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JTmZibk9IUDZZcDZjaHhhb25vU01iV1llR29ENUFfbnA5UHZHRTVZRGdOUjdLVWo4RGU5TEV5cUVUSzNVWDdNTHdEdmVUTEdUdFE0VUtwSnV3WTRjQS0yd1RNcVljX2lWV0o1dHBCc3psYzc4R0Zvbjkyb0s?oc=5"
+        }
+      ],
+      "query": "Migräne"
+    },
+    {
+      "id": "7527898a3696",
+      "title": "15-Jähriger stirbt nach Drüsenfieber an Herzstillstand – Mutter erhebt schwere Vorwürfe - AOL.com",
+      "published": "2026-12-19T09:01:19+00:00",
+      "summary": "15-Jähriger stirbt nach Drüsenfieber an Herzstillstand – Mutter erhebt schwere Vorwürfe&nbsp;&nbsp;AOL.com",
+      "sources": [
+        {
+          "name": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ19OZVNpU3FYSkZJUGQxQVQ3SGxkRC00amFScWtwbmRDZXNhQ0RkYXE3QUhnemNOZ1JHYmRsbVc2MzFYa3NoMDBtNnpDbFFkNUo1ajQzdXVXaTdQT2pPWHdTX0ltanYyMDc1bnN5ZEdBcTl1TUpGVXZWeVlSZGNrWWdoODZIX0IzRzFMekRwVWVlYUMwOE9JdTMzN2h2eWRtcFE?oc=5"
+        }
+      ],
+      "query": "Mononukleose"
+    },
+    {
+      "id": "ea3c44176de6",
+      "title": "Rückblick auf ein aktives Jahr - Pnp.de",
+      "published": "2026-12-21T21:55:22+00:00",
+      "summary": "Rückblick auf ein aktives Jahr&nbsp;&nbsp;Pnp.de",
+      "sources": [
+        {
+          "name": "Pnp.de",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkZ5TmRkUkwtUFpwV0htNmZFMV9jM1VmaXhCVXYxeXhjNWZ6dDg3SDQwRm5TekV2YTVBT1hTSFVveUx0eXBEb0FpNWRwYkdyZy13SGpCNGE5SEtfSF80TEE3eS1jd01jdlFZV2NYX3MtYUdVNDlFU19DalgxTVN4cmg5b202X3l5ZmF6dTFIdTk0QXhfdnllZVpOUl8wRlk?oc=5"
+        }
+      ],
+      "query": "Morbus Bechterew"
+    },
+    {
+      "id": "8527a50b5d9e",
+      "title": "Gesundheitskompetenz: Psychologisches Wissen für alle - Deutsches Ärzteblatt",
+      "published": "2026-12-21T12:02:00+00:00",
+      "summary": "Gesundheitskompetenz: Psychologisches Wissen für alle&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVKOW9tdUJUbk16eWhxc1NGYmdIa2t2RFBNV1ZvUHpuc3RTczVrb1N3WnJZSlNXX1poUnU1WnNnYi1FRFFmb0hteUJCNW5OMjRjT291RENrbU1fN2VibUlfUERxN1owdllFcnpJcnlVR3IxS0NwMnYySFhZSWNIMUJZc3pmX3YtUmd3MGp2RzhuUWl3V0lUcEdFVlFtWGNyQXhuanBtLUlSUVRRQUJBY1hGYm1RZUMxc0tnLTVsOW5MQQ?oc=5"
+        }
+      ],
+      "query": "Morbus Bechterew"
+    },
+    {
+      "id": "43dab1dc2b9f",
+      "title": "Natürlich stark: die Therapie der Natur-Docs gegen Bluthochdruck, Schmerzen und Stress - tele.at",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Natürlich stark: die Therapie der Natur-Docs gegen Bluthochdruck, Schmerzen und Stress&nbsp;&nbsp;tele.at",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEY0dzM2T09VWnUtRGc1eUtjYzZiT3FjTHk1ZDlONHRLeVNUQ2pjYU9kazIwQ2YxNmh2MklrMUZTVFY5QWduNTN1N0xFdFhjUWZvRzlPQUx1NHhGdUI0MV9TdE1uTHhrUWk0V3dSWW1sWC1sVnI4UVpwUHIzTUdsRlFrYW45MHV1MDEwNUNjdTNJUUEwdG5xNHVzUTBUT255bG5BQUF1LWRDOHVralVoWHBsc3NJUFR2Y1BpRkRFWGx1UG11S0JMUFAwWm5uOFg0VE5URWg1amJjY19oblBrNURB?oc=5"
+        }
+      ],
+      "query": "Morbus Bechterew"
+    },
+    {
+      "id": "7647c3af7dba",
+      "title": "Neues Leitungsteam der Selbsthilfegruppe - Fränkischer Tag",
+      "published": "2026-12-18T16:56:09+00:00",
+      "summary": "Neues Leitungsteam der Selbsthilfegruppe&nbsp;&nbsp;Fränkischer Tag",
+      "sources": [
+        {
+          "name": "Fränkischer Tag",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQW1Ydm1oSXNlVm5aeGdmeWlUZDV3cjZZMWJpbWt4b0F5QlZfYlNGQ3RZVjY1RGdaM1FuNXJfTUhNNVJ2dWQxZXpLQ3Qya2ZGak9pSVdvZG9PeDg4eDBNSjNmUXJ2eUNuR0dwTmVFa0hydDk0MnZ2MGsyNHM1aUtfSE9ieHNOS29rU2pRbmRYcEdUOG9zV0lBMWpDN240N0JuT2hsaVZQSGJMZ1RaWVJN?oc=5"
+        }
+      ],
+      "query": "Morbus Bechterew"
+    },
+    {
+      "id": "ab09102b1d7f",
+      "title": "Verbesserung der Behandlungsmöglichkeiten für Menschen mit seltenen Krankheiten. - Vietnam.vn",
+      "published": "2026-12-24T02:54:15+00:00",
+      "summary": "Verbesserung der Behandlungsmöglichkeiten für Menschen mit seltenen Krankheiten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxN3F0LXNNWFcxdnlXYTJYY2pPOFktalB6R3g5bXA5eEh6RThTbzJZdG13MVBmZEdUVnR1WkozVWNGSklCamYxQVhHb0N2VmVkT1YyRlBnUW1UMjJIRXRRRVFtbjBLV1lmSkUxMjNvbnRPY0ZTc1N0ZDVB?oc=5"
+        }
+      ],
+      "query": "Morbus Gaucher"
     }
   ]
 }

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Melanom (melanoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Melanom (melanoma). 4 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Melanom (melanoma). 9 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Melanom (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Melanom (melanoma)?">
-<strong>Melanom (melanoma)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Melanom (melanoma)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Melanom“ und li
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (9)
+
+### [Moderna Aktie: Bewertung hinkt Melanom-Erfolg hinterher](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5)
+
+2026-12-23
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5)
+
+---
+
+### [Moderna Aktie: FDA nimmt Melanom-Antrag auf die Überholspur - Börse Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEllSDljVFlaRDdPVmRwZVNqUWdvUTIwS0tYQ1pIRmxEbEFEZ19udkxfRUpabXNrQW4tZERqelJQa3JRZWhyWkdpc200elpTNFNIZkIyaGhQNnpUYmdZSzA0RjVDYzZqSXFUbUhPbHdOM3lVWmFMYmZRVVBQZlVhQkp5MnZYVkg2ZXZ3MXZCd3VkVDlVb2pTdWJTSTQ1X2FnZXZzbkxqdW9FbVNFTVV3Mg?oc=5)
+
+2026-12-23
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEllSDljVFlaRDdPVmRwZVNqUWdvUTIwS0tYQ1pIRmxEbEFEZ19udkxfRUpabXNrQW4tZERqelJQa3JRZWhyWkdpc200elpTNFNIZkIyaGhQNnpUYmdZSzA0RjVDYzZqSXFUbUhPbHdOM3lVWmFMYmZRVVBQZlVhQkp5MnZYVkg2ZXZ3MXZCd3VkVDlVb2pTdWJTSTQ1X2FnZXZzbkxqdW9FbVNFTVV3Mg?oc=5)
+
+---
+
+### [Moderna Aktie: FDA gibt beim Melanom Vorfahrt!](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201NTVHV0ZiMmY1RG4xVXRvV3gxRmRsaXNqOURmZF8tNHJRcmVudjVSWDE1a0E3YVdqMUhBS0Y4TjVzSWV2eEVtcFZIUEg0YzBLM2g3eGpjcWFaMmxMZVF3Y0ZESmxtWVJVT0x5aENiOWplZDVnWTMzc25uRkZIRTJfcU4?oc=5)
+
+2026-12-22
+
+Quelle: [Finanztrends](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201NTVHV0ZiMmY1RG4xVXRvV3gxRmRsaXNqOURmZF8tNHJRcmVudjVSWDE1a0E3YVdqMUhBS0Y4TjVzSWV2eEVtcFZIUEg0YzBLM2g3eGpjcWFaMmxMZVF3Y0ZESmxtWVJVT0x5aENiOWplZDVnWTMzc25uRkZIRTJfcU4?oc=5)
+
+---
+
+### [Merck und Moderna erhalten vorrangige Prüfung im Bereich Melanom - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5)
+
+2026-12-22
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5)
+
+---
+
+### [MSD Aktie: FDA beschleunigt Melanom-Prüfung - Börse Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZUaEU5a25aeDdfbG9tQi1jakNLQkhZTDYxMHJoRGdYVG1wSkVSQUEtNHQ4aDFYeDNfaGpmWHNPVTdwYUdlQmY0Z21hLUY3clJqdVpoOUZXSFdKRGc0U0xOZkRKQnZlT0pkanJDOE9ZVkhGY2xsZ3BDbkllWmU2ZHBkNTYtSEZtVkdndTAwaVBybkZ0VUhKcTdxVQ?oc=5)
+
+2026-12-22
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZUaEU5a25aeDdfbG9tQi1jakNLQkhZTDYxMHJoRGdYVG1wSkVSQUEtNHQ4aDFYeDNfaGpmWHNPVTdwYUdlQmY0Z21hLUY3clJqdVpoOUZXSFdKRGc0U0xOZkRKQnZlT0pkanJDOE9ZVkhGY2xsZ3BDbkllWmU2ZHBkNTYtSEZtVkdndTAwaVBybkZ0VUhKcTdxVQ?oc=5)
+
+---
 
 ### [Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5)
 

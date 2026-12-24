@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Treprostinil?">
-<strong>Treprostinil</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Treprostinil</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Treprostinil mit d
 <p><a href="{{ '/drugs/treprostinil/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
 
@@ -46,6 +46,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Treprostinil mit d
 <span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
 
 Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+---
+
+### [Natürlich stark: die Therapie der Natur-Docs gegen Bluthochdruck, Schmerzen und Stress](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEY0dzM2T09VWnUtRGc1eUtjYzZiT3FjTHk1ZDlONHRLeVNUQ2pjYU9kazIwQ2YxNmh2MklrMUZTVFY5QWduNTN1N0xFdFhjUWZvRzlPQUx1NHhGdUI0MV9TdE1uTHhrUWk0V3dSWW1sWC1sVnI4UVpwUHIzTUdsRlFrYW45MHV1MDEwNUNjdTNJUUEwdG5xNHVzUTBUT255bG5BQUF1LWRDOHVralVoWHBsc3NJUFR2Y1BpRkRFWGx1UG11S0JMUFAwWm5uOFg0VE5URWg1amJjY19oblBrNURB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Bezug: “Bluthochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [tele.at](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEY0dzM2T09VWnUtRGc1eUtjYzZiT3FjTHk1ZDlONHRLeVNUQ2pjYU9kazIwQ2YxNmh2MklrMUZTVFY5QWduNTN1N0xFdFhjUWZvRzlPQUx1NHhGdUI0MV9TdE1uTHhrUWk0V3dSWW1sWC1sVnI4UVpwUHIzTUdsRlFrYW45MHV1MDEwNUNjdTNJUUEwdG5xNHVzUTBUT255bG5BQUF1LWRDOHVralVoWHBsc3NJUFR2Y1BpRkRFWGx1UG11S0JMUFAwWm5uOFg0VE5URWg1amJjY19oblBrNURB?oc=5)
 
 ---
 

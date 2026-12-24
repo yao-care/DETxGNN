@@ -39,6 +39,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carfilzomib mit de
 
 ## Verwandte Nachrichten (50)
 
+### [Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5)
+
+---
+
+### [Schmerzloser dunkler Fleck an der Ferse, ein Jahr später wurde Krebs entdeckt.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ014WkdZVXZxcEh0VzBReFdkMmdzVHp6MUlENjJoVEx0UjI1NnU5VUxfeVZpaUNXU3M0STl2X3FUQTRULXk0VERMNHRsR3RkRF9OclpqWEljbzlwcFdua041NDNfNUxPbTJuTmxnM1liNXhIU1V1bXkxVVBDU19nWmI3MS1lVW9mYkE2RQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ014WkdZVXZxcEh0VzBReFdkMmdzVHp6MUlENjJoVEx0UjI1NnU5VUxfeVZpaUNXU3M0STl2X3FUQTRULXk0VERMNHRsR3RkRF9OclpqWEljbzlwcFdua041NDNfNUxPbTJuTmxnM1liNXhIU1V1bXkxVVBDU19nWmI3MS1lVW9mYkE2RQ?oc=5)
+
+---
+
 ### [Abendschau - Kinder mit Krebs: Bescherung in traurigen Zeiten - hier anschauen - ARD Mediathek](https://news.google.com/rss/articles/CBMisAJBVV95cUxNZzJNZXc1cDhpMXF1SnJrMi00X3UtekZxMFNvYmVCY3A5OFVwb2hySVRSUm1GSV9KYmZsQTZpaU1lM2tPZDZRY1p0VldiWXVnNEY2OVlTWWNVck92UjBUenJBNFJsLUVOaDZwT2xHV2tZN0N1SE05RW9ZNnJ5NlJYRFFCRXZ5TThVY1EzY1hreHZzOE91SWp3RE9iREZrY2JqVnBXQUZfempmVmM5RG1DZjZ2Szk3OTNBZ1pibVBFdGd6ZWVkbndhcUhpTUpTZklEWnRzMEFveDRidFdZdE5UNWM3XzU5WDVTZHdZNjlUbXZDODVIN3NMUDVRam1oQ19PWk5TY0pTVXNFNUFnOEMyX1MydkNILXhHdFdwenlRU2gyMk1HOGVXNUl1T2N1cmVy?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Krebs</span>
@@ -46,6 +66,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carfilzomib mit de
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMisAJBVV95cUxNZzJNZXc1cDhpMXF1SnJrMi00X3UtekZxMFNvYmVCY3A5OFVwb2hySVRSUm1GSV9KYmZsQTZpaU1lM2tPZDZRY1p0VldiWXVnNEY2OVlTWWNVck92UjBUenJBNFJsLUVOaDZwT2xHV2tZN0N1SE05RW9ZNnJ5NlJYRFFCRXZ5TThVY1EzY1hreHZzOE91SWp3RE9iREZrY2JqVnBXQUZfempmVmM5RG1DZjZ2Szk3OTNBZ1pibVBFdGd6ZWVkbndhcUhpTUpTZklEWnRzMEFveDRidFdZdE5UNWM3XzU5WDVTZHdZNjlUbXZDODVIN3NMUDVRam1oQ19PWk5TY0pTVXNFNUFnOEMyX1MydkNILXhHdFdwenlRU2gyMk1HOGVXNUl1T2N1cmVy?oc=5)
+
+---
+
+### [Moderna Aktie: Bewertung hinkt Melanom-Erfolg hinterher](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5)
 
 ---
 
@@ -149,6 +179,16 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9
 
 ---
 
+### [Moderna Aktie: FDA nimmt Melanom-Antrag auf die Überholspur - Börse Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEllSDljVFlaRDdPVmRwZVNqUWdvUTIwS0tYQ1pIRmxEbEFEZ19udkxfRUpabXNrQW4tZERqelJQa3JRZWhyWkdpc200elpTNFNIZkIyaGhQNnpUYmdZSzA0RjVDYzZqSXFUbUhPbHdOM3lVWmFMYmZRVVBQZlVhQkp5MnZYVkg2ZXZ3MXZCd3VkVDlVb2pTdWJTSTQ1X2FnZXZzbkxqdW9FbVNFTVV3Mg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEllSDljVFlaRDdPVmRwZVNqUWdvUTIwS0tYQ1pIRmxEbEFEZ19udkxfRUpabXNrQW4tZERqelJQa3JRZWhyWkdpc200elpTNFNIZkIyaGhQNnpUYmdZSzA0RjVDYzZqSXFUbUhPbHdOM3lVWmFMYmZRVVBQZlVhQkp5MnZYVkg2ZXZ3MXZCd3VkVDlVb2pTdWJTSTQ1X2FnZXZzbkxqdW9FbVNFTVV3Mg?oc=5)
+
+---
+
 ### [Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHFOcmN2bV9GeEN4cnp4aGxwZS1zWFEtbDg1QzlMMHFOMmdOdzN5ZEZkNE5KTi0xQlpuS0U3bEVsS3dFSlNFOXpMNkdTaFdFeDlLU3MwQUpYX3p5YThxb25hb2c0NkVaZlQyUmtQU1BQaE8yY1pHQnRIS3dwemFPN0Jueks5djc3Ykxxd3RRNDQyZ2VCcFdhczhUbFFlZm1yVm9tYVJXTUQyTjFUbVE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Krebs</span>
@@ -209,6 +249,16 @@ Quelle: [SRF](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva
 
 ---
 
+### [Moderna Aktie: FDA gibt beim Melanom Vorfahrt!](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201NTVHV0ZiMmY1RG4xVXRvV3gxRmRsaXNqOURmZF8tNHJRcmVudjVSWDE1a0E3YVdqMUhBS0Y4TjVzSWV2eEVtcFZIUEg0YzBLM2g3eGpjcWFaMmxMZVF3Y0ZESmxtWVJVT0x5aENiOWplZDVnWTMzc25uRkZIRTJfcU4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Finanztrends](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201NTVHV0ZiMmY1RG4xVXRvV3gxRmRsaXNqOURmZF8tNHJRcmVudjVSWDE1a0E3YVdqMUhBS0Y4TjVzSWV2eEVtcFZIUEg0YzBLM2g3eGpjcWFaMmxMZVF3Y0ZESmxtWVJVT0x5aENiOWplZDVnWTMzc25uRkZIRTJfcU4?oc=5)
+
+---
+
 ### [Social Media als Stütze im Kampf gegen Krebs - ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Krebs</span>
@@ -219,6 +269,16 @@ Quelle: [ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2
 
 ---
 
+### [Merck und Moderna erhalten vorrangige Prüfung im Bereich Melanom - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5)
+
+---
+
 ### [Katy Karrenbauer schildert ihren Kampf gegen den Krebs](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Krebs</span>
@@ -226,6 +286,16 @@ Quelle: [ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [1&1](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
+
+---
+
+### [MSD Aktie: FDA beschleunigt Melanom-Prüfung - Börse Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZUaEU5a25aeDdfbG9tQi1jakNLQkhZTDYxMHJoRGdYVG1wSkVSQUEtNHQ4aDFYeDNfaGpmWHNPVTdwYUdlQmY0Z21hLUY3clJqdVpoOUZXSFdKRGc0U0xOZkRKQnZlT0pkanJDOE9ZVkhGY2xsZ3BDbkllWmU2ZHBkNTYtSEZtVkdndTAwaVBybkZ0VUhKcTdxVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZUaEU5a25aeDdfbG9tQi1jakNLQkhZTDYxMHJoRGdYVG1wSkVSQUEtNHQ4aDFYeDNfaGpmWHNPVTdwYUdlQmY0Z21hLUY3clJqdVpoOUZXSFdKRGc0U0xOZkRKQnZlT0pkanJDOE9ZVkhGY2xsZ3BDbkllWmU2ZHBkNTYtSEZtVkdndTAwaVBybkZ0VUhKcTdxVQ?oc=5)
 
 ---
 
@@ -466,76 +536,6 @@ Quelle: [News.de](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON0prRXdGV
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Joyn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
-
----
-
-### [Aplastische Anämie bei CAYAs: alloSCT vs. Immunsuppression - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
-
----
-
-### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
-
----
-
-### [Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
-
----
-
-### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [HNA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
-
----
-
-### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
-
----
-
-### [Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
-
----
-
-### [Krebsüberlebensrate in Italien verbessert sich: Warum trotzdem mehr Melanom-Fälle auftreten - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Melanom</span>
-
-<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5)
 
 ---
 

@@ -1,7 +1,1038 @@
 {
-  "generated": "2026-12-24T11:56:55.123727+00:00",
-  "count": 486,
+  "generated": "2026-12-24T19:15:19.585755+00:00",
+  "count": 503,
   "news": [
+    {
+      "id": "0a596723995a",
+      "title": "Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.",
+      "published": "2026-12-24T07:44:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7af278c79ec1",
+      "title": "Schmerzloser dunkler Fleck an der Ferse, ein Jahr später wurde Krebs entdeckt.",
+      "published": "2026-12-24T05:28:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ014WkdZVXZxcEh0VzBReFdkMmdzVHp6MUlENjJoVEx0UjI1NnU5VUxfeVZpaUNXU3M0STl2X3FUQTRULXk0VERMNHRsR3RkRF9OclpqWEljbzlwcFdua041NDNfNUxPbTJuTmxnM1liNXhIU1V1bXkxVVBDU19nWmI3MS1lVW9mYkE2RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5631bdafb48",
+      "title": "Moderna Aktie: Bewertung hinkt Melanom-Erfolg hinterher",
+      "published": "2026-12-23T20:40:06+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5cd92215f34",
+      "title": "Moderna Aktie: FDA nimmt Melanom-Antrag auf die Überholspur - Börse Express",
+      "published": "2026-12-23T02:15:09+00:00",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEllSDljVFlaRDdPVmRwZVNqUWdvUTIwS0tYQ1pIRmxEbEFEZ19udkxfRUpabXNrQW4tZERqelJQa3JRZWhyWkdpc200elpTNFNIZkIyaGhQNnpUYmdZSzA0RjVDYzZqSXFUbUhPbHdOM3lVWmFMYmZRVVBQZlVhQkp5MnZYVkg2ZXZ3MXZCd3VkVDlVb2pTdWJTSTQ1X2FnZXZzbkxqdW9FbVNFTVV3Mg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be481e5827b5",
+      "title": "Moderna Aktie: FDA gibt beim Melanom Vorfahrt!",
+      "published": "2026-12-22T13:43:05+00:00",
+      "sources": [
+        {
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201NTVHV0ZiMmY1RG4xVXRvV3gxRmRsaXNqOURmZF8tNHJRcmVudjVSWDE1a0E3YVdqMUhBS0Y4TjVzSWV2eEVtcFZIUEg0YzBLM2g3eGpjcWFaMmxMZVF3Y0ZESmxtWVJVT0x5aENiOWplZDVnWTMzc25uRkZIRTJfcU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b65b5d0feae",
+      "title": "Merck und Moderna erhalten vorrangige Prüfung im Bereich Melanom - MarketScreener Schweiz",
+      "published": "2026-12-22T13:09:21+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f06706c57f0d",
+      "title": "MSD Aktie: FDA beschleunigt Melanom-Prüfung - Börse Express",
+      "published": "2026-12-22T12:31:05+00:00",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZUaEU5a25aeDdfbG9tQi1jakNLQkhZTDYxMHJoRGdYVG1wSkVSQUEtNHQ4aDFYeDNfaGpmWHNPVTdwYUdlQmY0Z21hLUY3clJqdVpoOUZXSFdKRGc0U0xOZkRKQnZlT0pkanJDOE9ZVkhGY2xsZ3BDbkllWmU2ZHBkNTYtSEZtVkdndTAwaVBybkZ0VUhKcTdxVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3e07220f130",
+      "title": "Regeneron: Cemdi-Poze übertrifft Eculizumab in Phase-3-Studie bei PNH - Investing.com Deutsch",
+      "published": "2026-12-22T12:07:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcnh6a0VyRVJXNE53c1FKdmZmVGhuaXlGRVFFMV9Odlc4b0R6SENVS3dOLVRqOEJvRWowbGNETjRvcG90bmJWblNZcDRBd3h1MGlVNWt4NUJvZkk3YXpiWlFBTEphb1NJZFNHUFlmVktPaW9ESmNuQVQwQmxjVEJ5QVJfU3k2MDJuMXZEck1MVmxvZW5mdXgzR2NrWHI4bWZjN0NpUmgwcXN6MXJoZXp4b3FHYTZlaEpndjcyNFFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "eculizumab",
+          "name": "Eculizumab",
+          "slug": "eculizumab",
+          "url": "/drugs/eculizumab/"
+        }
+      ]
+    },
+    {
+      "id": "d1673e52590d",
+      "title": "Von Alzheimer bis Sepsis: Was die Medizin 2026 vorangebracht hat - Pharmazeutische Zeitung",
+      "published": "2026-12-22T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0o1R3QzaHY1M0Jld2tfMmNVd2pHblN1TjdqUVVWY0h0R3lLblBleTBQcUYxbWVBazZfU1BTeV9SSjI3WElwUjh4ZGpiTDNnTDRWVXJlbnNfbUVia0FGWjMzTGIxU0VhY2NvaGVnWDZFeXowY19KcngwbEtOOGVyeDFMYXBScGk4M1FNLVRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "64c7123d377d",
+      "title": "Schnell informiert: Migräne-Tablinen ohne Barbiturat - Deutsches Ärzteblatt",
+      "published": "2026-12-21T12:00:21+00:00",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3af801ec139f",
+      "title": "Mira – Migräne-Radar: Kopfschmerz bürgerwissenschaftlich erforschen - Deutsches Ärzteblatt",
+      "published": "2026-12-21T08:52:24+00:00",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalRTNXJtc29NM3JSZXkyTF9uMlRwbmR3a205X3o4cDlrNllmVDFIZHE5X1BFLWhMVUNYUk9CSzU4XzgzRjhOY2MzbVkxUDZMNU9ub3pxaHBIZWxuV1p3dkpXcWoyd3lnSWczT3hXR0pfNV9zWEpQZ2pmVTE3V0ZaejZ6dFQ1TEd5ZlYwYlotTk1Td3hwRWlMc0JBdS1fS0lhMTl5cmVsaDcxTXB6aVRGZ185QVJqUmZwdjI3ZVA0ZDRKQkYtRWp5TXEtam9NR05YS1Rn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43dab1dc2b9f",
+      "title": "Natürlich stark: die Therapie der Natur-Docs gegen Bluthochdruck, Schmerzen und Stress",
+      "published": "2026-12-21T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOEY0dzM2T09VWnUtRGc1eUtjYzZiT3FjTHk1ZDlONHRLeVNUQ2pjYU9kazIwQ2YxNmh2MklrMUZTVFY5QWduNTN1N0xFdFhjUWZvRzlPQUx1NHhGdUI0MV9TdE1uTHhrUWk0V3dSWW1sWC1sVnI4UVpwUHIzTUdsRlFrYW45MHV1MDEwNUNjdTNJUUEwdG5xNHVzUTBUT255bG5BQUF1LWRDOHVralVoWHBsc3NJUFR2Y1BpRkRFWGx1UG11S0JMUFAwWm5uOFg0VE5URWg1amJjY19oblBrNURB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "Bluthochdruck",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "aa15607331f1",
+      "title": "Übergewicht aus neuen Blickwinkeln - Deutsches Ärzteblatt",
+      "published": "2026-12-20T17:25:35+00:00",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3dna2FiOEhSdmcwQU5JbnQ1SEEwYmZBYTBITVBXNnotaUVlOTBWeWxlVkMxbzFRNjBDUkJwTFFxWXpxRVJQVTMxempvRmdSMjdqRkpiaTFfUzd2RmVnN19TdXJnakZpUjJVdHhMVG5pWDl6a3k1NUlhZU9aOXJydmxLN3dvb3pqXzJhRmVvY3ZuY3hwUTVWZ0NrajR6cWdnb1pGSy1WU1U4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "Übergewicht",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f175401360ef",
+      "title": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern",
+      "published": "2026-12-20T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "Osthessen|News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakdyNzVWUGdmTWhTUk9qM1BVRkVfQ25MU2NTYzhRanlIeXRhQVo5Uk1kT3NWY0FQQ0ZLeHBRZS1waUxQYzI1c052bUdwMzlwaTNyc2VrdlB6amR3MlZfcExnRXZIQTZZclJNWEkyb0dlY1djYXBDVGx2ZGxHLUN0R2NTcFgzNW9wYllreENYTVBoSjVLVmd6aUlUWmxod1pQWGx3VVdWNNIBYEFVX3lxTE9FNEhDMmZQc3E1UFhzTWhFSDItZ3ZBbnlUaGVkNlJ4b3EwZE1rUzJfZlladEtUMUo4Q0xJZVVVNnd1dnlSVjdlNEYtUDZQSmtUejdwSVZJaG9ramhvcktiOA?oc=5"
+        },
+        {
+          "name": "Osthessen|News",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0JUZVpqMlhpckVEWGxUZkpZYUgwcHhYMFdqQmR4SWlzc29TSC1pbXRuVDVGSU5UNTItQnFKejJIZjNCVXFJOTBYbmN2bnZvbTJFQUJ4cXRpWnE5N3hsR1c5d29WMXV0alkxRGcyMmtvUHJmSGZzaHd1anIzd1JXMDR3UXV2LU83dDFJYTdxLWlNUlhtbEJ0YzRrZnYybGdGY1JoRzR2WXJfMmZBLXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15b205238c1d",
+      "title": "Christiane Endler fehlt gegen Fleury wegen Migräne - Tu Futbolero",
+      "published": "2026-12-20T10:11:59+00:00",
+      "sources": [
+        {
+          "name": "Tu Futbolero",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFZuS3lPdWUzZ2lHaHBOMWVXNEpGZ3M5bHplS1ZXUUt4ZGR3eUV1STJBekVjd3VNYkFGX2RCSEJNYnc4aWZXMHBjUFI0d3ZYT2JSOW1IcmZLSVBUV0x4R1VLTjlVT2NaVEVLcHZEaDhxSEdrdzgwOHB4eVFGOVhaNVFsTGRyc2ViNzhkWVdnelB3blF1SWFkM1BMRWNOblpZdWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2434219bd4b3",
+      "title": "Wetter Mals: 14-Tage-Trend & Regenradar",
+      "published": "2026-12-20T09:26:37+00:00",
+      "sources": [
+        {
+          "name": "wetter.net",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumab",
+              "name": "Bezlotoxumab",
+              "url": "/drugs/bezlotoxumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e68d89e8ca6",
+      "title": "Migräne: App-Nutzer erkennen Kopfschmerztage und Medikamentengebrauch besser",
+      "published": "2026-12-19T02:10:00+00:00",
+      "sources": [
+        {
+          "name": "EU-Schwerbehinderung",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUViOUt6Q0hWdUJYUC1yUWlpZ1ZfMTdUT3ZvUHpTaHh3c2VaYkRiZWZRTTQ0c0ZFcml0SXcwVTJwV3o0c0pUMXFyQkoyc3Jual9FVVdaRjNzZnNJalVUdG9ZYW9DLUZ5YmNKV2RpampZZDZQTGVZbzBTdUpwSVZTeGVJS3VoUGphT2Z1dHJySGRPZ1B2SUtaZ3NUZXhZWjZOZ244eG5YaWM2ZGpoWEd2bVRBQkVnS1RTdUEtXy1rVXMxTVhUcXZMOFZHbFU3dkFqQjhXVHdVcGU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00129d10e194",
+      "title": "Leben mit vestibulärer Migräne: Wenn Schwindel den Alltag bestimmt - Franken Fernsehen",
+      "published": "2026-12-18T22:11:16+00:00",
+      "sources": [
+        {
+          "name": "Franken Fernsehen",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JTmZibk9IUDZZcDZjaHhhb25vU01iV1llR29ENUFfbnA5UHZHRTVZRGdOUjdLVWo4RGU5TEV5cUVUSzNVWDdNTHdEdmVUTEdUdFE0VUtwSnV3WTRjQS0yd1RNcVljX2lWV0o1dHBCc3psYzc4R0Zvbjkyb0s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e2d346ae649a",
       "title": "Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung",
@@ -36,25 +1067,6 @@
           "type": "indication",
           "name": "depression",
           "keyword": "depression",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d1673e52590d",
-      "title": "Von Alzheimer bis Sepsis: Was die Medizin 2026 vorangebracht hat - Pharmazeutische Zeitung",
-      "published": "2026-12-22T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0o1R3QzaHY1M0Jld2tfMmNVd2pHblN1TjdqUVVWY0h0R3lLblBleTBQcUYxbWVBazZfU1BTeV9SSjI3WElwUjh4ZGpiTDNnTDRWVXJlbnNfbUVia0FGWjMzTGIxU0VhY2NvaGVnWDZFeXowY19KcngwbEtOOGVyeDFMYXBScGk4M1FNLVRR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer",
           "related_drugs": []
         }
       ]
@@ -299,56 +1311,6 @@
               "slug": "fenbendazole",
               "name": "Fenbendazole",
               "url": "/drugs/fenbendazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }

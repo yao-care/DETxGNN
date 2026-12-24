@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bezlotoxumab. 10 vorhergesagte Indikationen."
 permalink: /news/bezlotoxumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Bezlotoxumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bezlotoxumab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bezlotoxumab mit d
 <li>disease of uterine broad ligament</li>
 <li>lumbar spinal stenosis</li>
 <li>abdominal ectopic pregnancy</li>
-<li>celiac trunk compression syndrome</li>
+<li class="indication-matched">celiac trunk compression syndrome<span class="indication-tag">📰 MALS</span></li>
 <li>abdominal cystic lymphangioma</li>
 <li>pelvic varices</li>
 </ul></li>
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bezlotoxumab mit d
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Wetter Mals: 14-Tage-Trend & Regenradar](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">MALS</span>
+
+<span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
+
+Quelle: [wetter.net](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5)
+
+---
 
 ### [Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Übergewicht (obesity)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Übergewicht (obesity). 5 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Übergewicht (obesity). 6 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/obesity/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Übergewicht (obesity)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Übergewicht (obesity)?">
-<strong>Übergewicht (obesity)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Übergewicht (obesity)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Übergewicht“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Studie: Übergewicht hängt auch mit häufigster Magenkrebsform zusammen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNsNnZ3NlQ2UU10bU9wZ1Ffc1lvRFI1NG1jdTdNbE5PQjNJeTdhblN1Mk82SlNpTmFRYjhuSkZDRU4yWHVwRGdGWkN5T1FVR0hwbU5qOFJKajZkM3U1QWVmdGZhdnpzYnZOTEdvTjhMbTZMZGl2TzRvSjd1b2ZCSXo5a0tiNFJGZ3hEUF9kTnlPdDJNNk1fWG45TmxtZUlXMnAwWDBZN1dDOTZiV1pxT245MA?oc=5)
 
@@ -46,6 +46,14 @@ Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV9
 2026-12-21
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPakZtdFI0TTNhc1VvZGtkdGtKVlRvcFY0UWxBTlktSTBRSGhKdEV0d041SXlKRzllX241UlBHaV9ydVJQU0FWQmpIQ0o3bUpmbmhyV2VPTFdmNWNUMUVtS0tYemNQVjhiemlwcC1FUXN5c2xQZDBFdmM1Nm1uY1JuNktBekt6Q0t5dTNhT2x6Z0ItZGpG?oc=5)
+
+---
+
+### [Übergewicht aus neuen Blickwinkeln - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3dna2FiOEhSdmcwQU5JbnQ1SEEwYmZBYTBITVBXNnotaUVlOTBWeWxlVkMxbzFRNjBDUkJwTFFxWXpxRVJQVTMxempvRmdSMjdqRkpiaTFfUzd2RmVnN19TdXJnakZpUjJVdHhMVG5pWDl6a3k1NUlhZU9aOXJydmxLN3dvb3pqXzJhRmVvY3ZuY3hwUTVWZ0NrajR6cWdnb1pGSy1WU1U4Zw?oc=5)
+
+2026-12-20
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3dna2FiOEhSdmcwQU5JbnQ1SEEwYmZBYTBITVBXNnotaUVlOTBWeWxlVkMxbzFRNjBDUkJwTFFxWXpxRVJQVTMxempvRmdSMjdqRkpiaTFfUzd2RmVnN19TdXJnakZpUjJVdHhMVG5pWDl6a3k1NUlhZU9aOXJydmxLN3dvb3pqXzJhRmVvY3ZuY3hwUTVWZ0NrajR6cWdnb1pGSy1WU1U4Zw?oc=5)
 
 ---
 

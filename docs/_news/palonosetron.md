@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Palonosetron. 4 vorhergesagte Indikationen."
 permalink: /news/palonosetron/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Palonosetron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Palonosetron?">
-<strong>Palonosetron</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Palonosetron</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,67 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Palonosetron mit d
 <p><a href="{{ '/drugs/palonosetron/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (11)
+
+### [Schnell informiert: Migräne-Tablinen ohne Barbiturat - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L4)</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5)
+
+---
+
+### [Mira – Migräne-Radar: Kopfschmerz bürgerwissenschaftlich erforschen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalRTNXJtc29NM3JSZXkyTF9uMlRwbmR3a205X3o4cDlrNllmVDFIZHE5X1BFLWhMVUNYUk9CSzU4XzgzRjhOY2MzbVkxUDZMNU9ub3pxaHBIZWxuV1p3dkpXcWoyd3lnSWczT3hXR0pfNV9zWEpQZ2pmVTE3V0ZaejZ6dFQ1TEd5ZlYwYlotTk1Td3hwRWlMc0JBdS1fS0lhMTl5cmVsaDcxTXB6aVRGZ185QVJqUmZwdjI3ZVA0ZDRKQkYtRWp5TXEtam9NR05YS1Rn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L4)</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalRTNXJtc29NM3JSZXkyTF9uMlRwbmR3a205X3o4cDlrNllmVDFIZHE5X1BFLWhMVUNYUk9CSzU4XzgzRjhOY2MzbVkxUDZMNU9ub3pxaHBIZWxuV1p3dkpXcWoyd3lnSWczT3hXR0pfNV9zWEpQZ2pmVTE3V0ZaejZ6dFQ1TEd5ZlYwYlotTk1Td3hwRWlMc0JBdS1fS0lhMTl5cmVsaDcxTXB6aVRGZ185QVJqUmZwdjI3ZVA0ZDRKQkYtRWp5TXEtam9NR05YS1Rn?oc=5)
+
+---
+
+### [Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakdyNzVWUGdmTWhTUk9qM1BVRkVfQ25MU2NTYzhRanlIeXRhQVo5Uk1kT3NWY0FQQ0ZLeHBRZS1waUxQYzI1c052bUdwMzlwaTNyc2VrdlB6amR3MlZfcExnRXZIQTZZclJNWEkyb0dlY1djYXBDVGx2ZGxHLUN0R2NTcFgzNW9wYllreENYTVBoSjVLVmd6aUlUWmxod1pQWGx3VVdWNNIBYEFVX3lxTE9FNEhDMmZQc3E1UFhzTWhFSDItZ3ZBbnlUaGVkNlJ4b3EwZE1rUzJfZlladEtUMUo4Q0xJZVVVNnd1dnlSVjdlNEYtUDZQSmtUejdwSVZJaG9ramhvcktiOA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L4)</span>
+
+Quelle: [Osthessen|News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakdyNzVWUGdmTWhTUk9qM1BVRkVfQ25MU2NTYzhRanlIeXRhQVo5Uk1kT3NWY0FQQ0ZLeHBRZS1waUxQYzI1c052bUdwMzlwaTNyc2VrdlB6amR3MlZfcExnRXZIQTZZclJNWEkyb0dlY1djYXBDVGx2ZGxHLUN0R2NTcFgzNW9wYllreENYTVBoSjVLVmd6aUlUWmxod1pQWGx3VVdWNNIBYEFVX3lxTE9FNEhDMmZQc3E1UFhzTWhFSDItZ3ZBbnlUaGVkNlJ4b3EwZE1rUzJfZlladEtUMUo4Q0xJZVVVNnd1dnlSVjdlNEYtUDZQSmtUejdwSVZJaG9ramhvcktiOA?oc=5) · [Osthessen|News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0JUZVpqMlhpckVEWGxUZkpZYUgwcHhYMFdqQmR4SWlzc29TSC1pbXRuVDVGSU5UNTItQnFKejJIZjNCVXFJOTBYbmN2bnZvbTJFQUJ4cXRpWnE5N3hsR1c5d29WMXV0alkxRGcyMmtvUHJmSGZzaHd1anIzd1JXMDR3UXV2LU83dDFJYTdxLWlNUlhtbEJ0YzRrZnYybGdGY1JoRzR2WXJfMmZBLXc?oc=5)
+
+---
+
+### [Christiane Endler fehlt gegen Fleury wegen Migräne - Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFZuS3lPdWUzZ2lHaHBOMWVXNEpGZ3M5bHplS1ZXUUt4ZGR3eUV1STJBekVjd3VNYkFGX2RCSEJNYnc4aWZXMHBjUFI0d3ZYT2JSOW1IcmZLSVBUV0x4R1VLTjlVT2NaVEVLcHZEaDhxSEdrdzgwOHB4eVFGOVhaNVFsTGRyc2ViNzhkWVdnelB3blF1SWFkM1BMRWNOblpZdWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L4)</span>
+
+Quelle: [Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFZuS3lPdWUzZ2lHaHBOMWVXNEpGZ3M5bHplS1ZXUUt4ZGR3eUV1STJBekVjd3VNYkFGX2RCSEJNYnc4aWZXMHBjUFI0d3ZYT2JSOW1IcmZLSVBUV0x4R1VLTjlVT2NaVEVLcHZEaDhxSEdrdzgwOHB4eVFGOVhaNVFsTGRyc2ViNzhkWVdnelB3blF1SWFkM1BMRWNOblpZdWc?oc=5)
+
+---
+
+### [Migräne: App-Nutzer erkennen Kopfschmerztage und Medikamentengebrauch besser](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUViOUt6Q0hWdUJYUC1yUWlpZ1ZfMTdUT3ZvUHpTaHh3c2VaYkRiZWZRTTQ0c0ZFcml0SXcwVTJwV3o0c0pUMXFyQkoyc3Jual9FVVdaRjNzZnNJalVUdG9ZYW9DLUZ5YmNKV2RpampZZDZQTGVZbzBTdUpwSVZTeGVJS3VoUGphT2Z1dHJySGRPZ1B2SUtaZ3NUZXhZWjZOZ244eG5YaWM2ZGpoWEd2bVRBQkVnS1RTdUEtXy1rVXMxTVhUcXZMOFZHbFU3dkFqQjhXVHdVcGU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L4)</span>
+
+Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUViOUt6Q0hWdUJYUC1yUWlpZ1ZfMTdUT3ZvUHpTaHh3c2VaYkRiZWZRTTQ0c0ZFcml0SXcwVTJwV3o0c0pUMXFyQkoyc3Jual9FVVdaRjNzZnNJalVUdG9ZYW9DLUZ5YmNKV2RpampZZDZQTGVZbzBTdUpwSVZTeGVJS3VoUGphT2Z1dHJySGRPZ1B2SUtaZ3NUZXhZWjZOZ244eG5YaWM2ZGpoWEd2bVRBQkVnS1RTdUEtXy1rVXMxTVhUcXZMOFZHbFU3dkFqQjhXVHdVcGU?oc=5)
+
+---
+
+### [Leben mit vestibulärer Migräne: Wenn Schwindel den Alltag bestimmt - Franken Fernsehen](https://news.google.com/rss/articles/CBMifEFVX3lxTE5JTmZibk9IUDZZcDZjaHhhb25vU01iV1llR29ENUFfbnA5UHZHRTVZRGdOUjdLVWo4RGU5TEV5cUVUSzNVWDdNTHdEdmVUTEdUdFE0VUtwSnV3WTRjQS0yd1RNcVljX2lWV0o1dHBCc3psYzc4R0Zvbjkyb0s?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L4)</span>
+
+Quelle: [Franken Fernsehen](https://news.google.com/rss/articles/CBMifEFVX3lxTE5JTmZibk9IUDZZcDZjaHhhb25vU01iV1llR29ENUFfbnA5UHZHRTVZRGdOUjdLVWo4RGU5TEV5cUVUSzNVWDdNTHdEdmVUTEdUdFE0VUtwSnV3WTRjQS0yd1RNcVljX2lWV0o1dHBCc3psYzc4R0Zvbjkyb0s?oc=5)
+
+---
 
 ### [„Migräne ist von außen nicht sichtbar“: Experte über teure Tabus und Folgen für Firmen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
 

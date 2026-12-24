@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bupropion. 10 vorhergesagte Indikationen."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Bupropion
@@ -91,6 +91,16 @@ Quelle: [Aarau24](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QajllN200W
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [Main-Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5)
+
+---
+
+### [Übergewicht aus neuen Blickwinkeln - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3dna2FiOEhSdmcwQU5JbnQ1SEEwYmZBYTBITVBXNnotaUVlOTBWeWxlVkMxbzFRNjBDUkJwTFFxWXpxRVJQVTMxempvRmdSMjdqRkpiaTFfUzd2RmVnN19TdXJnakZpUjJVdHhMVG5pWDl6a3k1NUlhZU9aOXJydmxLN3dvb3pqXzJhRmVvY3ZuY3hwUTVWZ0NrajR6cWdnb1pGSy1WU1U4Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Übergewicht</span>
+
+<span class="news-basis">Bezug: “Übergewicht” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU3dna2FiOEhSdmcwQU5JbnQ1SEEwYmZBYTBITVBXNnotaUVlOTBWeWxlVkMxbzFRNjBDUkJwTFFxWXpxRVJQVTMxempvRmdSMjdqRkpiaTFfUzd2RmVnN19TdXJnakZpUjJVdHhMVG5pWDl6a3k1NUlhZU9aOXJydmxLN3dvb3pqXzJhRmVvY3ZuY3hwUTVWZ0NrajR6cWdnb1pGSy1WU1U4Zw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Quelle: [WP | Westfalenpost](https://news.google.com/rss/articles/CBMizwFBVV95cU
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [SRF](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHdzbFhlcGtnTFJsMWtiS09mUVZPYVZCSTB5a3ZXaF9aVklSUkRPbXB2ZGxMTFRkWGVlYUxkTWR5Z0hTOTdKbUF0b2VjaXBDb29KNzNtdkZMcGVTM2tyY3lXQ2QwdExUYXhVNEdTay16aW1mM0R5ZlRwVWdfUzFQTFd3eGF3MFN5cXB2OGppbVBoNDI1eXpvbTJVdzVZMFJxSEUxcU44Sl9mTVdBVDVwQmh5aUpfWmxjRHpreVBn?oc=5)
-
----
-
-### [„Ein lebhaftes Kind hat nicht automatisch ADHS“ - RP Online](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm5kOHVhTFhaeTN4WjZLdnhEbHc4QldaUUZCOHhONjloTzZ4U1B0NTZsVFk2QUFjRDVVd1ZmRkxnWUN5QlkyREwycVdMUnd1QnV2SHY4NVVBa1FxR2NNWm1ES21lUjdrWXg3Wm1CU1ZkZ1FhR291U2dmNXpObTVNUzNacUVNSS1IRjlPc1B5WEx5aVhONUFuZHotYnpiMXpHR1M2WjlVb1JaSjdKOTJSZnJvdktDUVFycTY0LWFibGVLSjJWZmFXMFNSTQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [RP Online](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm5kOHVhTFhaeTN4WjZLdnhEbHc4QldaUUZCOHhONjloTzZ4U1B0NTZsVFk2QUFjRDVVd1ZmRkxnWUN5QlkyREwycVdMUnd1QnV2SHY4NVVBa1FxR2NNWm1ES21lUjdrWXg3Wm1CU1ZkZ1FhR291U2dmNXpObTVNUzNacUVNSS1IRjlPc1B5WEx5aVhONUFuZHotYnpiMXpHR1M2WjlVb1JaSjdKOTJSZnJvdktDUVFycTY0LWFibGVLSjJWZmFXMFNSTQ?oc=5)
 
 ---
 

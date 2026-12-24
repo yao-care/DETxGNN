@@ -56,12 +56,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Nachrichten zu Aliskiren",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/alpelisib/": [
@@ -80,12 +80,12 @@
     {
       "url": "/news/ambrisentan/",
       "title": "Nachrichten zu Ambrisentan",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -109,7 +109,7 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nachrichten zu Amlodipine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -119,7 +119,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/anakinra/": [
@@ -138,12 +138,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Nachrichten zu Apixaban",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/aprepitant/": [
@@ -215,6 +215,11 @@
     {
       "url": "/news/bezlotoxumab/",
       "title": "Nachrichten zu Bezlotoxumab",
+      "count": 2
+    },
+    {
+      "url": "/news/celiac-trunk-compression-syndrome/",
+      "title": "Nachrichten zu MALS (celiac trunk compression syndrome)",
       "count": 1
     },
     {
@@ -227,7 +232,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
@@ -235,26 +240,26 @@
       "count": 10
     },
     {
-      "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 5
     },
     {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 5
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Nachrichten zu Bosentan",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gout/",
@@ -315,7 +320,7 @@
     {
       "url": "/news/obesity/",
       "title": "Nachrichten zu Übergewicht (obesity)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/busulfan/": [
@@ -385,7 +390,7 @@
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 9
     }
   ],
   "/drugs/carprofen/": [
@@ -474,24 +479,24 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nachrichten zu Clopidogrel",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/cobimetinib/": [
     {
       "url": "/news/cobimetinib/",
       "title": "Nachrichten zu Cobimetinib",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 9
     }
   ],
   "/drugs/cyclosporine/": [
@@ -709,6 +714,13 @@
       "url": "/news/ewing-sarcoma/",
       "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
       "count": 2
+    }
+  ],
+  "/drugs/eculizumab/": [
+    {
+      "url": "/news/eculizumab/",
+      "title": "Nachrichten zu Eculizumab",
+      "count": 1
     }
   ],
   "/drugs/elbasvir/": [
@@ -969,12 +981,12 @@
     {
       "url": "/news/fremanezumab/",
       "title": "Nachrichten zu Fremanezumab",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/fulvestrant/": [
@@ -998,12 +1010,12 @@
     {
       "url": "/news/galcanezumab/",
       "title": "Nachrichten zu Galcanezumab",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/gilteritinib/": [
@@ -1204,12 +1216,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Nachrichten zu Iloprost",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1257,12 +1269,12 @@
     {
       "url": "/news/inclisiran/",
       "title": "Nachrichten zu Inclisiran",
-      "count": 6
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/indacaterol/": [
@@ -1286,24 +1298,24 @@
     {
       "url": "/news/ipilimumab/",
       "title": "Nachrichten zu Ipilimumab",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 9
     }
   ],
   "/drugs/irbesartan/": [
     {
       "url": "/news/irbesartan/",
       "title": "Nachrichten zu Irbesartan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/iron/": [
@@ -1334,17 +1346,17 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nachrichten zu Lacosamide",
-      "count": 16
+      "count": 22
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 11
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
       "count": 9
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1576,7 +1588,7 @@
     {
       "url": "/news/memantine/",
       "title": "Nachrichten zu Memantine",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/alzheimer-disease/",
@@ -1586,7 +1598,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1883,12 +1895,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Nachrichten zu Orlistat",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/obesity/",
       "title": "Nachrichten zu Übergewicht (obesity)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/oxybutynin/": [
@@ -1931,12 +1943,12 @@
     {
       "url": "/news/palonosetron/",
       "title": "Nachrichten zu Palonosetron",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/panobinostat/": [
@@ -1979,12 +1991,12 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Nachrichten zu Pembrolizumab",
-      "count": 7
+      "count": 12
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2064,12 +2076,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "Nachrichten zu Prasugrel",
-      "count": 6
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2093,12 +2105,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nachrichten zu Pregabalin",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2110,17 +2122,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "Nachrichten zu Prilocaine",
-      "count": 13
+      "count": 19
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 11
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
       "count": 8
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
     }
   ],
   "/drugs/prucalopride/": [
@@ -2374,12 +2386,12 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Nachrichten zu Selpercatinib",
-      "count": 6
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2403,17 +2415,17 @@
     {
       "url": "/news/sevoflurane/",
       "title": "Nachrichten zu Sevoflurane",
-      "count": 15
+      "count": 21
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 11
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nachrichten zu Fibromyalgie (fibromyalgia)",
       "count": 8
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2503,12 +2515,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Nachrichten zu Sotatercept",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/transitional-cell-carcinoma/",
@@ -2544,12 +2556,12 @@
     {
       "url": "/news/tadalafil/",
       "title": "Nachrichten zu Tadalafil",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/tasimelteon/": [
@@ -2580,7 +2592,7 @@
     {
       "url": "/news/telmisartan/",
       "title": "Nachrichten zu Telmisartan",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -2590,7 +2602,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/teprotumumab/": [
@@ -2713,29 +2725,29 @@
     {
       "url": "/news/trametinib/",
       "title": "Nachrichten zu Trametinib",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 9
     }
   ],
   "/drugs/travoprost/": [
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 10
+      "count": 11
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 5
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -2747,12 +2759,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Nachrichten zu Treprostinil",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2832,7 +2844,7 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/heart-disease/",
@@ -2842,7 +2854,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/vandetanib/": [
@@ -2866,17 +2878,17 @@
     {
       "url": "/news/varenicline/",
       "title": "Nachrichten zu Varenicline",
-      "count": 16
+      "count": 22
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 10
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3022,12 +3034,12 @@
     {
       "url": "/news/ziconotide/",
       "title": "Nachrichten zu Ziconotide",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/zidovudine/": [
