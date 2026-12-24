@@ -1,7 +1,145 @@
 {
-  "generated": "2026-12-24T19:15:19.585755+00:00",
+  "generated": "2026-12-24T23:47:28.541194+00:00",
   "count": 503,
   "news": [
+    {
+      "id": "fe9720e8f5f7",
+      "title": "THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten",
+      "published": "2026-12-23T05:19:00+00:00",
+      "sources": [
+        {
+          "name": "FinanzNachrichten.de",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5bced13e9a35",
+      "title": "Typ-2-Diabetes: Vitamin D und Omega-3-Fettsäuren erhalten Nierenfunktion nicht - Deutsches Ärzteblatt",
+      "published": "2026-12-21T22:29:39+00:00",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMWJaaU1pMVRXR0VNb05nUjhSUElMcFYtT2ozS1NUZXlLdTdKSXQ3MmJHVXpSSlMyOXg5Qk1rX21WWGNGRnRuRmxyY256X21rLUg4T09wT3ZKR2kxZGdWeFBNMU81WmdYUUVKaTlnOThrT2ZYMDFWUjh1S3dON1dMY253d3lodTh5V3Y2ZEtsVVFlcnBXZ1IwLUowSHAwUnVoZHRseFBxYUJBdE5zVUp1em9LSC1tVEtDODAwTFJncXM2SE5iaFcxZHlrUjVRVEtJRlZzT05vS1FyV3hqSE5MMElXaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "652dbccb7153",
+      "title": "mRNA-Therapie zeigt ermutigende Ergebnisse bei Blasenkrebs",
+      "published": "2026-12-19T16:04:08+00:00",
+      "sources": [
+        {
+          "name": "imTicker",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc85e9aca5dd",
+      "title": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse",
+      "published": "2026-12-18T08:36:17+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "0a596723995a",
       "title": "Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.",
@@ -984,56 +1122,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e2d346ae649a",
       "title": "Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung",
       "published": "2026-12-23T03:10:00+00:00",
@@ -1091,31 +1179,6 @@
               "slug": "carfilzomib",
               "name": "Carfilzomib",
               "url": "/drugs/carfilzomib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fc85e9aca5dd",
-      "title": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse",
-      "published": "2026-12-18T08:36:17+00:00",
-      "sources": [
-        {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary bladder carcinoma",
-          "keyword": "Blasenkrebs",
-          "related_drugs": [
-            {
-              "slug": "fenbendazole",
-              "name": "Fenbendazole",
-              "url": "/drugs/fenbendazole/"
             }
           ]
         }
@@ -2621,31 +2684,6 @@
       ]
     },
     {
-      "id": "652dbccb7153",
-      "title": "mRNA-Therapie zeigt ermutigende Ergebnisse bei Blasenkrebs",
-      "published": "2026-12-19T16:04:08+00:00",
-      "sources": [
-        {
-          "name": "imTicker",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary bladder carcinoma",
-          "keyword": "Blasenkrebs",
-          "related_drugs": [
-            {
-              "slug": "fenbendazole",
-              "name": "Fenbendazole",
-              "url": "/drugs/fenbendazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2e75b69361db",
       "title": "Moderna Inc.-Aktie: Krebsimpfstoff erreicht Zwischenziel bei Blasenkrebs - AD HOC NEWS",
       "published": "2026-12-19T11:06:44+00:00",
@@ -3052,25 +3090,6 @@
               "url": "/drugs/venetoclax/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fe9720e8f5f7",
-      "title": "THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten",
-      "published": "2026-12-23T05:19:00+00:00",
-      "sources": [
-        {
-          "name": "FinanzNachrichten.de",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
         }
       ]
     },
@@ -5619,25 +5638,6 @@
           "type": "indication",
           "name": "obesity",
           "keyword": "Übergewicht",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5bced13e9a35",
-      "title": "Typ-2-Diabetes: Vitamin D und Omega-3-Fettsäuren erhalten Nierenfunktion nicht - Deutsches Ärzteblatt",
-      "published": "2026-12-21T22:29:39+00:00",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMWJaaU1pMVRXR0VNb05nUjhSUElMcFYtT2ozS1NUZXlLdTdKSXQ3MmJHVXpSSlMyOXg5Qk1rX21WWGNGRnRuRmxyY256X21rLUg4T09wT3ZKR2kxZGdWeFBNMU81WmdYUUVKaTlnOThrT2ZYMDFWUjh1S3dON1dMY253d3lodTh5V3Y2ZEtsVVFlcnBXZ1IwLUowSHAwUnVoZHRseFBxYUJBdE5zVUp1em9LSC1tVEtDODAwTFJncXM2SE5iaFcxZHlrUjVRVEtJRlZzT05vS1FyV3hqSE5MMElXaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "Diabetes",
           "related_drugs": []
         }
       ]
