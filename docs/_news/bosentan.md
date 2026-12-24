@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentan. 8 vorhergesagte Indikationen."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bosentan?">
-<strong>Bosentan</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Bosentan</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentan mit den n
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (9)
+
+### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Hypertonie</span>
+
+<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+---
+
+### [Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
+
+---
+
+### [Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5)
+
+---
 
 ### [Computer bewertet Operationsindikation bei portaler Hypertension - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUHVfS3lWU3ZwdjZpaUp2ZkphUUgwREt5Nm93UHZscmdneXJ4Y3lOX3FVQVFfTHRPT2FHTVdYMHAtNWJrYmxHdWg0LXYzWXp3bm5WbjhWWnV4a2ZnaVo5aHNjOXMweWtqV0diSk1sYkExQU83emhRSndISi1URW1ZRldJS0dnU2w1N2lNdWsxNmRXTHp4dU1QSXZiaUlzQlVzUU5vUENRblZLUFo1SmYwc1huU2xaYUJ0V1lsQUhIWGlsQ19Gb0pYNFNtT0tzZmY2?oc=5)
 

@@ -1,6 +1,6 @@
 {
-  "total": 536,
-  "generated_at": "2026-12-22T18:45:11.363387",
+  "total": 474,
+  "generated_at": "2026-12-24T04:54:11.710380",
   "drugs": [
     {
       "name": "Abacavir",
@@ -161,26 +161,6 @@
       "approved_indication": "Nicht-kleinzelliges Lungenkarzinom (NSCLC)"
     },
     {
-      "name": "Alectinib Hydrochloride",
-      "file": "alectinib_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Alectinib",
-      "predicted_indications": [
-        "fibromatosis, gingival",
-        "fibroma of lung",
-        "hamartoma of lung",
-        "lung benign neoplasm",
-        "lung germ cell tumor",
-        "pulmonary sulcus neoplasm",
-        "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome",
-        "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
-        "junctional epidermolysis bullosa"
-      ],
-      "approved_indication": "Carcinoma, Non-Small-Cell Lung"
-    },
-    {
       "name": "Alglucosidase Alfa",
       "file": "alglucosidase_alfa.md",
       "evidence_level": "L5",
@@ -279,19 +259,6 @@
       "approved_indication": "Lambert-Eaton-Myasthenie-Syndrom"
     },
     {
-      "name": "Amifampridine Phosphate",
-      "file": "amifampridine_phosphate.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Amifampridine",
-      "predicted_indications": [
-        "glaucoma",
-        "acute intermittent porphyria"
-      ],
-      "approved_indication": "Lambert-Eaton Myasthenic Syndrome; Paraneoplastic"
-    },
-    {
       "name": "Amikacin",
       "file": "amikacin.md",
       "evidence_level": "L5",
@@ -311,27 +278,6 @@
         "meningococcemia"
       ],
       "approved_indication": "Atemwegsinfektionen"
-    },
-    {
-      "name": "Amikacin Sulfate",
-      "file": "amikacin_sulfate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Amikacin",
-      "predicted_indications": [
-        "paratyphoid fever",
-        "diffuse scleroderma",
-        "punctate epithelial keratoconjunctivitis",
-        "typhoid fever",
-        "epiglottitis",
-        "salmonellosis",
-        "congenital analbuminemia",
-        "hyperamylasemia",
-        "polyclonal hyperviscosity syndrome",
-        "meningococcemia"
-      ],
-      "approved_indication": "Respiratory Tract Infections"
     },
     {
       "name": "Amlodipine",
@@ -354,45 +300,12 @@
       "approved_indication": "Hypertonie"
     },
     {
-      "name": "Amlodipine Besilate",
-      "file": "amlodipine_besilate.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Amlodipine",
-      "predicted_indications": [
-        "brain stem infarction",
-        "pulmonary hypertension owing to lung disease and/or hypoxia",
-        "pulmonary hypertension with unclear multifactorial mechanism",
-        "malignant hypertensive renal disease",
-        "cerebral artery occlusion",
-        "Braddock syndrome",
-        "MRI defined brain infarct",
-        "ABri amyloidosis",
-        "intracerebral hemorrhage"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
       "name": "Anagrelide",
       "file": "anagrelide.md",
       "evidence_level": "L5",
       "indication_count": 2,
       "predicted_indication": "",
       "inn": "ANAGRELIDE",
-      "predicted_indications": [
-        "reactive thrombocytosis",
-        "inverse Klippel-Trenaunay syndrome"
-      ],
-      "approved_indication": "Thrombocythemia, Essential"
-    },
-    {
-      "name": "Anagrelide Hydrochloride",
-      "file": "anagrelide_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Anagrelide",
       "predicted_indications": [
         "reactive thrombocytosis",
         "inverse Klippel-Trenaunay syndrome"
@@ -510,26 +423,6 @@
     {
       "name": "Asenapine",
       "file": "asenapine.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Asenapine",
-      "predicted_indications": [
-        "retinal dystrophy with or without extraocular anomalies",
-        "congenital disorder of glycosylation with defective fucosylation",
-        "hydranencephaly (disease)",
-        "syndromic myopia",
-        "myopia X-linked",
-        "Charcot-Marie-Tooth disease, demyelinating, type 1G",
-        "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
-        "myopia 26, X-linked, female-limited",
-        "atypical glycine encephalopathy"
-      ],
-      "approved_indication": "Bipolar Disorder"
-    },
-    {
-      "name": "Asenapine Maleate",
-      "file": "asenapine_maleate.md",
       "evidence_level": "L5",
       "indication_count": 9,
       "predicted_indication": "",
@@ -687,26 +580,6 @@
       "approved_indication": "Thrombocytopenia"
     },
     {
-      "name": "Avatrombopag Maleate",
-      "file": "avatrombopag_maleate.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Avatrombopag",
-      "predicted_indications": [
-        "marcothrombocytopenia with mitral valve insufficiency",
-        "hereditary thrombocytopenia with normal platelets",
-        "transient neonatal thrombocytopenia",
-        "dense granule disease",
-        "amyotrophic lateral sclerosis",
-        "bilateral parasagittal parieto-occipital polymicrogyria",
-        "lower motor neuron syndrome with late-adult onset",
-        "Mills syndrome",
-        "monomelic amyotrophy"
-      ],
-      "approved_indication": "Thrombocytopenia"
-    },
-    {
       "name": "Avelumab",
       "file": "avelumab.md",
       "evidence_level": "L5",
@@ -740,21 +613,6 @@
         "polyclonal hyperviscosity syndrome"
       ],
       "approved_indication": "Infektionen durch gramnegative Bakterien, Harnwegs"
-    },
-    {
-      "name": "Avibactam Sodium",
-      "file": "avibactam_sodium.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Avibactam",
-      "predicted_indications": [
-        "ureter tuberculosis",
-        "urinary schistosomiasis",
-        "hyperamylasemia",
-        "polyclonal hyperviscosity syndrome"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Axitinib",
@@ -839,21 +697,6 @@
       "approved_indication": "Tuberculosis, Multidrug-Resistant"
     },
     {
-      "name": "Bedaquiline Fumarate",
-      "file": "bedaquiline_fumarate.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Bedaquiline",
-      "predicted_indications": [
-        "vulvovaginal candidiasis",
-        "fascioliasis",
-        "urea cycle disorder",
-        "esophageal candidiasis"
-      ],
-      "approved_indication": "Tuberculosis, Multidrug-Resistant"
-    },
-    {
       "name": "Belimumab",
       "file": "belimumab.md",
       "evidence_level": "L5",
@@ -906,21 +749,6 @@
       "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
-      "name": "Benazepril Hydrochloride",
-      "file": "benazepril_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Benazepril",
-      "predicted_indications": [
-        "malignant hypertensive renal disease",
-        "pulmonary hypertension with unclear multifactorial mechanism",
-        "pulmonary hypertension owing to lung disease and/or hypoxia",
-        "Braddock syndrome"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
       "name": "Benralizumab",
       "file": "benralizumab.md",
       "evidence_level": "L5",
@@ -940,24 +768,6 @@
       "name": "Betamethasone",
       "file": "betamethasone.md",
       "evidence_level": "L4",
-      "indication_count": 7,
-      "predicted_indication": "",
-      "inn": "Betamethasone",
-      "predicted_indications": [
-        "alopecia mucinosa",
-        "telogen effluvium",
-        "Quinquaud's folliculitis decalvans",
-        "alopecia antibody deficiency",
-        "hereditary hypotrichosis with recurrent skin vesicles",
-        "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome",
-        "atrichia with papular lesions"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
-      "name": "Betamethasone Acetate",
-      "file": "betamethasone_acetate.md",
-      "evidence_level": "L5",
       "indication_count": 7,
       "predicted_indication": "",
       "inn": "Betamethasone",
@@ -1224,23 +1034,6 @@
       "approved_indication": "Opioid-Related Disorders"
     },
     {
-      "name": "Buprenorphine Hydrochloride",
-      "file": "buprenorphine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "predicted_indication": "",
-      "inn": "Buprenorphine",
-      "predicted_indications": [
-        "acute intermittent porphyria",
-        "lingual-facial-buccal dyskinesia",
-        "chronic tic disorder",
-        "continuous spikes and waves during sleep",
-        "benign shuddering attacks",
-        "extrapyramidal and movement disease"
-      ],
-      "approved_indication": "Opioid-Related Disorders"
-    },
-    {
       "name": "Bupropion",
       "file": "bupropion.md",
       "evidence_level": "L1",
@@ -1260,27 +1053,6 @@
         "obsolete hypertelorism (disease)"
       ],
       "approved_indication": "Adipositas; Übergewicht"
-    },
-    {
-      "name": "Bupropion Hydrochloride",
-      "file": "bupropion_hydrochloride.md",
-      "evidence_level": "L2",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Bupropion",
-      "predicted_indications": [
-        "attention deficit-hyperactivity disorder",
-        "attention deficit hyperactivity disorder, inattentive type",
-        "faciodigitogenital syndrome",
-        "specific developmental disorder",
-        "chondromyxoid fibroma",
-        "proximal 16p11.2 microdeletion syndrome",
-        "hypervitaminosis",
-        "benign paroxysmal torticollis of infancy",
-        "trigeminal nerve neoplasm",
-        "obsolete hypertelorism (disease)"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Busulfan",
@@ -1359,25 +1131,6 @@
     {
       "name": "Caffeine",
       "file": "caffeine.md",
-      "evidence_level": "L5",
-      "indication_count": 8,
-      "predicted_indication": "",
-      "inn": "Caffeine",
-      "predicted_indications": [
-        "nasal cavity disease",
-        "thrombotic disease",
-        "papillary conjunctivitis",
-        "neuralgia",
-        "glossodynia",
-        "coccygodynia",
-        "trigeminal autonomic cephalalgia",
-        "vein disease"
-      ],
-      "approved_indication": "Apnea"
-    },
-    {
-      "name": "Caffeine Citrate",
-      "file": "caffeine_citrate.md",
       "evidence_level": "L5",
       "indication_count": 8,
       "predicted_indication": "",
@@ -1542,27 +1295,6 @@
         "premalignant hematological system disease"
       ],
       "approved_indication": "Bacterial Infections"
-    },
-    {
-      "name": "Ceftolozane Sulfate",
-      "file": "ceftolozane_sulfate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Ceftolozane",
-      "predicted_indications": [
-        "Ureaplasma urethritis",
-        "gonococcal urethritis",
-        "uterine inflammatory disease",
-        "xanthogranulomatous pyelonephritis",
-        "polyclonal hyperviscosity syndrome",
-        "hyperamylasemia",
-        "urogenital tuberculosis",
-        "congenital analbuminemia",
-        "blood group incompatibility",
-        "premalignant hematological system disease"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Cemiplimab",
@@ -1783,26 +1515,6 @@
       "approved_indication": "Gramnegative bakterielle Infektionen"
     },
     {
-      "name": "Cilastatin Sodium",
-      "file": "cilastatin_sodium.md",
-      "evidence_level": "L4",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Cilastatin",
-      "predicted_indications": [
-        "staphylococcus aureus infection",
-        "chronic rhinosinusitis",
-        "chronic ethmoidal sinusitis",
-        "sinusitis",
-        "paranasal sinus neoplasm (disease)",
-        "paratyphoid fever",
-        "bronchitis",
-        "diffuse scleroderma",
-        "salmonellosis"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
       "name": "Cladribine",
       "file": "cladribine.md",
       "evidence_level": "L5",
@@ -1859,25 +1571,6 @@
       "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
-      "name": "Clomipramine Hydrochloride",
-      "file": "clomipramine_hydrochloride.md",
-      "evidence_level": "L3",
-      "indication_count": 8,
-      "predicted_indication": "",
-      "inn": "Clomipramine",
-      "predicted_indications": [
-        "anxiety disorder",
-        "benign paroxysmal torticollis of infancy",
-        "paranoid personality disorder",
-        "schizotypal personality disorder",
-        "schizoid personality disorder",
-        "histrionic personality disorder (disease)",
-        "agoraphobia",
-        "attention deficit-hyperactivity disorder"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
       "name": "Clopidogrel",
       "file": "clopidogrel.md",
       "evidence_level": "L5",
@@ -1894,24 +1587,6 @@
         "rheumatoid arthritis"
       ],
       "approved_indication": "Periphere Gefäßerkrankungen, Schlaganfall, Myokard"
-    },
-    {
-      "name": "Clopidogrel Hydrochloride",
-      "file": "clopidogrel_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 7,
-      "predicted_indication": "",
-      "inn": "Clopidogrel",
-      "predicted_indications": [
-        "migraine with brainstem aura",
-        "migraine disorder",
-        "osteoarthritis",
-        "tendinitis",
-        "idiopathic granulomatous myositis",
-        "myositis fibrosa",
-        "rheumatoid arthritis"
-      ],
-      "approved_indication": "Peripheral Vascular Diseases; Stroke; Myocardial I"
     },
     {
       "name": "Cobicistat",
@@ -2076,27 +1751,6 @@
       "approved_indication": "Soft Tissue Infections; Skin Diseases, Bacterial"
     },
     {
-      "name": "Dalbavancin Hydrochloride",
-      "file": "dalbavancin_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Dalbavancin",
-      "predicted_indications": [
-        "postinfectious vasculitis",
-        "post-bacterial disorder",
-        "post-infectious syndrome",
-        "infective urethral stricture",
-        "Chagas cardiomyopathy",
-        "infection-related hemolytic uremic syndrome",
-        "otitis externa",
-        "ophthalmic herpes zoster",
-        "infectious mononucleosis",
-        "orbital cellulitis"
-      ],
-      "approved_indication": "Soft Tissue Infections; Skin Diseases, Bacterial"
-    },
-    {
       "name": "Dantrolene",
       "file": "dantrolene.md",
       "evidence_level": "L5",
@@ -2184,26 +1838,6 @@
       "approved_indication": "Vorläuferzell-lymphoblastische Leukämie/Lymphom; B"
     },
     {
-      "name": "Dasatinib Monohydrate",
-      "file": "dasatinib_monohydrate.md",
-      "evidence_level": "L2",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Dasatinib",
-      "predicted_indications": [
-        "Ewing sarcoma",
-        "liposarcoma",
-        "fibromatosis, gingival",
-        "dermatofibrosarcoma protuberans",
-        "ovarian myxoid liposarcoma",
-        "ganglioneuroblastoma (disease)",
-        "vertebral anomalies and variable endocrine and T-cell dysfunction",
-        "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
-        "hamartoma of lung"
-      ],
-      "approved_indication": "Precursor Cell Lymphoblastic Leukemia-Lymphoma; Le"
-    },
-    {
       "name": "Daunorubicin",
       "file": "daunorubicin.md",
       "evidence_level": "L2",
@@ -2223,27 +1857,6 @@
         "pulmonary blastoma"
       ],
       "approved_indication": "Akute myeloische Leukämie"
-    },
-    {
-      "name": "Daunorubicin Hydrochloride",
-      "file": "daunorubicin_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Daunorubicin",
-      "predicted_indications": [
-        "Hodgkins lymphoma",
-        "vertebral anomalies and variable endocrine and T-cell dysfunction",
-        "ganglioneuroblastoma (disease)",
-        "neuroblastoma",
-        "ALK-positive large B-cell lymphoma",
-        "adenosarcoma",
-        "retroperitoneal neoplasm",
-        "small cell lung carcinoma",
-        "primary pulmonary lymphoma",
-        "pulmonary blastoma"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Decitabine",
@@ -2524,20 +2137,6 @@
       "approved_indication": "HIV Infections"
     },
     {
-      "name": "Dolutegravir Sodium",
-      "file": "dolutegravir_sodium.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Dolutegravir",
-      "predicted_indications": [
-        "feline acquired immunodeficiency syndrome",
-        "simian immunodeficiency virus infection",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
-      ],
-      "approved_indication": "HIV Infections"
-    },
-    {
       "name": "Doravirine",
       "file": "doravirine.md",
       "evidence_level": "L5",
@@ -2554,25 +2153,6 @@
     {
       "name": "Doxorubicin",
       "file": "doxorubicin.md",
-      "evidence_level": "L1",
-      "indication_count": 8,
-      "predicted_indication": "",
-      "inn": "Doxorubicin",
-      "predicted_indications": [
-        "Ewing sarcoma",
-        "well-differentiated fetal adenocarcinoma of the lung",
-        "primary pulmonary lymphoma",
-        "pulmonary blastoma",
-        "monocytic leukemia",
-        "botryoid-type embryonal rhabdomyosarcoma of the vagina",
-        "parameningeal embryonal rhabdomyosarcoma",
-        "rhabdomyosarcoma (disease)"
-      ],
-      "approved_indication": "Sarcoma, Kaposi; Multiple Myeloma; Ovarian Neoplas"
-    },
-    {
-      "name": "Doxorubicin Hydrochloride",
-      "file": "doxorubicin_hydrochloride.md",
       "evidence_level": "L1",
       "indication_count": 8,
       "predicted_indication": "",
@@ -2616,27 +2196,6 @@
       "indication_count": 10,
       "predicted_indication": "",
       "inn": "DULOXETINE",
-      "predicted_indications": [
-        "benign paroxysmal torticollis of infancy",
-        "agoraphobia",
-        "obsessive-compulsive disorder",
-        "schizotypal personality disorder",
-        "paranoid personality disorder",
-        "schizoid personality disorder",
-        "histrionic personality disorder (disease)",
-        "Ohdo syndrome and variants",
-        "ligneous conjunctivitis",
-        "blepharophimosis - intellectual disability syndrome, Ohdo type"
-      ],
-      "approved_indication": "Neuralgia; Depressive Disorder, Major; Anxiety Dis"
-    },
-    {
-      "name": "Duloxetine Hydrochloride",
-      "file": "duloxetine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Duloxetine",
       "predicted_indications": [
         "benign paroxysmal torticollis of infancy",
         "agoraphobia",
@@ -2929,18 +2488,6 @@
       "approved_indication": "Venöse Thromboembolie"
     },
     {
-      "name": "Enoxaparin Sodium",
-      "file": "enoxaparin_sodium.md",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "predicted_indication": "",
-      "inn": "Enoxaparin",
-      "predicted_indications": [
-        "thrombophilia due to protein C deficiency, autosomal recessive"
-      ],
-      "approved_indication": "Venous Thromboembolism"
-    },
-    {
       "name": "Entacapone",
       "file": "entacapone.md",
       "evidence_level": "L5",
@@ -2980,26 +2527,6 @@
         "hepatitis A virus infection"
       ],
       "approved_indication": "Chronische Hepatitis B"
-    },
-    {
-      "name": "Entecavir Monohydrate",
-      "file": "entecavir_monohydrate.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Entecavir",
-      "predicted_indications": [
-        "chronic hepatitis C virus infection",
-        "HIV infectious disease",
-        "hepatitis C virus infection",
-        "feline acquired immunodeficiency syndrome",
-        "simian immunodeficiency virus infection",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-        "hepatitis, viral, animal",
-        "hepatitis E virus infection",
-        "hepatitis A virus infection"
-      ],
-      "approved_indication": "Hepatitis B, Chronic; Hepatitis B"
     },
     {
       "name": "Enzalutamide",
@@ -3090,40 +2617,8 @@
       "approved_indication": "Brustkrebs (Brustneoplasien); Liposarkom"
     },
     {
-      "name": "Eribulin Mesylate",
-      "file": "eribulin_mesylate.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Eribulin",
-      "predicted_indications": [
-        "autosomal recessive familial Mediterranean fever",
-        "dermatofibrosarcoma protuberans",
-        "pleural mesothelioma",
-        "malignant peritoneal mesothelioma",
-        "pleural adenomatoid tumor",
-        "pleural biphasic mesothelioma",
-        "fibroblastic neoplasm",
-        "pleural epithelioid mesothelioma",
-        "heart fibrosarcoma"
-      ],
-      "approved_indication": "Breast Neoplasms; Liposarcoma"
-    },
-    {
       "name": "Ertapenem",
       "file": "ertapenem.md",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "predicted_indication": "",
-      "inn": "Ertapenem",
-      "predicted_indications": [
-        "bacterial arthritis"
-      ],
-      "approved_indication": "Community-Acquired Infections; Streptococcal Infec"
-    },
-    {
-      "name": "Ertapenem Sodium",
-      "file": "ertapenem_sodium.md",
       "evidence_level": "L5",
       "indication_count": 1,
       "predicted_indication": "",
@@ -3145,19 +2640,6 @@
         "benign paroxysmal torticollis of infancy"
       ],
       "approved_indication": "Depressive Störung"
-    },
-    {
-      "name": "Esketamine Hydrochloride",
-      "file": "esketamine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Esketamine",
-      "predicted_indications": [
-        "agoraphobia",
-        "benign paroxysmal torticollis of infancy"
-      ],
-      "approved_indication": "Depressive Disorder"
     },
     {
       "name": "Esomeprazole",
@@ -3201,21 +2683,6 @@
       "name": "Etelcalcetide",
       "file": "etelcalcetide.md",
       "evidence_level": "L4",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Etelcalcetide",
-      "predicted_indications": [
-        "hyperphosphatemia (disease)",
-        "esophageal varices without bleeding",
-        "esophageal varices with bleeding",
-        "varicose disease"
-      ],
-      "approved_indication": "Hyperparathyroidism, Secondary"
-    },
-    {
-      "name": "Etelcalcetide Hydrochloride",
-      "file": "etelcalcetide_hydrochloride.md",
-      "evidence_level": "L5",
       "indication_count": 4,
       "predicted_indication": "",
       "inn": "Etelcalcetide",
@@ -3355,21 +2822,6 @@
         "frontorhiny"
       ],
       "approved_indication": "Myoklonische Epilepsien"
-    },
-    {
-      "name": "Fenfluramine Hydrochloride",
-      "file": "fenfluramine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Fenfluramine",
-      "predicted_indications": [
-        "proximal 16p11.2 microdeletion syndrome",
-        "hypervitaminosis",
-        "obsolete hypertelorism (disease)",
-        "frontorhiny"
-      ],
-      "approved_indication": "Epilepsies, Myoclonic"
     },
     {
       "name": "Fenofibrate",
@@ -3648,18 +3100,6 @@
       "approved_indication": "Akute myeloische Leukämie"
     },
     {
-      "name": "Gilteritinib Fumarate",
-      "file": "gilteritinib_fumarate.md",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "predicted_indication": "",
-      "inn": "Gilteritinib",
-      "predicted_indications": [
-        "bulbar polio"
-      ],
-      "approved_indication": ""
-    },
-    {
       "name": "Gimeracil",
       "file": "gimeracil.md",
       "evidence_level": "L5",
@@ -3871,24 +3311,6 @@
       "approved_indication": "Attention Deficit Disorder with Hyperactivity"
     },
     {
-      "name": "Guanfacine Hydrochloride",
-      "file": "guanfacine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 7,
-      "predicted_indication": "",
-      "inn": "Guanfacine",
-      "predicted_indications": [
-        "faciodigitogenital syndrome",
-        "specific developmental disorder",
-        "chondromyxoid fibroma",
-        "trichotillomania",
-        "manic bipolar affective disorder",
-        "restless legs syndrome",
-        "Tourette syndrome"
-      ],
-      "approved_indication": "Attention Deficit Disorder with Hyperactivity"
-    },
-    {
       "name": "Halofuginone",
       "file": "halofuginone.md",
       "evidence_level": "L5",
@@ -3972,23 +3394,6 @@
       "indication_count": 6,
       "predicted_indication": "",
       "inn": "ICATIBANT",
-      "predicted_indications": [
-        "serpinopathy with toxic serpin polymerization",
-        "pseudo-von Willebrand disease",
-        "primary release disorder of platelets",
-        "immune-mediated necrotizing myopathy",
-        "antisynthetase syndrome",
-        "Glanzmann thrombasthenia"
-      ],
-      "approved_indication": "Angioedemas, Hereditary"
-    },
-    {
-      "name": "Icatibant Acetate",
-      "file": "icatibant_acetate.md",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "predicted_indication": "",
-      "inn": "Icatibant",
       "predicted_indications": [
         "serpinopathy with toxic serpin polymerization",
         "pseudo-von Willebrand disease",
@@ -4160,26 +3565,6 @@
         "eosinophilia-myalgia syndrome"
       ],
       "approved_indication": "Gram-Negative Bacterial Infections"
-    },
-    {
-      "name": "Imipenem Monohydrate",
-      "file": "imipenem_monohydrate.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Imipenem",
-      "predicted_indications": [
-        "diffuse scleroderma",
-        "paratyphoid fever",
-        "salmonellosis",
-        "sinusitis",
-        "chronic rhinosinusitis",
-        "typhoid fever",
-        "chronic ethmoidal sinusitis",
-        "paranasal sinus neoplasm (disease)",
-        "eosinophilia-myalgia syndrome"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Imiquimod",
@@ -4441,20 +3826,6 @@
       "approved_indication": "Hypertension"
     },
     {
-      "name": "Irbesartan Hydrochloride",
-      "file": "irbesartan_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Irbesartan",
-      "predicted_indications": [
-        "malignant hypertensive renal disease",
-        "pulmonary hypertension with unclear multifactorial mechanism",
-        "pulmonary hypertension owing to lung disease and/or hypoxia"
-      ],
-      "approved_indication": "Hypertension"
-    },
-    {
       "name": "Iron",
       "file": "iron.md",
       "evidence_level": "L5",
@@ -4671,19 +4042,6 @@
       "approved_indication": "Migraine Disorders"
     },
     {
-      "name": "Lasmiditan Succinate",
-      "file": "lasmiditan_succinate.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Lasmiditan",
-      "predicted_indications": [
-        "atrophoderma vermiculata",
-        "ulerythema ophryogenesis"
-      ],
-      "approved_indication": "Migraine Disorders"
-    },
-    {
       "name": "Latanoprost",
       "file": "latanoprost.md",
       "evidence_level": "L5",
@@ -4737,20 +4095,6 @@
         "hyperamylasemia"
       ],
       "approved_indication": "Bakterielle Pneumonie; ambulant erworbene Infektio"
-    },
-    {
-      "name": "Lefamulin Acetate",
-      "file": "lefamulin_acetate.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Lefamulin",
-      "predicted_indications": [
-        "leishmaniasis, diffuse cutaneous",
-        "polyclonal hyperviscosity syndrome",
-        "hyperamylasemia"
-      ],
-      "approved_indication": "Pneumonia, Bacterial; Community-Acquired Infection"
     },
     {
       "name": "Leflunomide",
@@ -5170,23 +4514,6 @@
       "approved_indication": "Multiple Myeloma; Hodgkin Disease; Lymphoma, Non-H"
     },
     {
-      "name": "Melphalan Hydrochloride",
-      "file": "melphalan_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "predicted_indication": "",
-      "inn": "Melphalan",
-      "predicted_indications": [
-        "female breast carcinoma",
-        "rectum mucinous adenocarcinoma",
-        "colon mucinous adenocarcinoma",
-        "gallbladder mucinous adenocarcinoma",
-        "cervical mucinous adenocarcinoma",
-        "endometrial mucinous adenocarcinoma"
-      ],
-      "approved_indication": "Multiple Myeloma; Hodgkin Disease; Lymphoma, Non-H"
-    },
-    {
       "name": "Memantine",
       "file": "memantine.md",
       "evidence_level": "L5",
@@ -5255,24 +4582,6 @@
       "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
-      "name": "Meropenem Trihydrate",
-      "file": "meropenem_trihydrate.md",
-      "evidence_level": "L5",
-      "indication_count": 7,
-      "predicted_indication": "",
-      "inn": "Meropenem",
-      "predicted_indications": [
-        "bacterial arthritis",
-        "epiglottitis",
-        "laryngitis",
-        "paratyphoid fever",
-        "Lyme disease",
-        "Ureaplasma urethritis",
-        "gonococcal urethritis"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
       "name": "Metformin",
       "file": "metformin.md",
       "evidence_level": "L5",
@@ -5287,22 +4596,6 @@
         "drug-induced localized lipodystrophy"
       ],
       "approved_indication": "Diabetes Mellitus, Type 2"
-    },
-    {
-      "name": "Metformin Hydrochloride",
-      "file": "metformin_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 5,
-      "predicted_indication": "",
-      "inn": "Metformin",
-      "predicted_indications": [
-        "focal stiff limb syndrome",
-        "classic stiff person syndrome",
-        "opsismodysplasia",
-        "thiamine-responsive dysfunction syndrome",
-        "drug-induced localized lipodystrophy"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Methionine",
@@ -5364,21 +4657,6 @@
     {
       "name": "Methylphenidate",
       "file": "methylphenidate.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Methylphenidate",
-      "predicted_indications": [
-        "faciodigitogenital syndrome",
-        "chondromyxoid fibroma",
-        "specific developmental disorder",
-        "dysthymic disorder"
-      ],
-      "approved_indication": "Attention Deficit Disorder with Hyperactivity"
-    },
-    {
-      "name": "Methylphenidate Hydrochloride",
-      "file": "methylphenidate_hydrochloride.md",
       "evidence_level": "L5",
       "indication_count": 4,
       "predicted_indication": "",
@@ -5779,19 +5057,6 @@
       "approved_indication": "Akromegalie"
     },
     {
-      "name": "Octreotide Hydrochloride",
-      "file": "octreotide_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Octreotide",
-      "predicted_indications": [
-        "vulvar inverted follicular keratosis",
-        "seborrheic keratosis"
-      ],
-      "approved_indication": "Acromegaly"
-    },
-    {
       "name": "Ofatumumab",
       "file": "ofatumumab.md",
       "evidence_level": "L2",
@@ -5822,18 +5087,6 @@
     {
       "name": "Olopatadine",
       "file": "olopatadine.md",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "predicted_indication": "",
-      "inn": "Olopatadine",
-      "predicted_indications": [
-        "rosacea conjunctivitis"
-      ],
-      "approved_indication": "Conjunctivitis, Allergic"
-    },
-    {
-      "name": "Olopatadine Hydrochloride",
-      "file": "olopatadine_hydrochloride.md",
       "evidence_level": "L5",
       "indication_count": 1,
       "predicted_indication": "",
@@ -6297,20 +5550,6 @@
       "approved_indication": "Interstitielle Zystitis"
     },
     {
-      "name": "Pentosan Polysulfate Sodium",
-      "file": "pentosan_polysulfate_sodium.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Pentosan polysulfate",
-      "predicted_indications": [
-        "primary release disorder of platelets",
-        "Glanzmann thrombasthenia",
-        "pseudo-von Willebrand disease"
-      ],
-      "approved_indication": "Cystitis, Interstitial"
-    },
-    {
       "name": "Perampanel",
       "file": "perampanel.md",
       "evidence_level": "L5",
@@ -6405,26 +5644,6 @@
         "pancreatic agenesis"
       ],
       "approved_indication": "Diabetes mellitus Typ 2"
-    },
-    {
-      "name": "Pioglitazone Hydrochloride",
-      "file": "pioglitazone_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Pioglitazone",
-      "predicted_indications": [
-        "opsismodysplasia",
-        "focal stiff limb syndrome",
-        "classic stiff person syndrome",
-        "thiamine-responsive dysfunction syndrome",
-        "drug-induced localized lipodystrophy",
-        "centrifugal lipodystrophy",
-        "pressure-induced localized lipoatrophy",
-        "idiopathic localized lipodystrophy",
-        "pancreatic agenesis"
-      ],
-      "approved_indication": "Diabetes Mellitus, Type 2"
     },
     {
       "name": "Pirfenidone",
@@ -6663,21 +5882,6 @@
       "approved_indication": "Hämangiom"
     },
     {
-      "name": "Propranolol Hydrochloride",
-      "file": "propranolol_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Propranolol",
-      "predicted_indications": [
-        "distal myopathy, Tateyama type",
-        "congenital myopathy with excess of thin filaments",
-        "chondroma",
-        "cirrhotic cardiomyopathy"
-      ],
-      "approved_indication": "Hemangioma"
-    },
-    {
       "name": "Prucalopride",
       "file": "prucalopride.md",
       "evidence_level": "L5",
@@ -6699,27 +5903,6 @@
       "approved_indication": "Obstipation"
     },
     {
-      "name": "Prucalopride Succinate",
-      "file": "prucalopride_succinate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Prucalopride",
-      "predicted_indications": [
-        "hypoalphalipoproteinemia",
-        "homozygous familial hypercholesterolemia",
-        "duodenal ulcer (disease)",
-        "oral candidiasis",
-        "obsolete familial combined hyperlipidemia",
-        "amyloidosis (disease)",
-        "strongyloidiasis",
-        "HIV infectious disease",
-        "primary amyloidosis",
-        "acquired amyloid peripheral neuropathy"
-      ],
-      "approved_indication": "Constipation"
-    },
-    {
       "name": "Pseudoephedrine",
       "file": "pseudoephedrine.md",
       "evidence_level": "L5",
@@ -6735,21 +5918,6 @@
     {
       "name": "Raloxifene",
       "file": "raloxifene.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Raloxifene",
-      "predicted_indications": [
-        "duodenal ulcer (disease)",
-        "hypoalphalipoproteinemia",
-        "duodenal obstruction",
-        "duodenogastric reflux"
-      ],
-      "approved_indication": "Osteoporosis, Postmenopausal"
-    },
-    {
-      "name": "Raloxifene Hydrochloride",
-      "file": "raloxifene_hydrochloride.md",
       "evidence_level": "L5",
       "indication_count": 4,
       "predicted_indication": "",
@@ -6847,23 +6015,6 @@
       "approved_indication": "Parkinson-Krankheit"
     },
     {
-      "name": "Rasagiline Tartrate",
-      "file": "rasagiline_tartrate.md",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "predicted_indication": "",
-      "inn": "Rasagiline",
-      "predicted_indications": [
-        "PLA2G6-associated neurodegeneration",
-        "Rasmussen subacute encephalitis",
-        "myelitis",
-        "paralysis agitans, juvenile, of Hunt",
-        "transaldolase deficiency",
-        "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis"
-      ],
-      "approved_indication": "Parkinson Disease"
-    },
-    {
       "name": "Rasburicase",
       "file": "rasburicase.md",
       "evidence_level": "L5",
@@ -6954,20 +6105,6 @@
       "approved_indication": "Gram-Negative Bacterial Infections"
     },
     {
-      "name": "Relebactam Monohydrate",
-      "file": "relebactam_monohydrate.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Relebactam",
-      "predicted_indications": [
-        "hyperamylasemia",
-        "polyclonal hyperviscosity syndrome",
-        "congenital analbuminemia"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
       "name": "Remdesivir",
       "file": "remdesivir.md",
       "evidence_level": "L5",
@@ -7056,20 +6193,6 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
       "approved_indication": "HIV-Infektionen"
-    },
-    {
-      "name": "Rilpivirine Hydrochloride",
-      "file": "rilpivirine_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Rilpivirine",
-      "predicted_indications": [
-        "feline acquired immunodeficiency syndrome",
-        "simian immunodeficiency virus infection",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
-      ],
-      "approved_indication": "HIV Infections"
     },
     {
       "name": "Riluzole",
@@ -7259,27 +6382,6 @@
       "approved_indication": "Restless-Legs-Syndrom, Parkinson-Krankheit"
     },
     {
-      "name": "Ropinirole Hydrochloride",
-      "file": "ropinirole_hydrochloride.md",
-      "evidence_level": "L2",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Ropinirole",
-      "predicted_indications": [
-        "attention deficit-hyperactivity disorder",
-        "faciodigitogenital syndrome",
-        "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
-        "retinal dystrophy with or without extraocular anomalies",
-        "schizophrenia",
-        "myopia X-linked",
-        "congenital disorder of glycosylation with defective fucosylation",
-        "atypical glycine encephalopathy",
-        "myopia 26, X-linked, female-limited",
-        "Charcot-Marie-Tooth disease, demyelinating, type 1G"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
       "name": "Rotigotine",
       "file": "rotigotine.md",
       "evidence_level": "L5",
@@ -7330,27 +6432,6 @@
     {
       "name": "Ruxolitinib",
       "file": "ruxolitinib.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Ruxolitinib",
-      "predicted_indications": [
-        "uterine corpus perivascular epithelioid cell tumor",
-        "benign PEComa",
-        "lymphangiomyoma",
-        "lymphangioleiomyomatosis",
-        "liposarcoma",
-        "familial rhabdoid tumor",
-        "lung PEComa",
-        "ovarian myxoid liposarcoma",
-        "acquired hemophagocytic lymphohistiocytosis associated with malignant disease",
-        "hemophagocytic syndrome associated with an infection"
-      ],
-      "approved_indication": "Vitiligo; Myeloproliferative Disorders; Polycythem"
-    },
-    {
-      "name": "Ruxolitinib Phosphate",
-      "file": "ruxolitinib_phosphate.md",
       "evidence_level": "L5",
       "indication_count": 10,
       "predicted_indication": "",
@@ -7493,27 +6574,6 @@
         "trigeminal schwannoma"
       ],
       "approved_indication": "Neurofibromatose 1"
-    },
-    {
-      "name": "Selumetinib Sulfate",
-      "file": "selumetinib_sulfate.md",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Selumetinib",
-      "predicted_indications": [
-        "familial generalized lentiginosis",
-        "gastrocutaneous syndrome",
-        "rhabdoid tumor",
-        "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome",
-        "acromelanosis",
-        "Moynahan syndrome",
-        "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome",
-        "osteopathia striata-pigmentary dermopathy-white forelock syndrome",
-        "peripheral nerve schwannoma",
-        "trigeminal schwannoma"
-      ],
-      "approved_indication": "Neurofibromatosis 1"
     },
     {
       "name": "Serine",
@@ -7702,27 +6762,6 @@
       "approved_indication": "Narcolepsy; Sleep Apnea, Obstructive"
     },
     {
-      "name": "Solriamfetol Hydrochloride",
-      "file": "solriamfetol_hydrochloride.md",
-      "evidence_level": "L1",
-      "indication_count": 10,
-      "predicted_indication": "",
-      "inn": "Solriamfetol",
-      "predicted_indications": [
-        "attention deficit-hyperactivity disorder",
-        "faciodigitogenital syndrome",
-        "insomnia (disease)",
-        "attention deficit hyperactivity disorder, inattentive type",
-        "chondromyxoid fibroma",
-        "specific developmental disorder",
-        "variably protease-sensitive prionopathy",
-        "multiple system atrophy",
-        "postural orthostatic tachycardia syndrome",
-        "disorder of peroxisomal alpha-, beta- and omega-oxidation"
-      ],
-      "approved_indication": "Narcolepsy; Sleep Apnea, Obstructive"
-    },
-    {
       "name": "Sorafenib",
       "file": "sorafenib.md",
       "evidence_level": "L5",
@@ -7815,19 +6854,6 @@
       "indication_count": 2,
       "predicted_indication": "",
       "inn": "TACROLIMUS",
-      "predicted_indications": [
-        "seborrheic dermatitis",
-        "parapsoriasis"
-      ],
-      "approved_indication": "Graft Rejection; Dermatitis, Atopic; Liver Transpl"
-    },
-    {
-      "name": "Tacrolimus Monohydrate",
-      "file": "tacrolimus_monohydrate.md",
-      "evidence_level": "L1",
-      "indication_count": 2,
-      "predicted_indication": "",
-      "inn": "Tacrolimus",
       "predicted_indications": [
         "seborrheic dermatitis",
         "parapsoriasis"
@@ -8070,41 +7096,12 @@
       "approved_indication": "Hepatitis B; HIV Infections"
     },
     {
-      "name": "Tenofovir Alafenamide Fumarate",
-      "file": "tenofovir_alafenamide_fumarate.md",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "predicted_indication": "",
-      "inn": "Tenofovir alafenamide",
-      "predicted_indications": [
-        "feline acquired immunodeficiency syndrome",
-        "simian immunodeficiency virus infection",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
-      ],
-      "approved_indication": "Hepatitis B"
-    },
-    {
       "name": "Tenofovir Disoproxil",
       "file": "tenofovir_disoproxil.md",
       "evidence_level": "L4",
       "indication_count": 4,
       "predicted_indication": "",
       "inn": "TENOFOVIR DISOPROXIL",
-      "predicted_indications": [
-        "simian immunodeficiency virus infection",
-        "feline acquired immunodeficiency syndrome",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-        "obsolete familial combined hyperlipidemia"
-      ],
-      "approved_indication": "HIV Infections; Hepatitis B, Chronic; HIV Infectio"
-    },
-    {
-      "name": "Tenofovir Disoproxil Maleate",
-      "file": "tenofovir_disoproxil_maleate.md",
-      "evidence_level": "L4",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Tenofovir disoproxil",
       "predicted_indications": [
         "simian immunodeficiency virus infection",
         "feline acquired immunodeficiency syndrome",
@@ -8250,26 +7247,6 @@
     {
       "name": "Tipiracil",
       "file": "tipiracil.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Tipiracil",
-      "predicted_indications": [
-        "cecum villous adenoma",
-        "lipoma of colon",
-        "cecum neuroendocrine tumor G1",
-        "colonic lymphangioma",
-        "cecal disease",
-        "colon leiomyoma",
-        "benign neoplasm of cecum",
-        "cavernous hemangioma of colon",
-        "colorectal gastrointestinal stromal tumor"
-      ],
-      "approved_indication": "In den lokalen Daten nicht erfasst"
-    },
-    {
-      "name": "Tipiracil Hydrochloride",
-      "file": "tipiracil_hydrochloride.md",
       "evidence_level": "L5",
       "indication_count": 9,
       "predicted_indication": "",
@@ -8566,22 +7543,6 @@
       "approved_indication": "Pulmonale Hypertonie"
     },
     {
-      "name": "Treprostinil Sodium",
-      "file": "treprostinil_sodium.md",
-      "evidence_level": "L5",
-      "indication_count": 5,
-      "predicted_indication": "",
-      "inn": "Treprostinil",
-      "predicted_indications": [
-        "pulmonary arteriovenous malformation (disease)",
-        "hypotrichosis simplex of the scalp",
-        "congenital hypotrichosis milia",
-        "malformation syndrome with odontal and/or periodontal component",
-        "Ambras type hypertrichosis universalis congenita"
-      ],
-      "approved_indication": "Hypertension, Pulmonary"
-    },
-    {
       "name": "Triptorelin Acetate",
       "file": "triptorelin_acetate.md",
       "evidence_level": "L5",
@@ -8829,22 +7790,6 @@
         "ABri amyloidosis"
       ],
       "approved_indication": "Vorhofflimmern"
-    },
-    {
-      "name": "Vernakalant Hydrochloride",
-      "file": "vernakalant_hydrochloride.md",
-      "evidence_level": "L5",
-      "indication_count": 5,
-      "predicted_indication": "",
-      "inn": "Vernakalant",
-      "predicted_indications": [
-        "stroke disorder",
-        "sick sinus syndrome 2, autosomal dominant",
-        "sarcoglycanopathy",
-        "Wildervanck syndrome",
-        "ABri amyloidosis"
-      ],
-      "approved_indication": "Atrial Fibrillation"
     },
     {
       "name": "Verteporfin",

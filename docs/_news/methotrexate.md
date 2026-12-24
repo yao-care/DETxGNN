@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Methotrexate. 7 vorhergesagte Indikationen."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Methotrexate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methotrexate?">
-<strong>Methotrexate</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Methotrexate</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methotrexate mit d
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (14)
+
+### [Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → ursprüngliche Indikation</span>
+
+Quelle: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
+
+---
 
 ### [Tabakerhitzer und rheumatoide Arthritis: Risiko?](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdWtDR2M3bXV3R0hXME9mVndiMkZnakQ4NmtvR2E0eDBtMDAtMklNMlBKOGJ2cXNHZ0M2WjBqcEdjdHhRMWR2WEhJZ3Y3STZOMzRhS2dVSVlBYkRxWl9DS2hzZTEyRFRTY1h2RXd1LVFkS2JmWVlMbmRaQ3Z2WWl5WExIV1NUZnhmTFJ6LUFEa3ZmUlNIcTVlb2VPTlFDWFdGOTc5YTUzUzltMGZFeGNZUUN4MXE3SHAyZzFRa1U1R3NON0ZSbUFYV3J0U3JaWWRMb0d3?oc=5)
 

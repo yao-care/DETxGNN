@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Anaphylaxie (anaphylaxis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Anaphylaxie (anaphylaxis). 3 Beiträge, 4 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Anaphylaxie (anaphylaxis). 3 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Anaphylaxie (anaphylaxis)?">
-<strong>Anaphylaxie (anaphylaxis)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
+<strong>Anaphylaxie (anaphylaxis)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Prilocaine. 10 vorhergesagte Indikationen."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Prilocaine?">
-<strong>Prilocaine</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Prilocaine</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prilocaine mit den
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
+
+### [Eisvogel mit Schnupfen ...](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → vorhergesagte Indikation „rhinitis“ (L5)</span>
+
+Quelle: [MeinBezirk.at](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5)
+
+---
 
 ### [„Migräne ist von außen nicht sichtbar“: Experte über teure Tabus und Folgen für Firmen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzYwT1VQVENCem9EVGdjUS1ka0EtMU1ZUWdpdEVnN0VUQ0lRRjAzaXlnTUFzV0xuZ2cwMkRNWHJsaEFvaDZ4Si05a2dJYUxMQ0xMMFVKdEh0aVVncjZzRGxjaFJfbkpHUmFjcTVEbGdrUWRNX3pmcC1SN3pxQnp5UGtaLU5tX2xWN09Rb055Ull4OHItMWRLSjA2Rk9wQjJWNnVz?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu HIV-Infektion (hiv infectious disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu HIV-Infektion (hiv infectious disease). 1 Beiträge, 29 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu HIV-Infektion (hiv infectious disease). 1 Beiträge, 27 verwandte Arzneimittel."
 permalink: /news/hiv-infectious-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu HIV-Infektion (hiv infectious disease)?">
-<strong>HIV-Infektion (hiv infectious disease)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 29 verwandte Arzneimittel.
+<strong>HIV-Infektion (hiv infectious disease)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 27 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

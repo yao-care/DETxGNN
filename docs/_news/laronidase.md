@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Laronidase. 1 vorhergesagte Indikationen."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Laronidase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Laronidase?">
-<strong>Laronidase</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Laronidase</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Laronidase mit den
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz - Franken Fernsehen](https://news.google.com/rss/articles/CBMifEFVX3lxTE0xdlBlU180NTJYWHFxN0xXV1Exb3p6VHZDUzRkNzNVdC0xa3dmWHVqZTUtYVoxSHlzdUdyX2duTDFBNkRibmRucVBjWFNldWNPa3pWRjNQWWlVam83TmMtT3BzTWdaYXRBdHZLenkyQUlybi0yUjB3bzJmcko?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Kinderdemenz</span>
+
+<span class="news-basis">Bezug: “Kinderdemenz” → vorhergesagte Indikation „Sanfilippo-Syndrom (Sanfilippo syndrome)“ (L5)</span>
+
+Quelle: [Franken Fernsehen](https://news.google.com/rss/articles/CBMifEFVX3lxTE0xdlBlU180NTJYWHFxN0xXV1Exb3p6VHZDUzRkNzNVdC0xa3dmWHVqZTUtYVoxSHlzdUdyX2duTDFBNkRibmRucVBjWFNldWNPa3pWRjNQWWlVam83TmMtT3BzTWdaYXRBdHZLenkyQUlybi0yUjB3bzJmcko?oc=5)
+
+---
 
 ### [Kinderdemenz: Elias und die Hilfe für seine Familie](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGh5QmJ6MVZUckoyUEp6aVpad3E5NTB2eXlqQm13eFRyd2RtTEFNNC1fV25XaWczSklwVjljOFJTMEg0M3h4UnFldmNkZlc1bGlHMG9kalNjenVtd1JwVFFjdEFxdFJrWWtWaktfaDl2NjRWUHVacEFIM015dlF6RERUVEdvb2t6MmNxYzllUHZHUmJ6X09rSEIzREV4TTA?oc=5)
 

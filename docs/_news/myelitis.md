@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Rückenmarksentzündung (myelitis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Rückenmarksentzündung (myelitis). 1 Beiträge, 5 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Rückenmarksentzündung (myelitis). 1 Beiträge, 4 verwandte Arzneimittel."
 permalink: /news/myelitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rückenmarksentzündung (myelitis)?">
-<strong>Rückenmarksentzündung (myelitis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
+<strong>Rückenmarksentzündung (myelitis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Hirnblutung (intracerebral hemorrhage)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hirnblutung (intracerebral hemorrhage). 12 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hirnblutung (intracerebral hemorrhage). 12 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hirnblutung (intracerebral hemorrhage)?">
-<strong>Hirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Hirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

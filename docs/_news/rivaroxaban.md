@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivaroxaban. 4 vorhergesagte Indikationen."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivaroxaban?">
-<strong>Rivaroxaban</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Rivaroxaban</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivaroxaban mit de
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (5)
+
+### [Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
+
+---
+
+### [Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5)
+
+---
 
 ### [Die Kombination von traditioneller und moderner Medizin bei der Behandlung von Gicht und Schlaganfall.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Regorafenib. 8 vorhergesagte Indikationen."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Regorafenib
@@ -41,6 +41,236 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Regorafenib mit de
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Abendschau - Kinder mit Krebs: Bescherung in traurigen Zeiten - hier anschauen - ARD Mediathek](https://news.google.com/rss/articles/CBMisAJBVV95cUxNZzJNZXc1cDhpMXF1SnJrMi00X3UtekZxMFNvYmVCY3A5OFVwb2hySVRSUm1GSV9KYmZsQTZpaU1lM2tPZDZRY1p0VldiWXVnNEY2OVlTWWNVck92UjBUenJBNFJsLUVOaDZwT2xHV2tZN0N1SE05RW9ZNnJ5NlJYRFFCRXZ5TThVY1EzY1hreHZzOE91SWp3RE9iREZrY2JqVnBXQUZfempmVmM5RG1DZjZ2Szk3OTNBZ1pibVBFdGd6ZWVkbndhcUhpTUpTZklEWnRzMEFveDRidFdZdE5UNWM3XzU5WDVTZHdZNjlUbXZDODVIN3NMUDVRam1oQ19PWk5TY0pTVXNFNUFnOEMyX1MydkNILXhHdFdwenlRU2gyMk1HOGVXNUl1T2N1cmVy?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMisAJBVV95cUxNZzJNZXc1cDhpMXF1SnJrMi00X3UtekZxMFNvYmVCY3A5OFVwb2hySVRSUm1GSV9KYmZsQTZpaU1lM2tPZDZRY1p0VldiWXVnNEY2OVlTWWNVck92UjBUenJBNFJsLUVOaDZwT2xHV2tZN0N1SE05RW9ZNnJ5NlJYRFFCRXZ5TThVY1EzY1hreHZzOE91SWp3RE9iREZrY2JqVnBXQUZfempmVmM5RG1DZjZ2Szk3OTNBZ1pibVBFdGd6ZWVkbndhcUhpTUpTZklEWnRzMEFveDRidFdZdE5UNWM3XzU5WDVTZHdZNjlUbXZDODVIN3NMUDVRam1oQ19PWk5TY0pTVXNFNUFnOEMyX1MydkNILXhHdFdwenlRU2gyMk1HOGVXNUl1T2N1cmVy?oc=5)
+
+---
+
+### [Tumor-Diagnose schockt Familie im Kreis Pinneberg: Gibt es ein Wunder für Hündin Käte? - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT29sWFpjZ0xBeHVXMUI2OHBSTkIwT1gtNDR3YmFNU3c4b1lxM1NpMlFaV1lxWk80TmJud2JMUGZ4Y3RENVp0Vl8xMG9QMzhNREYtS1M0M3hMVUtwMnlYSFdaY285bkpSR2I2aG02ZzBBM2FuNGNoaGR6N1k0ZzBSU1c3MnhIeDlvaC1aa29QNUwxcFhVTjJNTHdQa3ZJNUU0SEdjWlRaU1dJQmpTd2pySDh4MHljRGU3Z1JmVGw5Zlo2RDQwMlZkT29mWjY3eTlYV0JybkQydEFVUlE5YVU1UUFwLUQwN2V3alUtNGxMN1E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT29sWFpjZ0xBeHVXMUI2OHBSTkIwT1gtNDR3YmFNU3c4b1lxM1NpMlFaV1lxWk80TmJud2JMUGZ4Y3RENVp0Vl8xMG9QMzhNREYtS1M0M3hMVUtwMnlYSFdaY285bkpSR2I2aG02ZzBBM2FuNGNoaGR6N1k0ZzBSU1c3MnhIeDlvaC1aa29QNUwxcFhVTjJNTHdQa3ZJNUU0SEdjWlRaU1dJQmpTd2pySDh4MHljRGU3Z1JmVGw5Zlo2RDQwMlZkT29mWjY3eTlYV0JybkQydEFVUlE5YVU1UUFwLUQwN2V3alUtNGxMN1E?oc=5)
+
+---
+
+### [Familienvater kämpft gegen Schicksalsschlag: Hunderte helfen Krebs-Patient aus Werther - Neue Westfälische](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbVd4bDE0eXBYLTV0b3JaOWdVeDVZN0tNcE9JT3gydWxVNFJ2MktxTlc5cmFDTmgwUG1Oa2dGMUFvYXRKRk15V3NQX2kzS095MFBhSFI0eVhvdERvM3JrcGlIUS1fSndNYWtmUkdwVl9XS21adnpQUDFSaDE3cWRyS0FBNTBfLW84ZU5uSm5aMXhEWmtjNFU0SEhGVHlYRFVsbzZPaFFTQUoyQm1uVGJ3YXBfUUl3NTM1UlVWWnd0dU1oNTZHaVNVdTllalRIalZ5TU5kWjhDTnNTSkZKclhuVVAxaw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Neue Westfälische](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbVd4bDE0eXBYLTV0b3JaOWdVeDVZN0tNcE9JT3gydWxVNFJ2MktxTlc5cmFDTmgwUG1Oa2dGMUFvYXRKRk15V3NQX2kzS095MFBhSFI0eVhvdERvM3JrcGlIUS1fSndNYWtmUkdwVl9XS21adnpQUDFSaDE3cWRyS0FBNTBfLW84ZU5uSm5aMXhEWmtjNFU0SEhGVHlYRFVsbzZPaFFTQUoyQm1uVGJ3YXBfUUl3NTM1UlVWWnd0dU1oNTZHaVNVdTllalRIalZ5TU5kWjhDTnNTSkZKclhuVVAxaw?oc=5)
+
+---
+
+### [Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5)
+
+---
+
+### [Erst Krebs, jetzt ME/CFS: Sportlerin aus dem Kreis Gütersloh kämpft gegen Schicksalsschläge - Neue Westfälische](https://news.google.com/rss/articles/CBMilgJBVV95cUxOZkg2eVQ4VUxSVmdxRkNMQU1xZ09WV3JpNmtGVTRhMDFBV0NEclZhOU5qRVVTMFpzVDNwYzV3Nk1XLXRXR1RCUk9nTlNPM3FJZmpJY2ZFaWRuRldNUGRJYm1RamllLTluanNqWklnSTNQWTVxS3lHVDdZT0JQNVdHeXRJRjAyMTltaGVRbHlhSWNPNHJ0SmRPRTdELVlEaEVZN2VOQmJ2eXRqNHI0RFpOZ0ViV1ZrWTAxNFJob0N6VlJaaFFITFBHZkR5NllCMV8tTzJHckJvcVExNUpFT0J3eTM5Y3NiU3U4dG9XYjdNVGx0UDZzREUtX0dWWlJ5X0pXRDNQTU5iby1ub2RuTlZRSGhlUTl6QQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Neue Westfälische](https://news.google.com/rss/articles/CBMilgJBVV95cUxOZkg2eVQ4VUxSVmdxRkNMQU1xZ09WV3JpNmtGVTRhMDFBV0NEclZhOU5qRVVTMFpzVDNwYzV3Nk1XLXRXR1RCUk9nTlNPM3FJZmpJY2ZFaWRuRldNUGRJYm1RamllLTluanNqWklnSTNQWTVxS3lHVDdZT0JQNVdHeXRJRjAyMTltaGVRbHlhSWNPNHJ0SmRPRTdELVlEaEVZN2VOQmJ2eXRqNHI0RFpOZ0ViV1ZrWTAxNFJob0N6VlJaaFFITFBHZkR5NllCMV8tTzJHckJvcVExNUpFT0J3eTM5Y3NiU3U4dG9XYjdNVGx0UDZzREUtX0dWWlJ5X0pXRDNQTU5iby1ub2RuTlZRSGhlUTl6QQ?oc=5)
+
+---
+
+### [Tageshoroskop Krebs für den 24.12.2026 - Siegener Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFIzOFYzQWNkWERuN01SbVAtRnBTUzM1SFFWNE0xWWEwaVc0bHRsTzAyOG5GX0F4ek85WmFpRjFKaFpPLTJGelhJM1FETW9PLXZNdF9EbVdpbDlOd1Y1Mm1MZUFfUktzalZzSHJjRmc3QklVX0hxU0stTDFhdEtlRkhlaFl6cm54Yl91RGxvSzhBTkhEM3FodkJtMEoyRWg4T0NaV1RiZFdkSVVFSnJkRmRUY9IBzwFBVV95cUxQZWRyOERuclRYR3U2LWJYd19MVDVrSFplZExBb0FjU3lNdXhjdExhZmhqSkZXSlNsR0NsdUNPeDJqNEdCZGlITk16Z0t0VTlLRnlqbUxzTnk0djdobk5sQjlXNjBjRVVHNWZCdU1WZzhTT0U0U3RzeUVwT0J1VHBwTV9MRm43N1VyaDZxNTB4bEM5a3dHRjlTaHI4WWxiZXZPa2xoSVZqa0VLVGh0em5Dbm82VGlBbWstSWNsc005R2pqX0k1VGluLWU3VUVOd2M?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Siegener Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFIzOFYzQWNkWERuN01SbVAtRnBTUzM1SFFWNE0xWWEwaVc0bHRsTzAyOG5GX0F4ek85WmFpRjFKaFpPLTJGelhJM1FETW9PLXZNdF9EbVdpbDlOd1Y1Mm1MZUFfUktzalZzSHJjRmc3QklVX0hxU0stTDFhdEtlRkhlaFl6cm54Yl91RGxvSzhBTkhEM3FodkJtMEoyRWg4T0NaV1RiZFdkSVVFSnJkRmRUY9IBzwFBVV95cUxQZWRyOERuclRYR3U2LWJYd19MVDVrSFplZExBb0FjU3lNdXhjdExhZmhqSkZXSlNsR0NsdUNPeDJqNEdCZGlITk16Z0t0VTlLRnlqbUxzTnk0djdobk5sQjlXNjBjRVVHNWZCdU1WZzhTT0U0U3RzeUVwT0J1VHBwTV9MRm43N1VyaDZxNTB4bEM5a3dHRjlTaHI4WWxiZXZPa2xoSVZqa0VLVGh0em5Dbm82VGlBbWstSWNsc005R2pqX0k1VGluLWU3VUVOd2M?oc=5) · [Siegener Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmtHalU1OUQ5UDNnM2NDQ0J5OTZCRVdIMlVQMWRNc2ExOUZrOHAzaG9ab0Zfb1Z0RkFiSmQzTmR6STdJUnFHNk1ZUDBLT0ZYR3ZMdmh0OVROdFBZLVJGNUVmRzE2M1haUDBTSjQ1WU55Zm9BOUhLZWg5c2tzZHJXa2VWZmxZSFVZdmx4WTktRUp3ampXWU9XU0xtdEJKYV91SEZJaTZBQ1d3eGRvOE5LXzFiTdIBzwFBVV95cUxOLWlyXzJsX1NBS2lBSmhjQldxaDdZWGVjZ2N4ckx3dENRUkxQVFZPOW9RTnlxUWVHYUVhdEhqUkw1UFBuUUhydlItY3I2NE56QlozeGswZ0pDTWp0WDJBd0VvbzNhNmM4d0xiWkdzUHYzbkFraVF1dEhJVkFzQ0FlYkVXdWtSYy0xeU15ZU5TQmxYLUtPa0VnSFhYbW9LRVVld2IzUkVwMy05SzdSWXQ5OWVSYUxZeFpfOFRWN1lGTlo4MGl1dmRYb0hxYlphUFU?oc=5)
+
+---
+
+### [Verstärkung im Kampf gegen Krebs: Kreiskliniken holen Spezialisten aus München - Ludwigsburger Kreiszeitung](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWFpbkVFSmNSZXZsbS1qc3Z0ZnVLSmc2aXF4QXRPdzVDY3lSOXBoTUk3NDY1NmJpSEcxaGtnVWdfZkNnMGkwUC04MXBnUk5JVmY2bHE1QWhOUG9Jamk5bjVMd2RIMnl3dHRlM1JzbFZOa25reWdLT0tyWDROT1gtdWVLdWtkeVB6emliZ096c0R3TFV6U1dOMS1rNWVqSENzOWxrSmZvSmhvNmxNNGZlVlhXNGZSRE45TVhVSUJaY3VlQlE2dWdDVUMyZWZGSGE2Qk5pMWZDRVZ5dFpuN242X0ZpaVJtSVl0SDNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Ludwigsburger Kreiszeitung](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWFpbkVFSmNSZXZsbS1qc3Z0ZnVLSmc2aXF4QXRPdzVDY3lSOXBoTUk3NDY1NmJpSEcxaGtnVWdfZkNnMGkwUC04MXBnUk5JVmY2bHE1QWhOUG9Jamk5bjVMd2RIMnl3dHRlM1JzbFZOa25reWdLT0tyWDROT1gtdWVLdWtkeVB6emliZ096c0R3TFV6U1dOMS1rNWVqSENzOWxrSmZvSmhvNmxNNGZlVlhXNGZSRE45TVhVSUJaY3VlQlE2dWdDVUMyZWZGSGE2Qk5pMWZDRVZ5dFpuN242X0ZpaVJtSVl0SDNR?oc=5)
+
+---
+
+### [Patrice Aminati über Krebs: „Ich hatte das Glück, an einer Studie teilzunehmen“ - Berliner Morgenpost](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEp0OElkX1NTUWw3czRIVEpFVnR4VkFZekdRVXA0U0M2cE9TajJ6aUkwZElXOEFpVXp4dWl5TG5fQXg2Vk0yYzVOeG5pcF9pUjJHc0RkQTZBUFJ6Yl9xM0dOQ3hoLVpXcG5nSDlrWjBod09wNDhLUElmTHNVV2h6anhCWllmdDEyUlhoVGVkRlFuaTJKOWlOeVpVOHRCTUNkSFlsWFdjQ3ZSR0tBUUdUU00wbVk5WldkcGY5UmFDS05pLUxhZkZoekpycEZKZDA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEp0OElkX1NTUWw3czRIVEpFVnR4VkFZekdRVXA0U0M2cE9TajJ6aUkwZElXOEFpVXp4dWl5TG5fQXg2Vk0yYzVOeG5pcF9pUjJHc0RkQTZBUFJ6Yl9xM0dOQ3hoLVpXcG5nSDlrWjBod09wNDhLUElmTHNVV2h6anhCWllmdDEyUlhoVGVkRlFuaTJKOWlOeVpVOHRCTUNkSFlsWFdjQ3ZSR0tBUUdUU00wbVk5WldkcGY5UmFDS05pLUxhZkZoekpycEZKZDA?oc=5)
+
+---
+
+### [Krebs-Horoskop verrät: Darum blüht das Sternzeichen als Ehrenamtler auf](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEs4YnhwQzJKbFk5OU80YUZ0RTNyeUI1MlFyUkNES3RNLU4xdjJNZ0hWdjIzbHlaSTE0WWNoUTZITlhYSDJpbVk5MUxKQktveGZFenk1VlZFb0hoT01Kci1xRjZvaXVHVXIzT19uUmVYT3EzQlFKRk9iazRJWnNKV3V4ZGlpVll5NGkwQU9aa19qcmF0NHRrWg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [HNA](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEs4YnhwQzJKbFk5OU80YUZ0RTNyeUI1MlFyUkNES3RNLU4xdjJNZ0hWdjIzbHlaSTE0WWNoUTZITlhYSDJpbVk5MUxKQktveGZFenk1VlZFb0hoT01Kci1xRjZvaXVHVXIzT19uUmVYT3EzQlFKRk9iazRJWnNKV3V4ZGlpVll5NGkwQU9aa19qcmF0NHRrWg?oc=5)
+
+---
+
+### [Aus Nürtingen bis nach Newcastle - Wie Trainer Matthias Jaissle nach Tumor und Sportinvalidität durchstartete](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXctbTJIeWpxS01scXFWYWg5S1QyckFuUjhCbkxfSkZ2cDlnYTN1YUl5TWNGNXBvdFZiMUp6a202UW80RmtRTFhJLUp2MTNVWHZubFBxbXJDTENfcVMyNzR3OWZHbl9BcWE5WnVqdnI2UXNNSm5LOWJ1MEQ4QWNjSmxYbW45OVlmRGlBTWJ1ZHpjUFNmN0JEVmI0czZZMWtlR29CX0syNDc5VmdCeVNN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXctbTJIeWpxS01scXFWYWg5S1QyckFuUjhCbkxfSkZ2cDlnYTN1YUl5TWNGNXBvdFZiMUp6a202UW80RmtRTFhJLUp2MTNVWHZubFBxbXJDTENfcVMyNzR3OWZHbl9BcWE5WnVqdnI2UXNNSm5LOWJ1MEQ4QWNjSmxYbW45OVlmRGlBTWJ1ZHpjUFNmN0JEVmI0czZZMWtlR29CX0syNDc5VmdCeVNN?oc=5)
+
+---
+
+### [Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+---
+
+### [Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHFOcmN2bV9GeEN4cnp4aGxwZS1zWFEtbDg1QzlMMHFOMmdOdzN5ZEZkNE5KTi0xQlpuS0U3bEVsS3dFSlNFOXpMNkdTaFdFeDlLU3MwQUpYX3p5YThxb25hb2c0NkVaZlQyUmtQU1BQaE8yY1pHQnRIS3dwemFPN0Jueks5djc3Ykxxd3RRNDQyZ2VCcFdhczhUbFFlZm1yVm9tYVJXTUQyTjFUbVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHFOcmN2bV9GeEN4cnp4aGxwZS1zWFEtbDg1QzlMMHFOMmdOdzN5ZEZkNE5KTi0xQlpuS0U3bEVsS3dFSlNFOXpMNkdTaFdFeDlLU3MwQUpYX3p5YThxb25hb2c0NkVaZlQyUmtQU1BQaE8yY1pHQnRIS3dwemFPN0Jueks5djc3Ykxxd3RRNDQyZ2VCcFdhczhUbFFlZm1yVm9tYVJXTUQyTjFUbVE?oc=5)
+
+---
+
+### [Sat.1 NRW - Hoffnung für Hannelore: Immuntherapie schrumpft ihren Tumor](https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0c2dmEtQ1hYM21URl80SER0ZlZyVmZTeHhpV0pLWW5nWThCTEdXMWYtTzhyVTZKcnhCUU9JdlgtZDRDLXl1SWhFRmZGd1NFQUJDY0g5V1R1QnJzNVVpNkVtSFRsZDhHMVZKUWtFeHV5RUh1dGgxbHlaWlQ0X1BhcmhocDFydWZ1QWd1dm5DMTE4VzhJMWNHekV2eWVjTEN6TzU3QWNaWDBFLThSd2EzYzEzTGllZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0c2dmEtQ1hYM21URl80SER0ZlZyVmZTeHhpV0pLWW5nWThCTEdXMWYtTzhyVTZKcnhCUU9JdlgtZDRDLXl1SWhFRmZGd1NFQUJDY0g5V1R1QnJzNVVpNkVtSFRsZDhHMVZKUWtFeHV5RUh1dGgxbHlaWlQ0X1BhcmhocDFydWZ1QWd1dm5DMTE4VzhJMWNHekV2eWVjTEN6TzU3QWNaWDBFLThSd2EzYzEzTGllZw?oc=5)
+
+---
+
+### [European League: Tumor-Op bei Torrelavegas Fernandez](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnAwM3RDdjZyNXJDSFF3NGs2YVM5c1FoY3FmUjlFZkZBVkpoQ1pXMHRqRGc4NVhDVlJFalNQLWlBWUJ3Y3h3VFY3N3FEZ2ZFZWYzRUtIMkNYcVZrVnhnRlR1R2lOZE5OVXpIMjFWMDUyNUdCMEhuNWRZcGl2SWFYWks4dEl6OE1vaTQ5SWZ1OXU1VFhHUVFBVGZkYkdMbV9r?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Handball-World](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnAwM3RDdjZyNXJDSFF3NGs2YVM5c1FoY3FmUjlFZkZBVkpoQ1pXMHRqRGc4NVhDVlJFalNQLWlBWUJ3Y3h3VFY3N3FEZ2ZFZWYzRUtIMkNYcVZrVnhnRlR1R2lOZE5OVXpIMjFWMDUyNUdCMEhuNWRZcGl2SWFYWks4dEl6OE1vaTQ5SWZ1OXU1VFhHUVFBVGZkYkdMbV9r?oc=5)
+
+---
+
+### [Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Börse Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5)
+
+---
+
+### [Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand - Bild der Frau](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Bild der Frau](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5)
+
+---
+
+### [Krebs im Blut erkennen: Was der Galleri-Test wirklich kann](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [SRF](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5)
+
+---
+
+### [Social Media als Stütze im Kampf gegen Krebs - ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
+
+---
+
+### [Katy Karrenbauer schildert ihren Kampf gegen den Krebs](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [1&1](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
+
+---
+
+### [Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+---
+
+### [Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
+
+---
+
+### [Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie - Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
+
+---
+
+### [Ovarial-Karzinom: Taxol-Platin gilt nun als Standardtherapie - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3Y4Z014YVRLYnlJYkRrQldoRVcyWG5ENlpJNF9VWGVPZEdpUThDeXl3ZUotdGUwSXV3RkxvV2ZGYjlMVFZSQllNNWhFY2w1S2lqWXN1Y3hIeWlieHRSSEV6WlcxcFhEenU5V0dxZjJVYVBWTDdpbm53Z1VSOWhuT09obTd2VmR2OHNCSUpQODNCUTRxYllIVGFrcTY4T0dHckpFMm9QMzFoOG1LY3hQakZTbm0wVVVJYV9XWWUxel9wYnRfMzlFc3Z3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Karzinom</span>
+
+<span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3Y4Z014YVRLYnlJYkRrQldoRVcyWG5ENlpJNF9VWGVPZEdpUThDeXl3ZUotdGUwSXV3RkxvV2ZGYjlMVFZSQllNNWhFY2w1S2lqWXN1Y3hIeWlieHRSSEV6WlcxcFhEenU5V0dxZjJVYVBWTDdpbm53Z1VSOWhuT09obTd2VmR2OHNCSUpQODNCUTRxYllIVGFrcTY4T0dHckpFMm9QMzFoOG1LY3hQakZTbm0wVVVJYV9XWWUxel9wYnRfMzlFc3Z3?oc=5)
+
+---
 
 ### [Biocytogen Pharmaceuticals (Beijing) Co., Ltd.: Biocytogen schließt mit PharmaEssentia eine weltweite Exklusivlizenzvereinbarung über einen vollständig humanen VHH-Antikörper ab, um die Entwicklung innovativer Medikamente in der Onkologie zu fördern](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5)
 
@@ -172,16 +402,6 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHh
 
 ---
 
-### [Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
-
----
-
 ### [Auf einmal war da ein Tumor: Diese Frau lebt mit einer extrem seltenen Krebserkrankung - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
 
 2026-12-19 <span class="news-indication-tag">Tumor</span>
@@ -189,6 +409,16 @@ Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxN
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
+
+---
+
+### [Etavopivat - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
 
 ---
 
@@ -252,6 +482,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZk
 
 ---
 
+### [Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
+
+---
+
 ### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
 
 2026-12-17 <span class="news-indication-tag">Krebs</span>
@@ -299,246 +539,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOT
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHZvZHZLTkFocnlTTnhoOVkwdFI3WUZBOExuWWdwMTRIb1diVXc1OVpTVGJwZVpMM0REVVlKaV9ZZ0FTR25RcVJrR0JHVHZPUGhMM1ZtZzUyUnBoOXc4QXMtNUp1Zk5hczk0eXhmMzdjRVlJc3lRY1h3bllaU0ZGRjAzTFN0aWNQcnlR?oc=5)
-
----
-
-### [Doskozils Krebs: Tumor offenbar binnen drei Monaten aggressiver geworden](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [exxpress](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZ0NUUxVlRnWkZjMWY5UmttaWRwWE1xUEphUm9RNVZNeko0dE1QMlIxLWJZd29RbGJmZ3N6anRqT1JRUnJId1FWbzdyaGlyRGNWSk83OGk0Vms1b2lpbzhoUkFTNG1GU3ROVGdQNnNINTBYQkxlSVF6bmllMlFjV0tVdnN1V3luQ1ZnTldNd3EyV3hnZ1R4MG5HOFFuTzRIY0E?oc=5)
-
----
-
-### [Roch kämpft seit mehreren Jahren gegen einen seltenen Tumor! HILF MIT! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcDZXNnNLbXJ5a1BtblV3VzAxMUNzRUtNWWFGU0FGSUkzc2tjbzRuSkpQR0d4TV9xTWlKOEdpSHFQTC1XZkZEcmVLZzhZTTRaUkUyT3N2dmFQeTBNaWRTLXBfMlBrVVk?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcDZXNnNLbXJ5a1BtblV3VzAxMUNzRUtNWWFGU0FGSUkzc2tjbzRuSkpQR0d4TV9xTWlKOEdpSHFQTC1XZkZEcmVLZzhZTTRaUkUyT3N2dmFQeTBNaWRTLXBfMlBrVVk?oc=5)
-
----
-
-### [RRMM: BCMA-Therapien im ambulanten Einsatz - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjRGelJKNkxPeXlCNG1kcGlNMnlYYUlGS0d3cGpLak8zeTZIYWxmWG83czZRS3FhUW1MMUo3QVI5dkFxM3VsNTBGai12aUM3Sk1weVViSWppMHppbGUwUXpaUW9kMlE1WWFiMVdCZ2FPVThxczRjM0oyLTVMbzdnZFVXY18tdnJldUVmZXJLNGk?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjRGelJKNkxPeXlCNG1kcGlNMnlYYUlGS0d3cGpLak8zeTZIYWxmWG83czZRS3FhUW1MMUo3QVI5dkFxM3VsNTBGai12aUM3Sk1weVViSWppMHppbGUwUXpaUW9kMlE1WWFiMVdCZ2FPVThxczRjM0oyLTVMbzdnZFVXY18tdnJldUVmZXJLNGk?oc=5)
-
----
-
-### [Die Verantwortlichen der Stadt Can Tho besichtigen das Projekt eines Onkologie-Krankenhauses mit 500 Betten.](https://news.google.com/rss/articles/CBMingFBVV95cUxON3FoRUUwS2hJaGg0YVhUajB3MWdYOW5hWGYxLVNkT2c4X1ZlZ2tVTHRab0Y5b2tBcnBaeHhfVmdZNmNGdnljdmRrdm1TV1BuQS1BaXNiZ0daLXY4VHpON2Q3a0VtRGlHdEZhZjg1OXFJQm5VS0lGazJfNG4tdkMtVGgxLTU5RW14UTR1RUJhdGFuOFRuRmRQb1dLVm1WUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxON3FoRUUwS2hJaGg0YVhUajB3MWdYOW5hWGYxLVNkT2c4X1ZlZ2tVTHRab0Y5b2tBcnBaeHhfVmdZNmNGdnljdmRrdm1TV1BuQS1BaXNiZ0daLXY4VHpON2Q3a0VtRGlHdEZhZjg1OXFJQm5VS0lGazJfNG4tdkMtVGgxLTU5RW14UTR1RUJhdGFuOFRuRmRQb1dLVm1WUQ?oc=5)
-
----
-
-### [Die USA lassen den ersten Bluttest zur Krebsfrüherkennung zu: Revolution, falsche Hoffnung oder Gefahr einer «Jagd auf Krebs»? - Le Temps](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ3Vla2pLZXZEeC1TcnVxeHNQRnY0SkpyOGN2dXRQZGIyN3NFLWJzV0t6WVR5NmhwSlJvZ0txSTVXWXJmeU1fVkR3MFZrQU9vWUJJZXlWb2wzNlFxQmMtY2xhbDkxeWNoLWhPaXI2WXZmNFhqWVVSQWNjM3NaYWNsMDVmWGNjeUFGT2ZVMUZzTndGeEtyRkNBMXhmTGdWYVRoUzNxWWpJdjZxekNuODU5MEEzSnlPR05ZcDRDckJzS3NOSThzZjJoSkZxTjV3dEx4UDFLY1VwSzYxQ0VYak9faFRxX0lCeXhMZm9JWGdfLXFBTllZSkRCU0cyTWhFR3BrbTJR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Le Temps](https://news.google.com/rss/articles/CBMigwJBVV95cUxPZ3Vla2pLZXZEeC1TcnVxeHNQRnY0SkpyOGN2dXRQZGIyN3NFLWJzV0t6WVR5NmhwSlJvZ0txSTVXWXJmeU1fVkR3MFZrQU9vWUJJZXlWb2wzNlFxQmMtY2xhbDkxeWNoLWhPaXI2WXZmNFhqWVVSQWNjM3NaYWNsMDVmWGNjeUFGT2ZVMUZzTndGeEtyRkNBMXhmTGdWYVRoUzNxWWpJdjZxekNuODU5MEEzSnlPR05ZcDRDckJzS3NOSThzZjJoSkZxTjV3dEx4UDFLY1VwSzYxQ0VYak9faFRxX0lCeXhMZm9JWGdfLXFBTllZSkRCU0cyTWhFR3BrbTJR?oc=5)
-
----
-
-### [Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Karzinom</span>
-
-<span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
-
----
-
-### [Amaroq Therapeutics ernennt die ehemalige Takeda-Onkologie-Führungskraft Dr. Rachael Brake zur CEO, um die Entwicklung präziser Krebsmedikamente voranzutreiben, die auf das regulatorische Genom abzielen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
----
-
-### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Hodgkin-Lymphom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
-
----
-
-### [:newstime - Lindsey Vonn meldet sich nach Krebs-OP](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSlBFLUFKd3NMV3VhZlM4UDNYZjIxZ3RHaUVmVUlLUFl2UUx0SFJnT1h2M3hqQktlM2lUM1JMTkZjcnJlaTFDNWt0TmpFcnhMUzJrNk5fZXZwMV9MU1BfMTNQMjdMMXNLM1NobXlQT3E0c3RNN3E4ZmYzc0lkcU1PLVpfT0duNjhuc2pERG1PMks4aWtNY3BDSVFR?oc=5) · [GMX](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkl3TWw1WG1hODVqUFVMTmlZc1RYdFBqdEhKMXZ4RXpEb2Y0R3JNWEFKYW9RVy1UOEpzdUFXQm9hZVFoQUJaZmY4elRCRnhVSXMydmdXT3lkRmpYc3BwYTB3a19raFRIRE1oNmI0NVJVRHdCa1FkenRaNzJEVlZ6RzBiTE5xV2lUVW1XRVhobkZ4dTVFNUpR?oc=5)
-
----
-
-### [Viermal Krebs und zwölf Operationen: Mindenerin kämpft sich mit pinkem Crêpes-Mobil zurück ins Leben - Mindener Tageblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVDFQejZOTGM4Yy1zVWtwdVIyTGZTLUw2SkVsNmlOeUdaWE4xcWo1Yldvd1VkQWFkRHBlNVcwaHJLTXlSYTlkNnlwRnFjUzAwWHV4ek16UXhiZllQSV9paFZVWnExeU5OZjFQVTVrZW9wdHFCazNTMklGRDZERmoxME4wOGp3UXU3eXZLX1pHWUQ2S1lhRmFnT04yc1czRTFIdmVHcGZ3TGlNVGZoaUJMcUVzbWQ4cVc2Q3FDNGNnQ1JaakN4WVVIVUtIc3B3UmVMZlZLZ2FLVHNWeFRIbEowQm53?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Mindener Tageblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVDFQejZOTGM4Yy1zVWtwdVIyTGZTLUw2SkVsNmlOeUdaWE4xcWo1Yldvd1VkQWFkRHBlNVcwaHJLTXlSYTlkNnlwRnFjUzAwWHV4ek16UXhiZllQSV9paFZVWnExeU5OZjFQVTVrZW9wdHFCazNTMklGRDZERmoxME4wOGp3UXU3eXZLX1pHWUQ2S1lhRmFnT04yc1czRTFIdmVHcGZ3TGlNVGZoaUJMcUVzbWQ4cVc2Q3FDNGNnQ1JaakN4WVVIVUtIc3B3UmVMZlZLZ2FLVHNWeFRIbEowQm53?oc=5)
-
----
-
-### [Tageshoroskop Krebs für den 14.12.2026 - Siegener Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxObURJbk02RzBBSnRrZzlnYlV5RGo1dkQyU2owVnhacDRiU1JiUzdqNjBjeEl1dERBbWJQX0lIZDdtaVJNeng3Qng4QU8yX3dNdVp6OWx3TlBRanJ6RWdMNDAwOEhpdzhMUTJ3RUJHMWVlWXZ1NEtWRzVrbW1jQXVtWmR1STJrcElaNnp3UjlSRGxDMklWelNLU1VYYkFzV0hEd1dpc3Z3bFpsbkRHN3hSNmp0TdIBzwFBVV95cUxQc2JsWTdsaUhESDFUc1duZklycUxxYVdNcG5qck5oVUhtU1hEblZlWGZPX1VWT2ZtVl9YT3owRnpIRDRmOEdadXJOWGFRWFRXdG5ObVZLclhhOVpBTHA5djFiQ2pIYUZja0ZWdnZaS2cxSEVmcTNlSDN4UWExaG9FSGtKeE8tTnh5QTBFbk4wVXZiSEVBZklfNUc3M0Yta2JFRFZHeDdyQVFUU19XSVNfM3dhYXZVcFp0XzNVNC1fTDJpWXhQWjljUTZrMkdUNjg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Siegener Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxObURJbk02RzBBSnRrZzlnYlV5RGo1dkQyU2owVnhacDRiU1JiUzdqNjBjeEl1dERBbWJQX0lIZDdtaVJNeng3Qng4QU8yX3dNdVp6OWx3TlBRanJ6RWdMNDAwOEhpdzhMUTJ3RUJHMWVlWXZ1NEtWRzVrbW1jQXVtWmR1STJrcElaNnp3UjlSRGxDMklWelNLU1VYYkFzV0hEd1dpc3Z3bFpsbkRHN3hSNmp0TdIBzwFBVV95cUxQc2JsWTdsaUhESDFUc1duZklycUxxYVdNcG5qck5oVUhtU1hEblZlWGZPX1VWT2ZtVl9YT3owRnpIRDRmOEdadXJOWGFRWFRXdG5ObVZLclhhOVpBTHA5djFiQ2pIYUZja0ZWdnZaS2cxSEVmcTNlSDN4UWExaG9FSGtKeE8tTnh5QTBFbk4wVXZiSEVBZklfNUc3M0Yta2JFRFZHeDdyQVFUU19XSVNfM3dhYXZVcFp0XzNVNC1fTDJpWXhQWjljUTZrMkdUNjg?oc=5)
-
----
-
-### [Vitamin D und Krebs: Was eine neue DKFZ-Studie zum Sterberisiko zeigt](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDNQSlZJVFpkb1kwMGt0UWFMLUZJTm1qckpMMjFzdkVWSndaTHlCa3F2VmxsSWxQMWNsaHV2YzFxQ2dyOEotdTI0M1BxUHZrUUo5UzZlcGh3U00zWXhCNUpQZ25SdDNEWjRSM0JQeWtvUm10SHFyX0ZUZ0ItRTd4b2xzRE5RTE53TmcwVWE5VXQ1NHFVMlNWQkVXWFVJVWpPdUN0T195UEF4Mnh5QVhTa3dfVQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [T-Online](https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDNQSlZJVFpkb1kwMGt0UWFMLUZJTm1qckpMMjFzdkVWSndaTHlCa3F2VmxsSWxQMWNsaHV2YzFxQ2dyOEotdTI0M1BxUHZrUUo5UzZlcGh3U00zWXhCNUpQZ25SdDNEWjRSM0JQeWtvUm10SHFyX0ZUZ0ItRTd4b2xzRE5RTE53TmcwVWE5VXQ1NHFVMlNWQkVXWFVJVWpPdUN0T195UEF4Mnh5QVhTa3dfVQ?oc=5)
-
----
-
-### [5-Jährige leidet unter Verstopfung: Dahinter steckt seltener Krebs - Discover SWNS](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3F3UVowWDAySWoxWGROUkVBT1FYbmNvYTF1eGZsYWMzMGpaQU1kRExBYUlZYUxCT2s1QVNUQXVjdzhWdmhPTXZjNEZDNS10SkF0SnkwRFFERXJLZ0dHZVU0Z2tXaUpLVS1vNDkyZ1VTekw0dmpyWXUxTmhnZlVycDhpcUl4Nks1eXQ3S0pXVmVxRUpqSnVpMWhCY0V0RDllSXRVeEtOUQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Discover SWNS](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3F3UVowWDAySWoxWGROUkVBT1FYbmNvYTF1eGZsYWMzMGpaQU1kRExBYUlZYUxCT2s1QVNUQXVjdzhWdmhPTXZjNEZDNS10SkF0SnkwRFFERXJLZ0dHZVU0Z2tXaUpLVS1vNDkyZ1VTekw0dmpyWXUxTmhnZlVycDhpcUl4Nks1eXQ3S0pXVmVxRUpqSnVpMWhCY0V0RDllSXRVeEtOUQ?oc=5)
-
----
-
-### [Zehn Jahre als Hotelchef: Diese Promis gingen bei Krebs im Sheraton am Pelikanplatz ein und aus - Neue Presse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSTBNN19GYTgxN1ozT3lXTVI2NTFuMGtvWTB6LTJzNkhiVnBxMk9FVTZGWkVnWnJPbDJMVW54QWZscmplSXBtQ3ZGY21ETjAzWEx0cjNOaHV3NDRjSjJYdFRpWDZtUmM5ZzVMSC1UQ01yUW5hQzFJR19XV1gxNjhzeHB2cEQ2ZEw3UTJRZmtIZW4tcW82bFFCbWJ6eXhtODVTWWh4U2JmQ08xZmNVNmJOSEZzT0w3OEVqR3JXNE5EUWRhQ1hiSE1HUkNVM0c3V3oyWnpqdFNB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Neue Presse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSTBNN19GYTgxN1ozT3lXTVI2NTFuMGtvWTB6LTJzNkhiVnBxMk9FVTZGWkVnWnJPbDJMVW54QWZscmplSXBtQ3ZGY21ETjAzWEx0cjNOaHV3NDRjSjJYdFRpWDZtUmM5ZzVMSC1UQ01yUW5hQzFJR19XV1gxNjhzeHB2cEQ2ZEw3UTJRZmtIZW4tcW82bFFCbWJ6eXhtODVTWWh4U2JmQ08xZmNVNmJOSEZzT0w3OEVqR3JXNE5EUWRhQ1hiSE1HUkNVM0c3V3oyWnpqdFNB?oc=5)
-
----
-
-### [Ziftomenib und Gilteritinib bei NPM1/FLT3-mutierter R/R-AML - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUxOR0pyalJPU1BXRlFtdlN3cDRxYS1WUHNKY1ZCdTNBaUNXZ0lpVXJzcWhaNVpvM1lWaUN2RndHXzlKUTg2Q0hoOV9BU2xKZGpOMXVaS3hxdDRDVFdFRmF3UTc1MWR2RmltbWwzLTlOMllfb1Qyc0lVSDVmWko0MVdkRTgzMkVHQksxU0RmaGpfZmEzUVVrOGc2X1RFRHljYzV3YVlXNDBueEhaLWtUMVNqbDlpQ0ZXV3pha0pxZzQtSQ?oc=5)
-
-2026-12-14 <span class="news-drug-tag">Gilteritinib</span> <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMivwFBVV95cUxOR0pyalJPU1BXRlFtdlN3cDRxYS1WUHNKY1ZCdTNBaUNXZ0lpVXJzcWhaNVpvM1lWaUN2RndHXzlKUTg2Q0hoOV9BU2xKZGpOMXVaS3hxdDRDVFdFRmF3UTc1MWR2RmltbWwzLTlOMllfb1Qyc0lVSDVmWko0MVdkRTgzMkVHQksxU0RmaGpfZmEzUVVrOGc2X1RFRHljYzV3YVlXNDBueEhaLWtUMVNqbDlpQ0ZXV3pha0pxZzQtSQ?oc=5)
-
----
-
-### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Zeitungsverlag Waiblingen](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWtvQ0RHbGZHaGVVamdteHFnSWJkMUpDY2o4QW94X0kydExaVy16dUNmMUdaRUVFZnRqSkNOOGMzeElxVlR6eGw1SmdHQ0hRTmFIVDVFTzctaGY4NXk1djdzWWxPRDNlYW9zM2Fydi01b3BlS215aW5ONHJtQ24zcmtzUTZRYmowamhrcGd4MUsxTDZnNnRlcTdGZEpxcVMwNGt0Qk5kdk52M2xDVHlDd3QzTkg0dG5JMVE?oc=5)
-
----
-
-### [Krebs: Sarah Kuttner zeigt ihre Chemotherapie öffentlich - AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
-
----
-
-### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
-
----
-
-### [Ein unscheinbarer Schorf entpuppte sich als Krebs. Der 35-jährige Wojciech steht vor der Aussicht, sein Auge und seinen geliebten Beruf zu verlieren - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLU1TT0dCQ0dqaEVZVktfMjltb0hwMXMxSDZldm1KeDQ5Y09JUm9tSjNxaTd4VkxvSEpKWjR1NHRfN0NvU0NqVTFzQWJXeFFhY2oxOThqQmUtZk9vcEtTbTJXLWI3M3l1anBVeTBCZlhWeXc?oc=5)
-
----
-
-### [Die Leukämie ist nur wenige Monate nach Abschluss der Behandlung zurückgekehrt. Die 16-jährige Maja braucht eine Knochenmarktransplantation - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdFZ5WHNSQ1MyYVFueG8yYy0tOW9PaHFxQlYtZkpXeV9kZ25BcFBQNzdFVkI5UWxyRjdyZkR1bVNWb0ZaMWZBRlZxVDYwUmdmNUh4M3RuRzkwa0gxbnFSbFM3LW1FMzV6bjhn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdFZ5WHNSQ1MyYVFueG8yYy0tOW9PaHFxQlYtZkpXeV9kZ25BcFBQNzdFVkI5UWxyRjdyZkR1bVNWb0ZaMWZBRlZxVDYwUmdmNUh4M3RuRzkwa0gxbnFSbFM3LW1FMzV6bjhn?oc=5)
-
----
-
-### [Wenn das Leben mutiert: Alltag mit Krebs](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk4NTAxZVM1MGh3eXp2R2R5emFwZG5lVVh0YktPWlNOM3JCQzNITkplb3cza25BMWcwRmo2RU8tRFNhZVNoZ0hQN3ZweGdNOTFQQnZtYXpoYS1mT1Vxb1lrWDRhYm9nWDFtSEhPNDBSUzB5MlFveHNYRW9wMW9YSnFPRUJHTmN4VG5WTXRwVTdGNHBaM1l1ZDdHNUdkY3JKTjA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [SR.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVUQ0bWxkOXk4NTAxZVM1MGh3eXp2R2R5emFwZG5lVVh0YktPWlNOM3JCQzNITkplb3cza25BMWcwRmo2RU8tRFNhZVNoZ0hQN3ZweGdNOTFQQnZtYXpoYS1mT1Vxb1lrWDRhYm9nWDFtSEhPNDBSUzB5MlFveHNYRW9wMW9YSnFPRUJHTmN4VG5WTXRwVTdGNHBaM1l1ZDdHNUdkY3JKTjA?oc=5)
-
----
-
-### [Während des abendlichen Bades bemerkten die Eltern einen Tumor. Der 3-jährige Julek kämpft gegen Nierenkrebs mit Metastasen - Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
-
----
-
-### [Die Skin Cancer Foundation reagiert auf den aktualisierten Leistungsstandard der FDA für Solarien. - The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPajhPZHFibmM5VjVQOHV3T1E2R1ZzVG4wWXJXMTNWdGlXcTY1MVlvZlhfVFNLTmF4NXFsdGFxeFR0bjRZX3JMUTJuNWR1NkxqczJDTldvMG1rTE5VMXZ5d2d3WlQ4cGplRklxM2ZWemtUZGJ3NHJ1WWg4ZmlDdkt5blVSM3ZBYXlraUhNaml4bUtOQVduWG1PbVZ0Zmhia05GaE5FaDhtX1Fmc29lZThJU3RCakJibjEwdWJDR1h5U2F2V0U?oc=5)
-
----
-
-### [Eine 18-jährige Jugendliche hatte einen Tumor in der Nähe ihres Auges; Ärzte zweier Krankenhäuser arbeiteten bei der Operation zusammen.](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRBTmRUUkpUSGktczVwVHVoLWFYZUpEMEdUbktXUzFqeHdPLWdaMWREQW5hS3ZZQjFKdFJ0Z2FkczRpSEtGMDhwZ0pKR2Q0NVhfXzBPY2ZPOXZmY1J4N3dNelNkNzVpMkd1cm5JellXd3VZTUhoMDB1TEZ4cS1Rd2MyMEFtdG5qSFc3YjRIcHc3SkZQeHlyUXNzM2dUQQ?oc=5)
 
 ---
 

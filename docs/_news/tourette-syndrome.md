@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Tourette (tourette syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Tourette (tourette syndrome). 2 Beiträge, 8 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Tourette (tourette syndrome). 2 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/tourette-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 8 verwandte Arzneimittel.
+<strong>Tourette (tourette syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Empagliflozin. 3 vorhergesagte Indikationen."
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Empagliflozin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Empagliflozin?">
-<strong>Empagliflozin</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Empagliflozin</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Empagliflozin mit 
 <p><a href="{{ '/drugs/empagliflozin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Diabetes” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
+
+---
 
 ### [Typ-2-Diabetes: Vitamin D und Omega-3-Fettsäuren erhalten Nierenfunktion nicht - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMWJaaU1pMVRXR0VNb05nUjhSUElMcFYtT2ozS1NUZXlLdTdKSXQ3MmJHVXpSSlMyOXg5Qk1rX21WWGNGRnRuRmxyY256X21rLUg4T09wT3ZKR2kxZGdWeFBNMU81WmdYUUVKaTlnOThrT2ZYMDFWUjh1S3dON1dMY253d3lodTh5V3Y2ZEtsVVFlcnBXZ1IwLUowSHAwUnVoZHRseFBxYUJBdE5zVUp1em9LSC1tVEtDODAwTFJncXM2SE5iaFcxZHlrUjVRVEtJRlZzT05vS1FyV3hqSE5MMElXaw?oc=5)
 

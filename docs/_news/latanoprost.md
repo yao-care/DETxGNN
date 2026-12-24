@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Latanoprost. 9 vorhergesagte Indikationen."
 permalink: /news/latanoprost/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Latanoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Latanoprost?">
-<strong>Latanoprost</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Latanoprost</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Latanoprost mit de
 <p><a href="{{ '/drugs/latanoprost/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (5)
+
+### [Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+---
+
+### [Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5)
+
+---
 
 ### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
 

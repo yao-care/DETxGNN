@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Omalizumab. 9 vorhergesagte Indikationen."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Omalizumab?">
-<strong>Omalizumab</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Omalizumab</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Omalizumab mit den
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (10)
+
+### [Eisvogel mit Schnupfen ...](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Schnupfen</span>
+
+<span class="news-basis">Bezug: “Schnupfen” → ursprüngliche Indikation</span>
+
+Quelle: [MeinBezirk.at](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5)
+
+---
 
 ### [US-Studie zeigt: Cannabis-Legalisierung senkt Asthma-Rezepte ohne mehr Diagnosen](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3FCR0ZQQTJ2VUNjbXF3TmlMenVKUE9JWklzWkZVNjhMQXJPSGhPLWNNSHFaU3J5dVV0VEhNWFItNDhNMUNEX19pT2JfelZMeFdvZy1oOVByUVNjUWJoTjNjZFBnNUptcGxOUG1sNUxGLTJ1ZlltbmdPUUJ6Zm9Gd0FWaUZ2VHBOUEVRTkNaQjdqNFJ3NHE0d3lvNUxOQXI4NXFaR2NB?oc=5)
 

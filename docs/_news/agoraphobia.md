@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Agoraphobie (agoraphobia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Agoraphobie (agoraphobia). 1 Beiträge, 8 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Agoraphobie (agoraphobia). 1 Beiträge, 5 verwandte Arzneimittel."
 permalink: /news/agoraphobia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Agoraphobie (agoraphobia)?">
-<strong>Agoraphobie (agoraphobia)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 8 verwandte Arzneimittel.
+<strong>Agoraphobie (agoraphobia)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

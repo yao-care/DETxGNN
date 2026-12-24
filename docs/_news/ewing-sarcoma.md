@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Ewing-Sarkom (ewing sarcoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Ewing-Sarkom (ewing sarcoma). 2 Beiträge, 9 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Ewing-Sarkom (ewing sarcoma). 2 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/ewing-sarcoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ewing-Sarkom (ewing sarcoma)?">
-<strong>Ewing-Sarkom (ewing sarcoma)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+<strong>Ewing-Sarkom (ewing sarcoma)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

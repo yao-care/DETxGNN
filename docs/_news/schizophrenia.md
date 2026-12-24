@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schizophrenie (schizophrenia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schizophrenie (schizophrenia). 6 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schizophrenie (schizophrenia). 7 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Schizophrenie (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schizophrenie (schizophrenia)?">
-<strong>Schizophrenie (schizophrenia)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<strong>Schizophrenie (schizophrenia)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schizophrenie“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Theaterstück zu Schizophrenie im Vinzenz von Paul Hospital Rottweil](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3ZnRURfMUcyTWxtRlJzdXYtY2Vvc0YwWW5YMndyMjRWbnpHSWhqSTU4WFpiRzNOMk5WR0JPbFBnVTNIUy1pSU4wZkkwS3hQQmVDR1BFZGc3V0Q2M2dvQU9Hc2V1UzBxTkJtWnYtXzlTbFR1aFJ4RG1BRmN2d1Qyam1vY1NadFpfeTlJbXRic1JkejhtRXE4RmVISHhjREJfdWE1UUhoSEhSbzJoNE10NUMtZ1Y3UQ?oc=5)
+
+2026-12-22
+
+Quelle: [NRWZ.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3ZnRURfMUcyTWxtRlJzdXYtY2Vvc0YwWW5YMndyMjRWbnpHSWhqSTU4WFpiRzNOMk5WR0JPbFBnVTNIUy1pSU4wZkkwS3hQQmVDR1BFZGc3V0Q2M2dvQU9Hc2V1UzBxTkJtWnYtXzlTbFR1aFJ4RG1BRmN2d1Qyam1vY1NadFpfeTlJbXRic1JkejhtRXE4RmVISHhjREJfdWE1UUhoSEhSbzJoNE10NUMtZ1Y3UQ?oc=5)
+
+---
 
 ### [Die Schizophrenie des Interventionisten Howard Lutnick](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dronedarone. 9 vorhergesagte Indikationen."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dronedarone?">
-<strong>Dronedarone</strong> hat derzeit <strong>37 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dronedarone</strong> hat derzeit <strong>41 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dronedarone mit de
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (37)
+## Verwandte Nachrichten (41)
+
+### [Schlaganfall bei Geburt: Was Vonn von ihrer Mutter lernte](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDV5eUNONFdwdUdUMWZHWTJkeEQwT0x0TlE0SDV6NDlWUWlHeU5zWXFuWF9LS3hKZlk0LV9RczJNVTQ3WGFXWldGV2hUNjNjMG8waE1iZm1LcHd2ZldWcXEwNWtVdmpFX2NNRTFmMUhydFVHZG1FbWlyMU9lVm12a25sTWx4cHl1STJmU0F2UVNWdS1qc3F3OVhIeDJvaTVyUDRWRmV1cDQzYmFXQm1HRQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [SportNews.bz](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDV5eUNONFdwdUdUMWZHWTJkeEQwT0x0TlE0SDV6NDlWUWlHeU5zWXFuWF9LS3hKZlk0LV9RczJNVTQ3WGFXWldGV2hUNjNjMG8waE1iZm1LcHd2ZldWcXEwNWtVdmpFX2NNRTFmMUhydFVHZG1FbWlyMU9lVm12a25sTWx4cHl1STJmU0F2UVNWdS1qc3F3OVhIeDJvaTVyUDRWRmV1cDQzYmFXQm1HRQ?oc=5) · [stol.it](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFJKSFFxRWRmNlRKMjNaX2ZSd3JacDVMeGJZd2tLeXptNm1PYlJZWHFEYWRHd3hHLXo0OGxyaFhGdHNVRmczNDRCT0FTV1NsaDVYcDN4RWtzcnVwVGZSQlNtQk1NZlFUWmRobnB6YmZqWnY0QmJkc2YtQV9ua3hVa0pOb29pazBLYjNPZFdaeU96bm91?oc=5)
+
+---
+
+### [Schlaganfall bei Geburt: Ski-Queen Lindsey Vonn verwandelte Schicksalsschlag der eigenen Mutter in Motivation](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUN3Zkp5b0xWWFBNUk44eFczUU9vV2NHM0s0dG15aWV6a3Zza2oyX0xDUkdDOEFjMEtxTXhqdlhIWk03eDBDWm9xNmRxSjUtZ0NTbjZjMFBsVVNuVTAtSXZfbVRZYXFSdE1GX3Z3TDBGV2ZZMlpKTHdTd1N5S25penA1OXJIV2l6U1lPME1YaFdocmx6bGZZTHlJWjlLZGxTbGFhdktLeU1GUlpqRzBkcjctbnJBVHVhc0RodmhNLUZIa3BI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUN3Zkp5b0xWWFBNUk44eFczUU9vV2NHM0s0dG15aWV6a3Zza2oyX0xDUkdDOEFjMEtxTXhqdlhIWk03eDBDWm9xNmRxSjUtZ0NTbjZjMFBsVVNuVTAtSXZfbVRZYXFSdE1GX3Z3TDBGV2ZZMlpKTHdTd1N5S25penA1OXJIV2l6U1lPME1YaFdocmx6bGZZTHlJWjlLZGxTbGFhdktLeU1GUlpqRzBkcjctbnJBVHVhc0RodmhNLUZIa3BI?oc=5)
+
+---
+
+### [Ski Alpin: Schlaganfall der Mutter bei Geburt prägte Lindsey Vonn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaHRHejFjRXpHTDhXSFE4TldvN1lQX05BMXd0VEdlYXJiSFBqZVVfY2dfZ0h5RkZBcEtZbkc4bUN1X3BTY0NDU1pOV1lmZktrM2FuaUcwdUNtUUtOVExSc2Y2bFVoajljVkU1UmdKa3ZlRFdZcFFRZjBza0UycHJMc1dXMDAwd2ViQUhUMDZKNEluSGpRUDRtZjgwdVI1cktpRnpUN29JVjBBNm9yMm5fX2NyMzljZWM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Tagesspiegel](https://news.google.com/rss/articles/CBMitwFBVV95cUxPaHRHejFjRXpHTDhXSFE4TldvN1lQX05BMXd0VEdlYXJiSFBqZVVfY2dfZ0h5RkZBcEtZbkc4bUN1X3BTY0NDU1pOV1lmZktrM2FuaUcwdUNtUUtOVExSc2Y2bFVoajljVkU1UmdKa3ZlRFdZcFFRZjBza0UycHJMc1dXMDAwd2ViQUhUMDZKNEluSGpRUDRtZjgwdVI1cktpRnpUN29JVjBBNm9yMm5fX2NyMzljZWM?oc=5)
+
+---
+
+### [Nach schwerem Schlaganfall – Antonia aus Tirol: Bangen nach lebensgefährlicher OP](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlZPSGFUOUd5QjFwZWRjNDlRQ0hvakJkamZsQUZGOS0tb0U1bDZON2VkM0t2c2NaaHlzVENvYkN0WGYzNkZzUFZGN2xBOXQxNmZzRGoyVkVpYk9pdThOdF9DVUVjRzRmVFhDY0x2NFdCZ0xlQmRlQlVrRUJQVEpIdTNHX3gzdkZ6bDE4NHNB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Schlaganfall</span>
+
+<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlZPSGFUOUd5QjFwZWRjNDlRQ0hvakJkamZsQUZGOS0tb0U1bDZON2VkM0t2c2NaaHlzVENvYkN0WGYzNkZzUFZGN2xBOXQxNmZzRGoyVkVpYk9pdThOdF9DVUVjRzRmVFhDY0x2NFdCZ0xlQmRlQlVrRUJQVEpIdTNHX3gzdkZ6bDE4NHNB?oc=5)
+
+---
 
 ### [Herzinfarkt und Schlaganfall: Laut Verband sind bis zu 80 Prozent vermeidbar - upday News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPazhrX2xYU0hBT0YzdnpMSHNFWmpZVmkzaTY2a1NzZUhQbk1TZHh1NHZHcnRvODVlNFRaRmMwZTVHNjVIWEZ6ekxjN091ZlNkNjk4RFRkR1kwSHJPRDNHYzQ3cEdtTHBzRzdBWllDQ0lhZHJHTXdUQkVFdHAxRVB5Ykhua2k0cXB0LUFsU0kwQWxKVkx6YXg5bGlLMUlBdTZVZTBZZHI3UFI1TkZa?oc=5)
 

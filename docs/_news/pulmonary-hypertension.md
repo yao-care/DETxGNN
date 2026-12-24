@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Lungenhochdruck (pulmonary hypertension)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Lungenhochdruck (pulmonary hypertension). 1 Beiträge, 17 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Lungenhochdruck (pulmonary hypertension). 1 Beiträge, 16 verwandte Arzneimittel."
 permalink: /news/pulmonary-hypertension/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lungenhochdruck (pulmonary hypertension)?">
-<strong>Lungenhochdruck (pulmonary hypertension)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
+<strong>Lungenhochdruck (pulmonary hypertension)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 16 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

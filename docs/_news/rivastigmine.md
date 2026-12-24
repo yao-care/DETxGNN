@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigmine. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigmine?">
-<strong>Rivastigmine</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigmine</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,77 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (20)
+
+### [THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
+
+---
+
+### [Neuer Forschungsansatz gegen Schlaganfälle, Demenz und Tumore](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFNWFMyb2pYczBpQUd6LVo4VkZqZVVTTjhWVXBzR2VhV0JCV2pkU2MtU0gzZjZ6bGJfQlFxVVlFSDRMaWs2QzYxemk4UkNqSHVCZ3U4QmVoZUR0bGh5R2pNU0h2ZGRsY2huZGhrbHlRMzZ1VHFHZGtLTk9VSjBnc3VlS1FyQlpWSXFLR0NaY3pFNzhzVWFzLVZzNU9UVy1uSExuV2xtMzFycUIxT0lLNw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFNWFMyb2pYczBpQUd6LVo4VkZqZVVTTjhWVXBzR2VhV0JCV2pkU2MtU0gzZjZ6bGJfQlFxVVlFSDRMaWs2QzYxemk4UkNqSHVCZ3U4QmVoZUR0bGh5R2pNU0h2ZGRsY2huZGhrbHlRMzZ1VHFHZGtLTk9VSjBnc3VlS1FyQlpWSXFLR0NaY3pFNzhzVWFzLVZzNU9UVy1uSExuV2xtMzFycUIxT0lLNw?oc=5)
+
+---
+
+### [Gegen Schlaganfälle und Demenz: Forscher öffnen Schutzmauer des Gehirns](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjA5RHRQenZtVm9sX1JlOWVFc2pTc2RncUlHQmx0TDUzdlFxTS1OMmVDY20xQ1RhMGIxRUNlSldfQmtXYkNoVHJMVEJGbHB3ZDE4RHgwMHNiUjhWVXBaSlhadFExemIzN0t6MVpTQ0ZTQkhld21mcDBpWWYtY2x3WUFCX3paU2l3NlhSS3RQMUZxMGxEYTFiXzNqdWplTjVhdVgwS0p4ckdYMkRmdktlV0Via3d6UUwwdHdUbVVYbTVfZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjA5RHRQenZtVm9sX1JlOWVFc2pTc2RncUlHQmx0TDUzdlFxTS1OMmVDY20xQ1RhMGIxRUNlSldfQmtXYkNoVHJMVEJGbHB3ZDE4RHgwMHNiUjhWVXBaSlhadFExemIzN0t6MVpTQ0ZTQkhld21mcDBpWWYtY2x3WUFCX3paU2l3NlhSS3RQMUZxMGxEYTFiXzNqdWplTjVhdVgwS0p4ckdYMkRmdktlV0Via3d6UUwwdHdUbVVYbTVfZw?oc=5) · [WEB.DE](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV194cnRIZHNHT3N1UGJac1VBUDZVd0x5V0UtMHROTUZvampNQU52aWdZRVlSbFVlc1c4M2JDVk5SLWVtaTNwaWIxWXNYZDR4VFRNMDFaRnpkQXM3cVltZTltQUJiWE52RUZJaG55a2hmcE91S3J1d3pjM0NyWks1ZW5pN3VNVC1hWDV6TndrTFZzOFZHaXROMlg2bmVjRHpXWGV2ZHQzYlA5Z2lXaFNLNkc3OGxoWXNuSEpr?oc=5)
+
+---
+
+### [Von Alzheimer bis Sepsis: Was die Medizin 2026 vorangebracht hat - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0o1R3QzaHY1M0Jld2tfMmNVd2pHblN1TjdqUVVWY0h0R3lLblBleTBQcUYxbWVBazZfU1BTeV9SSjI3WElwUjh4ZGpiTDNnTDRWVXJlbnNfbUVia0FGWjMzTGIxU0VhY2NvaGVnWDZFeXowY19KcngwbEtOOGVyeDFMYXBScGk4M1FNLVRR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Alzheimer</span>
+
+<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
+
+Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0o1R3QzaHY1M0Jld2tfMmNVd2pHblN1TjdqUVVWY0h0R3lLblBleTBQcUYxbWVBazZfU1BTeV9SSjI3WElwUjh4ZGpiTDNnTDRWVXJlbnNfbUVia0FGWjMzTGIxU0VhY2NvaGVnWDZFeXowY19KcngwbEtOOGVyeDFMYXBScGk4M1FNLVRR?oc=5)
+
+---
+
+### [Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+---
+
+### [Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5)
+
+---
+
+### [Demenz und Parkinson – an dieser Komplikation sterben viele Betroffene](https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMingFBVV95cUxNQnRBTXpLSTFWNEIwVE91Vmp2eVA1YUFEakVKZGFMSVlPUjJxTlhJZ1JuUUY2SHN2cm1RZGVPTzlua2pYVXdmSWxrQTROd2gzNmZYcjltSllsWGF1WHhwTjlIeW9DRWI5N0MtOXY3alhOLUZHaFdodV8xTVNJeWtqenhmUzdWSzlxbUpxbVVLckt4ZzJZOHlubll6dXhXdw?oc=5)
+
+---
 
 ### [Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUJDRllDakNaaGIwd0JWeU1GYnpEOXRScmdNWHNvUEtsaERZZXR6dXFlVFVYeFQwbXlPa2xfZW1JLWsweFNmLXQ1ZmktNGhsZ3RQdkdoeE5LcjJQQ0lKMXFhUG5XTzVOVUowY2JDWGlVcjdiNVhtX3JUN0hmckJFTHNKc1NPM09tWEwxaGRWMTBtWU9SVkpaUjQ0ZURnWTA?oc=5)
 

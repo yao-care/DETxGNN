@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Migräne (migraine disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Migräne (migraine disorder). 5 Beiträge, 25 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Migräne (migraine disorder). 5 Beiträge, 22 verwandte Arzneimittel."
 permalink: /news/migraine-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Migräne (migraine disorder)?">
-<strong>Migräne (migraine disorder)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 25 verwandte Arzneimittel.
+<strong>Migräne (migraine disorder)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 22 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
