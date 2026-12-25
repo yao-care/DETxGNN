@@ -667,6 +667,11 @@
     {
       "url": "/news/duloxetine/",
       "title": "Nachrichten zu Duloxetine",
+      "count": 2
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Nachrichten zu Zwangsstörung (obsessive-compulsive disorder)",
       "count": 1
     },
     {
@@ -727,16 +732,16 @@
     {
       "url": "/news/elbasvir/",
       "title": "Nachrichten zu Elbasvir",
-      "count": 10
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {
@@ -812,16 +817,16 @@
     {
       "url": "/news/entecavir/",
       "title": "Nachrichten zu Entecavir",
-      "count": 12
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 14
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {
@@ -920,6 +925,11 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/disease/",
+      "title": "Nachrichten zu acne (disease)",
+      "count": 3
     }
   ],
   "/drugs/evolocumab/": [
@@ -1029,16 +1039,16 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 12
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 14
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {
@@ -1114,16 +1124,16 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Nachrichten zu Grazoprevir",
-      "count": 12
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 14
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {
@@ -1346,7 +1356,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nachrichten zu Lacosamide",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1362,18 +1372,23 @@
       "url": "/news/tourette-syndrome/",
       "title": "Nachrichten zu Tourette (tourette syndrome)",
       "count": 2
+    },
+    {
+      "url": "/news/obsessive-compulsive-disorder/",
+      "title": "Nachrichten zu Zwangsstörung (obsessive-compulsive disorder)",
+      "count": 1
     }
   ],
   "/drugs/lamivudine/": [
     {
       "url": "/news/lamivudine/",
       "title": "Nachrichten zu Lamivudine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/lanadelumab/": [
@@ -1416,16 +1431,16 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Nachrichten zu Ledipasvir",
-      "count": 12
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 14
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {
@@ -1639,12 +1654,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Nachrichten zu Meropenem",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/lyme-disease/",
       "title": "Nachrichten zu Borreliose (lyme disease)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/metformin/": [
@@ -2020,16 +2035,16 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 10
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {
@@ -2461,16 +2476,16 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Nachrichten zu Sofosbuvir",
-      "count": 12
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 14
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {
@@ -2900,16 +2915,16 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 12
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 14
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {
@@ -2978,16 +2993,16 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 12
-    },
-    {
-      "url": "/news/hepatitis-a-virus-infection/",
-      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
-      "count": 4
+      "count": 14
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis A (hepatitis a virus infection)",
       "count": 4
     },
     {

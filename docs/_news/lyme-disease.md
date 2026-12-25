@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Borreliose (lyme disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Borreliose (lyme disease). 6 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Borreliose (lyme disease). 7 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Borreliose (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Borreliose (lyme disease)?">
-<strong>Borreliose (lyme disease)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Borreliose (lyme disease)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Borreliose“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten](https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5)
+
+2026-12-25
+
+Quelle: [Oberösterreichische Nachrichten](https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5)
+
+---
 
 ### [Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an - Börse Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5)
 

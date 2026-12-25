@@ -1,8 +1,40 @@
 {
-  "last_updated": "2026-12-25T06:58:21.108580+00:00",
+  "last_updated": "2026-12-25T15:10:52.679347+00:00",
   "total_count": 555,
-  "matched_count": 507,
+  "matched_count": 514,
   "news": [
+    {
+      "id": "a6cc652381d6",
+      "title": "Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten",
+      "published": "2026-12-25T14:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Oberösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose"
+        }
+      ]
+    },
+    {
+      "id": "55d77f360260",
+      "title": "Schulung zu den neuen Vorschriften im Vergabeverfahren für Arzneimittel und medizinische Produkte.",
+      "published": "2026-12-25T07:52:24+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcGVfb1VWVkFVV3JnLWt4eERkNmVXX2otZER1MmxZVjRsd0xzNGVTZDNuU0h2TUpac3NSZVNQMVZBZTBhcUV4S05rTk5sd2I4YTNzWWxmZmloZG5QUGg0bUNZQXRIOVl4RUNUTzV2dGR3U3Y5MWFRT1o0VDRGcEtKNlBGYzFlcjg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "618b6961c8c8",
       "title": "Darum können Patienten nun bei der Sparkasse Gelsenkirchen ihre Rezepte einlösen",
@@ -17,30 +49,49 @@
       "matched_keywords": []
     },
     {
-      "id": "b228c361ee58",
-      "title": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein",
-      "published": "2026-12-25T04:31:42+00:00",
-      "summary": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein&nbsp;&nbsp;fnp.de",
+      "id": "b8f0de824b21",
+      "title": "Die frühzeitige Erkennung einer akuten Rhinosinusitis ist entscheidend, um eine Verwechslung mit einer gewöhnlichen Erkältung zu vermeiden.",
+      "published": "2026-12-25T00:16:49+00:00",
+      "summary": "Die frühzeitige Erkennung einer akuten Rhinosinusitis ist entscheidend, um eine Verwechslung mit einer gewöhnlichen Erkältung zu vermeiden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "fnp.de",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRHRpaE5idE9SN1RmOVdDd184Q2Q5UGZOeHZ3ZmVVYUVRLXdVU0p1bFg1TlhqUi1IOVlHQzNrSlEzWmhuTVN3bXIyQ2JpODhkX2lwV25EYURKeVZMLUNxR1ZmVHlWM0JGSUVtOHVEN2pvRDFWZkRjNm1ndWpjLWdVdGpWRHFDTWhrUnJaMU96VW96clh2VHJlTFJWSmZpV1A0?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlRQOTBnWG9kZXY4RVNaYmNqT0dqNi1zMG9FY05qdlhTRnhIdGxReDFPTnFTbDN2UTViUVJCUmp6YWVZUFYyb0JGZGxNdU9MVjlDcmFDa1dMaGZoVlJBMkstTUF6S3Z5Z19kTlgwREx6NERodnMwUVpnNG5KY01lMk5sWDIxaU95X2h1dDNzZzVwd24tcGtVbXdpOA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a233b9e33bd6",
-      "title": "Virginia-Umfrage: Medizinisches Cannabis senkt Bedarf an Schmerzmitteln laut staatlicher Erhebung",
-      "published": "2026-12-24T19:46:38+00:00",
-      "summary": "",
+      "id": "48bc559c0788",
+      "title": "Potenzmittel Viagra: Test Erfahrungen 2026 - View naHTu2EhF",
+      "published": "2026-12-24T22:42:46+00:00",
+      "summary": "Potenzmittel Viagra: Test Erfahrungen 2026 - View naHTu2EhF&nbsp;&nbsp;NTNU",
       "sources": [
         {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2g2UjZ1N1lWd191c1VFcGdCeFctd1VVMzQzMXFqVUVhUW8wbVQ0VF9GdEJxRHhoR3hkX2p3dEF5UTdkZVNhVTNiM0d5OGVoMVZxMUowc3Fib2FYLS03S2s2RUZjVGZMVXRoUkNYRUNEb0ZIR255R21VV29keWxBckdkRVNNWGY5dkFKYnQyMFQ5RlV0c0pSVXo5YklWQ3o5ZXYxWGYxQ1FnVkNZbGxoT3ZxUDRtX1QtdnhLcQ?oc=5"
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbHNSQ0VXU1ByN2ZlajRrUzFNZVo5dkk0N3BpTGRnSU9wMmtHNDNfclJRZFJ4Vy1GZHlvemdRSkI0M294UmwyN0FXa3JBV01YXzVfRWtZaFBJNmpIdnVLcGN3d3cwV1JtRGx4di1jZ2JQaU9CSHNhN3FyR01yVHVsRjNwR0VKNTFZX29LOGdBdzd4T3BGWmZ3?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "3dd8c35a55c9",
+      "title": "Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris - FashionNetwork Deutschland",
+      "published": "2026-12-24T17:55:27+00:00",
+      "summary": "Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
+      "sources": [
+        {
+          "name": "FashionNetwork Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcktlNlJSYWU4Sllpb01xczJwTVJFZHZET0xqanZtRkFpeFNKcmQ3U19NX0NvT1ZkNXVQSFNFOU5Qa3NMRGQyNlJYWmxXVUhIMTZESUE1Y1ZIX1BnTjJTdzQ2SEdNTklKRzVOLS1IeUxhMVRFWWtpdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "acne"
+        }
+      ]
     },
     {
       "id": "f621bfbe759c",
@@ -56,25 +107,6 @@
       "matched_keywords": []
     },
     {
-      "id": "0c756013e78a",
-      "title": "Vogenx reicht IND-Antrag für Phase-2-Studie mit Mizagliflozin bei Gastroparese ein - Investing.com Deutsch",
-      "published": "2026-12-24T14:06:00+00:00",
-      "summary": "Vogenx reicht IND-Antrag für Phase-2-Studie mit Mizagliflozin bei Gastroparese ein&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMENyNmRRbHJZeWN6WHU2VDZLSXl3ZG5nVFFKdGU2V1lSeEt6TDBmTF9PMzFKSDNDUTJkLTN1aWhLRzA4T1dvMU1ZbFVtZ1o0N0lNNHBEb01PSjVROXhyTGdBYkVEYlc4VDE4X1JyX2R4aWtNOHNxeU5qNEZDRVYtWktyVkRJcl9hWGlzeC1rdXMtN3FBcjAzYlY0M2E5YjdEOGFpVDlaSzFwTnBJOWNEcmlPS1QwWUxiSkVkSUNpblFHMUFXSDFmMVJPcUZCNnVZ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "gastroparesis",
-          "keyword": "Gastroparese"
-        }
-      ]
-    },
-    {
       "id": "7b131e300ece",
       "title": "Die Kontrolle über den Arzneimittelmarkt muss verschärft und gefälschte Produkte verhindert werden.",
       "published": "2026-12-24T11:47:39+00:00",
@@ -83,6 +115,38 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVJtaHdJLUtCUFFnaWZ2Mk11TEZoM0hybWZPYkl5N3BXZlRCc2dCTEZPQWllcURZOXZ0SDBtS1ZIMW1zcDNxd2FnM1FyMThjRVdQMlJaRkM3T1BBR2xpdFpNNzBRWVgzRzY1bVdORUoxbzNDdlM4amhYSFpLWnFDMkJvd0M?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a8bbdea2a96a",
+      "title": "Hepatitis B bekämpfen, bevor es zu spät ist.",
+      "published": "2026-12-24T10:52:52+00:00",
+      "summary": "Hepatitis B bekämpfen, bevor es zu spät ist.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B"
+        }
+      ]
+    },
+    {
+      "id": "f401f73de0b6",
+      "title": "Die Feiertage sollen besinnlich und frei von Sorgen sein, klar. Aber speichert euch trotzdem diese Notfallnummern ab - für alle Fälle. Die 112 ist nur für dringende Notfälle: Brände, schwere Verletzungen und lebensbedrohliche Situationen.",
+      "published": "2026-12-24T08:34:04+00:00",
+      "summary": "Die Feiertage sollen besinnlich und frei von Sorgen sein, klar. Aber speichert euch trotzdem diese Notfallnummern ab - für alle Fälle. Die 112 ist nur für dringende Notfälle: Brände, schwere Verletzungen und lebensbedrohliche Situationen.&nbsp;&nbsp;Instagram",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HSHBqMTljQ1ZwaEpBZV9Mcm03MnhXUXkzbEhaZVllRjRTQzEwVldTWU9UYS00S3RsTjg0ZFNUcldaZmZvemxOSGtPbFh2MmlWekE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -101,25 +165,6 @@
       "matched_keywords": []
     },
     {
-      "id": "7e0e8e492852",
-      "title": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe",
-      "published": "2026-12-24T07:07:19+00:00",
-      "summary": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe&nbsp;&nbsp;Gabot.de",
-      "sources": [
-        {
-          "name": "Gabot.de",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hordeolum",
-          "keyword": "Gerstenkorn"
-        }
-      ]
-    },
-    {
       "id": "d7c8cca8bde0",
       "title": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind",
       "published": "2026-12-24T05:15:08+00:00",
@@ -133,14 +178,14 @@
       "matched_keywords": []
     },
     {
-      "id": "187fe69172c8",
-      "title": "Vater bricht beim Spielen zusammen, rettet fünf Menschenleben und spendet Haut",
-      "published": "2026-12-24T02:45:17+00:00",
-      "summary": "Vater bricht beim Spielen zusammen, rettet fünf Menschenleben und spendet Haut&nbsp;&nbsp;재경일보",
+      "id": "edccf5075966",
+      "title": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen? - Berliner Zeitung",
+      "published": "2026-12-23T20:26:42+00:00",
+      "summary": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen?&nbsp;&nbsp;Berliner Zeitung",
       "sources": [
         {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjZ25kSS1qLU95VVFtMmowZW1ONWFMVHY2WFdmMEFwYWJtMVpLdXMzVnVVckRsMEtQT1ZqRHBNbUpMRFFzeFppa3I4ejhoeVBJMDFHQ1AzczExeWt5dXBnVA?oc=5"
+          "name": "Berliner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1p1MXU2ZnpDQ1lhUFZlWmNlWU9iM1ZrejBoWDZWcEJNRW5aTXR5RkFLdzVKa2g0WGd4d01hUHh3Q0I5bjlGSkZqQ3BtYVd5SGVMQjhndUNtRGxfOXBRVnRKcl9oZDdqSmxSOXpxQTg3a1lBWVE2aUVXX3VTUlM5UDJ0X1JlTDNyQlFvenJqUmpRYzBadEQ1MkVoQ0FqbWFKMGE4WkpfNmtQQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -159,19 +204,6 @@
       "matched_keywords": []
     },
     {
-      "id": "a6892bbd88fd",
-      "title": "Tonix schließt weitere Medicare-Vereinbarung: TONMYA deckt 88 % der US-Medicare-Versicherten ab - Investing.com Deutsch",
-      "published": "2026-12-23T12:06:00+00:00",
-      "summary": "Tonix schließt weitere Medicare-Vereinbarung: TONMYA deckt 88 % der US-Medicare-Versicherten ab&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMWs1VVJicHd0S0NBMUlBQS1wekt6b2U4dzgzTWFpdzlqUXBXVDhsYk0wTlFmN0MxSXpoREtWTjZQQVV4c2tWRmVpSXE4UVgtZlN1b2o5aUVob09COFY1M05hc1NqdGJNUzhUNUFlRm8zZzJQVUNSWGZ0OGtxZWxDR1lQSEFDQTlEYnVJLUxhaE1rVXhpcWFRYjN0VGlvcF90akZHNktCZnNwZk1XRDBEajcyaS1kTXdCRy0xUFlQaFFxUkxBc1Y1b2YtT25OOFhtUEtWZEhnbGNJQWdmbUxZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "c0eacb2a8f57",
       "title": "Pankreaskrebs: Wie ein neues Medikament die Lebenszeit verlängern könnte",
       "published": "2026-12-23T11:34:56+00:00",
@@ -180,6 +212,19 @@
         {
           "name": "T-Online",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFrSXY5a3NxTVNsWG5hUld6VGhBUmY4azA4SG9FYWE3UlJvUHZENllRc09xTHJLTWo3MTd4M2Q1dFkyQUNYeEFUWk9aaHBFMFh5clRJZ0tGZkxGVk1TVGlTVnYya0hqOEF4eWU4M3BYb01VcTVQSG11dEZHc2lKU0tUMjV3LThEdXphbzZ2Vk5PY1FkNHF0ZmZHblMwVnkxNGlDWjU1T1ZxOUMzUWtQUHBaeUZGUUw2X0paQzkxRmNkalBNYmlr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cb6daeee9489",
+      "title": "Mehr Corona-Fälle: Varianten XFG und PJ.2.1 ziehen an - Apotheke Adhoc",
+      "published": "2026-12-23T10:24:00+00:00",
+      "summary": "Mehr Corona-Fälle: Varianten XFG und PJ.2.1 ziehen an&nbsp;&nbsp;Apotheke Adhoc",
+      "sources": [
+        {
+          "name": "Apotheke Adhoc",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVS1XSkJyNVpvS3hYSk5RRl9IakhoOXE0c0lZNGtLRE1tTURZSHlSRTB5MnZBOGx5MXpmX1lDLUZZOFlnMkxvcWJlRUdVQkZuT0d5aE9pcXRoYlRPQ1k1SXhMOGNJT3Z1TDVuWmtwUjFBdThfTnQyS0FuRnM2VDloU2JPMjdKUm00aHlNMFNpemdWb2QtQThoaWdtQTVScWhUblMtV01icXNyTkZDSkpJczVuU2o?oc=5"
         }
       ],
       "matched_keywords": []
@@ -198,19 +243,6 @@
       "matched_keywords": []
     },
     {
-      "id": "f1034900e3bc",
-      "title": "Zwei Polizisten aus der Gemeinde Si Ma Cai spendeten umgehend Blut, um einen schwerkranken Patienten zu retten.",
-      "published": "2026-12-23T09:33:39+00:00",
-      "summary": "Zwei Polizisten aus der Gemeinde Si Ma Cai spendeten umgehend Blut, um einen schwerkranken Patienten zu retten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVFQZVRSVGo5SkhPQzBpVTBsMG5iZmlKV01ya0RtbXl6ZE9UelgxWGN0X2s5REwtVnhIQWdJcHQxbnliTi1WQjZ6UlRydk1tRG5zS0tIa002cHYwaDAxcWtSdGdKQTZvRUVIU0NPMlY5T0VYVkRxVWNMMDAyOFFGSXVwRzZRUXJiXzNRblF2bHQ4N0dvVWJwNWt1SDd3RHJh?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "533003f38894",
       "title": "Über die Feiertage: Notdienst-Apotheken sichern die Arzneimittelversorgung - Wuppertaler Rundschau",
       "published": "2026-12-23T09:30:00+00:00",
@@ -219,19 +251,6 @@
         {
           "name": "Wuppertaler Rundschau",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3ZNcFFDNlZwMC03SWNLT1JobEJ2SWdWYlhjV0RLMi1WZ2NNT1pxYnhINW12T1ZwWUJOcmhVTkswUWJ5MXNDXzV3d0xJUGVJUEFUZUw3ZmNqbmFGSTRYUHI0ZmptVEpFdG9kcjlZLVItZ2pGazBjUW93QVoyVmdBUTVTTkU3bmhlbEZmdkNFclhMNmRNenlVSTF0ZEM5Y1lGNnRQYXd4a09RaFVhbTI3a3ZB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ac7099a82e1e",
-      "title": "Weihnachten & Silvester: Gerlach informiert über den Apothekennotdienst - Pharmazeutische Zeitung",
-      "published": "2026-12-23T09:25:12+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUkzVkVuUUpsSWh6YjBWOU5EbTRwWUxsd3hoVWV5ZHV1MkMzMTM1emNPUDZudlphbzdjMS1jTG1scHpCaC1VaW16NzhnaDFpbm5UanVQYTRZdU5abHRGNlFCRm1fRGphZFJpblFBTWxzWmxlanJxQ0hFVm9nWUZnOHR1Q19SeDBrNUxXMEV0NGlSNGRYLWFJQUhn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -250,14 +269,14 @@
       "matched_keywords": []
     },
     {
-      "id": "227317b1807d",
-      "title": "Zwei Polizisten spenden Blut, um einen schwerkranken Patienten zu retten.",
-      "published": "2026-12-23T08:51:54+00:00",
-      "summary": "Zwei Polizisten spenden Blut, um einen schwerkranken Patienten zu retten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "829d869e4910",
+      "title": "Geruchsverlust: 48 Studien zeigen ein 2,06-fach höheres Risiko für Denkstörungen - AD HOC NEWS",
+      "published": "2026-12-23T09:03:25+00:00",
+      "summary": "Geruchsverlust: 48 Studien zeigen ein 2,06-fach höheres Risiko für Denkstörungen&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0w2NDNSUGwxQWJvS1EzVVhYYlN2alZ6aklKek5KU0IyNmcycmZwZFMwV3NWem9IM2JMTEJHZy1uc1FOX3p4VkdSZ0RJeThmNFg1OElpeExoZFRzNHRRU2xobUtuSzBzZWpEd3Q4SFQ1VklUTnRTMkxWUms3WmtjWFcwMmwzalU?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV0dFUzZxWmhIWWMyTlJqeTlvemJBWEtsUzFVVzB2Vk9MRWVleGw5UEt6MnJjVi1BTGtBb3ZwZUhXd0NlZEpRSnRhbVZPQTJmNGJKMW5ubHZwWnVjdHNtNW9sTWFfbUFpTkYxd29zZllTNVVjMVlWLWYtVm5hRGMyWmdsVWh6N1NVcy1ZS3pDOW1vb0pEdnlQQTVXckNFNENFMVctc0k2a3FOZFNhV0lsTnc0Tko3WkNGZXFBeVJqUnlDcnliX0ZpclgxVQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -276,27 +295,33 @@
       "matched_keywords": []
     },
     {
-      "id": "01975d76964c",
-      "title": "ABDA begrüßt geplantes Gutachten zu Praktiken ausländischer Versandapotheken",
-      "published": "2026-12-22T23:24:24+00:00",
-      "summary": "",
+      "id": "e2ba9a52ae89",
+      "title": "Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung&nbsp;&nbsp;SWR",
       "sources": [
         {
-          "name": "MedLabPortal",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFdmakl1Sl9RWEpTNVl0NGFNaWthUGVibEtoQWthTTJWR3dXdzM0YnQ4SHk2alZsc0VxUmdMU1F3c3RfWVVoRTRITUtxNTZFcGdqOVF0QUJhUV9iNEt2dTN4UmEtM253RW5HUExXTk1FOTFBQ1hIT3V3azUzXzlKTU9vay1LbXZYTDJaYVhJMDZfWVNnTktYRUlPamJZc0lheDdfTm9zSQ?oc=5"
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "obsessive-compulsive disorder",
+          "keyword": "Zwangsstörung"
+        }
+      ]
     },
     {
-      "id": "c168998e47d5",
-      "title": "5 Fehler bei kaltem Wetter, die akute Gichtanfälle auslösen.",
-      "published": "2026-12-22T23:17:50+00:00",
-      "summary": "5 Fehler bei kaltem Wetter, die akute Gichtanfälle auslösen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "614fb990f7a7",
+      "title": "Masern in Basel: Drei Fälle, 73 Personen in Quarantäne - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-23T04:00:00+00:00",
+      "summary": "Masern in Basel: Drei Fälle, 73 Personen in Quarantäne&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFFaLXlHODNBa0VILThwbF9kQkl4OTI2cjlVc2ZpbmE0ekxHZGZwTVJRY2RITEE4SnFleUg4NEc1UjF0NHpicUNETnlva1RsQkVqSnFVcl9CaDY4VkJqdTVmSHJESE8xMlpLbExDY2FqYlgwLVdSTENZWW5RU1VNVG1TV0FtYnZuMnV3?oc=5"
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUGdnTDBxZ25tU01wTDF4dGxEV3F0V2JmdUY0aUdnRHZQQkdmSWJCMWJVSllJeGNmajRIWGZDeENkdVk3T0c0ZnoyVzVvcnozVTdNV1dpX1M4U19NODF0di1xOHBEa0w4TGZQblZtVlpwVEFQUHY0a3haTWFHOGJRa2JVWXZ5dy1GbE1sNEhibXZpZThrdy1BaGhVcTd6VEVDbXQxakRaeFJuRWV4YWNGWklkbFVVUjQ5SGZ2YmVLMzlrS3lFdUJqWFo3SVVyUVg0UFE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -315,14 +340,27 @@
       "matched_keywords": []
     },
     {
-      "id": "0315c78ce663",
-      "title": "EU-Pharmapaket tritt in Kraft: BPI fordert zügige Umsetzung ohne deutsche Sonderpflichten",
-      "published": "2026-12-22T11:34:48+00:00",
-      "summary": "",
+      "id": "ea99e4b3f0a9",
+      "title": "Mückenstiche werden heftiger: Experten nennen überraschende Gründe",
+      "published": "2026-12-22T11:02:00+00:00",
+      "summary": "Mückenstiche werden heftiger: Experten nennen überraschende Gründe&nbsp;&nbsp;T-Online",
       "sources": [
         {
-          "name": "Presseportal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40azhNa09JZ01YRjh3NHBUeHplUVlMZGw2em83WjBEMy1jdjZlQU1ydkNTM1JVVnFjNUV4ZFFkNGdJLW11OEFvYzk1dHYybTFGbmk2NE1YQQ?oc=5"
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSzNLT1Ryb1ZWN0dWTjU3bGE0TEgyWUdjcHVTMFlTaXVHNlJ5U20wRFIzQjI2V3RhdXFmOFRUZ1BFVkNQbEZkcHVyQ3k4RDVwZUpVcmNzdGx2YnRqZkkyLUtXdFpoWkJxVkpBTE1HR21fNVZ1QXJ4d1dyOGVscGhRblYtZnJVNHI1UkM1NzhzQ2VobUthRWVkdl93aFNycVF2SmNnSl9wSjhvMk1CWklZX1J1akE0NVBfNUpzQjl3aU5nOS0tdVdrbVRGeWl4VWJHVTBxbFJCTFJpMHFERE9xSFZn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "47c3eed6de74",
+      "title": "Nach Finns Tod: Amanda Seyfried adoptiert Hündin Belinda",
+      "published": "2026-12-22T08:48:00+00:00",
+      "summary": "Nach Finns Tod: Amanda Seyfried adoptiert Hündin Belinda&nbsp;&nbsp;Promiflash",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXMxeEhIYnJjWm1pWWNEb0hvQmJMd2EwMlRUWm80VXBXb0V6ZjFvdW55ZWh6cDV3RGl2T21hLXZjLTBRbEs2T3pfZUxqXzMzR1pXSS1BeTJJTEJTbFYyNDI5R3VHaGVPc1hSR0xLVWUwX2NOLUcxSHczUkhiX2o4VWF5T0ZaTmRKRGVTX2l4anlJTEN1UTVZdlNEYkJYU3FsMWhiSTV3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -339,6 +377,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "d1673e52590d",
+      "title": "Von Alzheimer bis Sepsis: Was die Medizin 2026 vorangebracht hat - Pharmazeutische Zeitung",
+      "published": "2026-12-22T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0o1R3QzaHY1M0Jld2tfMmNVd2pHblN1TjdqUVVWY0h0R3lLblBleTBQcUYxbWVBazZfU1BTeV9SSjI3WElwUjh4ZGpiTDNnTDRWVXJlbnNfbUVia0FGWjMzTGIxU0VhY2NvaGVnWDZFeXowY19KcngwbEtOOGVyeDFMYXBScGk4M1FNLVRR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer"
+        }
+      ]
     },
     {
       "id": "b36243aafe23",
@@ -367,38 +424,46 @@
       "matched_keywords": []
     },
     {
-      "id": "b5bc9a1d9331",
-      "title": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung",
-      "published": "2026-12-22T03:00:00+00:00",
-      "summary": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht&nbsp;&nbsp;Ärzte Zeitung",
+      "id": "24587627f883",
+      "title": "BBC-Reporter liess sich beide Augen entfernen",
+      "published": "2026-12-22T03:10:58+00:00",
+      "summary": "BBC-Reporter liess sich beide Augen entfernen&nbsp;&nbsp;Nau.ch",
       "sources": [
         {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5"
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3FFSlFJZTFkWTZna19Bb1REOWxfeXV0cnlTUkJMRVB6cnZKSWVHOTZGTkkzdnJYdDlxaWl1aVFnckIwUF9hMVRoTVlteG13SEY2Y04yLXhqN0VBTjFNZk45Z0l3TzZyTWxERjI2LWJzUzcwd2MteEl4TXl4N0dBRFl3eFpVUmtmQ0tJTnl3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "77c5fd43dffe",
+      "title": "Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris - FashionNetwork Deutschland",
+      "published": "2026-12-22T00:09:19+00:00",
+      "summary": "Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
+      "sources": [
+        {
+          "name": "FashionNetwork Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBXzJHeVdMRV9UaHRmTW1ZX0xPU1VXMy1JN3dWOXpVcU5mM3FLRFBPalNkb3JOSmV0RU5BVGZTZWVMb2o2dDcwR3JHalJpeFJXZXd4WjRDb3N5RFM2TnZtMVRabVpFWWU3MFFsNlNtVU9MUjRoY2UzeA?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "Diabetes"
-        },
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gicht"
+          "name": "disease",
+          "keyword": "acne"
         }
       ]
     },
     {
-      "id": "222fd49b7343",
-      "title": "Medikation unter der Lupe: Rückblick auf das Webinarjahr 2026 - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-22T02:00:00+00:00",
-      "summary": "Medikation unter der Lupe: Rückblick auf das Webinarjahr 2026&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
+      "id": "efdcb38f8c79",
+      "title": "Paris Fashion Week: Das vorläufige Programm der Menswear-Schauen für Herbst/Winter 2027/28 - Sortir à Paris",
+      "published": "2026-12-21T15:14:00+00:00",
+      "summary": "Paris Fashion Week: Das vorläufige Programm der Menswear-Schauen für Herbst/Winter 2027/28&nbsp;&nbsp;Sortir à Paris",
       "sources": [
         {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1JoTTVDejZORFZHWldlSXZPZXdXVGRvX2I5bGJMVkw1VFJUTHhSRlJ3VUxubUpMakM2LXNlQzN4Wi1QODZhVm5leXlaRVhtd2hWbnk2ZGFnMmo5Z0dsMHVQaUZZTEk5QjM0bWdldEljbmNYM2JrU1h0Sjg5UC10YUZJNjlKMUdYT3laNU9udWlOLWV2c2tOYXhhRkxKSXdlVl9Hd2U3bw?oc=5"
+          "name": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNjN1LWxtQkVCOEtNaFhOb1JoSmJDQXRnYjI2NTU1akJraXY1Z0daUFY4U1ZFRGk0TWVpUGJqdXhFX1pVZFpTS1U5aE9KbGRVbmhzWE9ONmRydmFWMUZVQkdLMHgwUU94UGhtN0trNWVTZm1RVVF3NGlLdmZkdndUc0lWT1ZBaGlWV1NtU0tMUDBKdDVrSG8zbV9ISTRZU0xGTmpDY19zVElQMlZmdWdFQXd3bXRPd0ZMdHRIcFJVWWhpN3kyV2pMdDZibTA2WXoyNVlDU3pZR1AxYXg5NHdLRGM0RmVwRmFjMjU5RWJOZV9KN01HQTRBRDNldjNjYVFRQ0VNelBn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -417,6 +482,25 @@
       "matched_keywords": []
     },
     {
+      "id": "66ae768d2412",
+      "title": "Zulassung: Secukinumab für Jugendliche mit Acne inversa",
+      "published": "2026-12-21T13:18:18+00:00",
+      "summary": "Zulassung: Secukinumab für Jugendliche mit Acne inversa&nbsp;&nbsp;Journalmed.de",
+      "sources": [
+        {
+          "name": "Journalmed.de",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "acne"
+        }
+      ]
+    },
+    {
       "id": "7b86065722e5",
       "title": "Volle Praxen, Hamsterkäufe in den Apotheken – „Die Leute versuchen vorzukaufen“ - RP Online",
       "published": "2026-12-21T12:48:00+00:00",
@@ -425,70 +509,6 @@
         {
           "name": "RP Online",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORktYUEd4TmlIbmhOWWVpTGlEbUtJU2hvUXRNelRRdGF1TmgzYlNJRm9CSDZUcEdKNW80M0VmOHBOTDJ3MEIxSTRuNzVVSk91T3dwYlpZR2lENHJ5WE5YVVkxb1lTZERlTEttU2dKY0haVFhqSDFZVmtIcGVHOXZuXzBfMTR6WTB2T1JpNWJqMWt4YnlyemdIVFpvV2YxNXhQcnNCNDh0Uzh6M2VvSU1xbGZSVWdtN0FmTDgxRS1XOXNETU9USksxWlI5THJwSm9QS1JORGVXck15X3FYeC1zdnE0WXdhRGItdVJicQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6be6f9b6c880",
-      "title": "Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch",
-      "published": "2026-12-21T12:06:00+00:00",
-      "summary": "Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "Glaukom"
-        }
-      ]
-    },
-    {
-      "id": "557559e92b96",
-      "title": "Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom - MarketScreener Deutschland",
-      "published": "2026-12-21T12:00:00+00:00",
-      "summary": "Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom&nbsp;&nbsp;MarketScreener Deutschland",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "Glaukom"
-        }
-      ]
-    },
-    {
-      "id": "f87b08bfde4e",
-      "title": "Augenärzte: „Gefährliche Tests“ - Deutsches Ärzteblatt",
-      "published": "2026-12-21T08:51:44+00:00",
-      "summary": "Augenärzte: „Gefährliche Tests“&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3dlc0JVR0l6UzhFMVBKRGJobGlrR1V2ZWpack5yMVhLN1NmYUkyWjBQN3pSOTN6aFdOX0FDN2U5RVNJTE9sWm5RMW9oWEpfQk5aWFdKejhEZ1dGVzhveUFuMVY2UWE0N0N0WjJPRk5haHVuSVQxaVphNkJNRXM0Rnp0WjZyeWlkcU4wcHFWTWthSXVJRTZLRmZfOG1BVUxVU1Fn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0468e0c90c15",
-      "title": "Umfrage zu GKV-Sparplänen: Mehrheit würde Zuzahlungen komplett abschaffen - Pharmazeutische Zeitung",
-      "published": "2026-12-21T08:30:08+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTm5Zb1c0YVhsT0VDNEhkbDNxdkpaU3AxV2x5NFVuTExHWEZEeUE2dUxCeE50MGxJVkFFU3NWLUJmb1QyVjdLTlEwdEhBQTItSC1wNHdwOE9mMkxWTzZRREVodjNaeHpOeUdIcjk3eTRVM0FkN0hXb2w2RmxxYVZkVVEyQjFHU1NQbWhSbDhYU0RUbF9zTVlyTGN3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -507,78 +527,40 @@
       "matched_keywords": []
     },
     {
-      "id": "ee6a2e2eda8e",
-      "title": "Warnung: Es besteht die Gefahr einer lebenslangen Infektion mit Strongyloides-Würmern.",
-      "published": "2026-12-21T07:17:45+00:00",
-      "summary": "Warnung: Es besteht die Gefahr einer lebenslangen Infektion mit Strongyloides-Würmern.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b26915cac4c4",
+      "title": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken.",
+      "published": "2026-12-21T02:50:13+00:00",
+      "summary": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzh2VUtmRjR0SlAzLU90WEh5SDEyTmh5NVduU2lXaUhIRXdQNjlpVnFXT1ZGM19GVm9mM3Rrcm9SRWVkQjgtaVNKNmlEbTdsU1h5YmxvX2JUQ1hmM2hSTTJvOXp1YkJOV3pLT2VSbkdqb2RyTVB5U2ZnY3NQeTYybjdtTjZDRHRFMFYyS0VwSmQtZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTA4LXdVYzJDVllsVEZaSUw0NllVeHRiaXhPRngtQWhMdUV3dE5Cc2dGTldHRHIyZHlScmVySWY5TGkwV1Qyc0pSa3J0d0pGNE9fQXVJZUtJTnBVZFVIY19jc1BGRlpRNkZOMDdhMnhtWFp3U2FqaHA3LTlZdTZfOWNuRS1BdTZVNG9LTTRhU24?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ff2754cd4988",
-      "title": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.",
-      "published": "2026-12-21T04:58:17+00:00",
-      "summary": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gicht"
-        }
-      ]
-    },
-    {
-      "id": "0d9c362d65ef",
-      "title": "Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß - Deutsches Ärzteblatt",
-      "published": "2026-12-20T23:05:21+00:00",
-      "summary": "Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "id": "4ff8ef60bace",
+      "title": "Psychologische Soforthilfe: Debriefing kann schaden - Deutsches Ärzteblatt",
+      "published": "2026-12-20T15:47:51+00:00",
+      "summary": "Psychologische Soforthilfe: Debriefing kann schaden&nbsp;&nbsp;Deutsches Ärzteblatt",
       "sources": [
         {
           "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "Glaukom"
-        }
-      ]
-    },
-    {
-      "id": "6eb5ff9fc54f",
-      "title": "Chronische Schmerzen: Warum Krafttraining das Nervensystem bremsen kann - AD HOC NEWS",
-      "published": "2026-12-20T19:30:55+00:00",
-      "summary": "Chronische Schmerzen: Warum Krafttraining das Nervensystem bremsen kann&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFFoS18xVFdLeW9faEVZNEZIZW9wMUE2M3N2UHZxQ25uVEJQNzJiSW1FWVcyMmFKT0g2cDBtX3B2UlU4UTAtYmQ5MWhneThrM1MtbjhMbjdPbUxPYU1NaGI2N2pneVdZVzd5TzBBNHU4bms1dEJheFMzRTBleFl4cVpVci1CTVJiaDdCeWIzQTJwVE1WcTBSaXhzWEU5a1BBRDNIb3ViUHNESFphcXRLa2JRZVdkTEU0cUZZ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUlqX3lwUXRCbUtnR2dZRGh4ekUwVl9MdXVxZzAwNXVXZHo1X0R0RlZjb1J2MzItNVJscWsybjI4QmtoQ0xJOWVXdlB5MHV0eWxXcUMyQXgwc3BuN0VXeEJQb1ZNb3lpN2xpbTlCVnlYYXFNUHVtVUlaeXYwdVFJa3Uzb19rSVcwbkxVXzI5a05ob0JUVDhPSE01UW1aNUxvbDBNUXJlVnlTN1BhX3JFUzQtN1h3ZDlFbjVrQnFn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "5660a2943817",
-      "title": "Künstliche Schultergelenke: Zentrum der Rems-Murr-Kliniken zertifiziert - Zeitungsverlag Waiblingen",
-      "published": "2026-12-20T13:00:00+00:00",
-      "summary": "Künstliche Schultergelenke: Zentrum der Rems-Murr-Kliniken zertifiziert&nbsp;&nbsp;Zeitungsverlag Waiblingen",
+      "id": "f593a8d4ab68",
+      "title": "Das sind die größten Taschen-Trends für Herbst und Winter - GRAZIA Deutschland",
+      "published": "2026-12-20T07:00:04+00:00",
+      "summary": "Das sind die größten Taschen-Trends für Herbst und Winter&nbsp;&nbsp;GRAZIA Deutschland",
       "sources": [
         {
-          "name": "Zeitungsverlag Waiblingen",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWFdYeFNvVFF1LTZqMmtJUFdyeFh2b2pqSGZyLXJJWDFIMmx1VXUySHJZWUhOaDJSMVNuT1M5dkZrX3daUWIzR2lpZjhMbWJBMVNRem5wYVlRT3FlOWx2MFZWYjZzUU1Sc09oeG5sMUUzVlptWG5VTjFIRzJ0b2dReE1ZWGlPRVVDN2JyY2Q5dThmRVNCRU5xd19CckRtdC1CTUZ6N3o1V2R6MEFOQ3N1QzRIbVhCR2RYb0pYOGlrUE8?oc=5"
+          "name": "GRAZIA Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa25OOTNhaGV2aG5ndVRwbHhCZzRSTno3eGxSRmYxaTkwQklkaTJTSjZTb1hRRFdPclNZNUczcGtyQ0tBNnplQmpkS1c0OW5DVkpuVG0zUFNBSlY1cE1SMmFhZHFGRXQwa2VwQkZKU2FZOGxKUEMxbm41UWJ2UWUyU3ZvS0ZnTkVTeGkzN1pJdmI?oc=5"
         }
       ],
       "matched_keywords": []
@@ -597,98 +579,33 @@
       "matched_keywords": []
     },
     {
-      "id": "6aeaaa5a0d69",
-      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
-      "published": "2026-12-20T00:08:30+00:00",
-      "summary": "Weihnachtszauber mit Marcus Fahn im TV - Sendung&nbsp;&nbsp;TV Spielfilm",
+      "id": "914d217484e2",
+      "title": "Viele Menschen benötigen eine Lebertransplantation, weil sie die Risiken einer Hepatitis B unterschätzen.",
+      "published": "2026-12-19T08:36:12+00:00",
+      "summary": "Viele Menschen benötigen eine Lebertransplantation, weil sie die Risiken einer Hepatitis B unterschätzen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "TV Spielfilm",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2NLbEl6T3NYVnNzS3JGVE1IWUxzMDhxaTVkX0xqX2JFSkxWVlV1c29zQmRkQVc1ekFtZ0pyMzNLUkJoWUVJUzkzQV9ZTzhvZzgwdndBRjZlNkszSGZOTEowOWkyYlM4NWZmUFRKRkQyVjlld1EtSXR3Qm9PZXBNMVJQUGQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "fatty acid hydroxylase-associated neurodegeneration",
-          "keyword": "FAHN"
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B"
         }
       ]
     },
     {
-      "id": "7d995842f2d1",
-      "title": "Dank an den Handchirurgen: Philharmoniker spielen Weihnachtskonzert im Urban-Klinikum - Berliner Zeitung",
-      "published": "2026-12-19T08:30:08+00:00",
-      "summary": "Dank an den Handchirurgen: Philharmoniker spielen Weihnachtskonzert im Urban-Klinikum&nbsp;&nbsp;Berliner Zeitung",
+      "id": "7647c3af7dba",
+      "title": "Neues Leitungsteam der Selbsthilfegruppe - Fränkischer Tag",
+      "published": "2026-12-18T16:56:09+00:00",
+      "summary": "Neues Leitungsteam der Selbsthilfegruppe&nbsp;&nbsp;Fränkischer Tag",
       "sources": [
         {
-          "name": "Berliner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnBITnd1bkJIeEdDTkdQQ21NbS1hV0FOUklaVV9RalFmTTMzYXdYU0g5SmtDMkhxZ3VBa0htVDlCWGphd1lmRXNiYVAxRlFyUEhJV1hsaWZvTU8wUlJQV3czNm1GdVRySk90SFE3S3M0bmZZX2FrVkd0MVpiajktdlBwM3l0WFRqcWV6a1c0V0dXd1RqYjhEZjE5cjJKdUhtRDRXSllURTJXWWVKb1d4UnRFeGJRd09HdzczNkdmQzRlYlZsVmpPV0E3N0VtZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d991ca4ba603",
-      "title": "Bayern 1 Mitsingkonzert im TV Programm: 25.12. - 01:45 - BR",
-      "published": "2026-12-18T16:57:08+00:00",
-      "summary": "Bayern 1 Mitsingkonzert im TV Programm: 25.12. - 01:45 - BR&nbsp;&nbsp;HÖRZU",
-      "sources": [
-        {
-          "name": "HÖRZU",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW96WmV3MlFuUEZBaFVtU3ctUU81cFlzeDVXc2J4RDB5eWVkb3BDMUlTb0hsUGQ5V2FoSnNrc0s4ZmFrNURyZjJ1aVY1LUNjQTE2ejNQdHdkd1o0UENWVEk1ZmpYeHFDYUt2MzZvWko3anNQa1hyYm9wU1hvX3NqUTJ6eHNZaUhLSFpqa0xQTlltc3pQbHB3bkF4d2VFX2lCTFNiRkJn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "56646bbde7a7",
-      "title": "Spannung, Teamgeist und große Emotionen beim Weihnachtsvolleyballturnier",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "Spannung, Teamgeist und große Emotionen beim Weihnachtsvolleyballturnier&nbsp;&nbsp;nnz-online",
-      "sources": [
-        {
-          "name": "nnz-online",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PNzVuZGxNNnAwanNzZWwwaWRnam83ZTVhYWxQQ1NPQ3N2eUkyZGxlY3FrdGZ1bDNfY05WNUhtclE0RFpydlhaWjJ6ZVFlU0dNN3UtR21RY0dCaEd5bVRUc0diUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e48560dc9b36",
-      "title": "Grettstadt: Trotz Terminabsagen: Wie eine Seniorin mit Beharrlichkeit doch noch zum Augenarzt kam",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "Grettstadt: Trotz Terminabsagen: Wie eine Seniorin mit Beharrlichkeit doch noch zum Augenarzt kam&nbsp;&nbsp;Main-Post",
-      "sources": [
-        {
-          "name": "Main-Post",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNLTFsMVh3UXhBTVpEck1XTWVEekItSktDcVR0OExhUm1oUEN4V0NBVlROMHJ1cU1Yd0NESWh4UXM3clJuM2I0QkRjdzJneUJJTlhOVGNsNldHN3B5V0djSkxGamhqRzNaemNQS21SQmxmWXFsLXJPZllWNWZrYzNPN3ozUFh1MFRHT1B4Y1dfeF9Qa0ZkTWl6cjVtMEc2UUEwYnlQVlZQSG5BSVlvQXpGOUhQaTN4Si1jc0c5UTNpbWFoRmZSeXBaS1FtSU1DVzJ5Ukh3dktva2syWEFRY2VTTkM2czQtMTh0LXdRRVpqREx2MFI4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "53dbfe4aace1",
-      "title": "Pop meets Klassik : Night of the Proms | BR.de",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Pop meets Klassik : Night of the Proms | BR.de&nbsp;&nbsp;BR",
-      "sources": [
-        {
-          "name": "BR",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTdsUXN5Zkw0TVo0VU1YQm1JOXE0Q09wdWF1bWgxaGxoem15aXZQdDZTQy1UbklzY25kSnFuRk0zTXctbVBuYmwyN0s3Y003cjVnZjI2Tmtka1Y0cUZEenJ6empBTXhxeDJNQW1ZbWZiME1HWjZ0aUpwT3Vkal84ZVdIOGRkMkJV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6b8cb5b1b557",
-      "title": "Biocare entwickelt biologischen Drahtwurmschutz Attracap+ weiter - top agrar",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Biocare entwickelt biologischen Drahtwurmschutz Attracap+ weiter&nbsp;&nbsp;top agrar",
-      "sources": [
-        {
-          "name": "top agrar",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPanVMbnB6SmRDdzdxTGRWNFlFVGhBdmxGeURJUE0xSlhGeTRLVTREWC1fejE5Nm1mdVRzOGFiN3lEekFfZ21RVnQ0ZVU1UlR2dXlicXp6cmREYjZENHhQYnFOS1FjVDZ0UkFieEZTZElJYllZTU8wcEFnRVp5QnBJVWI4bGZZMWlHWG1WVF84Q2NzSmR5UDBpTUlySTlvUnd3amJYeFpzVlBKZXBUaVlJ?oc=5"
+          "name": "Fränkischer Tag",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQW1Ydm1oSXNlVm5aeGdmeWlUZDV3cjZZMWJpbWt4b0F5QlZfYlNGQ3RZVjY1RGdaM1FuNXJfTUhNNVJ2dWQxZXpLQ3Qya2ZGak9pSVdvZG9PeDg4eDBNSjNmUXJ2eUNuR0dwTmVFa0hydDk0MnZ2MGsyNHM1aUtfSE9ieHNOS29rU2pRbmRYcEdUOG9zV0lBMWpDN240N0JuT2hsaVZQSGJMZ1RaWVJN?oc=5"
         }
       ],
       "matched_keywords": []
@@ -702,19 +619,6 @@
         {
           "name": "gesundheit adhoc",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUFRcGotRHdONk1zb0JFNk9hSWFwaVNYbkd5TTl6QjAwQ3JKNnBYYUpFZWFSbURTeUo1TFVhQkdDdWtwZENSWUhySTFoWG9DclNzZFdMX3RhV212aHg2RDA0MnJrcDlYV2tPRU1jLV9hSVBwWW5pUi1WSzRud0ZhS05mV2xmd1lVRnV3OVJtNXl4cDM2YllUY0JEdGlBYms?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "67b656d60c58",
-      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Deutsche Handwerks Zeitung",
-      "published": "2026-12-16T14:16:25+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Deutsche Handwerks Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVFQN1RiNW5lczZjal9QVTE4bV9zTE53cFFLcnZKQ1hHSnVQZENGUjNPaFlQdzVlX2ZFM29tQU1TdDNkenRKc1BQNmpIcFdwemhIeUV2Y2I2dW1IR1NjN09aVnd2LXhnaU9PV0FGazhuVUJjcVRlNTJpcFZsSHZIRm5NTVgwcTdBLTlGYkVndHJ4eUdRdWVYei14RDNrZkFycl8xVg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -802,6 +706,163 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "0c756013e78a",
+      "title": "Vogenx reicht IND-Antrag für Phase-2-Studie mit Mizagliflozin bei Gastroparese ein - Investing.com Deutsch",
+      "published": "2026-12-24T14:06:00+00:00",
+      "summary": "Vogenx reicht IND-Antrag für Phase-2-Studie mit Mizagliflozin bei Gastroparese ein&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMENyNmRRbHJZeWN6WHU2VDZLSXl3ZG5nVFFKdGU2V1lSeEt6TDBmTF9PMzFKSDNDUTJkLTN1aWhLRzA4T1dvMU1ZbFVtZ1o0N0lNNHBEb01PSjVROXhyTGdBYkVEYlc4VDE4X1JyX2R4aWtNOHNxeU5qNEZDRVYtWktyVkRJcl9hWGlzeC1rdXMtN3FBcjAzYlY0M2E5YjdEOGFpVDlaSzFwTnBJOWNEcmlPS1QwWUxiSkVkSUNpblFHMUFXSDFmMVJPcUZCNnVZ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gastroparesis",
+          "keyword": "Gastroparese"
+        }
+      ]
+    },
+    {
+      "id": "7e0e8e492852",
+      "title": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe",
+      "published": "2026-12-24T07:07:19+00:00",
+      "summary": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe&nbsp;&nbsp;Gabot.de",
+      "sources": [
+        {
+          "name": "Gabot.de",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hordeolum",
+          "keyword": "Gerstenkorn"
+        }
+      ]
+    },
+    {
+      "id": "b5bc9a1d9331",
+      "title": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung",
+      "published": "2026-12-22T03:00:00+00:00",
+      "summary": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes"
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht"
+        }
+      ]
+    },
+    {
+      "id": "6be6f9b6c880",
+      "title": "Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch",
+      "published": "2026-12-21T12:06:00+00:00",
+      "summary": "Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "Glaukom"
+        }
+      ]
+    },
+    {
+      "id": "557559e92b96",
+      "title": "Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom - MarketScreener Deutschland",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom&nbsp;&nbsp;MarketScreener Deutschland",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "Glaukom"
+        }
+      ]
+    },
+    {
+      "id": "ff2754cd4988",
+      "title": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.",
+      "published": "2026-12-21T04:58:17+00:00",
+      "summary": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht"
+        }
+      ]
+    },
+    {
+      "id": "0d9c362d65ef",
+      "title": "Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß - Deutsches Ärzteblatt",
+      "published": "2026-12-20T23:05:21+00:00",
+      "summary": "Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "Glaukom"
+        }
+      ]
+    },
+    {
+      "id": "6aeaaa5a0d69",
+      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
+      "published": "2026-12-20T00:08:30+00:00",
+      "summary": "Weihnachtszauber mit Marcus Fahn im TV - Sendung&nbsp;&nbsp;TV Spielfilm",
+      "sources": [
+        {
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN"
+        }
+      ]
     },
     {
       "id": "fe9720e8f5f7",
@@ -1030,25 +1091,6 @@
           "keyword": "eculizumab",
           "name": "Eculizumab",
           "url": "/drugs/eculizumab/"
-        }
-      ]
-    },
-    {
-      "id": "d1673e52590d",
-      "title": "Von Alzheimer bis Sepsis: Was die Medizin 2026 vorangebracht hat - Pharmazeutische Zeitung",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0o1R3QzaHY1M0Jld2tfMmNVd2pHblN1TjdqUVVWY0h0R3lLblBleTBQcUYxbWVBazZfU1BTeV9SSjI3WElwUjh4ZGpiTDNnTDRWVXJlbnNfbUVia0FGWjMzTGIxU0VhY2NvaGVnWDZFeXowY19KcngwbEtOOGVyeDFMYXBScGk4M1FNLVRR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer"
         }
       ]
     },

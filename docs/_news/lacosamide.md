@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Lacosamide. 10 vorhergesagte Indikationen."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lacosamide?">
-<strong>Lacosamide</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Lacosamide</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lacosamide mit den
 <li>Insomnie (insomnia (disease))</li>
 <li>Migräne mit Hirnstammaura (migraine with brainstem aura)</li>
 <li>myofascial pain syndrome</li>
-<li>obsessive-compulsive disorder</li>
+<li class="indication-matched">obsessive-compulsive disorder<span class="indication-tag">📰 Zwangsstörung</span></li>
 <li>papillary conjunctivitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (23)
+
+### [Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Zwangsstörung</span>
+
+<span class="news-basis">Bezug: “Zwangsstörung” → vorhergesagte Indikation „obsessive-compulsive disorder“ (L5)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5)
+
+---
 
 ### [Schnell informiert: Migräne-Tablinen ohne Barbiturat - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5)
 

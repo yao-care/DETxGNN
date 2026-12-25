@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hepatitis B (hepatitis b virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 4 Beiträge, 12 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 6 Beiträge, 12 verwandte Arzneimittel."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis B (hepatitis b virus infection)?">
-<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
+<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis B“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (6)
+
+### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
+
+2026-12-24
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
+
+---
+
+### [Viele Menschen benötigen eine Lebertransplantation, weil sie die Risiken einer Hepatitis B unterschätzen.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2NLbEl6T3NYVnNzS3JGVE1IWUxzMDhxaTVkX0xqX2JFSkxWVlV1c29zQmRkQVc1ekFtZ0pyMzNLUkJoWUVJUzkzQV9ZTzhvZzgwdndBRjZlNkszSGZOTEowOWkyYlM4NWZmUFRKRkQyVjlld1EtSXR3Qm9PZXBNMVJQUGQ?oc=5)
+
+2026-12-19
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2NLbEl6T3NYVnNzS3JGVE1IWUxzMDhxaTVkX0xqX2JFSkxWVlV1c29zQmRkQVc1ekFtZ0pyMzNLUkJoWUVJUzkzQV9ZTzhvZzgwdndBRjZlNkszSGZOTEowOWkyYlM4NWZmUFRKRkQyVjlld1EtSXR3Qm9PZXBNMVJQUGQ?oc=5)
+
+---
 
 ### [Die Behandlung und das Management von Hepatitis B und C auf die Ebene der Primärversorgung bringen: Von Pilotprojekten zur Ausweitung.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXRmSXlJdjFpaVJaUFJqUXU5aHpsb3h1VnpOTEVfTVdzcGJNY21Wcy1hTUc3dzBvS1psbFhxWG5kaW1FNHV1eU1BZ1o4T3VHTUJYNThTNlQ3UVNoWkxseHhYYVdndEo5VEN2YXc1N3BDNG80b1kzdUFsQU8taWZ1alIxd3RONHp0NFdrMUl2ZjFfRDlTa1dOaGVaTUY2U1BlVFZvZUhyVEM2S2IxTGc?oc=5)
 
