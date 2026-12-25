@@ -44,12 +44,12 @@
     {
       "url": "/news/alanine/",
       "title": "Nachrichten zu Alanine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gastroparesis/",
       "title": "Nachrichten zu Gastroparese (gastroparesis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/aliskiren/": [
@@ -97,12 +97,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Nachrichten zu Amifampridine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/amlodipine/": [
@@ -232,7 +232,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/alopecia/",
@@ -240,13 +240,13 @@
       "count": 10
     },
     {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
-    },
-    {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 6
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 5
     }
   ],
@@ -969,12 +969,12 @@
     {
       "url": "/news/fidaxomicin/",
       "title": "Nachrichten zu Fidaxomicin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hordeolum/",
       "title": "Nachrichten zu Gerstenkorn (hordeolum)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fremanezumab/": [
@@ -1163,12 +1163,12 @@
     {
       "url": "/news/histidine/",
       "title": "Nachrichten zu Histidine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gastroparesis/",
       "title": "Nachrichten zu Gastroparese (gastroparesis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1404,12 +1404,12 @@
     {
       "url": "/news/latanoprost/",
       "title": "Nachrichten zu Latanoprost",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/ledipasvir/": [
@@ -1745,12 +1745,12 @@
     {
       "url": "/news/miglustat/",
       "title": "Nachrichten zu Miglustat",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
       "title": "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/benign-neoplasm-of-adrenal-gland/",
@@ -2308,7 +2308,7 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Nachrichten zu Rivastigmine",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/alzheimer-disease/",
@@ -2318,7 +2318,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/ropinirole/": [
@@ -2580,12 +2580,12 @@
     {
       "url": "/news/tecovirimat/",
       "title": "Nachrichten zu Tecovirimat",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hordeolum/",
       "title": "Nachrichten zu Gerstenkorn (hordeolum)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/telmisartan/": [
@@ -2638,12 +2638,12 @@
     {
       "url": "/news/threonine/",
       "title": "Nachrichten zu Threonine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gastroparesis/",
       "title": "Nachrichten zu Gastroparese (gastroparesis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tildrakizumab/": [
@@ -2737,16 +2737,16 @@
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 11
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 12
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 6
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 5
     },
     {

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration). 8 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration). 9 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/fatty-acid-hydroxylase-associated-neurodegeneration/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu FAHN (fatty acid hydroxylase-associated neurodegeneration)?">
-<strong>FAHN (fatty acid hydroxylase-associated neurodegeneration)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>FAHN (fatty acid hydroxylase-associated neurodegeneration)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „FAHN“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (9)
+
+### [Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5)
+
+2026-12-20
+
+Quelle: [TV Spielfilm](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5)
+
+---
 
 ### ["Weihnachtszauber mit Marcus Fahn" in der Mediathek ansehen - TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5)
 

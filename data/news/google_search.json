@@ -1,447 +1,408 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-24T23:45:46.431554+00:00",
-  "count": 29,
+  "fetched_at": "2026-12-25T06:56:09.324141+00:00",
+  "count": 26,
   "queries": [
-    "Staphylococcus-aureus-Infektion",
-    "Staphylokokken-Infektion",
-    "Staphylokokken-Pneumonie",
-    "Steißbeinhypermobilität",
-    "Steißbeinschmerzen",
-    "Stielwarze",
-    "Stiff-Man-Syndrom",
-    "Stiff-Person-Syndrom",
-    "Stimmbandpolyp",
-    "Stimmlippenpolyp",
-    "Stirnhöhlenpolyp",
-    "Storage-Pool-Defekt",
-    "Storage-Pool-Erkrankung",
-    "Strongyloidose",
-    "Syndrom der unruhigen Beine",
-    "Syringom",
-    "TFE3-Nierenzellkarzinom",
-    "TNF-Rezeptor-assoziiertes periodisches Syndrom",
-    "TRAPS",
-    "Tay-Sachs-Krankheit",
-    "Tay-Sachs-Syndrom",
-    "Tendinosis calcarea",
-    "Testotoxikose",
-    "Thrombopenie",
-    "Thrombophilie",
-    "Thrombozytopenie",
-    "Thrombozytopenie durch Immunzerstörung",
-    "Tourette",
-    "Tourette-Syndrom",
-    "Trachealstenose",
-    "Transaldolase-Mangel",
-    "Translokationsnierenzellkarzinom",
-    "Trichotillomanie",
-    "Trigeminusneurinom",
-    "Trigeminusschwannom",
-    "Trockenes Auge",
-    "Trockenes-Auge-Syndrom",
-    "Truncus-coeliacus-Kompressionssyndrom",
-    "Tränendrüsenprolaps",
-    "Tubargravidität",
-    "Tumor",
-    "Turner-Syndrom",
-    "Typhus",
-    "Typhus abdominalis",
-    "Ulcus duodeni",
-    "Ulerythema ophryogenes",
-    "Ulkuskrankheit",
-    "Ullrich-Turner-Syndrom",
-    "Ureaplasma-Urethritis",
-    "Ureter-Tuberkulose",
-    "Urogenitaltuberkulose",
-    "Urothelkarzinom",
-    "Urothelkarzinom der prostatischen Harnröhre",
-    "Vaginalmykose",
-    "Varikose",
-    "Varizen",
-    "Varizenblutung",
-    "Venookklusive Lebererkrankung",
-    "Ventrikelseptumaneurysma",
-    "Ventrikelseptumdefekt"
+    "Expositionskeratitis",
+    "Exposure-Keratitis",
+    "Extrakutanes Mastozytom",
+    "FAHN",
+    "FIV-Infektion",
+    "FNAIT",
+    "Faciodigitogenitales Syndrom",
+    "Faktor-V-Mangel",
+    "Faktor-XI-Mangel",
+    "Faktor-XIII-Mangel",
+    "Familiäre generalisierte Lentiginose",
+    "Familiäre horizontale Blickparese mit progressiver Skoliose",
+    "Familiäre viszerale Myopathie",
+    "Familiäres Mittelmeerfieber",
+    "Fasciolose",
+    "Fasziolose",
+    "Fazio-digito-genitales Syndrom",
+    "Faziodigitogenitales Syndrom",
+    "Feline erworbene Immunschwäche",
+    "Felines Immunschwächevirus",
+    "Felines erworbenes Immundefizienzsyndrom",
+    "Fettsucht",
+    "Fibroepithelialer Polyp",
+    "Fibroma pendulans",
+    "Fibromyalgie",
+    "Fibromyalgie-Syndrom",
+    "Fokales-Stiff-Limb-Syndrom",
+    "Folliculitis decalvans",
+    "Follikuläres Lymphom",
+    "GPI-Mangel",
+    "Galaktosämie",
+    "Gallereflux",
+    "Gastrin-Sekretionsstörung",
+    "Gastroparese",
+    "Gaucher-Krankheit",
+    "Gebärmutterband-Adenokarzinom",
+    "Gebärmutterpolyp",
+    "Gebärmutterpolypen",
+    "Gehirnblutung",
+    "Gehörgangsentzündung",
+    "Gehörgangspolyp",
+    "Gelenkempyem",
+    "Gelenkinfektion",
+    "Gelenkverschleiß",
+    "Gerstenkorn",
+    "Gestose",
+    "Gicht",
+    "Gingivafibromatose",
+    "Gingivale Fibromatose",
+    "Glanzmann-Thrombasthenie",
+    "Glaskörperabhebung",
+    "Glaskörperablösung",
+    "Glaukom",
+    "Glaukomanfall",
+    "Globoidzell-Leukodystrophie",
+    "Glossodynie",
+    "Glottis-Plattenepithelkarzinom",
+    "Glucosephosphatisomerase-Mangel",
+    "Glykogenose",
+    "Glykogenose Typ 1"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "7ab131481a94",
-      "title": "Jahresrückblick 2026: Bilder, die wir so schnell nicht vergessen werden - GALA.de",
-      "published": "2026-12-24T14:05:40+00:00",
-      "summary": "Jahresrückblick 2026: Bilder, die wir so schnell nicht vergessen werden&nbsp;&nbsp;GALA.de",
+      "id": "6aeaaa5a0d69",
+      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
+      "published": "2026-12-20T00:08:30+00:00",
+      "summary": "Weihnachtszauber mit Marcus Fahn im TV - Sendung&nbsp;&nbsp;TV Spielfilm",
       "sources": [
         {
-          "name": "GALA.de",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUZ0VW90ZWFPWjc0RVh5bkU3dHdueFpMZHVUWlF5a3N6U3JNZGJuTlhqZUZCc0s5cHFFeS0xWFhUSDQ4ZWVEcGxPellBejN5S1NsclVEdkVxTEt2WHMwTEJiSHBzX1J6eFpjODJuSjdRaE55TGZ6a2p4UkQxOVZ3b0JXUmdzZW4yeHNzRkFHSEpoUkpQNUlFZHd1T25VNnlzUjkzUU9TMS1BdjhaWng0RDRCcGdWLU1iU3ZZ?oc=5"
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5"
         }
       ],
-      "query": "Stiff-Person-Syndrom"
+      "query": "FAHN"
     },
     {
-      "id": "5bced13e9a35",
-      "title": "Typ-2-Diabetes: Vitamin D und Omega-3-Fettsäuren erhalten Nierenfunktion nicht - Deutsches Ärzteblatt",
-      "published": "2026-12-21T22:29:39+00:00",
-      "summary": "Typ-2-Diabetes: Vitamin D und Omega-3-Fettsäuren erhalten Nierenfunktion nicht&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "id": "d991ca4ba603",
+      "title": "Bayern 1 Mitsingkonzert im TV Programm: 25.12. - 01:45 - BR - HÖRZU",
+      "published": "2026-12-18T16:57:08+00:00",
+      "summary": "Bayern 1 Mitsingkonzert im TV Programm: 25.12. - 01:45 - BR&nbsp;&nbsp;HÖRZU",
       "sources": [
         {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMWJaaU1pMVRXR0VNb05nUjhSUElMcFYtT2ozS1NUZXlLdTdKSXQ3MmJHVXpSSlMyOXg5Qk1rX21WWGNGRnRuRmxyY256X21rLUg4T09wT3ZKR2kxZGdWeFBNMU81WmdYUUVKaTlnOThrT2ZYMDFWUjh1S3dON1dMY253d3lodTh5V3Y2ZEtsVVFlcnBXZ1IwLUowSHAwUnVoZHRseFBxYUJBdE5zVUp1em9LSC1tVEtDODAwTFJncXM2SE5iaFcxZHlrUjVRVEtJRlZzT05vS1FyV3hqSE5MMElXaw?oc=5"
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW96WmV3MlFuUEZBaFVtU3ctUU81cFlzeDVXc2J4RDB5eWVkb3BDMUlTb0hsUGQ5V2FoSnNrc0s4ZmFrNURyZjJ1aVY1LUNjQTE2ejNQdHdkd1o0UENWVEk1ZmpYeHFDYUt2MzZvWko3anNQa1hyYm9wU1hvX3NqUTJ6eHNZaUhLSFpqa0xQTlltc3pQbHB3bkF4d2VFX2lCTFNiRkJn?oc=5"
         }
       ],
-      "query": "Stiff-Person-Syndrom"
+      "query": "FAHN"
     },
     {
-      "id": "67597f7f1e0e",
-      "title": "Hautschutz: UV-Filter-Substanzen aus Sonnenmilch gelangen ins Blut - Deutsches Ärzteblatt",
-      "published": "2026-12-21T03:16:33+00:00",
-      "summary": "Hautschutz: UV-Filter-Substanzen aus Sonnenmilch gelangen ins Blut&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNODI5ZGd1OHVrUnVwZmE2QTdBWXl6d3l1OTZkVVJjVGVHNldCbFZzdHB0WjZXOGtYUF83RS1rNWNLMThMV3ctd1lVYzZmRDM1MXdUc2xKZkNOZUdSVkpTRFRkekpGQWZGVWtzNHV6by1FZGNYM1h2elE3aWNEY1RNT0ZySWl4SDlrSGVzbEhpcmRDamloRzNWblpzSEtxVHlPc21qWlgwenFPcUxONEZSN1VVcGZaaXRZRTdYZDlabzhabkF4VVdCQUQ2cWlKZG43dmc?oc=5"
-        }
-      ],
-      "query": "Stiff-Person-Syndrom"
-    },
-    {
-      "id": "524c7355d700",
-      "title": "Kinda chic, gut genug, mausig: ein 2026-Lexikon - noz.de",
-      "published": "2026-12-20T05:00:00+00:00",
-      "summary": "Kinda chic, gut genug, mausig: ein 2026-Lexikon&nbsp;&nbsp;noz.de",
-      "sources": [
-        {
-          "name": "noz.de",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObTRfLWM4NDIzZU9qQ1ZmYXowVTM1aTF1LUVoYmd1TjVwdFVtVHlaZ01qQ2tGU2RvR1ZjZVZPWEx0dGNxX2c3Q1BNQW9TYVlQYk1PUzlhSWxlV0NSRk5TVGYyRms2M3F6Y0VrZ0hNV25nVVdxaTdISzhGUG1qSjg4ek9YUGhHeHFzaHZpdzhST1hVTEtUS3lDb01LUWVwNW45ME44RG5OUEFxZw?oc=5"
-        }
-      ],
-      "query": "Stiff-Person-Syndrom"
-    },
-    {
-      "id": "e0b59509b9c4",
-      "title": "Von A bis Z: Das war das Unterhaltungs-Jahr 2026 - GMX",
-      "published": "2026-12-18T14:06:30+00:00",
-      "summary": "Von A bis Z: Das war das Unterhaltungs-Jahr 2026&nbsp;&nbsp;GMX",
-      "sources": [
-        {
-          "name": "GMX",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNktuQjZldnVEaTlmaUtWZXVQNlh0ZXZrcXdGOHlhV2RSWUNINHhKXzQyY0h1YW50bHZseHpEZDFhaDVvRE8yeTUxSnlWWE4tNTRyUm5qS0FJWEdocEtSV3ZkanNmVlNpcHJrQVh0OTlGYU85T29mQkJuTjBxMTM1M1VJSHltUUhYcXcw?oc=5"
-        }
-      ],
-      "query": "Stiff-Person-Syndrom"
-    },
-    {
-      "id": "51afb05c0324",
-      "title": "Beliebtestes Weihnachtslied: «Stille Nacht» gewinnt Umfrage - Radio 91.2",
-      "published": "2026-12-18T10:29:00+00:00",
-      "summary": "Beliebtestes Weihnachtslied: «Stille Nacht» gewinnt Umfrage&nbsp;&nbsp;Radio 91.2",
-      "sources": [
-        {
-          "name": "Radio 91.2",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEZfZnR1R1ExenJnMXZRdmxqV1NKNk9XQjhFNWtLRmUzaVk5bWpCelEwOEYwV1BEdHIyZDd5R0V4dUlrLXlNV19jaGJBXzRhaF9ITWxwRHlacjJOLVBnakFNU2Q2a2tOYmx2aUhlRHowUGNSLUhCcDZwR0hkMXdrYkE4ZmJOQllCWE9rbXVlX3dTSHE1Rzk4?oc=5"
-        }
-      ],
-      "query": "Stiff-Person-Syndrom"
-    },
-    {
-      "id": "122606ab4c90",
-      "title": "Mit 43 am Rollator + Aus für Sport-Casino + Karten für Union-Weihnachtssingen - Märkische Allgemeine Zeitung",
-      "published": "2026-12-18T03:50:50+00:00",
-      "summary": "Mit 43 am Rollator + Aus für Sport-Casino + Karten für Union-Weihnachtssingen&nbsp;&nbsp;Märkische Allgemeine Zeitung",
-      "sources": [
-        {
-          "name": "Märkische Allgemeine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY0FzVEpHeEMwakRsTG84YTZFQmVMZmNjbmRiUjd2a1U1cFZ0MFhhOFNqOVVCMmpQa1ljR3AwZWhKTkktMVpVM3BHU2d3dDJ4MlRLWUxmNVpJMHFhZDMzbDM3bVNVYTlHYmFJZHc5eThRZkFCejM3YUZ2TWFsUHEwLWdyLWlYT2lVN2R1Y0RHcC1sVHRNM2JzSUNRblZZR1lqRlBxVWVwTXYtV3NuRzF3cXl6d3hWb3NaenlOaXphS1NQdVFUVGNfcFpwWVBlWmdsdE9xY19KT1NPMk13bjZLb1dMVjlNUdIBggJBVV95cUxNR3BQZGhCZWZPSHhBMHY5OXpIdnN2ZUk3LUhWZjJhQW5GZEJyZVlyblQwUGtvQjh4X1d6R18ybS1JbzB6a2syeFhEOTZ1X2ZiVncxd0U5REpxekg1aVFxVFFCNmh3Tkt1c0hrM2pZZXA2dUdRejU1cXNBTGtMbUFGTFNBY2xnODJwNTBtWFJ5VlNSZ3l1d2tmLW1FeGJWYVU0cjJ3ZjJjYWpBNHd3MFBHb3ZhcDI4NDZ5Q3NzQVhmWnJkM2d1VkpDOFRJQjR6bURmVDBJTlJuRDdiZ2Q0VHlmLTFqLVktMzFBLVpSeEU2Y2ktRFZuc2llNGJaVDV4SXcwM0E?oc=5"
-        }
-      ],
-      "query": "Stiff-Person-Syndrom"
-    },
-    {
-      "id": "81e8c1fe3bf1",
-      "title": "‘Y&r’ Early Week Spoilers Dec 28-Jan 1: New Year’s Mayhem, Snowstorm Nightmare & Abby’s Fury - IMDb",
-      "published": "2026-12-24T18:31:25+00:00",
-      "summary": "‘Y&amp;r’ Early Week Spoilers Dec 28-Jan 1: New Year’s Mayhem, Snowstorm Nightmare & Abby’s Fury&nbsp;&nbsp;IMDb",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hbWpSSUhleE5oNkEyUTM4Vk91WWJ0R1hJand3VnduS1M0QlNNNUxtNmgyTWwxNmhTa3hQNXVVSm5vQ2JEQUpPdjdRMkRiRkREVW0tQWxjMUdqeTA2TFlMdUo1OGs?oc=5"
-        }
-      ],
-      "query": "TRAPS"
-    },
-    {
-      "id": "7661957264f4",
-      "title": "Schatten-Fallen: Vom Start bis ins Endgame! – PoE 2 Schatten-Build-Guide - Mobalytics",
-      "published": "2026-12-19T08:00:00+00:00",
-      "summary": "Schatten-Fallen: Vom Start bis ins Endgame! – PoE 2 Schatten-Build-Guide&nbsp;&nbsp;Mobalytics",
-      "sources": [
-        {
-          "name": "Mobalytics",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTJOMGlwb0dVaU42bWd4UUI4TE9IX21HRERoRi10dVZrRWgxNFpFUW5VbVVfMjIyR2pFVHZsbkJLaTZBaEhRYk9abXUwM2JKQzhrS1hMa0lTeENDVVVFWFNxUVJ1OUpxTFlUdE9ISnAyaURhRHJzUGhoWFp6UjROdE41UVA3eHlzcjlBNlFwWQ?oc=5"
-        }
-      ],
-      "query": "TRAPS"
-    },
-    {
-      "id": "8ba3de7cc52c",
-      "title": "Path of Exile 2: Level-Guide für Schatten mit Fallen oder Dolchen - games.gg",
-      "published": "2026-12-18T12:10:43+00:00",
-      "summary": "Path of Exile 2: Level-Guide für Schatten mit Fallen oder Dolchen&nbsp;&nbsp;games.gg",
-      "sources": [
-        {
-          "name": "games.gg",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTI5QzVjaE56c3JIM0lUU1hkbjZDNFZXUFZPRkdCMTlnMTB5b3VLTFgyNEVjdGx3Ql9mMWh1SXhhYXJTUkFxb01acWxMWGJZQ1F2TTVaWGRXY1VUS284SWUyN3RHVnZFRXJFekxXWDhsaTlkczRDbERBQzZ0NFJtbWxLcEt3bWhHdWYwc2R5N0REV3JzejdxSGcyTDltbndxRm1RMkJXRVZTbmF1clU1WmZLWnZPS1o1?oc=5"
-        }
-      ],
-      "query": "TRAPS"
-    },
-    {
-      "id": "f19e625211ae",
-      "title": "Börsen in Europa: Euro-Stoxx-50 mit 0,65% Plus - trend.at",
-      "published": "2026-12-21T18:12:00+00:00",
-      "summary": "Börsen in Europa: Euro-Stoxx-50 mit 0,65% Plus&nbsp;&nbsp;trend.at",
-      "sources": [
-        {
-          "name": "trend.at",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOEFLazh1M3hLdVNLbGtJVVFWQS1nRWdkamg1Q0JGV253c3JMNF9oUmF2RVZLSjZkaUtkQmNLVjY2ck55X21yRG03RDJpclNpbkZ0U0dKaHBOODVsX05QQVh3dVR2RktkWWU4bzRSQ2FneWlkeGZ3ZUJXQTBKSlQ1QzJXOWNRQQ?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "87b69781e1a0",
-      "title": "Börsennachrichten & Aktienanalysen - Börse Online",
-      "published": "2026-12-21T16:16:00+00:00",
-      "summary": "Börsennachrichten & Aktienanalysen&nbsp;&nbsp;Börse Online",
-      "sources": [
-        {
-          "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeU1JaDl0bEdNTGFWR19GMU91QXFfOEQzZ1Jpbm1IQkl6VXRodjZHUklDYVdnTUM3SFRfd21XNUwwSkxLeE1OTjUyZ0NCdUpXSWNqcXA1cEt5WXc2SlA2aVhxOXkxY3FTbTZXNXdncHpEeVFYbW9McHdHczNtb0xGT0VOUjlzX2l5dXQxemxUNG9laU9HVGV3MGRlUUFDM1R6ZnVkeDlnUDJjZw?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "4b84474897ca",
-      "title": "Europas Börsen steigen trotz ruhigem Handel - trend.at",
-      "published": "2026-12-21T15:12:00+00:00",
-      "summary": "Europas Börsen steigen trotz ruhigem Handel&nbsp;&nbsp;trend.at",
-      "sources": [
-        {
-          "name": "trend.at",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00SzNWMThSdVNabUZsVnF4SWN3d2J2WE02VkVFdkxLT1VJUGt3MFp0a1FFcFFjTmNRUGQtY3o2VU04dGlBUkNUZHZBQ05iRnRMcHZGcG9MekFDMWVTc2o1ODY5ekRnZ1N3WkNzVzFCR3EzM09fX3c?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "9c8e7950e8b3",
-      "title": "dpa-AFX-Überblick: UNTERNEHMEN vom 21.12.2026 - 15.15 Uhr - Onvista",
-      "published": "2026-12-21T14:20:00+00:00",
-      "summary": "dpa-AFX-Überblick: UNTERNEHMEN vom 21.12.2026 - 15.15 Uhr&nbsp;&nbsp;Onvista",
-      "sources": [
-        {
-          "name": "Onvista",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjlqaHFmSFBVNzMyYWRvZ3MzcFdfQ1FfdkJTdnJSU3hwbU05Q01MMGk5ckl6ajJDakwtWjJUUnFQQzI5QmtTQjhRZnZDRm9uMFAyWUxoWGZPdDBpMVZJcGlSWERjZERKNllyYlp5OGhhd29ud2Uxa0ZMeDFsU3l6YTB4MkkxbDhYVDR4SjhYMWRERkJVSUxMdDFvbFhkMGVlTXFpTXFIblRuN2w1?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "d1c12d4126bf",
-      "title": "Börsennachrichten & Aktienanalysen - Börse Online",
-      "published": "2026-12-21T10:18:00+00:00",
-      "summary": "Börsennachrichten & Aktienanalysen&nbsp;&nbsp;Börse Online",
-      "sources": [
-        {
-          "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2M3NFJvMFkzVkU1UHNkUmZYc0ZCMnREdWVka2tpSmJqeVh4d2hEUU9yQndxaERLWUNRVVlMYmpLcFdDamR6RkRRSXFZdFlmTEZDcDBSNEpyNjNQcVJ4THllM0l4YV9tUGg4RUJCcDdtSlBIZlUtdTd0T3JnMG9heWQtWE1iay1HblhPeDZ1TU1FUFdIWmc?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "4446416cb610",
-      "title": "Börsennachrichten & Aktienanalysen - Börse Online",
-      "published": "2026-12-21T07:50:00+00:00",
-      "summary": "Börsennachrichten & Aktienanalysen&nbsp;&nbsp;Börse Online",
-      "sources": [
-        {
-          "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMjA2WE01Rnp3MDFXeEQyZG12SXhEZDN5RmQxd3FpS1F4MG44Nm1VTWt4TXp1WDRnMXk3SUZLVHNMSG1WSUxqTENSX1lrUkRJajRDcGhNYjUwRjFmb01sZ1V4TE5sbk1lVWhHdDRQb205eFlBd25NSTZXOC1CVXBzdDNXTFI1bWF6dGhjMXpXUlRCSkZDaVFtb2lfNlhpQ0taOFpNQTExUWVkSHNyaTJEUTVBMUQyY2RZZEE0?oc=5"
-        }
-      ],
-      "query": "Thrombozytopenie"
-    },
-    {
-      "id": "2103fe87e9fb",
-      "title": "Soldat im Gefangenenlager Nr. 1 spendet Blutplättchen, um einen Patienten in kritischem Zustand zu retten. - Vietnam.vn",
+      "id": "53dbfe4aace1",
+      "title": "Pop meets Klassik : Night of the Proms | BR.de - BR",
       "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Soldat im Gefangenenlager Nr. 1 spendet Blutplättchen, um einen Patienten in kritischem Zustand zu retten.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Pop meets Klassik : Night of the Proms | BR.de&nbsp;&nbsp;BR",
+      "sources": [
+        {
+          "name": "BR",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTdsUXN5Zkw0TVo0VU1YQm1JOXE0Q09wdWF1bWgxaGxoem15aXZQdDZTQy1UbklzY25kSnFuRk0zTXctbVBuYmwyN0s3Y003cjVnZjI2Tmtka1Y0cUZEenJ6empBTXhxeDJNQW1ZbWZiME1HWjZ0aUpwT3Vkal84ZVdIOGRkMkJV?oc=5"
+        }
+      ],
+      "query": "FAHN"
+    },
+    {
+      "id": "a6892bbd88fd",
+      "title": "Tonix schließt weitere Medicare-Vereinbarung: TONMYA deckt 88 % der US-Medicare-Versicherten ab - Investing.com Deutsch",
+      "published": "2026-12-23T12:06:00+00:00",
+      "summary": "Tonix schließt weitere Medicare-Vereinbarung: TONMYA deckt 88 % der US-Medicare-Versicherten ab&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMWs1VVJicHd0S0NBMUlBQS1wekt6b2U4dzgzTWFpdzlqUXBXVDhsYk0wTlFmN0MxSXpoREtWTjZQQVV4c2tWRmVpSXE4UVgtZlN1b2o5aUVob09COFY1M05hc1NqdGJNUzhUNUFlRm8zZzJQVUNSWGZ0OGtxZWxDR1lQSEFDQTlEYnVJLUxhaE1rVXhpcWFRYjN0VGlvcF90akZHNktCZnNwZk1XRDBEajcyaS1kTXdCRy0xUFlQaFFxUkxBc1Y1b2YtT25OOFhtUEtWZEhnbGNJQWdmbUxZ?oc=5"
+        }
+      ],
+      "query": "Fibromyalgie"
+    },
+    {
+      "id": "222fd49b7343",
+      "title": "Medikation unter der Lupe: Rückblick auf das Webinarjahr 2026 - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-22T02:00:00+00:00",
+      "summary": "Medikation unter der Lupe: Rückblick auf das Webinarjahr 2026&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
+      "sources": [
+        {
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1JoTTVDejZORFZHWldlSXZPZXdXVGRvX2I5bGJMVkw1VFJUTHhSRlJ3VUxubUpMakM2LXNlQzN4Wi1QODZhVm5leXlaRVhtd2hWbnk2ZGFnMmo5Z0dsMHVQaUZZTEk5QjM0bWdldEljbmNYM2JrU1h0Sjg5UC10YUZJNjlKMUdYT3laNU9udWlOLWV2c2tOYXhhRkxKSXdlVl9Hd2U3bw?oc=5"
+        }
+      ],
+      "query": "Fibromyalgie"
+    },
+    {
+      "id": "6eb5ff9fc54f",
+      "title": "Chronische Schmerzen: Warum Krafttraining das Nervensystem bremsen kann - AD HOC NEWS",
+      "published": "2026-12-20T19:30:55+00:00",
+      "summary": "Chronische Schmerzen: Warum Krafttraining das Nervensystem bremsen kann&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFFoS18xVFdLeW9faEVZNEZIZW9wMUE2M3N2UHZxQ25uVEJQNzJiSW1FWVcyMmFKT0g2cDBtX3B2UlU4UTAtYmQ5MWhneThrM1MtbjhMbjdPbUxPYU1NaGI2N2pneVdZVzd5TzBBNHU4bms1dEJheFMzRTBleFl4cVpVci1CTVJiaDdCeWIzQTJwVE1WcTBSaXhzWEU5a1BBRDNIb3ViUHNESFphcXRLa2JRZVdkTEU0cUZZ?oc=5"
+        }
+      ],
+      "query": "Fibromyalgie"
+    },
+    {
+      "id": "0c756013e78a",
+      "title": "Vogenx reicht IND-Antrag für Phase-2-Studie mit Mizagliflozin bei Gastroparese ein - Investing.com Deutsch",
+      "published": "2026-12-24T14:06:00+00:00",
+      "summary": "Vogenx reicht IND-Antrag für Phase-2-Studie mit Mizagliflozin bei Gastroparese ein&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMENyNmRRbHJZeWN6WHU2VDZLSXl3ZG5nVFFKdGU2V1lSeEt6TDBmTF9PMzFKSDNDUTJkLTN1aWhLRzA4T1dvMU1ZbFVtZ1o0N0lNNHBEb01PSjVROXhyTGdBYkVEYlc4VDE4X1JyX2R4aWtNOHNxeU5qNEZDRVYtWktyVkRJcl9hWGlzeC1rdXMtN3FBcjAzYlY0M2E5YjdEOGFpVDlaSzFwTnBJOWNEcmlPS1QwWUxiSkVkSUNpblFHMUFXSDFmMVJPcUZCNnVZ?oc=5"
+        }
+      ],
+      "query": "Gastroparese"
+    },
+    {
+      "id": "b228c361ee58",
+      "title": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein - fnp.de",
+      "published": "2026-12-25T04:31:42+00:00",
+      "summary": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein&nbsp;&nbsp;fnp.de",
+      "sources": [
+        {
+          "name": "fnp.de",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRHRpaE5idE9SN1RmOVdDd184Q2Q5UGZOeHZ3ZmVVYUVRLXdVU0p1bFg1TlhqUi1IOVlHQzNrSlEzWmhuTVN3bXIyQ2JpODhkX2lwV25EYURKeVZMLUNxR1ZmVHlWM0JGSUVtOHVEN2pvRDFWZkRjNm1ndWpjLWdVdGpWRHFDTWhrUnJaMU96VW96clh2VHJlTFJWSmZpV1A0?oc=5"
+        }
+      ],
+      "query": "Gehirnblutung"
+    },
+    {
+      "id": "187fe69172c8",
+      "title": "Vater bricht beim Spielen zusammen, rettet fünf Menschenleben und spendet Haut - 재경일보",
+      "published": "2026-12-24T02:45:17+00:00",
+      "summary": "Vater bricht beim Spielen zusammen, rettet fünf Menschenleben und spendet Haut&nbsp;&nbsp;재경일보",
+      "sources": [
+        {
+          "name": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjZ25kSS1qLU95VVFtMmowZW1ONWFMVHY2WFdmMEFwYWJtMVpLdXMzVnVVckRsMEtQT1ZqRHBNbUpMRFFzeFppa3I4ejhoeVBJMDFHQ1AzczExeWt5dXBnVA?oc=5"
+        }
+      ],
+      "query": "Gehirnblutung"
+    },
+    {
+      "id": "5660a2943817",
+      "title": "Künstliche Schultergelenke: Zentrum der Rems-Murr-Kliniken zertifiziert - Zeitungsverlag Waiblingen",
+      "published": "2026-12-20T13:00:00+00:00",
+      "summary": "Künstliche Schultergelenke: Zentrum der Rems-Murr-Kliniken zertifiziert&nbsp;&nbsp;Zeitungsverlag Waiblingen",
+      "sources": [
+        {
+          "name": "Zeitungsverlag Waiblingen",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWFdYeFNvVFF1LTZqMmtJUFdyeFh2b2pqSGZyLXJJWDFIMmx1VXUySHJZWUhOaDJSMVNuT1M5dkZrX3daUWIzR2lpZjhMbWJBMVNRem5wYVlRT3FlOWx2MFZWYjZzUU1Sc09oeG5sMUUzVlptWG5VTjFIRzJ0b2dReE1ZWGlPRVVDN2JyY2Q5dThmRVNCRU5xd19CckRtdC1CTUZ6N3o1V2R6MEFOQ3N1QzRIbVhCR2RYb0pYOGlrUE8?oc=5"
+        }
+      ],
+      "query": "Gelenkverschleiß"
+    },
+    {
+      "id": "7d995842f2d1",
+      "title": "Dank an den Handchirurgen: Philharmoniker spielen Weihnachtskonzert im Urban-Klinikum - Berliner Zeitung",
+      "published": "2026-12-19T08:30:08+00:00",
+      "summary": "Dank an den Handchirurgen: Philharmoniker spielen Weihnachtskonzert im Urban-Klinikum&nbsp;&nbsp;Berliner Zeitung",
+      "sources": [
+        {
+          "name": "Berliner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnBITnd1bkJIeEdDTkdQQ21NbS1hV0FOUklaVV9RalFmTTMzYXdYU0g5SmtDMkhxZ3VBa0htVDlCWGphd1lmRXNiYVAxRlFyUEhJV1hsaWZvTU8wUlJQV3czNm1GdVRySk90SFE3S3M0bmZZX2FrVkd0MVpiajktdlBwM3l0WFRqcWV6a1c0V0dXd1RqYjhEZjE5cjJKdUhtRDRXSllURTJXWWVKb1d4UnRFeGJRd09HdzczNkdmQzRlYlZsVmpPV0E3N0VtZw?oc=5"
+        }
+      ],
+      "query": "Gelenkverschleiß"
+    },
+    {
+      "id": "7e0e8e492852",
+      "title": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe - Gabot.de",
+      "published": "2026-12-24T07:07:19+00:00",
+      "summary": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe&nbsp;&nbsp;Gabot.de",
+      "sources": [
+        {
+          "name": "Gabot.de",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5"
+        }
+      ],
+      "query": "Gerstenkorn"
+    },
+    {
+      "id": "6b8cb5b1b557",
+      "title": "Biocare entwickelt biologischen Drahtwurmschutz Attracap+ weiter - top agrar",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Biocare entwickelt biologischen Drahtwurmschutz Attracap+ weiter&nbsp;&nbsp;top agrar",
+      "sources": [
+        {
+          "name": "top agrar",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPanVMbnB6SmRDdzdxTGRWNFlFVGhBdmxGeURJUE0xSlhGeTRLVTREWC1fejE5Nm1mdVRzOGFiN3lEekFfZ21RVnQ0ZVU1UlR2dXlicXp6cmREYjZENHhQYnFOS1FjVDZ0UkFieEZTZElJYllZTU8wcEFnRVp5QnBJVWI4bGZZMWlHWG1WVF84Q2NzSmR5UDBpTUlySTlvUnd3amJYeFpzVlBKZXBUaVlJ?oc=5"
+        }
+      ],
+      "query": "Gerstenkorn"
+    },
+    {
+      "id": "f1034900e3bc",
+      "title": "Zwei Polizisten aus der Gemeinde Si Ma Cai spendeten umgehend Blut, um einen schwerkranken Patienten zu retten. - Vietnam.vn",
+      "published": "2026-12-23T09:33:39+00:00",
+      "summary": "Zwei Polizisten aus der Gemeinde Si Ma Cai spendeten umgehend Blut, um einen schwerkranken Patienten zu retten.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV25HWUg2ZGxRVGZ1cVZfNlVFNXRHRGZ6b0hwRno5Q2NKa2h0dDZkRGg2eU9iV1NScGVwTlNweDVQS29LWjhqQ05zMXFUc0tJNUlZTk1LUFhKM04zTWZTSm5UczQyaUotLV9Yb0NBMUxSRmY3UDN4R1lUZU5SV2duTUpxcVgxam95dHFIQVV5ZDJoc1YxT3A5cDdGYzJ3aWhV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVFQZVRSVGo5SkhPQzBpVTBsMG5iZmlKV01ya0RtbXl6ZE9UelgxWGN0X2s5REwtVnhIQWdJcHQxbnliTi1WQjZ6UlRydk1tRG5zS0tIa002cHYwaDAxcWtSdGdKQTZvRUVIU0NPMlY5T0VYVkRxVWNMMDAyOFFGSXVwRzZRUXJiXzNRblF2bHQ4N0dvVWJwNWt1SDd3RHJh?oc=5"
         }
       ],
-      "query": "Thrombozytopenie"
+      "query": "Gicht"
     },
     {
-      "id": "9f89874ee53f",
-      "title": "Schwangere Frau erleidet kurz vor dem errechneten Geburtstermin Krampfanfälle und fällt ins Koma: Rettungskräfte retten Mutter und Kind das Leben. - Vietnam.vn",
-      "published": "2026-12-18T05:53:49+00:00",
-      "summary": "Schwangere Frau erleidet kurz vor dem errechneten Geburtstermin Krampfanfälle und fällt ins Koma: Rettungskräfte retten Mutter und Kind das Leben.&nbsp;&nbsp;Vietnam.vn",
+      "id": "227317b1807d",
+      "title": "Zwei Polizisten spenden Blut, um einen schwerkranken Patienten zu retten. - Vietnam.vn",
+      "published": "2026-12-23T08:51:54+00:00",
+      "summary": "Zwei Polizisten spenden Blut, um einen schwerkranken Patienten zu retten.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFSRTdmVHN4SXFvSE93Yk4tTGpYeWxMcUlRTWk5X1lHb0tuWmVGYkZiR2tOQjRlbjV4eFlqRzM2MVU1TXROM1RxQWlNRlZNUzJJeThPQk1yMXZENWt5bmRKRnB0U01QSGlZaVNUNmNjVnRKWU40V1lGQXdUWUd3b0t6Y2tNZGRsOVlUaHROMzhMX3RhZXRJQnJ2d3R6bG8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0w2NDNSUGwxQWJvS1EzVVhYYlN2alZ6aklKek5KU0IyNmcycmZwZFMwV3NWem9IM2JMTEJHZy1uc1FOX3p4VkdSZ0RJeThmNFg1OElpeExoZFRzNHRRU2xobUtuSzBzZWpEd3Q4SFQ1VklUTnRTMkxWUms3WmtjWFcwMmwzalU?oc=5"
         }
       ],
-      "query": "Thrombozytopenie"
+      "query": "Gicht"
     },
     {
-      "id": "51e6b8af38ff",
-      "title": "Reichinnek, Banaszak, Göring-Eckardt und AfD: Verlogener \"antifaschistischer Widerstand\" - NZZ",
-      "published": "2026-12-22T04:35:00+00:00",
-      "summary": "Reichinnek, Banaszak, Göring-Eckardt und AfD: Verlogener \"antifaschistischer Widerstand\"&nbsp;&nbsp;NZZ",
-      "sources": [
-        {
-          "name": "NZZ",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdnlMWExiSmUyeEVIaHlJS25Iam53T0o2b3pSUExNdUZ1MkVTV3V6LV9lMTBsYldhTEp4ZFF2UWdDTmFYaWhCUVNGZ3JCLXNuWVNXUkJIRGhVSTd5WmNBNzRxaE81a1NsZjZxanZGbUJNd2QycUpoOGE4eWtzWFZ3VnpxbU5aQjFjNXZvbDduOTlMamYwcnhCbDExdkZ4cXdYdEdYeEgyeTVzajg5Ml96MDZmVDktYlNrdUoxb2dRXzdGZld0RXpRamFVa1NLUnNnOHFHbzRVbmtZZXNO?oc=5"
-        }
-      ],
-      "query": "Tourette"
-    },
-    {
-      "id": "2fb52f4dad29",
-      "title": "In Dänemark - Seit fünf Jahren baut Thomas an einem Lego-Weihnachtsdorf: „Ich habe bis zu einer halben Million Steine verbaut“ - Yahoo Nachrichten",
-      "published": "2026-12-24T09:30:00+00:00",
-      "summary": "In Dänemark - Seit fünf Jahren baut Thomas an einem Lego-Weihnachtsdorf: „Ich habe bis zu einer halben Million Steine verbaut“&nbsp;&nbsp;Yahoo Nachrichten",
-      "sources": [
-        {
-          "name": "Yahoo Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0hGQVN6SnBaQWtVWGNMS3lLQmVJYjlTSkpNTXdGdjlOQ0oxdEc0Uk1ueW5tWkRxdV9LZHlzd0ZkaVF1Zy1Od1J3SWFfMUdmTEVPeDJLWElnVlJCc1p1LUxmQVlBZ2xUTER1WFlNZkdYYnVfWlVEUm9IY3l1NXcxN2RVVjlEOW9ERDhGbk9IQ0xjZw?oc=5"
-        }
-      ],
-      "query": "Tourette-Syndrom"
-    },
-    {
-      "id": "da3ca8accc30",
-      "title": "Die „Söhne“ von Quang Tri leisten im Stillen einen wertvollen Beitrag zur Gemeinschaft. - Vietnam.vn",
-      "published": "2026-12-23T09:02:11+00:00",
-      "summary": "Die „Söhne“ von Quang Tri leisten im Stillen einen wertvollen Beitrag zur Gemeinschaft.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c168998e47d5",
+      "title": "5 Fehler bei kaltem Wetter, die akute Gichtanfälle auslösen. - Vietnam.vn",
+      "published": "2026-12-22T23:17:50+00:00",
+      "summary": "5 Fehler bei kaltem Wetter, die akute Gichtanfälle auslösen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnotLWxDMEhIUU1CSUNIdE50WTlyMVU1WjlNWjcwSTM4dTRwcHVMSDBOal9VQ3JuNGp3eDNKdDZjWVE0UTZMbVRqb3ZuUzRxeWhkUHJiMVRqeXJYMVBUcW1GeEMzWFhhb1dWbll6MzRnNXhzS20xeWE0dkZXUVI0eEg1dU05eHZFOGVrSmgyc2N3RkR2VE0yTg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFFaLXlHODNBa0VILThwbF9kQkl4OTI2cjlVc2ZpbmE0ekxHZGZwTVJRY2RITEE4SnFleUg4NEc1UjF0NHpicUNETnlva1RsQkVqSnFVcl9CaDY4VkJqdTVmSHJESE8xMlpLbExDY2FqYlgwLVdSTENZWW5RU1VNVG1TV0FtYnZuMnV3?oc=5"
         }
       ],
-      "query": "Tourette-Syndrom"
+      "query": "Gicht"
     },
     {
-      "id": "fe9720e8f5f7",
-      "title": "THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten - FinanzNachrichten.de",
-      "published": "2026-12-23T05:19:00+00:00",
-      "summary": "THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten&nbsp;&nbsp;FinanzNachrichten.de",
+      "id": "ea59f1f39767",
+      "title": "Verlaufskontrollen bei axialer Spondyloarthritis: Darauf kommt es an - Ärzte Zeitung",
+      "published": "2026-12-22T03:28:00+00:00",
+      "summary": "Verlaufskontrollen bei axialer Spondyloarthritis: Darauf kommt es an&nbsp;&nbsp;Ärzte Zeitung",
       "sources": [
         {
-          "name": "FinanzNachrichten.de",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5"
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSEwwcFBRbUJrWURDZlUybVd3R215OHR5eXJhY1RaYll0YjVQRjV3MXlmQUd1WVdiNUNkVlpINmxqNkdOTzc2eDBadm5PREVoNEx3Y254eWg0LVlfd00wRy0wM0o1dkh2T2lmZi0zbDlJbXBwWW42U0Q2eUxUMWRJWE81aHludkVIY0VrX1UwZ2FaZ290dG14T0VoSk9EZDBmcEg4ZlgyejVSSkdpZkpiUUhXSFl6QUU?oc=5"
         }
       ],
-      "query": "Tourette-Syndrom"
+      "query": "Gicht"
     },
     {
-      "id": "b7de27ceda92",
-      "title": "„Schulkinowochen NRW“: Über 3400 Anmeldungen für die Gelsenkirchener „Schauburg“ - WAZ",
-      "published": "2026-12-19T12:04:00+00:00",
-      "summary": "„Schulkinowochen NRW“: Über 3400 Anmeldungen für die Gelsenkirchener „Schauburg“&nbsp;&nbsp;WAZ",
+      "id": "b5bc9a1d9331",
+      "title": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung",
+      "published": "2026-12-22T03:00:00+00:00",
+      "summary": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht&nbsp;&nbsp;Ärzte Zeitung",
       "sources": [
         {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTC1SMXJzMkRGT2FaTkNuaW9SSkF2c19NR1l5dUV4Q0wyeTNTM0RZUVJTRGlsSlNKWE1wTUxNOTlfcTdLUDBQcHcyZXFXU0JSVW1YRWRjWDRLRjZaQzlIX1hNQ1dzdVUweFZfNGNhaXloSk1icjExRkI4dGRreXM2YjAyRG1DZkFvd0otWE1HVDN5M3NPNGd5dVUxYmw0ZFhrdk1UaEl3eWhkVjktOVg5UmJ2dHg0RkZTSWY2M1BuQ0ozVzN0QXF1RVZRS2VVZmRCdkZTcFJaVQ?oc=5"
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5"
         }
       ],
-      "query": "Tourette-Syndrom"
+      "query": "Gicht"
     },
     {
-      "id": "3cfa8e6866b8",
-      "title": "Hinter geröteten Augen können auch winzige Tierchen stecken - STERN.de",
-      "published": "2026-12-19T07:07:00+00:00",
-      "summary": "Hinter geröteten Augen können auch winzige Tierchen stecken&nbsp;&nbsp;STERN.de",
+      "id": "ee6a2e2eda8e",
+      "title": "Warnung: Es besteht die Gefahr einer lebenslangen Infektion mit Strongyloides-Würmern. - Vietnam.vn",
+      "published": "2026-12-21T07:17:45+00:00",
+      "summary": "Warnung: Es besteht die Gefahr einer lebenslangen Infektion mit Strongyloides-Würmern.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUHRzMWF3RE40WHNhdnQtcm0yUGg2bW5BZFFyNEZpSW1RRmJUeGJySWdSS3BmN21uTXdVZUQyNk1FMjVNOW1ueGtZanFCb0lXZjQyWU50b25vMzhnTnR3aGFLUzFoQ3JTekhBbUtOYUZWUF9KUVhBVGtKUDhMMUtZRW9lVEI3MHBSZmdWUUtiRlVhT0Q4TzlhRXdybkRCOFBySVB3dHNJdU9EaEZwZW5faDdkd3dMQQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzh2VUtmRjR0SlAzLU90WEh5SDEyTmh5NVduU2lXaUhIRXdQNjlpVnFXT1ZGM19GVm9mM3Rrcm9SRWVkQjgtaVNKNmlEbTdsU1h5YmxvX2JUQ1hmM2hSTTJvOXp1YkJOV3pLT2VSbkdqb2RyTVB5U2ZnY3NQeTYybjdtTjZDRHRFMFYyS0VwSmQtZw?oc=5"
         }
       ],
-      "query": "Trockenes Auge"
+      "query": "Gicht"
     },
     {
-      "id": "4e16704a82a5",
-      "title": "Psychologie für alle: Hans-Dieter Zoch im Alter von 85 Jahren verstorben - RP Online",
-      "published": "2026-12-22T14:30:00+00:00",
-      "summary": "Psychologie für alle: Hans-Dieter Zoch im Alter von 85 Jahren verstorben&nbsp;&nbsp;RP Online",
+      "id": "ff2754cd4988",
+      "title": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren. - Vietnam.vn",
+      "published": "2026-12-21T04:58:17+00:00",
+      "summary": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdDZseWRtQmtad3FmWTF1aXpQSDVDUWRhQmZMc1NTMTdneGVWQjhRRWpJaGpQai1rdFRScDdLQTVDVjI4WnRXc2hxU0l3enpLRXJqenpGUUN5UjZ4NXhzRnd0Q1A2NjVNd0Jld1FCOHUwbUFIVXl6dzhFNjJFdzlwNC1kYV9DS2g1VmJBRGZMbFMtWTZhU1ZfLW1mTU5tSmJpRzRlZWoyWDJDd2hMRnlvbA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5"
         }
       ],
-      "query": "Turner-Syndrom"
+      "query": "Gicht"
     },
     {
-      "id": "8347551f1a72",
-      "title": "Novo Nordisk Aktie: FDA gibt grünes Licht für Glemway - Börse Global",
-      "published": "2026-12-18T03:47:20+00:00",
-      "summary": "Novo Nordisk Aktie: FDA gibt grünes Licht für Glemway&nbsp;&nbsp;Börse Global",
+      "id": "56646bbde7a7",
+      "title": "Spannung, Teamgeist und große Emotionen beim Weihnachtsvolleyballturnier - nnz-online",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "Spannung, Teamgeist und große Emotionen beim Weihnachtsvolleyballturnier&nbsp;&nbsp;nnz-online",
       "sources": [
         {
-          "name": "Börse Global",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnZxR1pMNjZqTzY0Vm9tQ3Q4UjVNLWpNdmQwQUhCOGxibl9qTWI0OVNwV0U0RmNZZHlwVVEtcGk0RUZKbFEtbk9sRTMtNGIxUHZrN3VDenVUa0k3VjhZSXEtLUItVk1mOVlsenU5QVlFNlliWWlyalJkbndJblY1aGRUNlRVVXAtbXpGQkx2dlJoWnhU?oc=5"
+          "name": "nnz-online",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PNzVuZGxNNnAwanNzZWwwaWRnam83ZTVhYWxQQ1NPQ3N2eUkyZGxlY3FrdGZ1bDNfY05WNUhtclE0RFpydlhaWjJ6ZVFlU0dNN3UtR21RY0dCaEd5bVRUc0diUQ?oc=5"
         }
       ],
-      "query": "Turner-Syndrom"
+      "query": "Gicht"
     },
     {
-      "id": "652dbccb7153",
-      "title": "mRNA-Therapie zeigt ermutigende Ergebnisse bei Blasenkrebs - imTicker",
-      "published": "2026-12-19T16:04:08+00:00",
-      "summary": "mRNA-Therapie zeigt ermutigende Ergebnisse bei Blasenkrebs&nbsp;&nbsp;imTicker",
+      "id": "6be6f9b6c880",
+      "title": "Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch",
+      "published": "2026-12-21T12:06:00+00:00",
+      "summary": "Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
-          "name": "imTicker",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdjSWFmaHE5bzNENWJDSlZNVjYzZVRlLXZOeDAxVUthN1dIQkQxUENOQVdsZnJENGpwOWRRNWVlNGdJNlpBckUwQzJWdkhjYkZTdHhERFMyR3FmaDV1TENWR0hJaXBRNS1kM1BxVU9pNkZwZ2ZHTmc0UExNTW5ieWFiWWZpZw?oc=5"
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5"
         }
       ],
-      "query": "Urothelkarzinom"
+      "query": "Glaukom"
     },
     {
-      "id": "4602e8b2aed1",
-      "title": "Moderna-Aktie mit Kursfeuerwerk – doch es gibt Fragen - Der Aktionär",
-      "published": "2026-12-18T09:22:00+00:00",
-      "summary": "Moderna-Aktie mit Kursfeuerwerk – doch es gibt Fragen&nbsp;&nbsp;Der Aktionär",
+      "id": "557559e92b96",
+      "title": "Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom - MarketScreener Deutschland",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom&nbsp;&nbsp;MarketScreener Deutschland",
       "sources": [
         {
-          "name": "Der Aktionär",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzh4N0NIU2N3TTB4Q0ZLeTlMaXJEQzNDMnNhOHdJT21mZVJqM05MTlJUQ2pEYUl2X0pwVnRNME51VDR5ZE9SZlBLdlFQd1ZWZTdSQ3l2eW1hM0twWXU4MjZDdDRBeGdIZ1JWT0UzeTlYeVdTbDNmb2xaNUFkeEJaRXd1ZHowWkFBZDBXQTZKcGRPUGU2WE9fSUVrcjY1NmhEOXVWVklmZGx3eTRQa0JBRll2VXRDR2M?oc=5"
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5"
         }
       ],
-      "query": "Urothelkarzinom"
+      "query": "Glaukom"
     },
     {
-      "id": "fc85e9aca5dd",
-      "title": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse - aktien.news",
-      "published": "2026-12-18T08:36:17+00:00",
-      "summary": "Moderna-Aktie steigt: Impfstoff zeigt bei Blasenkrebs ermutigende Ergebnisse&nbsp;&nbsp;aktien.news",
+      "id": "f87b08bfde4e",
+      "title": "Augenärzte: „Gefährliche Tests“ - Deutsches Ärzteblatt",
+      "published": "2026-12-21T08:51:44+00:00",
+      "summary": "Augenärzte: „Gefährliche Tests“&nbsp;&nbsp;Deutsches Ärzteblatt",
       "sources": [
         {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2oxaVZGdzFoU3dBdHJIaHN2ek13M0RWZTBsVXQyUVNuck1FdVlnTlBvbHdSZWhiS2M0WXVnekFieEItMjhNb1pFdVdHMWlnR2RMV284WnBKb0VNbVdncFRtUnVOV1c0V0lqbE1iUTVYOXYxUldoNENYU3QwMllGTFZzaUdIOFY3elpQS0oyempHQWRPR1lDZnRxX3pPZHJz?oc=5"
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3dlc0JVR0l6UzhFMVBKRGJobGlrR1V2ZWpack5yMVhLN1NmYUkyWjBQN3pSOTN6aFdOX0FDN2U5RVNJTE9sWm5RMW9oWEpfQk5aWFdKejhEZ1dGVzhveUFuMVY2UWE0N0N0WjJPRk5haHVuSVQxaVphNkJNRXM0Rnp0WjZyeWlkcU4wcHFWTWthSXVJRTZLRmZfOG1BVUxVU1Fn?oc=5"
         }
       ],
-      "query": "Urothelkarzinom"
+      "query": "Glaukom"
+    },
+    {
+      "id": "0d9c362d65ef",
+      "title": "Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß - Deutsches Ärzteblatt",
+      "published": "2026-12-20T23:05:21+00:00",
+      "summary": "Glaukom-Therapie: Betablocker sind nicht mehr zeitgemäß&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3F3SzlsTF9xS042SXVQSFlPbEk2TlFYeHpndkRCR0tQZV95MjFsZjVqTTh0NUpEem5Ld0hIUjBLQm44aUtIbzkwb2wzUjM0d2ctUnNCcUZIRmR0OTliTW42NFIteE9vNEthUnBaRExQTzc4OVpZVHNRN1N0VkxReUVRenBKYkE2ZXA1RkNoX3QtNUNWSVp0aFBSR1RTTzE4bURHeXZ2RTlMMEVxSGUyYmJ3VldYTFZRWWxEcjgzQzB5Q0hoUEE?oc=5"
+        }
+      ],
+      "query": "Glaukom"
+    },
+    {
+      "id": "e48560dc9b36",
+      "title": "Grettstadt: Trotz Terminabsagen: Wie eine Seniorin mit Beharrlichkeit doch noch zum Augenarzt kam - Main-Post",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "Grettstadt: Trotz Terminabsagen: Wie eine Seniorin mit Beharrlichkeit doch noch zum Augenarzt kam&nbsp;&nbsp;Main-Post",
+      "sources": [
+        {
+          "name": "Main-Post",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNLTFsMVh3UXhBTVpEck1XTWVEekItSktDcVR0OExhUm1oUEN4V0NBVlROMHJ1cU1Yd0NESWh4UXM3clJuM2I0QkRjdzJneUJJTlhOVGNsNldHN3B5V0djSkxGamhqRzNaemNQS21SQmxmWXFsLXJPZllWNWZrYzNPN3ozUFh1MFRHT1B4Y1dfeF9Qa0ZkTWl6cjVtMEc2UUEwYnlQVlZQSG5BSVlvQXpGOUhQaTN4Si1jc0c5UTNpbWFoRmZSeXBaS1FtSU1DVzJ5Ukh3dktva2syWEFRY2VTTkM2czQtMTh0LXdRRVpqREx2MFI4?oc=5"
+        }
+      ],
+      "query": "Glaukom"
     }
   ]
 }

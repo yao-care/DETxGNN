@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigmine. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigmine?">
-<strong>Rivastigmine</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigmine</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (20)
+## Verwandte Nachrichten (21)
 
 ### [THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
 
@@ -82,6 +82,16 @@ Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMijgFBV
 <span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
 
 Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+---
+
+### [Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5)
 
 ---
 

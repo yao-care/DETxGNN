@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Fidaxomicin. 9 vorhergesagte Indikationen."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Fidaxomicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fidaxomicin?">
-<strong>Fidaxomicin</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Fidaxomicin</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fidaxomicin mit de
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Gerstenkorn Baumschule: Familieninterne Betriebsübergabe](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Gerstenkorn</span>
+
+<span class="news-basis">Bezug: “Gerstenkorn” → vorhergesagte Indikation „hordeolum“ (L5)</span>
+
+Quelle: [Gabot.de](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5)
+
+---
 
 ### [Flughafen Hannover: Heiko Gerstenkorn übernimmt alleinige Geschäftsführung der Aircargo Services Hannover](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU3VreGFIQ3F2ZzNBeE02MFVBTTNxaXFfZkJ5N2xVcldBSkxtb1l0bnVieHhjTWdLNV81RWtyS3VjaTBLMHFCaE1SckdyOU1wWEtIU2NYdG4wc2hVWUhsZ0ktOE1Tc3BFMFhqY1lodl9LRy1NLXNET3JCZFctb0c1NFJOOTZ3dmlObGhYXzhKRTVxNFVjRjZTcjFYNU1RSGdyLXhIZ3BQU24tT0o0b2ZqRTBUV3I4RFlraHFuajJaNHJ5OHJSQXU3eDQyWDZINGNpRHdHSDBOWHViUnlkZHc?oc=5)
 

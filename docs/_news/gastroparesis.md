@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Gastroparese (gastroparesis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Gastroparese (gastroparesis). 1 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Gastroparese (gastroparesis). 2 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/gastroparesis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Gastroparese (gastroparesis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Gastroparese (gastroparesis)?">
-<strong>Gastroparese (gastroparesis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Gastroparese (gastroparesis)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gastroparese“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Vogenx reicht IND-Antrag für Phase-2-Studie mit Mizagliflozin bei Gastroparese ein - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMENyNmRRbHJZeWN6WHU2VDZLSXl3ZG5nVFFKdGU2V1lSeEt6TDBmTF9PMzFKSDNDUTJkLTN1aWhLRzA4T1dvMU1ZbFVtZ1o0N0lNNHBEb01PSjVROXhyTGdBYkVEYlc4VDE4X1JyX2R4aWtNOHNxeU5qNEZDRVYtWktyVkRJcl9hWGlzeC1rdXMtN3FBcjAzYlY0M2E5YjdEOGFpVDlaSzFwTnBJOWNEcmlPS1QwWUxiSkVkSUNpblFHMUFXSDFmMVJPcUZCNnVZ?oc=5)
+
+2026-12-24
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMENyNmRRbHJZeWN6WHU2VDZLSXl3ZG5nVFFKdGU2V1lSeEt6TDBmTF9PMzFKSDNDUTJkLTN1aWhLRzA4T1dvMU1ZbFVtZ1o0N0lNNHBEb01PSjVROXhyTGdBYkVEYlc4VDE4X1JyX2R4aWtNOHNxeU5qNEZDRVYtWktyVkRJcl9hWGlzeC1rdXMtN3FBcjAzYlY0M2E5YjdEOGFpVDlaSzFwTnBJOWNEcmlPS1QwWUxiSkVkSUNpblFHMUFXSDFmMVJPcUZCNnVZ?oc=5)
+
+---
 
 ### [Laserakupunktur bei Gastroparese: Drainage sinkt von 1700 auf 140 ml](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU1LWi1wQVpIZHRXcnY0XzFySXlBZnppOW41R3BteDJBMmFxTjM3UGR4c1Eyejk2Y1pDOXluRlh6dlRIRjAxT0ZHdzdrV2M2REs5NFROUUg5ZmdJdVJ3QWVyR0FDSUhIWDA1TXV5SUpYUDI0S2NnRFdHUnBOc09ob01IQWpjek11NXlXbWxtN25tbTZzRUZWTXlkbEJ2OUhEU0FZMkZSN04tdUlUMlJFMURfRTJCcHM?oc=5)
 
