@@ -1,356 +1,265 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T15:09:18.776605+00:00",
-  "count": 22,
+  "fetched_at": "2026-12-25T20:50:44.059689+00:00",
+  "count": 15,
   "queries": [
-    "Wiesengräserdermatitis",
-    "Wildervanck-Syndrom",
-    "Willis-Ekbom-Krankheit",
-    "Winkelblockglaukom",
-    "Wurmfortsatzentzündung",
-    "X-chromosomal rezessive Ichthyose",
-    "X-chromosomale Ichthyose ohne Steroidsulfatase-Mangel",
-    "Zoster ophthalmicus",
-    "Zungenbrennen",
-    "Zwangserkrankung",
-    "Zwangsstörung",
-    "Zyklische Hämatopoese",
-    "Zystinose",
-    "Zystische Neoplasie",
-    "Zystitis",
-    "Zytomegalie",
-    "Zäkum-Zottenadenom",
-    "acne",
-    "adenosquamösem Gallenblasenkarzinom",
-    "akute hepatische Porphyrie",
-    "akute monozytäre Leukämie",
-    "allergischer Schock",
-    "amyloidosis",
-    "anaphylaktischer Schock",
-    "angeborenes Ektropium",
-    "angeborenes Entropium",
-    "aregenerative Anämie",
-    "atopische Keratokonjunktivitis",
-    "atopischem Ekzem",
-    "autoimmuner Oophoritis",
-    "axiale Spondyloarthritis",
-    "axiale spondylometaphysäre Dysplasie",
-    "bakterielle Meningitis",
-    "berufsbedingtes Ekzem",
-    "bilaterale parasagittale parieto-okzipitale Polymikrogyrie",
-    "biphasisches Pleuramesotheliom",
-    "blutende Ösophagusvarizen",
-    "bronchial neoplasm",
-    "bulbäre Polio",
-    "bullöse Impetigo",
-    "chronische Depression",
-    "chronische Hepatitis B",
-    "chronische Hepatitis C",
-    "chronische Nasennebenhöhlenentzündung",
-    "chronische Rhinosinusitis",
-    "chronische Sinusitis",
-    "chronische Tic-Störung",
-    "chronisches Cor pulmonale",
-    "congenital Horner syndrome",
-    "diabetische Nephropathie",
-    "diabetische Nierenerkrankung",
-    "diffuse systemische Sklerose",
-    "duodenal ulcer",
-    "duodenogastraler Reflux",
-    "eitrige Hirnhautentzündung",
-    "endogene Depression",
-    "erectile dysfunction",
-    "exanthem",
-    "exokrine Pankreasinsuffizienz",
-    "extrapyramidale Störung"
+    "Chondromyxoidfibrom",
+    "Choroideremie",
+    "Chronische Hepatitis-C-Virusinfektion",
+    "Chronische Polyarthritis",
+    "Conjunctivitis lignosa",
+    "Cystinose",
+    "Cytomegalie",
+    "Da-Costa-Syndrom",
+    "Darmverschluss",
+    "Dauererektion",
+    "Delirium tremens",
+    "Diabetische Katarakt",
+    "Diabetische Retinopathie",
+    "Diffuse Sklerodermie",
+    "Diffuse kutane Leishmaniose",
+    "Distale Myopathie vom Typ Tateyama",
+    "Ductus-thyreoglossus-Zyste",
+    "Dunbar-Syndrom",
+    "Duodenalatresie",
+    "Duodenalobstruktion",
+    "Duodenalstenose",
+    "Duodenalulkus",
+    "Dysthymie",
+    "Eileiterschwangerschaft",
+    "Ein- und Durchschlafstörungen",
+    "Einschlusskörperchenmyositis",
+    "Einschlusskörpermyositis",
+    "Einwärtsschielen",
+    "Eisenspeicherkrankheit",
+    "Enchondrom",
+    "Endometriumpolyp",
+    "Endozervikales Karzinom",
+    "Engwinkelglaukom",
+    "Eosinophilie-Myalgie-Syndrom",
+    "Epiglottis-Neoplasma",
+    "Erhöhtes Plasmazink",
+    "Erkrankung der Nasenhöhle",
+    "Erregungsleitungsstörung",
+    "Erythroblastosis fetalis",
+    "Esotropie",
+    "Ewing-Sarkom",
+    "Exostose",
+    "Expositionskeratitis",
+    "Exposure-Keratitis",
+    "Extrakutanes Mastozytom",
+    "FAHN",
+    "FIV-Infektion",
+    "FNAIT",
+    "Faciodigitogenitales Syndrom",
+    "Faktor-V-Mangel",
+    "Faktor-XI-Mangel",
+    "Faktor-XIII-Mangel",
+    "Familiäre generalisierte Lentiginose",
+    "Familiäre horizontale Blickparese mit progressiver Skoliose",
+    "Familiäre viszerale Myopathie",
+    "Familiäres Mittelmeerfieber",
+    "Fasciolose",
+    "Fasziolose",
+    "Fazio-digito-genitales Syndrom",
+    "Faziodigitogenitales Syndrom"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "24587627f883",
-      "title": "BBC-Reporter liess sich beide Augen entfernen - Nau.ch",
-      "published": "2026-12-22T03:10:58+00:00",
-      "summary": "BBC-Reporter liess sich beide Augen entfernen&nbsp;&nbsp;Nau.ch",
+      "id": "4996e96a6b87",
+      "title": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt - Exxpress",
+      "published": "2026-12-19T06:00:23+00:00",
+      "summary": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt&nbsp;&nbsp;Exxpress",
+      "sources": [
+        {
+          "name": "Exxpress",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2oyQ2lNVzVUNDZKNTdjajJzSlBZc0JaRzUyR1Q5T0RyVHNadkpqU1ZFMERvMkVtSDZlSXZIUFZMYWx2M2t1ZlNIZFhBM2VFWEpMTk5iUWdPOVY1UmRILVh0ejRPdDN6dDByMHpCXzJnLVRaNmx2OW1WM21JVS0tUjdxMm9HUXJSdDY4cVpB?oc=5"
+        }
+      ],
+      "query": "Chronische Polyarthritis"
+    },
+    {
+      "id": "b5fb2377a3b4",
+      "title": "Kreis Gütersloh kompakt: Gütersloh: Neues Suppenküchen-Konzept, Lebensrettung durch Ärzte und tierische Assistenz - Neue Westfälische",
+      "published": "2026-12-24T16:05:47+00:00",
+      "summary": "Kreis Gütersloh kompakt: Gütersloh: Neues Suppenküchen-Konzept, Lebensrettung durch Ärzte und tierische Assistenz&nbsp;&nbsp;Neue Westfälische",
+      "sources": [
+        {
+          "name": "Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMi1QU0IxWE5PbUJXMmJMX1VvYmMzOTNVamxRdTFOa0V0TlRianptVGg0VW8tMXBqT2FITS1vQy0zNndleG5uWnZjRTU2ZERmTmRiRDRiYlJpUEZ1OUxmcm5LV25LOEx3UFpmUDR3YldOdHNEX1pSQ09KM25Qa1ZxTjJZQTl5TS1DZzFDRHpoVk9NcWpJQ2Q4N09LUmg1Nk5Qd2JpSlJvcVc1aGVwX3NRNkVlTWgtckpVazJpQWJDSlRxazR0OUh0R3duV0xNZklTNTlYZjIyNWxuU2ZlR2hicGdnWGwxeTR5RURv?oc=5"
+        }
+      ],
+      "query": "Darmverschluss"
+    },
+    {
+      "id": "11a647e3594a",
+      "title": "Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen nimmt zu - Neue Westfälische",
+      "published": "2026-12-24T14:02:23+00:00",
+      "summary": "Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen nimmt zu&nbsp;&nbsp;Neue Westfälische",
+      "sources": [
+        {
+          "name": "Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUk1RUEJleFZpd0FyNmlRa0podzE1Vzdqa0ZoMjJtT0JRR3lpR09Fa3hGd29jNmx1cHFjXzdUYm42SlZob2hwY01PRFdvdXp2cml5djhYOHphLWotSm5sUFRQZkV6T2xSelB3SFYzODM5Z0dQWkpmWGhwMnI1S2ZrTERaMy1YYUZWNGdoLXhRMVlzYTBuTE9GeG82azZLQnZYb1VPaFJLNmVaVmxBZ0xTV0VnTXFzbTZ3UEdFMVZkNGp1Q2R6c1F4ekVmZ0V5ZWRKdkZQTFZQakFNaGc3UFVkU2doRTFDcWFqT0dkOWVNQW5Bbk5HR2JpallZakkwWm1SSzR3UEFqTE1GQQ?oc=5"
+        }
+      ],
+      "query": "Darmverschluss"
+    },
+    {
+      "id": "0a02878b1445",
+      "title": "Weihnachten mit Hund und Katze: Diese Gefahren lauern im Haus - TierWelt – Das Tier- und Naturmagazin",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "Weihnachten mit Hund und Katze: Diese Gefahren lauern im Haus&nbsp;&nbsp;TierWelt – Das Tier- und Naturmagazin",
+      "sources": [
+        {
+          "name": "TierWelt – Das Tier- und Naturmagazin",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUluMnNMVzFoQVFHOFdHQ2xacFNtWGN5Y3JlSV9zVmo1djZZanMxNGpsdUpoOWtLcTZJOXlVbWxZSFltN1M2NzctMlI2NGd5dmRQY2YxZ0IxdUozOFloc1d0MVVyMEZwQXZyWWNXZFN1c1dIZzV5U204U1ZBdk9rblo5M3J3UTFVRWpPN1lzekltLUI4Y29CVkdlaXlKR2R5?oc=5"
+        }
+      ],
+      "query": "Darmverschluss"
+    },
+    {
+      "id": "36dcb3a87a70",
+      "title": "„Mama, ich will nicht sterben“: Ärzte retten 24-jährigem Gütersloher das Leben - Neue Westfälische",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "„Mama, ich will nicht sterben“: Ärzte retten 24-jährigem Gütersloher das Leben&nbsp;&nbsp;Neue Westfälische",
+      "sources": [
+        {
+          "name": "Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY0VYaGI4Nk1HVVlSTnY4R1lTOUVhdjRpVWdQRGJhRlpKWTljZi1DVFUwSXk1MEtZVEJuZGQ4eWV4eWo1S1RrMUFaaUozd2hra3NJRjdhUEFSa29NNFdsUE9QLVI0YjRTTmtxV3VvUjVpVDI2RW9NMmN6WVZ0M2FJMS11NWpkSm9XWXdrVlBtSU1SaElldDNlaVpEM0wta0hDNF8tTzZ4OEdrMkd0WnVaLWxhVmRFeklVMEE2cXd2dlo5VEtEeUNLakpTR2o4MVNJZm1vdTl5RmhVZnM?oc=5"
+        }
+      ],
+      "query": "Darmverschluss"
+    },
+    {
+      "id": "1371f98006f7",
+      "title": "In aller Freundschaft (417) - MDR.de",
+      "published": "2026-12-20T15:12:05+00:00",
+      "summary": "In aller Freundschaft (417)&nbsp;&nbsp;MDR.de",
+      "sources": [
+        {
+          "name": "MDR.de",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcFR6cFpyMnE0MDRqY21LdjVobF9DRjgxU1hYUlpSVDdPazVhdWZ5V1RVaVN4VnNFc2NiZXlOUmwwZm9PUVNXY0Q0WTlPYjVCbm5aZTdqcnpXWWdHbjY3YQ?oc=5"
+        }
+      ],
+      "query": "Darmverschluss"
+    },
+    {
+      "id": "6ab57ca3c8db",
+      "title": "Mann nach schwerer Unterernährung infolge der Entfernung eines großen Teils seines Dünndarms gerettet. - Vietnam.vn",
+      "published": "2026-12-18T23:21:05+00:00",
+      "summary": "Mann nach schwerer Unterernährung infolge der Entfernung eines großen Teils seines Dünndarms gerettet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEg4MTJFenhaMUYtNUdjRy1uSWpZWXZWVVVhOENPSmRtSlhBemkxOWotLUl5ZE9HSkNMMEhDZHAtRkRRZGVtbEZtcDlNdnlUa1pJUE5DWWRpSm9jZ0VZWUhwQ1BTRGxxT2VSbk5mejA5b3JsMXhNd3dTYXFPM0lnc3ZkdzFXRlBHVGFDUjh3?oc=5"
+        }
+      ],
+      "query": "Darmverschluss"
+    },
+    {
+      "id": "c9e96df20507",
+      "title": "Ex-Mann bot Frau im Internet an - Mindestens 24 Jahre Haft - Nau.ch",
+      "published": "2026-12-21T16:49:08+00:00",
+      "summary": "Ex-Mann bot Frau im Internet an - Mindestens 24 Jahre Haft&nbsp;&nbsp;Nau.ch",
       "sources": [
         {
           "name": "Nau.ch",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3FFSlFJZTFkWTZna19Bb1REOWxfeXV0cnlTUkJMRVB6cnZKSWVHOTZGTkkzdnJYdDlxaWl1aVFnckIwUF9hMVRoTVlteG13SEY2Y04yLXhqN0VBTjFNZk45Z0l3TzZyTWxERjI2LWJzUzcwd2MteEl4TXl4N0dBRFl3eFpVUmtmQ0tJTnl3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSW9ZdmhtbnI4WmhidTNmX2hYSjlaTXEzVjR4eU1iWXc0WERGVS1SNWJSX181cV82SjdGRGJqMm9mNVcwWTd4cTNBMG1WQ1ZEdlNlc2dla1FmNmxkV1RRbGZkU2JGX2RmUUxQQ1FpSWZrLUJxelJkZGE0UFUxSGVEOGlOUHQ2NF9reU1vQnZoQmpHaUZDbmRVOXJRNXM?oc=5"
         }
       ],
-      "query": "Winkelblockglaukom"
+      "query": "Eileiterschwangerschaft"
     },
     {
-      "id": "e2ba9a52ae89",
-      "title": "Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung - SWR",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5"
-        }
-      ],
-      "query": "Zwangsstörung"
-    },
-    {
-      "id": "47c3eed6de74",
-      "title": "Nach Finns Tod: Amanda Seyfried adoptiert Hündin Belinda - Promiflash",
-      "published": "2026-12-22T08:48:00+00:00",
-      "summary": "Nach Finns Tod: Amanda Seyfried adoptiert Hündin Belinda&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXMxeEhIYnJjWm1pWWNEb0hvQmJMd2EwMlRUWm80VXBXb0V6ZjFvdW55ZWh6cDV3RGl2T21hLXZjLTBRbEs2T3pfZUxqXzMzR1pXSS1BeTJJTEJTbFYyNDI5R3VHaGVPc1hSR0xLVWUwX2NOLUcxSHczUkhiX2o4VWF5T0ZaTmRKRGVTX2l4anlJTEN1UTVZdlNEYkJYU3FsMWhiSTV3?oc=5"
-        }
-      ],
-      "query": "Zwangsstörung"
-    },
-    {
-      "id": "4ff8ef60bace",
-      "title": "Psychologische Soforthilfe: Debriefing kann schaden - Deutsches Ärzteblatt",
-      "published": "2026-12-20T15:47:51+00:00",
-      "summary": "Psychologische Soforthilfe: Debriefing kann schaden&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUlqX3lwUXRCbUtnR2dZRGh4ekUwVl9MdXVxZzAwNXVXZHo1X0R0RlZjb1J2MzItNVJscWsybjI4QmtoQ0xJOWVXdlB5MHV0eWxXcUMyQXgwc3BuN0VXeEJQb1ZNb3lpN2xpbTlCVnlYYXFNUHVtVUlaeXYwdVFJa3Uzb19rSVcwbkxVXzI5a05ob0JUVDhPSE01UW1aNUxvbDBNUXJlVnlTN1BhX3JFUzQtN1h3ZDlFbjVrQnFn?oc=5"
-        }
-      ],
-      "query": "Zwangsstörung"
-    },
-    {
-      "id": "3dd8c35a55c9",
-      "title": "Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris - FashionNetwork Deutschland",
-      "published": "2026-12-24T17:55:27+00:00",
-      "summary": "Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
-      "sources": [
-        {
-          "name": "FashionNetwork Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcktlNlJSYWU4Sllpb01xczJwTVJFZHZET0xqanZtRkFpeFNKcmQ3U19NX0NvT1ZkNXVQSFNFOU5Qa3NMRGQyNlJYWmxXVUhIMTZESUE1Y1ZIX1BnTjJTdzQ2SEdNTklKRzVOLS1IeUxhMVRFWWtpdw?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "77c5fd43dffe",
-      "title": "Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris - FashionNetwork Deutschland",
-      "published": "2026-12-22T00:09:19+00:00",
-      "summary": "Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
-      "sources": [
-        {
-          "name": "FashionNetwork Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBXzJHeVdMRV9UaHRmTW1ZX0xPU1VXMy1JN3dWOXpVcU5mM3FLRFBPalNkb3JOSmV0RU5BVGZTZWVMb2o2dDcwR3JHalJpeFJXZXd4WjRDb3N5RFM2TnZtMVRabVpFWWU3MFFsNlNtVU9MUjRoY2UzeA?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "efdcb38f8c79",
-      "title": "Paris Fashion Week: Das vorläufige Programm der Menswear-Schauen für Herbst/Winter 2027/28 - Sortir à Paris",
-      "published": "2026-12-21T15:14:00+00:00",
-      "summary": "Paris Fashion Week: Das vorläufige Programm der Menswear-Schauen für Herbst/Winter 2027/28&nbsp;&nbsp;Sortir à Paris",
-      "sources": [
-        {
-          "name": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNjN1LWxtQkVCOEtNaFhOb1JoSmJDQXRnYjI2NTU1akJraXY1Z0daUFY4U1ZFRGk0TWVpUGJqdXhFX1pVZFpTS1U5aE9KbGRVbmhzWE9ONmRydmFWMUZVQkdLMHgwUU94UGhtN0trNWVTZm1RVVF3NGlLdmZkdndUc0lWT1ZBaGlWV1NtU0tMUDBKdDVrSG8zbV9ISTRZU0xGTmpDY19zVElQMlZmdWdFQXd3bXRPd0ZMdHRIcFJVWWhpN3kyV2pMdDZibTA2WXoyNVlDU3pZR1AxYXg5NHdLRGM0RmVwRmFjMjU5RWJOZV9KN01HQTRBRDNldjNjYVFRQ0VNelBn?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "66ae768d2412",
-      "title": "Zulassung: Secukinumab für Jugendliche mit Acne inversa - Journalmed.de",
-      "published": "2026-12-21T13:18:18+00:00",
-      "summary": "Zulassung: Secukinumab für Jugendliche mit Acne inversa&nbsp;&nbsp;Journalmed.de",
-      "sources": [
-        {
-          "name": "Journalmed.de",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "f593a8d4ab68",
-      "title": "Das sind die größten Taschen-Trends für Herbst und Winter - GRAZIA Deutschland",
-      "published": "2026-12-20T07:00:04+00:00",
-      "summary": "Das sind die größten Taschen-Trends für Herbst und Winter&nbsp;&nbsp;GRAZIA Deutschland",
-      "sources": [
-        {
-          "name": "GRAZIA Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa25OOTNhaGV2aG5ndVRwbHhCZzRSTno3eGxSRmYxaTkwQklkaTJTSjZTb1hRRFdPclNZNUczcGtyQ0tBNnplQmpkS1c0OW5DVkpuVG0zUFNBSlY1cE1SMmFhZHFGRXQwa2VwQkZKU2FZOGxKUEMxbm41UWJ2UWUyU3ZvS0ZnTkVTeGkzN1pJdmI?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "f401f73de0b6",
-      "title": "Die Feiertage sollen besinnlich und frei von Sorgen sein, klar. Aber speichert euch trotzdem diese Notfallnummern ab - für alle Fälle. Die 112 ist nur für dringende Notfälle: Brände, schwere Verletzungen und lebensbedrohliche Situationen. - Instagram",
-      "published": "2026-12-24T08:34:04+00:00",
-      "summary": "Die Feiertage sollen besinnlich und frei von Sorgen sein, klar. Aber speichert euch trotzdem diese Notfallnummern ab - für alle Fälle. Die 112 ist nur für dringende Notfälle: Brände, schwere Verletzungen und lebensbedrohliche Situationen.&nbsp;&nbsp;Instagram",
-      "sources": [
-        {
-          "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HSHBqMTljQ1ZwaEpBZV9Mcm03MnhXUXkzbEhaZVllRjRTQzEwVldTWU9UYS00S3RsTjg0ZFNUcldaZmZvemxOSGtPbFh2MmlWekE?oc=5"
-        }
-      ],
-      "query": "allergischer Schock"
-    },
-    {
-      "id": "ea99e4b3f0a9",
-      "title": "Mückenstiche werden heftiger: Experten nennen überraschende Gründe - T-Online",
-      "published": "2026-12-22T11:02:00+00:00",
-      "summary": "Mückenstiche werden heftiger: Experten nennen überraschende Gründe&nbsp;&nbsp;T-Online",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSzNLT1Ryb1ZWN0dWTjU3bGE0TEgyWUdjcHVTMFlTaXVHNlJ5U20wRFIzQjI2V3RhdXFmOFRUZ1BFVkNQbEZkcHVyQ3k4RDVwZUpVcmNzdGx2YnRqZkkyLUtXdFpoWkJxVkpBTE1HR21fNVZ1QXJ4d1dyOGVscGhRblYtZnJVNHI1UkM1NzhzQ2VobUthRWVkdl93aFNycVF2SmNnSl9wSjhvMk1CWklZX1J1akE0NVBfNUpzQjl3aU5nOS0tdVdrbVRGeWl4VWJHVTBxbFJCTFJpMHFERE9xSFZn?oc=5"
-        }
-      ],
-      "query": "allergischer Schock"
-    },
-    {
-      "id": "b26915cac4c4",
-      "title": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken. - Vietnam.vn",
-      "published": "2026-12-21T02:50:13+00:00",
-      "summary": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTA4LXdVYzJDVllsVEZaSUw0NllVeHRiaXhPRngtQWhMdUV3dE5Cc2dGTldHRHIyZHlScmVySWY5TGkwV1Qyc0pSa3J0d0pGNE9fQXVJZUtJTnBVZFVIY19jc1BGRlpRNkZOMDdhMnhtWFp3U2FqaHA3LTlZdTZfOWNuRS1BdTZVNG9LTTRhU24?oc=5"
-        }
-      ],
-      "query": "anaphylaktischer Schock"
-    },
-    {
-      "id": "edccf5075966",
-      "title": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen? - Berliner Zeitung",
-      "published": "2026-12-23T20:26:42+00:00",
-      "summary": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen?&nbsp;&nbsp;Berliner Zeitung",
-      "sources": [
-        {
-          "name": "Berliner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1p1MXU2ZnpDQ1lhUFZlWmNlWU9iM1ZrejBoWDZWcEJNRW5aTXR5RkFLdzVKa2g0WGd4d01hUHh3Q0I5bjlGSkZqQ3BtYVd5SGVMQjhndUNtRGxfOXBRVnRKcl9oZDdqSmxSOXpxQTg3a1lBWVE2aUVXX3VTUlM5UDJ0X1JlTDNyQlFvenJqUmpRYzBadEQ1MkVoQ0FqbWFKMGE4WkpfNmtQQQ?oc=5"
-        }
-      ],
-      "query": "axiale Spondyloarthritis"
-    },
-    {
-      "id": "ea59f1f39767",
-      "title": "Verlaufskontrollen bei axialer Spondyloarthritis: Darauf kommt es an - Ärzte Zeitung",
-      "published": "2026-12-22T03:28:00+00:00",
-      "summary": "Verlaufskontrollen bei axialer Spondyloarthritis: Darauf kommt es an&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSEwwcFBRbUJrWURDZlUybVd3R215OHR5eXJhY1RaYll0YjVQRjV3MXlmQUd1WVdiNUNkVlpINmxqNkdOTzc2eDBadm5PREVoNEx3Y254eWg0LVlfd00wRy0wM0o1dkh2T2lmZi0zbDlJbXBwWW42U0Q2eUxUMWRJWE81aHludkVIY0VrX1UwZ2FaZ290dG14T0VoSk9EZDBmcEg4ZlgyejVSSkdpZkpiUUhXSFl6QUU?oc=5"
-        }
-      ],
-      "query": "axiale Spondyloarthritis"
-    },
-    {
-      "id": "7647c3af7dba",
-      "title": "Neues Leitungsteam der Selbsthilfegruppe - Fränkischer Tag",
-      "published": "2026-12-18T16:56:09+00:00",
-      "summary": "Neues Leitungsteam der Selbsthilfegruppe&nbsp;&nbsp;Fränkischer Tag",
-      "sources": [
-        {
-          "name": "Fränkischer Tag",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQW1Ydm1oSXNlVm5aeGdmeWlUZDV3cjZZMWJpbWt4b0F5QlZfYlNGQ3RZVjY1RGdaM1FuNXJfTUhNNVJ2dWQxZXpLQ3Qya2ZGak9pSVdvZG9PeDg4eDBNSjNmUXJ2eUNuR0dwTmVFa0hydDk0MnZ2MGsyNHM1aUtfSE9ieHNOS29rU2pRbmRYcEdUOG9zV0lBMWpDN240N0JuT2hsaVZQSGJMZ1RaWVJN?oc=5"
-        }
-      ],
-      "query": "axiale Spondyloarthritis"
-    },
-    {
-      "id": "a8bbdea2a96a",
-      "title": "Hepatitis B bekämpfen, bevor es zu spät ist. - Vietnam.vn",
-      "published": "2026-12-24T10:52:52+00:00",
-      "summary": "Hepatitis B bekämpfen, bevor es zu spät ist.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5"
-        }
-      ],
-      "query": "chronische Hepatitis B"
-    },
-    {
-      "id": "914d217484e2",
-      "title": "Viele Menschen benötigen eine Lebertransplantation, weil sie die Risiken einer Hepatitis B unterschätzen. - Vietnam.vn",
-      "published": "2026-12-19T08:36:12+00:00",
-      "summary": "Viele Menschen benötigen eine Lebertransplantation, weil sie die Risiken einer Hepatitis B unterschätzen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2NLbEl6T3NYVnNzS3JGVE1IWUxzMDhxaTVkX0xqX2JFSkxWVlV1c29zQmRkQVc1ekFtZ0pyMzNLUkJoWUVJUzkzQV9ZTzhvZzgwdndBRjZlNkszSGZOTEowOWkyYlM4NWZmUFRKRkQyVjlld1EtSXR3Qm9PZXBNMVJQUGQ?oc=5"
-        }
-      ],
-      "query": "chronische Hepatitis B"
-    },
-    {
-      "id": "829d869e4910",
-      "title": "Geruchsverlust: 48 Studien zeigen ein 2,06-fach höheres Risiko für Denkstörungen - AD HOC NEWS",
-      "published": "2026-12-23T09:03:25+00:00",
-      "summary": "Geruchsverlust: 48 Studien zeigen ein 2,06-fach höheres Risiko für Denkstörungen&nbsp;&nbsp;AD HOC NEWS",
+      "id": "1997085ae111",
+      "title": "Winchester: Mann erhält mindestens 24 Jahre Haft wegen Vergewaltigung - AD HOC NEWS",
+      "published": "2026-12-21T16:37:04+00:00",
+      "summary": "Winchester: Mann erhält mindestens 24 Jahre Haft wegen Vergewaltigung&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
           "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV0dFUzZxWmhIWWMyTlJqeTlvemJBWEtsUzFVVzB2Vk9MRWVleGw5UEt6MnJjVi1BTGtBb3ZwZUhXd0NlZEpRSnRhbVZPQTJmNGJKMW5ubHZwWnVjdHNtNW9sTWFfbUFpTkYxd29zZllTNVVjMVlWLWYtVm5hRGMyWmdsVWh6N1NVcy1ZS3pDOW1vb0pEdnlQQTVXckNFNENFMVctc0k2a3FOZFNhV0lsTnc0Tko3WkNGZXFBeVJqUnlDcnliX0ZpclgxVQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamNrdU9GUGxrLXdsSFFNam1EaTl5QkE3ZUJHMC0yTHF6Z01XcG5VWTRvelZUeDd1UEZ2UENPODNDX2ZPQ1phWGF4bllnWl9XYnRYVDRpVXFFbllfc2t1dXZidTZpTDlFclI1X01vVlpRbDQyajlkTlg5NF9BbU93YVJST0FuQU9XVkFDN2NjZEljNm5yMnRiSjJHeDlKbnBsV21GYnMtWGVZVldUQ1N2QnB1OEpOX2ttUkhkQXU4bEllanc?oc=5"
         }
       ],
-      "query": "chronische Nasennebenhöhlenentzündung"
+      "query": "Eileiterschwangerschaft"
     },
     {
-      "id": "b8f0de824b21",
-      "title": "Die frühzeitige Erkennung einer akuten Rhinosinusitis ist entscheidend, um eine Verwechslung mit einer gewöhnlichen Erkältung zu vermeiden. - Vietnam.vn",
-      "published": "2026-12-25T00:16:49+00:00",
-      "summary": "Die frühzeitige Erkennung einer akuten Rhinosinusitis ist entscheidend, um eine Verwechslung mit einer gewöhnlichen Erkältung zu vermeiden.&nbsp;&nbsp;Vietnam.vn",
+      "id": "32e3fc6a3706",
+      "title": "Herzogin Sophie spricht über Not-OP, die ihr das Leben rettete - STERN.de",
+      "published": "2026-12-19T17:49:00+00:00",
+      "summary": "Herzogin Sophie spricht über Not-OP, die ihr das Leben rettete&nbsp;&nbsp;STERN.de",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlRQOTBnWG9kZXY4RVNaYmNqT0dqNi1zMG9FY05qdlhTRnhIdGxReDFPTnFTbDN2UTViUVJCUmp6YWVZUFYyb0JGZGxNdU9MVjlDcmFDa1dMaGZoVlJBMkstTUF6S3Z5Z19kTlgwREx6NERodnMwUVpnNG5KY01lMk5sWDIxaU95X2h1dDNzZzVwd24tcGtVbXdpOA?oc=5"
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTZON1YyZEYyX2dSNXFRQzlwdDdURk1kTGpWTmtLbW52MG00WEJxVjhJYmIzRkMzM0t3OFNJS2FuYjhuQ1IwYjhMVjJ2OGlfWnJZQXViSkpCTFFxcFU3U1hob0NXbmtlZE9rZGkxS21VX051VmhHUzNtYU90dXgtUTNtOXFoRHJlN2lHeXlBbVlDRm8yVmZxdnJnRkpKSlBGaFFLTWJINndXMnY2VWd6Vl9IWkE?oc=5"
         }
       ],
-      "query": "chronische Rhinosinusitis"
+      "query": "Eileiterschwangerschaft"
     },
     {
-      "id": "cb6daeee9489",
-      "title": "Mehr Corona-Fälle: Varianten XFG und PJ.2.1 ziehen an - Apotheke Adhoc",
-      "published": "2026-12-23T10:24:00+00:00",
-      "summary": "Mehr Corona-Fälle: Varianten XFG und PJ.2.1 ziehen an&nbsp;&nbsp;Apotheke Adhoc",
+      "id": "6ec739c1c963",
+      "title": "Blutdruck 250/120: Ärzte öffnen blockierte Nierenarterie eines 21-Jährigen in Dubai - Periskopi",
+      "published": "2026-12-25T13:47:15+00:00",
+      "summary": "Blutdruck 250/120: Ärzte öffnen blockierte Nierenarterie eines 21-Jährigen in Dubai&nbsp;&nbsp;Periskopi",
       "sources": [
         {
-          "name": "Apotheke Adhoc",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVS1XSkJyNVpvS3hYSk5RRl9IakhoOXE0c0lZNGtLRE1tTURZSHlSRTB5MnZBOGx5MXpmX1lDLUZZOFlnMkxvcWJlRUdVQkZuT0d5aE9pcXRoYlRPQ1k1SXhMOGNJT3Z1TDVuWmtwUjFBdThfTnQyS0FuRnM2VDloU2JPMjdKUm00aHlNMFNpemdWb2QtQThoaWdtQTVScWhUblMtV01icXNyTkZDSkpJczVuU2o?oc=5"
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1hBald0ekNENWxOVEkwbmpPcWViWndtUXlUUXFMNnA0NFNfLXFiTjV1YXBlRGhyajJMQ1NZaERMSUVtZlc2cDlkbExBcTdQX2xCYlNoN2RhWVM0V3dZTklOUXJZaF96VjlpTVF1alFaaEY2bUdQdlhZaVZUcFA0UVNJYklvMDhmRUZLNFVBcXFzZ1hEYnpsWjZXQ2VwdHNVd0s2ZVNoOTY4dw?oc=5"
         }
       ],
-      "query": "chronische Rhinosinusitis"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "48bc559c0788",
-      "title": "Potenzmittel Viagra: Test Erfahrungen 2026 - View naHTu2EhF - NTNU",
-      "published": "2026-12-24T22:42:46+00:00",
-      "summary": "Potenzmittel Viagra: Test Erfahrungen 2026 - View naHTu2EhF&nbsp;&nbsp;NTNU",
+      "id": "02e9c1b674d5",
+      "title": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt - Mindener Tageblatt",
+      "published": "2026-12-23T13:15:09+00:00",
+      "summary": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt&nbsp;&nbsp;Mindener Tageblatt",
       "sources": [
         {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbHNSQ0VXU1ByN2ZlajRrUzFNZVo5dkk0N3BpTGRnSU9wMmtHNDNfclJRZFJ4Vy1GZHlvemdRSkI0M294UmwyN0FXa3JBV01YXzVfRWtZaFBJNmpIdnVLcGN3d3cwV1JtRGx4di1jZ2JQaU9CSHNhN3FyR01yVHVsRjNwR0VKNTFZX29LOGdBdzd4T3BGWmZ3?oc=5"
+          "name": "Mindener Tageblatt",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0hmeXJGWFNOaWpxbGgxWWNCT1NXdk5VRVN1Y3N6Xy1SbjZ2RmFLWXpxc0s0aEI2YUpZeEpuU1JUY01LZnBFRlZOaHBqWldQbjNXY2tHZlM3VGdRVGtXOUlhRWJFOV81UDV0ekRMSjR1Mmw4bmtid05LNFVXdW5XRVExWGlzbWVoMlNvQ0s4ZTNKOEJRcjgzZFJvU21pVHNENGFQdG1OcFZVdDF2YUdpUGZSZHlBUQ?oc=5"
         }
       ],
-      "query": "erectile dysfunction"
+      "query": "Ewing-Sarkom"
     },
     {
-      "id": "614fb990f7a7",
-      "title": "Masern in Basel: Drei Fälle, 73 Personen in Quarantäne - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-23T04:00:00+00:00",
-      "summary": "Masern in Basel: Drei Fälle, 73 Personen in Quarantäne&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
+      "id": "a7ec4c7f059c",
+      "title": "Pedro Cueto fährt trotz Beinamputation weiter im Gokart und träumt von Formel 1 - AD HOC NEWS",
+      "published": "2026-12-23T13:15:09+00:00",
+      "summary": "Pedro Cueto fährt trotz Beinamputation weiter im Gokart und träumt von Formel 1&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUGdnTDBxZ25tU01wTDF4dGxEV3F0V2JmdUY0aUdnRHZQQkdmSWJCMWJVSllJeGNmajRIWGZDeENkdVk3T0c0ZnoyVzVvcnozVTdNV1dpX1M4U19NODF0di1xOHBEa0w4TGZQblZtVlpwVEFQUHY0a3haTWFHOGJRa2JVWXZ5dy1GbE1sNEhibXZpZThrdy1BaGhVcTd6VEVDbXQxakRaeFJuRWV4YWNGWklkbFVVUjQ5SGZ2YmVLMzlrS3lFdUJqWFo3SVVyUVg0UFE?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ0NZVk41LWhKeEhBUVYtZjJiSDdCa2tWeTVDakZGX2ZrUldrNUV1MHVDdUlQblQtYlhXaHlUcjJ3dTg1bUlON0RjWE5zcmlfdkhLTUlBb3NnSTNSeFZXU3lOOUNQVHdlcUZicDJTdXRlOTFUZmYtUHFYNmNRNWl2Q0h6aUFid1JkUUJqWjZINm92Q3B2cUM4WXJfTFJBYlJ0aXd0YU9ZbkQ5Z2hMQXBHNXM4MC1tMENMbmk3VGVaOGhOekptTU9KOWJfNy12NTA?oc=5"
         }
       ],
-      "query": "exanthem"
+      "query": "Ewing-Sarkom"
+    },
+    {
+      "id": "11209175deac",
+      "title": "Pedro Cueto fährt nach Beinamputation wieder Gokart - AD HOC NEWS",
+      "published": "2026-12-23T08:44:04+00:00",
+      "summary": "Pedro Cueto fährt nach Beinamputation wieder Gokart&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaTh2R0JzWHJDQngtSURkYkFjMjNnVTVKM2VqcFdnbXN3c05TbmJuNC1qSU9vZTRQekxKZ3JtTkRKdG1TZEE3ZTYxWE5TbnNtUzZodEQ5cC15dlJHNTdFcFlSUDBYSmxQc0N4LVZkMWlaY2hCRjZYQjVHa2E2M0NQXzd2ZEdGWmpUZWhOLXRPSVBBdjd5QVhKSXJ0WHhHTER5NTRhcUZLZWo?oc=5"
+        }
+      ],
+      "query": "Ewing-Sarkom"
+    },
+    {
+      "id": "6aeaaa5a0d69",
+      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
+      "published": "2026-12-20T00:08:30+00:00",
+      "summary": "Weihnachtszauber mit Marcus Fahn im TV - Sendung&nbsp;&nbsp;TV Spielfilm",
+      "sources": [
+        {
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5"
+        }
+      ],
+      "query": "FAHN"
     }
   ]
 }
