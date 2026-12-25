@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "DELAMANID"
 predicted_indications: ["allergic urticaria"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Delamanid: vorhergesagte neue Indikation Allergische Urtikaria (allergic urticaria) (Evidenzstufe L5). Ursprüngliche Indikation: Tuberculosis, Multidrug-Resistant"
 ---
 
@@ -80,6 +80,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-delamanid-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Deltyba übernommen (EMA-Produktnummer EMEA/H/C/002552), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Deltyba ist zur Anwendung im Rahmen einer geeigneten Kombinationsbehandlung für multiresistente Lungentuberkulose (MDR-TB) bei Erwachsenen, Jugendlichen, Kindern und Kleinkindern mit einem Körpergewicht von mindestens 10 kg indiziert, wenn eine andere wirksame Behandlung aufgrund von Resistenzen oder aus Gründen der Verträglichkeit nicht zusammengestellt werden kann (siehe Abschnitte 4.2, 4.4 und 5.1).
+> Die offiziellen Richtlinien für die angemessene Anwendung von Antibiotika sind zu beachten.
+
+Quelle: [Deltyba — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/deltyba-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002552; Fachinformation aktualisiert am 24/11/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-delamanid-1 -->
+
 ## Sicherheitshinweise
 
 Zu Warnhinweisen, Gegenanzeigen und Wechselwirkungen liegen in den zusammengestellten Daten keine Angaben vor. Bitte die Fachinformation zur Sicherheit heranziehen.
@@ -100,11 +113,12 @@ Die Vorhersage beruht ausschließlich auf dem Modell (Evidenzstufe L5). Es gibt 
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL218650 (delamanid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL218650) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Deltyba als Zitat ergänzt | Belegten Abschnitt ergänzt | [Deltyba — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/deltyba-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

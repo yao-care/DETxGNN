@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Bedaquiline"
 predicted_indications: ["vulvovaginal candidiasis", "fascioliasis", "urea cycle disorder", "esophageal candidiasis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bedaquiline: vorhergesagte neue Indikation vulvovaginale Candidiasis (vulvovaginal candidiasis) (Evidenzstufe L5). Ursprüngliche Indikation: Tuberculosis, Multidrug-Resistant"
 ---
 
@@ -79,6 +79,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-bedaquiline-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Sirturo übernommen (EMA-Produktnummer EMEA/H/C/002614), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> SIRTURO wird bei erwachsenen und pädiatrischen Patienten (im Alter von 2 Jahren bis unter 18 Jahren und mit einem Körpergewicht von mindestens 7 kg) mit pulmonaler Tuberkulose (TB) infolge einer Infektion mit Mycobacterium tuberculosis mit Resistenz gegen mindestens Rifampicin und Isoniazid als Teil einer geeigneten Kombinationstherapie angewendet.
+> Die offiziellen Leitlinien für den angemessenen Gebrauch von antibakteriellen Wirkstoffen sind zu berücksichtigen.
+
+Quelle: [Sirturo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/sirturo-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002614; Fachinformation aktualisiert am 03/06/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-bedaquiline-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen** (100 Wechselwirkungen erfasst; Auswahl der Einträge mit Schweregrad „schwerwiegend“):
@@ -106,6 +119,19 @@ Für vulvovaginale Candidiasis gibt es weder klinische Studien noch Publikatione
 - Daten zum Wirkmechanismus
 - Auswertung der Fachinformation (Warnhinweise und Gegenanzeigen) für die Sicherheitsbewertung
 - Prüfung der Anwendungsweg-Kompatibilität (Darreichungsform und Applikationsweg)
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Sirturo als Zitat ergänzt | Belegten Abschnitt ergänzt | [Sirturo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/sirturo-epar-product-information_de.pdf) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

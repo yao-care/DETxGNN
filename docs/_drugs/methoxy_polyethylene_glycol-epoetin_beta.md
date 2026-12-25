@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 296
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Methoxy Polyethylene Glycol-Epoetin Beta: vorhergesagte neue Indikation Primäre Freisetzungsstörung der Thrombozyten (Evidenzstufe L5). Ursprüngliche Indikation: Anämie"
 monitor_inn: "METHOXY POLYETHYLENE GLYCOL-EPOETIN BETA"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease", "severe nonproliferative diabetic retinopathy", "heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
@@ -113,6 +113,19 @@ Zulassungsinhaber laut EMA-Daten: Roche Registration GmbH.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-methoxy_polyethylene_glycol-epoetin_beta-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Mircera übernommen (EMA-Produktnummer EMEA/H/C/000739), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Zur Behandlung der symptomatischen Anämie bei erwachsenen Patienten mit chronischer Nierenerkrankung (CKD) (siehe Abschnitt 5.1).
+> Zur Behandlung der symptomatischen Anämie bei pädiatrischen Patienten im Alter von 3 Monaten bis unter 18 Jahren mit chronischer Nierenerkrankung (CKD), die von einer anderen Erythropoese- stimulierenden Substanz (EPO) umgestellt werden, nachdem ihr Hämoglobinspiegel mit der vorherigen EPO stabilisiert wurde (siehe Abschnitt 5.1).
+
+Quelle: [Mircera — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/mircera-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000739; Fachinformation aktualisiert am 09/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-methoxy_polyethylene_glycol-epoetin_beta-1 -->
+
 ## Sicherheitsaspekte
 
 Zu Warnhinweisen und Gegenanzeigen liegen in den für diesen Bericht zusammengestellten Daten keine Angaben vor. Für Wechselwirkungen wurden keine Einträge gefunden. Bitte die Fachinformation zu Sicherheitsaspekten heranziehen.
@@ -152,6 +165,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Mircera (methoxy polyethylene glycol-epoetin beta) prescribing information, Vifor (International) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=22c56f2a-f73c-60e7-e054-00144ff88e88) |
 | 2026-12-01 | „Die einzige Zulassung (Roche) gültig; im Handel“ → Inhaber Roche Registration GmbH | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „…, Risiko spricht dagegen, und mit gültiger Zulassung im Handel“ → ohne Status | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Mircera als Zitat ergänzt | Belegten Abschnitt ergänzt | [Mircera — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/mircera-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

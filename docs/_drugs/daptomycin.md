@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 130
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Daptomycin: vorhergesagte neue Indikation Osteoarthritis (Evidenzstufe L5). Ursprüngliche Indikation: Grampositive bakterielle Infektionen, Bakteriämie…"
 monitor_inn: "DAPTOMYCIN"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "gout", "pseudoachondroplasia", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome"]
@@ -106,6 +106,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-daptomycin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Cubicin übernommen (EMA-Produktnummer EMEA/H/C/000637), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Cubicin ist für die Behandlung der folgenden Infektionen angezeigt (siehe Abschnitte 4.4 und 5.1).
+> - Erwachsene und pädiatrische Patienten (im Alter von 1 bis 17 Jahren) mit komplizierten Haut- und Weichteilinfektionen (complicated skin and soft-tissue infections, cSSTI).
+
+Quelle: [Cubicin — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/cubicin-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000637; Fachinformation aktualisiert am 07/11/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-daptomycin-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (PrimeKG, kein Packungsbeilagentext):** Myopathie, Muskelerkrankungen, Skelettmuskelerkrankungen, familiäre periodische Paralyse, Durchfallerkrankungen, Clostridium-difficile-Kolitis, perinatale nekrotisierende Enterokolitis, eosinophile Pneumonie, pulmonale Eosinophilie, periphere Neuropathie, Erkrankungen des peripheren Nervensystems.
@@ -157,6 +170,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Dapzura Rt (daptomycin) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb1283e1-35b8-425c-b338-d9ac0c7161f8) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Klärung der Marktverfügbarkeit: im Handel, 2 von 2 gültig“ → nur Klärung | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Cubicin als Zitat ergänzt | Belegten Abschnitt ergänzt | [Cubicin — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/cubicin-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

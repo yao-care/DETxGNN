@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00642
 monitor_inn: "Pemetrexed"
 predicted_indications: ["pleural adenomatoid tumor", "pericardium cancer", "iminoglycinuria"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Pemetrexed Disodium: vorhergesagte neue Indikation Adenomatoider Tumor der Pleura (pleural adenomatoid tumor) (Evidenzstufe L5). Ursprüngliche Indikation: Carcinoma, Non-Small-Cell Lung"
 ---
 
@@ -98,6 +98,19 @@ Pemetrexed ist in Deutschland im Handel. Von den vier erfassten Zulassungen sind
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-pemetrexed_disodium-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Alimta übernommen (EMA-Produktnummer EMEA/H/C/000564), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Malignes Pleuramesotheliom
+> ALIMTA in Kombination mit Cisplatin ist angezeigt zur Behandlung von chemonaiven Patienten mit inoperablem malignen Pleuramesotheliom.
+
+Quelle: [Alimta — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/alimta-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000564; Fachinformation aktualisiert am 18/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-pemetrexed_disodium-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -134,12 +147,13 @@ Die Vorhersage stützt sich ausschließlich auf einen hohen Modellwert (0,9999).
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Alimta als Zitat ergänzt | Belegten Abschnitt ergänzt | [Alimta — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/alimta-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "AVAPRITINIB"
 predicted_indications: ["axial spondylometaphyseal dysplasia", "bilateral parasagittal parieto-occipital polymicrogyria", "amyotrophic lateral sclerosis", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "amyotrohpic lateral sclerosis type 22", "lower motor neuron syndrome with late-adult onset", "lethal arthrogryposis-anterior horn cell disease syndrome", "monomelic amyotrophy", "Mills syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Avapritinib: vorhergesagte neue Indikation axiale spondylometaphysäre Dysplasie (axial spondylometaphyseal dysplasia) (Evidenzstufe L5). Ursprüngliche Indikation: Gastrointestinal Stromal Tumors"
 ---
 
@@ -80,6 +80,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-avapritinib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Ayvakyt übernommen (EMA-Produktnummer EMEA/H/C/005208), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Inoperabler oder metastasierter gastrointestinaler Stromatumor (GIST)
+> AYVAKYT ist als Monotherapie zur Behandlung erwachsener Patienten mit inoperablen oder metastasierten gastrointestinalen Stromatumoren (GIST), die die Thrombozyten-Wachstumsfaktor- Rezeptor-alpha (PDGFRA)-D842V-Mutation aufweisen, indiziert.
+
+Quelle: [Ayvakyt — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/ayvakyt-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005208; Fachinformation aktualisiert am 15/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-avapritinib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -116,11 +129,12 @@ Die Vorhersage stützt sich ausschließlich auf einen Modellwert, ohne klinische
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Ayvakit (avapritinib) prescribing information, Blueprint Medicines Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Ayvakyt als Zitat ergänzt | Belegten Abschnitt ergänzt | [Ayvakyt — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/ayvakyt-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

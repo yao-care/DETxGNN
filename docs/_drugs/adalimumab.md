@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ADALIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Adalimumab: vorhergesagte neue Indikation Hypermobilität des Steißbeins (hypermobility of coccyx) (Evidenzstufe L5). Ursprüngliche Indikation: Spondylitis, Ankylosing"
 ---
 
@@ -96,6 +96,19 @@ Laut den für diesen Bericht zusammengestellten Daten umfassen die erfassten Zul
 
 <!-- review:end de-lic-20261201s-adalimumab-1 -->
 
+<!-- review:begin de-lsmpc-20261225-adalimumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Amsparity übernommen (EMA-Produktnummer EMEA/H/C/004879), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Juvenile idiopathische Arthritis
+> Polyartikuläre juvenile idiopathische Arthritis
+
+Quelle: [Amsparity — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/amsparity-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004879; Fachinformation aktualisiert am 22/10/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-adalimumab-1 -->
+
 ## Sicherheitsaspekte
 
 Zu Warnhinweisen und Gegenanzeigen liegen keine Daten vor. Bitte die Fachinformation heranziehen.
@@ -132,6 +145,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
 | 2026-12-01 | „im Handel; alle erfassten Zulassungen gültig“ → Original und Biosimilars erfasst; Status in der Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Amsparity als Zitat ergänzt | Belegten Abschnitt ergänzt | [Amsparity — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/amsparity-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

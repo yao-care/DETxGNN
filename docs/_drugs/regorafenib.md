@@ -5,7 +5,7 @@ parent: Hohe Evidenz (L1-L2)
 nav_order: 388
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "REGORAFENIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "clear cell renal carcinoma", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal cell carcinoma associated with neuroblastoma", "unclassified renal cell carcinoma", "childhood kidney cell carcinoma", "vulva sarcoma"]
 description: "Regorafenib: vorhergesagte neue Indikation Liposarkom (liposarcoma) (Evidenzstufe L2). Ursprüngliche Indikation: Colorectal Neoplasms"
@@ -89,6 +89,21 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-regorafenib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Stivarga übernommen (EMA-Produktnummer EMEA/H/C/002573), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Stivarga ist angezeigt als Monotherapie zur Behandlung von erwachsenen Patienten mit:
+> - metastasiertem Kolorektalkarzinom (KRK), die zuvor mit verfügbaren Therapien behandelt wurden oder die für diese nicht geeignet sind. Diese Therapien umfassen Fluoropyrimidin-basierte Chemotherapie, eine Anti-VEGF-Therapie und eine Anti-EGFR-Therapie (siehe Abschnitt 5.1).
+> - nicht resezierbaren oder metastasierten gastrointestinalen Stromatumoren (GIST), die unter einer früheren Behandlung mit Imatinib und Sunitinib progredient waren oder diese nicht vertragen haben.
+> - hepatozellulärem Karzinom (HCC), die zuvor mit Sorafenib behandelt wurden.
+
+Quelle: [Stivarga — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/stivarga-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002573; Fachinformation aktualisiert am 24/03/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-regorafenib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -125,11 +140,12 @@ Das Evidenzniveau ist L2: Es liegen randomisierte, placebokontrollierte Phase-2-
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Stivarga als Zitat ergänzt | Belegten Abschnitt ergänzt | [Stivarga — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/stivarga-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Hohe Evidenz (L1-L2)
 nav_order: 310
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nepafenac: vorhergesagte neue Indikation Augenerkrankung (eye disease) (Evidenzstufe L1). Ursprüngliche Indikation: Postoperative Schmerzen"
 monitor_inn: "NEPAFENAC"
 predicted_indications: ["eye disease", "optic papillitis", "hypotrichosis simplex of the scalp", "seborrheic keratosis", "von Hippel anomaly", "congenital hypotrichosis milia", "mcpherson robertson cammarano syndrome", "lagophthalmos", "vulvar inverted follicular keratosis", "vitreous detachment"]
@@ -128,6 +128,19 @@ Hinweis: Zulassungsinhaber laut EMA-Daten: Novartis Europharm Limited.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-nepafenac-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Nevanac übernommen (EMA-Produktnummer EMEA/H/C/000818), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> NEVANAC 1 mg/ml wird angewendet bei Erwachsenen zur:
+> - Prophylaxe und Behandlung postoperativer Schmerz- und Entzündungszustände bei
+
+Quelle: [Nevanac — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/nevanac-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000818; Fachinformation aktualisiert am 23/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-nepafenac-1 -->
+
 ## Sicherheitsaspekte
 
 - **Mögliche Kontraindikationen (aus dem Wissensgraphen, kein Packungsbeilagentext):** rheumatoide Arthritis, Diabetes mellitus, diabetische Ketoazidose, Blutgerinnungsstörungen, Keratitis, Keratokonjunktivitis, trockenes Auge, Xerophthalmie, Hornhautulkus.
@@ -176,6 +189,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „zudem ist die deutsche bzw europäische Zulassung erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
 | 2026-12-01 | „Zulassung (Novartis) gültig; in Verkehr; 1 von 1“ → Inhaber Novartis Europharm Limited | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Nevanac als Zitat ergänzt | Belegten Abschnitt ergänzt | [Nevanac — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/nevanac-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

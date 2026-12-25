@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 237
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Inclisiran: vorhergesagte neue Indikation Kaliummangelerkrankung (potassium deficiency disease) (Evidenzstufe L5). Ursprüngliche Indikation: Hypercholesterinämie"
 monitor_inn: "INCLISIRAN"
 predicted_indications: ["potassium deficiency disease", "esophageal disease", "atypical coarctation of aorta", "migraine disorder", "non-syndromic esophageal malformation", "migraine with brainstem aura", "aortic malformation", "esophageal ulcer", "Raynaud disease"]
@@ -93,6 +93,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-inclisiran-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Leqvio übernommen (EMA-Produktnummer EMEA/H/C/005333), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Leqvio wird bei Erwachsenen mit primärer Hypercholesterinämie (heterozygot familiär und nicht- familiär) oder gemischter Dyslipidämie zusätzlich zu diätetischer Therapie und bei Kindern und Jugendlichen ab einem Alter von 12 Jahren mit heterozygoter familiärer Hypercholesterinämie (HeFH) angewendet:
+> • in Kombination mit einem Statin oder einem Statin mit anderen lipidsenkenden Therapien bei Patienten, die mit der maximal tolerierbaren Statin-Dosis die LDL-C-Ziele nicht erreichen, oder
+> • allein oder in Kombination mit anderen lipidsenkenden Therapien bei Patienten mit Statin- Intoleranz oder für welche ein Statin kontraindiziert ist.
+
+Quelle: [Leqvio — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/leqvio-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005333; Fachinformation aktualisiert am 18/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-inclisiran-1 -->
+
 ## Sicherheitshinweise
 
 Für Sicherheitsinformationen beachten Sie bitte die Packungsbeilage. Zu Wechselwirkungen wurden in den zusammengestellten Daten keine Einträge gefunden.
@@ -128,6 +142,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Die einzige Zulassung (Novartis Europharm Limited) ist als aufgehoben geführt“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
 | 2026-12-01 | „im Handel (1 gültige von 1), Sicherheitsdaten fehlen“ → nur „Sicherheitsdaten fehlen“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Leqvio als Zitat ergänzt | Belegten Abschnitt ergänzt | [Leqvio — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/leqvio-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "CEMIPLIMAB"
 predicted_indications: ["gallbladder adenosquamous carcinoma", "rectal cloacogenic carcinoma", "adenosquamous prostate carcinoma", "urethral verrucous carcinoma", "pancreatic adenosquamous carcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cemiplimab: vorhergesagte neue Indikation Adenosquamöses Gallenblasenkarzinom (gallbladder adenosquamous carcinoma) (Evidenzstufe L5). Ursprüngliche Indikation: Carcinoma, Squamous Cell"
 ---
 
@@ -86,6 +86,19 @@ Zulassungsinhaber laut EMA-Daten: Regeneron Ireland Designated Activity Company 
 
 <!-- review:end de-lic-20261201s-cemiplimab-1 -->
 
+<!-- review:begin de-lsmpc-20261225-cemiplimab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Libtayo übernommen (EMA-Produktnummer EMEA/H/C/004844), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Kutanes Plattenepithelkarzinom
+> LIBTAYO ist indiziert als Monotherapie zur Behandlung von erwachsenen Patienten mit metastasiertem oder lokal fortgeschrittenem kutanen Plattenepithelkarzinom (metastatic cutaneous squamous cell carcinoma, mCSCC, oder locally advanced cutaneous squamous cell carcinoma, laCSCC), die für eine kurative Operation oder kurative Strahlentherapie nicht in Betracht kommen.
+
+Quelle: [Libtayo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/libtayo-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004844; Fachinformation aktualisiert am 24/11/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-cemiplimab-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -138,6 +151,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Libtayo (cemiplimab-rwlc) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a) |
 | 2026-12-01 | „Zulassung gültig (Regeneron)“ → Inhaber Regeneron | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Libtayo als Zitat ergänzt | Belegten Abschnitt ergänzt | [Libtayo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/libtayo-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

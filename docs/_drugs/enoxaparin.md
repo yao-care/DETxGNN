@@ -6,7 +6,7 @@ nav_order: 169
 drugbank_id: DB01225
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Enoxaparin: vorhergesagte neue Indikation Thrombophilie durch Protein-C-Mangel, autosomal-rezessiv (Evidenzstufe L5). Ursprüngliche Indikation: Venöse Thromboembolie"
 monitor_inn: "Enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
@@ -101,6 +101,22 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-enoxaparin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Inhixa übernommen (EMA-Produktnummer EMEA/H/C/004264), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Inhixa wird angewendet bei Erwachsenen zur:
+> • Prophylaxe venöser thromboembolischer Erkrankungen bei chirurgischen Patienten mit mäßigem und hohem Risiko, insbesondere bei Patienten, die sich einer orthopädischen, allgemeinchirurgischen oder Tumoroperation unterziehen,
+> • Prophylaxe einer venösen thromboembolischen Erkrankung bei Patienten mit einer akuten Erkrankung (wie z.B. akutes Herzversagen, Ateminsuffizienz, schwerer Infektionen sowie rheumatischer Erkrankungen) und eingeschränkter Mobilität mit erhöhtem Risiko für eine venöse Thromboembolie,
+> • Therapie tiefer Venenthrombosen (TVT) und Lungenembolien (LE) unter Ausschluss einer Lungenembolie, die voraussichtlich einer Thrombolysetherapie oder Operation bedarf,
+> • Langzeitbehandlung tiefer Venenthrombosen (TVT) und Lungenembolien (LE) und
+
+Quelle: [Inhixa — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/inhixa-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004264; Fachinformation aktualisiert am 16/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-enoxaparin-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (TxGNN/PrimeKG, kein Packungsbeilagentext):** Leberversagen, hämatologische Erkrankungen, Thrombozytopenie, Osteoporose (einschließlich postmenopausaler Osteoporose), Blutgerinnungsstörungen, Hämophilie, Colitis ulcerosa, chronisch-entzündliche Darmerkrankungen, aktives Magengeschwür, Gallenwegserkrankungen, obstruktiver Ikterus, Arteriosklerosis obliterans, Antithrombin-III-Mangel, Netzhauterkrankungen, Retinitis, infektiöse Endokarditis (einschließlich subakuter bakterieller Endokarditis), diabetische Retinopathie, diabetische Katarakt, Heparin-induzierte Thrombozytopenie, hypertensive Retinopathie, intrakranielle und intrazerebrale Blutung, Plazentalösung, Thrombasthenie Glanzmann, qualitative Thrombozytenfunktionsstörungen.
@@ -143,6 +159,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Zudem ist die einzige erfasste Zulassung in eutschland erloschen, und d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Inhixa als Zitat ergänzt | Belegten Abschnitt ergänzt | [Inhixa — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/inhixa-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

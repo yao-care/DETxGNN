@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "EFAVIRENZ"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Efavirenz: vorhergesagte neue Indikation Simian-Immundefizienzvirus-Infektion (simian immunodeficiency virus infection) (Evidenzstufe L5). Ursprüngliche Indikation: HIV Infections"
 ---
 
@@ -101,6 +101,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- review:end de-lic-20261201s-efavirenz-1 -->
 
+<!-- review:begin de-lsmpc-20261225-efavirenz-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Efavirenz Teva übernommen (EMA-Produktnummer EMEA/H/C/002352), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Efavirenz ist zur antiviralen Kombinationsbehandlung von humanem Immundefizienz-Virus Typ 1 (HIV-1)-infizierten Erwachsenen, Jugendlichen und Kindern ab 3 Jahre angezeigt.
+> Efavirenz wurde bei Patienten mit fortgeschrittener HIV-Erkrankung, das heißt bei Patienten mit CD4-Zahlen von &lt; 50 Zellen/mm3 oder nach Versagen von Schemata, die einen Proteaseinhibitor (PI) enthalten, nicht ausreichend untersucht. Eine Kreuzresistenz von Efavirenz mit PIs wurde nicht dokumentiert. Gegenwärtig liegen keine ausreichenden Daten über die Wirksamkeit der sich anschließenden Anwendung einer auf PI-basierenden Kombinationstherapie nach Versagen der Efavirenz enthaltenden Schemata vor.
+
+Quelle: [Efavirenz Teva — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/efavirenz-teva-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002352; Fachinformation aktualisiert am 03/03/2023; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-efavirenz-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: Unter 100 erfassten Wechselwirkungen ist als schwerwiegend (Major) u. a. **Dolasetron** eingestuft. Mäßige Wechselwirkungen bestehen u. a. mit Acarbose, Famotidin, Rabeprazol, Hydrocortison, Pioglitazon, Loperamid, Bupropion, Aprepitant, Dexamethason, Clarithromycin und Minocyclin.
@@ -130,6 +143,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
 | 2026-12-01 | „Marktstatus: Im Handel; Angaben werden ergänzt“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Efavirenz Teva als Zitat ergänzt | Belegten Abschnitt ergänzt | [Efavirenz Teva — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/efavirenz-teva-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

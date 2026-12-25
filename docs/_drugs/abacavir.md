@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ABACAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Abacavir: vorhergesagte neue Indikation Felines erworbenes Immundefizienz-Syndrom (feline acquired immunodeficiency syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: HIV Infections"
 ---
 
@@ -83,6 +83,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-abacavir-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Ziagen übernommen (EMA-Produktnummer EMEA/H/C/000252), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Ziagen ist angezeigt in der antiretroviralen Kombinationstherapie zur Behandlung von Infektionen mit dem humanen Immundefizienz-Virus (HIV) bei Erwachsenen, Jugendlichen und Kindern (siehe Abschnitte 4.4 und 5.1).
+> Der Wirksamkeitsnachweis von Ziagen basiert hauptsächlich auf Ergebnissen von Studien mit zweimal täglicher Verabreichung, die bei nicht vorbehandelten erwachsenen Patienten in Form einer Kombinationstherapie durchgeführt wurden (siehe Abschnitt 5.1).
+
+Quelle: [Ziagen — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/ziagen-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000252; Fachinformation aktualisiert am 19/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-abacavir-1 -->
+
 ## Sicherheitsaspekte
 
 - **Mögliche Kontraindikationen bzw. Risikokonstellationen (aus Modelldaten, nicht aus Fachinformationstext):** Leberversagen, Lebererkrankungen, Nierenerkrankung, Pankreatitis, Neutropenie, Agranulozytose, Anämie, Laktatazidose, Myopathie und Myositis, Hypertriglyceridämie, Fettlebererkrankung.
@@ -108,11 +121,12 @@ Die Vorhersage stützt sich allein auf ein Modell und eine indirekte präklinisc
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Ziagen als Zitat ergänzt | Belegten Abschnitt ergänzt | [Ziagen — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/ziagen-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

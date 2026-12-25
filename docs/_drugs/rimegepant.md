@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 401
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RIMEGEPANT"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis", "heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
 description: "Rimegepant: vorhergesagte neue Indikation Atrophoderma vermiculata (Evidenzstufe L5). Ursprüngliche Indikation: Migraine Disorders"
@@ -103,6 +103,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-rimegepant-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Vydura übernommen (EMA-Produktnummer EMEA/H/C/005725), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> VYDURA wird angewendet zur
+> • Akuttherapie der Migräne mit oder ohne Aura bei Erwachsenen.
+
+Quelle: [Vydura — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/vydura-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005725; Fachinformation aktualisiert am 22/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-rimegepant-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** Insgesamt wurden 57 Wechselwirkungen erfasst. Als **schwerwiegend (Major)** eingestuft sind unter anderem Dexamethason, Lumacaftor und Apalutamid. Als **moderat** eingestuft sind unter anderem Aprepitant, Clarithromycin, Rolapitant, Sulfasalazin, Cobicistat, Eltrombopag, Ivacaftor, Chloramphenicol, Erythromycin, Fluconazol, Ketoconazol und Tacrolimus.
@@ -140,6 +153,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „europäische Zulassung ist nur noch als erloschen erfasst“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Vydura als Zitat ergänzt | Belegten Abschnitt ergänzt | [Vydura — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/vydura-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

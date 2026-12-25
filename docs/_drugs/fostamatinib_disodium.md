@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB12010
 monitor_inn: "Fostamatinib"
 predicted_indications: ["autosomal thrombocytopenia with normal platelets", "non-syndromic esophageal malformation"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Fostamatinib Disodium: vorhergesagte neue Indikation Autosomale Thrombozytopenie mit normalen Thrombozyten (autosomal thrombocytopenia with normal platelets) (Evidenzstufe L5)."
 ---
 
@@ -80,6 +80,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-fostamatinib_disodium-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Tavlesse übernommen (EMA-Produktnummer EMEA/H/C/005012), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> TAVLESSE wird angewendet zur Behandlung der chronischen Immunthrombozytopenie (ITP) bei erwachsenen Patienten, die gegenüber anderen Behandlungsarten therapieresistent sind (siehe Abschnitt 5.1).
+
+Quelle: [Tavlesse — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tavlesse-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005012; Fachinformation aktualisiert am 02/12/2024; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-fostamatinib_disodium-1 -->
+
 ## Sicherheitsaspekte
 
 Sicherheitsinformationen entnehmen Sie bitte der Packungsbeilage. Für Fostamatinib sind in der Praxis unter anderem Bluthochdruck, Durchfall, Lebertoxizität und Neutropenie zu beachten; in einem pädiatrischen oder entwicklungsbezogenen Kontext würde dies zusätzliche Sicherheitsbedenken aufwerfen.
@@ -101,12 +113,13 @@ Die Vorhersage stützt sich allein auf das Modell (Evidenzstufe L5), ohne klinis
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tavalisse (fostamatinib) prescribing information, Rigel Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c) |
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tavalisse (fostamatinib) prescribing information, Rigel Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Tavlesse als Zitat ergänzt | Belegten Abschnitt ergänzt | [Tavlesse — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tavlesse-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 415
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RUFINAMIDE"
 predicted_indications: ["perioral myoclonia with absences"]
 description: "Rufinamide: vorhergesagte neue Indikation Perioral myoclonia with absences (Evidenzstufe L5). Ursprüngliche Indikation: Epilepsy"
@@ -100,6 +100,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-rufinamide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Inovelon übernommen (EMA-Produktnummer EMEA/H/C/000660), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Inovelon ist angezeigt als Zusatztherapie zur Behandlung von Anfällen beim
+> Lennox-Gastaut-Syndrom (LGS) für Patienten ab einem Jahr.
+
+Quelle: [Inovelon — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/inovelon-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000660; Fachinformation aktualisiert am 15/04/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-rufinamide-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen aus dem Wissensgraphen** (TxGNN/PrimeKG, nicht aus dem Beipackzettel): Leberversagen, Angststörung, neurotische Störung, dysthyme Störung, Lebererkrankung, Gallenblasenerkrankung, Leukopenie.
@@ -132,6 +145,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Banzel (rufinamide) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a3fa925-1abd-458a-bd57-4ae780a1ef2d) |
 | 2026-12-01 | „Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Inovelon als Zitat ergänzt | Belegten Abschnitt ergänzt | [Inovelon — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/inovelon-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

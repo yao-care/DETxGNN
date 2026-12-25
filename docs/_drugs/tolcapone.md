@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 471
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tolcapone: vorhergesagte neue Indikation Rasmussen-Enzephalitis (subakute Rasmussen-Enzephalitis) (Evidenzstufe L5). Ursprüngliche Indikation: Morbus Parkinson"
 monitor_inn: "TOLCAPONE"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration", "transaldolase deficiency", "fructose-1,6-bisphosphatase deficiency", "Lewy body dementia", "X-linked intellectual disability-ataxia-apraxia syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "X-linked intellectual disability-cerebellar hypoplasia syndrome", "paralysis agitans, juvenile, of Hunt"]
@@ -100,6 +100,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-tolcapone-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Tasmar übernommen (EMA-Produktnummer EMEA/H/C/000132), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Tasmar wird in Kombination mit Levodopa/Benserazid oder Levodopa/Carbidopa bei Patienten mit idiopathischem Morbus Parkinson, der auf Levodopa anspricht, und Fluktuationen in der Beweglichkeit zeigt, angewendet, die auf andere Catechol-O-Methyltransferase COMT-Inhibitoren nicht ansprechen bzw. diese nicht vertragen (siehe Abschnitt 5.1). Aufgrund des Risikos möglicherweise letaler, akuter Leberschäden darf Tasmar nicht als eine Zusatztherapie erster Wahl zu Levodopa/Benserazid oder Levodopa/Carbidopa betrachtet werden (siehe Abschnitte 4.4 und 4.8).
+
+Quelle: [Tasmar — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tasmar-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000132; Fachinformation aktualisiert am 10/09/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-tolcapone-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (keine Angaben aus dem Beipackzettel):** Im TxGNN-Wissensgraphen (PrimeKG) sind folgende Erkrankungen als Kontraindikationen verzeichnet: Lebererkrankung, Gallenblasenerkrankung, Melanom, hypotensive Störung, Rhabdomyolyse, noduläre Fasziitis, Spätdyskinesie sowie linguo-fazio-bukkale Dyskinesie.
@@ -141,6 +153,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „mit gültiger Zulassung im Handel, Lebertoxizität erhöht Anforderungen“ → nur Lebertoxizität | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Tasmar als Zitat ergänzt | Belegten Abschnitt ergänzt | [Tasmar — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tasmar-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

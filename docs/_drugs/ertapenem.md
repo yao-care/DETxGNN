@@ -6,7 +6,7 @@ nav_order: 179
 drugbank_id: DB00303
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ertapenem"
 predicted_indications: ["bacterial arthritis"]
 description: "Ertapenem: vorhergesagte neue Indikation Bakterielle Arthritis (bacterial arthritis) (Evidenzstufe L5). Ursprüngliche Indikation: Community-Acquired Infections"
@@ -115,6 +115,23 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ertapenem-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Invanz übernommen (EMA-Produktnummer EMEA/H/C/000389), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Behandlung
+> INVANZ ist indiziert bei Kindern und Jugendlichen (im Alter von 3 Monaten bis 17 Jahren) und bei Erwachsenen zur Behandlung folgender Infektionen, wenn diese durch sicher oder wahrscheinlich Ertapenem-empfindliche Bakterien verursacht sind und eine parenterale Therapie erfordern (siehe Abschnitte 4.4 und 5.1):
+> • Intraabdominelle Infektionen
+> • Ambulant erworbene Pneumonie
+> • Akute gynäkologische Infektionen
+> • Infektionen der Haut und Weichteile beim diabetischen Fuß (siehe Abschnitt 4.4).
+
+Quelle: [Invanz — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/invanz-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000389; Fachinformation aktualisiert am 21/11/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ertapenem-1 -->
+
 ## Sicherheitsaspekte
 
 **Kontraindikationen aus der Wissensgraph-Analyse** (aus dem TxGNN-Wissensgraphen PrimeKG, nicht aus der Fachinformation):
@@ -173,6 +190,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Zudem sind die Zulassungen in eutschland erloschen, und d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | "Detaillierte Mechanismusdaten aus einer Arzneimitteldatenbank liegen für diesen Bericht nicht vor. Die Beschreibung stützt sich auf das bekannte Wirkprinzip der Carbapeneme" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Invanz (ertapenem sodium) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22) |
 | 2026-12-01 | „Klärung …, da 2 von 2 gültig und im Handel“ → nur „Klärung der Darreichungsform und Verfügbarkeit“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Invanz als Zitat ergänzt | Belegten Abschnitt ergänzt | [Invanz — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/invanz-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "BENRALIZUMAB"
 predicted_indications: ["thrombocytopenia due to immune destruction", "dermatitis", "acne keloid", "neonatal dermatomyositis", "amyopathic dermatomyositis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Benralizumab: vorhergesagte neue Indikation Thrombozytopenie durch Immunzerstörung (thrombocytopenia due to immune destruction) (Evidenzstufe L5). Ursprüngliche Indikation: Asthma"
 ---
 
@@ -78,6 +78,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-benralizumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Fasenra übernommen (EMA-Produktnummer EMEA/H/C/004433), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Asthma
+> Fasenra ist angezeigt als Add-on-Erhaltungstherapie bei erwachsenen Patienten mit schwerem eosinophilem Asthma, das trotz hochdosierter inhalativer Corticosteroide plus lang wirksamer Beta-Agonisten unzureichend kontrolliert ist (siehe Abschnitt 5.1).
+
+Quelle: [Fasenra — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/fasenra-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004433; Fachinformation aktualisiert am 19/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-benralizumab-1 -->
+
 ## Sicherheitshinweise
 
 **Wechselwirkungen:** Die Abfrage ergab einen pharmakologischen Eintrag, nämlich die Zielstruktur Interleukin-5-Rezeptor α (IL5RA), an die Benralizumab bindet. Es handelt sich dabei nicht um eine klassische Arzneimittelwechselwirkung mit Schweregrad.
@@ -101,11 +114,12 @@ Die Vorhersage stützt sich ausschließlich auf das Modell. Es gibt weder Studie
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Fasenra (benralizumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Fasenra als Zitat ergänzt | Belegten Abschnitt ergänzt | [Fasenra — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/fasenra-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

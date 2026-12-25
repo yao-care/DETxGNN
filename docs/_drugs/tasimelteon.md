@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 444
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TASIMELTEON"
 predicted_indications: ["bilateral parasagittal parieto-occipital polymicrogyria", "insomnia (disease)", "amyotrophic lateral sclerosis", "endogenous depression", "axial spondylometaphyseal dysplasia", "monomelic amyotrophy", "lower motor neuron syndrome with late-adult onset", "Mills syndrome", "amyotrohpic lateral sclerosis type 22"]
 description: "Tasimelteon: vorhergesagte neue Indikation Bilateral parasagittal parieto-occipital polymicrogyria (Evidenzstufe L5). Ursprüngliche Indikation: Sleep Disorders, Circadian Rhythm"
@@ -103,6 +103,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-tasimelteon-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Hetlioz übernommen (EMA-Produktnummer EMEA/H/C/003870), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> HETLIOZ wird angewendet bei völlig blinden Erwachsenen zur Behandlung des Nicht-24-Stunden-Schlaf- Wach-Syndroms (Non-24)..
+
+Quelle: [Hetlioz — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/hetlioz-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/003870; Fachinformation aktualisiert am 04/12/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-tasimelteon-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** Insgesamt wurden 99 Wechselwirkungen erfasst. Als **schwerwiegend (Major)** eingestuft sind u. a. **Morphin** und **liposomales Morphin**. Als **moderat** eingestuft sind u. a. Aprepitant, Omeprazol, Dexamethason, Cimetidin, Clarithromycin, Difenoxin, Diphenoxylat, Dronabinol, Obeticholsäure, Nabilon, Metoclopramid, Metreleptin, Miconazol, Clotrimazol, Opium, Sibutramin, Troglitazon und Ethanol.
@@ -142,6 +154,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Zudem ist die einzige deutsche/EU-Zulassung erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Hetlioz (tasimelteon) prescribing information, Vanda Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ca4a9b63-708e-49e9-8f9b-010625443b90) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Hetlioz als Zitat ergänzt | Belegten Abschnitt ergänzt | [Hetlioz — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/hetlioz-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

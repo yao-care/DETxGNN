@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "LOMITAPIDE"
 predicted_indications: ["marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets", "dense granule disease", "transient neonatal thrombocytopenia", "thrombocytopenia", "primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "platelet storage pool deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lomitapide: vorhergesagte neue Indikation Marcothrombozytopenie mit Mitralklappeninsuffizienz (marcothrombocytopenia with mitral valve insufficiency) (Evidenzstufe L5). Ursprüngliche Indikation: Hype…"
 ---
 
@@ -80,6 +80,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-lomitapide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Lojuxta übernommen (EMA-Produktnummer EMEA/H/C/002578), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Lojuxta wird begleitend zu einer fettarmen Diät und anderen lipidsenkenden Arzneimitteln mit oder ohne Low-Density-Lipoprotein-Apherese (LDL-Apherese) angewendet zur Behandlung von erwachsenen und pädiatrischen Patienten ab einem Alter von 5 Jahren mit homozygoter familiärer Hypercholesterinämie (HoFH).
+> Die Diagnose HoFH sollte, wenn möglich, genetisch bestätigt werden. Andere Formen primärer Hyperlipoproteinämien sowie sekundäre Ursachen von Hypercholesterinämien (z. B. nephrotisches Syndrom oder Hypothyreose) müssen ausgeschlossen werden.
+
+Quelle: [Lojuxta — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/lojuxta-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002578; Fachinformation aktualisiert am 25/06/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-lomitapide-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: Im Datenbestand sind 100 Wechselwirkungen verzeichnet. Als schwerwiegend (Major) eingestuft sind unter anderem Acarbose, Doxycyclin, Pioglitazon, Bupropion, Aprepitant, Tetracyclin, Chenodesoxycholsäure, Clarithromycin, Minocyclin, Naltrexon, Oxandrolon und Oxymetholon. Als mäßig (Moderate) eingestuft sind unter anderem Ranitidin, Loperamid, Budesonid, Cimetidin, Saxagliptin, Eliglustat und Linagliptin.
@@ -103,11 +116,12 @@ Die Vorhersage beruht ausschließlich auf einem Modellwert, ohne klinische Studi
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Juxtapid (lomitapide mesylate) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Lojuxta als Zitat ergänzt | Belegten Abschnitt ergänzt | [Lojuxta — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/lojuxta-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

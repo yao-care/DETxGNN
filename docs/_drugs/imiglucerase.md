@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 234
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IMIGLUCERASE"
 predicted_indications: ["Hurler syndrome", "Scheie syndrome", "benign neoplasm of adrenal gland", "autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease"]
 description: "Imiglucerase: vorhergesagte neue Indikation Hurler-Syndrom (Hurler syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: Gaucher Disease"
@@ -102,6 +102,23 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-imiglucerase-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Cerezyme übernommen (EMA-Produktnummer EMEA/H/C/000157), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Cerezyme (Imiglucerase) ist für die langfristige Enzymsubstitutionstherapie bei Patienten mit bestätigter Diagnose der nicht neuronopathischen (Typ 1) oder der chronisch neuronopathischen (Typ 3) Gaucher-Krankheit mit klinisch signifikanten nicht neurologischen Manifestationen der Krankheit bestimmt.
+> Die nicht neurologischen Manifestationen der Gaucher-Krankheit umfassen eines oder mehrere der folgenden Symptome:
+> • Anämie nach Ausschluss anderer Ursachen, z. B. Eisenmangel
+> • Thrombozytopenie
+> • Knochenerkrankung nach Ausschluss anderer Ursachen, z. B. Vitamin-D-Mangel
+> • Hepatomegalie oder Splenomegalie
+
+Quelle: [Cerezyme — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/cerezyme-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000157; Fachinformation aktualisiert am 16/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-imiglucerase-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: Miglustat (Schweregrad: mittel; Quelle: DDInter).
@@ -138,6 +155,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Die Zulassung in Deutschland ist erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Cerezyme als Zitat ergänzt | Belegten Abschnitt ergänzt | [Cerezyme — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/cerezyme-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

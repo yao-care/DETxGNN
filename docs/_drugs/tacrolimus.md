@@ -6,7 +6,7 @@ nav_order: 440
 drugbank_id: DB00864
 evidence_level: L1
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TACROLIMUS"
 predicted_indications: ["seborrheic dermatitis", "parapsoriasis"]
 description: "Tacrolimus: vorhergesagte neue Indikation Seborrheic dermatitis (Evidenzstufe L1). Ursprüngliche Indikation: Graft Rejection"
@@ -121,6 +121,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-tacrolimus-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Advagraf übernommen (EMA-Produktnummer EMEA/H/C/000712), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Prophylaxe der Transplantatabstoßung bei erwachsenen Nieren- oder Lebertransplantatempfängern.
+> Behandlung der Transplantatabstoßung, die sich gegenüber anderen Immunsuppressiva als therapieresistent erweist, bei erwachsenen Patienten.
+
+Quelle: [Advagraf — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/advagraf-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000712; Fachinformation aktualisiert am 10/11/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-tacrolimus-1 -->
+
 ## Sicherheitsaspekte
 
 - **Wechselwirkungen:** In den Daten sind 100 Wechselwirkungen verzeichnet. Als **schwerwiegend (Major)** eingestuft sind u. a. Amphotericin B (auch als Lipidkomplex), Loperamid, Mesalazin, Omeprazol und Balsalazid. Als **mäßig (Moderate)** eingestuft sind u. a. Acarbose, Famotidin, Rabeprazol, Hydrocortison, Dexamethason, Betamethason, Budesonid, Triamcinolon, Metformin, Pioglitazon, Aprepitant und Metronidazol.
@@ -166,6 +179,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-12-01 | „Alle fünf gültig; im Handel“ → EU-Zentralzulassungen; Status in der Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Advagraf als Zitat ergänzt | Belegten Abschnitt ergänzt | [Advagraf — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/advagraf-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

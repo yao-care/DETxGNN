@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 151
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dronedarone: vorhergesagte neue Indikation Schlaganfall (stroke disorder) (Evidenzstufe L4). Ursprüngliche Indikation: Vorhofflimmern"
 monitor_inn: "DRONEDARONE"
 predicted_indications: ["stroke disorder", "ABri amyloidosis", "cerebrovascular disorder", "brain stem infarction", "sick sinus syndrome 2, autosomal dominant", "duodenal obstruction", "cerebral artery occlusion", "sarcoglycanopathy", "Wildervanck syndrome"]
@@ -113,6 +113,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-dronedarone-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Multaq übernommen (EMA-Produktnummer EMEA/H/C/001043), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> MULTAQ ist angezeigt zum Erhalt des Sinusrhythmus nach einer erfolgreichen Kardioversion bei erwachsenen, klinisch stabilen Patienten mit paroxysmalem oder persistierendem Vorhofflimmern (VHF). Aufgrund des Sicherheitsprofils (siehe Abschnitte 4.3 und 4.4) sollte MULTAQ nur verschrieben werden, nachdem alternative Behandlungsoptionen in Erwägung gezogen wurden.
+
+Quelle: [Multaq — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/multaq-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/001043; Fachinformation aktualisiert am 31/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-dronedarone-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph** (aus den Beziehungen im TxGNN-Wissensgraphen, nicht aus der Fachinformation): Long-QT-Syndrom (auch familiär), Torsade de pointes, Leberversagen, Kaliummangel, AV-Block, Sick-Sinus-Syndrom (auch familiär).
@@ -164,6 +176,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „(gelöschte Zulassung)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Multaq als Zitat ergänzt | Belegten Abschnitt ergänzt | [Multaq — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/multaq-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

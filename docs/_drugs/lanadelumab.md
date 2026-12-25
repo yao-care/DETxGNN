@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 257
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LANADELUMAB"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "pancreatitis", "pseudo-von Willebrand disease", "primary release disorder of platelets", "immune-mediated necrotizing myopathy", "Glanzmann thrombasthenia", "antisynthetase syndrome", "focal myositis", "Scott syndrome"]
 description: "Lanadelumab: vorhergesagte neue Indikation Serpinopathie mit toxischer Serpin-Polymerisation (serpinopathy with toxic serpin polymerization) (Evidenzstufe L5)."
@@ -80,6 +80,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-lanadelumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Takhzyro übernommen (EMA-Produktnummer EMEA/H/C/004806), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> TAKHZYRO wird bei Patienten ab 2 Jahren zur routinemäßigen Prophylaxe von wiederkehrenden Attacken des hereditären Angioödems (HAE) angewendet.
+
+Quelle: [Takhzyro — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/takhzyro-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004806; Fachinformation aktualisiert am 10/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-lanadelumab-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** Die Abfrage ergab einen pharmakologischen Eintrag, nämlich die Zielstruktur Kallikrein B1 (KLKB1). Dies ist die erwünschte Zielbindung und keine klinische Wechselwirkung mit einem anderen Arzneimittel.
@@ -110,6 +122,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „Der aktuelle deutsche Zulassungsstatus ist „nur erloschen““ | Nach Neuerstellung des Berichts nicht mehr vorhanden (2026-11-12: der Bericht wurde im November 2026 neu erstellt und enthält diese Aussage nicht mehr; vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Takhzyro (lanadelumab-flyo) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Takhzyro als Zitat ergänzt | Belegten Abschnitt ergänzt | [Takhzyro — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/takhzyro-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

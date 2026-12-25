@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 205
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Galcanezumab: vorhergesagte neue Indikation Heparin-Cofaktor-2-Mangel (Evidenzstufe L5). Ursprüngliche Indikation: Migräne"
 monitor_inn: "GALCANEZUMAB"
 predicted_indications: ["heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
@@ -105,6 +105,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-galcanezumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Emgality übernommen (EMA-Produktnummer EMEA/H/C/004648), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Emgality ist angezeigt zur Migräne-Prophylaxe bei Erwachsenen mit mindestens 4 Migränetagen pro Monat.
+
+Quelle: [Emgality — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/emgality-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004648; Fachinformation aktualisiert am 11/09/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-galcanezumab-1 -->
+
 ## Sicherheitsaspekte
 
 Für Sicherheitsinformationen ziehen Sie bitte die Fachinformation heran.
@@ -143,6 +155,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Emgality (galcanezumab-gnlm) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33a147be-233a-40e8-a55e-e40936e28db0) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Emgality als Zitat ergänzt | Belegten Abschnitt ergänzt | [Emgality — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/emgality-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

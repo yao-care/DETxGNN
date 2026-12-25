@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 28
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ambrisentan: vorhergesagte neue Indikation Pulmonale arteriovenöse Malformation (Evidenzstufe L5). Ursprüngliche Indikation: Pulmonale Hypertonie (PAH)"
 monitor_inn: "AMBRISENTAN"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "malformation syndrome with odontal and/or periodontal component", "hypotrichosis simplex of the scalp", "hypertrichosis (disease)", "syndrome with a Dandy-Walker malformation as major feature"]
@@ -109,6 +109,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ambrisentan-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Ambrisentan Viatris (previously Ambrisentan Mylan) übernommen (EMA-Produktnummer EMEA/H/C/004985), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Ambrisentan Viatris ist zur Behandlung von erwachsenen Patienten mit pulmonal arterieller Hypertonie (PAH) der WHO-Funktionsklassen II und III indiziert, einschließlich der Anwendung in der Kombinationstherapie (siehe Abschnitt 5.1). Die Wirksamkeit wurde bei idiopathischer PAH (IPAH) und PAH assoziiert mit einer Bindegewebserkrankung nachgewiesen.
+
+Quelle: [Ambrisentan Viatris (previously Ambrisentan Mylan) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/ambrisentan-viatris-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004985; Fachinformation aktualisiert am 03/09/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ambrisentan-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen aus dem Wissensgraphen** (Wissensgraph-Kanten, kein Packungsbeilagentext): Herzinsuffizienz, Anämie, makrozytäre Anämie, pulmonale venookklusive Erkrankung.
@@ -168,6 +180,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Die Zulassungen in Deutschland sind aufgehoben“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Letairis (ambrisentan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725d4e73-6c83-477a-adc6-0ae4a133a844) |
 | 2026-12-01 | „Klärung … (im Handel, 2 von 2 gültig)“ → ohne Klammer | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Ambrisentan Viatris (previously Ambrisentan Mylan) als Zitat ergänzt | Belegten Abschnitt ergänzt | [Ambrisentan Viatris (previously Ambrisentan Mylan) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/ambrisentan-viatris-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

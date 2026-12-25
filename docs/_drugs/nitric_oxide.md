@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 318
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nitric Oxide: vorhergesagte neue Indikation Fehlbildungssyndrom mit dentaler und/oder parodontaler Komponente (Evidenzstufe L5). Ursprüngliche Indikation: Pulmonale Hypertonie"
 monitor_inn: "NITRIC OXIDE"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "pulmonary arterial hypertension associated with HIV infection", "pulmonary arterial hypertension associated with chronic hemolytic anemia"]
@@ -105,6 +105,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-nitric_oxide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von INOmax übernommen (EMA-Produktnummer EMEA/H/C/000337), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> INOmax ist in Verbindung mit künstlicher Beatmung und anderen geeigneten Wirkstoffen angezeigt:
+> • für die Behandlung von Neugeborenen, die nach einer Schwangerschaftsdauer von ≥ 34 Wochen entbunden wurden, mit hypoxisch respiratorischer Insuffizienz, die mit klinischen oder echokardiographischen Anzeichen von pulmonaler Hypertonie einhergeht. Es dient der Verbesserung der Oxygenierung und der Reduzierung der Notwendigkeit extrakorporaler Membranoxygenierung.
+> • als Teil der Behandlung einer peri- und postoperativen pulmonalen Hypertonie bei Erwachsenen und bei Neugeborenen, Kleinkindern, Kindern und Jugendlichen, Alter 0–17 Jahre, in Verbindung mit einer Herzoperation, um selektiv den pulmonal-arteriellen Druck zu senken sowie die rechtsventrikuläre Funktion und Oxygenierung zu verbessern.
+
+Quelle: [INOmax — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/inomax-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000337; Fachinformation aktualisiert am 29/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-nitric_oxide-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen aus dem Wissensgraphen** (keine Angaben aus einer Fachinformation): Methämoglobinämie, Sulfhämoglobinämie, Herzinsuffizienz.
@@ -159,6 +173,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „da die einzige erfasste Zulassung erloschen ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Inomax (nitric oxide) prescribing information, INO Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von INOmax als Zitat ergänzt | Belegten Abschnitt ergänzt | [INOmax — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/inomax-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

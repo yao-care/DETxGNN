@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 476
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Trabectedin: vorhergesagte neue Indikation Weibliches Mammakarzinom (Evidenzstufe L5). Ursprüngliche Indikation: Sarkom"
 monitor_inn: "TRABECTEDIN"
 predicted_indications: ["female breast carcinoma"]
@@ -107,6 +107,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-trabectedin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Trabectedin Accord übernommen (EMA-Produktnummer EMEA/H/C/006433), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Trabectedin Accord wird angewendet bei Erwachsenen zur Behandlung des fortgeschrittenen Weichteilsarkoms nach Versagen von Anthrazyklinen und Ifosfamid bzw. bei Patienten, bei denen sich die Anwendung dieser Mittel nicht eignet. Die Wirksamkeitsdaten basieren vorwiegend auf Patienten mit Liposarkom und Leiomyosarkom.
+
+Quelle: [Trabectedin Accord — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/trabectedin-accord-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/006433; Fachinformation aktualisiert am 25/03/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-trabectedin-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -165,6 +177,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „die in Deutschland eingetragenen Zulassungen sind erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „Klären, warum die Zulassungen in Deutschland erloschen sind und ob eine Wiederzulassung oder ein anderer Zugangsweg möglich ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Evdi (trabectedin) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1d50f5c-4202-27f3-4798-a9708114ddea) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Trabectedin Accord als Zitat ergänzt | Belegten Abschnitt ergänzt | [Trabectedin Accord — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/trabectedin-accord-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

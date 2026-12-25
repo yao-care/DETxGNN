@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 267
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Letermovir: vorhergesagte neue Indikation Vulvovaginale Candidose (Evidenzstufe L5). Ursprüngliche Indikation: Cytomegalovirus-Infektionen"
 monitor_inn: "LETERMOVIR"
 predicted_indications: ["vulvovaginal candidiasis"]
@@ -100,6 +100,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-letermovir-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Prevymis übernommen (EMA-Produktnummer EMEA/H/C/004536), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> PREVYMIS wird zur Prophylaxe einer Cytomegalievirus(CMV)–Reaktivierung und -Erkrankung bei erwachsenen und pädiatrischen CMV-seropositiven Empfängern \[R+\] einer allogenen hämatopoetischen Stammzelltransplantation (hematopoietic stem cell transplant \[HSCT\]) mit einem Gewicht von mindestens 15 kg angewendet.
+> PREVYMIS wird zur Prophylaxe einer CMV-Erkrankung bei CMV-seronegativen erwachsenen und pädiatrischen Patienten mit einem Gewicht von mindestens 40 kg angewendet, die eine Nierentransplantation von einem CMV-seropositiven Spender erhalten haben \[D+/R-\].
+
+Quelle: [Prevymis — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/prevymis-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004536; Fachinformation aktualisiert am 12/12/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-letermovir-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen:** In den zusammengestellten Daten sind 100 Wechselwirkungen verzeichnet (Quelle: DDInter). Auszug:
@@ -141,6 +154,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Prevymis (letermovir) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b49df80-be4f-47e0-a0b7-123f3e69395b) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Prevymis als Zitat ergänzt | Belegten Abschnitt ergänzt | [Prevymis — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/prevymis-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 302
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Miglustat: vorhergesagte neue Indikation Autosomal-rezessives ichthyotisches Syndrom mit letalem Verlauf (Evidenzstufe L5). Ursprüngliche Indikation: Glykogenspeicherkrankheit Typ II (Morbus Pompe)"
 monitor_inn: "MIGLUSTAT"
 predicted_indications: ["autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease", "Krabbe disease", "metachromatic leukodystrophy", "Wolman disease with hypolipoproteinemia and acanthocytosis", "encephalopathy due to prosaposin deficiency", "Tay-Sachs disease", "benign neoplasm of adrenal gland", "recessive X-linked ichthyosis", "fatty acid hydroxylase-associated neurodegeneration"]
@@ -90,6 +90,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-miglustat-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Miglustat Dipharma übernommen (EMA-Produktnummer EMEA/H/C/004904), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Miglustat Dipharma ist indiziert für die orale Behandlung der leichten bis mittelschweren Form der Gaucher-Krankheit des Typs 1 bei erwachsenen Patienten. Miglustat Dipharma darf nur zur Behandlung von Patienten verwendet werden, für die eine Enzymsubstitutionstherapie nicht infrage kommt (siehe Abschnitte 4.4 und 5.1).
+
+Quelle: [Miglustat Dipharma — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/miglustat-dipharma-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004904; Fachinformation aktualisiert am 04/09/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-miglustat-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph:** Im TxGNN-Wissensgraphen (PrimeKG) sind Kontraindikations-Verknüpfungen zu folgenden Erkrankungen hinterlegt: Erkrankung des peripheren Nervensystems, periphere Neuropathie und Niereninsuffizienz. Dies sind Modellverknüpfungen, kein Text aus der Fachinformation.
@@ -129,6 +141,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Yargesa (miglustat) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b371dfe-e2b0-47fe-b677-a7bde7149f87) |
 | 2026-12-01 | „Alle fünf gültig“ → entfernt; zentrale EU-Zulassungen bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Miglustat Dipharma als Zitat ergänzt | Belegten Abschnitt ergänzt | [Miglustat Dipharma — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/miglustat-dipharma-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

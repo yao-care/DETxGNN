@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 360
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PIRFENIDONE"
 predicted_indications: ["extracutaneous mastocytoma", "dermatofibrosarcoma protuberans", "aggressive systemic mastocytosis", "heart fibrosarcoma", "conventional fibrosarcoma", "autosomal recessive familial Mediterranean fever", "kidney fibrosarcoma", "hepatic infarction", "fibroblastic neoplasm", "low grade fibromyxoid sarcoma"]
 description: "Pirfenidone: vorhergesagte neue Indikation Extrakutanes Mastozytom (extracutaneous mastocytoma) (Evidenzstufe L5). Ursprüngliche Indikation: Idiopathic Pulmonary Fibrosis"
@@ -90,6 +90,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- review:end de-lic-20261201s-pirfenidone-1 -->
 
+<!-- review:begin de-lsmpc-20261225-pirfenidone-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Esbriet übernommen (EMA-Produktnummer EMEA/H/C/002154), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Esbriet wird angewendet bei Erwachsenen zur Behandlung von idiopathischer pulmonaler Fibrose (IPF).
+
+Quelle: [Esbriet — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/esbriet-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002154; Fachinformation aktualisiert am 10/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-pirfenidone-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: Insgesamt wurden 100 Wechselwirkungen erfasst. Die aufgeführten Beispiele sind sämtlich von mittlerem Schweregrad (Moderate), darunter Bupropion, Omeprazol, Cimetidin, Eliglustat, Obeticholsäure, Oxandrolon, Naltrexon, Lansoprazol, Miconazol, Nitisinon, Esomeprazol, Ticlopidin, Disulfiram, Primaquin und Ivacaftor.
@@ -122,6 +134,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Esbriet als Zitat ergänzt | Belegten Abschnitt ergänzt | [Esbriet — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/esbriet-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

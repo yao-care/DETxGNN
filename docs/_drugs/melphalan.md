@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Melphalan"
 predicted_indications: ["female breast carcinoma", "rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Melphalan: vorhergesagte neue Indikation Weibliches Mammakarzinom (female breast carcinoma) (Evidenzstufe L5). Ursprüngliche Indikation: Multiple Myeloma"
 ---
 
@@ -112,6 +112,24 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-melphalan-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Phelinun übernommen (EMA-Produktnummer EMEA/H/C/005173), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Hochdosiertes PHELINUN, das als Monotherapie oder in Kombination mit anderen zytotoxischen Arzneimitteln und/oder einer Ganzkörperbestrahlung angewendet wird, wird angewendet bei Behandlung von:
+> - multiplen Myelomen,
+> - malignen Lymphomen (Hodgkin-Lymphom, Non-Hodgkin-Lymphom),
+> - akuter lymphatischer Leukämie und akuter myeloischer Leukämie,
+> - Neuroblastomen im Kindesalter,
+> - Eierstockkrebs,
+> - Mamma-Adenokarzinomen.
+
+Quelle: [Phelinun — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/phelinun-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005173; Fachinformation aktualisiert am 18/06/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-melphalan-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -148,11 +166,12 @@ Die Evidenz zum Mammakarzinom besteht überwiegend aus kleinen Studien der früh
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Phelinun als Zitat ergänzt | Belegten Abschnitt ergänzt | [Phelinun — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/phelinun-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

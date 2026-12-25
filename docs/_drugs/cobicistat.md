@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "COBICISTAT"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cobicistat: vorhergesagte neue Indikation Felines erworbenes Immundefizienz-Syndrom (feline acquired immunodeficiency syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: HIV Infections"
 ---
 
@@ -95,6 +95,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-cobicistat-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Tybost übernommen (EMA-Produktnummer EMEA/H/C/002572), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Tybost wird als pharmakokinetischer Verstärker (Booster) von Atazanavir 300 mg einmal täglich oder Darunavir 800 mg einmal täglich im Rahmen einer antiretroviralen Kombinationstherapie angewendet bei mit dem Humanen Immundefizienzvirus 1 (HIV-1) infizierten Erwachsenen und Jugendlichen ab 12 Jahren mit einem Körpergewicht von
+> • mindestens 35 kg bei gleichzeitiger Anwendung mit Atazanavir oder
+
+Quelle: [Tybost — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tybost-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002572; Fachinformation aktualisiert am 14/02/2023; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-cobicistat-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: In den zusammengestellten Daten sind 100 Wechselwirkungen erfasst. Beispiele mit Einstufung „Major“: Loperamid, Triamcinolon, Cisaprid und Budesonid. Weitere Beispiele mit Einstufung „Moderate“: Hydrocortison, Aprepitant, Betamethason, Clarithromycin, Repaglinid und Metoclopramid. Aufgrund der CYP3A-Hemmung ist die Wechselwirkungslast insgesamt hoch.
@@ -120,11 +133,12 @@ Für die vorhergesagte Indikation gibt es weder klinische Studien noch Publikati
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tybost (cobicistat) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3784c35c-e87f-410c-900b-8fd6313c6010) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Tybost als Zitat ergänzt | Belegten Abschnitt ergänzt | [Tybost — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tybost-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -6,7 +6,7 @@ nav_order: 383
 drugbank_id: DB01367
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rasagiline: vorhergesagte neue Indikation PLA2G6-assoziierte Neurodegeneration (Evidenzstufe L5). Ursprüngliche Indikation: Parkinson-Krankheit"
 monitor_inn: "RASAGILINE"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis"]
@@ -111,6 +111,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-rasagiline-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Azilect übernommen (EMA-Produktnummer EMEA/H/C/000574), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> AZILECT wird angewendet bei Erwachsenen zur Behandlung der idiopathischen Parkinson-Krankheit als Monotherapie (ohne Levodopa) oder als Zusatztherapie (mit Levodopa) bei Patienten mit End-of-dose- Fluktuationen.
+
+Quelle: [Azilect — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/azilect-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000574; Fachinformation aktualisiert am 08/04/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-rasagiline-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (PrimeKG, kein Beipackzettel-Text):** Hypertonie, Multisystematrophie, posturales orthostatisches Tachykardiesyndrom, orthostatische Hypotonie, medikamenteninduzierte Dyskinesie, Epilepsie, bipolare Störung, schwere affektive Störung, Lebererkrankung, Gallenblasenerkrankung, Melanom, Phäochromozytom, Dünndarm- und Zwölffingerdarmkrebs, Herzkrebs, Nebennierenkrebs, sympathisches Paragangliom.
@@ -153,6 +165,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Klären, ob Marktverfügbarkeit … (alle drei gültig)“ → ohne Klammer | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Azilect als Zitat ergänzt | Belegten Abschnitt ergänzt | [Azilect — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/azilect-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

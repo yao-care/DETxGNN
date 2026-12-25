@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 315
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nintedanib: vorhergesagte neue Indikation Dermatofibrosarcoma protuberans (Evidenzstufe L5). Ursprüngliche Indikation: Nicht-kleinzelliges Lungenkarzinom (Vargatef)"
 monitor_inn: "NINTEDANIB"
 predicted_indications: ["dermatofibrosarcoma protuberans", "liposarcoma", "ovarian myxoid liposarcoma"]
@@ -101,6 +101,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-nintedanib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Nintedanib Accord übernommen (EMA-Produktnummer EMEA/H/C/006179), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Nintedanib Accord wird angewendet bei Erwachsenen zur Behandlung der idiopathischen Lungenfibrose (IPF).
+> Nintedanib Accord wird außerdem angewendet bei Erwachsenen zur Behandlung anderer chronischer progredient fibrosierender interstitieller Lungenerkrankungen (ILDs) (siehe Abschnitt 5.1).
+
+Quelle: [Nintedanib Accord — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/nintedanib-accord-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/006179; Fachinformation aktualisiert am 25/06/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-nintedanib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -153,6 +166,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „im Handel, 4 gültige, Sicherheitsdaten fehlen“ → nur Sicherheitsdaten | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Nintedanib Accord als Zitat ergänzt | Belegten Abschnitt ergänzt | [Nintedanib Accord — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/nintedanib-accord-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

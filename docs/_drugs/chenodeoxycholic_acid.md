@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "CHENODEOXYCHOLIC ACID"
 predicted_indications: ["homozygous familial hypercholesterolemia", "brain small vessel disease 1 with or without ocular anomalies", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "obsolete familial combined hyperlipidemia", "obsolete hyperuricemia (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Chenodeoxycholic Acid: vorhergesagte neue Indikation Homozygote familiäre Hypercholesterinämie (homozygous familial hypercholesterolemia) (Evidenzstufe L5). Ursprüngliche Indikation: Xanthomatosis, C…"
 ---
 
@@ -82,6 +82,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-chenodeoxycholic_acid-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) übernommen (EMA-Produktnummer EMEA/H/C/004061), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Chenodesoxycholsäure wird angewendet bei Säuglingen, Kindern und Jugendlichen im Alter von 1 Monat bis 18 Jahren sowie bei Erwachsenen zur Behandlung angeborener Störungen der primären Gallensäuresynthese aufgrund eines Sterol-27-Hydroxylase-Mangels (manifestierend als zerebrotendinöse Xanthomatose, CTX).
+
+Quelle: [Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/chenodeoxycholic-acid-leadiant-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004061; Fachinformation aktualisiert am 24/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-chenodeoxycholic_acid-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: In den zusammengestellten Daten sind 56 Wechselwirkungen verzeichnet. Beispiele mit mittlerem Schweregrad: Ethinylestradiol, Estradiol, konjugierte Estrogene, Gemfibrozil, Fenofibrat, Clofibrat, Ezetimib, Colestyramin, Colesevelam, Colestipol, Aluminiumhydroxid, Cannabidiol, Bedaquilin, Brentuximab vedotin, Clofarabin, Asparaginase und Calaspargase pegol.
@@ -100,6 +112,19 @@ Für weitere Sicherheitsinformationen (Warnhinweise, Gegenanzeigen) siehe die Fa
 - Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen)
 - Präklinische Daten oder Studien zu Effekten auf LDL-Cholesterin bei LDL-Rezeptor-Defizienz
 - Klärung des Sicherheitsrisikos eines möglichen LDL-C-Anstiegs, bevor klinische Studien erwogen werden
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) als Zitat ergänzt | Belegten Abschnitt ergänzt | [Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/chenodeoxycholic-acid-leadiant-epar-product-information_de.pdf) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -6,7 +6,7 @@ nav_order: 327
 drugbank_id: DB00768
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
 description: "Olopatadine: vorhergesagte neue Indikation Rosazea-Konjunktivitis (rosacea conjunctivitis) (Evidenzstufe L5). Ursprüngliche Indikation: Conjunctivitis, Allergic"
@@ -93,6 +93,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-olopatadine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Opatanol übernommen (EMA-Produktnummer EMEA/H/C/000407), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Behandlung okulärer Anzeichen und Symptome der saisonalen allergischen Konjunktivitis.
+
+Quelle: [Opatanol — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/opatanol-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000407; Fachinformation aktualisiert am 22/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-olopatadine-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen aus dem Wissensgraphen (PrimeKG, keine Packungsbeilagen-Angaben)**: Erkrankungen der unteren Atemwege, der Nasennebenhöhlen, der Nasenhöhle und der oberen Atemwege. Diese Hinweise sind computergestützt abgeleitet und nicht durch Fachinformationen bestätigt.
@@ -132,6 +144,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
 | 2026-12-01 | „Mechanismus passt nur bedingt …, und mit gültiger Zulassung (1 von 1) im Handel“ → ohne Status | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Opatanol als Zitat ergänzt | Belegten Abschnitt ergänzt | [Opatanol — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/opatanol-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

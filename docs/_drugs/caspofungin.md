@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 102
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Caspofungin: vorhergesagte neue Indikation Gastrin-Sekretionsstörung (Evidenzstufe L5). Ursprüngliche Indikation: Candidiasis"
 monitor_inn: "CASPOFUNGIN"
 predicted_indications: ["gastrin secretion abnormality"]
@@ -96,6 +96,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-caspofungin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Cancidas (previously Caspofungin MSD) übernommen (EMA-Produktnummer EMEA/H/C/000379), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> • Behandlung von invasiver Candidiasis bei erwachsenen oder pädiatrischen Patienten.
+> • Behandlung von invasiver Aspergillose bei erwachsenen oder pädiatrischen Patienten, die auf Therapien mit Amphotericin B, Lipidformulierungen von Amphotericin B und/oder Itraconazol nicht ansprechen oder diese nicht vertragen. Ein Nichtansprechen ist definiert als ein Fortschreiten der Infektion oder wenn nach vorangegangener mindestens 7-tägiger antimykotischer Therapie in therapeutischen Dosierungen keine Besserung eintritt.
+
+Quelle: [Cancidas (previously Caspofungin MSD) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/cancidas-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000379; Fachinformation aktualisiert am 08/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-caspofungin-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen aus dem Wissensgraphen** (Wirkstoff-Erkrankungs-Beziehungen aus PrimeKG, kein Packungsbeilagentext): Lebererkrankung, Gallenblasenerkrankung, Kaliummangel.
@@ -139,6 +152,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Cancidas (caspofungin acetate) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bad23a6-09a6-4194-9182-093ed61bc71c) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Cancidas (previously Caspofungin MSD) als Zitat ergänzt | Belegten Abschnitt ergänzt | [Cancidas (previously Caspofungin MSD) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/cancidas-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

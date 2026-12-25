@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "EMTRICITABINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Emtricitabine: vorhergesagte neue Indikation Feline erworbene Immunschwäche (feline acquired immunodeficiency syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: HIV Infections"
 ---
 
@@ -109,6 +109,19 @@ Hinweis: Mehrere dieser Produkte sind Kombinationspräparate; ihre Zulassung bes
 
 <!-- review:end de-lic-20261124-emtricitabine-1 -->
 
+<!-- review:begin de-lsmpc-20261225-emtricitabine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Emtriva übernommen (EMA-Produktnummer EMEA/H/C/000533), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Emtriva wird in Kombination mit anderen antiretroviralen Arzneimitteln zur Behandlung von Erwachsenen und Kindern im Alter von 4 Monaten und darüber, die mit dem humanen Immundefizienzvirus 1 (HIV-1) infiziert sind, angewendet.
+> Diese Indikation beruht auf Studien an nicht vorbehandelten Patienten und an vorbehandelten Patienten mit stabiler virologischer Kontrolle. Es liegen keine Erfahrungswerte über die Anwendung von Emtriva bei Patienten vor, deren gegenwärtige Therapie versagt oder die ein mehrfaches Therapieversagen aufweisen (siehe Abschnitt 5.1).
+
+Quelle: [Emtriva — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/emtriva-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000533; Fachinformation aktualisiert am 18/04/2023; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-emtricitabine-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen** (20 Einträge in den zusammengestellten Daten, Auswahl der schwerwiegendsten):
@@ -141,6 +154,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
 | 2026-11-24 | Entfernt: „Die Liste zeigt nur eine Auswahl der Zulassungen.“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Emtriva als Zitat ergänzt | Belegten Abschnitt ergänzt | [Emtriva — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/emtriva-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

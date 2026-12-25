@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 338
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Paliperidone: vorhergesagte neue Indikation Retinale Dystrophie mit oder ohne extraokulare Anomalien (Evidenzstufe L5). Ursprüngliche Indikation: Schizophrenie"
 monitor_inn: "PALIPERIDONE"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "myopia X-linked", "syndromic myopia", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "atypical glycine encephalopathy"]
@@ -115,6 +115,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-paliperidone-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Invega übernommen (EMA-Produktnummer EMEA/H/C/000746), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> INVEGA ist indiziert zur Behandlung der Schizophrenie bei Erwachsenen und bei Jugendlichen ab 15 Jahre.
+> INVEGA ist indiziert zur Behandlung von schizoaffektiven Störungen bei Erwachsenen.
+
+Quelle: [Invega — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/invega-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000746; Fachinformation aktualisiert am 03/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-paliperidone-1 -->
+
 ## Sicherheitsaspekte
 
 **Kontraindikationen/Risikokonstellationen aus der Wissensdatenbank** (Kontraindikationsbeziehungen im TxGNN-Wissensgraphen, nicht aus dem Beipackzettel):
@@ -163,6 +176,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „da die einzige Zulassung erloschen ist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Invega als Zitat ergänzt | Belegten Abschnitt ergänzt | [Invega — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/invega-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

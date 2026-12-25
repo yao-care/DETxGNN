@@ -6,7 +6,7 @@ nav_order: 335
 drugbank_id: DB12612
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ozanimod: bekannte Anwendungen und Marktstatus in Deutschland; derzeit keine neue Kandidaten-Indikation"
 predicted_indications: []
 ---
@@ -83,6 +83,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-ozanimod-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Zeposia übernommen (EMA-Produktnummer EMEA/H/C/004835), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Multiple Sklerose
+> Zeposia wird angewendet bei erwachsenen Patienten mit schubförmig remittierender Multipler Sklerose (RRMS) mit aktiver Erkrankung, definiert durch klinische oder bildgebende Befunde.
+
+Quelle: [Zeposia — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/zeposia-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004835; Fachinformation aktualisiert am 03/03/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ozanimod-1 -->
+
 ## Sicherheitsaspekte
 
 **Kontraindikationen laut Wissensgraph** (aus Arzneimittel-Krankheits-Beziehungen des TxGNN-Wissensgraphen, nicht aus dem Beipackzettel):
@@ -96,6 +109,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 Für weitere Sicherheitsinformationen sind die Fachinformation und der Beipackzettel heranzuziehen. Die Warnhinweise und Gegenanzeigen aus der Zulassungsinformation waren nicht verfügbar.
 
 ---
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Zeposia als Zitat ergänzt | Belegten Abschnitt ergänzt | [Zeposia — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/zeposia-epar-product-information_de.pdf) |
+
+<!-- review:end log -->
 
 ## Haftungsausschluss
 

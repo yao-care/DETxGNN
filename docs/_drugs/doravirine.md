@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "DORAVIRINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Doravirine: vorhergesagte neue Indikation Felines erworbenes Immunschwächesyndrom (feline acquired immunodeficiency syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: HIV Infections"
 ---
 
@@ -79,6 +79,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-doravirine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Pifeltro übernommen (EMA-Produktnummer EMEA/H/C/004747), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Pifeltro ist in Kombination mit anderen antiretroviralen Arzneimitteln angezeigt für die Behandlung von Erwachsenen und Jugendlichen ab 12 Jahren mit einem Gewicht von mindestens 35 kg, die mit dem humanen Immundefizienzvirus Typ 1 (HIV-1) infiziert sind. Die HI Viren dürfen keine Mutationen aufweisen, die bekanntermaßen mit einer Resistenz gegen die Substanzklasse der nichtnukleosidischen Reverse-Transkriptase-Inhibitoren (NNRTI) assoziiert sind (siehe Abschnitte 4.4 und 5.1).
+
+Quelle: [Pifeltro — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/pifeltro-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004747; Fachinformation aktualisiert am 19/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-doravirine-1 -->
+
 ## Sicherheitsaspekte
 
 In den zusammengestellten Daten sind 59 Arzneimittelwechselwirkungen verzeichnet. Auszug der wichtigsten:
@@ -106,11 +118,12 @@ Für die Vorhersage liegen weder klinische Studien noch direkt einschlägige Pub
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Pifeltro (doravirine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff06e5cc-f47a-4779-816b-0e5b13e88a25) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Pifeltro als Zitat ergänzt | Belegten Abschnitt ergänzt | [Pifeltro — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/pifeltro-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

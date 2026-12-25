@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 313
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nevirapin: vorhergesagte neue Indikation felines erworbenes Immundefizienz-Syndrom (Evidenzstufe L5). Ursprüngliche Indikation: HIV-Infektionen"
 monitor_inn: "NEVIRAPINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -99,6 +99,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-nevirapine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Viramune übernommen (EMA-Produktnummer EMEA/H/C/000183), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Viramune wird angewendet in Kombination mit anderen antiretroviralen Arzneimitteln zur Behandlung von HIV-1-infizierten Erwachsenen, Jugendlichen und Kindern jeden Alters (siehe Abschnitt 4.2).
+> Die meisten Erkenntnisse beziehen sich auf Viramune in Kombination mit nukleosidischen Reverse- Transkriptase-Hemmern. Die Entscheidung, welche Therapie nach einer Behandlung mit Viramune gewählt wird, sollte auf klinischer Erfahrung und Resistenztestung basieren (siehe Abschnitt 5.1).
+
+Quelle: [Viramune — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/viramune-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000183; Fachinformation aktualisiert am 07/04/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-nevirapine-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen/Risikokonstellationen laut Wissensgraph (PrimeKG, keine Packungsbeilage):** Leberversagen, Lebererkrankung, Gallenblasenerkrankung, Exanthem, chronische Hepatitis-C-Virusinfektion, Hepatitis-C-Virusinfektion, chronische Hepatitis-B-Virusinfektion, Rhabdomyolyse, noduläre Fasziitis, arzneimittelinduzierte Leberschädigung, Stevens-Johnson-Syndrom, toxische epidermale Nekrolyse, Lyell-Syndrom
@@ -137,6 +150,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „und die Zulassung in Deutschland ist erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Viramune als Zitat ergänzt | Belegten Abschnitt ergänzt | [Viramune — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/viramune-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "IRBESARTAN"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Irbesartan: vorhergesagte neue Indikation Maligne hypertensive Nierenerkrankung (malignant hypertensive renal disease) (Evidenzstufe L5). Ursprüngliche Indikation: Hypertension"
 ---
 
@@ -90,6 +90,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-irbesartan-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Aprovel übernommen (EMA-Produktnummer EMEA/H/C/000141), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Aprovel wird angewendet bei Erwachsenen zur Behandlung der essenziellen Hypertonie.
+> Es ist auch indiziert zur Behandlung der Nierenerkrankung bei erwachsenen Patienten mit Hypertonie und Typ-2-Diabetes mellitus als Teil einer antihypertensiven Behandlung (siehe Abschnitte 4.3, 4.4, 4.5 und 5.1).
+
+Quelle: [Aprovel — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/aprovel-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000141; Fachinformation aktualisiert am 19/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-irbesartan-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen** (Auswahl aus 100 erfassten Wechselwirkungen):
@@ -115,11 +128,12 @@ Für die vorhergesagte Indikation liegen weder klinische Studien noch Publikatio
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Aprovel als Zitat ergänzt | Belegten Abschnitt ergänzt | [Aprovel — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/aprovel-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "ETRAVIRINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "benign prostate phyllodes tumor", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Etravirine: vorhergesagte neue Indikation Felines erworbenes Immundefizienz-Syndrom (feline acquired immunodeficiency syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: HIV Infections"
 ---
 
@@ -78,6 +78,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-etravirine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Intelence übernommen (EMA-Produktnummer EMEA/H/C/000900), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> INTELENCE in Kombination mit einem geboosterten Protease-Inhibitor und anderen antiretroviralen Arzneimitteln wird angewendet für die Behandlung von Infektionen mit dem humanen Immundefizienz-Virus 1 (HIV-1) bei antiretroviral vorbehandelten erwachsenen Patienten und bei antiretroviral vorbehandelten pädiatrischen Patienten ab 2 Jahren (siehe Abschnitte 4.4, 4.5 und 5.1).
+
+Quelle: [Intelence — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/intelence-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000900; Fachinformation aktualisiert am 13/08/2024; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-etravirine-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** Die Abfrage ergab 100 erfasste Wechselwirkungen. Beispiele mit mittlerem Schweregrad: Omeprazol, Rabeprazol, Clarithromycin, Cimetidin, Dexamethason, Hydrocortison, Betamethason, Triamcinolon, Pioglitazon, Glimepirid, Saxagliptin, Linagliptin, Aprepitant, Metronidazol. Ranitidin ist als geringfügig eingestuft.
@@ -101,11 +113,12 @@ Für die Vorhersage felines erworbenes Immundefizienz-Syndrom gibt es weder klin
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Intelence als Zitat ergänzt | Belegten Abschnitt ergänzt | [Intelence — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/intelence-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

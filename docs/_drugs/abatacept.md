@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 7
 monitor_inn: "ABATACEPT"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Abatacept: vorhergesagte neue Indikation Morbus Bechterew (ankylosing spondylitis) (Evidenzstufe L3). Ursprüngliche Indikation: Arthritis, Psoriatic"
 ---
 
@@ -113,6 +113,21 @@ Die Zulassung läuft über ein zentrales europäisches Verfahren (Produkt Orenci
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-abatacept-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Orencia übernommen (EMA-Produktnummer EMEA/H/C/000701), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Rheumatoide Arthritis
+> ORENCIA ist in Kombination mit Methotrexat (MTX) indiziert zur:
+> - Behandlung der mäßigen bis schweren aktiven Rheumatoiden Arthritis (RA) bei Erwachsenen, die unzureichend auf eine vorangegangene Behandlung mit einem oder mehreren krankheitsmodifizierenden Antirheumatika (DMARDs), einschließlich Methotrexat oder eines Tumornekrosefaktor (TNF)-alpha-Inhibitors ansprachen.
+> - Behandlung der hochaktiven und progressiven Rheumatoiden Arthritis bei Erwachsenen, die zuvor nicht mit Methotrexat behandelt worden sind.
+
+Quelle: [Orencia — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/orencia-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000701; Fachinformation aktualisiert am 15/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-abatacept-1 -->
+
 ## Sicherheitsaspekte
 
 - **Wechselwirkungen:** Für Abatacept sind 73 Wechselwirkungen erfasst. Die Auswahl hier zeigt die wichtigsten.
@@ -149,6 +164,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
 | 2026-12-01 | „Abatacept ist … in Deutschland im Handel“ → entfernt; zentrales Verfahren (Orencia) bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Orencia als Zitat ergänzt | Belegten Abschnitt ergänzt | [Orencia — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/orencia-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

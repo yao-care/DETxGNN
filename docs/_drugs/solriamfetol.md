@@ -6,7 +6,7 @@ nav_order: 434
 drugbank_id: DB14754
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Solriamfetol"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "insomnia (disease)", "attention deficit hyperactivity disorder, inattentive type", "chondromyxoid fibroma", "specific developmental disorder", "variably protease-sensitive prionopathy", "multiple system atrophy", "postural orthostatic tachycardia syndrome", "disorder of peroxisomal alpha-, beta- and omega-oxidation"]
 description: "Solriamfetol: vorhergesagte neue Indikation Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder) (Evidenzstufe L2). Ursprüngliche Indikation: Narcolepsy"
@@ -99,6 +99,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-solriamfetol-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Sunosi übernommen (EMA-Produktnummer EMEA/H/C/004893), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Sunosi wird angewendet zur Verbesserung der Wachheit und zur Reduktion übermäßiger Schläfrigkeit während des Tages bei erwachsenen Patienten mit Narkolepsie (mit oder ohne Kataplexie).
+> Sunosi wird angewendet zur Verbesserung der Wachheit und zur Reduktion übermäßiger Schläfrigkeit während des Tages bei erwachsenen Patienten mit obstruktiver Schlafapnoe (OSA), deren übermäßige Tagesschläfrigkeit (EDS – Excessive Daytime Sleepiness) durch eine primäre OSA-Therapie, wie z. B.
+
+Quelle: [Sunosi — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/sunosi-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004893; Fachinformation aktualisiert am 27/05/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-solriamfetol-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** Solriamfetol bindet pharmakologisch an den Noradrenalintransporter (NET) und den Dopamintransporter (DAT). Dies ist relevant für die gleichzeitige Gabe anderer Substanzen mit Wirkung auf diese Systeme.
@@ -129,6 +142,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „Status in Deutschland: Im Handel“ → „siehe Marktstatus oben“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Sunosi als Zitat ergänzt | Belegten Abschnitt ergänzt | [Sunosi — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/sunosi-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 156
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eculizumab: vorhergesagte neue Indikation Zyklische Hämatopoese (Evidenzstufe L5). Ursprüngliche Indikation: Paroxysmale nächtliche Hämoglobinurie"
 monitor_inn: "ECULIZUMAB"
 predicted_indications: ["cyclic hematopoiesis", "autosomal recessive severe congenital neutropenia due to JAGN1 deficiency", "X-linked severe congenital neutropenia", "congenital neutropenia-myelofibrosis-nephromegaly syndrome", "adult idiopathic neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "autosomal recessive severe congenital neutropenia due to CSF3R deficiency", "severe congenital neutropenia", "primary release disorder of platelets"]
@@ -111,6 +111,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-eculizumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Bekemv übernommen (EMA-Produktnummer EMEA/H/C/005652), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> BEKEMV wird angewendet zur Behandlung von Erwachsenen, Kindern und Jugendlichen mit
+> - Paroxysmaler Nächtlicher Hämoglobinurie (PNH). Der klinische Nutzen ist bei Patienten mit Hämolyse, zusammen mit einem oder mehreren klinischen Symptomen als Hinweis auf eine hohe Krankheitsaktivität, nachgewiesen, unabhängig von der Transfusionshistorie (siehe Abschnitt 5.1).
+
+Quelle: [Bekemv — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/bekemv-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005652; Fachinformation aktualisiert am 26/11/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-eculizumab-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen:** Es wurden 4 Wechselwirkungen verzeichnet, alle mit dem Schweregrad „gering“ (Minor). Es handelt sich um humanes Immunglobulin G in unterschiedlichen Applikationsformen (intravenös, subkutan, intramuskulär sowie intravenös und subkutan).
@@ -148,6 +161,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-10-31 | Entfernt: „Klärung des Zulassungsstatus in Deutschland (derzeit nur erloschene Zulassungen)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Soliris (eculizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Bekemv als Zitat ergänzt | Belegten Abschnitt ergänzt | [Bekemv — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/bekemv-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

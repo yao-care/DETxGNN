@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00572
 monitor_inn: "Atropine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Atropine Sulfate: vorhergesagte neue Indikation Migräne (migraine disorder) (Evidenzstufe L5). Ursprüngliche Indikation: Myopia"
 ---
 
@@ -90,6 +90,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-atropine_sulfate-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Ryjunea übernommen (EMA-Produktnummer EMEA/H/C/006324), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Ryjunea wird angewendet zur Verlangsamung der Myopie-Progression bei Kindern und jugendlichen Patienten. Die Behandlung kann bei Kindern und Jugendlichen im Alter von 3 bis 14 Jahren mit einer jährlichen Progressionsrate von 0,5 dpt oder mehr und mit einem Schweregrad von -0,5 dpt bis - 6,0 dpt angewendet werden.
+
+Quelle: [Ryjunea — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/ryjunea-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/006324; Fachinformation aktualisiert am 22/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-atropine_sulfate-1 -->
+
 ## Sicherheitsaspekte
 
 Bitte beachten Sie die Fachinformation für Sicherheitsangaben. Aus der Literatur ergibt sich lediglich, dass systemische anticholinerge Effekte (Tachykardie, verschwommenes Sehen, erhöhter Augeninnendruck, kognitive Effekte) bei einer chronischen Prophylaxe relevant wären.
@@ -111,11 +123,12 @@ Für Migräne gibt es keine klinischen Studien und keine Humandaten zur Wirksamk
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Atropen Auto-Injector (atropine) prescribing information, Meridian Medical Technologies LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d4307d-da8f-49f5-aac0-02355dd9ffb7) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Ryjunea als Zitat ergänzt | Belegten Abschnitt ergänzt | [Ryjunea — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/ryjunea-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

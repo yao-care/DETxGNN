@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 505
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Zanubrutinib: vorhergesagte neue Indikation Myeloische Leukämie (Evidenzstufe L5). Ursprüngliche Indikation: Waldenström-Makroglobulinämie"
 monitor_inn: "ZANUBRUTINIB"
 predicted_indications: ["myeloid leukemia", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "Ewing sarcoma", "neuroblastoma"]
@@ -111,6 +111,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-zanubrutinib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Brukinsa übernommen (EMA-Produktnummer EMEA/H/C/004978), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Eine BRUKINSA-Monotherapie wird angewendet zur Behandlung erwachsener Patienten mit Morbus Waldenström (MW), die mindestens eine vorherige Therapie erhalten haben, oder zur Erstlinientherapie bei Patienten, die für eine Chemo-Immuntherapie nicht geeignet sind.
+> Eine BRUKINSA-Monotherapie wird zur Behandlung erwachsener Patienten mit
+
+Quelle: [Brukinsa — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/brukinsa-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004978; Fachinformation aktualisiert am 09/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-zanubrutinib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -174,6 +187,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Die einzige erfasste Zulassung hat den Status „erloschen/zurückgezogen““ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Brukinsa als Zitat ergänzt | Belegten Abschnitt ergänzt | [Brukinsa — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/brukinsa-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

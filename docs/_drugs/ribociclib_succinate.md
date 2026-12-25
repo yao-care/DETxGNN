@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB11730
 monitor_inn: "Ribociclib"
 predicted_indications: ["myeloid leukemia", "thrombocytopenia", "marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ribociclib Succinate: vorhergesagte neue Indikation Myeloische Leukämie (myeloid leukemia) (Evidenzstufe L5). Ursprüngliche Indikation: Breast Neoplasms"
 ---
 
@@ -101,6 +101,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ribociclib_succinate-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Kisqali übernommen (EMA-Produktnummer EMEA/H/C/004213), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Frühes Mammakarzinom
+> Kisqali wird in Kombination mit einem Aromatasehemmer als adjuvante Behandlung bei Patientinnen und Patienten mit einem Hormonrezeptor(HR)-positiven, humanen epidermalen Wachstumsfaktor- Rezeptor-2(HER2)-negativen frühen Mammakarzinom mit hohem Rezidivrisiko angewendet (siehe Abschnitt 5.1 für die Kriterien zur Therapieeignung).
+
+Quelle: [Kisqali — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/kisqali-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004213; Fachinformation aktualisiert am 19/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ribociclib_succinate-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -141,6 +154,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
 | 2026-12-01 | „CDK4/6-Inhibitor, der in Deutschland im Handel ist“ → nur „CDK4/6-Inhibitor“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Kisqali als Zitat ergänzt | Belegten Abschnitt ergänzt | [Kisqali — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/kisqali-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

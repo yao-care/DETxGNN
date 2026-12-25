@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 114
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cholic Acid: vorhergesagte neue Indikation HIV-Infektion (Evidenzstufe L4). Ursprüngliche Indikation: Erkrankungen des Verdauungssystems"
 monitor_inn: "CHOLIC ACID"
 predicted_indications: ["HIV infectious disease", "obsolete familial combined hyperlipidemia", "homozygous familial hypercholesterolemia", "biotin metabolic disease", "vitamin deficiency disorder", "hereditary hemochromatosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hemosiderosis", "disorder of phenylalanine metabolism", "bone Paget disease"]
@@ -98,6 +98,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-cholic_acid-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Orphacol übernommen (EMA-Produktnummer EMEA/H/C/001250), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Orphacol ist angezeigt zur Behandlung von angeborenen Störungen der primären Gallensäuresynthese aufgrund eines 3β-Hydroxy-Δ5-C27-steroid-Oxidoreductase-Mangels oder eines Δ4-3-Oxosteroid-5β-Reductase-Mangels bei Säuglingen, Kindern und Jugendlichen im Alter von 1 Monat bis 18 Jahren und bei Erwachsenen.
+
+Quelle: [Orphacol — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/orphacol-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/001250; Fachinformation aktualisiert am 19/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-cholic_acid-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (nicht aus der Fachinformation):** Lebererkrankung, Gallenblasenerkrankung, Durchfallerkrankung, Cholestase, benigne rezidivierende intrahepatische Cholestase, familiäre intrahepatische Cholestase, Appendizitis, sklerosierende Cholangitis, primär biliäre Cholangitis, Reynolds-Syndrom.
@@ -137,6 +149,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Orphacol als Zitat ergänzt | Belegten Abschnitt ergänzt | [Orphacol — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/orphacol-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

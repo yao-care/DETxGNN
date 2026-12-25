@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 354
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Perampanel: vorhergesagte neue Indikation Beta-Ketothiolase-Mangel (Evidenzstufe L5). Ursprüngliche Indikation: Partielle Epilepsien (Epilepsies, Partial)"
 monitor_inn: "PERAMPANEL"
 predicted_indications: ["beta-ketothiolase deficiency"]
@@ -115,6 +115,19 @@ Zulassungsinhaber laut EMA-Daten: Eisai GmbH.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-perampanel-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Fycompa übernommen (EMA-Produktnummer EMEA/H/C/002434), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Fycompa (Perampanel) wird angewendet als Zusatztherapie bei
+> - fokalen Anfällen mit oder ohne sekundäre(r) Generalisierung bei Patienten ab 4 Jahren.
+
+Quelle: [Fycompa — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/fycompa-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002434; Fachinformation aktualisiert am 10/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-perampanel-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** Insgesamt wurden 56 Wechselwirkungen erfasst. Die aufgeführten Beispiele sind überwiegend als moderat eingestuft, vor allem mit zentral dämpfenden Substanzen: Morphin, Codein, Hydrocodon, Opium, Diphenoxylat, Difenoxin, Dronabinol, Nabilon, Promethazin, Chlorphenamin, Ethanol, Dexamethason, Metoclopramid, Chloroquin, Hydroxychloroquin, Sibutramin und Dextromethorphan. Clarithromycin ist als geringfügig (minor) eingestuft.
@@ -165,6 +178,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-12-01 | „Die einzige erfasste Zulassung (Eisai) gültig; im Handel“ → Inhaber Eisai GmbH | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Fycompa als Zitat ergänzt | Belegten Abschnitt ergänzt | [Fycompa — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/fycompa-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

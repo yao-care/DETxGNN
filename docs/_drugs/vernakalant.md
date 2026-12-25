@@ -6,7 +6,7 @@ nav_order: 495
 drugbank_id: DB06217
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vernakalant: vorhergesagte neue Indikation Schlaganfall-Erkrankung (stroke disorder) (Evidenzstufe L5). Ursprüngliche Indikation: Vorhofflimmern"
 monitor_inn: "Vernakalant"
 predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "sarcoglycanopathy", "Wildervanck syndrome", "ABri amyloidosis"]
@@ -93,6 +93,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-vernakalant-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Brinavess übernommen (EMA-Produktnummer EMEA/H/C/001215), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Brinavess wird bei Erwachsenen angewendet zur raschen Konversion eines kürzlich aufgetretenen Vorhofflimmerns in den Sinusrhythmus
+> - Bei nicht-chirurgischen Patienten: Dauer des Vorhofflimmerns ≤ 7 Tage
+
+Quelle: [Brinavess — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/brinavess-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/001215; Fachinformation aktualisiert am 19/05/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-vernakalant-1 -->
+
 ## Sicherheitsaspekte
 
 Bitte die Packungsbeilage für Sicherheitsinformationen heranziehen.
@@ -128,6 +141,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Zudem ist die Zulassung in Deutschland erloschen, was die praktische Umsetzbarkeit einschränkt“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Brinavess als Zitat ergänzt | Belegten Abschnitt ergänzt | [Brinavess — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/brinavess-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

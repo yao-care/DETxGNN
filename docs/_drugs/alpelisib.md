@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 27
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Alpelisib: vorhergesagte neue Indikation Pulmonale Hypertonie (Evidenzstufe L5). Ursprüngliche Indikation: Brustneoplasmen (Brustkrebs)"
 monitor_inn: "ALPELISIB"
 predicted_indications: ["pulmonary hypertension"]
@@ -103,6 +103,18 @@ Der Inhaber ist Novartis Europharm Limited.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-alpelisib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Piqray übernommen (EMA-Produktnummer EMEA/H/C/004804), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Piqray wird in Kombination mit Fulvestrant angewendet zur Behandlung von postmenopausalen Frauen und Männern mit einem Hormonrezeptor(HR)-positiven, humanen epidermalen Wachstumsfaktor-Rezeptor-2 (HER2)-negativen, lokal fortgeschrittenen oder metastasierten Mammakarzinom mit PIK3CA-Mutation bei Fortschreiten der Erkrankung nach endokriner Therapie (siehe Abschnitt 5.1 und zur biomarkerbasierten Patientenauswahl siehe Abschnitt 4.2).
+
+Quelle: [Piqray — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/piqray-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004804; Fachinformation aktualisiert am 16/09/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-alpelisib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -160,6 +172,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „iese Zulassung ist aufgehoben (Status: cancelled); d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „Zudem ist die Zulassung in Deutschland aufgehoben“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Piqray als Zitat ergänzt | Belegten Abschnitt ergänzt | [Piqray — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/piqray-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

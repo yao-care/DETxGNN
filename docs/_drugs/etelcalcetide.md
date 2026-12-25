@@ -6,7 +6,7 @@ nav_order: 184
 drugbank_id: DB12865
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Etelcalcetide"
 predicted_indications: ["hyperphosphatemia (disease)", "esophageal varices without bleeding", "esophageal varices with bleeding", "varicose disease"]
 description: "Etelcalcetide: vorhergesagte neue Indikation Hyperphosphatämie (hyperphosphatemia (disease)) (Evidenzstufe L4). Ursprüngliche Indikation: Hyperparathyroidism, Secondary"
@@ -102,6 +102,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-etelcalcetide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Parsabiv übernommen (EMA-Produktnummer EMEA/H/C/003995), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Parsabiv wird angewendet zur Behandlung des sekundären Hyperparathyreoidismus (sHPT) bei erwachsenen Patienten mit chronischer Nierenerkrankung (chronic kidney disease, CKD), die sich einer Hämodialysetherapie unterziehen.
+
+Quelle: [Parsabiv — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/parsabiv-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/003995; Fachinformation aktualisiert am 18/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-etelcalcetide-1 -->
+
 ## Sicherheitsaspekte
 
 Hinweise zu Warnungen und Gegenanzeigen sind in den zusammengestellten Daten nicht enthalten; bitte die Fachinformation heranziehen.
@@ -133,6 +145,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „Es gibt keine registrierten klinischen Studien, die Literatur besteht überwiegend aus Übersichtsarbeiten und Fallberichten, und der Marktsta“ | Nach Neuerstellung des Berichts nicht mehr vorhanden (2026-11-12: der Bericht wurde im November 2026 neu erstellt und enthält diese Aussage nicht mehr; vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Parsabiv (etelcalcetide) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd270093-c6a8-4596-a4ab-e6aa0a2c8a0c) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Parsabiv als Zitat ergänzt | Belegten Abschnitt ergänzt | [Parsabiv — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/parsabiv-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

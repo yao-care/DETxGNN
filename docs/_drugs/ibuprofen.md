@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 225
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ibuprofen: vorhergesagte neue Indikation Akromesomele Dysplasie, Typ Hunter-Thompson (Evidenzstufe L5). Ursprüngliche Indikation: Persistierender Ductus arteriosus (Ductus Arteriosus, Patent)"
 monitor_inn: "IBUPROFEN"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -118,6 +118,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ibuprofen-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Pedea übernommen (EMA-Produktnummer EMEA/H/C/000549), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Behandlung eines hämodynamisch wirksamen offenen Ductus arteriosus Botalli bei Frühgeborenen vor der 34. Schwangerschaftswoche.
+
+Quelle: [Pedea — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/pedea-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000549; Fachinformation aktualisiert am 25/11/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ibuprofen-1 -->
+
 ## Sicherheitsaspekte
 
 - **Wissensgraph-basierte Kontraindikationen** (aus Arzneimittel-Krankheits-Beziehungen, nicht aus Fachinformationstexten): u. a. Bluthochdruck, Leberversagen und Lebererkrankungen, Nierenerkrankungen, Epilepsie, COPD, Thrombozytopenie, Magengeschwür, chronisch-entzündliche Darmerkrankungen, systemischer Lupus erythematodes, Diabetes mellitus, Gerinnungsstörungen, Schlaganfall und zerebrovaskuläre Erkrankungen, Herzinfarkt, Hypothyreose, Kaliummangel, benigne Prostatahyperplasie sowie Substanzabhängigkeit.
@@ -163,6 +175,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-24 | „des persistierenden Ductus arteriosus (PDA) zugelassen war.“ → „des persistierenden Ductus arteriosus (PDA) zugelassen ist.“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „zwar im Handel (2 von 2 gültig), Sicherheitsdaten unvollständig“ → nur „Sicherheitsdaten unvollständig“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Pedea als Zitat ergänzt | Belegten Abschnitt ergänzt | [Pedea — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/pedea-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

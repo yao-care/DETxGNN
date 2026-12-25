@@ -6,7 +6,7 @@ nav_order: 180
 drugbank_id: DB11823
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Esketamine: vorhergesagte neue Indikation Agoraphobie (Evidenzstufe L5). Ursprüngliche Indikation: Depressive Störung"
 monitor_inn: "Esketamine"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
@@ -91,6 +91,19 @@ Zulassungsinhaber laut EMA-Daten: Janssen-Cilag International NV.
 
 <!-- review:end de-lic-20261201s-esketamine-1 -->
 
+<!-- review:begin de-lsmpc-20261225-esketamine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Spravato übernommen (EMA-Produktnummer EMEA/H/C/004535), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Spravato, in Kombination mit einem SSRI oder SNRI, wird bei Erwachsenen mit therapieresistenter Major Depression angewendet, die in der aktuellen mittelgradigen bis schweren depressiven Episode auf mindestens zwei unterschiedliche Therapien mit Antidepressiva nicht angesprochen haben.
+> Spravato, in Kombination mit einer oralen antidepressiven Therapie, wird angewendet bei erwachsenen Patienten mit einer mittelgradigen bis schweren Episode einer Major Depression als akute Kurzzeitbehandlung zur schnellen Reduktion depressiver Symptome, die nach ärztlichem Ermessen einem psychiatrischen Notfall entsprechen.
+
+Quelle: [Spravato — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/spravato-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004535; Fachinformation aktualisiert am 10/09/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-esketamine-1 -->
+
 ## Sicherheitsaspekte
 
 - **Wechselwirkungen:** Insgesamt wurden 70 Wechselwirkungen erfasst. Als **schwerwiegend (Major)** eingestuft sind unter den aufgeführten Beispielen:
@@ -151,6 +164,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Spravato (esketamine hydrochloride) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed) |
 | 2026-12-01 | „Zulassung (Janssen-Cilag) gültig; im Markt“ → Inhaber Janssen-Cilag International NV | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „…, und eine gültige Zulassung“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Spravato als Zitat ergänzt | Belegten Abschnitt ergänzt | [Spravato — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/spravato-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

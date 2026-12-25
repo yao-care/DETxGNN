@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 299
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Micafungin: vorhergesagte neue Indikation Harnwegsinfektion (urinary tract infection) (Evidenzstufe L3). Ursprüngliche Indikation: Candidiasis"
 monitor_inn: "MICAFUNGIN"
 predicted_indications: ["urinary tract infection (disease)"]
@@ -105,6 +105,22 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-micafungin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Mycamine übernommen (EMA-Produktnummer EMEA/H/C/000734), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Mycamine ist indiziert bei:
+> Erwachsenen, Jugendlichen ≥ 16 Jahre und älteren Patienten zur:
+> − Behandlung einer invasiven Candidose;
+> − Behandlung der ösophagealen Candidose bei Patienten, für die eine intravenöse Behandlung angebracht ist;
+> − Prophylaxe von Candida-Infektionen bei Patienten, die sich einer allogenen, hämatopoetischen Stammzelltransplantation unterziehen oder wenn eine Neutropenie (absolute Neutrophilenzahl &lt; 500 Zellen/µl) von mindestens 10 oder mehr Tagen zu erwarten ist.
+
+Quelle: [Mycamine — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/mycamine-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000734; Fachinformation aktualisiert am 13/10/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-micafungin-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph** (aus Arzneimittel-Krankheits-Beziehungen des TxGNN-Wissensgraphen, nicht aus dem Beipackzettel): Nierenerkrankung, Pyoureter
@@ -156,6 +172,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-10-31 | Entfernt: „Klärung des Zulassungsstatus in Deutschland (aktuell nur erloschene Zulassung)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Mycamine als Zitat ergänzt | Belegten Abschnitt ergänzt | [Mycamine — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/mycamine-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

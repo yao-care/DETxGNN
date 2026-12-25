@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 387
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Regadenoson: vorhergesagte neue Indikation Anaphylaxie (Evidenzstufe L5). Ursprüngliche Indikation: Myokardperfusionsbildgebung"
 monitor_inn: "REGADENOSON"
 predicted_indications: ["anaphylaxis", "food-dependent exercise-induced anaphylaxis", "esotropia", "pseudoallergy"]
@@ -108,6 +108,21 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-regadenoson-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Rapiscan übernommen (EMA-Produktnummer EMEA/H/C/001176), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Dieses Arzneimittel darf nur zu diagnostischen Zwecken angewendet werden.
+> Rapiscan ist ein selektiver koronarer Vasodilatator und wird als pharmakologischer Stressauslöser bei erwachsenen Patienten angewendet für:
+> • Myokardperfusionsaufnahmen (myocardial perfusion imaging, MPI) bei nicht ausreichend körperlich belastbaren Patienten.
+> • die Messung der fraktionellen Flussreserve (fractional flow reserve, FFR) der Stenose einer Koronararterie bei Durchführung einer invasiven Koronarangiographie, wenn wiederholte FFR-Messungen nicht zu erwarten sind (siehe Abschnitte 4.2 und 5.1).
+
+Quelle: [Rapiscan — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/rapiscan-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/001176; Fachinformation aktualisiert am 17/12/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-regadenoson-1 -->
+
 ## Sicherheitshinweise
 
 - **Kontraindikationen laut Wissensgraph** (aus Arzneimittel-Krankheits-Beziehungen des TxGNN-Wissensgraphen, nicht aus Packungsbeilagen): Dazu zählen unter anderem
@@ -154,6 +169,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Lexiscan (regadenoson) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=057289f4-2e18-4c1e-bed4-6c1858e2ef16) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Rapiscan als Zitat ergänzt | Belegten Abschnitt ergänzt | [Rapiscan — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/rapiscan-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

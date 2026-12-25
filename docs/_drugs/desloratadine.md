@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 142
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Desloratadine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (Evidenzstufe L5). Ursprüngliche Indikation: Allergische Rhinitis (ganzjährig und saisonal), Urtikaria"
 monitor_inn: "DESLORATADINE"
 predicted_indications: ["nasal cavity disease", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic", "rosacea conjunctivitis"]
@@ -118,6 +118,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-desloratadine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Aerius übernommen (EMA-Produktnummer EMEA/H/C/000313), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Aerius ist indiziert bei Erwachsenen und Jugendlichen ab 12 Jahren zur Besserung der Symptomatik bei:
+> - allergischer Rhinitis (siehe Abschnitt 5.1)
+> - Urtikaria (siehe Abschnitt 5.1)
+
+Quelle: [Aerius — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/aerius-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000313; Fachinformation aktualisiert am 19/03/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-desloratadine-1 -->
+
 ## Sicherheitsaspekte
 
 **Kontraindikationen aus dem Wissensgraphen (nicht aus dem Beipackzettel):** Im TxGNN-Wissensgraphen (PrimeKG) sind für Desloratadin Kontraindikationskanten zu folgenden Erkrankungen hinterlegt:
@@ -174,6 +188,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-12-01 | „Alle acht Zulassungen gültig“ → entfernt; zentrale EU-Zulassungen bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „vermarktet, alle 8 Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „(8 von 8 gültig)“ entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Aerius als Zitat ergänzt | Belegten Abschnitt ergänzt | [Aerius — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/aerius-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

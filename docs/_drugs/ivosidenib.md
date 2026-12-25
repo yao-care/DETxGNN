@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 252
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ivosidenib: vorhergesagte neue Indikation Bulbäre Poliomyelitis (Evidenzstufe L5). Ursprüngliche Indikation: Akute myeloische Leukämie"
 monitor_inn: "IVOSIDENIB"
 predicted_indications: ["bulbar polio"]
@@ -102,6 +102,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ivosidenib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Tibsovo übernommen (EMA-Produktnummer EMEA/H/C/005936), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Tibsovo in Kombination mit Azacitidin wird angewendet zur Behandlung von erwachsenen Patienten mit neu diagnostizierter akuter myeloischer Leukämie (AML) mit einer Isocitrat-Dehydrogenase-1 (IDH1)-R132-Mutation, die für eine Standard-Induktionschemotherapie nicht geeignet sind (siehe Abschnitt 5.1).
+> Tibsovo als Monotherapie wird angewendet zur Behandlung von erwachsenen Patienten mit lokal fortgeschrittenem oder metastasiertem Cholangiokarzinom mit einer IDH1-R132-Mutation, die zuvor bereits mit mindestens einer systemischen Therapie behandelt worden sind (siehe Abschnitt 5.1).
+
+Quelle: [Tibsovo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tibsovo-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005936; Fachinformation aktualisiert am 25/02/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ivosidenib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -156,6 +169,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-10-31 | Entfernt: „Aktuellen Verfügbarkeitsstatus in Deutschland prüfen, da nur eine erloschene Zulassung vorliegt“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Tibsovo als Zitat ergänzt | Belegten Abschnitt ergänzt | [Tibsovo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tibsovo-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

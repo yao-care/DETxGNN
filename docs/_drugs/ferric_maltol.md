@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "FERRIC MALTOL"
 predicted_indications: ["vitamin B12- and folate-independent constitutional megaloblastic anemia", "IRIDA syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ferric Maltol: vorhergesagte neue Indikation Vitamin B12- and folate-independent constitutional megaloblastic anemia (Evidenzstufe L5). Ursprüngliche Indikation: Anemia, Iron-Deficiency"
 ---
 
@@ -78,6 +78,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-ferric_maltol-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Feraccru übernommen (EMA-Produktnummer EMEA/H/C/002733), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Feraccru wird angewendet zur Behandlung des Eisenmangels bei Erwachsenen und Jugendlichen im Alter von 12 Jahren und älter.
+
+Quelle: [Feraccru — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/feraccru-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002733; Fachinformation aktualisiert am 25/06/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ferric_maltol-1 -->
+
 ## Sicherheitsaspekte
 
 Das Modell weist auf mögliche Kontraindikationen im Zusammenhang mit folgenden Erkrankungen hin (keine Angaben aus dem Beipackzettel):
@@ -106,11 +118,12 @@ Die Vorhersage stützt sich allein auf das Modell (Evidenzniveau L5); es gibt we
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Accrufer (ferric maltol) prescribing information, Shield TX (UK) Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=367ac157-2d25-4f34-99ce-b126e0f03851) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Feraccru als Zitat ergänzt | Belegten Abschnitt ergänzt | [Feraccru — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/feraccru-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

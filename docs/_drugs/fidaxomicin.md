@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 196
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fidaxomicin: vorhergesagte neue Indikation Staphylococcal Scalded Skin Syndrome (Evidenzstufe L5). Ursprüngliche Indikation: Clostridien-Infektionen"
 monitor_inn: "FIDAXOMICIN"
 predicted_indications: ["staphylococcal scalded skin syndrome", "bullous impetigo", "inhalational botulism", "impetigo", "toxin-mediated infectious botulism", "vulvovaginal candidiasis", "hordeolum", "staphylococcus aureus pneumonia", "punctate epithelial keratoconjunctivitis"]
@@ -117,6 +117,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-fidaxomicin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Dificlir übernommen (EMA-Produktnummer EMEA/H/C/002087), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> DIFICLIR Filmtabletten werden angewendet zur Behandlung von Clostridioides-difficile-Infektionen (CDI), auch bekannt unter der Bezeichnung Clostridioides-difficile-assoziierte Diarrhö (CDAD), bei Erwachsenen, Kindern und Jugendlichen mit einem Körpergewicht von mindestens 12,5 kg (siehe Abschnitt 4.2 und 5.1).
+> Offizielle Leitlinien zum angemessenen Gebrauch von Antibiotika sollten berücksichtigt werden.
+
+Quelle: [Dificlir — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/dificlir-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002087; Fachinformation aktualisiert am 30/09/2024; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-fidaxomicin-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen:** Insgesamt wurden 79 Wechselwirkungen identifiziert. Auszug aus den zusammengestellten Daten:
@@ -160,6 +173,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Hinweis: Die Zulassung ist als erloschen/aufgehoben geführt (Inhaber: Tillotts Pharma GmbH)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „Zudem ist die deutsche Zulassung erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Dificid (fidaxomicin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd966338-c820-4270-b704-09ef75fa3ceb) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Dificlir als Zitat ergänzt | Belegten Abschnitt ergänzt | [Dificlir — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/dificlir-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

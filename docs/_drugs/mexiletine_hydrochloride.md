@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00379
 monitor_inn: "Mexiletine"
 predicted_indications: ["hypertrichosis (disease)", "nephrogenic syndrome of inappropriate antidiuresis", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "migraine disorder", "isolated genetic hair shaft abnormality", "pulmonary hypertension", "migraine with brainstem aura", "headache disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Mexiletine Hydrochloride: vorhergesagte neue Indikation Hypertrichose (hypertrichosis (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: Myotonic Disorders"
 ---
 
@@ -79,6 +79,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-mexiletine_hydrochloride-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Namuscla übernommen (EMA-Produktnummer EMEA/H/C/004584), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Namuscla ist für die symptomatische Behandlung von Myotonie bei Kindern im Alter von 6 bis 11 Jahren mit einem Gewicht von mindestens 20 kg, Jugendlichen im Alter von 12 bis 17 Jahren und erwachsenen Patienten ab 18 Jahren mit nicht-dystrophen myotonischen Erkrankungen indiziert.
+
+Quelle: [Namuscla — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/namuscla-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004584; Fachinformation aktualisiert am 03/06/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-mexiletine_hydrochloride-1 -->
+
 ## Sicherheitshinweise
 
 Angaben zur Sicherheit entnehmen Sie bitte der Fachinformation.
@@ -99,11 +111,12 @@ Die Vorhersage für Hypertrichose beruht ausschließlich auf einem Modellwert, o
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: mexiletine hydrochloride prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dbf86f7-2b2d-40fb-868b-ee7d7a95556e) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Namuscla als Zitat ergänzt | Belegten Abschnitt ergänzt | [Namuscla — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/namuscla-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 385
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rasburicase: vorhergesagte neue Indikation Renale Hypourikämie (Evidenzstufe L5). Ursprüngliche Indikation: Hyperurikämie"
 monitor_inn: "RASBURICASE"
 predicted_indications: ["hypouricemia, renal", "hypoxanthine guanine phosphoribosyltransferase partial deficiency", "hepatic porphyria", "primitive portal vein thrombosis", "idiopathic copper-associated cirrhosis", "early-onset familial noncirrhotic portal hypertension", "hepatoportal sclerosis", "hepatopulmonary syndrome", "renal tubular acidosis", "disorder of phenylalanine metabolism"]
@@ -115,6 +115,18 @@ Zulassungsinhaber laut EMA-Daten: Sanofi Winthrop Industrie.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-rasburicase-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Fasturtec übernommen (EMA-Produktnummer EMEA/H/C/000331), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Zur Behandlung und zur Prophylaxe einer akuten Hyperurikämie, um ein akutes Nierenversagen bei Erwachsenen, Kindern und Jugendlichen (im Alter von 0 bis 17 Jahren) mit hämatologischen Malignomen mit hoher Tumorlast und dem Risiko einer raschen Tumorlyse oder -verringerung nach Beginn der Chemotherapie zu verhindern.
+
+Quelle: [Fasturtec — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/fasturtec-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000331; Fachinformation aktualisiert am 12/08/2024; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-rasburicase-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: Insgesamt wurden 13 Wechselwirkungen identifiziert.
@@ -164,6 +176,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Elitek (rasburicase) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ae10bc4-6b65-402f-9db5-2d7753054922) |
 | 2026-12-01 | „Die einzige Zulassung (Sanofi) gültig; im Handel“ → Inhaber Sanofi Winthrop Industrie | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Fasturtec als Zitat ergänzt | Belegten Abschnitt ergänzt | [Fasturtec — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/fasturtec-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

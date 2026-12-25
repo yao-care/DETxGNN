@@ -5,7 +5,7 @@ parent: Hohe Evidenz (L1-L2)
 nav_order: 229
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Idelalisib: vorhergesagte neue Indikation Mantelzell-Lymphom (Evidenzstufe L2). Ursprüngliche Indikation: Non-Hodgkin-Lymphom"
 monitor_inn: "IDELALISIB"
 predicted_indications: ["mantle cell lymphoma", "Hodgkins lymphoma", "myeloid leukemia", "chronic myelogenous leukemia, BCR-ABL1 positive", "small intestinal Burkitt lymphoma", "colon adenocarcinoma"]
@@ -109,6 +109,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-idelalisib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Zydelig übernommen (EMA-Produktnummer EMEA/H/C/003843), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Zydelig wird in Kombination mit Rituximab zur Behandlung von erwachsenen Patienten mit chronischer lymphatischer Leukämie (CLL) angewendet:
+> • die mindestens eine vorangehende Therapie erhalten haben (siehe Abschnitt 4.4), oder
+> • als Erstlinientherapie bei Vorliegen einer 17p-Deletion oder einer TP53-Mutation bei Patienten, für die keine anderen Therapien geeignet sind (siehe Abschnitt 4.4).
+
+Quelle: [Zydelig — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/zydelig-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/003843; Fachinformation aktualisiert am 21/10/2024; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-idelalisib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -167,6 +181,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „ie Zulassung in Deutschland ist erloschen, und d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „da der Markt nur eine stornierte Zulassung aufweist“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Zydelig (idelalisib) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Zydelig als Zitat ergänzt | Belegten Abschnitt ergänzt | [Zydelig — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/zydelig-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

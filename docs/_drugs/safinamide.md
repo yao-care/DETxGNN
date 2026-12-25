@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 419
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Safinamide: vorhergesagte neue Indikation Rasmussen-Enzephalitis (Rasmussen subacute encephalitis) (Evidenzstufe L5). Ursprüngliche Indikation: Parkinson-Krankheit"
 monitor_inn: "safinamide"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration"]
@@ -96,6 +96,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-safinamide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Xadago übernommen (EMA-Produktnummer EMEA/H/C/002396), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Xadago ist indiziert für die Behandlung von erwachsenen Patienten mit idiopathischer Parkinson- Krankheit (PK) als Zusatztherapie zu einer stabilen Dosis Levodopa (L-Dopa) (als Monotherapie oder in Kombination mit anderen Parkinson-Arzneimitteln) bei Patienten im mittleren bis Spätstadium mit Fluktuationen.
+
+Quelle: [Xadago — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/xadago-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002396; Fachinformation aktualisiert am 09/02/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-safinamide-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen:** Insgesamt wurden 110 Wechselwirkungen erfasst. Auszug:
@@ -136,6 +148,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-12 | Tabelle: Xadago (EMEA/H/C/002396) ist gültig, nicht erloschen | Durch die programmatisch erzeugte Zulassungstabelle ersetzt (vorher: Korrigiert) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Xadago (safinamide mesylate) prescribing information, MDD US Operations LLC, a subsidiary of Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4d65f28-983f-42b4-bb23-023ae0fe81b2) |
 | 2026-12-01 | „in Verkehr (1 von 1 gültig), und Krankheitsursache nicht adressiert“ → nur Mechanismus | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Xadago als Zitat ergänzt | Belegten Abschnitt ergänzt | [Xadago — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/xadago-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

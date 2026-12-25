@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 473
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOLVAPTAN"
 predicted_indications: ["renal-hepatic-pancreatic dysplasia", "karyomegalic interstitial nephritis", "thoracic malformation", "Joubert syndrome with renal defect", "adult familial nephronophthisis-spastic quadriparesia syndrome", "Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature"]
 description: "Tolvaptan: vorhergesagte neue Indikation Renal-hepatic-pancreatic dysplasia (Evidenzstufe L5). Ursprüngliche Indikation: Inappropriate ADH Syndrome"
@@ -107,6 +107,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-tolvaptan-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Jinarc übernommen (EMA-Produktnummer EMEA/H/C/002788), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Jinarc wird angewendet, um die Progression von Zystenentwicklung und Niereninsuffizienz bei autosomal-dominanter polyzystischer Nierenerkrankung (ADPKD) bei Erwachsenen mit chronischer Nierenerkrankung (CKD) im Stadium 1 bis 4 zu Behandlungsbeginn mit Anzeichen für rasch fortschreitende Erkrankung zu verlangsamen (siehe Abschnitt 5.1).
+
+Quelle: [Jinarc — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/jinarc-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002788; Fachinformation aktualisiert am 19/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-tolvaptan-1 -->
+
 ## Sicherheitsaspekte
 
 - **Hinweise aus dem Wissensgraphen (keine Packungsbeilage):** Im TxGNN-Wissensgraphen sind folgende Kontraindikationen hinterlegt: Leberversagen, Leberzirrhose, Substanzmissbrauch/-abhängigkeit, aktive Magengeschwürerkrankung, demyelinisierende Erkrankung.
@@ -163,6 +175,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-10-31 | Entfernt: „Prüfung der regionalen Verfügbarkeit, da in Deutschland nur erloschene Zulassungen vorliegen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „und die Hepatotoxizität sowie der erloschene Zulassungsstatus erfordern Vorsicht“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Jinarc als Zitat ergänzt | Belegten Abschnitt ergänzt | [Jinarc — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/jinarc-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

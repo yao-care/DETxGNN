@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "DUPILUMAB"
 predicted_indications: ["bronchitis", "acne keloid", "exanthem (disease)", "neonatal dermatomyositis", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dupilumab: vorhergesagte neue Indikation Bronchitis (Evidenzstufe L5). Ursprüngliche Indikation: Dermatitis, Atopic"
 ---
 
@@ -94,6 +94,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-dupilumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Dupixent übernommen (EMA-Produktnummer EMEA/H/C/004390), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Atopische Dermatitis
+> Erwachsene und Jugendliche
+> Dupixent wird angewendet zur Behandlung von mittelschwerer bis schwerer atopischer Dermatitis (AD) bei Erwachsenen und Jugendlichen ab 12 Jahren, die für eine systemische Therapie in Betracht kommen.
+
+Quelle: [Dupixent — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/dupixent-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004390; Fachinformation aktualisiert am 18/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-dupilumab-1 -->
+
 ## Sicherheitshinweise
 
 **Arzneimittelwechselwirkungen:** Für Dupilumab sind 53 Wechselwirkungen erfasst. Als schwerwiegend (Major) eingestuft sind unter anderem Adalimumab, Baricitinib, Certolizumab pegol und Cladribin. Mäßige Wechselwirkungen bestehen u. a. mit Warfarin, Roflumilast, Azathioprin, Ciclosporin und Denosumab; Zinksalze sind als geringfügig eingestuft.
@@ -117,11 +131,12 @@ Für Bronchitis liegt weder eine direkte Studie noch eine direkte Publikation vo
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Dupixent (dupilumab) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Dupixent als Zitat ergänzt | Belegten Abschnitt ergänzt | [Dupixent — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/dupixent-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

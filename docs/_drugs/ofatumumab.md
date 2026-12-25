@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "OFATUMUMAB"
 predicted_indications: ["follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma", "Langerhans cell histiocytosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ofatumumab: vorhergesagte neue Indikation Follikuläres Lymphom (Evidenzstufe L2). Ursprüngliche Indikation: Multiple Sklerose, schubförmig remittierend"
 ---
 
@@ -108,6 +108,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 Die Zulassung ist eine zentrale EU-Zulassung der EMA und betrifft ausschließlich die Multiple Sklerose. Das follikuläre Lymphom ist keine zugelassene Indikation dieses Produkts.
 
+<!-- review:begin de-lsmpc-20261225-ofatumumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Kesimpta übernommen (EMA-Produktnummer EMEA/H/C/005410), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Kesimpta wird angewendet zur Behandlung von erwachsenen Patienten mit schubförmig verlaufender multipler Sklerose (Relapsing Multiple Sclerosis, RMS) mit aktiver Erkrankung, definiert durch klinischen Befund oder Bildgebung (siehe Abschnitt 5.1).
+
+Quelle: [Kesimpta — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/kesimpta-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005410; Fachinformation aktualisiert am 10/11/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ofatumumab-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -153,11 +165,12 @@ Für das follikuläre Lymphom liegen mehrere abgeschlossene Phase-2-Studien eins
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Kesimpta als Zitat ergänzt | Belegten Abschnitt ergänzt | [Kesimpta — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/kesimpta-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -6,7 +6,7 @@ nav_order: 398
 drugbank_id: DB08864
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rilpivirine: vorhergesagte neue Indikation Felines erworbenes Immundefizienzsyndrom (Evidenzstufe L5). Ursprüngliche Indikation: HIV-Infektionen"
 monitor_inn: "RILPIVIRINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -102,6 +102,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-rilpivirine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Edurant übernommen (EMA-Produktnummer EMEA/H/C/002264), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> EDURANT in Kombination mit anderen antiretroviralen Arzneimitteln wird angewendet zur Behandlung von Infektionen mit dem humanen Immundefizienz-Virus Typ 1 (HIV-1) bei erwachsenen und pädiatrischen Patienten mit einem Körpergewicht von mindestens 25 kg ohne bekannte Resistenz-assoziierte Mutationen gegenüber Arzneimitteln der Klasse der Nicht- Nukleosidischen Reverse-Transkriptase-Inhibitoren (NNRTI) und einer Viruslast von ≤ 100 000 HIV-1-RNA-Kopien/ml (siehe Abschnitte 4.4 und 5.1).
+> Die Anwendung von EDURANT soll anhand der Ergebnisse des genotypischen Resistenztests ausgerichtet werden (siehe Abschnitte 4.4 und 5.1).
+
+Quelle: [Edurant — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/edurant-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002264; Fachinformation aktualisiert am 11/04/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-rilpivirine-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (PrimeKG, keine Packungsbeilagen-Angabe)**: Long-QT-Syndrom (auch familiär), Torsades de Pointes, Leberversagen und Lebererkrankungen, Nierenerkrankungen, Gallenblasenerkrankungen, chronische Hepatitis-B-Infektion, Fettlebererkrankung/nichtalkoholische Steatohepatitis, Laktatazidose, Fanconi-Syndrom, Hypophosphatämie, Osteomalazie, Rachitis, Adipositas, Pyoureter sowie pathologische Frakturen.
@@ -153,6 +166,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Alle sechs Zulassungen sind laut den Daten aufgehoben (zentrale EU-Zulassungen, EMEA-Nummern)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „und alle deutschen Zulassungen von Rilpivirin sind aufgehoben“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Edurant als Zitat ergänzt | Belegten Abschnitt ergänzt | [Edurant — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/edurant-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

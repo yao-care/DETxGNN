@@ -6,7 +6,7 @@ nav_order: 178
 drugbank_id: DB08871
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eribulin: vorhergesagte neue Indikation Autosomal-rezessives familiäres Mittelmeerfieber (Evidenzstufe L5). Ursprüngliche Indikation: Brustkrebs (Brustneoplasien)"
 monitor_inn: "ERIBULIN"
 predicted_indications: ["autosomal recessive familial Mediterranean fever", "dermatofibrosarcoma protuberans", "pleural mesothelioma", "malignant peritoneal mesothelioma", "pleural adenomatoid tumor", "pleural biphasic mesothelioma", "fibroblastic neoplasm", "pleural epithelioid mesothelioma", "heart fibrosarcoma"]
@@ -97,6 +97,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-eribulin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Eribulin Baxter übernommen (EMA-Produktnummer EMEA/H/C/006191), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Eribulin Baxter ist indiziert für die Behandlung von erwachsenen Patienten mit lokal fortgeschrittenem oder metastasiertem Brustkrebs, bei denen nach mindestens einer Chemotherapie zur Behandlung einer fortgeschrittenen Erkrankung eine Progression eingetreten ist (siehe Abschnitt 5.1). Die Vortherapien sollen ein Anthrazyklin und ein Taxan entweder als adjuvante Therapie oder zur Behandlung der Metastasen enthalten haben, es sei denn, diese Behandlungen waren ungeeignet für den Patienten.
+
+Quelle: [Eribulin Baxter — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/eribulin-baxter-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/006191; Fachinformation aktualisiert am 24/02/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-eribulin-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -149,6 +161,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Zudem sind in Deutschland derzeit alle Zulassungen aufgehoben“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Halaven (eribulin mesylate) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31ce4750-ded5-4a0b-95e9-f229fa6bc822) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Eribulin Baxter als Zitat ergänzt | Belegten Abschnitt ergänzt | [Eribulin Baxter — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/eribulin-baxter-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

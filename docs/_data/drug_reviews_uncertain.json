@@ -1,556 +1,1695 @@
 {
- "_doc": "藥物頁待查清單（2026-11-12 建，比照 TwTxGNN docs/_data/drug_reviews_uncertain.json）。項目不刪：查清標 status: resolved（附 record_ids，指向 docs/_data/drug_reviews.json 的紀錄），查不出定論標 status: unresolvable（附 searched、unresolvable_reason）。",
- "items": [
-  {
-   "source": "原適應症交叉驗證（scripts/check_original_indications.py）",
-   "drug": "midazolam",
-   "file": "midazolam.md",
-   "status": "resolved",
-   "claim": "Epilepsie",
-   "foreign_phrases": [
-    "epilepsie"
-   ],
-   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
-   "resolved": "2026-12-01",
-   "resolution": "正確：本站資料範圍是 EMA 集中許可；midazolam 唯一的集中許可 EMEA/H/C/002267（Buccolam）的治療領域是「Epilepsy」，格照譯為 Epilepsie"
-  },
-  {
-   "file": "alanine.md",
-   "drug": "alanine",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: alanine, Alanine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'alanine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'alanine'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'alanine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'alanine'"
-  },
-  {
-   "file": "aspartic_acid.md",
-   "drug": "aspartic_acid",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: aspartic acid, Aspartic Acid",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'aspartic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'aspartic acid'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'aspartic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'aspartic acid'"
-  },
-  {
-   "file": "avibactam.md",
-   "drug": "avibactam",
-   "source": "mechanism of action",
-   "status": "resolved",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: AVIBACTAM, Avibactam, avibactam",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'avibactam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1689063 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'avibactam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1689063 has no mechanism entry",
-   "resolved": "2026-12-01",
-   "record_ids": [
-    "de-moa-20261201-avibactam-1"
-   ],
-   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
-  },
-  {
-   "file": "ceftolozane.md",
-   "drug": "ceftolozane",
-   "source": "mechanism of action",
-   "status": "resolved",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: Ceftolozane, ceftolozane",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'ceftolozane' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2103872 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'ceftolozane' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2103872 has no mechanism entry",
-   "resolved": "2026-12-01",
-   "record_ids": [
-    "de-moa-20261201-ceftolozane-1"
-   ],
-   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
-  },
-  {
-   "file": "ethinylestradiol.md",
-   "drug": "ethinylestradiol",
-   "source": "mechanism of action",
-   "status": "resolved",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
-   ],
-   "reason": "no single-ingredient US prescription label for 'ethinylestradiol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'ethinylestradiol'",
-   "resolved": "2026-12-01",
-   "record_ids": [
-    "de-moa-20261201-ethinylestradiol-1"
-   ],
-   "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
-  },
-  {
-   "file": "glutamic_acid.md",
-   "drug": "glutamic_acid",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: glutamic acid, Glutamic Acid",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'glutamic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'glutamic acid'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'glutamic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'glutamic acid'"
-  },
-  {
-   "file": "glycine.md",
-   "drug": "glycine",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: glycine, Glycine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'glycine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL773 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'glycine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL773 has no mechanism entry"
-  },
-  {
-   "file": "grazoprevir.md",
-   "drug": "grazoprevir",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: GRAZOPREVIR, Grazoprevir, grazoprevir",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'grazoprevir' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'grazoprevir'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'grazoprevir' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'grazoprevir'"
-  },
-  {
-   "file": "halofuginone.md",
-   "drug": "halofuginone",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: HALOFUGINONE, Halofuginone, halofuginone",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'halofuginone' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'halofuginone'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'halofuginone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'halofuginone'"
-  },
-  {
-   "file": "histidine.md",
-   "drug": "histidine",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: histidine, Histidine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'histidine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'histidine'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'histidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'histidine'"
-  },
-  {
-   "file": "imidacloprid.md",
-   "drug": "imidacloprid",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: IMIDACLOPRID, Imidacloprid, imidacloprid",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'imidacloprid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'imidacloprid'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'imidacloprid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'imidacloprid'"
-  },
-  {
-   "file": "indacaterol.md",
-   "drug": "indacaterol",
-   "source": "mechanism of action",
-   "status": "resolved",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: INDACATEROL, Indacaterol, indacaterol",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'indacaterol' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1095777 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'indacaterol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1095777 has no mechanism entry",
-   "resolved": "2026-12-01",
-   "record_ids": [
-    "de-moa-20261201-indacaterol-1"
-   ],
-   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
-  },
-  {
-   "file": "iron.md",
-   "drug": "iron",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: IRON, Iron, iron",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'iron' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'iron'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'iron' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'iron'"
-  },
-  {
-   "file": "lefamulin.md",
-   "drug": "lefamulin",
-   "source": "mechanism of action",
-   "status": "resolved",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: Lefamulin, lefamulin",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'lefamulin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL3291398 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'lefamulin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL3291398 has no mechanism entry",
-   "resolved": "2026-12-01",
-   "record_ids": [
-    "de-moa-20261201-lefamulin-1"
-   ],
-   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
-  },
-  {
-   "file": "methionine.md",
-   "drug": "methionine",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: methionine, Methionine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'methionine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'methionine'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'methionine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'methionine'"
-  },
-  {
-   "file": "orbifloxacin.md",
-   "drug": "orbifloxacin",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: ORBIFLOXACIN, Orbifloxacin, orbifloxacin",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'orbifloxacin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'orbifloxacin'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'orbifloxacin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'orbifloxacin'"
-  },
-  {
-   "file": "oteracil.md",
-   "drug": "oteracil",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: OTERACIL, Oteracil, oteracil",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'oteracil' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'oteracil'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'oteracil' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'oteracil'"
-  },
-  {
-   "file": "panobinostat.md",
-   "drug": "panobinostat",
-   "source": "mechanism of action",
-   "status": "resolved",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: panobinostat, Panobinostat",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'panobinostat' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL483254 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'panobinostat' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL483254 has no mechanism entry",
-   "resolved": "2026-12-01",
-   "record_ids": [
-    "de-moa-20261201-panobinostat-1"
-   ],
-   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
-  },
-  {
-   "file": "phenylalanine.md",
-   "drug": "phenylalanine",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: phenylalanine, Phenylalanine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'phenylalanine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'phenylalanine'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'phenylalanine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'phenylalanine'"
-  },
-  {
-   "file": "pseudoephedrine.md",
-   "drug": "pseudoephedrine",
-   "source": "mechanism of action",
-   "status": "resolved",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: pseudoephedrine, Pseudoephedrine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'pseudoephedrine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1590 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pseudoephedrine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1590 has no mechanism entry",
-   "resolved": "2026-12-01",
-   "record_ids": [
-    "de-moa-20261201-pseudoephedrine-1"
-   ],
-   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
-  },
-  {
-   "file": "serine.md",
-   "drug": "serine",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: serine, Serine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'serine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'serine'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'serine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'serine'"
-  },
-  {
-   "file": "threonine.md",
-   "drug": "threonine",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: threonine, Threonine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'threonine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'threonine'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'threonine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'threonine'"
-  },
-  {
-   "file": "tildipirosin.md",
-   "drug": "tildipirosin",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: TILDIPIROSIN, Tildipirosin, tildipirosin",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'tildipirosin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tildipirosin'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tildipirosin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tildipirosin'"
-  },
-  {
-   "file": "tolfenamic_acid.md",
-   "drug": "tolfenamic_acid",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: TOLFENAMIC ACID, Tolfenamic Acid, tolfenamic acid",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'tolfenamic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tolfenamic acid'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tolfenamic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tolfenamic acid'"
-  },
-  {
-   "file": "tryptophan.md",
-   "drug": "tryptophan",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: tryptophan, Tryptophan",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'tryptophan' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL54976 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tryptophan' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL54976 has no mechanism entry"
-  },
-  {
-   "file": "tyrosine.md",
-   "drug": "tyrosine",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: tyrosine, Tyrosine",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'tyrosine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL925 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tyrosine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL925 has no mechanism entry"
-  },
-  {
-   "file": "vernakalant.md",
-   "drug": "vernakalant",
-   "source": "mechanism of action",
-   "status": "resolved",
-   "added": "2026-11-19",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: Vernakalant, vernakalant",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'vernakalant' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2111112 has no mechanism entry",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vernakalant' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2111112 has no mechanism entry",
-   "resolved": "2026-12-01",
-   "record_ids": [
-    "de-moa-20261201-vernakalant-1"
-   ],
-   "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
-  },
-  {
-   "file": "fenbendazole.md",
-   "drug": "fenbendazole",
-   "source": "mechanism of action",
-   "status": "unresolvable",
-   "added": "2026-11-20",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism",
-    "openFDA drug label bulk download (human prescription), names tried: FENBENDAZOLE, Fenbendazole, fenbendazole",
-    "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
-   ],
-   "reason": "no single-ingredient US prescription label for 'fenbendazole' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'fenbendazole'",
-   "checked": "2026-12-01",
-   "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'fenbendazole' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'fenbendazole'"
-  },
-  {
-   "file": "l-lysine_hydrochloride.md",
-   "drug": "l-lysine_hydrochloride",
-   "source": "mechanism of action",
-   "status": "open",
-   "added": "2026-12-21",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
-   ],
-   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'l' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'l'"
-  },
-  {
-   "file": "oxalic_acid_dihydrate.md",
-   "drug": "oxalic_acid_dihydrate",
-   "source": "mechanism of action",
-   "status": "open",
-   "added": "2026-12-21",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
-   ],
-   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'oxalic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'oxalic acid'"
-  }
- ]
+  "_doc": "藥物頁待查清單（2026-11-12 建，比照 TwTxGNN docs/_data/drug_reviews_uncertain.json）。項目不刪：查清標 status: resolved（附 record_ids，指向 docs/_data/drug_reviews.json 的紀錄），查不出定論標 status: unresolvable（附 searched、unresolvable_reason）。",
+  "items": [
+    {
+      "source": "原適應症交叉驗證（scripts/check_original_indications.py）",
+      "drug": "midazolam",
+      "file": "midazolam.md",
+      "status": "resolved",
+      "claim": "Epilepsie",
+      "foreign_phrases": [
+        "epilepsie"
+      ],
+      "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
+      "resolved": "2026-12-01",
+      "resolution": "正確：本站資料範圍是 EMA 集中許可；midazolam 唯一的集中許可 EMEA/H/C/002267（Buccolam）的治療領域是「Epilepsy」，格照譯為 Epilepsie"
+    },
+    {
+      "file": "alanine.md",
+      "drug": "alanine",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: alanine, Alanine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'alanine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'alanine'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'alanine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'alanine'"
+    },
+    {
+      "file": "aspartic_acid.md",
+      "drug": "aspartic_acid",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: aspartic acid, Aspartic Acid",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'aspartic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'aspartic acid'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'aspartic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'aspartic acid'"
+    },
+    {
+      "file": "avibactam.md",
+      "drug": "avibactam",
+      "source": "mechanism of action",
+      "status": "resolved",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: AVIBACTAM, Avibactam, avibactam",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'avibactam' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1689063 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'avibactam' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1689063 has no mechanism entry",
+      "resolved": "2026-12-01",
+      "record_ids": [
+        "de-moa-20261201-avibactam-1"
+      ],
+      "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
+    },
+    {
+      "file": "ceftolozane.md",
+      "drug": "ceftolozane",
+      "source": "mechanism of action",
+      "status": "resolved",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: Ceftolozane, ceftolozane",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'ceftolozane' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2103872 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'ceftolozane' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2103872 has no mechanism entry",
+      "resolved": "2026-12-01",
+      "record_ids": [
+        "de-moa-20261201-ceftolozane-1"
+      ],
+      "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
+    },
+    {
+      "file": "ethinylestradiol.md",
+      "drug": "ethinylestradiol",
+      "source": "mechanism of action",
+      "status": "resolved",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism"
+      ],
+      "reason": "no single-ingredient US prescription label for 'ethinylestradiol' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'ethinylestradiol'",
+      "resolved": "2026-12-01",
+      "record_ids": [
+        "de-moa-20261201-ethinylestradiol-1"
+      ],
+      "resolution": "2026-12-01 放寬比對（前驅藥／鹽類字樣、INN→USAN 補表、複方仿單節錄）重抓後找到來源"
+    },
+    {
+      "file": "glutamic_acid.md",
+      "drug": "glutamic_acid",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: glutamic acid, Glutamic Acid",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'glutamic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'glutamic acid'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'glutamic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'glutamic acid'"
+    },
+    {
+      "file": "glycine.md",
+      "drug": "glycine",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: glycine, Glycine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'glycine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL773 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'glycine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL773 has no mechanism entry"
+    },
+    {
+      "file": "grazoprevir.md",
+      "drug": "grazoprevir",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: GRAZOPREVIR, Grazoprevir, grazoprevir",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'grazoprevir' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'grazoprevir'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'grazoprevir' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'grazoprevir'"
+    },
+    {
+      "file": "halofuginone.md",
+      "drug": "halofuginone",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: HALOFUGINONE, Halofuginone, halofuginone",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'halofuginone' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'halofuginone'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'halofuginone' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'halofuginone'"
+    },
+    {
+      "file": "histidine.md",
+      "drug": "histidine",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: histidine, Histidine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'histidine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'histidine'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'histidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'histidine'"
+    },
+    {
+      "file": "imidacloprid.md",
+      "drug": "imidacloprid",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: IMIDACLOPRID, Imidacloprid, imidacloprid",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'imidacloprid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'imidacloprid'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'imidacloprid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'imidacloprid'"
+    },
+    {
+      "file": "indacaterol.md",
+      "drug": "indacaterol",
+      "source": "mechanism of action",
+      "status": "resolved",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: INDACATEROL, Indacaterol, indacaterol",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'indacaterol' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1095777 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'indacaterol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1095777 has no mechanism entry",
+      "resolved": "2026-12-01",
+      "record_ids": [
+        "de-moa-20261201-indacaterol-1"
+      ],
+      "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
+    },
+    {
+      "file": "iron.md",
+      "drug": "iron",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: IRON, Iron, iron",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'iron' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'iron'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'iron' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'iron'"
+    },
+    {
+      "file": "lefamulin.md",
+      "drug": "lefamulin",
+      "source": "mechanism of action",
+      "status": "resolved",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: Lefamulin, lefamulin",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'lefamulin' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL3291398 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'lefamulin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL3291398 has no mechanism entry",
+      "resolved": "2026-12-01",
+      "record_ids": [
+        "de-moa-20261201-lefamulin-1"
+      ],
+      "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
+    },
+    {
+      "file": "methionine.md",
+      "drug": "methionine",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: methionine, Methionine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'methionine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'methionine'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'methionine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'methionine'"
+    },
+    {
+      "file": "orbifloxacin.md",
+      "drug": "orbifloxacin",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: ORBIFLOXACIN, Orbifloxacin, orbifloxacin",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'orbifloxacin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'orbifloxacin'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'orbifloxacin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'orbifloxacin'"
+    },
+    {
+      "file": "oteracil.md",
+      "drug": "oteracil",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: OTERACIL, Oteracil, oteracil",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'oteracil' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'oteracil'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'oteracil' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'oteracil'"
+    },
+    {
+      "file": "panobinostat.md",
+      "drug": "panobinostat",
+      "source": "mechanism of action",
+      "status": "resolved",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: panobinostat, Panobinostat",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'panobinostat' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL483254 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'panobinostat' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL483254 has no mechanism entry",
+      "resolved": "2026-12-01",
+      "record_ids": [
+        "de-moa-20261201-panobinostat-1"
+      ],
+      "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
+    },
+    {
+      "file": "phenylalanine.md",
+      "drug": "phenylalanine",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: phenylalanine, Phenylalanine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'phenylalanine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'phenylalanine'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'phenylalanine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'phenylalanine'"
+    },
+    {
+      "file": "pseudoephedrine.md",
+      "drug": "pseudoephedrine",
+      "source": "mechanism of action",
+      "status": "resolved",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: pseudoephedrine, Pseudoephedrine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'pseudoephedrine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL1590 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'pseudoephedrine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1590 has no mechanism entry",
+      "resolved": "2026-12-01",
+      "record_ids": [
+        "de-moa-20261201-pseudoephedrine-1"
+      ],
+      "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
+    },
+    {
+      "file": "serine.md",
+      "drug": "serine",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: serine, Serine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'serine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'serine'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'serine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'serine'"
+    },
+    {
+      "file": "threonine.md",
+      "drug": "threonine",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: threonine, Threonine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'threonine' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'threonine'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'threonine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'threonine'"
+    },
+    {
+      "file": "tildipirosin.md",
+      "drug": "tildipirosin",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: TILDIPIROSIN, Tildipirosin, tildipirosin",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'tildipirosin' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tildipirosin'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tildipirosin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tildipirosin'"
+    },
+    {
+      "file": "tolfenamic_acid.md",
+      "drug": "tolfenamic_acid",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: TOLFENAMIC ACID, Tolfenamic Acid, tolfenamic acid",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'tolfenamic acid' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'tolfenamic acid'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tolfenamic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tolfenamic acid'"
+    },
+    {
+      "file": "tryptophan.md",
+      "drug": "tryptophan",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: tryptophan, Tryptophan",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'tryptophan' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL54976 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tryptophan' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL54976 has no mechanism entry"
+    },
+    {
+      "file": "tyrosine.md",
+      "drug": "tyrosine",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: tyrosine, Tyrosine",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'tyrosine' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL925 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tyrosine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL925 has no mechanism entry"
+    },
+    {
+      "file": "vernakalant.md",
+      "drug": "vernakalant",
+      "source": "mechanism of action",
+      "status": "resolved",
+      "added": "2026-11-19",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: Vernakalant, vernakalant",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'vernakalant' with a mechanism or clinical pharmacology section in openFDA; ChEMBL CHEMBL2111112 has no mechanism entry",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vernakalant' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL2111112 has no mechanism entry",
+      "resolved": "2026-12-01",
+      "record_ids": [
+        "de-moa-20261201-vernakalant-1"
+      ],
+      "resolution": "2026-12-01 ChEMBL 依鹽類補查（機轉登在同一成分的鹽類，依 parent_molecule_chembl_id 查）後找到來源；之前標 unresolvable 是因為只查本體編號"
+    },
+    {
+      "file": "fenbendazole.md",
+      "drug": "fenbendazole",
+      "source": "mechanism of action",
+      "status": "unresolvable",
+      "added": "2026-11-20",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism",
+        "openFDA drug label bulk download (human prescription), names tried: FENBENDAZOLE, Fenbendazole, fenbendazole",
+        "relaxed matching 2026-12-01: prodrug/salt moieties (PRODRUG_MOIETIES), INN→USAN (US_NAME, US_NAME_EXTRA), combination labels (12.1 sentences naming the drug)"
+      ],
+      "reason": "no single-ingredient US prescription label for 'fenbendazole' with a mechanism or clinical pharmacology section in openFDA; no approved ChEMBL molecule named 'fenbendazole'",
+      "checked": "2026-12-01",
+      "unresolvable_reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'fenbendazole' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'fenbendazole'"
+    },
+    {
+      "file": "l-lysine_hydrochloride.md",
+      "drug": "l-lysine_hydrochloride",
+      "source": "mechanism of action",
+      "status": "open",
+      "added": "2026-12-21",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism"
+      ],
+      "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'l' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'l'"
+    },
+    {
+      "file": "oxalic_acid_dihydrate.md",
+      "drug": "oxalic_acid_dihydrate",
+      "source": "mechanism of action",
+      "status": "open",
+      "added": "2026-12-21",
+      "issue": "Page says mechanism-of-action data is not available; no citable source found",
+      "searched": [
+        "openFDA drug label (US prescribing information)",
+        "ChEMBL drug mechanism"
+      ],
+      "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'oxalic acid' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'oxalic acid'"
+    },
+    {
+      "file": "acetylsalicylic_acid.md",
+      "drug": "acetylsalicylic_acid",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/001143",
+        "EMA-Produktnummer: EMEA/H/C/001144",
+        "EMA-Produktnummer: EMEA/H/C/004996"
+      ],
+      "reason": "unter den 3 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "amikacin.md",
+      "drug": "amikacin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/005264 → https://www.ema.europa.eu/de/documents/product-information/arikayce-liposomal-epar-product-information_de.pdf (HTTP 404)"
+      ],
+      "reason": "in den gefundenen deutschen Fachinformationen gibt es keinen brauchbaren Abschnitt 4.1 Anwendungsgebiete"
+    },
+    {
+      "file": "amlodipine.md",
+      "drug": "amlodipine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000716",
+        "EMA-Produktnummer: EMEA/H/C/000774",
+        "EMA-Produktnummer: EMEA/H/C/000776",
+        "EMA-Produktnummer: EMEA/H/C/001068",
+        "EMA-Produktnummer: EMEA/H/C/001159",
+        "EMA-Produktnummer: EMEA/H/C/001160",
+        "EMA-Produktnummer: EMEA/H/C/001224",
+        "EMA-Produktnummer: EMEA/H/C/004037"
+      ],
+      "reason": "unter den 8 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "avelumab.md",
+      "drug": "avelumab",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004338"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "avibactam.md",
+      "drug": "avibactam",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004027",
+        "EMA-Produktnummer: EMEA/H/C/006113"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "aztreonam.md",
+      "drug": "aztreonam",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/006113"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "benazepril.md",
+      "drug": "benazepril",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "betamethasone.md",
+      "drug": "betamethasone",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "bezlotoxumab.md",
+      "drug": "bezlotoxumab",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004136"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "bictegravir.md",
+      "drug": "bictegravir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004449"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "brivaracetam.md",
+      "drug": "brivaracetam",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003898 → https://www.ema.europa.eu/de/documents/product-information/briviact-italy-nubriveo-epar-product-information_de.pdf (HTTP 404)"
+      ],
+      "reason": "in den gefundenen deutschen Fachinformationen gibt es keinen brauchbaren Abschnitt 4.1 Anwendungsgebiete"
+    },
+    {
+      "file": "bupropion.md",
+      "drug": "bupropion",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003687"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "carprofen.md",
+      "drug": "carprofen",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "ceftolozane.md",
+      "drug": "ceftolozane",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003772"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "cholecalciferol.md",
+      "drug": "cholecalciferol",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000619",
+        "EMA-Produktnummer: EMEA/H/C/000759",
+        "EMA-Produktnummer: EMEA/H/C/001180"
+      ],
+      "reason": "unter den 3 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "ciclesonide.md",
+      "drug": "ciclesonide",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "cilastatin.md",
+      "drug": "cilastatin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004808"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "clomipramine.md",
+      "drug": "clomipramine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "colecalciferol.md",
+      "drug": "colecalciferol",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000619",
+        "EMA-Produktnummer: EMEA/H/C/000759",
+        "EMA-Produktnummer: EMEA/H/C/001180"
+      ],
+      "reason": "unter den 3 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "cytarabine.md",
+      "drug": "cytarabine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004282"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "daunorubicin.md",
+      "drug": "daunorubicin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004282"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "duvelisib.md",
+      "drug": "duvelisib",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/005381"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "elbasvir.md",
+      "drug": "elbasvir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004126"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "elvitegravir.md",
+      "drug": "elvitegravir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/002574",
+        "EMA-Produktnummer: EMEA/H/C/004042"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "estriol.md",
+      "drug": "estriol",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "ethinylestradiol.md",
+      "drug": "ethinylestradiol",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000410"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "ezetimibe.md",
+      "drug": "ezetimibe",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004959",
+        "EMA-Produktnummer: EMEA/H/C/006517"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "fenbendazole.md",
+      "drug": "fenbendazole",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "fenofibrate.md",
+      "drug": "fenofibrate",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/001243",
+        "EMA-Produktnummer: EMEA/H/C/002559"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "fluoxetine.md",
+      "drug": "fluoxetine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "formoterol.md",
+      "drug": "formoterol",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/002348",
+        "EMA-Produktnummer: EMEA/H/C/003745",
+        "EMA-Produktnummer: EMEA/H/C/003890",
+        "EMA-Produktnummer: EMEA/H/C/003969",
+        "EMA-Produktnummer: EMEA/H/C/004245",
+        "EMA-Produktnummer: EMEA/H/C/004257",
+        "EMA-Produktnummer: EMEA/H/C/004702",
+        "EMA-Produktnummer: EMEA/H/C/004882",
+        "EMA-Produktnummer: EMEA/H/C/004983",
+        "EMA-Produktnummer: EMEA/H/C/005311"
+      ],
+      "reason": "unter den 10 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "gimeracil.md",
+      "drug": "gimeracil",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/001242"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "glecaprevir.md",
+      "drug": "glecaprevir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004430"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "glimepiride.md",
+      "drug": "glimepiride",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000680"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "grazoprevir.md",
+      "drug": "grazoprevir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004126"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "halofuginone.md",
+      "drug": "halofuginone",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "iloperidone.md",
+      "drug": "iloperidone",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/006561"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "imidacloprid.md",
+      "drug": "imidacloprid",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "imipenem.md",
+      "drug": "imipenem",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004808"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "iron.md",
+      "drug": "iron",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "itraconazole.md",
+      "drug": "itraconazole",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "ketorolac.md",
+      "drug": "ketorolac",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003702"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "l-arginine_hydrochloride.md",
+      "drug": "l-arginine_hydrochloride",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004541"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "l-lysine_hydrochloride.md",
+      "drug": "l-lysine_hydrochloride",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004541"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "ledipasvir.md",
+      "drug": "ledipasvir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003850"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "lidocaine.md",
+      "drug": "lidocaine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/002693"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "lopinavir.md",
+      "drug": "lopinavir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000368",
+        "EMA-Produktnummer: EMEA/H/C/004025"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "lumacaftor.md",
+      "drug": "lumacaftor",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003954"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "lusutrombopag.md",
+      "drug": "lusutrombopag",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004720"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "meloxicam.md",
+      "drug": "meloxicam",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "meropenem.md",
+      "drug": "meropenem",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004669"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "metformin.md",
+      "drug": "metformin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000655",
+        "EMA-Produktnummer: EMEA/H/C/000807",
+        "EMA-Produktnummer: EMEA/H/C/000861",
+        "EMA-Produktnummer: EMEA/H/C/000862",
+        "EMA-Produktnummer: EMEA/H/C/000896",
+        "EMA-Produktnummer: EMEA/H/C/001049",
+        "EMA-Produktnummer: EMEA/H/C/001050",
+        "EMA-Produktnummer: EMEA/H/C/001235",
+        "EMA-Produktnummer: EMEA/H/C/002059",
+        "EMA-Produktnummer: EMEA/H/C/002279",
+        "EMA-Produktnummer: EMEA/H/C/002654",
+        "EMA-Produktnummer: EMEA/H/C/002656",
+        "EMA-Produktnummer: EMEA/H/C/002672",
+        "EMA-Produktnummer: EMEA/H/C/003770",
+        "EMA-Produktnummer: EMEA/H/C/004162",
+        "EMA-Produktnummer: EMEA/H/C/004314",
+        "EMA-Produktnummer: EMEA/H/C/005678",
+        "EMA-Produktnummer: EMEA/H/C/005738",
+        "EMA-Produktnummer: EMEA/H/C/005778"
+      ],
+      "reason": "unter den 19 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "methylphenidate.md",
+      "drug": "methylphenidate",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/005975"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "miconazole.md",
+      "drug": "miconazole",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "mirtazapine.md",
+      "drug": "mirtazapine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "mometasone.md",
+      "drug": "mometasone",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/005061"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "norelgestromin.md",
+      "drug": "norelgestromin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000410"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "norethisterone.md",
+      "drug": "norethisterone",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/005267"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "omeprazole.md",
+      "drug": "omeprazole",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "orbifloxacin.md",
+      "drug": "orbifloxacin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "oteracil.md",
+      "drug": "oteracil",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/001242"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "oxalic_acid_dihydrate.md",
+      "drug": "oxalic_acid_dihydrate",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "parathyroid_hormone.md",
+      "drug": "parathyroid_hormone",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003861"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "phenylephrine.md",
+      "drug": "phenylephrine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003702"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "pibrentasvir.md",
+      "drug": "pibrentasvir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004430"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "pravastatin.md",
+      "drug": "pravastatin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/001243"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "prednisolone.md",
+      "drug": "prednisolone",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "prilocaine.md",
+      "drug": "prilocaine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/002693"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "pseudoephedrine.md",
+      "drug": "pseudoephedrine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000772"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "relebactam.md",
+      "drug": "relebactam",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004808"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "reteplase.md",
+      "drug": "reteplase",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000105"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "ropinirole.md",
+      "drug": "ropinirole",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "sacubitril.md",
+      "drug": "sacubitril",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004062",
+        "EMA-Produktnummer: EMEA/H/C/004343"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "salmeterol.md",
+      "drug": "salmeterol",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004881"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "sevoflurane.md",
+      "drug": "sevoflurane",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "simvastatin.md",
+      "drug": "simvastatin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/002559"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "sodium_oxybate.md",
+      "drug": "sodium_oxybate",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000593"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "sotatercept.md",
+      "drug": "sotatercept",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/005647"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "tazobactam.md",
+      "drug": "tazobactam",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003772"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "tegafur.md",
+      "drug": "tegafur",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/001242"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "tezacaftor.md",
+      "drug": "tezacaftor",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004682",
+        "EMA-Produktnummer: EMEA/H/C/005269",
+        "EMA-Produktnummer: EMEA/H/C/006382"
+      ],
+      "reason": "unter den 3 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "tildipirosin.md",
+      "drug": "tildipirosin",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "tipiracil.md",
+      "drug": "tipiracil",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/003897"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "tolfenamic_acid.md",
+      "drug": "tolfenamic_acid",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "triptorelin_acetate.md",
+      "drug": "triptorelin_acetate",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: （geen）"
+      ],
+      "reason": "keine EMA-Produktnummer für dieses Arzneimittel in de_licenses.json.gz"
+    },
+    {
+      "file": "valsartan.md",
+      "drug": "valsartan",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000716",
+        "EMA-Produktnummer: EMEA/H/C/000774",
+        "EMA-Produktnummer: EMEA/H/C/000776",
+        "EMA-Produktnummer: EMEA/H/C/001068",
+        "EMA-Produktnummer: EMEA/H/C/001159",
+        "EMA-Produktnummer: EMEA/H/C/001160",
+        "EMA-Produktnummer: EMEA/H/C/004037",
+        "EMA-Produktnummer: EMEA/H/C/004062",
+        "EMA-Produktnummer: EMEA/H/C/004343"
+      ],
+      "reason": "unter den 9 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "velpatasvir.md",
+      "drug": "velpatasvir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004210",
+        "EMA-Produktnummer: EMEA/H/C/004350"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "vilanterol.md",
+      "drug": "vilanterol",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/002673",
+        "EMA-Produktnummer: EMEA/H/C/003754"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "voxilaprevir.md",
+      "drug": "voxilaprevir",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/004350"
+      ],
+      "reason": "unter den 1 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    },
+    {
+      "file": "zidovudine.md",
+      "drug": "zidovudine",
+      "source": "local smpc",
+      "status": "open",
+      "added": "2026-12-25",
+      "issue": "Für diese Seite wurde kein deutschsprachiger Abschnitt 4.1 der Fachinformation gefunden",
+      "searched": [
+        "EMA-Produktnummer: EMEA/H/C/000190",
+        "EMA-Produktnummer: EMEA/H/C/000338"
+      ],
+      "reason": "unter den 2 EMA-Produktnummern dieses Arzneimittels gibt es kein zugelassenes Monopräparat (Kombinationspräparate werden nicht verwendet)"
+    }
+  ]
 }

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "DARUNAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Darunavir: vorhergesagte neue Indikation Felines erworbenes Immunschwächesyndrom (feline acquired immunodeficiency syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: HIV Infections"
 ---
 
@@ -82,6 +82,21 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-darunavir-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Darunavir Krka übernommen (EMA-Produktnummer EMEA/H/C/004273), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Darunavir Krka zusammen mit niedrig dosiertem Ritonavir eingenommen ist indiziert in Kombination mit anderen antiretroviralen Arzneimitteln zur Therapie bei Patienten mit Infektionen mit dem humanen Immundefizienzvirus (HIV-1).
+> Darunavir Krka 400 mg und 800 mg Tabletten können zur Erreichung der geeigneten Dosis zur Therapie der HIV-1-Infektion bei Erwachsenen und bei pädiatrischen Patienten ab 3 Jahre und mindestens 40 kg Körpergewicht angewendet werden, die:
+> - antiretroviral nicht vorbehandelt (ART-naïv) sind (siehe Abschnitt 4.2).
+> - ART-vorbehandelt sind und keine Darunavir-Resistenz-assoziierte Mutationen (DRV-RAMs) und &lt; 100 000 HIV-1-RNA-Kopien/ml im Plasma und eine CD4+-Zellzahl von ≥ 100 x 106 Zellen/l besitzen. Die Entscheidung für einen Therapiebeginn mit Darunavir bei solchen ART-vorbehandelten Patienten, und zum Einsatz von Darunavir sollte auf Basis der Daten einer Genotypisierung getroffen werden (siehe Abschnitte 4.2, 4.3, 4.4 und 5.1).
+
+Quelle: [Darunavir Krka — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/darunavir-krka-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004273; Fachinformation aktualisiert am 28/01/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-darunavir-1 -->
+
 ## Sicherheitshinweise
 
 - **Wechselwirkungen** (100 Einträge in den zusammengestellten Daten; Auswahl): Als **schwerwiegend** eingestuft ist die Wechselwirkung mit Cisaprid. Als **moderat** eingestuft sind u. a. Acarbose, Metformin, Pioglitazon, Alogliptin, Albiglutid, Canagliflozin, Dapagliflozin, Saxagliptin, Chlorpropamid, Acetohexamid, Clarithromycin, Aprepitant sowie Kortikosteroide (Hydrocortison, Dexamethason, Betamethason, Budesonid, Triamcinolon).
@@ -106,11 +121,12 @@ Für die Hauptvorhersage gibt es weder klinische Studien noch Literatur, und die
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Darunavir Krka als Zitat ergänzt | Belegten Abschnitt ergänzt | [Darunavir Krka — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/darunavir-krka-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

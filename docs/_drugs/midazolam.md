@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 301
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Midazolam: vorhergesagte neue Indikation Insomnie (Evidenzstufe L3). Ursprüngliche Indikation: Epilepsie"
 monitor_inn: "MIDAZOLAM"
 predicted_indications: ["insomnia (disease)"]
@@ -113,6 +113,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-midazolam-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Buccolam übernommen (EMA-Produktnummer EMEA/H/C/002267), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Behandlung länger anhaltender, akuter Krampfanfälle bei Kindern ab 3 Monaten und Erwachsenen.
+> BUCCOLAM darf von Eltern/Betreuungspersonen nur dann verabreicht werden, wenn bei dem Patienten Epilepsie diagnostiziert wurde.
+
+Quelle: [Buccolam — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/buccolam-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002267; Fachinformation aktualisiert am 13/11/2024; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-midazolam-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen aus dem Wissensgraphen (nicht aus dem Beipackzettel):** chronisch obstruktive Lungenerkrankung (COPD), Leberzirrhose, Engwinkelglaukom, chronische Nierenerkrankung bzw. Nierenversagen im Endstadium.
@@ -156,6 +169,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-24 | „zur Behandlung von Epilepsie zugelassen war.“ → „zur Behandlung von Epilepsie zugelassen ist.“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Buccolam als Zitat ergänzt | Belegten Abschnitt ergänzt | [Buccolam — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/buccolam-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

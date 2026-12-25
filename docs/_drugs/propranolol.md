@@ -6,7 +6,7 @@ nav_order: 373
 drugbank_id: DB00571
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Propranolol: vorhergesagte neue Indikation Distale Myopathie, Typ Tateyama (Evidenzstufe L5). Ursprüngliche Indikation: Hämangiom"
 monitor_inn: "Propranolol"
 predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
@@ -104,6 +104,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-propranolol-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Hemangiol übernommen (EMA-Produktnummer EMEA/H/C/002621), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> HEMANGIOL ist zur Behandlung proliferativer infantiler Hämangiome, die eine systemische Therapie erfordern, angezeigt:
+> • Lebensbedrohendes oder funktionsbeeinträchtigendes Hämangiom
+> • Ulzeriertes Hämangiom, das Schmerzen verursacht und/ oder nicht auf einfache
+
+Quelle: [Hemangiol — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/hemangiol-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002621; Fachinformation aktualisiert am 23/06/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-propranolol-1 -->
+
 ## Sicherheitsaspekte
 
 - **Mögliche Kontraindikationen aus dem Wissensgraphen** (Arzneimittel-Krankheits-Beziehungen, keine Angaben aus der Packungsbeilage): Bronchitis, Angststörung, neurotische Störung, dysthyme Störung, Nierenerkrankung, Pyoureter, Pankreatitis, Lebererkrankung, Gallenblasenerkrankung, systemischer Lupus erythematodes (einschließlich pädiatrischer Form), Myopathie, Muskelerkrankung, Skelettmuskelerkrankung, familiäre periodische Paralyse, Kaliummangel, Diabetes mellitus, diabetische Ketoazidose, Hyperurikämie, Hyperparathyreoidismus, Osteitis fibrosa, hepatisches Koma, hepatische Enzephalopathie, Neugeborenenikterus, Anurie, Gicht, Hyperkalzämie, Nephrokalzinose, Störung des Phosphorstoffwechsels und Myasthenia gravis.
@@ -146,6 +160,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „Die in Deutschland einzige Zulassung ist aufgehoben“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Hemangiol als Zitat ergänzt | Belegten Abschnitt ergänzt | [Hemangiol — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/hemangiol-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 332
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ORLISTAT"
 predicted_indications: ["hypervitaminosis"]
 description: "Orlistat: vorhergesagte neue Indikation Hypervitaminose (hypervitaminosis) (Evidenzstufe L5). Ursprüngliche Indikation: Obesity"
@@ -93,6 +93,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-orlistat-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Alli (previously Orlistat GSK) übernommen (EMA-Produktnummer EMEA/H/C/000854), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> alli ist zur Gewichtsreduktion von Erwachsenen mit Übergewicht (Body-Mass-Index BMI ≥28 kg/m2) indiziert und sollte in Verbindung mit einer leicht hypokalorischen, fettreduzierten Ernährung angewendet werden.
+
+Quelle: [Alli (previously Orlistat GSK) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/alli-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000854; Fachinformation aktualisiert am 05/12/2024; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-orlistat-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (TxGNN/PrimeKG, nicht aus dem Beipackzettel):** Leberversagen, primäre Hyperoxalurie, Anorexia nervosa, Bulimia nervosa, Vitaminmangelerkrankungen, Cholestase, benigne rekurrente intrahepatische Cholestase, familiäre intrahepatische Cholestase, arzneimittelinduzierte Leberschädigung.
@@ -122,11 +134,12 @@ Die Vorhersage stützt sich ausschließlich auf ein Modell (Evidenzgrad L5), ohn
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Alli (previously Orlistat GSK) als Zitat ergänzt | Belegten Abschnitt ergänzt | [Alli (previously Orlistat GSK) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/alli-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

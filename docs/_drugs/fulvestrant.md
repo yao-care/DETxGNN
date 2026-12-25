@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 204
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fulvestrant: vorhergesagte neue Indikation HIV-Infektionskrankheit (Evidenzstufe L4). Ursprüngliche Indikation: Brustneoplasmen (Brustkrebs)"
 monitor_inn: "FULVESTRANT"
 predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acne (disease)", "brachydactyly-syndactyly syndrome", "hemoglobinopathy", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -100,6 +100,22 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-fulvestrant-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Faslodex übernommen (EMA-Produktnummer EMEA/H/C/000540), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Faslodex ist angezeigt:
+> • als Monotherapie zur Behandlung von Östrogenrezeptor-positivem, lokal fortgeschrittenem oder metastasiertem Mammakarzinom bei postmenopausalen Frauen:
+> - die keine vorhergehende endokrine Therapie erhalten haben, oder
+> - mit Rezidiv während oder nach adjuvanter Antiöstrogen-Therapie oder bei Progression der Erkrankung unter Antiöstrogen-Therapie.
+> • in Kombination mit Palbociclib zur Behandlung des Hormonrezeptor-(HR)-positiven, humanen Wachstumsfaktor-Rezeptor-2-(HER2)-negativen, lokal fortgeschrittenen oder metastasierten Mammakarzinoms bei Frauen, die eine vorhergehende endokrine Therapie erhalten haben (siehe Abschnitt 5.1).
+
+Quelle: [Faslodex — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/faslodex-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000540; Fachinformation aktualisiert am 15/05/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-fulvestrant-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -157,6 +173,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-06 | Entfernt: „ie Zulassungen in Deutschland sind aufgehoben, und d“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-12-01 | „Klärung …; im Handel, 2 von 2 gültig“ → nur Klärung | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Faslodex als Zitat ergänzt | Belegten Abschnitt ergänzt | [Faslodex — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/faslodex-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "GLUCARPIDASE"
 predicted_indications: ["diabetic cataract", "diabetic retinopathy", "tetanic cataract", "mature cataract", "craniostenosis cataract", "immature cataract", "diabetes mellitus type 2 associated cataract", "cortical cataract", "nuclear senile cataract", "senile cataract"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Glucarpidase: vorhergesagte neue Indikation Diabetische Katarakt (diabetic cataract) (Evidenzstufe L5). Ursprüngliche Indikation: Metabolic Side Effects of Drugs and Substances"
 ---
 
@@ -92,6 +92,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-glucarpidase-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Voraxaze übernommen (EMA-Produktnummer EMEA/H/C/005467), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Voraxaze wird angewendet zur Verringerung toxischer Methotrexat-Plasmakonzentrationen bei Erwachsenen und Kindern (im Alter ab 28 Tage) mit verzögerter Ausscheidung von Methotrexat, oder wenn das Risiko einer Methotrexat-Toxizität besteht.
+
+Quelle: [Voraxaze — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/voraxaze-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005467; Fachinformation aktualisiert am 07/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-glucarpidase-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen** (8 Einträge, jeweils Schweregrad mäßig): Proguanil, Trimethoprim, Levoleucovorin, Pemetrexed, Pralatrexat, Pyrimethamin, Leucovorin, Trimetrexat. Es handelt sich überwiegend um Folat-Antagonisten bzw. Folinsäure-Derivate, deren Wirkung durch Glucarpidase beeinflusst werden kann.
@@ -112,6 +124,19 @@ Für die vorhergesagte Indikation gibt es weder klinische Studien noch Publikati
 - Eine Machbarkeitsprüfung zur okulären Verabreichung eines großen Proteins
 - Auswertung der Fachinformation (Warnhinweise, Gegenanzeigen)
 - Daten zur Wirkungsweise aus DrugBank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Voraxaze als Zitat ergänzt | Belegten Abschnitt ergänzt | [Voraxaze — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/voraxaze-epar-product-information_de.pdf) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

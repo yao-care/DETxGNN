@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "BUDESONIDE"
 predicted_indications: ["atopic eczema", "bronchitis", "dermatitis, atopic", "polyp of vocal cord", "polyp of middle ear", "epulis", "fibroepithelial polyp", "uterine polyp", "polyp of frontal sinus", "polyp of external auditory canal"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Budesonide: vorhergesagte neue Indikation Atopisches Ekzem (atopic eczema) (Evidenzstufe L5). Ursprüngliche Indikation: Esophageal Diseases"
 ---
 
@@ -94,6 +94,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-budesonide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Jorveza übernommen (EMA-Produktnummer EMEA/H/C/004655), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Jorveza wird angewendet bei Erwachsenen (über 18 Jahre) zur Behandlung der eosinophilen Ösophagitis.
+
+Quelle: [Jorveza — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/jorveza-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004655; Fachinformation aktualisiert am 24/09/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-budesonide-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelinteraktionen:** Die Interaktionsabfrage ergab 100 Einträge. Als schwerwiegend (Major) eingestuft sind unter anderem Adalimumab und Fosamprenavir. Zu den mäßigen Wechselwirkungen zählen z. B. Zidovudin, Isotretinoin, Nifedipin, Ibuprofen, Ketorolac und Fluvoxamin. Formoterol und Salbutamol sind als gering (Minor) eingestuft.
@@ -118,11 +130,12 @@ Die Vorhersage stützt sich auf einen sehr hohen Modellscore, jedoch gibt es wed
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Jorveza als Zitat ergänzt | Belegten Abschnitt ergänzt | [Jorveza — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/jorveza-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

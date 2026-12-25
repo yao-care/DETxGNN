@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 247
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ipilimumab: vorhergesagte neue Indikation Choroideremie (Evidenzstufe L5). Ursprüngliche Indikation: Melanom"
 monitor_inn: "IPILIMUMAB"
 predicted_indications: ["choroideremia"]
@@ -100,6 +100,19 @@ Hersteller ist Bristol-Myers Squibb Pharma EEIG.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ipilimumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Yervoy übernommen (EMA-Produktnummer EMEA/H/C/002213), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Melanom
+> YERVOY ist als Monotherapie oder in Kombination mit Nivolumab zur Behandlung des fortgeschrittenen (nicht resezierbaren oder metastasierten) Melanoms bei Erwachsenen und Jugendlichen ab einem Alter von 12 Jahren indiziert (für weitere Informationen siehe Abschnitt 4.4).
+
+Quelle: [Yervoy — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/yervoy-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002213; Fachinformation aktualisiert am 24/06/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ipilimumab-1 -->
+
 ## Zytotoxizität
 
 Ipilimumab ist ein Antineoplastikum. Zu seiner Toxizität liegen in den zusammengestellten Daten keine detaillierten Angaben vor. Die Einträge in der Tabelle beruhen auf der Wirkstoffklasse, nicht auf Daten dieses Berichts.
@@ -158,6 +171,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Yervoy (ipilimumab) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „im Handel; 1 von 1 gültig“ → entfernt; Hersteller bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Yervoy als Zitat ergänzt | Belegten Abschnitt ergänzt | [Yervoy — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/yervoy-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

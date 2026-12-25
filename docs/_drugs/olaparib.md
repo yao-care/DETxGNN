@@ -5,7 +5,7 @@ parent: Nur bekannte Anwendungen (keine neuen Vorhersagen)
 nav_order: 326
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Olaparib: Bekannte Anwendungen und Marktstatus in Deutschland; derzeit keine neue Kandidaten-Indikation"
 predicted_indications: []
 ---
@@ -82,6 +82,21 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-olaparib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Lynparza übernommen (EMA-Produktnummer EMEA/H/C/003726), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Ovarialkarzinom
+> Lynparza wird angewendet als Monotherapie für die:
+> • Erhaltungstherapie von erwachsenen Patientinnen mit einem fortgeschrittenen (FIGO-Stadien III und IV) BRCA1/2-mutierten (in der Keimbahn und/oder somatisch), high-grade epithelialen Ovarialkarzinom, Eileiterkarzinom oder primären Peritonealkarzinom, die nach einer abgeschlossenen Platin-basierten Erstlinien-Chemotherapie ein Ansprechen (vollständig oder partiell) haben.
+> • Erhaltungstherapie von erwachsenen Patientinnen mit einem Platin-sensitiven Rezidiv eines high-grade epithelialen Ovarialkarzinoms, Eileiterkarzinoms oder primären Peritonealkarzinoms, die auf eine Platin-basierte Chemotherapie ansprechen (vollständig oder partiell).
+
+Quelle: [Lynparza — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/lynparza-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/003726; Fachinformation aktualisiert am 12/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-olaparib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -105,6 +120,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 Zu Warnhinweisen und Gegenanzeigen bitte die Fachinformation beachten.
 
 ---
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Lynparza als Zitat ergänzt | Belegten Abschnitt ergänzt | [Lynparza — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/lynparza-epar-product-information_de.pdf) |
+
+<!-- review:end log -->
 
 ## Haftungsausschluss
 

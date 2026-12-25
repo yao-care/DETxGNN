@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 285
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Maraviroc: vorhergesagte neue Indikation Multiple endokrine Neoplasie (Evidenzstufe L5). Ursprüngliche Indikation: HIV-Infektionen"
 monitor_inn: "MARAVIROC"
 predicted_indications: ["multiple endocrine neoplasia", "acne (disease)", "primary cutaneous T-cell lymphoma", "pediatric systemic lupus erythematosus", "primary cutaneous T-cell non-Hodgkin lymphoma", "primary cutaneous B-cell lymphoma", "candidiasis", "complement component 4a deficiency", "cytomegalovirus infection", "HER2 positive breast carcinoma"]
@@ -109,6 +109,18 @@ Zulassungsinhaber laut EMA-Daten: ViiV Healthcare B.V..
 
 <!-- review:end de-lic-20261201s-maraviroc-1 -->
 
+<!-- review:begin de-lsmpc-20261225-maraviroc-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Celsentri übernommen (EMA-Produktnummer EMEA/H/C/000811), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> CELSENTRI Filmtabletten sind angezeigt in Kombination mit anderen antiretroviralen Arzneimitteln zur Therapie vorbehandelter Erwachsener, Jugendlicher und Kinder mit einem Körpergewicht von mindestens 30 kg, bei denen ausschließlich CCR5-trope HI-Viren Typ-1 (HIV-1) nachgewiesen wurden (siehe Abschnitte 4.2 und 5.1).
+
+Quelle: [Celsentri — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/celsentri-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000811; Fachinformation aktualisiert am 12/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-maraviroc-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen aus dem Wissensgraphen (nicht aus dem Beipackzettel):** Im TxGNN-Wissensgraphen (PrimeKG) sind unter anderem folgende Erkrankungen als Kontraindikationen hinterlegt: Multisystematrophie, posturales orthostatisches Tachykardiesyndrom, orthostatische Hypotonie, Nierenerkrankung (einschließlich chronischer Niereninsuffizienz und terminalem Nierenversagen), Lebererkrankung (einschließlich arzneimittelinduzierter Leberschädigung), Gallenblasenerkrankung, chronische Hepatitis-B- und Hepatitis-C-Infektion, koronare Herzkrankheit, Myokardinfarkt, Myokardischämie, Koronarthrombose, Hämoglobinopathie sowie Pyoureter und Infektionskrankheiten.
@@ -154,6 +166,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Selzentry (maraviroc) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c52dddd-0457-41cd-99e0-d30d4fd00ec5) |
 | 2026-12-01 | „Die einzige Zulassung (ViiV) gültig; im Verkehr“ → Inhaber ViiV Healthcare B.V. | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „zwar mit gültiger Zulassung im Verkehr, Sicherheitsdaten fehlen“ → nur Sicherheitsdaten | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Celsentri als Zitat ergänzt | Belegten Abschnitt ergänzt | [Celsentri — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/celsentri-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

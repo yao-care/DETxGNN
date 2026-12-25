@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "CETUXIMAB"
 predicted_indications: ["chondroid hamartoma", "non-seminomatous lesion", "ductal or ductular proliferation", "bronchial adenomas/carcinoids childhood", "tumor of testis and paratestis", "odontogenic cyst", "thyroglossal duct cyst", "epiglottis neoplasm", "cystic neoplasm", "pre-malignant neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cetuximab: vorhergesagte neue Indikation Chondroides Hamartom (chondroid hamartoma) (Evidenzstufe L5). Ursprüngliche Indikation: Head and Neck Neoplasms"
 ---
 
@@ -92,6 +92,19 @@ Die Daten umfassen eine Zulassung (Merck Europe B.V.).
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-cetuximab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Erbitux übernommen (EMA-Produktnummer EMEA/H/C/000558), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Erbitux wird angewendet zur Behandlung des metastasierenden, EGFR (epidermalen
+> Wachstumsfaktor-Rezeptor) exprimierenden Kolorektalkarzinoms mit RAS-Wildtyp
+
+Quelle: [Erbitux — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/erbitux-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000558; Fachinformation aktualisiert am 15/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-cetuximab-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -142,11 +155,12 @@ Die Vorhersage beruht ausschließlich auf einem Modellscore (0,9995). Es gibt we
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Erbitux als Zitat ergänzt | Belegten Abschnitt ergänzt | [Erbitux — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/erbitux-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

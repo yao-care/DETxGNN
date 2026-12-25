@@ -21,13 +21,14 @@
   "items_current": 981
  },
  "reviews": {
-  "records": 1242,
-  "pages": 527,
-  "public_pages_with_records": 462,
+  "records": 1637,
+  "pages": 543,
+  "public_pages_with_records": 478,
   "by_action": {
    "annotate": 10,
    "correct": 679,
-   "mechanism": 553
+   "mechanism": 553,
+   "section": 395
   }
  },
  "fhir": {
@@ -50,7 +51,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 2,
+   "r": 3,
    "i": "Feline erworbene Immunschwäche"
   },
   {
@@ -59,7 +60,7 @@
    "l": "L5",
    "lt": 16,
    "lv": 16,
-   "r": 4,
+   "r": 5,
    "i": "migraine with brainstem aura"
   },
   {
@@ -68,7 +69,7 @@
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 4,
+   "r": 5,
    "i": "esotropia"
   },
   {
@@ -77,7 +78,7 @@
    "l": "L4",
    "lt": 14,
    "lv": 14,
-   "r": 3,
+   "r": 4,
    "i": "simian immunodeficiency virus infection"
   },
   {
@@ -86,7 +87,7 @@
    "l": "L5",
    "lt": 13,
    "lv": 13,
-   "r": 3,
+   "r": 4,
    "i": "Schwere nichtproliferative diabetische Retinopathie"
   },
   {
@@ -95,7 +96,7 @@
    "l": "L2",
    "lt": 13,
    "lv": 12,
-   "r": 4,
+   "r": 5,
    "i": "dermatitis"
   },
   {
@@ -104,7 +105,7 @@
    "l": "L5",
    "lt": 11,
    "lv": 11,
-   "r": 2,
+   "r": 3,
    "i": "Hypermobilität des Steißbeins"
   }
  ],
@@ -181,17 +182,8 @@
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 6,
+   "r": 7,
    "i": "gastroparesis (disease)"
-  },
-  {
-   "t": "Ketorolac",
-   "u": "/drugs/ketorolac/",
-   "l": "L1",
-   "lt": 1,
-   "lv": 1,
-   "r": 6,
-   "i": "headache disorder"
   },
   {
    "t": "Tryptophan",
@@ -199,7 +191,7 @@
    "l": "L3",
    "lt": 1,
    "lv": 1,
-   "r": 6,
+   "r": 7,
    "i": "restless legs syndrome"
   },
   {
@@ -208,7 +200,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 2,
-   "r": 5,
+   "r": 6,
    "i": "glaucoma"
   },
   {
@@ -217,7 +209,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 5,
+   "r": 6,
    "i": "renal tubular acidosis"
   },
   {
@@ -226,8 +218,17 @@
    "l": "L4",
    "lt": 1,
    "lv": 1,
-   "r": 5,
+   "r": 6,
    "i": "postmenopausal osteoporosis"
+  },
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 6,
+   "i": "Erkrankung der Nasenhöhle"
   }
  ],
  "example": {
@@ -236,116 +237,160 @@
   "l": "L1",
   "lt": 5,
   "lv": 5,
-  "r": 3,
+  "r": 4,
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "note: Tyrosin ist eine Aminosäure, die in Euro",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Tryptophan (Handelsname Maapliv) wurde u",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Threonine",
-   "u": "/drugs/threonine/",
-   "s": "note: Threonin ist eine essenzielle Aminosäure",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "note: Phenylalanin (Handelsname Maapliv) war u",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "note: Methionin ist in Deutschland für die Beh",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "note: der EU unter dem Namen Maapliv für die B",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "note: Glycin (Handelsname Maapliv) wurde urspr",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glutamic Acid",
-   "u": "/drugs/glutamic-acid/",
-   "s": "note: Glutaminsäure ist als Bestandteil der Am",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Aspartic Acid",
-   "u": "/drugs/aspartic-acid/",
-   "s": "note: Asparaginsäure (Handelsname Maapliv) wur",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Alanine",
-   "u": "/drugs/alanine/",
-   "s": "note: Alanin (Handelsname Maapliv) wurde urspr",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
-   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
-   "d": "2026-12-01"
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Zonegran als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziconotide",
+   "u": "/drugs/ziconotide/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Prialt als Zitat ergänzt",
+   "d": "2026-12-25"
   },
   {
    "t": "Zanubrutinib",
    "u": "/drugs/zanubrutinib/",
-   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
-   "d": "2026-12-01"
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Brukinsa als Zitat ergänzt",
+   "d": "2026-12-25"
   },
   {
    "t": "Zanamivir",
    "u": "/drugs/zanamivir/",
-   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
-   "d": "2026-12-01"
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Dectova als Zitat ergänzt",
+   "d": "2026-12-25"
   },
   {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "„gültige Zulassung (1 von 1), und HBV-Analoga verfügbar“ → nur letzteres",
-   "d": "2026-12-01"
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Brintellix als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vonicog Alfa",
+   "u": "/drugs/vonicog-alfa/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Veyvondi als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Volanesorsen Sodium",
+   "u": "/drugs/volanesorsen-sodium/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Waylivra als Zitat ergänzt",
+   "d": "2026-12-25"
   },
   {
    "t": "Vismodegib",
    "u": "/drugs/vismodegib/",
-   "s": "„Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle)",
-   "d": "2026-12-01"
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Erivedge als Zitat ergänzt",
+   "d": "2026-12-25"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
-   "d": "2026-12-01"
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Galvus als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vestronidase Alfa",
+   "u": "/drugs/vestronidase-alfa/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Mepsevii als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Visudyne als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vernakalant",
+   "u": "/drugs/vernakalant/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Brinavess als Zitat ergänzt",
+   "d": "2026-12-25"
   },
   {
    "t": "Venetoclax",
    "u": "/drugs/venetoclax/",
-   "s": "„…, und mit gültiger Zulassung im Verkehr“ → entfernt",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Venclyxto als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Champix als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Caprelsa als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Fymskina als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Rinvoq als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Maapliv als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Turoctocog Alfa Pegol",
+   "u": "/drugs/turoctocog-alfa-pegol/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Esperoct als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Turoctocog Alfa",
+   "u": "/drugs/turoctocog-alfa/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von NovoEight als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Maapliv als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Treprostinil",
+   "u": "/drugs/treprostinil/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Trepulmix als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Treosulfan",
+   "u": "/drugs/treosulfan/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Trecondi als Zitat ergänzt",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Izba als Zitat ergänzt",
+   "d": "2026-12-25"
+  }
+ ],
+ "recent_licence_reviews": [
+  {
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "„gültige Zulassung (1 von 1), und HBV-Analoga verfügbar“ → nur letzteres",
    "d": "2026-12-01"
   },
   {
@@ -355,83 +400,39 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Valsartan",
    "u": "/drugs/valsartan/",
    "s": "„überschneidet sich mit Hypertonie, und derzeit alle 9 gültig“ → nur Überschneidung",
    "d": "2026-12-01"
   },
   {
-   "t": "Turoctocog Alfa Pegol",
-   "u": "/drugs/turoctocog-alfa-pegol/",
-   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "t": "Tolfenamic Acid",
+   "u": "/drugs/tolfenamic-acid/",
+   "s": "„die deutsche Zulassung ist erloschen“ → keine zentrale Humanarzneimittel-Zulassung in den EMA-Daten",
    "d": "2026-12-01"
   },
   {
-   "t": "Turoctocog Alfa",
-   "u": "/drugs/turoctocog-alfa/",
-   "s": "„im Handel / N von N Zulassungen gültig“ → Verweis auf Kurzübersicht und Tabelle",
+   "t": "Tegafur",
+   "u": "/drugs/tegafur/",
+   "s": "„eine gültige Zulassung erfasst“ → Verweis auf Tabelle",
    "d": "2026-12-01"
   },
   {
-   "t": "Treosulfan",
-   "u": "/drugs/treosulfan/",
+   "t": "Simvastatin",
+   "u": "/drugs/simvastatin/",
+   "s": "„Zulassung (Viatris) gültig“ → Inhaber Viatris Healthcare Limited",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Relebactam",
+   "u": "/drugs/relebactam/",
    "s": "„… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle",
    "d": "2026-12-01"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "note: Tyrosin ist eine Aminosäure, die in Euro",
-   "d": "2026-12-01"
   },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Tryptophan (Handelsname Maapliv) wurde u",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Threonine",
-   "u": "/drugs/threonine/",
-   "s": "note: Threonin ist eine essenzielle Aminosäure",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "note: Phenylalanin (Handelsname Maapliv) war u",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "note: Methionin ist in Deutschland für die Beh",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "note: der EU unter dem Namen Maapliv für die B",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "note: Glycin (Handelsname Maapliv) wurde urspr",
+   "t": "Parathyroid Hormone",
+   "u": "/drugs/parathyroid-hormone/",
+   "s": "„…, da die Zulassung erloschen ist“ → ohne Begründung",
    "d": "2026-12-01"
   }
  ],

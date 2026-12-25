@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "AXITINIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "angiolipoma", "familial spontaneous pneumothorax"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Axitinib: vorhergesagte neue Indikation Liposarkom (liposarcoma) (Evidenzstufe L5). Ursprüngliche Indikation: Carcinoma, Renal Cell"
 ---
 
@@ -83,6 +83,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 Die Zulassungsübersicht wird vom Programm ergänzt.
 
+<!-- review:begin de-lsmpc-20261225-axitinib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Axitinib Accord übernommen (EMA-Produktnummer EMEA/H/C/006206), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Axitinib Accord ist angezeigt zur Behandlung des fortgeschrittenen Nierenzellkarzinoms (renal cell cancer, RCC) bei erwachsenen Patienten nach Versagen von vorangegangener Therapie mit Sunitinib oder einem Zytokin.
+
+Quelle: [Axitinib Accord — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/axitinib-accord-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/006206; Fachinformation aktualisiert am 11/09/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-axitinib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -120,11 +132,12 @@ Für Liposarkom liegt nur eine präklinische Studie zum myxoiden Subtyp vor, kei
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Inlyta (axitinib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8a903e31-936e-4ed7-8a59-59f32374f338) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Axitinib Accord als Zitat ergänzt | Belegten Abschnitt ergänzt | [Axitinib Accord — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/axitinib-accord-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

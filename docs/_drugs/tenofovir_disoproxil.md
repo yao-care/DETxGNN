@@ -6,7 +6,7 @@ nav_order: 455
 drugbank_id: DB00300
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TENOFOVIR DISOPROXIL"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
 description: "Tenofovir Disoproxil: vorhergesagte neue Indikation Simian immunodeficiency virus infection (Evidenzstufe L4). Ursprüngliche Indikation: HIV Infections"
@@ -135,6 +135,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-tenofovir_disoproxil-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Tenofovir disoproxil Viatris (previously Tenofovir disoproxil Mylan) übernommen (EMA-Produktnummer EMEA/H/C/004049), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> HIV-1-Infektion
+> Tenofovirdisoproxil 245 mg Filmtabletten werden in Kombination mit anderen antiretroviralen Arzneimitteln zur Behandlung HIV-1-infizierter Erwachsener angewendet.
+
+Quelle: [Tenofovir disoproxil Viatris (previously Tenofovir disoproxil Mylan) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tenofovir-disoproxil-viatris-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004049; Fachinformation aktualisiert am 14/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-tenofovir_disoproxil-1 -->
+
 ## Sicherheitsaspekte
 
 Aus der Fachinformation liegen in den zusammengestellten Daten keine Warnhinweise oder Kontraindikationen vor. Bitte die Fachinformation zur Sicherheit heranziehen.
@@ -173,6 +186,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
 | 2026-12-01 | Entfernt: „Auswahl von 5 Einträgen:“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „14 von 14 gültig“ → Verweis auf Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Tenofovir disoproxil Viatris (previously Tenofovir disoproxil Mylan) als Zitat ergänzt | Belegten Abschnitt ergänzt | [Tenofovir disoproxil Viatris (previously Tenofovir disoproxil Mylan) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tenofovir-disoproxil-viatris-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

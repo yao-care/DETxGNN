@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ENZALUTAMIDE"
 predicted_indications: ["prostate leiomyoma", "Brenner tumor", "fibroma of prostate", "benign reproductive system neoplasm", "benign prostate phyllodes tumor"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Enzalutamide: vorhergesagte neue Indikation Prostata-Leiomyom (prostate leiomyoma) (Evidenzstufe L5). Ursprüngliche Indikation: Prostatic Neoplasms"
 ---
 
@@ -88,6 +88,21 @@ Zum Prostata-Leiomyom gibt es keine zugelassene Anwendung.
 
 <!-- review:end de-lic-20261201s-enzalutamide-1 -->
 
+<!-- review:begin de-lsmpc-20261225-enzalutamide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Enzalutamide Accordpharma übernommen (EMA-Produktnummer EMEA/H/C/006612), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Enzalutamid Accordpharma ist angezeigt:
+> • als Monotherapie oder in Kombination mit einer Androgenentzugstherapie zur Behandlung erwachsener Männer mit nicht metastasiertem hormonsensitivem Prostatakarzinom (non- metastatic hormone-sensitive prostate cancer, nmHSPC), die ein biochemisches Rezidiv (biochemical recurrence, BCR) mit hohem Risiko aufweisen und für eine Salvagestrahlentherapie ungeeignet sind (siehe Abschnitt 5.1).
+> • in Kombination mit einer Androgenentzugstherapie zur Behandlung erwachsener Männer mit metastasiertem hormonsensitivem Prostatakarzinom (metastatic hormone-sensitive prostate cancer, mHSPC) (siehe Abschnitt 5.1).
+> • zur Behandlung erwachsener Männer mit nicht metastasiertem kastrationsresistentem Hochrisiko-Prostatakarzinom (castration-resistant prostate cancer, CRPC) (siehe Abschnitt 5.1).
+
+Quelle: [Enzalutamide Accordpharma — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/enzalutamide-accordpharma-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/006612; Fachinformation aktualisiert am —; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-enzalutamide-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -128,6 +143,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
 | 2026-12-01 | „Enzalutamid im Handel“ → entfernt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Enzalutamide Accordpharma als Zitat ergänzt | Belegten Abschnitt ergänzt | [Enzalutamide Accordpharma — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/enzalutamide-accordpharma-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

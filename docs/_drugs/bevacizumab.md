@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "BEVACIZUMAB"
 predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tumor of testis and paratestis", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "cystic neoplasm", "nasal cavity inverting papilloma", "mesenchymoma", "schwannoma of jugular foramen"]
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 description: "Bevacizumab: vorhergesagte neue Indikation Epiglottis-Neoplasma (epiglottis neoplasm) (Evidenzstufe L5). Ursprüngliche Indikation: Colorectal Neoplasms"
 ---
 
@@ -88,6 +88,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-bevacizumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Abevmy übernommen (EMA-Produktnummer EMEA/H/C/005327), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Abevmy wird in Kombination mit einer Chemotherapie auf Fluoropyrimidin-Basis zur Behandlung von erwachsenen Patienten mit metastasiertem Kolon- oder Rektumkarzinom angewendet.
+> Abevmy wird in Kombination mit Paclitaxel zur First-Line-Behandlung von erwachsenen Patienten mit metastasiertem Mammakarzinom angewendet. Zu weiteren Informationen wie auch zum humanen epidermalen Wachstumsfaktor-Rezeptor 2 (HER2)-Status siehe Abschnitt 5.1.
+
+Quelle: [Abevmy — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/abevmy-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005327; Fachinformation aktualisiert am 07/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-bevacizumab-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -128,11 +141,12 @@ Die Vorhersage für Epiglottis-Neoplasma beruht allein auf dem Modellwert (Evide
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Abevmy als Zitat ergänzt | Belegten Abschnitt ergänzt | [Abevmy — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/abevmy-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB15067
 monitor_inn: "Volanesorsen"
 predicted_indications: ["megaloblastic anemia (disease)", "sclerosing cholangitis", "sickle cell disease and related diseases", "sickle cell-hemoglobin E disease syndrome", "sickle cell-hemoglobin d disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "sickle cell-hemoglobin c disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "meningococcal infection", "paroxysmal nocturnal hemoglobinuria"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Volanesorsen Sodium: vorhergesagte neue Indikation Megaloblastäre Anämie (megaloblastic anemia (disease)) (Evidenzstufe L5). Ursprüngliche Indikation: Hyperlipoproteinemia Type I"
 ---
 
@@ -67,6 +67,18 @@ Derzeit sind keine zugehörigen klinischen Studien registriert.
 
 Derzeit liegt keine zugehörige Literatur vor.
 
+<!-- review:begin de-lsmpc-20261225-volanesorsen_sodium-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Waylivra übernommen (EMA-Produktnummer EMEA/H/C/004538), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Die Anwendung von Waylivra ist angezeigt für die unterstützende Behandlung neben einer Diät bei erwachsenen Patienten mit genetisch bestätigtem Familiären Chylomikronämie Syndrom (FCS) und einem hohen Risiko für Pankreatitis, bei denen das Ansprechen auf eine Diät und eine triglyceridsenkende Therapie unzureichend war.
+
+Quelle: [Waylivra — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/waylivra-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004538; Fachinformation aktualisiert am 23/03/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-volanesorsen_sodium-1 -->
+
 ## Sicherheitshinweise
 
 Bitte die Packungsbeilage zu Sicherheitsinformationen beachten. In den zusammengestellten Daten sind keine Warnhinweise, Gegenanzeigen oder Wechselwirkungen erfasst.
@@ -100,11 +112,12 @@ Die Vorhersage stützt sich allein auf den Modellwert. Es gibt weder Studien noc
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-21 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Waylivra als Zitat ergänzt | Belegten Abschnitt ergänzt | [Waylivra — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/waylivra-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

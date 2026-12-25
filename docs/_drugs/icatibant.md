@@ -6,7 +6,7 @@ nav_order: 226
 drugbank_id: DB06196
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ICATIBANT"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "pseudo-von Willebrand disease", "primary release disorder of platelets", "immune-mediated necrotizing myopathy", "antisynthetase syndrome", "Glanzmann thrombasthenia"]
 description: "Icatibant: vorhergesagte neue Indikation Serpinopathie mit toxischer Serpin-Polymerisation (serpinopathy with toxic serpin polymerization) (Evidenzstufe L5)."
@@ -95,6 +95,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-icatibant-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Firazyr übernommen (EMA-Produktnummer EMEA/H/C/000899), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Firazyr ist angezeigt für die symptomatische Behandlung akuter Attacken eines hereditären Angioödems (HAE) bei Erwachsenen, Jugendlichen und Kindern ab 2 Jahren mit C1-Esterase- Inhibitor-Mangel.
+
+Quelle: [Firazyr — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/firazyr-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000899; Fachinformation aktualisiert am 06/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-icatibant-1 -->
+
 ## Sicherheitshinweise
 
 - **Arzneimittelwechselwirkungen:** Es sind 12 Einträge verzeichnet. Für zehn ACE-Hemmer (Benazepril, Captopril, Enalapril, Perindopril, Trandolapril, Moexipril, Lisinopril, Quinapril, Ramipril, Fosinopril) wird jeweils eine Wechselwirkung mittleren Schweregrads (Moderate) angegeben. Zusätzlich liegen Rezeptor-Bindungsdaten für den B1- und B2-Rezeptor vor.
@@ -126,6 +138,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
 | 2026-12-01 | „Status in Deutschland: Im Handel“ → „siehe Marktstatus oben“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „2 Zulassungen, beide gültig“ → Verweis auf Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Firazyr als Zitat ergänzt | Belegten Abschnitt ergänzt | [Firazyr — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/firazyr-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "BEXAROTENE"
 predicted_indications: ["primary cutaneous B-cell lymphoma", "lymphosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bexarotene: vorhergesagte neue Indikation Primäres kutanes B-Zell-Lymphom (primary cutaneous B-cell lymphoma) (Evidenzstufe L5). Ursprüngliche Indikation: Lymphoma, T-Cell, Cutaneous"
 ---
 
@@ -91,6 +91,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-bexarotene-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Targretin übernommen (EMA-Produktnummer EMEA/H/C/000326), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Targretin dient zur Behandlung von Hautmanifestationen bei erwachsenen Patienten mit kutanem T- Zell-Lymphom (CTCL) im fortgeschrittenen Stadium, die auf mindestens eine systemische Behandlung nicht angesprochen haben.
+
+Quelle: [Targretin — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/targretin-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000326; Fachinformation aktualisiert am 12/08/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-bexarotene-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -131,11 +143,12 @@ Für weitere Sicherheitsangaben (Warnhinweise, Gegenanzeigen) bitte die Fachinfo
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Targretin (bexarotene) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d056725-0576-4338-8089-6336e768ccdc) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Targretin als Zitat ergänzt | Belegten Abschnitt ergänzt | [Targretin — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/targretin-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

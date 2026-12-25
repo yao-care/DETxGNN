@@ -6,7 +6,7 @@ nav_order: 171
 drugbank_id: DB00442
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Entecavir: vorhergesagte neue Indikation Chronische Hepatitis-C-Virusinfektion (Evidenzstufe L4). Ursprüngliche Indikation: Chronische Hepatitis B"
 monitor_inn: "ENTECAVIR"
 predicted_indications: ["chronic hepatitis C virus infection", "HIV infectious disease", "hepatitis C virus infection", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hepatitis, viral, animal", "hepatitis E virus infection", "hepatitis A virus infection"]
@@ -113,6 +113,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-entecavir-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Baraclude übernommen (EMA-Produktnummer EMEA/H/C/000623), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Baraclude ist indiziert zur Behandlung der chronischen Hepatitis-B-Virus-Infektion (HBV) (siehe Abschnitt 5.1) bei Erwachsenen mit:
+> • kompensierter Lebererkrankung und nachgewiesener aktiver Virusreplikation, persistierend erhöhten Serumspiegeln der Alaninaminotransferase (ALT) sowie mit einem histologischen Befund einer aktiven Entzündung und/oder Fibrose.
+> • dekompensierter Lebererkrankung (siehe Abschnitt 4.4)
+
+Quelle: [Baraclude — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/baraclude-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000623; Fachinformation aktualisiert am 03/12/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-entecavir-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (nicht aus dem Beipackzettel):** Eingeschränkte Nierenfunktion, Fettlebererkrankung, nichtalkoholische Steatohepatitis, Laktatazidose.
@@ -162,6 +176,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „Die Zulassungen in Deutschland sind sämtlich erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Baraclude als Zitat ergänzt | Belegten Abschnitt ergänzt | [Baraclude — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/baraclude-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "DENOSUMAB"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Denosumab: vorhergesagte neue Indikation Schwere nichtproliferative diabetische Retinopathie (severe nonproliferative diabetic retinopathy) (Evidenzstufe L5). Ursprüngliche Indikation: Giant Cell Tum…"
 ---
 
@@ -105,6 +105,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-denosumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Bildyos übernommen (EMA-Produktnummer EMEA/H/C/006434), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Behandlung der Osteoporose bei postmenopausalen Frauen und bei Männern mit erhöhtem Frakturrisiko. Bei postmenopausalen Frauen vermindert Denosumab signifikant das Risiko für vertebrale, nicht-vertebrale und Hüftfrakturen.
+
+Quelle: [Bildyos — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/bildyos-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/006434; Fachinformation aktualisiert am 15/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-denosumab-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: In der Datenabfrage wurden 100 Wechselwirkungen gefunden. Beispiele mit mäßigem Schweregrad: Corticosteroide (Hydrocortison, Dexamethason, Prednisolon, Prednison, Methylprednisolon, Betamethason, Budesonid, Triamcinolon), Tacrolimus, Mercaptopurin, Dupilumab, Levamisol sowie Corticotropin und Tetracosactid.
@@ -134,6 +146,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
 | 2026-11-24 | Entfernt: „… sind 20 Zulassungen erfasst; die Liste kann unvollständig sein. Hauptsächliche Produkte (Auswahl von 5):“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Bildyos als Zitat ergänzt | Belegten Abschnitt ergänzt | [Bildyos — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/bildyos-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

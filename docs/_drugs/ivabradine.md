@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB09083
 monitor_inn: "IVABRADINE"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ivabradine: vorhergesagte neue Indikation Hypertrichose (hypertrichosis) (Evidenzstufe L5). Ursprüngliche Indikation: Angina Pectoris"
 ---
 
@@ -83,6 +83,21 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-ivabradine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Corlentor übernommen (EMA-Produktnummer EMEA/H/C/000598), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Symptomatische Behandlung der chronischen stabilen Angina pectoris
+> Ivabradin ist indiziert zur symptomatischen Behandlung der chronischen stabilen Angina pectoris bei Erwachsenen mit koronarer Herzkrankheit bei normalem Sinusrhythmus und einer Herzfrequenz von ≥ 70 Schlägen pro Minute (bpm). Ivabradin ist indiziert:
+> - bei Erwachsenen mit einer Unverträglichkeit für Betablocker, oder bei denen Betablocker kontraindiziert sind, oder
+> - in Kombination mit Betablockern bei Patienten, die mit einer optimalen Betablockerdosis unzureichend eingestellt sind.
+
+Quelle: [Corlentor — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/corlentor-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000598; Fachinformation aktualisiert am 17/11/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ivabradine-1 -->
+
 ## Sicherheitshinweise
 
 **Arzneimittelwechselwirkungen:** In den zusammengestellten Daten sind 100 Wechselwirkungen verzeichnet; ausgewählt wurden folgende:
@@ -109,11 +124,12 @@ Für Hypertrichose gibt es weder klinische Studien noch Publikationen; die Vorhe
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Corlentor als Zitat ergänzt | Belegten Abschnitt ergänzt | [Corlentor — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/corlentor-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

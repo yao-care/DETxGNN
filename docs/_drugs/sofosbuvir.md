@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 433
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SOFOSBUVIR"
 predicted_indications: ["hepatitis B virus infection", "hepatitis E virus infection", "hepatitis, viral, animal", "hepatitis A virus infection", "Omsk hemorrhagic fever", "chronic hepatitis B virus infection", "Kyasanur forest disease", "HIV infectious disease"]
 description: "Sofosbuvir: vorhergesagte neue Indikation Hepatitis-B-Virus-Infektion (hepatitis B virus infection) (Evidenzstufe L3). Ursprüngliche Indikation: Hepatitis C, Chronic"
@@ -122,6 +122,19 @@ Mehrere der erfassten Produkte sind feste Kombinationspräparate. Ihre Zulassung
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-sofosbuvir-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Sovaldi übernommen (EMA-Produktnummer EMEA/H/C/002798), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Sovaldi wird in Kombination mit anderen Arzneimitteln zur Behandlung der chronischen Hepatitis C (CHC) bei Erwachsenen und bei Kindern und Jugendlichen ab einem Alter von 3 Jahren angewendet (siehe Abschnitte 4.2, 4.4 und 5.1).
+> Zur spezifischen Aktivität gegen die verschiedenen Genotypen des Hepatitis-C-Virus (HCV) siehe Abschnitte 4.4 und 5.1.
+
+Quelle: [Sovaldi — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/sovaldi-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002798; Fachinformation aktualisiert am 09/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-sofosbuvir-1 -->
+
 ## Sicherheitsaspekte
 
 - **Hepatitis-B-Reaktivierung:** Bei HCV/HBV-Koinfektion wurde unter direkt wirkenden Virostatika über HBV-Reaktivierungen berichtet (PMID 27621502, 33523503, 29334502). Deshalb wird in Studien teils eine TAF-Prophylaxe eingesetzt (NCT04997564).
@@ -157,6 +170,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Sovaldi (sofosbuvir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80beab2c-396e-4a37-a4dc-40fdb62859cf) |
 | 2026-12-01 | „Alle vier erfassten gültig. Mehrere dieser Produkte …“ → nur Kombinationshinweis | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Sovaldi als Zitat ergänzt | Belegten Abschnitt ergänzt | [Sovaldi — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/sovaldi-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

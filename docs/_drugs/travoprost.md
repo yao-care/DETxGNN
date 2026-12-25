@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 481
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TRAVOPROST"
 predicted_indications: ["visceral calciphylaxis", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "vascular disease", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis", "idiopathic spontaneous coronary artery dissection", "hemangioendothelioma"]
 description: "Travoprost: vorhergesagte neue Indikation Viszerale Kalziphylaxie (visceral calciphylaxis) (Evidenzstufe L5). Ursprüngliche Indikation: Ocular Hypertension"
@@ -138,6 +138,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-travoprost-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Izba übernommen (EMA-Produktnummer EMEA/H/C/002738), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Zur Senkung des erhöhten Augeninnendrucks bei erwachsenen Patienten mit okulärer Hypertension oder Offenwinkelglaukom (siehe Abschnitt 5.1).
+> Zur Senkung des erhöhten Augeninnendrucks bei Kindern und Jugendlichen im Alter von 3 Jahren bis &lt;18 Jahren mit okulärer Hypertension oder kindlichem Glaukom (siehe Abschnitt 5.1).
+
+Quelle: [Izba — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/izba-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002738; Fachinformation aktualisiert am 27/01/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-travoprost-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (keine Packungsbeilage):** Der Wissensgraph führt Kontraindikationen bei Uveitis, Iriserkrankungen, Ziliarkörpererkrankungen, Panuveitis, Iritis, zystoidem Makulaödem und Makulaödem der Netzhaut.
@@ -186,6 +199,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
 | 2026-12-01 | „Studien betreffen Glaukom; im Handel, 3 von 3 gültig“ → nur Glaukom-Hinweis | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „im Handel; 3 von 3 gültig“ → entfernt; Novartis bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Izba als Zitat ergänzt | Belegten Abschnitt ergänzt | [Izba — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/izba-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

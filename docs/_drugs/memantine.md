@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB01043
 monitor_inn: "MEMANTINE"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Memantine: vorhergesagte neue Indikation Pulmonale Hypertonie (pulmonary hypertension) (Evidenzstufe L5). Ursprüngliche Indikation: Alzheimer Disease"
 ---
 
@@ -91,6 +91,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-memantine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Axura übernommen (EMA-Produktnummer EMEA/H/C/000378), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Zur Behandlung von Patienten mit moderater bis schwerer Alzheimer-Demenz.
+
+Quelle: [Axura — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/axura-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000378; Fachinformation aktualisiert am 20/06/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-memantine-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen:** In den Daten sind 100 Wechselwirkungen verzeichnet. Als moderat eingestuft sind unter anderem Anticholinergika bzw. Spasmolytika wie Hyoscyamin, Atropin, Glycopyrronium, Clidinium, Dicyclomin, Methscopolamin, Propanthelin, Scopolamin, Trospium und Mepenzolat. Als geringfügig eingestuft sind unter anderem Ranitidin, Metformin, Cimetidin und Kaliumcitrat.
@@ -114,11 +126,12 @@ Für pulmonale Hypertonie liegen weder klinische Studien noch Publikationen vor,
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Axura als Zitat ergänzt | Belegten Abschnitt ergänzt | [Axura — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/axura-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

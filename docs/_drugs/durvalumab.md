@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "DURVALUMAB"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Durvalumab: vorhergesagte neue Indikation Uterines Ligament-Adenokarzinom (Evidenzstufe L5). Ursprüngliche Indikation: Nicht-kleinzelliges Lungenkarzinom"
 ---
 
@@ -80,6 +80,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-durvalumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Imfinzi übernommen (EMA-Produktnummer EMEA/H/C/004771), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Nicht-kleinzelliges Lungenkarzinom (non-small cell lung cancer, NSCLC)
+> IMFINZI in Kombination mit platinbasierter Chemotherapie zur neoadjuvanten Behandlung gefolgt von IMFINZI als Monotherapie zur adjuvanten Behandlung ist angezeigt bei Erwachsenen mit resezierbarem NSCLC mit hohem Rezidivrisiko und ohne EGFR-Mutationen oder ALK- Translokationen (Auswahlkriterien siehe Abschnitt 5.1).
+
+Quelle: [Imfinzi — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/imfinzi-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004771; Fachinformation aktualisiert am 10/11/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-durvalumab-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -117,11 +130,12 @@ Die Vorhersage für das uterine Ligament-Adenokarzinom stützt sich ausschließl
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Imfinzi als Zitat ergänzt | Belegten Abschnitt ergänzt | [Imfinzi — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/imfinzi-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

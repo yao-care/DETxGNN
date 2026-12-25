@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "BIMATOPROST"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "genetic alopecia", "pulmonary arteriovenous malformation (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bimatoprost: vorhergesagte neue Indikation Fehlbildungssyndrom mit Zahn- und/oder Parodontalbeteiligung (malformation syndrome with odontal and/or periodontal com… (Evidenzstufe L5). Ursprüngliche In…"
 ---
 
@@ -87,6 +87,18 @@ Für die vorhergesagte Indikation besteht keine Zulassung.
 
 <!-- review:end de-lic-20261201s-bimatoprost-1 -->
 
+<!-- review:begin de-lsmpc-20261225-bimatoprost-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Lumigan übernommen (EMA-Produktnummer EMEA/H/C/000391), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Senkung des erhöhten Augeninnendrucks bei chronischem Offenwinkelglaukom und okulärer Hypertension bei Erwachsenen (als Monotherapie oder als Zusatzmedikation zu einem Beta- Rezeptorenblocker).
+
+Quelle: [Lumigan — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/lumigan-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000391; Fachinformation aktualisiert am 18/11/2024; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-bimatoprost-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** Für Bimatoprost sind 66 Wechselwirkungen verzeichnet. Bei allen dargestellten Einträgen ist die Schweregradeinstufung nicht bekannt. Beispiele sind Calcitriol, Prednison, Prednisolon, Triamcinolon, Metformin, Simvastatin, Omeprazol, Pantoprazol, Morphin und Vancomycin. Die klinische Relevanz ist anhand der Fachinformation zu prüfen.
@@ -115,6 +127,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-20 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
 | 2026-12-01 | „im Handel; gültige Zulassungen“ → entfernt; „keine Zulassung für die vorhergesagte Indikation“ bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Lumigan als Zitat ergänzt | Belegten Abschnitt ergänzt | [Lumigan — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/lumigan-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

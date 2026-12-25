@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "dabigatran etexilate"
 predicted_indications: ["sclerosing cholangitis", "obsolete familial combined hyperlipidemia", "hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "primary release disorder of platelets"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dabigatran Etexilate: vorhergesagte neue Indikation Sklerosierende Cholangitis (sclerosing cholangitis) (Evidenzstufe L5). Ursprüngliche Indikation: Arthroplasty, Replacement"
 ---
 
@@ -96,6 +96,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-dabigatran_etexilate-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Dabigatran Etexilate Accord übernommen (EMA-Produktnummer EMEA/H/C/005639), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Primärprävention von venösen thromboembolischen Ereignissen (VTE) bei erwachsenen Patienten nach elektivem chirurgischem Hüft- oder Kniegelenksersatz.
+> Behandlung von VTE und Prävention von rezidivierenden VTE bei Kindern und Jugendlichen ab dem Zeitpunkt, ab dem sie weiche Nahrung schlucken können, bis zum Alter von unter 18 Jahren.
+
+Quelle: [Dabigatran Etexilate Accord — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/dabigatran-etexilate-accord-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005639; Fachinformation aktualisiert am 22/04/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-dabigatran_etexilate-1 -->
+
 ## Sicherheitsaspekte
 
 Detaillierte Angaben zu Warnhinweisen und Gegenanzeigen liegen in den zusammengestellten Daten nicht vor. Bitte die Fachinformation beachten.
@@ -121,11 +134,12 @@ Für sklerosierende Cholangitis gibt es weder klinische Studien noch Publikation
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Dabigatran (dabigatran etexilate) prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39ac558a-b375-f3c1-e063-6394a90aa901) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Dabigatran Etexilate Accord als Zitat ergänzt | Belegten Abschnitt ergänzt | [Dabigatran Etexilate Accord — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/dabigatran-etexilate-accord-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -6,7 +6,7 @@ nav_order: 424
 drugbank_id: DB11689
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Selumetinib: vorhergesagte neue Indikation Familiäre generalisierte Lentiginose (Evidenzstufe L5). Ursprüngliche Indikation: Neurofibromatose 1"
 monitor_inn: "Selumetinib"
 predicted_indications: ["familial generalized lentiginosis", "gastrocutaneous syndrome", "rhabdoid tumor", "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome", "acromelanosis", "Moynahan syndrome", "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome", "osteopathia striata-pigmentary dermopathy-white forelock syndrome", "peripheral nerve schwannoma", "trigeminal schwannoma"]
@@ -122,6 +122,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-selumetinib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Koselugo übernommen (EMA-Produktnummer EMEA/H/C/005244), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Die Koselugo-Monotherapie ist bei Kindern ab 3 Jahren, Jugendlichen und Erwachsenen zur Behandlung von symptomatischen, inoperablen plexiformen Neurofibromen (PN) bei Neurofibromatose Typ 1 (NF1) indiziert.
+
+Quelle: [Koselugo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/koselugo-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005244; Fachinformation aktualisiert am 15/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-selumetinib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -173,6 +185,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Koselugo (selumetinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d042c61-f28f-4ab5-ab10-d7558c0d49ff) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „im Handel, mit 1 gültigen Zulassung von 1“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Koselugo als Zitat ergänzt | Belegten Abschnitt ergänzt | [Koselugo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/koselugo-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

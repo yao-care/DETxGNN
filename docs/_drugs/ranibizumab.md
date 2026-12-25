@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 381
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-25
 monitor_inn: "RANIBIZUMAB"
 predicted_indications: ["tetanic cataract", "diabetes mellitus type 2 associated cataract", "immature cataract", "mature cataract", "craniostenosis cataract", "cortical cataract", "nuclear senile cataract", "senile cataract", "hemorrhagic disease of newborn"]
 description: "Ranibizumab: vorhergesagte neue Indikation Tetanic cataract (Evidenzstufe L5). Ursprüngliche Indikation: Wet Macular Degeneration"
@@ -125,6 +125,23 @@ Anzahl und Status der Zulassungen zeigen die Kurzübersicht und die Tabelle bei 
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ranibizumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Byooviz übernommen (EMA-Produktnummer EMEA/H/C/005545), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Byooviz wird angewendet bei Erwachsenen zur:
+> - Behandlung der neovaskulären (feuchten) altersabhängigen Makuladegeneration (AMD)
+> - Behandlung einer Visusbeeinträchtigung infolge eines diabetischen Makulaödems (DMÖ )
+> - Behandlung der proliferativen diabetischen Retinopathie (PDR)
+> - Behandlung einer Visusbeeinträchtigung infolge eines Makulaödems aufgrund eines retinalen Venenverschlusses (RVV) (Venenastverschluss oder Zentralvenenverschluss)
+> - Behandlung einer Visusbeeinträchtigung infolge einer choroidalen Neovaskularisation (CNV)
+
+Quelle: [Byooviz — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/byooviz-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005545; Fachinformation aktualisiert am 05/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ranibizumab-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen (aus dem Wissensgraphen, nicht aus dem Beipackzettel):** infektiöse Augenerkrankungen, Konjunktivitis.
@@ -191,6 +208,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-12-01 | „Alle 7 Zulassungen … gültig“ → nicht alle gültig (Fovlussea: nur CHMP-Gutachten) | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „mit 7 gültigen Zulassungen von 7“ → Verweis auf die Kurzübersicht | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „das Arzneimittel ist in Deutschland im Verkehr“ → Verweis auf die Kurzübersicht | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Byooviz als Zitat ergänzt | Belegten Abschnitt ergänzt | [Byooviz — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/byooviz-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

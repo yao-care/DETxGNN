@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "GOLIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Golimumab: vorhergesagte neue Indikation Hypermobilität des Steißbeins (hypermobility of coccyx) (Evidenzstufe L5). Ursprüngliche Indikation: Arthritis, Rheumatoid"
 ---
 
@@ -84,6 +84,21 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 Die Zulassungstabelle wird vom Programm aus den lokalen Zulassungsdaten erzeugt und ergänzt.
 
+<!-- review:begin de-lsmpc-20261225-golimumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Gobivaz übernommen (EMA-Produktnummer EMEA/H/C/006560), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Rheumatoide Arthritis (RA)
+> GOBIVAZ ist in Kombination mit Methotrexat (MTX) indiziert zur:
+> • Behandlung der mittelschweren bis schweren aktiven rheumatoiden Arthritis bei Erwachsenen, wenn das Ansprechen auf eine Therapie mit krankheitsmodifizierenden Antirheumatika (DMARD), einschließlich MTX, unzureichend gewesen ist.
+> • Behandlung der schweren, aktiven und progredienten rheumatoiden Arthritis bei Erwachsenen, die zuvor nicht mit MTX behandelt worden sind.
+
+Quelle: [Gobivaz — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/gobivaz-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/006560; Fachinformation aktualisiert am 25/09/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-golimumab-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** In den zusammengestellten Daten wurden 100 Wechselwirkungen erfasst. Als schwerwiegend (Major) eingestuft sind unter anderem:
@@ -111,11 +126,12 @@ Die Vorhersage beruht ausschließlich auf einem Modellwert, ohne klinische Studi
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Simponi (golimumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f86cb4a7-c358-4136-ae57-b32bda9bba00) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Gobivaz als Zitat ergänzt | Belegten Abschnitt ergänzt | [Gobivaz — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/gobivaz-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

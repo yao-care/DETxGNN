@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 468
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tobramycin: vorhergesagte neue Indikation Exposure-Keratitis (Evidenzstufe L4). Ursprüngliche Indikation: Mukoviszidose"
 monitor_inn: "TOBRAMYCIN"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
@@ -112,6 +112,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-tobramycin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Tobi Podhaler übernommen (EMA-Produktnummer EMEA/H/C/002155), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> TOBI Podhaler ist für die suppressive Therapie einer chronischen Infektion der Lunge mit Pseudomonas aeruginosa bei Erwachsenen und Kindern ab 6 Jahren mit Mukoviszidose angezeigt.
+> Daten zu verschiedenen Altersgruppen siehe Abschnitte 4.4 und 5.1.
+
+Quelle: [Tobi Podhaler — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tobi-podhaler-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002155; Fachinformation aktualisiert am 11/05/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-tobramycin-1 -->
+
 ## Sicherheitsaspekte
 
 Für die Packungsbeilage liegen in den zusammengestellten Daten keine Warn- und Kontraindikationstexte vor. Bitte die Fachinformation konsultieren.
@@ -157,6 +170,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Tobi Podhaler als Zitat ergänzt | Belegten Abschnitt ergänzt | [Tobi Podhaler — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/tobi-podhaler-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

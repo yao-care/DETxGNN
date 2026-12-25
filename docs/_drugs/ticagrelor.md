@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 462
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ticagrelor: vorhergesagte neue Indikation Intrakranielle Arteriosklerose (Evidenzstufe L5). Ursprüngliche Indikation: Periphere Gefäßerkrankungen"
 monitor_inn: "TICAGRELOR"
 predicted_indications: ["intracranial arteriosclerosis", "Monckeberg arteriosclerosis", "priapism", "ischemic disease", "May-Thurner syndrome", "livedo reticularis", "vascular ectasia", "angiodysplasia", "venous thromboembolism"]
@@ -128,6 +128,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ticagrelor-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Brilique übernommen (EMA-Produktnummer EMEA/H/C/001241), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Brilique, gleichzeitig eingenommen mit Acetylsalicylsäure (ASS), ist indiziert zur Prävention atherothrombotischer Ereignisse bei erwachsenen Patienten mit
+> − akutem Koronarsyndrom (acute coronary syndrome, ACS) oder
+
+Quelle: [Brilique — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/brilique-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/001241; Fachinformation aktualisiert am 18/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ticagrelor-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (keine Packungsbeilage):** Leberversagen, Lebererkrankung, Gallenblasenerkrankung, intrakranielle Blutung.
@@ -164,6 +177,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Brilinta (ticagrelor) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8) |
 | 2026-12-01 | „Zulassung(en) gültig, im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Brilique als Zitat ergänzt | Belegten Abschnitt ergänzt | [Brilique — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/brilique-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

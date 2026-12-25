@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 461
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Thyrotropin Alfa: vorhergesagte neue Indikation Migräne (migraine disorder) (Evidenzstufe L5). Ursprüngliche Indikation: Schilddrüsenneoplasien"
 monitor_inn: "THYROTROPIN ALFA"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Raynaud disease", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "kyphoscoliotic heart disease", "postural orthostatic tachycardia syndrome", "hyperthyroidism"]
@@ -110,6 +110,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-thyrotropin_alfa-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Thyrogen übernommen (EMA-Produktnummer EMEA/H/C/000220), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Thyrogen (Thyrotropin alfa) ist für die Anwendung bei Serum-Thyreoglobulintests (Tg) mit oder ohne Radiojod-Ganzkörperszintigraphie bestimmt, die durchgeführt werden, um Schilddrüsenreste und gut differenzierte Schilddrüsenkarzinome bei solchen Patienten festzustellen, die nach einer Thyreoidektomie mittels Schilddrüsenhormon-Suppressionstherapie (THST) behandelt werden.
+> Patienten mit niedrigem Gefährdungsgrad bei gut differenziertem Schilddrüsenkarzinom, bei denen während einer THST keine Tg-Konzentration und kein rhTSH-stimulierter Anstieg der Tg-Konzentration im Serum nachweisbar sind, können im Anschluss durch Bestimmung der rhTSH-stimulierten Tg-Spiegel überwacht werden.
+
+Quelle: [Thyrogen — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/thyrogen-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000220; Fachinformation aktualisiert am 19/02/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-thyrotropin_alfa-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen**: Insgesamt wurden 45 Wechselwirkungen erfasst. Die aufgeführten Einträge sind durchweg von **mäßigem** Schweregrad und betreffen überwiegend Antidiabetika:
@@ -163,6 +176,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Thyrogen (thyrotropin alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b52dfa36-f90b-4e19-9b5e-26db9d04df2b) |
 | 2026-12-01 | „Zulassung(en) gültig / im Handel“ → entfernt (Status steht in der Tabelle) | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Die einzige deutsche Zulassung ist gültig“ → Verweis | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Thyrogen als Zitat ergänzt | Belegten Abschnitt ergänzt | [Thyrogen — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/thyrogen-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

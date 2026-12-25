@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 356
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Phenylalanine: vorhergesagte neue Indikation Sklerosierende Cholangitis (Evidenzstufe L4). Zentrale EU-Zulassungen (EMA): 1 (gültig: 1)"
 monitor_inn: "phenylalanine"
 predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
@@ -106,6 +106,18 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-phenylalanine-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Maapliv übernommen (EMA-Produktnummer EMEA/H/C/005557), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Maapliv wird ab Geburt angewendet bei Patienten mit Ahornsirupkrankheit (MSUD) im Falle einer Episode akuter Dekompensation, falls orale und enterale Präparate ohne verzweigtkettige Aminosäuren (BCAA-freie Formeln) nicht in Frage kommen.
+
+Quelle: [Maapliv — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/maapliv-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005557; Fachinformation aktualisiert am 30/09/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-phenylalanine-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen aus dem Wissensgraphen** (PrimeKG, keine Angaben aus dem Beipackzettel): Nierenerkrankungen (u. a. chronische Niereninsuffizienz, terminales Nierenversagen, Nephrolithiasis, Nephrokalzinose, akute Uratnephropathie), Herz-Kreislauf-Erkrankungen (u. a. Kammerflimmern, Digitalisvergiftung), Hyperkalzämie-bezogene Erkrankungen (u. a. humorale Hyperkalzämie bei Malignität, Sarkoidose), Störungen des Phosphorstoffwechsels, Pyourether sowie **Phenylketonurie** und weitere Störungen des Phenylalaninstoffwechsels.
@@ -146,6 +158,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-12-01 | Ursprüngliche Indikation: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | description: «Ahornsirupkrankheit (Maple Syrup Urine D» → «In den lokalen Daten nicht erfasst» | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | note: Phenylalanin (Handelsname Maapliv) war u | Hinweis ergänzt | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Maapliv als Zitat ergänzt | Belegten Abschnitt ergänzt | [Maapliv — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/maapliv-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

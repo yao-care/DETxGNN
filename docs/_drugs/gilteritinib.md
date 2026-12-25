@@ -6,7 +6,7 @@ nav_order: 208
 drugbank_id: DB12141
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Gilteritinib: vorhergesagte neue Indikation Bulbäre Poliomyelitis (Evidenzstufe L5). Ursprüngliche Indikation: Akute myeloische Leukämie"
 monitor_inn: "Gilteritinib"
 predicted_indications: ["bulbar polio"]
@@ -103,6 +103,18 @@ Hinweis: Die Zulassung liegt als zentrale europäische Zulassung (EMA) vor.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-gilteritinib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Xospata übernommen (EMA-Produktnummer EMEA/H/C/004752), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Xospata ist angezeigt als Monotherapie zur Behandlung von erwachsenen Patienten mit rezidivierter oder refraktärer akuter myeloischer Leukämie (AML) mit einer FLT3-Mutation (siehe Abschnitte 4.2 und 5.1).
+
+Quelle: [Xospata — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/xospata-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004752; Fachinformation aktualisiert am 16/01/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-gilteritinib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -156,6 +168,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Xospata (gilteritinib) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383) |
 | 2026-12-01 | „zentrale Zulassung, gültig; im Handel; 1 von 1“ → nur „zentrale europäische Zulassung (EMA)“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „… im Handel; N von N Zulassung(en) gültig“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Xospata als Zitat ergänzt | Belegten Abschnitt ergänzt | [Xospata — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/xospata-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

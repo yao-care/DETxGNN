@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 393
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Remimazolam: vorhergesagte neue Indikation Schlaflosigkeit (Insomnie) (Evidenzstufe L5). Ursprüngliche Indikation: Conscious Sedation (Sedierung bei Eingriffen)"
 monitor_inn: "remimazolam"
 drugbank_id: DB12404
@@ -103,6 +103,18 @@ Hinweis: Zulassungsinhaber laut EMA-Daten: Paion Pharma GmbH.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-remimazolam-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Byfavo übernommen (EMA-Produktnummer EMEA/H/C/005246), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Remimazolam wird angewendet bei Erwachsenen zur prozeduralen Sedierung.
+
+Quelle: [Byfavo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/byfavo-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005246; Fachinformation aktualisiert am 22/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-remimazolam-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen:** Insgesamt wurden 54 Wechselwirkungen erfasst (Quelle: DDInter). Auszugsweise gelistet sind 20 davon.
@@ -144,6 +156,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-06 | Entfernt: „und die deutsche Zulassung ist erloschen“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „im Handel; die einzige Zulassung (Paion) gültig (1 von 1)“ → Inhaber Paion Pharma GmbH | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Byfavo als Zitat ergänzt | Belegten Abschnitt ergänzt | [Byfavo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/byfavo-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

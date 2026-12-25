@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Dalbavancin"
 predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "otitis externa", "ophthalmic herpes zoster", "infectious mononucleosis", "orbital cellulitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dalbavancin: vorhergesagte neue Indikation postinfektiöse Vaskulitis (postinfectious vasculitis) (Evidenzstufe L5). Ursprüngliche Indikation: Soft Tissue Infections"
 ---
 
@@ -79,6 +79,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-dalbavancin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Xydalba übernommen (EMA-Produktnummer EMEA/H/C/002840), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Xydalba ist für die Behandlung von akuten bakteriellen Haut- und Weichgewebeinfektionen (ABSSSI) bei Erwachsenen und pädiatrischen Patienten ab der Geburt indiziert (siehe Abschnitte 4.4 und 5.1).
+> Die allgemein anerkannten Richtlinien für den angemessenen Gebrauch von antibakteriellen Wirkstoffen sind zu berücksichtigen.
+
+Quelle: [Xydalba — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/xydalba-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002840; Fachinformation aktualisiert am 20/11/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-dalbavancin-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen** (Schweregrad jeweils mäßig):
@@ -105,11 +118,12 @@ Für die vorhergesagte Indikation gibt es weder klinische Studien noch Publikati
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Dalvance (dalbavancin) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b4674d8-4d1e-4728-8465-d42ada33fa5c) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Xydalba als Zitat ergänzt | Belegten Abschnitt ergänzt | [Xydalba — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/xydalba-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

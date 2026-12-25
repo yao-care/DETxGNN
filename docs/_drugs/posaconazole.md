@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 365
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Posaconazole: vorhergesagte neue Indikation Pneumocystose (Evidenzstufe L5). Ursprüngliche Indikation: Candidiasis"
 monitor_inn: "POSACONAZOLE"
 predicted_indications: ["pneumocystosis"]
@@ -110,6 +110,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-posaconazole-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Noxafil übernommen (EMA-Produktnummer EMEA/H/C/000610), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Noxafil Suspension zum Einnehmen ist angezeigt zur Behandlung der folgenden Pilzerkrankungen bei Erwachsenen (siehe Abschnitt 5.1):
+> - Invasive Aspergillose bei Patienten, deren Erkrankung therapierefraktär gegenüber Amphotericin B oder Itraconazol ist, bzw. bei Patienten, die eine Unverträglichkeit gegen diese Arzneimittel haben;
+> - Fusariose bei Patienten, deren Erkrankung therapierefraktär gegenüber Amphotericin B ist bzw.
+
+Quelle: [Noxafil — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/noxafil-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000610; Fachinformation aktualisiert am 01/07/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-posaconazole-1 -->
+
 ## Sicherheitsaspekte
 
 **Arzneimittelwechselwirkungen:** Die Abfrage ergab 100 Wechselwirkungen; ausgewertet wurden die ersten 20. Als **schwerwiegend (Major)** eingestuft sind:
@@ -156,6 +170,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-12-01 | Entfernt: „Alle 5 Zulassungen sind gültig (europäische Zentralzulassungen); d“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Entfernt: „Alle 5 deutschen Zulassungen sind gültig, d“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Noxafil als Zitat ergänzt | Belegten Abschnitt ergänzt | [Noxafil — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/noxafil-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "TEMOZOLOMIDE"
 predicted_indications: ["cauda equina neoplasm"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Temozolomide: vorhergesagte neue Indikation Neoplasie der Cauda equina (Evidenzstufe L5). Ursprüngliche Indikation: Gliom"
 ---
 
@@ -97,6 +97,20 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-temozolomide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Temodal übernommen (EMA-Produktnummer EMEA/H/C/000229), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Temodal ist angezeigt zur Behandlung von:
+> - erwachsenen Patienten mit erstmalig diagnostiziertem Glioblastoma multiforme begleitend zur Radiotherapie (RT) und anschließend als Monotherapie.
+> - Kindern ab 3 Jahren, Jugendlichen und erwachsenen Patienten mit einem nach Standardtherapie rezidivierenden oder progredienten malignen Gliom, wie z. B. Glioblastoma multiforme, oder anaplastischen Astrozytom.
+
+Quelle: [Temodal — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/temodal-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000229; Fachinformation aktualisiert am 18/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-temozolomide-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -135,6 +149,19 @@ Die Vorhersage stützt sich auf einen hohen Modellwert und eine plausible gemein
 - MGMT-Status bei Cauda-equina-Tumoren (v. a. myxopapilläre Ependymome) untersuchen
 - Systematische Literaturrecherche und Fallserien bzw. prospektive Studien zu Temozolomid bei spinalen Ependymomen
 - Überwachungsplan für Blutbild und Wechselwirkungen erstellen
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Temodal als Zitat ergänzt | Belegten Abschnitt ergänzt | [Temodal — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/temodal-epar-product-information_de.pdf) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

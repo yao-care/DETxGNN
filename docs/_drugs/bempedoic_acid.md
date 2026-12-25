@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "BEMPEDOIC ACID"
 predicted_indications: ["hyperthyroidism", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "malignant catarrh", "infectious bovine rhinotracheitis", "cytomegalovirus infection", "hyperthyroxinemia", "drug-induced osteoporosis", "multiple endocrine neoplasia", "pregnancy associated osteoporosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bempedoic Acid: vorhergesagte neue Indikation Hyperthyreose (hyperthyroidism) (Evidenzstufe L5). Ursprüngliche Indikation: Hypercholesterolemia"
 ---
 
@@ -79,6 +79,21 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-bempedoic_acid-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Nilemdo übernommen (EMA-Produktnummer EMEA/H/C/004958), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Hypercholesterinämie und gemischte Dyslipidämie
+> Nilemdo wird angewendet bei Erwachsenen mit primärer Hypercholesterinämie (heterozygot familiär und nicht-familiär) oder gemischter Dyslipidämie, adjuvant zu einer Diät:
+> • in Kombination mit einem Statin oder einem Statin zusammen mit anderen lipidsenkenden Therapien bei Patienten, die mit der maximal verträglichen Statin-Dosis die Low-Density- Lipoprotein-Cholesterin (LDL-C)-Zielwerte nicht erreichen (siehe Abschnitte 4.2, 4.3 und 4.4) oder
+> • als Monotherapie oder in Kombination mit anderen lipidsenkenden Therapien bei Patienten, die eine Statin-Intoleranz aufweisen oder bei denen ein Statin kontraindiziert ist
+
+Quelle: [Nilemdo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/nilemdo-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004958; Fachinformation aktualisiert am 27/02/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-bempedoic_acid-1 -->
+
 ## Sicherheitshinweise
 
 **Arzneimittelwechselwirkungen:** Für 23 Wechselwirkungen liegen Einträge vor, von denen 20 in den zusammengestellten Daten einzeln aufgeführt sind. Als **schwerwiegend (Major)** eingestuft sind insbesondere:
@@ -107,11 +122,12 @@ Die Vorhersage stützt sich ausschließlich auf das Modell (Evidenzstufe L5). Es
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Nexletol (bempedoic acid) prescribing information, Esperion Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=88d06d89-a3da-40b4-b273-8f4f7d56c4c9) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Nilemdo als Zitat ergänzt | Belegten Abschnitt ergänzt | [Nilemdo — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/nilemdo-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

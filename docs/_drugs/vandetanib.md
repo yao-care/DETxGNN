@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 491
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VANDETANIB"
 predicted_indications: ["renal cell carcinoma (disease)", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal cell carcinoma associated with neuroblastoma", "unclassified renal cell carcinoma", "renal pelvis carcinoma", "clear cell renal carcinoma", "childhood kidney cell carcinoma", "renal carcinoma", "angiolipoma", "familial spontaneous pneumothorax"]
 description: "Vandetanib: vorhergesagte neue Indikation Renal cell carcinoma (disease) (Evidenzstufe L3). Ursprüngliche Indikation: Thyroid Neoplasms"
@@ -91,6 +91,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-vandetanib-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Caprelsa übernommen (EMA-Produktnummer EMEA/H/C/002315), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Caprelsa ist indiziert für die Behandlung eines aggressiven und symptomatischen Rearranged during Transfection (RET)-mutierten medullären Schilddrüsenkarzinoms (MTC) bei Patienten mit nicht resektabler, lokal fortgeschrittener oder metastasierter Erkrankung.
+> Caprelsa ist angezeigt für Erwachsene sowie Jugendliche und Kinder im Alter von 5 Jahren und älter.
+
+Quelle: [Caprelsa — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/caprelsa-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/002315; Fachinformation aktualisiert am 05/08/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-vandetanib-1 -->
+
 ## Zytotoxizität
 
 | Punkt | Inhalt |
@@ -122,6 +135,18 @@ Die Evidenz für das Nierenzellkarzinom (Level L3) beruht im Kern auf einer abge
 - Auswertung der Warnhinweise und Gegenanzeigen der Fachinformation
 - Bewertung des Nutzens gegenüber etablierten VEGFR-Tyrosinkinaseinhibitoren beim Nierenzellkarzinom
 - Plan zur Sicherheitsüberwachung, insbesondere EKG-/QT- und Elektrolytkontrollen
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Caprelsa als Zitat ergänzt | Belegten Abschnitt ergänzt | [Caprelsa — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/caprelsa-epar-product-information_de.pdf) |
+
+<!-- review:end log -->
 
 ## Haftungsausschluss
 

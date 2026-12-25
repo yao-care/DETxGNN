@@ -6,7 +6,7 @@ nav_order: 120
 drugbank_id: DB00758
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Clopidogrel: vorhergesagte neue Indikation Migräne mit Hirnstammaura (Rang 1) (Evidenzstufe L5). Ursprüngliche Indikation: Periphere Gefäßerkrankungen, Schlaganfall, Myokardinfarkt…"
 monitor_inn: "CLOPIDOGREL"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "rheumatoid arthritis"]
@@ -139,6 +139,23 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-clopidogrel-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Clopidogrel BGR (previously Zylagren) übernommen (EMA-Produktnummer EMEA/H/C/001138), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Sekundärprävention atherothrombotischer Ereignisse
+> Clopidogrel ist indiziert bei:
+> - erwachsenen Patienten mit Herzinfarkt (wenige Tage bis weniger als 35 Tage zurückliegend), mit ischämischem Schlaganfall (7 Tage bis weniger als 6 Monate zurückliegend) oder mit nachgewiesener peripherer arterieller Verschlusskrankheit.
+> - erwachsenen Patienten mit akutem Koronarsyndrom:
+> - akutes Koronarsyndrom ohne ST-Strecken-Hebung (instabile Angina pectoris oder Non- Q-Wave-Myokardinfarkt), einschließlich Patienten, denen bei einer perkutanen Koronarintervention ein Stent implantiert wurde, in Kombination mit Acetylsalicylsäure (ASS),
+> - akuter Myokardinfarkt mit ST-Strecken-Hebung, in Kombination mit ASS bei medizinisch behandelten Patienten, für die eine thrombolytische Therapie infrage kommt.
+
+Quelle: [Clopidogrel BGR (previously Zylagren) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/clopidogrel-bgr-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/001138; Fachinformation aktualisiert am 11/03/2020; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-clopidogrel-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen laut Wissensgraph (kein Packungsbeilagentext)**: akutes Leberversagen, Hepatitis, Blutgerinnungsstörung, Verletzung, thrombozytopenische Purpura, aktives Magengeschwür, intrakranielle Blutung.
@@ -191,6 +208,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-12-01 | „Alle 16 Zulassungen gültig“ → entfernt; zentrale EU-Zulassungen bleibt | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „alle 16 deutschen Zulassungen gültig, aber Sicherheitsdaten fehlen“ → nur „Sicherheitsdaten fehlen“ | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | „Klärung … (16 von 16 gültig)“ → ohne Klammer | Korrigiert | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Clopidogrel BGR (previously Zylagren) als Zitat ergänzt | Belegten Abschnitt ergänzt | [Clopidogrel BGR (previously Zylagren) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/clopidogrel-bgr-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

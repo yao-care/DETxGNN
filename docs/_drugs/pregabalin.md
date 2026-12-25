@@ -5,7 +5,7 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 370
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pregabalin: vorhergesagte neue Indikation Tendinitis (Evidenzstufe L5). Ursprüngliche Indikation: Angststörungen"
 monitor_inn: "PREGABALIN"
 predicted_indications: ["tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
@@ -112,6 +112,19 @@ Anzahl und Status der Zulassungen zeigt die Tabelle oben.
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-pregabalin-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Lyrica übernommen (EMA-Produktnummer EMEA/H/C/000546), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Neuropathische Schmerzen
+> Lyrica wird angewendet zur Behandlung von peripheren und zentralen neuropathischen Schmerzen im Erwachsenenalter.
+
+Quelle: [Lyrica — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/lyrica-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/000546; Fachinformation aktualisiert am 13/10/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-pregabalin-1 -->
+
 ## Sicherheitsaspekte
 
 - **Kontraindikationen/Risiken aus dem Wissensgraphen (PrimeKG, kein Packungsbeilagentext):** Angststörung, neurotische Störung, dysthyme Störung, Thrombozytopenie, Angioödem (einschließlich erworbener, hereditärer und ACE-/RAAS-Blocker-induzierter Formen), Myopathie und Muskelerkrankungen (u. a. Rhabdomyolyse, familiäre periodische Paralyse), noduläre Fasziitis, eingeschränkte Nierenfunktion, atrioventrikulärer Block.
@@ -161,6 +174,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-12-01 | Entfernt: „alle 7 erfassten Zulassungen sind gültig“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Entfernt: „(7 von 7 Zulassungen gültig)“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Lyrica als Zitat ergänzt | Belegten Abschnitt ergänzt | [Lyrica — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/lyrica-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

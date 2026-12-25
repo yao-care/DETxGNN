@@ -5,7 +5,7 @@ parent: Hohe Evidenz (L1-L2)
 nav_order: 489
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ustekinumab: vorhergesagte neue Indikation Dermatitis (Evidenzstufe L2). Ursprüngliche Indikation: Psoriasis, Psoriasis-Arthritis, Morbus Crohn"
 monitor_inn: "USTEKINUMAB"
 predicted_indications: ["dermatitis", "neonatal dermatomyositis", "acne keloid", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy", "pityriasis lichenoides", "acute lichenoid pityriasis"]
@@ -132,6 +132,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 ---
 
+<!-- review:begin de-lsmpc-20261225-ustekinumab-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Fymskina übernommen (EMA-Produktnummer EMEA/H/C/005805), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Morbus Crohn bei Erwachsenen
+> Fymskina ist indiziert für die Behandlung erwachsener Patienten mit mittelschwerem bis schwerem aktiven Morbus Crohn, die entweder auf eine konventionelle Therapie oder einen der Tumornekrosefaktor-alpha (TNFα)-Antagonisten unzureichend angesprochen haben, nicht mehr darauf ansprechen oder eine Unverträglichkeit aufweisen.
+
+Quelle: [Fymskina — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/fymskina-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/005805; Fachinformation aktualisiert am 21/12/2026; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-ustekinumab-1 -->
+
 ## Sicherheitsaspekte
 
 - **Arzneimittelwechselwirkungen:** Insgesamt wurden 100 Wechselwirkungen erfasst. Die aufgeführten Beispiele sind überwiegend von mäßigem Schweregrad:
@@ -183,6 +196,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | 2026-12-01 | Entfernt: „und 13 von 13 Zulassungen sind gültig“ | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Entfernt: „(13 von 13 Zulassungen gültig, Arzneimittel im Handel)“ | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Fymskina als Zitat ergänzt | Belegten Abschnitt ergänzt | [Fymskina — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/fymskina-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "ANAGRELIDE"
 predicted_indications: ["reactive thrombocytosis", "inverse Klippel-Trenaunay syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Anagrelide: vorhergesagte neue Indikation Reaktive Thrombozytose (reactive thrombocytosis) (Evidenzstufe L5). Ursprüngliche Indikation: Thrombocythemia, Essential"
 ---
 
@@ -93,6 +93,19 @@ Quelle: EMA – Medicines output (zentral zugelassene Humanarzneimittel); Produk
 
 <!-- licenses:end -->
 
+<!-- review:begin de-lsmpc-20261225-anagrelide-1 -->
+
+## Zugelassene Anwendungsgebiete (EMA, deutsche Fachinformation)
+
+Der folgende Text ist wörtlich aus Abschnitt 4.1 Anwendungsgebiete der deutschsprachigen Fachinformation (Zusammenfassung der Merkmale des Arzneimittels) von Anagrelide Viatris (previously Anagrelide Mylan) übernommen (EMA-Produktnummer EMEA/H/C/004585), so wie sie von der European Medicines Agency (EPAR product information) veröffentlicht wurde. Es handelt sich um das zugelassene Anwendungsgebiet des Arzneimittels selbst — nicht um eine Vorhersage auf dieser Seite. Andere Präparate mit demselben Wirkstoff können ein anderes zugelassenes Anwendungsgebiet haben.
+
+> Anagrelid wird angewendet zur Verringerung der erhöhten Thrombozytenzahl bei Risikopatienten mit essenzieller Thrombozythämie (ET), die ihre derzeitige Therapie nicht vertragen oder deren erhöhte Thrombozytenzahl durch ihre derzeitige Therapie nicht auf ein akzeptables Maß gesenkt werden kann.
+> Risikopatient
+
+Quelle: [Anagrelide Viatris (previously Anagrelide Mylan) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/anagrelide-viatris-epar-product-information_de.pdf), Abschnitt 4.1 Anwendungsgebiete; EMA-Produktnummer EMEA/H/C/004585; Fachinformation aktualisiert am 14/11/2025; abgerufen am 2026-12-25.
+
+<!-- review:end de-lsmpc-20261225-anagrelide-1 -->
+
 ## Zytotoxizität
 
 Anagrelid wird in den vorliegenden Daten nicht als Antineoplastikum im Sinne konventioneller Zytostatika geführt; dieser Abschnitt entfällt daher.
@@ -121,11 +134,12 @@ Es gibt keine klinische Studie und keine Publikation, die Anagrelid direkt bei r
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (EMA-Daten zu zentral zugelassenen Arzneimitteln) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
+| 2026-12-25 | Abschnitt 4.1 Anwendungsgebiete der deutschen Fachinformation von Anagrelide Viatris (previously Anagrelide Mylan) als Zitat ergänzt | Belegten Abschnitt ergänzt | [Anagrelide Viatris (previously Anagrelide Mylan) — Fachinformation (EMA)](https://www.ema.europa.eu/de/documents/product-information/anagrelide-viatris-epar-product-information_de.pdf) |
 
 <!-- review:end log -->
 
