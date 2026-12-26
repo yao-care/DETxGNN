@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Solriamfetol. 10 vorhergesagte Indikationen."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Solriamfetol
@@ -43,6 +43,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Solriamfetol mit d
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
+
+---
+
+### [ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
+
+Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+---
 
 ### [Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
 
@@ -521,26 +541,6 @@ Quelle: [WELT](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOWJwYWxHRi1w
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlowRVJETDYteVB0Rk5BU29kNHltdjFLLWROczNRZlVTR19rU1FZUExFM3VIZmZBRUpmeGZuZE5CQUZWTjZsMEtVX3J4MUNCazVXTXJGNUNSbTA4ZzU1ZFVUTWpya0NQS25xODVLNzNBaE9iU0JGczNweU9YLVhISGR0QzFWcGhORjhzWTVFdmlCWGVRTHZaeldBaWFILUtobGgxUEZEQQ?oc=5)
-
----
-
-### [ADHS Diagnose: „Mein Mann meint, die `richtige Erziehung` würde das regeln“ - Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVnJxdVhxckRoYzJOLVUzYjdFaVhteFVlT0RSanE1cVhpU0RKbk9ndzJRbEFYdWNZVjZLZUw5cy1WUHg2czQ0Xy0td3ZjQjdKa3lJUHdxNF9PSzJBYklWbg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
-
-Quelle: [Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVnJxdVhxckRoYzJOLVUzYjdFaVhteFVlT0RSanE1cVhpU0RKbk9ndzJRbEFYdWNZVjZLZUw5cy1WUHg2czQ0Xy0td3ZjQjdKa3lJUHdxNF9PSzJBYklWbg?oc=5)
-
----
-
-### [James Acaster über seine Diagnose von ADHS und Autismus](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR2ZBMklBSW1XVnFILWNtN0xYeHlEWVpkUk14MU8xQnJMbUs4ZlJ3VjZydjJzbHhDbXNZSzRaT2xxeFI3aEk0WGt6ME1DdkwzY1gwR1pRUFVXWFVCNEZZVzBGRTViOFEtX3B6a3Y4R2lNNHMwMHN5YWpXMThTdGtITFFGN053ZDREQzFfTzM3bEJ6dmtWVXNtaFBHT2VwSWJvdWVVYkJGOWlRbm9qNE5Lalp3ekZ0SGk5X0hqODg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
-
-Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR2ZBMklBSW1XVnFILWNtN0xYeHlEWVpkUk14MU8xQnJMbUs4ZlJ3VjZydjJzbHhDbXNZSzRaT2xxeFI3aEk0WGt6ME1DdkwzY1gwR1pRUFVXWFVCNEZZVzBGRTViOFEtX3B6a3Y4R2lNNHMwMHN5YWpXMThTdGtITFFGN053ZDREQzFfTzM3bEJ6dmtWVXNtaFBHT2VwSWJvdWVVYkJGOWlRbm9qNE5Lalp3ekZ0SGk5X0hqODg?oc=5)
 
 ---
 

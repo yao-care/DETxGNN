@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Regadenoson. 4 vorhergesagte Indikationen."
 permalink: /news/regadenoson/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Regadenoson
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Regadenoson?">
-<strong>Regadenoson</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Regadenoson</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Regadenoson mit de
 <p><a href="{{ '/drugs/regadenoson/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „Anaphylaxie (anaphylaxis)“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
+
+---
 
 ### [Orexo AB startet zulassungsrelevante klinische Studie zu OX640 zur Behandlung der Anaphylaxie - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN0RDclNSajRGd2R2dnVLZjFJMDQ3ZDJTSEVOajJFMEdvM3ZwRU5ZRDlqZUdEamJUYUthRExKTkdoN291UHN4RFNpZ2R1V3pnNUhZeV9sQm5iWUNReklrMDNhckxoWURBbW13S0JlUVFtdFp6NzR0NmdwUXRCZVhHbUhTMXJVdmdlbGVZa0RnRzdfcndUTEdYQ09wUk12cGU4UzJHR2xJR2t3ZmpDNUZ3T0lQQWVzODVkQ0dTUzhTR18xNmRhWllTeWh0NUxLZkZPelk5YTZKSWV0WHBlajB3NGtwRVFpTHBJRDJTZU4yZWo?oc=5)
 

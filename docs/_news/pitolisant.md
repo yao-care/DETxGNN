@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pitolisant. 3 vorhergesagte Indikationen."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Pitolisant
@@ -36,6 +36,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisant mit den
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
+
+---
+
+### [ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+---
 
 ### [Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
 
@@ -514,26 +534,6 @@ Quelle: [Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlV
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR2ZBMklBSW1XVnFILWNtN0xYeHlEWVpkUk14MU8xQnJMbUs4ZlJ3VjZydjJzbHhDbXNZSzRaT2xxeFI3aEk0WGt6ME1DdkwzY1gwR1pRUFVXWFVCNEZZVzBGRTViOFEtX3B6a3Y4R2lNNHMwMHN5YWpXMThTdGtITFFGN053ZDREQzFfTzM3bEJ6dmtWVXNtaFBHT2VwSWJvdWVVYkJGOWlRbm9qNE5Lalp3ekZ0SGk5X0hqODg?oc=5)
-
----
-
-### [ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
-
----
-
-### [Infotag in Höhr-Grenzhausen: ADHS verstehen und Kinder stärken](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXRhWXIxRmlLQ0tueFVnU3ZMWnVvS0lkYmpQMGVtNU9naGV0T1lwdGx6bzVEQ052clk5WE9oSVlYeVJzMkpsYVM1UERwakZxU3Q2UXhqOUlrQ3lyb0Vkc3BXd1VVNEQxcWRfdlBOSmRvTjRseXVzenh3UEFDdmFaZndadzRHME1FaU5SdFY0M1U1QmtqVVF4ZUZ1NWl2UnluMm82U282MA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [WW-Kurier](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXRhWXIxRmlLQ0tueFVnU3ZMWnVvS0lkYmpQMGVtNU9naGV0T1lwdGx6bzVEQ052clk5WE9oSVlYeVJzMkpsYVM1UERwakZxU3Q2UXhqOUlrQ3lyb0Vkc3BXd1VVNEQxcWRfdlBOSmRvTjRseXVzenh3UEFDdmFaZndadzRHME1FaU5SdFY0M1U1QmtqVVF4ZUZ1NWl2UnluMm82U282MA?oc=5)
 
 ---
 

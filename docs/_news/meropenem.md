@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Meropenem. 7 vorhergesagte Indikationen."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Meropenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Meropenem?">
-<strong>Meropenem</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Meropenem</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Meropenem mit den 
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (6)
 
 ### [Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten](https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5)
 
@@ -98,16 +98,6 @@ Quelle: [Börse Global](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkl
 <span class="news-basis">Bezug: “Borreliose” → vorhergesagte Indikation „Lyme disease“ (L5)</span>
 
 Quelle: [Börse Express](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnFsclZjb3Exd3RfbXJjeUFpai1vUk10SFpHYS16TVdHM2pFQ3lCS29KOC1WWkRJeVBvb0hxaklWQlFobGkxY1daTS1qcmxNQmlDckF3RkFQTnhpYjd2SWlQVzY3X2hFci1fOElmcVQ3TS1Bckt3TU9nVTNadWVySDhXX1FyTTNyNXJwdlVDXzRJS0FONzVxRFdYQk9tOGtfR3JDRHRTcFdEMWQxam01RHd0T3Vfdw?oc=5)
-
----
-
-### [Valneva Aktie: EMA prüft den Borreliose-Impfstoff - Börse Global](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVllRYW1lQm5YRmVRMWRKZTlKQW54UGhCNGp0MmN4Y3kzTkVHRHZIck5GWWh1eTJjVmlHRjk0cXc5M01OUWs5Qm9rQmQxbW81cWItcFJHU1FQbklmRVdSd3RQdTVPUDF0RzAyeXpMNWF1eGNEQmIxNFUyaC1hNUxvQmdrdWZEemRLLWZ6WUtn?oc=5)
-
-2026-11-26 <span class="news-indication-tag">Borreliose</span>
-
-<span class="news-basis">Bezug: “Borreliose” → vorhergesagte Indikation „Lyme disease“ (L5)</span>
-
-Quelle: [Börse Global](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVllRYW1lQm5YRmVRMWRKZTlKQW54UGhCNGp0MmN4Y3kzTkVHRHZIck5GWWh1eTJjVmlHRjk0cXc5M01OUWs5Qm9rQmQxbW81cWItcFJHU1FQbklmRVdSd3RQdTVPUDF0RzAyeXpMNWF1eGNEQmIxNFUyaC1hNUxvQmdrdWZEemRLLWZ6WUtn?oc=5)
 
 ---
 
