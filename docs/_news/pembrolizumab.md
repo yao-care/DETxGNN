@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pembrolizumab. 9 vorhergesagte Indikationen."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Pembrolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pembrolizumab?">
-<strong>Pembrolizumab</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Pembrolizumab</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pembrolizumab mit 
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
+
+### [FDA gewährt personalisiertem Melanom-Impfstoff Prioritätsprüfung - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhGby1QajdhdU02STZLSGRidzVRYngwcEdNZEpYZG9pSjRsd1pGOUhuelVORkg1M1JvaW1jUHJwZTVmcmlCRXNxQXhQUE9jMVNmWmtTYXFoQWJvb2t6LUc2WHFHdTVQeHVVTjk5WWRXcWt5R05TenBDbEZvUnhqR2pYY1NuTDZVR25qQVhDVU1EUEF3cmFHZkJiSWZqalQ3VGRBbTNzcGdnVlR2TXBoWmVxTGZKU043?oc=5)
+
+2026-12-24 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Bezug: “melanoma” → ursprüngliche Indikation</span>
+
+Quelle: [AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhGby1QajdhdU02STZLSGRidzVRYngwcEdNZEpYZG9pSjRsd1pGOUhuelVORkg1M1JvaW1jUHJwZTVmcmlCRXNxQXhQUE9jMVNmWmtTYXFoQWJvb2t6LUc2WHFHdTVQeHVVTjk5WWRXcWt5R05TenBDbEZvUnhqR2pYY1NuTDZVR25qQVhDVU1EUEF3cmFHZkJiSWZqalQ3VGRBbTNzcGdnVlR2TXBoWmVxTGZKU043?oc=5)
+
+---
 
 ### [Moderna Aktie: Bewertung hinkt Melanom-Erfolg hinterher](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5)
 

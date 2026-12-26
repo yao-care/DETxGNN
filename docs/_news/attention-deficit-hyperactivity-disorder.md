@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 47 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 46 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>47 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>46 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (47)
+## Verwandte Nachrichten (46)
 
 ### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
 
@@ -402,14 +402,6 @@ Quelle: [WP | Westfalenpost](https://news.google.com/rss/articles/CBMizwFBVV95cU
 2026-11-27
 
 Quelle: [SRF](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHdzbFhlcGtnTFJsMWtiS09mUVZPYVZCSTB5a3ZXaF9aVklSUkRPbXB2ZGxMTFRkWGVlYUxkTWR5Z0hTOTdKbUF0b2VjaXBDb29KNzNtdkZMcGVTM2tyY3lXQ2QwdExUYXhVNEdTay16aW1mM0R5ZlRwVWdfUzFQTFd3eGF3MFN5cXB2OGppbVBoNDI1eXpvbTJVdzVZMFJxSEUxcU44Sl9mTVdBVDVwQmh5aUpfWmxjRHpreVBn?oc=5)
-
----
-
-### [„Ein lebhaftes Kind hat nicht automatisch ADHS“ - RP Online](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm5kOHVhTFhaeTN4WjZLdnhEbHc4QldaUUZCOHhONjloTzZ4U1B0NTZsVFk2QUFjRDVVd1ZmRkxnWUN5QlkyREwycVdMUnd1QnV2SHY4NVVBa1FxR2NNWm1ES21lUjdrWXg3Wm1CU1ZkZ1FhR291U2dmNXpObTVNUzNacUVNSS1IRjlPc1B5WEx5aVhONUFuZHotYnpiMXpHR1M2WjlVb1JaSjdKOTJSZnJvdktDUVFycTY0LWFibGVLSjJWZmFXMFNSTQ?oc=5)
-
-2026-11-26
-
-Quelle: [RP Online](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVm5kOHVhTFhaeTN4WjZLdnhEbHc4QldaUUZCOHhONjloTzZ4U1B0NTZsVFk2QUFjRDVVd1ZmRkxnWUN5QlkyREwycVdMUnd1QnV2SHY4NVVBa1FxR2NNWm1ES21lUjdrWXg3Wm1CU1ZkZ1FhR291U2dmNXpObTVNUzNacUVNSS1IRjlPc1B5WEx5aVhONUFuZHotYnpiMXpHR1M2WjlVb1JaSjdKOTJSZnJvdktDUVFycTY0LWFibGVLSjJWZmFXMFNSTQ?oc=5)
 
 ---
 
