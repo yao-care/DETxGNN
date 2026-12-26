@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu acne (disease). 3 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu acne (disease)
@@ -32,11 +32,11 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „acne“ und liste
 
 ## Verwandte Nachrichten (3)
 
-### [Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcktlNlJSYWU4Sllpb01xczJwTVJFZHZET0xqanZtRkFpeFNKcmQ3U19NX0NvT1ZkNXVQSFNFOU5Qa3NMRGQyNlJYWmxXVUhIMTZESUE1Y1ZIX1BnTjJTdzQ2SEdNTklKRzVOLS1IeUxhMVRFWWtpdw?oc=5)
+### [Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2017 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTE1JUGpUZ1NiSjhOcGw0TUMtYW4zbjZId3FDZVZaSjhxQXo4bkdlODhFUnVobnpEbnE4czZ2T19ING15TWlXbHlIMjFtbVIzWExXXzNtUER5YnZILUt1d25zV042REd0cXhzUEtsZ3ZNRFk1SGhQckxzQg?oc=5)
 
 2026-12-24
 
-Quelle: [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcktlNlJSYWU4Sllpb01xczJwTVJFZHZET0xqanZtRkFpeFNKcmQ3U19NX0NvT1ZkNXVQSFNFOU5Qa3NMRGQyNlJYWmxXVUhIMTZESUE1Y1ZIX1BnTjJTdzQ2SEdNTklKRzVOLS1IeUxhMVRFWWtpdw?oc=5)
+Quelle: [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTE1JUGpUZ1NiSjhOcGw0TUMtYW4zbjZId3FDZVZaSjhxQXo4bkdlODhFUnVobnpEbnE4czZ2T19ING15TWlXbHlIMjFtbVIzWExXXzNtUER5YnZILUt1d25zV042REd0cXhzUEtsZ3ZNRFk1SGhQckxzQg?oc=5) · [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcktlNlJSYWU4Sllpb01xczJwTVJFZHZET0xqanZtRkFpeFNKcmQ3U19NX0NvT1ZkNXVQSFNFOU5Qa3NMRGQyNlJYWmxXVUhIMTZESUE1Y1ZIX1BnTjJTdzQ2SEdNTklKRzVOLS1IeUxhMVRFWWtpdw?oc=5)
 
 ---
 

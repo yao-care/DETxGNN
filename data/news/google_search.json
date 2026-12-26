@@ -1,616 +1,382 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-26T15:52:50.210917+00:00",
-  "count": 42,
+  "fetched_at": "2026-12-26T20:25:00.725394+00:00",
+  "count": 24,
   "queries": [
-    "Luminaler Brusttumor Typ A oder B",
-    "Lungen-AV-Malformation",
-    "Lungenhamartom",
-    "Lungenhochdruck",
-    "Lyme-Borreliose",
-    "Lyme-Krankheit",
-    "Lymphangiektasie",
-    "Lymphangioleiomyomatose",
-    "Lymphangiomyom",
-    "Lymphosarkom",
-    "Lysosomale Speicherkrankheit mit Skelettbeteiligung",
-    "MALS",
-    "MEN-Syndrom",
-    "MGUS",
-    "MPS I",
-    "Magenadenokarzinom und proximale Polyposis des Magens",
-    "Magengeschwür",
-    "Magenlähmung",
-    "Malan-Syndrom",
-    "Malaria tropica",
-    "Maligne hypertensive Nierenerkrankung",
-    "Mammakarzinom der Frau",
-    "Manische bipolare affektive Störung",
-    "Mantelzell-Lymphom",
-    "Mantelzelllymphom",
-    "Marcothrombozytopenie mit Mitralklappeninsuffizienz",
-    "May-Thurner-Syndrom",
-    "Mediasklerose",
-    "Medikamenteninduzierte Osteoporose",
-    "Medulloblastom mit ausgeprägter Nodularität",
-    "Megaloblastenanämie",
-    "Megaloblastäre Anämie",
-    "Melanom",
-    "Meningokokken",
-    "Meningokokken-Erkrankung",
-    "Meningokokken-Infektion",
-    "Meningokokken-Meningitis",
-    "Meningokokken-Sepsis",
-    "Meningokokkensepsis",
-    "Mesenchymom",
-    "Metachromatische Leukodystrophie",
-    "Methämoglobinreduktase-Mangel",
-    "Methämoglobinämie",
-    "Migräne",
-    "Migräne mit Hirnstammaura",
-    "Miller-Dieker-Syndrom",
-    "Mitralklappenerkrankung",
-    "Mittelohrpolyp",
-    "Mondscheinkrankheit",
-    "Mononukleose",
-    "Monosomie X",
-    "Monozytenleukämie",
-    "Morbus Bechterew",
-    "Morbus Gaucher",
-    "Morbus Hodgkin",
-    "Morbus Hurler",
-    "Morbus Krabbe",
-    "Morbus Kümmell",
-    "Morbus Paget",
-    "Morbus Raynaud"
+    "Varikose",
+    "Varizen",
+    "Varizenblutung",
+    "Venookklusive Lebererkrankung",
+    "Ventrikelseptumaneurysma",
+    "Ventrikelseptumdefekt",
+    "Vibrio-Infektion",
+    "Vibrionen-Infektion",
+    "Villöses Adenom des Zäkums",
+    "Viszerale Kalziphylaxie",
+    "Vitamin-D-Defizit",
+    "Vitamin-D-Mangel",
+    "Vitamin-D-Unterversorgung",
+    "Vitamin-K-Mangelblutung",
+    "Vitaminmangel",
+    "Vitaminüberdosierung",
+    "Vulvovaginale Candidose",
+    "Vulväre invertierte follikuläre Keratose",
+    "WHIM-Syndrom",
+    "Wangenbrand",
+    "Weichteilrheuma",
+    "Weitwinkelglaukom",
+    "Weißfingerkrankheit",
+    "Wernicke-Korsakow-Syndrom",
+    "Wiesengräserdermatitis",
+    "Wildervanck-Syndrom",
+    "Willis-Ekbom-Krankheit",
+    "Winkelblockglaukom",
+    "Wurmfortsatzentzündung",
+    "X-chromosomal rezessive Ichthyose",
+    "X-chromosomale Ichthyose ohne Steroidsulfatase-Mangel",
+    "Zoster ophthalmicus",
+    "Zungenbrennen",
+    "Zwangserkrankung",
+    "Zwangsstörung",
+    "Zyklische Hämatopoese",
+    "Zystinose",
+    "Zystische Neoplasie",
+    "Zystitis",
+    "Zytomegalie",
+    "Zäkum-Zottenadenom",
+    "acne",
+    "adenosquamösem Gallenblasenkarzinom",
+    "akute hepatische Porphyrie",
+    "akute monozytäre Leukämie",
+    "allergischer Schock",
+    "amyloidosis",
+    "anaphylaktischer Schock",
+    "angeborenes Ektropium",
+    "angeborenes Entropium",
+    "aregenerative Anämie",
+    "atopische Keratokonjunktivitis",
+    "atopischem Ekzem",
+    "autoimmuner Oophoritis",
+    "axiale Spondyloarthritis",
+    "axiale spondylometaphysäre Dysplasie",
+    "bakterielle Meningitis",
+    "berufsbedingtes Ekzem",
+    "bilaterale parasagittale parieto-okzipitale Polymikrogyrie",
+    "biphasisches Pleuramesotheliom"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "124c2d2e77ea",
-      "title": "*NSYNC-Reunion: Warum die Stadiontournee scheiterte - KarloBag.eu",
-      "published": "2026-12-25T18:18:00+00:00",
-      "summary": "*NSYNC-Reunion: Warum die Stadiontournee scheiterte&nbsp;&nbsp;KarloBag.eu",
+      "id": "e26345f22e43",
+      "title": "Ich bin Vitamin-D-Experte – das braucht ihr täglich - Business Insider Deutschland",
+      "published": "2026-12-25T08:58:35+00:00",
+      "summary": "Ich bin Vitamin-D-Experte – das braucht ihr täglich&nbsp;&nbsp;Business Insider Deutschland",
       "sources": [
         {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTk90eUdZbk1pdE9QSWZPNU12QVE4OU9wdENVR1FwYkVnMEJVWlYxUlgyemdweU9GaXFhNWdYNTdrLThCS1NUemVVM3hNeG1RLW04Q24wRWpjU3RvdW11eHp3WEFoczhYNXJkanRjVzE5aG9sUHo2WTVJdUxqWlZUMFo0OU5xZWppSFQ2LUEzelJQSjF0d2hMeTJ0V3FNbmxWdWZaSklNQjFGMkJwdm1GMmlHRC1ZZ28?oc=5"
+          "name": "Business Insider Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmdCUV9Mb1hsMVo2Y1VydWNlRmt2UHRWc1VKN054Y3JtSzRmVnNYRWVvcDZ5VVQxcjVuZ2pGOGhPQ3JNakx4V3VFc3doc1Q1cWxXZHVoN1RreDBsdWdYX0J6aTA4N0xQRmRYTWNvS2hsQ0ZJQWpwZ19xOEhfRUVENWZGbmRVV3VwMm9hRWJUOUVvR1dZU2hER05BeDdNODlDZVFBN1Y5SWl3blVBcng3akdsbXQ?oc=5"
         }
       ],
-      "query": "Lyme-Borreliose"
+      "query": "Vitamin-D-Mangel"
     },
     {
-      "id": "a6cc652381d6",
-      "title": "Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten",
-      "published": "2026-12-25T14:00:00+00:00",
-      "summary": "Kommt 2027 eine Impfung gegen Borreliose?&nbsp;&nbsp;Oberösterreichische Nachrichten",
+      "id": "432e28c758c6",
+      "title": "Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind - SWR",
+      "published": "2026-12-24T23:00:00+00:00",
+      "summary": "Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind&nbsp;&nbsp;SWR",
       "sources": [
         {
-          "name": "Oberösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5"
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0RKTUItdW1pMmt6cGRQMHFYX25TWTExZUdaRmVBbEJka1dtRnQ3M3c1ekFZS0Y2ZzBrb2tfY0NtRzJVbjVwSExPSVYzZ3FlZjdrbzVtckdfMXR0MmxjY1Y5TG9oRWpIdDZwcTFQSjMyS3dWbUxwZ0NBWFk4SkxLeVRaWWhFdWw2SmNaRG04RmsxUGxkMjBtZW9EUUJITGphdTctd3hfTmp5UE0?oc=5"
         }
       ],
-      "query": "Lyme-Borreliose"
+      "query": "Vitamin-D-Mangel"
     },
     {
-      "id": "4018dd2ac643",
-      "title": "Ab 2027 ohne Umsteigen über den Brenner - Unsertirol24",
-      "published": "2026-12-23T11:47:00+00:00",
-      "summary": "Ab 2027 ohne Umsteigen über den Brenner&nbsp;&nbsp;Unsertirol24",
-      "sources": [
-        {
-          "name": "Unsertirol24",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXV5ODNyd2tCZE8wcVRoMjdpS25OblRmLUZtRUdWdlVGZEIyLXZjbzdtM2ZnWUdjZHQ5QVpXY3R1RDhsSENuOVJFaUNvMmlzbzJtNXFUVTFLeWdsOFZhSHhhOVlXSWNST2pxYy1lb0VheHEwZDFIMnBuUUpxbTZSdmdVZjBPVENs?oc=5"
-        }
-      ],
-      "query": "MALS"
-    },
-    {
-      "id": "ff9226f3f255",
-      "title": "„Person aus dem HSK an Malaria erkrankt“: Kreis bestätigt den Infektions-Fall - Westfalenpost",
-      "published": "2026-12-23T11:44:01+00:00",
-      "summary": "„Person aus dem HSK an Malaria erkrankt“: Kreis bestätigt den Infektions-Fall&nbsp;&nbsp;Westfalenpost",
-      "sources": [
-        {
-          "name": "Westfalenpost",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTAtR2NEN2RFY3h6ZVlEQ1pXQlVSSGd0Z1Rkd204aHpwYk5lSmpCVVQ3RGxmRlNGRG95VEhMcncxNXpFNHE2Z2dYQmxSUi1SWFVsRE80NkZEVGtQTFo0S2dfX3BJaTFNZ0Z2alhYMHFOa2xWVWtCTEx6Nk02cTRCZ3F1bHoxczBxdmhqdXVaV3pZQ1hDN1VEVGJnOVJYNWpSbzhhVmQ2SHlZVEduWnhwTjZNZmg3aDBvOVhXTTNudV9CbVl1?oc=5"
-        }
-      ],
-      "query": "Malaria tropica"
-    },
-    {
-      "id": "154cb3118213",
-      "title": "Wie erkennt man die ersten Anzeichen von Hautkrebs? Ein Dermatologe erklärt, wann man sich Sorgen machen sollte - Gazeta Express",
-      "published": "2026-12-25T18:30:00+00:00",
-      "summary": "Wie erkennt man die ersten Anzeichen von Hautkrebs? Ein Dermatologe erklärt, wann man sich Sorgen machen sollte&nbsp;&nbsp;Gazeta Express",
-      "sources": [
-        {
-          "name": "Gazeta Express",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZko4YjVrVU1Jd1pMazZlY3dvZUJwbWE4UFFXNkwtWXlsTE5hVXFvWGZ2LURlSWJrcUNKMlpEODAwZ2xydHZQN3RBVEpNYkVrR1VpNWVhOUdycXI5NDFObzdOTjNidDJRVzBUNUIwRmVXdFJCVkVlZUZRV0liWUdaS0NpWmZYOHRKY21kYm5ScWZ2Zm8wVmNObzJBQnNJZDEtajQ1V0d6ekVJczRXcjJDY3NKNDY2dk00VTVSUzBLR2FhNXphdzhYNjRFQjFoSDFFZmhmS0lWemQ0cWdSZGVrWFZ1NGhvVWY2?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "340587b9083e",
-      "title": "Moderna Aktie um 751% gestiegen 2026: Was kommt als Nächstes - FinanceFeeds",
-      "published": "2026-12-25T11:40:16+00:00",
-      "summary": "Moderna Aktie um 751% gestiegen 2026: Was kommt als Nächstes&nbsp;&nbsp;FinanceFeeds",
-      "sources": [
-        {
-          "name": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zZ0VQVW5SRk9vYnJMNXdkRGo2LXE3OE1CMFpqbE5PQndFRVpnbk5vREpXbXcyQUlVcXcybGktVzIyNm4wR1pEclZxQ2dzLXJpUWFBN193S0ZMN1RQeWVpRjJzNGhLb0tWdUk4bEhRZjMyZnROaFE?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "abe79e5cec6b",
-      "title": "Moderna Aktie: Phase-3-Studie liefert ab! - Börse Express",
-      "published": "2026-12-25T02:50:04+00:00",
-      "summary": "Moderna Aktie: Phase-3-Studie liefert ab!&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHp0a2ZlRERXWi0xeHU4T3p0QzgtWmU2M0hjM2x5ZEpHdklDNEQxTTlSLXJFdXVYN0xiXzhSZE9KWlpidE5NbFJUREhqdXAydFQ3TTRXelB2d2hsMUNFYjlmSTRPcTZHc1k1dFByMER5X1RLZlZiVmVKTGRvT3VKcG5IeWpGVHZERG5zYWQtVU1nM2lwbUE?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "f5a66a765cad",
-      "title": "FDA gewährt personalisiertem Melanom-Impfstoff Prioritätsprüfung - AIM at Melanoma Foundation",
-      "published": "2026-12-24T15:32:43+00:00",
-      "summary": "FDA gewährt personalisiertem Melanom-Impfstoff Prioritätsprüfung&nbsp;&nbsp;AIM at Melanoma Foundation",
-      "sources": [
-        {
-          "name": "AIM at Melanoma Foundation",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhGby1QajdhdU02STZLSGRidzVRYngwcEdNZEpYZG9pSjRsd1pGOUhuelVORkg1M1JvaW1jUHJwZTVmcmlCRXNxQXhQUE9jMVNmWmtTYXFoQWJvb2t6LUc2WHFHdTVQeHVVTjk5WWRXcWt5R05TenBDbEZvUnhqR2pYY1NuTDZVR25qQVhDVU1EUEF3cmFHZkJiSWZqalQ3VGRBbTNzcGdnVlR2TXBoWmVxTGZKU043?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "0a596723995a",
-      "title": "Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt. - Vietnam.vn",
-      "published": "2026-12-24T07:44:30+00:00",
-      "summary": "Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7b217138f454",
+      "title": "In welchem ​​Zusammenhang steht Vitamin D mit der Überlebensrate von Krebspatienten? - Vietnam.vn",
+      "published": "2026-12-24T12:04:29+00:00",
+      "summary": "In welchem ​​Zusammenhang steht Vitamin D mit der Überlebensrate von Krebspatienten?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGlKajhLZ0d1SUNMdmEzZWJGbGZFeGlUREdFU3hSVk04bEYzQnhxYm1sTlNRQ3VrR2R6dERjMFFKdEFlcGRwb2VBaFg5Y2Fvd1J2ckhfY2U4X2lySjZpcUJFSW8xY3ZTMGk3MVAzYXpZUW5STWR3M0FoclJoMG5fdVlKNjkyT3NqOUR3Vk5rYmxiYncxZmc?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "Vitamin-D-Mangel"
     },
     {
-      "id": "7af278c79ec1",
-      "title": "Schmerzloser dunkler Fleck an der Ferse, ein Jahr später wurde Krebs entdeckt. - Vietnam.vn",
-      "published": "2026-12-24T05:28:55+00:00",
-      "summary": "Schmerzloser dunkler Fleck an der Ferse, ein Jahr später wurde Krebs entdeckt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d7c8cca8bde0",
+      "title": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind - aponet.de",
+      "published": "2026-12-24T05:15:08+00:00",
+      "summary": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind&nbsp;&nbsp;aponet.de",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVJUM3JCTFVUSWhFemZNOHJGcTl0TlpVRW9zejFQVkpFcV93RFRhYnZSQmN0TGVMNHhvd3pEQjFmUnFXMTdvc1hnblprTFdaRGFaaWhkZTZfd2tQdk1QNklNWTlKSW8tTUF0VEhnRkdYemlvanp4a2ZFY19wV2w4VFpYT2dNYldzeVZEV1YwZy1RemtCbnNxNzU3eW1HN0t2LVg1dTlGYw?oc=5"
+        }
+      ],
+      "query": "Vitamin-D-Mangel"
+    },
+    {
+      "id": "eb5ec827bd9b",
+      "title": "Vitamin D und Calcium kombinieren? Mediziner rät dringend davon ab - Hamburger Abendblatt",
+      "published": "2026-12-22T07:24:00+00:00",
+      "summary": "Vitamin D und Calcium kombinieren? Mediziner rät dringend davon ab&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHkxMV9faDhWWktvVXZHNmo1ODRtWXNEZnpjXzNFcXFZOHdQVnhaa3g1M0JWRlJIMFZQZjdvQ1IzMERFSXdWR2dVSkdGcnVIWllfeVFXNU9WMU5zVjRCRG9UbnQ5MXFtdHZKMzAwdEx1dU5YN3FwcmJCb3gwQ1c1cDc2dy1FbkExZGIzUFgtSmdJY0xMOUliNlhxSmJDUGprVlYyVzJPSTV1eGFuNnBMbWJrdWstTnBr?oc=5"
+        }
+      ],
+      "query": "Vitamin-D-Mangel"
+    },
+    {
+      "id": "884720918dcc",
+      "title": "Vitamin-D-Tropfen bei Öko-Test: Zwei fallen durch – Das ist der Testsieger - Hamburger Abendblatt",
+      "published": "2026-12-21T08:12:00+00:00",
+      "summary": "Vitamin-D-Tropfen bei Öko-Test: Zwei fallen durch – Das ist der Testsieger&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONGttekRkaDFZbkx6dE5DUUpiSm4tdzVkMzNjejlpWmtfR1hzaG94QWZJc25pc2hHNllhXy1BUmxpaElaRXdOUGlzT0dzZV9wN0J0Q0FQcDM4cUc0OGJBYnVodnR6VkpITFdma3VuRjZFQWtUaklYMjJjaXdrRmNaR1pYWVlvbEgzYTdrTEpMQUUwbGs?oc=5"
+        }
+      ],
+      "query": "Vitamin-D-Mangel"
+    },
+    {
+      "id": "32f16e0729f1",
+      "title": "Nährstoffe im Alter: Diese drei Präparate braucht laut Ärztin jeder ab 60 - Hamburger Abendblatt",
+      "published": "2026-12-21T07:27:00+00:00",
+      "summary": "Nährstoffe im Alter: Diese drei Präparate braucht laut Ärztin jeder ab 60&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV01IcGE2TXRRRVRQTFdJX2ZYSTF4ZE5FVVpWaXFNcjBVa1pkcl9zVnpkN3NuT3pkSjNZWTRhZkpCa2hUYjkwRHkyRWFQNDk0aXJUeUs4R1Zza09kVDF1MEFNWDdYSEc1clpidlh2dFY1OW9KWVBwSWg4dGFCMUNmci16QjQ4dkRBcjBNNFIyOS1LNGQtVmNYZjdiQzJteTMyVDZPb1N4QVh6RG1Ia3pQaDdPM0VzMWdzR3dYaVV4OHV2eXhFN19VNFdoQ1ZJNENFcHhvRjhB?oc=5"
+        }
+      ],
+      "query": "Vitamin-D-Mangel"
+    },
+    {
+      "id": "aff4c84614af",
+      "title": "Vitamin D und Magnesium: So wirken sie zusammen - Augsburger Allgemeine",
+      "published": "2026-12-21T05:33:31+00:00",
+      "summary": "Vitamin D und Magnesium: So wirken sie zusammen&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTlJVy1USmZ4bnJXd1BFTFVXbDF3b2xjY0t6WnMxNlEwMVQtM3BXdUxpRXliNUdGTkdNTjlHdlQtZDF2TVh3b2dzaVZoRk9EQXM1ZUJUdHYtcFFpM1FITVd4V1Jfc1ZDZU9wbnBMUWIzcV93WXZaSGFGY2pXdEUweDdYWEFDMkw0TktETGxmRE9YUGNqZ3BuN0RoQmFaUFZVcGIyZ256cS1rdjA?oc=5"
+        }
+      ],
+      "query": "Vitamin-D-Mangel"
+    },
+    {
+      "id": "fd6df68c1eb1",
+      "title": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann - DerWesten",
+      "published": "2026-12-20T21:45:15+00:00",
+      "summary": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann&nbsp;&nbsp;DerWesten",
+      "sources": [
+        {
+          "name": "DerWesten",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXlXUk1GVEpReVE1NDZKemNoTmE3QUtheGc0eTRHMWV4TWhqYmhKWHZqM0lfbU9ITDE3S01kOFJEajhVM20zZDRfZHdTWVpmZnBVb19JeXhINGJpcVlZYjZqSE0wdXRmMXpBNE5jUGd6ZHRPdXFNWV9seDkyQU90NUh6TXBQdmhmRFVweGNaazVZWnN4d0NyZDFFZUFzWFptSTJRVmt0bHZrU3lwMW1DY2N3?oc=5"
+        }
+      ],
+      "query": "Vitamin-D-Mangel"
+    },
+    {
+      "id": "20b46d0b36f5",
+      "title": "Vitamin D: Nur 10 bis 20 Prozent unseres Bedarfs decken wir über die Ernährung - Joyn",
+      "published": "2026-12-20T08:00:00+00:00",
+      "summary": "Vitamin D: Nur 10 bis 20 Prozent unseres Bedarfs decken wir über die Ernährung&nbsp;&nbsp;Joyn",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazlkV3ozQ1RkNHh6NzRaX1EyMkhIMXlIeXdNVU53NkZIdkNaTHJDeWJoLTZ5SzhWUmhHTk5FQ0RQTWJRVkhvSW9IUnFKOXJaUFBybUVCMGp3TDJVc01CSUY3OW1oZHdfU0dOeUVJNHF3eE0tcTdsNTVodHhuaG1vbGVqYlpaN0w0SnJ4M0FUM1ZndThkQWxiZUxKVm42eEpjSTV4S0NPN0tES0hl?oc=5"
+        }
+      ],
+      "query": "Vitamin-D-Mangel"
+    },
+    {
+      "id": "7743c912ae4b",
+      "title": "Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine",
+      "published": "2026-12-26T04:46:12+00:00",
+      "summary": "Ständig müde? Dieser Vitaminmangel kann dahinterstecken&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUNWNVZMOE4taUdXbTJfcE1ZLVAwbHRZXy1CVE15TWMwUzl2MG1BRk85RzdCSThCU05lbmVyOTJrMHNhbkxhUGt5Vy1yRlIzX2x1cHM4SHpvRnVVaGkzWjhPSXhFbHdNaURMR3R0RDltSUp0QUc0UGtmYjEtZTdOZzZiRXhFQlBYVFAwcThUYw?oc=5"
+        }
+      ],
+      "query": "Vitaminmangel"
+    },
+    {
+      "id": "ddd35f07d325",
+      "title": "Welches Vitamin fehlt bei Heißhunger auf Süßes? - Augsburger Allgemeine",
+      "published": "2026-12-26T04:01:10+00:00",
+      "summary": "Welches Vitamin fehlt bei Heißhunger auf Süßes?&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWNUNWVNZHpxWTVyMldCa1lzcndoM1pRbnFaRjVqV1BnYWF1cGhEbnJOTkJOTFpqMEFHTHBvRDVmU3U5LVJTYTZyWEVWb0pDYmo4QldKNUIwNVpzYjR0bWlFUjEwT0M4bXlYakhoZ3M2X2ZnWmduQWVZd2JFSktLbC1xNC11NlZjLVE5UUxKRHZqTUlsbHMzeGxDTDBENmtxZG9peUpEbGtmRlpKN2pr?oc=5"
+        }
+      ],
+      "query": "Vitaminmangel"
+    },
+    {
+      "id": "24587627f883",
+      "title": "BBC-Reporter liess sich beide Augen entfernen - Nau.ch",
+      "published": "2026-12-22T03:10:58+00:00",
+      "summary": "BBC-Reporter liess sich beide Augen entfernen&nbsp;&nbsp;Nau.ch",
+      "sources": [
+        {
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3FFSlFJZTFkWTZna19Bb1REOWxfeXV0cnlTUkJMRVB6cnZKSWVHOTZGTkkzdnJYdDlxaWl1aVFnckIwUF9hMVRoTVlteG13SEY2Y04yLXhqN0VBTjFNZk45Z0l3TzZyTWxERjI2LWJzUzcwd2MteEl4TXl4N0dBRFl3eFpVUmtmQ0tJTnl3?oc=5"
+        }
+      ],
+      "query": "Winkelblockglaukom"
+    },
+    {
+      "id": "e2ba9a52ae89",
+      "title": "Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung - SWR",
+      "published": "2026-12-26T07:04:00+00:00",
+      "summary": "Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung&nbsp;&nbsp;SWR",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5"
+        }
+      ],
+      "query": "Zwangsstörung"
+    },
+    {
+      "id": "47c3eed6de74",
+      "title": "Nach Finns Tod: Amanda Seyfried adoptiert Hündin Belinda - Promiflash",
+      "published": "2026-12-22T08:48:00+00:00",
+      "summary": "Nach Finns Tod: Amanda Seyfried adoptiert Hündin Belinda&nbsp;&nbsp;Promiflash",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXMxeEhIYnJjWm1pWWNEb0hvQmJMd2EwMlRUWm80VXBXb0V6ZjFvdW55ZWh6cDV3RGl2T21hLXZjLTBRbEs2T3pfZUxqXzMzR1pXSS1BeTJJTEJTbFYyNDI5R3VHaGVPc1hSR0xLVWUwX2NOLUcxSHczUkhiX2o4VWF5T0ZaTmRKRGVTX2l4anlJTEN1UTVZdlNEYkJYU3FsMWhiSTV3?oc=5"
+        }
+      ],
+      "query": "Zwangsstörung"
+    },
+    {
+      "id": "49239a761f46",
+      "title": "Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2017 - Paris - FashionNetwork Deutschland",
+      "published": "2026-12-25T08:34:09+00:00",
+      "summary": "Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2017 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
+      "sources": [
+        {
+          "name": "FashionNetwork Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JUGpUZ1NiSjhOcGw0TUMtYW4zbjZId3FDZVZaSjhxQXo4bkdlODhFUnVobnpEbnE4czZ2T19ING15TWlXbHlIMjFtbVIzWExXXzNtUER5YnZILUt1d25zV042REd0cXhzUEtsZ3ZNRFk1SGhQckxzQg?oc=5"
+        }
+      ],
+      "query": "acne"
+    },
+    {
+      "id": "3dd8c35a55c9",
+      "title": "Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris - FashionNetwork Deutschland",
+      "published": "2026-12-24T17:55:27+00:00",
+      "summary": "Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
+      "sources": [
+        {
+          "name": "FashionNetwork Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcktlNlJSYWU4Sllpb01xczJwTVJFZHZET0xqanZtRkFpeFNKcmQ3U19NX0NvT1ZkNXVQSFNFOU5Qa3NMRGQyNlJYWmxXVUhIMTZESUE1Y1ZIX1BnTjJTdzQ2SEdNTklKRzVOLS1IeUxhMVRFWWtpdw?oc=5"
+        }
+      ],
+      "query": "acne"
+    },
+    {
+      "id": "2fa687f5d8a3",
+      "title": "Schuhtrends 2027: Das sind die absoluten Must-haves - ELLE",
+      "published": "2026-12-23T08:00:00+00:00",
+      "summary": "Schuhtrends 2027: Das sind die absoluten Must-haves&nbsp;&nbsp;ELLE",
+      "sources": [
+        {
+          "name": "ELLE",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EVkEwcHhPdHN2NkN3bHhmQW9jMGhqM3ZBMm84bWQ2NVZIX3lKX3BlNFFFN2hQQjFaQWZ4NHJaZnBVSWxfM0VCRDdVb0o3TnltVHRscWppTQ?oc=5"
+        }
+      ],
+      "query": "acne"
+    },
+    {
+      "id": "77c5fd43dffe",
+      "title": "Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris - FashionNetwork Deutschland",
+      "published": "2026-12-22T00:09:19+00:00",
+      "summary": "Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
+      "sources": [
+        {
+          "name": "FashionNetwork Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBXzJHeVdMRV9UaHRmTW1ZX0xPU1VXMy1JN3dWOXpVcU5mM3FLRFBPalNkb3JOSmV0RU5BVGZTZWVMb2o2dDcwR3JHalJpeFJXZXd4WjRDb3N5RFM2TnZtMVRabVpFWWU3MFFsNlNtVU9MUjRoY2UzeA?oc=5"
+        }
+      ],
+      "query": "acne"
+    },
+    {
+      "id": "66ae768d2412",
+      "title": "Zulassung: Secukinumab für Jugendliche mit Acne inversa - Journalmed.de",
+      "published": "2026-12-21T13:18:18+00:00",
+      "summary": "Zulassung: Secukinumab für Jugendliche mit Acne inversa&nbsp;&nbsp;Journalmed.de",
+      "sources": [
+        {
+          "name": "Journalmed.de",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5"
+        }
+      ],
+      "query": "acne"
+    },
+    {
+      "id": "f593a8d4ab68",
+      "title": "Das sind die größten Taschen-Trends für Herbst und Winter - GRAZIA Deutschland",
+      "published": "2026-12-20T07:00:04+00:00",
+      "summary": "Das sind die größten Taschen-Trends für Herbst und Winter&nbsp;&nbsp;GRAZIA Deutschland",
+      "sources": [
+        {
+          "name": "GRAZIA Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa25OOTNhaGV2aG5ndVRwbHhCZzRSTno3eGxSRmYxaTkwQklkaTJTSjZTb1hRRFdPclNZNUczcGtyQ0tBNnplQmpkS1c0OW5DVkpuVG0zUFNBSlY1cE1SMmFhZHFGRXQwa2VwQkZKU2FZOGxKUEMxbm41UWJ2UWUyU3ZvS0ZnTkVTeGkzN1pJdmI?oc=5"
+        }
+      ],
+      "query": "acne"
+    },
+    {
+      "id": "f401f73de0b6",
+      "title": "Die Feiertage sollen besinnlich und frei von Sorgen sein, klar. Aber speichert euch trotzdem diese Notfallnummern ab - für alle Fälle. Die 112 ist nur für dringende Notfälle: Brände, schwere Verletzungen und lebensbedrohliche Situationen. - Instagram",
+      "published": "2026-12-24T08:34:04+00:00",
+      "summary": "Die Feiertage sollen besinnlich und frei von Sorgen sein, klar. Aber speichert euch trotzdem diese Notfallnummern ab - für alle Fälle. Die 112 ist nur für dringende Notfälle: Brände, schwere Verletzungen und lebensbedrohliche Situationen.&nbsp;&nbsp;Instagram",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HSHBqMTljQ1ZwaEpBZV9Mcm03MnhXUXkzbEhaZVllRjRTQzEwVldTWU9UYS00S3RsTjg0ZFNUcldaZmZvemxOSGtPbFh2MmlWekE?oc=5"
+        }
+      ],
+      "query": "allergischer Schock"
+    },
+    {
+      "id": "b26915cac4c4",
+      "title": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken. - Vietnam.vn",
+      "published": "2026-12-21T02:50:13+00:00",
+      "summary": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ014WkdZVXZxcEh0VzBReFdkMmdzVHp6MUlENjJoVEx0UjI1NnU5VUxfeVZpaUNXU3M0STl2X3FUQTRULXk0VERMNHRsR3RkRF9OclpqWEljbzlwcFdua041NDNfNUxPbTJuTmxnM1liNXhIU1V1bXkxVVBDU19nWmI3MS1lVW9mYkE2RQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTA4LXdVYzJDVllsVEZaSUw0NllVeHRiaXhPRngtQWhMdUV3dE5Cc2dGTldHRHIyZHlScmVySWY5TGkwV1Qyc0pSa3J0d0pGNE9fQXVJZUtJTnBVZFVIY19jc1BGRlpRNkZOMDdhMnhtWFp3U2FqaHA3LTlZdTZfOWNuRS1BdTZVNG9LTTRhU24?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "anaphylaktischer Schock"
     },
     {
-      "id": "c5631bdafb48",
-      "title": "Moderna Aktie: Bewertung hinkt Melanom-Erfolg hinterher - AktienCheck.de",
-      "published": "2026-12-23T20:40:06+00:00",
-      "summary": "Moderna Aktie: Bewertung hinkt Melanom-Erfolg hinterher&nbsp;&nbsp;AktienCheck.de",
+      "id": "edccf5075966",
+      "title": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen? - Berliner Zeitung",
+      "published": "2026-12-23T20:26:42+00:00",
+      "summary": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen?&nbsp;&nbsp;Berliner Zeitung",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5"
+          "name": "Berliner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1p1MXU2ZnpDQ1lhUFZlWmNlWU9iM1ZrejBoWDZWcEJNRW5aTXR5RkFLdzVKa2g0WGd4d01hUHh3Q0I5bjlGSkZqQ3BtYVd5SGVMQjhndUNtRGxfOXBRVnRKcl9oZDdqSmxSOXpxQTg3a1lBWVE2aUVXX3VTUlM5UDJ0X1JlTDNyQlFvenJqUmpRYzBadEQ1MkVoQ0FqbWFKMGE4WkpfNmtQQQ?oc=5"
         }
       ],
-      "query": "Melanom"
-    },
-    {
-      "id": "494cd032f326",
-      "title": "US-Behörde beschleunigt Zulassung für mRNA-Impfstoff gegen Hautkrebs - Forschung und Wissen",
-      "published": "2026-12-23T05:37:09+00:00",
-      "summary": "US-Behörde beschleunigt Zulassung für mRNA-Impfstoff gegen Hautkrebs&nbsp;&nbsp;Forschung und Wissen",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOWg3cmw2VVFYbjc0RGtURkQ4WVZWLUFIc2pEcTk4UVNpY3M1NzVIQldlVGdocnVYQmxXd3BuY1pqMWZYX2FROXFldXJZUDFGQTdpMndMdi1vUE5Qb3RhYlFiNE9TUENCWE1JaEhuNVJKV044aUlYMFhZUzdBd3JsWlBpZUJJSEVRRlhMWEk2bFNmdlpfbXZGQ0tGQ21XWHVPNlRJTHItejJrTDl5T0txOXhQWWZycjNGTTd2QmZUVEVXT0tIYnVDODVTMExZQ1ZkOEE?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "b5cd92215f34",
-      "title": "Moderna Aktie: FDA nimmt Melanom-Antrag auf die Überholspur - Börse Express",
-      "published": "2026-12-23T02:15:09+00:00",
-      "summary": "Moderna Aktie: FDA nimmt Melanom-Antrag auf die Überholspur&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEllSDljVFlaRDdPVmRwZVNqUWdvUTIwS0tYQ1pIRmxEbEFEZ19udkxfRUpabXNrQW4tZERqelJQa3JRZWhyWkdpc200elpTNFNIZkIyaGhQNnpUYmdZSzA0RjVDYzZqSXFUbUhPbHdOM3lVWmFMYmZRVVBQZlVhQkp5MnZYVkg2ZXZ3MXZCd3VkVDlVb2pTdWJTSTQ1X2FnZXZzbkxqdW9FbVNFTVV3Mg?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "be481e5827b5",
-      "title": "Moderna Aktie: FDA gibt beim Melanom Vorfahrt! - Finanztrends",
-      "published": "2026-12-22T13:43:05+00:00",
-      "summary": "Moderna Aktie: FDA gibt beim Melanom Vorfahrt!&nbsp;&nbsp;Finanztrends",
-      "sources": [
-        {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201NTVHV0ZiMmY1RG4xVXRvV3gxRmRsaXNqOURmZF8tNHJRcmVudjVSWDE1a0E3YVdqMUhBS0Y4TjVzSWV2eEVtcFZIUEg0YzBLM2g3eGpjcWFaMmxMZVF3Y0ZESmxtWVJVT0x5aENiOWplZDVnWTMzc25uRkZIRTJfcU4?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "727f035937d2",
-      "title": "In einer Schule im Stadtteil Bac Lieu ist es zu einem Mumpsausbruch gekommen. - Vietnam.vn",
-      "published": "2026-12-26T10:04:43+00:00",
-      "summary": "In einer Schule im Stadtteil Bac Lieu ist es zu einem Mumpsausbruch gekommen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNWZPejZVS19wZmx5Q25HOFN1TThFWlJhRWZ5VUFUQVRJTHp3OUxmUEgybkdaSDR0dU9uS3I0Ykg4UE80dVowMEx6ejA2R3lmNXZpa3dPaElPOTYwRmM5Q3FPSngwd2FyS3BIWUlfQnhsOU1FUXJRcTE1bGFHaFYtY2hoRlpJcUI3?oc=5"
-        }
-      ],
-      "query": "Meningokokken"
-    },
-    {
-      "id": "f8ce51e033be",
-      "title": "Er hilft, wenn es ernst wird Potsdamer Notarzt Axel Mertens steht bereit für den Infektionsschutz - Der Tagesspiegel",
-      "published": "2026-12-23T18:55:17+00:00",
-      "summary": "Er hilft, wenn es ernst wird Potsdamer Notarzt Axel Mertens steht bereit für den Infektionsschutz&nbsp;&nbsp;Der Tagesspiegel",
-      "sources": [
-        {
-          "name": "Der Tagesspiegel",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRTR0NklEdDV0aGZ5dllwU2k5cVhEQ2ZOR2FLanFwd2J0MHhWSW1TR082SVZfRGRtVTNXaEN1Q09hS1hHREk1RDhIUVU5ZzNQaUZoRDJyRUZ0amhFNzBDTU9XcU9Ib2p5X19iZFRQbzFKR0p1dFRHeHdCTTI0cWJaR2Q3R05tVEZXVmg2QjJ4TktNZUlnRjY0Nk0zaUhIMTRaTzdNQTVycjZuNU9nRV9pNmlVRmFpZDNYdnZURmJBY1pLOFpoOE5hdjlreFJ1ZzNEUy1DekltdUZWdnM?oc=5"
-        }
-      ],
-      "query": "Meningokokken"
-    },
-    {
-      "id": "86fe7c36e16b",
-      "title": "GSK erhält EU-Zulassung für einmalige Bexsero-Auffrischungsimpfung gegen Meningokokken B - MarketScreener Deutschland",
-      "published": "2026-12-22T09:13:27+00:00",
-      "summary": "GSK erhält EU-Zulassung für einmalige Bexsero-Auffrischungsimpfung gegen Meningokokken B&nbsp;&nbsp;MarketScreener Deutschland",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLXdsOW4tM1dCNFlmZWxuWlNTdXFpRFpMeUJYR3YwRzdwNVZ3SU9pOHNvdmVXekVBOUhOVmhaVEVwZjdNbmJSMzBrLWt6ckdxUXdJLXY2YTZaMTRURWt5cy1XYXd6TndBeTFHT1R2ZnRjb3FUWU1aWTBwZFBSY24wYy1MU1h1R1Z5N1pNRkJoSlBaQ25xRUJKemJOa3IxOEtXRGlZZllzM0xENEwwdXhfRnk2VjV3WnI3dVBlSE1DaTJmTHVOaHJtaGpjOEp4OVQ4NjliemFfU1pMUlVQQVRzRllkV3pjRWNqbkRITw?oc=5"
-        }
-      ],
-      "query": "Meningokokken"
-    },
-    {
-      "id": "50708703efec",
-      "title": "GSK erhält EU-Zulassung für Meningitis-Auffrischungsimpfung mit Bexsero ab 10 Jahren - Investing.com Deutsch",
-      "published": "2026-12-22T07:43:00+00:00",
-      "summary": "GSK erhält EU-Zulassung für Meningitis-Auffrischungsimpfung mit Bexsero ab 10 Jahren&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM2xWeFlIWDdOUXFuOVdqU0pCYWZSWmZncmxnbDhSWi1VdEVOblZocjN2Rkl6T2l2SGNpcTV1RFJaUXN3WGpjQnVqZFFtTUR4WEc1VDBrLWlvTHBuR21iZjNDNzE1bmJiTllmVnREWXltR1FQUGxKSkRZc1htN1o2b2l6c3VzbzUzcFZKQnc1UUxKTWplZll4NEtiendnSGxCMnVBellqVEY0RVZNdERZd2FNQjB5blBsR2psMXVCVWtkX1QycGJvYjNQOTFTMXN0dGtpY2N2dlBILVk?oc=5"
-        }
-      ],
-      "query": "Meningokokken"
-    },
-    {
-      "id": "1de4c8be1c68",
-      "title": "Unterschätzen Sie nicht das Risiko von Krankheitsausbrüchen zum Jahresende. - Vietnam.vn",
-      "published": "2026-12-21T15:53:46+00:00",
-      "summary": "Unterschätzen Sie nicht das Risiko von Krankheitsausbrüchen zum Jahresende.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NVllnYzRYME5ZYkJfcnhQT2xBbnB3azF6YmlmbDd1MV83QzV1c21mcDh5ZlJvX2FWRHlfaURoNVJNUk5DcWEyNVYwTkpsbGJnbm9wNGZRVXVJWTE0NVd2NmlWSEplN0o0d0t6V2VTYUJ5M2pZUEU3cGF4M2Utdw?oc=5"
-        }
-      ],
-      "query": "Meningokokken"
-    },
-    {
-      "id": "88489739594c",
-      "title": "Von Rezeptgebühr bis Impfen: Das bringt 2027 - TARA24",
-      "published": "2026-12-21T10:00:00+00:00",
-      "summary": "Von Rezeptgebühr bis Impfen: Das bringt 2027&nbsp;&nbsp;TARA24",
-      "sources": [
-        {
-          "name": "TARA24",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaXlqb3ZtSEVsTk91RlBGSWpBTTZhY0FwSUFRWnNDT0RsNEdJR091V0w3cFMyeUhjcUQ0Szh6bUhBLWpVZW94b3FpOHJTZ1RaQnloaUdLSWk5dE5zQWJ4ZHJIeFdZT1RRY2o1TFVTaFUxRWVSMllZZVFQaWRGUXJ4Rm5fMHctUG9WZ2Q4?oc=5"
-        }
-      ],
-      "query": "Meningokokken"
-    },
-    {
-      "id": "47c4dd4c894c",
-      "title": "Die Zahl der Denguefieber- und Hand-Fuß-Mund-Krankheitsfälle in Hanoi ist zurückgegangen. - Vietnam.vn",
-      "published": "2026-12-26T03:01:21+00:00",
-      "summary": "Die Zahl der Denguefieber- und Hand-Fuß-Mund-Krankheitsfälle in Hanoi ist zurückgegangen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFRGZEFBR1hMOEhBU3k0eGw2WFZwZHhWbU91bmhnZ1I0cmRzaXZyNnBHZjNEZEJVYmhobE1rQklnVVhaSkg2QUZMR2owTXZGaWZGTHB0Wkw3eUxmelFaLVhSZFdVSGVOMVR0aHludU9wcGRDMWZyNHBqZlJnQWs1LXowYm9aWlVNVUxGazVB?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Erkrankung"
-    },
-    {
-      "id": "2346034e7b30",
-      "title": "In Hanoi wurden seit Jahresbeginn über 8.700 Fälle von Denguefieber registriert. - Vietnam.vn",
-      "published": "2026-12-20T08:39:33+00:00",
-      "summary": "In Hanoi wurden seit Jahresbeginn über 8.700 Fälle von Denguefieber registriert.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOalVsaEt1UzZXT1V6MmJsMUR4NVdOaVRKS0R4M28xR05vb0xKanZSbHp1TFZxVnJkRm01M2xBemdjM3lrWTVpRXRVaVY1cnBYRXk4WVRMa2RCd2FFMU9KSk82RDNzVnMyVjItdlN3UmotVnJKeXhaZXJZRWNrdXRsVWxGYWlPUVk?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Erkrankung"
-    },
-    {
-      "id": "df31b9870062",
-      "title": "Regeneron Aktie: Blutmittel besteht die entscheidende Studie - AktienCheck.de",
-      "published": "2026-12-23T06:45:31+00:00",
-      "summary": "Regeneron Aktie: Blutmittel besteht die entscheidende Studie&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOEhsN0VidzhBZ21aQ3lhVmlla3U4S0lzcU9qLU1md2tDNEFrZ21GYk90clU1MGROTFAtYWpleURIWnQycUlFNkhKVFBNRC1TZ3FsS3RZQ3FxenRaY1N4YVdNd1hoV0ltWEdhUHk3eENlYzhpUzhjZkZLVE1DU3NPN09tMA?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Infektion"
-    },
-    {
-      "id": "bb5d47422d17",
-      "title": "Regeneron-Aktie: Cemdi-poze erreicht Phase-3-Ziele bei PNH - AD HOC NEWS",
-      "published": "2026-12-22T17:18:14+00:00",
-      "summary": "Regeneron-Aktie: Cemdi-poze erreicht Phase-3-Ziele bei PNH&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONlAwdi1vU2ZVTmZWcEt6YlB4bndKQU5KNmpJeTlDTEx4NjRDXzlkX2J5Y2Q4WlNpdUVlMWV0TWNWcG9uOHRvTmdHVlZwM2VLWnY0T184WkJTTDZlQXVibHI1T3pTcDZUU0FzZjg2X3JMN2hwSThyYkZ5SGZmamNSZmNwLTZ0YTU0dzhnUzh0OGhuR1ptbEhwX0FJWUQxejAzelc2c2VHQURuUjlhNG5PTXhROW95VjJhVDM3aw?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Infektion"
-    },
-    {
-      "id": "7ad37f6aa6a9",
-      "title": "Regeneron Pharmaceuticals Aktie: Cemdi-Poze erreicht Phase-3-Ziele bei PNH - Goldesel.de",
-      "published": "2026-12-22T12:13:47+00:00",
-      "summary": "Regeneron Pharmaceuticals Aktie: Cemdi-Poze erreicht Phase-3-Ziele bei PNH&nbsp;&nbsp;Goldesel.de",
-      "sources": [
-        {
-          "name": "Goldesel.de",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnJMdmQwNWY4QWRLaG1KMFZkS2R2ZWlpd3hOTExJWVQ3czh3ZFFPNkxLNlhRaFEweFFQaWZNV3hTUHhXalZHWlJxRkpLWFpwdUFvLUttSkJRMndJZTY0M2psVVRHZUFieTBFMVZxNUNFcXNJYlhKUkhhcDZaelN6TUZxaENYV0w2NkdkLXhTMkIxV1h2U1gxWkRUYWVDRTFKRlNfSktrYmE?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Infektion"
-    },
-    {
-      "id": "c3e07220f130",
-      "title": "Regeneron: Cemdi-Poze übertrifft Eculizumab in Phase-3-Studie bei PNH - Investing.com Deutsch",
-      "published": "2026-12-22T12:07:00+00:00",
-      "summary": "Regeneron: Cemdi-Poze übertrifft Eculizumab in Phase-3-Studie bei PNH&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcnh6a0VyRVJXNE53c1FKdmZmVGhuaXlGRVFFMV9Odlc4b0R6SENVS3dOLVRqOEJvRWowbGNETjRvcG90bmJWblNZcDRBd3h1MGlVNWt4NUJvZkk3YXpiWlFBTEphb1NJZFNHUFlmVktPaW9ESmNuQVQwQmxjVEJ5QVJfU3k2MDJuMXZEck1MVmxvZW5mdXgzR2NrWHI4bWZjN0NpUmgwcXN6MXJoZXp4b3FHYTZlaEpndjcyNFFR?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Infektion"
-    },
-    {
-      "id": "d46d0c36196f",
-      "title": "Ho-Chi-Minh-Stadt: Meilensteine ​​im Jahr 2026 auf dem Weg zur Gesundheitsversorgung ihrer Bürger. - Vietnam.vn",
-      "published": "2026-12-25T07:52:24+00:00",
-      "summary": "Ho-Chi-Minh-Stadt: Meilensteine ​​im Jahr 2026 auf dem Weg zur Gesundheitsversorgung ihrer Bürger.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUDBJRDAtcVpwdzhzdGNXb2gtYjRVODJxQmh5VThsd1dVd1I4VDZUTGhsVkY3N0FBaDFaM0U4SnpNM2Z3UkREbVplaXlpMEtmZGpyOE1FdFdGUlNwcWNOcFhZdkhVUDNPcXAySlg0Z2swSWMzeGVVNTlxU3QxenhScmZrM2lzZjNuaExDcDRyemRPTjk1eS14eWdrc3FfZw?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Meningitis"
-    },
-    {
-      "id": "a91232e9fe61",
-      "title": "Organisieren Sie die Überwachung und Erkennung häufiger Infektionskrankheiten während der Herbst- und Wintermonate. - Vietnam.vn",
-      "published": "2026-12-21T12:27:45+00:00",
-      "summary": "Organisieren Sie die Überwachung und Erkennung häufiger Infektionskrankheiten während der Herbst- und Wintermonate.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYklib05sOFpYWUM3Vy1vVC02SUd6WFh0TGRNVW5ncGtjckpUdlFLWGJzVWxxTmU2aXIwamxQeXZKbDZOUUtTUFp0MDBPa1BtLU5MallLdWwwTEhWTU96NUtCYmxaQjY4SHBTcl9XSWJNRlVCUWEwTTBPZG5vQ3poNG02cHpzdFhETjdTU0x1UHJVUzhhdzB5Z3E3aDlQTVZyT0M1Um42RQ?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Meningitis"
-    },
-    {
-      "id": "8314336a3a5e",
-      "title": "Coburg: Diese Geschichten haben 2026 inspiriert - Fränkischer Tag",
-      "published": "2026-12-24T14:00:00+00:00",
-      "summary": "Coburg: Diese Geschichten haben 2026 inspiriert&nbsp;&nbsp;Fränkischer Tag",
-      "sources": [
-        {
-          "name": "Fränkischer Tag",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDlPOEVJaWVFOHBlenAxOHRkV3doekJ0WHgzM3k3ckJVZFdrWHpJUl82c3lIUjIwd0RqWU9XNGlBTGdaQm9HVVluRFlQOFdxNHBnMXBuZldTV21RRGxnVzlhODhybktnMllNUzE0N29tdWVtMmxVT0VLTlU5WmdJWXQ3LTBqZms0OXk4S2VxMXNidW5ndXpVdmFfdzZMcWhkbHlSTlJaejFTUERnY0poZkhXMkZIaTZSclRfSnRsN0JPZ3M?oc=5"
-        }
-      ],
-      "query": "Meningokokken-Sepsis"
-    },
-    {
-      "id": "900b11fdac7a",
-      "title": "Jahresrückblick 2026 mit Giovanni di Lorenzo: Ein Jahr voller Widersprüche - NDR.de",
-      "published": "2026-12-25T06:39:00+00:00",
-      "summary": "Jahresrückblick 2026 mit Giovanni di Lorenzo: Ein Jahr voller Widersprüche&nbsp;&nbsp;NDR.de",
-      "sources": [
-        {
-          "name": "NDR.de",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUktJbGhMT2hXOEVndmRKUTlKNXlXMlU4dUxEZFFYcjVKR0ViaUpHR0tXelNtZlZkT0YzZFAzTExuSW9kUnhIaUotYWxoU3l3bkRUMF9KcFpYeFJabDdfcDRiNXJONEo2REoxUWFQOXluajludVdCeUllb0ZFNk5ZWWZ1aUYyYXNmYXJDb0FSSGFfMmxaZE9xUHEyaFVad2xMdXVXeGUzOS1SQlh1LUJta01WN0cwQkpseWFWWldaazJFV0ZjcDZxVFJUZHJTZw?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "5b0e51a36d40",
-      "title": "Amazon : Zwölf Atomreaktoren für den KI-Stromhunger - XboxDynasty",
-      "published": "2026-12-24T07:00:00+00:00",
-      "summary": "Amazon : Zwölf Atomreaktoren für den KI-Stromhunger&nbsp;&nbsp;XboxDynasty",
-      "sources": [
-        {
-          "name": "XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGktdi1qdnNyMnBhaDA1SjB3amFCLXRhOTRwdkY4Z2xZUVEwUGstVXhxTHRVVXM1eGFSOVpvRm5meHluMjk5QVFnakoxZE1tdXBvMDBxbDRBYmVyN0hPN3Z0bnhLOEMyWmY0MzJPd3AxeFYyRmRFejFpaDRkWHY0ZHJtTWFqcko1QWR4VU0zN200STFuOW5zcVg5U0gwZUhJ?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "2e001535871f",
-      "title": "Programm gegen chronische Kopfschmerzen bei Jugendlichen - Merkur.de",
-      "published": "2026-12-23T16:01:00+00:00",
-      "summary": "Programm gegen chronische Kopfschmerzen bei Jugendlichen&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWGhOcTJXcmhrc0dCNmUxSGE4RDN3ZFpkNjNZeHRUSlhzdjhpVUY1NWNVV3NTajdUa2kySkJHZkdNTGR6U2s0S21jVVA1cjlhSjhEMG5NV0xCejdFTFo1M3ZCaklOOF9IWDdCYldKRnNrZGM0UFNsLUxmaFk4QmVfUHFZV0piVm9pcXp2NUllMFVYcnlxTlpNa0V6a2pPWHkzX3BsTzRtdGtsbTA1cGtBSjY4OHBYb2EwSl9RdHRtckl0ZWVOckktQ3d5dDdxTjZRdGdEV2p0R0JxTUFhSHZ1M1ozaGs?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "6be63531014a",
-      "title": "Masern: 73 Menschen in der Schweiz in Quarantäne – auch deutsche Kontaktpersonen - Berliner Morgenpost",
-      "published": "2026-12-23T10:25:27+00:00",
-      "summary": "Masern: 73 Menschen in der Schweiz in Quarantäne – auch deutsche Kontaktpersonen&nbsp;&nbsp;Berliner Morgenpost",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkNXQjI2WWVENW5MX3FYcHVJNGVrWlNDQjNnQnNpYXd1QmRnS2xNVms0emFVdjYxOWpnd1ZfN2Z4OWM5RTNzeXJjNmZhOTZHc2dhT1BZQVlybWdrY2doSW5yamlGWUJmNVhYUFZ6ZnF5YzJJWHh5Q2Fqc3I1cFJEX0hRdVBNdVFmWHZaQVZPMkdGYUxGemlIYTN6dVNNNVMxVzhlWm00VW0yY1lmTTB2cFQzSDNQYm9rMG1kZ2dmUzI2VXd1VV9TN0FDckxJczB2?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "64c7123d377d",
-      "title": "Schnell informiert: Migräne-Tablinen ohne Barbiturat - Deutsches Ärzteblatt",
-      "published": "2026-12-21T12:00:21+00:00",
-      "summary": "Schnell informiert: Migräne-Tablinen ohne Barbiturat&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "91d710d99e63",
-      "title": "«Ich war klinisch tot»: Kollegen retten Leben: Arzt nach Herzstillstand klinisch tot - DIE ZEIT",
-      "published": "2026-12-21T08:58:47+00:00",
-      "summary": "«Ich war klinisch tot»: Kollegen retten Leben: Arzt nach Herzstillstand klinisch tot&nbsp;&nbsp;DIE ZEIT",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblBpSzNZUlJIYzdlcGQxOEE3M2Y1ckN6bkNZUlE4UkdjQWZWSVk2aWUxenNfYUdsSzlIMUxHeHR0TElRNUJyQWxaZ0IxM2I5ai1LSWlFZGtXVjJXWEs4M1hKNnF0Q29FdVFGdThTQ19qNUlOdHFhbDVwQ2ZLaHBoUlhxZndHQnU1UHM3UnpmZVYxWmVxN1QwMEdJdw?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "15e97478c3f8",
-      "title": "„Unglaublich steiniger Weg“: Neue Lebensqualität für Weinsberger Migränepatientin - Stimme",
-      "published": "2026-12-20T20:22:00+00:00",
-      "summary": "„Unglaublich steiniger Weg“: Neue Lebensqualität für Weinsberger Migränepatientin&nbsp;&nbsp;Stimme",
-      "sources": [
-        {
-          "name": "Stimme",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQlR3ZE9xS21aeDNTNnE5THdlR0xkR2tEd3lyUE1pd293NkowTnZ4MnZLN0FudGdJR3dsQmJiUEh2c1Z2eHMwTjRxM0ZWYlJ0amEzbDVjRGVtUWswNkV1VmU2anhSTV9RN2V6SER5QkNQSHNQZmNsZDRYdVFGeU41SzcyQzJnZTBtRThoTFRLWEhkd0UwMm5JYW9OdUJUYjVBYllJcWhmU3FXMFFxUGJnSTZ2Mkl0OWU1WHFrdlJmclB0cmprSUdYMk1xNmR3LW0xanpqalM3cU5ROENsUUx4UWxmM2VTbXh2?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "f175401360ef",
-      "title": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern - Osthessen|News",
-      "published": "2026-12-20T13:00:00+00:00",
-      "summary": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern&nbsp;&nbsp;Osthessen|News",
-      "sources": [
-        {
-          "name": "Osthessen|News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakdyNzVWUGdmTWhTUk9qM1BVRkVfQ25MU2NTYzhRanlIeXRhQVo5Uk1kT3NWY0FQQ0ZLeHBRZS1waUxQYzI1c052bUdwMzlwaTNyc2VrdlB6amR3MlZfcExnRXZIQTZZclJNWEkyb0dlY1djYXBDVGx2ZGxHLUN0R2NTcFgzNW9wYllreENYTVBoSjVLVmd6aUlUWmxod1pQWGx3VVdWNNIBYEFVX3lxTE9FNEhDMmZQc3E1UFhzTWhFSDItZ3ZBbnlUaGVkNlJ4b3EwZE1rUzJfZlladEtUMUo4Q0xJZVVVNnd1dnlSVjdlNEYtUDZQSmtUejdwSVZJaG9ramhvcktiOA?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "510819e9f6b1",
-      "title": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern - Osthessen|News",
-      "published": "2026-12-20T13:00:00+00:00",
-      "summary": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern&nbsp;&nbsp;Osthessen|News",
-      "sources": [
-        {
-          "name": "Osthessen|News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0JUZVpqMlhpckVEWGxUZkpZYUgwcHhYMFdqQmR4SWlzc29TSC1pbXRuVDVGSU5UNTItQnFKejJIZjNCVXFJOTBYbmN2bnZvbTJFQUJ4cXRpWnE5N3hsR1c5d29WMXV0alkxRGcyMmtvUHJmSGZzaHd1anIzd1JXMDR3UXV2LU83dDFJYTdxLWlNUlhtbEJ0YzRrZnYybGdGY1JoRzR2WXJfMmZBLXc?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "15b205238c1d",
-      "title": "Christiane Endler fehlt gegen Fleury wegen Migräne - Tu Futbolero",
-      "published": "2026-12-20T10:11:59+00:00",
-      "summary": "Christiane Endler fehlt gegen Fleury wegen Migräne&nbsp;&nbsp;Tu Futbolero",
-      "sources": [
-        {
-          "name": "Tu Futbolero",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFZuS3lPdWUzZ2lHaHBOMWVXNEpGZ3M5bHplS1ZXUUt4ZGR3eUV1STJBekVjd3VNYkFGX2RCSEJNYnc4aWZXMHBjUFI0d3ZYT2JSOW1IcmZLSVBUV0x4R1VLTjlVT2NaVEVLcHZEaDhxSEdrdzgwOHB4eVFGOVhaNVFsTGRyc2ViNzhkWVdnelB3blF1SWFkM1BMRWNOblpZdWc?oc=5"
-        }
-      ],
-      "query": "Migräne"
-    },
-    {
-      "id": "ea3c44176de6",
-      "title": "Rückblick auf ein aktives Jahr - Pnp.de",
-      "published": "2026-12-21T21:55:22+00:00",
-      "summary": "Rückblick auf ein aktives Jahr&nbsp;&nbsp;Pnp.de",
-      "sources": [
-        {
-          "name": "Pnp.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkZ5TmRkUkwtUFpwV0htNmZFMV9jM1VmaXhCVXYxeXhjNWZ6dDg3SDQwRm5TekV2YTVBT1hTSFVveUx0eXBEb0FpNWRwYkdyZy13SGpCNGE5SEtfSF80TEE3eS1jd01jdlFZV2NYX3MtYUdVNDlFU19DalgxTVN4cmg5b202X3l5ZmF6dTFIdTk0QXhfdnllZVpOUl8wRlk?oc=5"
-        }
-      ],
-      "query": "Morbus Bechterew"
-    },
-    {
-      "id": "8527a50b5d9e",
-      "title": "Gesundheitskompetenz: Psychologisches Wissen für alle - Deutsches Ärzteblatt",
-      "published": "2026-12-21T12:02:00+00:00",
-      "summary": "Gesundheitskompetenz: Psychologisches Wissen für alle&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVKOW9tdUJUbk16eWhxc1NGYmdIa2t2RFBNV1ZvUHpuc3RTczVrb1N3WnJZSlNXX1poUnU1WnNnYi1FRFFmb0hteUJCNW5OMjRjT291RENrbU1fN2VibUlfUERxN1owdllFcnpJcnlVR3IxS0NwMnYySFhZSWNIMUJZc3pmX3YtUmd3MGp2RzhuUWl3V0lUcEdFVlFtWGNyQXhuanBtLUlSUVRRQUJBY1hGYm1RZUMxc0tnLTVsOW5MQQ?oc=5"
-        }
-      ],
-      "query": "Morbus Bechterew"
-    },
-    {
-      "id": "ab09102b1d7f",
-      "title": "Verbesserung der Behandlungsmöglichkeiten für Menschen mit seltenen Krankheiten. - Vietnam.vn",
-      "published": "2026-12-24T02:54:15+00:00",
-      "summary": "Verbesserung der Behandlungsmöglichkeiten für Menschen mit seltenen Krankheiten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxN3F0LXNNWFcxdnlXYTJYY2pPOFktalB6R3g5bXA5eEh6RThTbzJZdG13MVBmZEdUVnR1WkozVWNGSklCamYxQVhHb0N2VmVkT1YyRlBnUW1UMjJIRXRRRVFtbjBLV1lmSkUxMjNvbnRPY0ZTc1N0ZDVB?oc=5"
-        }
-      ],
-      "query": "Morbus Gaucher"
+      "query": "axiale Spondyloarthritis"
     }
   ]
 }

@@ -276,7 +276,7 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/psoriasis/",
@@ -284,13 +284,13 @@
       "count": 8
     },
     {
-      "url": "/news/eye-disease/",
-      "title": "Nachrichten zu Augenerkrankung (eye disease)",
-      "count": 3
-    },
-    {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
+      "count": 4
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Nachrichten zu Augenerkrankung (eye disease)",
       "count": 3
     }
   ],
@@ -1354,12 +1354,12 @@
     {
       "url": "/news/iron/",
       "title": "Nachrichten zu Iron",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1676,12 +1676,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Nachrichten zu Meropenem",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/lyme-disease/",
       "title": "Nachrichten zu Borreliose (lyme disease)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/metformin/": [

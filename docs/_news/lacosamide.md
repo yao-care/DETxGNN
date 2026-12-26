@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Lacosamide. 10 vorhergesagte Indikationen."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Lacosamide
@@ -46,7 +46,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lacosamide mit den
 
 ### [Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5)
 
-2026-12-23 <span class="news-indication-tag">Zwangsstörung</span>
+2026-12-26 <span class="news-indication-tag">Zwangsstörung</span>
 
 <span class="news-basis">Bezug: “Zwangsstörung” → vorhergesagte Indikation „obsessive-compulsive disorder“ (L5)</span>
 

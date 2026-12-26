@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Zwangsstörung (obsessive-compulsive disorder). 1 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Zwangsstörung (obsessive-compulsive disorder)
@@ -35,7 +35,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Zwangsstörung“
 
 ### [Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5)
 
-2026-12-23
+2026-12-26
 
 Quelle: [SWR](https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5)
 
