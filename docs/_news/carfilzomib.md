@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Carfilzomib
@@ -76,6 +76,16 @@ Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMisAJBVV95cUxNZzJ
 <span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVpDSnJYNWNWb3BCc1A1QWVPZ19sOE9tQ1NUUW50Z3gwOWRNNzktckFsekRKSVNlUGZkYzRJaFp4WTNxZWdHU1h3LWYxNGVOeTRHVnVIeWZjNEs1OFFScjZCS3JPMFJQdDAxT3dTbUlhcHFPdC1NUnYwS19ma0hLNjVLZ2lLUTg0VHpJMzZB?oc=5)
+
+---
+
+### [Zuckerstrukturen auf Tumorzellen: Neue Einblicke für die Immuntherapie bei Nierenkrebs](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlpLb0VvWUVCSXpOSHlDT2ZXRU11WEpXYlF4ZEI4a19iWjNzUGgtTTRtaG9LLWRHZUtxUFFRUHh0ZVUtd2FUQ0dkUUQycjdxZ0g1NUhla2ptTlhVY2Fpb2J5alo1amY2Z1BLZV9waGt2TWY1QUJEdDc0WklzY3BPUnEyTzJCMEI0eHRZV2JsbjVSMVRRUXZWX0NDN1VJT1ZyeFY4RUt4NHd4bTNJdUVBWnotMVB5MWRRX3VYSk9sZ1h5SWYwTXNkVmttZU5LVTA1dGF6SzFNNXl3elJOUUE4eV9PUF9yQzBKTTFiTE5zSVpUUzI4Rmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span> <span class="news-indication-tag">Nierenkrebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [www.dekade-gegen-krebs.de](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlpLb0VvWUVCSXpOSHlDT2ZXRU11WEpXYlF4ZEI4a19iWjNzUGgtTTRtaG9LLWRHZUtxUFFRUHh0ZVUtd2FUQ0dkUUQycjdxZ0g1NUhla2ptTlhVY2Fpb2J5alo1amY2Z1BLZV9waGt2TWY1QUJEdDc0WklzY3BPUnEyTzJCMEI0eHRZV2JsbjVSMVRRUXZWX0NDN1VJT1ZyeFY4RUt4NHd4bTNJdUVBWnotMVB5MWRRX3VYSk9sZ1h5SWYwTXNkVmttZU5LVTA1dGF6SzFNNXl3elJOUUE4eV9PUF9yQzBKTTFiTE5zSVpUUzI4Rmc?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Quelle: [TAG24](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1F
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [News.de](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON0prRXdGV1hWWHNjbDN0VEJHQWVQbjhjWm1KRzBRVlJob1VTMms2Sm1mdnFCODI0anE3aEt2TzBHWEdUcWQ5bTZNWWFnT2ticEE3cURMeGY4ZmpiRkJuU0NqWks0NG5MLVhVUjRYSXZfNmN0M0Q5Q2lKR2gyQ1BYR0xhMjAwemYwRjZqMi0ySi1rd2ZQMFB3X2k0WDdWUEJrX1dFTUowVGctMkVTTTVIbF9Na0JjUV9ORl9tTHhVZm5RRE1iNmJHVk5lVXNfRm9BLUJIUzB5VjVfRFc0Y3VSRk9oSENhY01tZjJrRlJnNEhhd3hxWXN3S2xVMWEtcm8?oc=5)
-
----
-
-### [Torsten Sträter über Krebserkrankung: "Deine Wünsche werden kleiner, wenn du schlimm Krebs hast"](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumab. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Ofatumumab
@@ -65,6 +65,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ014Wk
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMisAJBVV95cUxNZzJNZXc1cDhpMXF1SnJrMi00X3UtekZxMFNvYmVCY3A5OFVwb2hySVRSUm1GSV9KYmZsQTZpaU1lM2tPZDZRY1p0VldiWXVnNEY2OVlTWWNVck92UjBUenJBNFJsLUVOaDZwT2xHV2tZN0N1SE05RW9ZNnJ5NlJYRFFCRXZ5TThVY1EzY1hreHZzOE91SWp3RE9iREZrY2JqVnBXQUZfempmVmM5RG1DZjZ2Szk3OTNBZ1pibVBFdGd6ZWVkbndhcUhpTUpTZklEWnRzMEFveDRidFdZdE5UNWM3XzU5WDVTZHdZNjlUbXZDODVIN3NMUDVRam1oQ19PWk5TY0pTVXNFNUFnOEMyX1MydkNILXhHdFdwenlRU2gyMk1HOGVXNUl1T2N1cmVy?oc=5)
+
+---
+
+### [Zuckerstrukturen auf Tumorzellen: Neue Einblicke für die Immuntherapie bei Nierenkrebs](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlpLb0VvWUVCSXpOSHlDT2ZXRU11WEpXYlF4ZEI4a19iWjNzUGgtTTRtaG9LLWRHZUtxUFFRUHh0ZVUtd2FUQ0dkUUQycjdxZ0g1NUhla2ptTlhVY2Fpb2J5alo1amY2Z1BLZV9waGt2TWY1QUJEdDc0WklzY3BPUnEyTzJCMEI0eHRZV2JsbjVSMVRRUXZWX0NDN1VJT1ZyeFY4RUt4NHd4bTNJdUVBWnotMVB5MWRRX3VYSk9sZ1h5SWYwTXNkVmttZU5LVTA1dGF6SzFNNXl3elJOUUE4eV9PUF9yQzBKTTFiTE5zSVpUUzI4Rmc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span> <span class="news-indication-tag">Nierenkrebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [www.dekade-gegen-krebs.de](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlpLb0VvWUVCSXpOSHlDT2ZXRU11WEpXYlF4ZEI4a19iWjNzUGgtTTRtaG9LLWRHZUtxUFFRUHh0ZVUtd2FUQ0dkUUQycjdxZ0g1NUhla2ptTlhVY2Fpb2J5alo1amY2Z1BLZV9waGt2TWY1QUJEdDc0WklzY3BPUnEyTzJCMEI0eHRZV2JsbjVSMVRRUXZWX0NDN1VJT1ZyeFY4RUt4NHd4bTNJdUVBWnotMVB5MWRRX3VYSk9sZ1h5SWYwTXNkVmttZU5LVTA1dGF6SzFNNXl3elJOUUE4eV9PUF9yQzBKTTFiTE5zSVpUUzI4Rmc?oc=5)
 
 ---
 
@@ -268,6 +278,16 @@ Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSU
 
 ---
 
+### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Multiple Sklerose</span>
+
+<span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
+
+Quelle: [Anwalt.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
+
+---
+
 ### [Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie - Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Krebs</span>
@@ -285,16 +305,6 @@ Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95
 <span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3Y4Z014YVRLYnlJYkRrQldoRVcyWG5ENlpJNF9VWGVPZEdpUThDeXl3ZUotdGUwSXV3RkxvV2ZGYjlMVFZSQllNNWhFY2w1S2lqWXN1Y3hIeWlieHRSSEV6WlcxcFhEenU5V0dxZjJVYVBWTDdpbm53Z1VSOWhuT09obTd2VmR2OHNCSUpQODNCUTRxYllIVGFrcTY4T0dHckpFMm9QMzFoOG1LY3hQakZTbm0wVVVJYV9XWWUxel9wYnRfMzlFc3Z3?oc=5)
-
----
-
-### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Multiple Sklerose</span>
-
-<span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
-
-Quelle: [Anwalt.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUx
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
-
----
-
-### [Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
 
 ---
 

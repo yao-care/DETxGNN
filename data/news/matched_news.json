@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-25T20:52:24.034715+00:00",
-  "total_count": 556,
-  "matched_count": 514,
+  "last_updated": "2026-12-26T01:45:28.609930+00:00",
+  "total_count": 572,
+  "matched_count": 516,
   "news": [
+    {
+      "id": "38fa8e1a81de",
+      "title": "Ihre Erkrankung kann „den qualvollsten Schmerz, den die Menschheit kennt“ verursachen - Frankfurter Rundschau",
+      "published": "2026-12-25T18:41:07+00:00",
+      "summary": "Ihre Erkrankung kann „den qualvollsten Schmerz, den die Menschheit kennt“ verursachen&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjJXaWRtZmRjZmU2bnFVUFJXaUppTmtDNW5jZm1RWTlfbGdzQUdCc2lRWFozb2N0cDlhREthc2xYcTJUYlVZYml1ajg3VmFVRnF3SmRmbW94aV9aRk1pczBfZFdJb0tXSWFDWkNmdDBtamJuc2xHSkNfMWZRTVNaNGczYldEQ3llaGxqbzRiMVdocUR5TWN3TmVVRXRKb1BqNmhZcW9YLVJ2MXBscHB6cTdCSjlpcU8zSVRJVmpFSEotQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a41db7521376",
+      "title": "Klinikum sieht Fortschritt bei Prostatakrebs - meetingpoint. Brandenburg",
+      "published": "2026-12-25T17:01:00+00:00",
+      "summary": "Klinikum sieht Fortschritt bei Prostatakrebs&nbsp;&nbsp;meetingpoint. Brandenburg",
+      "sources": [
+        {
+          "name": "meetingpoint. Brandenburg",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS21LRDg0VU9VaHVQWkI5aXRoc1NDSF9McTNzMXVGZEN1WXVRSkJoQUw1dXJIdC1pTVBCUDhENmVZZEZkbGRLOTFxYXpLcmY5R29WY1VTVF9BRnNvRTVXbW9nRllDczlvWEtGcHlZUVBDa2I1VE1pWWF0eWhWWE9tYUV3ZExzQ3c1VHJMbDFENFp5Z3RkMGdGMW93?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "f4e0a150847d",
       "title": "Pantoprazol: Wie lange einnehmen? Arzt rät zu dringender Überprüfung - Berliner Morgenpost",
@@ -12,19 +38,6 @@
         {
           "name": "Berliner Morgenpost",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0hfUmZpOXhWMFg2ZWlZWnpXdDR3OUxCaHlHaTVKZzR0VnFycFhwX19XM1p6MVJKckZDYWt3WndneVUwRjBiUDFaVC1lc3VWTU15Qm9adXA2cUZWMS1OQjVUbUIzeENwQ3lJZmJWcmNESVhIZVRKTVlyUlpSYXhIclA3ejJ0bm1LVk9kenN1OG55WkVSaFVyd3FkZkFYYTJqUWpVcGZGd1AzLUVqUXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6ec739c1c963",
-      "title": "Blutdruck 250/120: Ärzte öffnen blockierte Nierenarterie eines 21-Jährigen in Dubai",
-      "published": "2026-12-25T13:47:15+00:00",
-      "summary": "Blutdruck 250/120: Ärzte öffnen blockierte Nierenarterie eines 21-Jährigen in Dubai&nbsp;&nbsp;Periskopi",
-      "sources": [
-        {
-          "name": "Periskopi",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1hBald0ekNENWxOVEkwbmpPcWViWndtUXlUUXFMNnA0NFNfLXFiTjV1YXBlRGhyajJMQ1NZaERMSUVtZlc2cDlkbExBcTdQX2xCYlNoN2RhWVM0V3dZTklOUXJZaF96VjlpTVF1alFaaEY2bUdQdlhZaVZUcFA0UVNJYklvMDhmRUZLNFVBcXFzZ1hEYnpsWjZXQ2VwdHNVd0s2ZVNoOTY4dw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -43,6 +56,32 @@
       "matched_keywords": []
     },
     {
+      "id": "900b11fdac7a",
+      "title": "Jahresrückblick 2026 mit Giovanni di Lorenzo: Ein Jahr voller Widersprüche",
+      "published": "2026-12-25T06:39:00+00:00",
+      "summary": "Jahresrückblick 2026 mit Giovanni di Lorenzo: Ein Jahr voller Widersprüche&nbsp;&nbsp;NDR.de",
+      "sources": [
+        {
+          "name": "NDR.de",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUktJbGhMT2hXOEVndmRKUTlKNXlXMlU4dUxEZFFYcjVKR0ViaUpHR0tXelNtZlZkT0YzZFAzTExuSW9kUnhIaUotYWxoU3l3bkRUMF9KcFpYeFJabDdfcDRiNXJONEo2REoxUWFQOXluajludVdCeUllb0ZFNk5ZWWZ1aUYyYXNmYXJDb0FSSGFfMmxaZE9xUHEyaFVad2xMdXVXeGUzOS1SQlh1LUJta01WN0cwQkpseWFWWldaazJFV0ZjcDZxVFJUZHJTZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "43e578feb7e8",
+      "title": "„Aufgeben ist keine Option“ – Metalhead lässt sich von MS-Diagnose nicht unterkriegen",
+      "published": "2026-12-25T06:00:00+00:00",
+      "summary": "„Aufgeben ist keine Option“ – Metalhead lässt sich von MS-Diagnose nicht unterkriegen&nbsp;&nbsp;Westfalenpost",
+      "sources": [
+        {
+          "name": "Westfalenpost",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcUFtM3VHYlhlQXFOTlpzcC10MU5VSWRaR1JXcF83UVNzdWYyUmJWZUFNOWV4bjdZQUNLd2FMdG1mZmRtSl9aaUNoUmUxcWRfMWlmSmRscHpMX1dXQkZTMzFPNU9kRl9RQkhFSGRUYkNwcHp5c242M2pzUXBQX09LT0xkYnR4VnhkWUZCV25CRm9aQlVycnBfUTFjOU5TYnZzR1dHYmxvSnlMeGVYSU5mQkRyUjhJQlEyM0Nycm9VWTVjTHhlc0VXRHB2cjNzTkdnZ2JwZUpFNUhfSjNnYUE5TGNLLTk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "618b6961c8c8",
       "title": "Darum können Patienten nun bei der Sparkasse Gelsenkirchen ihre Rezepte einlösen",
       "published": "2026-12-25T05:04:00+00:00",
@@ -56,40 +95,14 @@
       "matched_keywords": []
     },
     {
-      "id": "b5fb2377a3b4",
-      "title": "Kreis Gütersloh kompakt: Gütersloh: Neues Suppenküchen-Konzept, Lebensrettung durch Ärzte und tierische Assistenz - Neue Westfälische",
-      "published": "2026-12-24T16:05:47+00:00",
-      "summary": "Kreis Gütersloh kompakt: Gütersloh: Neues Suppenküchen-Konzept, Lebensrettung durch Ärzte und tierische Assistenz&nbsp;&nbsp;Neue Westfälische",
+      "id": "37af16998edd",
+      "title": "Wie Rapid III Sebastian trotz MS-Diagnose eine Perspektive gibt",
+      "published": "2026-12-24T15:12:46+00:00",
+      "summary": "Wie Rapid III Sebastian trotz MS-Diagnose eine Perspektive gibt&nbsp;&nbsp;90MINUTEN.AT",
       "sources": [
         {
-          "name": "Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMi1QU0IxWE5PbUJXMmJMX1VvYmMzOTNVamxRdTFOa0V0TlRianptVGg0VW8tMXBqT2FITS1vQy0zNndleG5uWnZjRTU2ZERmTmRiRDRiYlJpUEZ1OUxmcm5LV25LOEx3UFpmUDR3YldOdHNEX1pSQ09KM25Qa1ZxTjJZQTl5TS1DZzFDRHpoVk9NcWpJQ2Q4N09LUmg1Nk5Qd2JpSlJvcVc1aGVwX3NRNkVlTWgtckpVazJpQWJDSlRxazR0OUh0R3duV0xNZklTNTlYZjIyNWxuU2ZlR2hicGdnWGwxeTR5RURv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f621bfbe759c",
-      "title": "Rynfobel® 1 g zur intravenösen Infusion, der neuartige β-Lactamase-Hemmer von Meiji Seika Pharma, erhält in Japan die Zulassung zur Herstellung und zum Inverkehrbringen: Pressemeldung",
-      "published": "2026-12-24T14:40:02+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOUDd0el94Q3VpQ2ZkcWtJWDRmLTViLW91cFc3eWRBanpkTllmbEZIa1Zjdzhhd0UzMmhoaFZZOHBFVHZCSDlOaUhyTkI2U05LMDhsVFRzcFZsWVBsNDVlaEZfdlRZUm1DeGt5c3Z4dzRQenIwTzh3Tk04MXY2QUZ6MndRdHFSNTcyNGVxNmc5cVFTZTMwaHNvcFgxcTgwM1Jzc0NJRm80TWttaW82XzlXS3hMcVJpV0xVNXY0N09sa2ozd1A4dEg5YmdfbHhYX0xKYWRkczF2dm1WN05tNFVGZXkyb1pKRXNiVUwwUk54TjgxdDNuSlkzUU5iUnZKSnVHejJGaUYxSDVfWjVVWkt0aWk1RkNZTHlkZE9US3pSWmJNOWo0d0YxSkp0VXhxcU80dmtmUHU2aHNYVzVreGEwZmxSQk5GMm82N3FERQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "11a647e3594a",
-      "title": "Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen nimmt zu - Neue Westfälische",
-      "published": "2026-12-24T14:02:23+00:00",
-      "summary": "Das Wichtigste aus OWL: Frau in Bielefeld in Auto gezerrt & Schwänzen nimmt zu&nbsp;&nbsp;Neue Westfälische",
-      "sources": [
-        {
-          "name": "Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUk1RUEJleFZpd0FyNmlRa0podzE1Vzdqa0ZoMjJtT0JRR3lpR09Fa3hGd29jNmx1cHFjXzdUYm42SlZob2hwY01PRFdvdXp2cml5djhYOHphLWotSm5sUFRQZkV6T2xSelB3SFYzODM5Z0dQWkpmWGhwMnI1S2ZrTERaMy1YYUZWNGdoLXhRMVlzYTBuTE9GeG82azZLQnZYb1VPaFJLNmVaVmxBZ0xTV0VnTXFzbTZ3UEdFMVZkNGp1Q2R6c1F4ekVmZ0V5ZWRKdkZQTFZQakFNaGc3UFVkU2doRTFDcWFqT0dkOWVNQW5Bbk5HR2JpallZakkwWm1SSzR3UEFqTE1GQQ?oc=5"
+          "name": "90MINUTEN.AT",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSjBRdW5qeUROSjZfdzZDdzM3aENMQU1MQ0dHMWxuZnJfLXk2SXVjd01raUk0UGxab3h5QWl2SXBtZWMwSDZBbjktQzgxTGtyeXZnMmwzZE1MbnpfRDluMjFWTDNIUmJDVDU2OEVoWEY1ZEtlUkxWUlM5ZkJrdThtRmItNFBBRzR1SU9SWXZVdTh0elBPZE9iWUFzYjdTZ1B0SWRWRWJnejhJNlpZVTFmZDlodnE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -108,40 +121,27 @@
       "matched_keywords": []
     },
     {
-      "id": "0a02878b1445",
-      "title": "Weihnachten mit Hund und Katze: Diese Gefahren lauern im Haus - TierWelt – Das Tier- und Naturmagazin",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "Weihnachten mit Hund und Katze: Diese Gefahren lauern im Haus&nbsp;&nbsp;TierWelt – Das Tier- und Naturmagazin",
+      "id": "93081b74c5fa",
+      "title": "Tetsuya Chiba gestorben: der Zeichner von Ashita no Joe",
+      "published": "2026-12-24T11:25:47+00:00",
+      "summary": "Tetsuya Chiba gestorben: der Zeichner von Ashita no Joe&nbsp;&nbsp;FuransuJapon",
       "sources": [
         {
-          "name": "TierWelt – Das Tier- und Naturmagazin",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUluMnNMVzFoQVFHOFdHQ2xacFNtWGN5Y3JlSV9zVmo1djZZanMxNGpsdUpoOWtLcTZJOXlVbWxZSFltN1M2NzctMlI2NGd5dmRQY2YxZ0IxdUozOFloc1d0MVVyMEZwQXZyWWNXZFN1c1dIZzV5U204U1ZBdk9rblo5M3J3UTFVRWpPN1lzekltLUI4Y29CVkdlaXlKR2R5?oc=5"
+          "name": "FuransuJapon",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92QjNISUxhQnF5aWdWVkdOLXNvY1BXOXB1YVpZZUQ3cURSUjNWMGI5MnptdVRrLWo3OFJkYlhpZWFTcUFSQi1WX1AxS1YxM3FtUlhkWmZoNkMteHRaVUdRUGU5X2VBM3ZHeFNQWXoyMUJ6akxx?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "01c85fcfb3ef",
-      "title": "Nach Novo Nordisk & Eli Lilly: Diese 5 Pharma- und Biotech-Trends dominieren das Börsenjahr 2027",
-      "published": "2026-12-24T07:58:32+00:00",
-      "summary": "",
+      "id": "16f21f7cac52",
+      "title": "Der 60-jährige Mann klagte über starke Brustschmerzen und erlitt auf dem Weg in die Notaufnahme einen Herzstillstand.",
+      "published": "2026-12-24T06:08:43+00:00",
+      "summary": "Der 60-jährige Mann klagte über starke Brustschmerzen und erlitt auf dem Weg in die Notaufnahme einen Herzstillstand.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zdUZVRG85a2JyVTBQajBBVzk4MHREOEl2NkJYRUJUZlN6MHlDN1VIRXMySDFFVXZkVEg0MFBfQVJTMmQ3amFFNnJOOVZQTkl5bUtQbS1jbUhhYVdNclN5MTU5eThqdjR0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "36dcb3a87a70",
-      "title": "„Mama, ich will nicht sterben“: Ärzte retten 24-jährigem Gütersloher das Leben - Neue Westfälische",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary": "„Mama, ich will nicht sterben“: Ärzte retten 24-jährigem Gütersloher das Leben&nbsp;&nbsp;Neue Westfälische",
-      "sources": [
-        {
-          "name": "Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY0VYaGI4Nk1HVVlSTnY4R1lTOUVhdjRpVWdQRGJhRlpKWTljZi1DVFUwSXk1MEtZVEJuZGQ4eWV4eWo1S1RrMUFaaUozd2hra3NJRjdhUEFSa29NNFdsUE9QLVI0YjRTTmtxV3VvUjVpVDI2RW9NMmN6WVZ0M2FJMS11NWpkSm9XWXdrVlBtSU1SaElldDNlaVpEM0wta0hDNF8tTzZ4OEdrMkd0WnVaLWxhVmRFeklVMEE2cXd2dlo5VEtEeUNLakpTR2o4MVNJZm1vdTl5RmhVZnM?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGh6enFqanNjQzlhU2pPX0pma2hMX3hqUXFIZHlkaUtqNDZBWnQ4Vm4zSFUwWm1naVZfYkJtOWdERUdFcGVFa3BKbGlROG9QTzk2VG5VbGlJMTZ5Y2dONWg4dFh3MHdQbFRLb0RFQmdlajlfTlBUTHpzR3lKdUhvZFpaZHJlNnBYM1VqbnZTYy1UOGdkSFE4a3BhVUNPQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -160,6 +160,19 @@
       "matched_keywords": []
     },
     {
+      "id": "ab09102b1d7f",
+      "title": "Verbesserung der Behandlungsmöglichkeiten für Menschen mit seltenen Krankheiten.",
+      "published": "2026-12-24T02:54:15+00:00",
+      "summary": "Verbesserung der Behandlungsmöglichkeiten für Menschen mit seltenen Krankheiten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxN3F0LXNNWFcxdnlXYTJYY2pPOFktalB6R3g5bXA5eEh6RThTbzJZdG13MVBmZEdUVnR1WkozVWNGSklCamYxQVhHb0N2VmVkT1YyRlBnUW1UMjJIRXRRRVFtbjBLV1lmSkUxMjNvbnRPY0ZTc1N0ZDVB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "dadbecdef9db",
       "title": "Gesundheitsministerium und Arzneimittelbehörde verurteilen den Angriff des saudischen Feindes auf drei pharmazeutische Fabriken in Sanaa - وكالة سبأ",
       "published": "2026-12-23T19:08:28+00:00",
@@ -173,27 +186,64 @@
       "matched_keywords": []
     },
     {
-      "id": "02e9c1b674d5",
-      "title": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt - Mindener Tageblatt",
-      "published": "2026-12-23T13:15:09+00:00",
-      "summary": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt&nbsp;&nbsp;Mindener Tageblatt",
+      "id": "07f022477c5f",
+      "title": "Zuckerstrukturen auf Tumorzellen: Neue Einblicke für die Immuntherapie bei Nierenkrebs",
+      "published": "2026-12-23T18:36:31+00:00",
+      "summary": "Zuckerstrukturen auf Tumorzellen: Neue Einblicke für die Immuntherapie bei Nierenkrebs&nbsp;&nbsp;www.dekade-gegen-krebs.de",
       "sources": [
         {
-          "name": "Mindener Tageblatt",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0hmeXJGWFNOaWpxbGgxWWNCT1NXdk5VRVN1Y3N6Xy1SbjZ2RmFLWXpxc0s0aEI2YUpZeEpuU1JUY01LZnBFRlZOaHBqWldQbjNXY2tHZlM3VGdRVGtXOUlhRWJFOV81UDV0ekRMSjR1Mmw4bmtid05LNFVXdW5XRVExWGlzbWVoMlNvQ0s4ZTNKOEJRcjgzZFJvU21pVHNENGFQdG1OcFZVdDF2YUdpUGZSZHlBUQ?oc=5"
+          "name": "www.dekade-gegen-krebs.de",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlpLb0VvWUVCSXpOSHlDT2ZXRU11WEpXYlF4ZEI4a19iWjNzUGgtTTRtaG9LLWRHZUtxUFFRUHh0ZVUtd2FUQ0dkUUQycjdxZ0g1NUhla2ptTlhVY2Fpb2J5alo1amY2Z1BLZV9waGt2TWY1QUJEdDc0WklzY3BPUnEyTzJCMEI0eHRZV2JsbjVSMVRRUXZWX0NDN1VJT1ZyeFY4RUt4NHd4bTNJdUVBWnotMVB5MWRRX3VYSk9sZ1h5SWYwTXNkVmttZU5LVTA1dGF6SzFNNXl3elJOUUE4eV9PUF9yQzBKTTFiTE5zSVpUUzI4Rmc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        },
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "2e001535871f",
+      "title": "Programm gegen chronische Kopfschmerzen bei Jugendlichen",
+      "published": "2026-12-23T16:01:00+00:00",
+      "summary": "Programm gegen chronische Kopfschmerzen bei Jugendlichen&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWGhOcTJXcmhrc0dCNmUxSGE4RDN3ZFpkNjNZeHRUSlhzdjhpVUY1NWNVV3NTajdUa2kySkJHZkdNTGR6U2s0S21jVVA1cjlhSjhEMG5NV0xCejdFTFo1M3ZCaklOOF9IWDdCYldKRnNrZGM0UFNsLUxmaFk4QmVfUHFZV0piVm9pcXp2NUllMFVYcnlxTlpNa0V6a2pPWHkzX3BsTzRtdGtsbTA1cGtBSjY4OHBYb2EwSl9RdHRtckl0ZWVOckktQ3d5dDdxTjZRdGdEV2p0R0JxTUFhSHZ1M1ozaGs?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a7ec4c7f059c",
-      "title": "Pedro Cueto fährt trotz Beinamputation weiter im Gokart und träumt von Formel 1 - AD HOC NEWS",
-      "published": "2026-12-23T13:15:09+00:00",
-      "summary": "Pedro Cueto fährt trotz Beinamputation weiter im Gokart und träumt von Formel 1&nbsp;&nbsp;AD HOC NEWS",
+      "id": "8a9bc3ac5138",
+      "title": "Jones Trading stuft IN8bio-Aktie wegen Finanzierungsunsicherheiten ab - Investing.com Deutsch",
+      "published": "2026-12-23T14:26:00+00:00",
+      "summary": "Jones Trading stuft IN8bio-Aktie wegen Finanzierungsunsicherheiten ab&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ0NZVk41LWhKeEhBUVYtZjJiSDdCa2tWeTVDakZGX2ZrUldrNUV1MHVDdUlQblQtYlhXaHlUcjJ3dTg1bUlON0RjWE5zcmlfdkhLTUlBb3NnSTNSeFZXU3lOOUNQVHdlcUZicDJTdXRlOTFUZmYtUHFYNmNRNWl2Q0h6aUFid1JkUUJqWjZINm92Q3B2cUM4WXJfTFJBYlJ0aXd0YU9ZbkQ5Z2hMQXBHNXM4MC1tMENMbmk3VGVaOGhOekptTU9KOWJfNy12NTA?oc=5"
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGlpU2pLWllCUXhpS0NXUXNNWXdqZ3lmY3pwTnVXek5kdjJocWEzbUxjVUMydHhCemVfdEVacXN0akljeFhhNWRxTERDUWZYSk9tajFEakhUaVB3aHNIajZmQkxNSnRPLVFPQ1VRcUZQQ0RpRHdIMGYyTklqWW5DQ3A0Z1BhMkNiNE90a3I4SkNCalcxTUxfRktvX3d1RFFyZUFEdGNGbDFnZDMxM0NrOFZUckRfOG5nNmRSVjNIdkF0X1lkamc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "899b715d439e",
+      "title": "Kapillare als Mini-Labor für Biomarker-Nachweis",
+      "published": "2026-12-23T13:44:27+00:00",
+      "summary": "Kapillare als Mini-Labor für Biomarker-Nachweis&nbsp;&nbsp;healthcare-in-europe.com",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdHNPaWF1NmNYdmF2OE5HdGk5RE80MFZHQXkzVTBlSm1VMkVMZXVJNFpybDFjVnZqclFUam8tSVBUaFFFZWlKX0NyQUg5ODZlYmxNdnU4ZXV5OF9VOENla2llNGk1MmphTFJWOThza1RWRWpsak5MZ0tpSHd1VTBMbGRxa2puM3pSc2dSTGt3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -264,19 +314,6 @@
       "matched_keywords": []
     },
     {
-      "id": "11209175deac",
-      "title": "Pedro Cueto fährt nach Beinamputation wieder Gokart - AD HOC NEWS",
-      "published": "2026-12-23T08:44:04+00:00",
-      "summary": "Pedro Cueto fährt nach Beinamputation wieder Gokart&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaTh2R0JzWHJDQngtSURkYkFjMjNnVTVKM2VqcFdnbXN3c05TbmJuNC1qSU9vZTRQekxKZ3JtTkRKdG1TZEE3ZTYxWE5TbnNtUzZodEQ5cC15dlJHNTdFcFlSUDBYSmxQc0N4LVZkMWlaY2hCRjZYQjVHa2E2M0NQXzd2ZEdGWmpUZWhOLXRPSVBBdjd5QVhKSXJ0WHhHTER5NTRhcUZLZWo?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "1c852d275a41",
       "title": "Kritische Infrastruktur: Streeck fordert »nationalen Resilienztag« mit Apotheken - Pharmazeutische Zeitung",
       "published": "2026-12-23T07:00:00+00:00",
@@ -285,6 +322,51 @@
         {
           "name": "Pharmazeutische Zeitung",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhDTVRESFo2VTBGVDMtbFR0Uy1fUDltLWZ1MFpnZ1VZWHIzRXoxMGxYMGtyWU9sWFlvTkRKVHFmVl9MbjJxbFhONHNqblFhY3hOY2NHODV5QzlTSmttYW4ycEtsNkVsaU1ocUFCd0xaY3U1Zzlma2RSSkJhTEtWMGFDajFIOEZuUmVZNDEzN3pGUm00aFhNdUJSNkZzMngzMVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b21efcf0b80a",
+      "title": "„Mein letztes Bett\": Silke lebt ihre letzten Wochen im Hospiz in Flörsheim",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "„Mein letztes Bett\": Silke lebt ihre letzten Wochen im Hospiz in Flörsheim&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0p4ZzhTRF8zSjlTdjdPQ3dMUTU2SHVuZ2c5VmZoNzh2bW10WUlVQlJIN2Ftb0dYQ3E2M0M4UUNtRS1va28xT2pyeGFJbThXX0JMa0J1ZlpZTk5fX2hfUVYzUzBGRWRjSGd3aFZGTWFvTldpaWx0UTJ2bUQwSnl5RmhMV0ZfcGxma21BazQ5cmxfNHZYSWVUdFJCaDlSUV9BUXFJaTRGaWtQOWRQQnlxR1owb2dDQ2hnM2VlZlYwc0xicUdZQWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "202cd91c7168",
+      "title": "mRNA-Impfstoffe: Weitere Hoffnung bei der Verhinderung des Wiederauftretens von Blasenkrebs.",
+      "published": "2026-12-23T02:43:51+00:00",
+      "summary": "mRNA-Impfstoffe: Weitere Hoffnung bei der Verhinderung des Wiederauftretens von Blasenkrebs.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWEyTHdXLWlMREx6ZWVqUldEanQ5Tm1JdXg2Vmx1bDhieUZTTm5LNW16NHpreXE2UmtqQkpsa3UxNEM4TzNKbzkxTlJaOFdBYUVCR1VOWlJ6VGFHTWFqQmVmZWFQaG1KMHVEelN5eDRKYWRwME9aV2tCcVhGYWw0WWF1S2JhdVNGVjN6dA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder carcinoma",
+          "keyword": "Blasenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "831c74143669",
+      "title": "Diagnose MDS stellt Michaelas Leben auf den Kopf: Pongauer Dreifach-Mama (38) braucht dringend Stammzellspende",
+      "published": "2026-12-22T15:23:00+00:00",
+      "summary": "Diagnose MDS stellt Michaelas Leben auf den Kopf: Pongauer Dreifach-Mama (38) braucht dringend Stammzellspende&nbsp;&nbsp;salzburg24",
+      "sources": [
+        {
+          "name": "salzburg24",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVmsyRnowSzgzai0yQzQ1U3RYRTB5SkwwUlZWNlFBeDZDNjUzV1hnRGxSeTVvckxOaFkxc0dRaG1weFZTQmxIZ21RTDFMWjNGNDBUVHMxSW84TGRoc3JYcmZZYXdPQklDUTNEeTRpc1EtcnNOR2xOcmJsOFlBQzRpaEx6OWZzeHBoWXlkUXZKQ0hhQWFKRlFIT2hDbElYYzdFZndzczFrdHBMeDY4UmY5dm1MQi1kR1Z0TE1ZbUlJSENxUmJKMXdYYzVwOW4wUE05M2NZdEVxM3VveGxVZjQyTDYyOVlhbnFMSkhLNzhIbV8yYnViU1d0cWF4QTlSWFdoeGc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -303,14 +385,104 @@
       "matched_keywords": []
     },
     {
-      "id": "0bb1c7b595b4",
-      "title": "46 Schwangere betroffen: Medikamentenskandal erschüttert Klinik in New York - Berliner Morgenpost",
+      "id": "9c0cb4a25422",
+      "title": "Akute myeloische Leukämie: Gute Daten für Bleximenib - Pharmazeutische Zeitung",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "Akute myeloische Leukämie: Gute Daten für Bleximenib&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tbmFhVHJYOTJzcW1ZVmt1STNGc3luN0VuZHdzczJBcllmSEVkMEIzblFuRG1XcGxtR25WVVVHWkdsWDBObmx4MDhDdUhwMmlkdEVRekU0cXZsd2E2cnNOZXpGZnFoeVhuR0hQNXNWYnZLX3RCVHRmY3BMTUVKUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "21aade7c4d45",
+      "title": "Moderna Aktie: Nächster Test heißt Nierenkrebs! - Börse Express",
+      "published": "2026-12-22T10:40:09+00:00",
+      "summary": "Moderna Aktie: Nächster Test heißt Nierenkrebs!&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDJKS2hqNTdMSlhZY3FhTG1uLVNFOFZxMTVjYUFRNzkzTS1MYV9mV1NUV0tmQmU1YVV6WFBqbk5UUzBnS25VNUU5VTZQUUJXcE9LZTAyckY0M2lzcmV3bzhpNHBIYjl2ckIyQTJpVHlFRkRhUVFCcHJkRFlRQnRjSXVVYnVlSFBRR1FrZU5yTXU0ZVVZTmpPSzJSX2FibV9N?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "1dcb76db5033",
+      "title": "Vom Blutkrebs zum Berlin-Marathon: Frau (37) lernt ihre Lebensretterin in Töging kennen",
+      "published": "2026-12-22T10:03:13+00:00",
+      "summary": "Vom Blutkrebs zum Berlin-Marathon: Frau (37) lernt ihre Lebensretterin in Töging kennen&nbsp;&nbsp;Innsalzach24",
+      "sources": [
+        {
+          "name": "Innsalzach24",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVDdSTlZ0cjB2SWVUazhVRy05RDlXTGMwTGROOGlCTHQ0U2F2cE4xdnBPSThPeXJDR0E5N1BIQVBqbDlqTnZrbkQwdzN0MTEtYllFNWVfTmtyTHNneWtPNDF0QnFNRDNUNFh6VnV5MzkyT0U1VGZKRXlYZGxkb2dDY19hV2ZQdngyNXdoNmxEOWU0SFowUlJZRTlGcmY2dmFQR2t5d0Z6czJhZUNvMWFIcUJJU3NZbXppaWg3U0k2amdHdzZLQUNQZGt0R2dlRHYxLWx6T0UtdXM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "027a0700c62f",
+      "title": "Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis",
+      "published": "2026-12-22T10:02:24+00:00",
+      "summary": "Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis&nbsp;&nbsp;Anwalt.de",
+      "sources": [
+        {
+          "name": "Anwalt.de",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "Multiple Sklerose"
+        }
+      ]
+    },
+    {
+      "id": "5de1a12ce341",
+      "title": "Ferien(s)pass für Kinder und Jugendliche in Reinach, Leimbach und Gontenschwil - Schweiz heute",
+      "published": "2026-12-22T09:47:40+00:00",
+      "summary": "Ferien(s)pass für Kinder und Jugendliche in Reinach, Leimbach und Gontenschwil&nbsp;&nbsp;Schweiz heute",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbUc2S29hMldFNjVxaXdFTGdvZnRpNThocU1rbFlPZ1l6V25SZXNDR1A3RmI4WDN0Zlg0QVlSQkNDU05manU3b2pBOTJod2UxbTNPWE0xVk0tQzdGbFBZWGw4bHFpN2o0UEFxc3E1VGVQMW5nTVlEcnRuZ19YRlF4WkpQcWdpUUk4Q2g3QlhUcEhxSnJ2S0V0YzczaEduVFZIbzI2a1NhNndSTUNGbWlaNkg1STZHZVAyd0dBLU9xc3BqTzhUTHQzUFJkaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8e64e1e8ef6e",
+      "title": "Skilager Schulen Ruedertal - Schweiz heute",
+      "published": "2026-12-22T08:50:57+00:00",
+      "summary": "Skilager Schulen Ruedertal&nbsp;&nbsp;Schweiz heute",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYVpVemJ6QVpReFpwZnhKeGhuWV9rTXAzWFhxbGhrV21OTWJYcDN0OUhrY0VIak9uY0h1NVFCR2FXTTBRZDNvSjZVd3F5YnE1ZXQzSDJQSVFNUmhQNm9XOU1uanY0MFpwZ2MwSjcycXV2UlNvQVBkeWtubTZLVWItT3ZlN04wdS1vd2Jj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6f4aad0b94bb",
+      "title": "New York: Arzt gibt 46 Schwangeren Medikamente ohne Einwilligung - Hamburger Abendblatt",
       "published": "2026-12-22T08:39:13+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbXR0RThkTDItRmpBaW5nX25mSGp4czNONS12NlRTa25pSXIySTRqR3lrX1dmYmFtejFuOXVVNHN6aktHRVlRYlZTMGdOWTlVZGVwRWxkT3hPcmI0Y25nckRKN3UxSUtsVXdHcG5xSVRidzhpQVJ3ZFJiQmdBenBHWENkNEF1alJlOG1JR2Q4UTI3bjJ2WFZkOTI2Q05mb2J4cFBLWWtZWnpDamVPM3pBSUpyWEhTZEpLTmVIRmgxRXQybGstWXZzVkZCeEo?oc=5"
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNE1FOTdtdXhQaWtVenpBZE1tb3F1NkxDRUxoU2NMa213SVJLWDliOU5VWjlyeVZqSlg1M1NPVC02VHd3UFhpZWd4LTZUNGduOVJJYzBHS2NLcmVPSmZKdEZVX2Y3Y0NFUXFnQlVZUW5DV0RhWllveEtVVDlXSEpWZjBqRmNSdEdLYlZqazRYRGYtOE1jN3FRT1dXaWpvWE9Va1c2UUYtX180REtPbG9mcnAwZkxBenpOQzVnV3pkbW9rX2xVOHduMW1FeTA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -335,6 +507,19 @@
       ]
     },
     {
+      "id": "17d3a9938fba",
+      "title": "Pferd wirft Reiterin ab wegen Jogger – sie muss mit Heli ins Spital - Schweiz heute",
+      "published": "2026-12-22T07:41:16+00:00",
+      "summary": "Pferd wirft Reiterin ab wegen Jogger – sie muss mit Heli ins Spital&nbsp;&nbsp;Schweiz heute",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbTRXbEV5WjVVOEdxV0EwbmIxaFJ1TTh6aF9Fc29oLWFqSVZoYjhhbldldE52NHRuYVYzUlFkQkFZejBfZEQ2QS1mSDM3V3VlVzBBdHd5SWxQbERkX01PeTVjaS1tOHZRSVJGdThtMjFFeGd4STZpeEJZVlUzaDdPUU94QUVSWnFNck9mTlgtVnJUMzJrZmFhTGpwQ0hBaFoxcm9wVkl1VHpROHBValJWcjVTY0s?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "b36243aafe23",
       "title": "Alkohol, Tabak, Medikamente: Was wird 2027 alles teurer?",
       "published": "2026-12-22T07:02:58+00:00",
@@ -348,30 +533,49 @@
       "matched_keywords": []
     },
     {
-      "id": "c9e96df20507",
-      "title": "Ex-Mann bot Frau im Internet an - Mindestens 24 Jahre Haft",
-      "published": "2026-12-21T16:49:08+00:00",
-      "summary": "Ex-Mann bot Frau im Internet an - Mindestens 24 Jahre Haft&nbsp;&nbsp;Nau.ch",
+      "id": "ea3c44176de6",
+      "title": "Rückblick auf ein aktives Jahr",
+      "published": "2026-12-21T21:55:22+00:00",
+      "summary": "Rückblick auf ein aktives Jahr&nbsp;&nbsp;Pnp.de",
       "sources": [
         {
-          "name": "Nau.ch",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSW9ZdmhtbnI4WmhidTNmX2hYSjlaTXEzVjR4eU1iWXc0WERGVS1SNWJSX181cV82SjdGRGJqMm9mNVcwWTd4cTNBMG1WQ1ZEdlNlc2dla1FmNmxkV1RRbGZkU2JGX2RmUUxQQ1FpSWZrLUJxelJkZGE0UFUxSGVEOGlOUHQ2NF9reU1vQnZoQmpHaUZDbmRVOXJRNXM?oc=5"
+          "name": "Pnp.de",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkZ5TmRkUkwtUFpwV0htNmZFMV9jM1VmaXhCVXYxeXhjNWZ6dDg3SDQwRm5TekV2YTVBT1hTSFVveUx0eXBEb0FpNWRwYkdyZy13SGpCNGE5SEtfSF80TEE3eS1jd01jdlFZV2NYX3MtYUdVNDlFU19DalgxTVN4cmg5b202X3l5ZmF6dTFIdTk0QXhfdnllZVpOUl8wRlk?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1997085ae111",
-      "title": "Winchester: Mann erhält mindestens 24 Jahre Haft wegen Vergewaltigung - AD HOC NEWS",
-      "published": "2026-12-21T16:37:04+00:00",
-      "summary": "Winchester: Mann erhält mindestens 24 Jahre Haft wegen Vergewaltigung&nbsp;&nbsp;AD HOC NEWS",
+      "id": "3421b3a8d540",
+      "title": "Zur Galerie BRIGITTE-Redaktion: Diese 21 Frauen haben uns 2026 besonders beeindruckt",
+      "published": "2026-12-21T19:14:37+00:00",
+      "summary": "Zur Galerie BRIGITTE-Redaktion: Diese 21 Frauen haben uns 2026 besonders beeindruckt&nbsp;&nbsp;BRIGITTE.de",
       "sources": [
         {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamNrdU9GUGxrLXdsSFFNam1EaTl5QkE3ZUJHMC0yTHF6Z01XcG5VWTRvelZUeDd1UEZ2UENPODNDX2ZPQ1phWGF4bllnWl9XYnRYVDRpVXFFbllfc2t1dXZidTZpTDlFclI1X01vVlpRbDQyajlkTlg5NF9BbU93YVJST0FuQU9XVkFDN2NjZEljNm5yMnRiSjJHeDlKbnBsV21GYnMtWGVZVldUQ1N2QnB1OEpOX2ttUkhkQXU4bEllanc?oc=5"
+          "name": "BRIGITTE.de",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYVF5emlEbjYxOW5jdEdFMHdvUE9UMTdJdk56dUxRQ3pmNk1jVTNySzh4TEFtNWZrVnNUZTMzU0VZNE1DS3R6VnJzNVZ6X3RNWkIwczg0Zm1NYlF0aVlQWFBaQ2V0akwwNlpHWXV1alh4Njl3aFpFTFQ1U18tVnpxdjZlVVVxYnJXeE8xenFZcGFpamRPVVNLd2xTQ0xCSUxjM1l0OU1wc3BqNW5zMkE4WnFWTFJPVVFiTTVQMHNoRmN4WU5YWWktMDNyazNoTjNIY1BOTUNIRQ?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "aaf9e8f5df9e",
+      "title": "Nicht allein mit Multipler Sklerose: Weihnachtsgrüße vom DMSG-Bundesverband - Deutsche Multiple Sklerose Gesellschaft",
+      "published": "2026-12-21T17:27:59+00:00",
+      "summary": "Nicht allein mit Multipler Sklerose: Weihnachtsgrüße vom DMSG-Bundesverband&nbsp;&nbsp;Deutsche Multiple Sklerose Gesellschaft",
+      "sources": [
+        {
+          "name": "Deutsche Multiple Sklerose Gesellschaft",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3hSX0IxdnZIejJzSEcwMllabGRqU3d0ZWV2V3NmOUVBbmJpMUVKOGJWVS1fVXVjdHhtaHpGcWJCZUI0dkJOTjZYT0RnODdGTTJ1ZWFEOFVGSHp5blB6LWl5bXFEVnZSeFlNcDlqSzY4cy1HMEt1LXdXeWtqS1NnQ19rRHVBYkZUZlFzMzY3NzIyWWNsWi1BOUVWUVZ6NlFTak9rVFY3M3hzLU1lc2dSak9pSVl0dw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "Multiple Sklerose"
+        }
+      ]
     },
     {
       "id": "4cfffe728586",
@@ -382,6 +586,19 @@
         {
           "name": "SZ.de",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlVxdVRWZ0pkdmRzSGxzOEtpWEdlUGU3YmdKV1lYZGtxdkdCOERrWHA4VExTLTBLbTZNNHZSdHVFWVktZ2dXOTNmWkVVdl9SaTVkcGlZVTZhb1E1R2pTaEM3Z3BDM08zRmtGNUlIX3JVU09WRUEyMDZLSFJqUGJaRjhnUVlBYU52Zm9IQlBORVYzUkd4RHVTZFE4VVBaWjFa?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "81531796de01",
+      "title": "Landessozialgerichte besiegeln Aus für Cannabisblüten - Ärzte Zeitung",
+      "published": "2026-12-21T14:04:57+00:00",
+      "summary": "Landessozialgerichte besiegeln Aus für Cannabisblüten&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZwX2pGNFVnWG1wRThBdU5xZTczUW53blVoLXVLZE5nbW9ZN2lvZWZqU09TWWNLTk1NMjVVZ1BKNkxCbGJScURMdzVkODlhRUFmSFYxWV9scF81ZmpvdjdkdXROdS1VNk04bjRGQW5ROC1HRlFCOUtqOTAweUkzSVZLRWRSRnFDelVWeS1ZRE41ZHJrZHZ2TEpZM2ZQaGw2S0duSXNJVXkyaTA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -400,6 +617,96 @@
       "matched_keywords": []
     },
     {
+      "id": "8527a50b5d9e",
+      "title": "Gesundheitskompetenz: Psychologisches Wissen für alle - Deutsches Ärzteblatt",
+      "published": "2026-12-21T12:02:00+00:00",
+      "summary": "Gesundheitskompetenz: Psychologisches Wissen für alle&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVKOW9tdUJUbk16eWhxc1NGYmdIa2t2RFBNV1ZvUHpuc3RTczVrb1N3WnJZSlNXX1poUnU1WnNnYi1FRFFmb0hteUJCNW5OMjRjT291RENrbU1fN2VibUlfUERxN1owdllFcnpJcnlVR3IxS0NwMnYySFhZSWNIMUJZc3pmX3YtUmd3MGp2RzhuUWl3V0lUcEdFVlFtWGNyQXhuanBtLUlSUVRRQUJBY1hGYm1RZUMxc0tnLTVsOW5MQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "64c7123d377d",
+      "title": "Schnell informiert: Migräne-Tablinen ohne Barbiturat - Deutsches Ärzteblatt",
+      "published": "2026-12-21T12:00:21+00:00",
+      "summary": "Schnell informiert: Migräne-Tablinen ohne Barbiturat&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne"
+        }
+      ]
+    },
+    {
+      "id": "eb5d2439d51c",
+      "title": "„Diese Krankheit soll mich nicht beherrschen“: Wie Elena Tsouprou aus Freising mit MS lebt",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "„Diese Krankheit soll mich nicht beherrschen“: Wie Elena Tsouprou aus Freising mit MS lebt&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGFWLVpVdjNGQkVVaVpLLWM1RzU5dTQ3MVlGSEhnOS1oNG9qZndYLWhMRjlmVV9VeGJTQ3FKQ0M0TG9rd0F0TmtSN0N6a0d2Rm9xUFpidGVrbWpmRmpJSHROYlZja05ndUxtcmZFNUNydnF4blV3cldGWjlVUEIySXJwZThBYmcwTnREM243Sm4tZ0VmaUh4VXJQdE9PSldXaENmR3o0akExTUhIcldFNVJiT2Z6aTBhZ09uS0tMazJ0YXZNREZhTzRDU2xvbWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "414a7799c6a1",
+      "title": "Ausschreibungen - Deutsches Ärzteblatt",
+      "published": "2026-12-21T08:54:47+00:00",
+      "summary": "Ausschreibungen&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXRXbUthU1FJbTZDMEliS05xVEVmNDRoUGljMWk3dndoSHdDdGdycGM0MGdpR1JFV1lSWlNfNDRPeV9uSGxjc2IwcUNnYS1XVUM4cmtkUWJuR3ZsRjc0RDc5WnFkcjAwN2dkaGttbnR0czRCX0xJRHhtRkNwQnQzVmFnTGlXd28ySFR5S0lWMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3af801ec139f",
+      "title": "Mira – Migräne-Radar: Kopfschmerz bürgerwissenschaftlich erforschen - Deutsches Ärzteblatt",
+      "published": "2026-12-21T08:52:24+00:00",
+      "summary": "Mira – Migräne-Radar: Kopfschmerz bürgerwissenschaftlich erforschen&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalRTNXJtc29NM3JSZXkyTF9uMlRwbmR3a205X3o4cDlrNllmVDFIZHE5X1BFLWhMVUNYUk9CSzU4XzgzRjhOY2MzbVkxUDZMNU9ub3pxaHBIZWxuV1p3dkpXcWoyd3lnSWczT3hXR0pfNV9zWEpQZ2pmVTE3V0ZaejZ6dFQ1TEd5ZlYwYlotTk1Td3hwRWlMc0JBdS1fS0lhMTl5cmVsaDcxTXB6aVRGZ185QVJqUmZwdjI3ZVA0ZDRKQkYtRWp5TXEtam9NR05YS1Rn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne"
+        }
+      ]
+    },
+    {
+      "id": "28a2165683a6",
+      "title": "Status asthmaticus im Kindesalter - Deutsches Ärzteblatt",
+      "published": "2026-12-21T08:06:57+00:00",
+      "summary": "Status asthmaticus im Kindesalter&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOFZxc0VPY1hvSGswQm9fM3R0ODlDdUVSMVl3ZU9jZzlRSGZuWHllSFQ4Z1dJa2xLQU5yMFd3bDV0UGtpM2tzWUktclFVVms0UnhzMG5PNjhwQ191RHEyZTNFdHV5UWMzWkFDTnJia3Q5enAxV05hN0xpal9jaHZFdzM1VjJNY0FzeFZpLWlVdkU0VXBxU2RRSkFmNVV6dHdyS1gwX2x1UkhHVW1ZWlRpVUxIajA2SFRPaEJJR0ZSQmVBU0tDQnVGWi1uUkZiV21BSU1TMG5R?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "f8693062abd0",
       "title": "Medikamente, Zahnersatz, Klinik: Diese Änderungen kommen 2027 auf Versicherte zu",
       "published": "2026-12-21T08:00:00+00:00",
@@ -413,14 +720,114 @@
       "matched_keywords": []
     },
     {
-      "id": "1371f98006f7",
-      "title": "In aller Freundschaft (417)",
-      "published": "2026-12-20T15:12:05+00:00",
-      "summary": "In aller Freundschaft (417)&nbsp;&nbsp;MDR.de",
+      "id": "c0ca7b9408a7",
+      "title": "Börsennachrichten & Aktienanalysen - Börse Online",
+      "published": "2026-12-21T07:09:00+00:00",
+      "summary": "Börsennachrichten & Aktienanalysen&nbsp;&nbsp;Börse Online",
       "sources": [
         {
-          "name": "MDR.de",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcFR6cFpyMnE0MDRqY21LdjVobF9DRjgxU1hYUlpSVDdPazVhdWZ5V1RVaVN4VnNFc2NiZXlOUmwwZm9PUVNXY0Q0WTlPYjVCbm5aZTdqcnpXWWdHbjY3YQ?oc=5"
+          "name": "Börse Online",
+          "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOMlV0R25jbk52Zk9xeFYxSlVZa2tOWExqZjVtTC1ObjFoSlotWHA1VTdDczNpNWt2NzRtSEdWbUdscmp1TnplUWdfbDluelY4cU94WlJlc3hKUF9kUFFHSXlINjlRbVdRc2Q3UnFwTWloZ0xDQ0lVejhJdXVnOVdFNGZtVmtVUVNEV011Vlp2Rl9lbklTWk02RHloZFNTaXVyUUZHclp5UUtZdlUxcXk1Z1dGRDFITkhkQ2dtUVZJS0hOYmhOM1JPYWJ3UE1LalpkZ0hxNmtiNDBNVmRnTjN0VktfVWhaY2UxRTIxLUhaVUdTQk9acTZuOEl6TTAtOVZkd0pLczMzbmFZY1djWi1vYnlWMXN6V055dEJRUTJEREc5eTJ6bUhVMUtGLWVnSnRROHJpNzlURDBRa2tHSGtZRENUbldsS1lUcHBlYWhTZFRobzF0eER3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e1fa6e31fa59",
+      "title": "Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.",
+      "published": "2026-12-21T03:37:12+00:00",
+      "summary": "Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "15e97478c3f8",
+      "title": "„Unglaublich steiniger Weg“: Neue Lebensqualität für Weinsberger Migränepatientin",
+      "published": "2026-12-20T20:22:00+00:00",
+      "summary": "„Unglaublich steiniger Weg“: Neue Lebensqualität für Weinsberger Migränepatientin&nbsp;&nbsp;Stimme",
+      "sources": [
+        {
+          "name": "Stimme",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQlR3ZE9xS21aeDNTNnE5THdlR0xkR2tEd3lyUE1pd293NkowTnZ4MnZLN0FudGdJR3dsQmJiUEh2c1Z2eHMwTjRxM0ZWYlJ0amEzbDVjRGVtUWswNkV1VmU2anhSTV9RN2V6SER5QkNQSHNQZmNsZDRYdVFGeU41SzcyQzJnZTBtRThoTFRLWEhkd0UwMm5JYW9OdUJUYjVBYllJcWhmU3FXMFFxUGJnSTZ2Mkl0OWU1WHFrdlJmclB0cmprSUdYMk1xNmR3LW0xanpqalM3cU5ROENsUUx4UWxmM2VTbXh2?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f175401360ef",
+      "title": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern",
+      "published": "2026-12-20T13:00:00+00:00",
+      "summary": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern&nbsp;&nbsp;Osthessen|News",
+      "sources": [
+        {
+          "name": "Osthessen|News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakdyNzVWUGdmTWhTUk9qM1BVRkVfQ25MU2NTYzhRanlIeXRhQVo5Uk1kT3NWY0FQQ0ZLeHBRZS1waUxQYzI1c052bUdwMzlwaTNyc2VrdlB6amR3MlZfcExnRXZIQTZZclJNWEkyb0dlY1djYXBDVGx2ZGxHLUN0R2NTcFgzNW9wYllreENYTVBoSjVLVmd6aUlUWmxod1pQWGx3VVdWNNIBYEFVX3lxTE9FNEhDMmZQc3E1UFhzTWhFSDItZ3ZBbnlUaGVkNlJ4b3EwZE1rUzJfZlladEtUMUo4Q0xJZVVVNnd1dnlSVjdlNEYtUDZQSmtUejdwSVZJaG9ramhvcktiOA?oc=5"
+        },
+        {
+          "name": "Osthessen|News",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0JUZVpqMlhpckVEWGxUZkpZYUgwcHhYMFdqQmR4SWlzc29TSC1pbXRuVDVGSU5UNTItQnFKejJIZjNCVXFJOTBYbmN2bnZvbTJFQUJ4cXRpWnE5N3hsR1c5d29WMXV0alkxRGcyMmtvUHJmSGZzaHd1anIzd1JXMDR3UXV2LU83dDFJYTdxLWlNUlhtbEJ0YzRrZnYybGdGY1JoRzR2WXJfMmZBLXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne"
+        }
+      ]
+    },
+    {
+      "id": "15b205238c1d",
+      "title": "Christiane Endler fehlt gegen Fleury wegen Migräne - Tu Futbolero",
+      "published": "2026-12-20T10:11:59+00:00",
+      "summary": "Christiane Endler fehlt gegen Fleury wegen Migräne&nbsp;&nbsp;Tu Futbolero",
+      "sources": [
+        {
+          "name": "Tu Futbolero",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFZuS3lPdWUzZ2lHaHBOMWVXNEpGZ3M5bHplS1ZXUUt4ZGR3eUV1STJBekVjd3VNYkFGX2RCSEJNYnc4aWZXMHBjUFI0d3ZYT2JSOW1IcmZLSVBUV0x4R1VLTjlVT2NaVEVLcHZEaDhxSEdrdzgwOHB4eVFGOVhaNVFsTGRyc2ViNzhkWVdnelB3blF1SWFkM1BMRWNOblpZdWc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne"
+        }
+      ]
+    },
+    {
+      "id": "58e5f1ecbe0d",
+      "title": "Celina (26) stirbt an Blutkrebs: Ehemann startet zu Weihnachten wichtigen Aufruf - Soester Anzeiger",
+      "published": "2026-12-20T09:00:00+00:00",
+      "summary": "Celina (26) stirbt an Blutkrebs: Ehemann startet zu Weihnachten wichtigen Aufruf&nbsp;&nbsp;Soester Anzeiger",
+      "sources": [
+        {
+          "name": "Soester Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUh2SU1iOTZscGgwazZWQ1RRMENLUkpuZ1pmdHFqbFNvLXNzVmVGazN6bWJKYWhTSFI4MmJIRXFYcFBIb0g1Zi1Bd25ubnM3dzNZMWtEWnB3MkVjU0RLR2NUVDJ4NHpZQmdueXBOVTFvY3RiV1hIN1JQY3dUanZGTV9HZF9XSkRsU3Y1NGR1VVZMbE0zVjJxMDlwaVRqMXowS1F3WE9JdlJMTVh5c0p1VTJPeWZlN2VaeHAzT21DNDFGQWdUTUtlN05DcVhyY3ZHamV2Tm44ZXRxakk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "171b4909303d",
+      "title": "Hautbiopsien zeigen fortschreitende Pathologie bei iRBD",
+      "published": "2026-12-20T05:00:00+00:00",
+      "summary": "Hautbiopsien zeigen fortschreitende Pathologie bei iRBD&nbsp;&nbsp;medonline",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTXVmZFhmNjRoeEFZdm5VbkVIc0ZZSVJGR0x5cmxtWVNib2ozVTV3a3FtUm8yeENXdEFmTnZMNmV1R0NnblVnR2E5Z1lTOVBlMVItWXd0WnZsYVVRQllsQV9adWtONWVDY3U0OHBXbExwc3lidWdma3Y1aEx5NUQ0OUEtc1ptSmtGc1VkLWRJdVZiaVVGdThIYVdFbVB2cmF5ejF3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -439,62 +846,55 @@
       "matched_keywords": []
     },
     {
-      "id": "6aeaaa5a0d69",
-      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
-      "published": "2026-12-20T00:08:30+00:00",
-      "summary": "Weihnachtszauber mit Marcus Fahn im TV - Sendung&nbsp;&nbsp;TV Spielfilm",
+      "id": "7527898a3696",
+      "title": "15-Jähriger stirbt nach Drüsenfieber an Herzstillstand – Mutter erhebt schwere Vorwürfe",
+      "published": "2026-12-19T09:01:19+00:00",
+      "summary": "15-Jähriger stirbt nach Drüsenfieber an Herzstillstand – Mutter erhebt schwere Vorwürfe&nbsp;&nbsp;AOL.com",
       "sources": [
         {
-          "name": "TV Spielfilm",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5"
+          "name": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ19OZVNpU3FYSkZJUGQxQVQ3SGxkRC00amFScWtwbmRDZXNhQ0RkYXE3QUhnemNOZ1JHYmRsbVc2MzFYa3NoMDBtNnpDbFFkNUo1ajQzdXVXaTdQT2pPWHdTX0ltanYyMDc1bnN5ZEdBcTl1TUpGVXZWeVlSZGNrWWdoODZIX0IzRzFMekRwVWVlYUMwOE9JdTMzN2h2eWRtcFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "aa6550c875c5",
+      "title": "Moderna Aktie: Barclays spielt den Nierenkrebs durch - Börse Express",
+      "published": "2026-12-19T05:16:09+00:00",
+      "summary": "Moderna Aktie: Barclays spielt den Nierenkrebs durch&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnZVMGg1TGxrWFJJaGM3dlJ3c0FSMTd6OFZCTWdiUkdtSEhkczhqRDBhVmQ5QW1zckUwVmF2UE84aUhHWHg3Nk5PaWtiN2Z3eXI3R1RjaFUyZWVrd2NILS1PUm5yZDdpOWd1WXg0Vi1HREFWQXc5dnB6QjJHSlRUX3pZM1J6MlMwVFZDT21IYTI3aGtlQ01KaTB6eTh0ODYyWGNRZ2l3?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "fatty acid hydroxylase-associated neurodegeneration",
-          "keyword": "FAHN"
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
         }
       ]
     },
     {
-      "id": "32e3fc6a3706",
-      "title": "Herzogin Sophie spricht über Not-OP, die ihr das Leben rettete",
-      "published": "2026-12-19T17:49:00+00:00",
-      "summary": "Herzogin Sophie spricht über Not-OP, die ihr das Leben rettete&nbsp;&nbsp;STERN.de",
+      "id": "9e68d89e8ca6",
+      "title": "Migräne: App-Nutzer erkennen Kopfschmerztage und Medikamentengebrauch besser",
+      "published": "2026-12-19T02:10:00+00:00",
+      "summary": "Migräne: App-Nutzer erkennen Kopfschmerztage und Medikamentengebrauch besser&nbsp;&nbsp;EU-Schwerbehinderung",
       "sources": [
         {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTZON1YyZEYyX2dSNXFRQzlwdDdURk1kTGpWTmtLbW52MG00WEJxVjhJYmIzRkMzM0t3OFNJS2FuYjhuQ1IwYjhMVjJ2OGlfWnJZQXViSkpCTFFxcFU3U1hob0NXbmtlZE9rZGkxS21VX051VmhHUzNtYU90dXgtUTNtOXFoRHJlN2lHeXlBbVlDRm8yVmZxdnJnRkpKSlBGaFFLTWJINndXMnY2VWd6Vl9IWkE?oc=5"
+          "name": "EU-Schwerbehinderung",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUViOUt6Q0hWdUJYUC1yUWlpZ1ZfMTdUT3ZvUHpTaHh3c2VaYkRiZWZRTTQ0c0ZFcml0SXcwVTJwV3o0c0pUMXFyQkoyc3Jual9FVVdaRjNzZnNJalVUdG9ZYW9DLUZ5YmNKV2RpampZZDZQTGVZbzBTdUpwSVZTeGVJS3VoUGphT2Z1dHJySGRPZ1B2SUtaZ3NUZXhZWjZOZ244eG5YaWM2ZGpoWEd2bVRBQkVnS1RTdUEtXy1rVXMxTVhUcXZMOFZHbFU3dkFqQjhXVHdVcGU?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4996e96a6b87",
-      "title": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt",
-      "published": "2026-12-19T06:00:23+00:00",
-      "summary": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt&nbsp;&nbsp;Exxpress",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Exxpress",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2oyQ2lNVzVUNDZKNTdjajJzSlBZc0JaRzUyR1Q5T0RyVHNadkpqU1ZFMERvMkVtSDZlSXZIUFZMYWx2M2t1ZlNIZFhBM2VFWEpMTk5iUWdPOVY1UmRILVh0ejRPdDN6dDByMHpCXzJnLVRaNmx2OW1WM21JVS0tUjdxMm9HUXJSdDY4cVpB?oc=5"
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne"
         }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6ab57ca3c8db",
-      "title": "Mann nach schwerer Unterernährung infolge der Entfernung eines großen Teils seines Dünndarms gerettet.",
-      "published": "2026-12-18T23:21:05+00:00",
-      "summary": "Mann nach schwerer Unterernährung infolge der Entfernung eines großen Teils seines Dünndarms gerettet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEg4MTJFenhaMUYtNUdjRy1uSWpZWXZWVVVhOENPSmRtSlhBemkxOWotLUl5ZE9HSkNMMEhDZHAtRkRRZGVtbEZtcDlNdnlUa1pJUE5DWWRpSm9jZ0VZWUhwQ1BTRGxxT2VSbk5mejA5b3JsMXhNd3dTYXFPM0lnc3ZkdzFXRlBHVGFDUjh3?oc=5"
-        }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "db9927b7ec1a",
@@ -605,6 +1005,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "6aeaaa5a0d69",
+      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
+      "published": "2026-12-20T00:08:30+00:00",
+      "summary": "Weihnachtszauber mit Marcus Fahn im TV - Sendung&nbsp;&nbsp;TV Spielfilm",
+      "sources": [
+        {
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN"
+        }
+      ]
     },
     {
       "id": "a6cc652381d6",
@@ -1108,44 +1527,6 @@
       ]
     },
     {
-      "id": "64c7123d377d",
-      "title": "Schnell informiert: Migräne-Tablinen ohne Barbiturat - Deutsches Ärzteblatt",
-      "published": "2026-12-21T12:00:21+00:00",
-      "summary": "Schnell informiert: Migräne-Tablinen ohne Barbiturat&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migräne"
-        }
-      ]
-    },
-    {
-      "id": "3af801ec139f",
-      "title": "Mira – Migräne-Radar: Kopfschmerz bürgerwissenschaftlich erforschen - Deutsches Ärzteblatt",
-      "published": "2026-12-21T08:52:24+00:00",
-      "summary": "Mira – Migräne-Radar: Kopfschmerz bürgerwissenschaftlich erforschen&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalRTNXJtc29NM3JSZXkyTF9uMlRwbmR3a205X3o4cDlrNllmVDFIZHE5X1BFLWhMVUNYUk9CSzU4XzgzRjhOY2MzbVkxUDZMNU9ub3pxaHBIZWxuV1p3dkpXcWoyd3lnSWczT3hXR0pfNV9zWEpQZ2pmVTE3V0ZaejZ6dFQ1TEd5ZlYwYlotTk1Td3hwRWlMc0JBdS1fS0lhMTl5cmVsaDcxTXB6aVRGZ185QVJqUmZwdjI3ZVA0ZDRKQkYtRWp5TXEtam9NR05YS1Rn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migräne"
-        }
-      ]
-    },
-    {
       "id": "43dab1dc2b9f",
       "title": "Natürlich stark: die Therapie der Natur-Docs gegen Bluthochdruck, Schmerzen und Stress",
       "published": "2026-12-21T08:00:00+00:00",
@@ -1184,48 +1565,6 @@
       ]
     },
     {
-      "id": "f175401360ef",
-      "title": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern",
-      "published": "2026-12-20T13:00:00+00:00",
-      "summary": "Neue Studie: Smartphone-App mit Biofeedback kann Migräne mindern&nbsp;&nbsp;Osthessen|News",
-      "sources": [
-        {
-          "name": "Osthessen|News",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakdyNzVWUGdmTWhTUk9qM1BVRkVfQ25MU2NTYzhRanlIeXRhQVo5Uk1kT3NWY0FQQ0ZLeHBRZS1waUxQYzI1c052bUdwMzlwaTNyc2VrdlB6amR3MlZfcExnRXZIQTZZclJNWEkyb0dlY1djYXBDVGx2ZGxHLUN0R2NTcFgzNW9wYllreENYTVBoSjVLVmd6aUlUWmxod1pQWGx3VVdWNNIBYEFVX3lxTE9FNEhDMmZQc3E1UFhzTWhFSDItZ3ZBbnlUaGVkNlJ4b3EwZE1rUzJfZlladEtUMUo4Q0xJZVVVNnd1dnlSVjdlNEYtUDZQSmtUejdwSVZJaG9ramhvcktiOA?oc=5"
-        },
-        {
-          "name": "Osthessen|News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0JUZVpqMlhpckVEWGxUZkpZYUgwcHhYMFdqQmR4SWlzc29TSC1pbXRuVDVGSU5UNTItQnFKejJIZjNCVXFJOTBYbmN2bnZvbTJFQUJ4cXRpWnE5N3hsR1c5d29WMXV0alkxRGcyMmtvUHJmSGZzaHd1anIzd1JXMDR3UXV2LU83dDFJYTdxLWlNUlhtbEJ0YzRrZnYybGdGY1JoRzR2WXJfMmZBLXc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migräne"
-        }
-      ]
-    },
-    {
-      "id": "15b205238c1d",
-      "title": "Christiane Endler fehlt gegen Fleury wegen Migräne - Tu Futbolero",
-      "published": "2026-12-20T10:11:59+00:00",
-      "summary": "Christiane Endler fehlt gegen Fleury wegen Migräne&nbsp;&nbsp;Tu Futbolero",
-      "sources": [
-        {
-          "name": "Tu Futbolero",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFZuS3lPdWUzZ2lHaHBOMWVXNEpGZ3M5bHplS1ZXUUt4ZGR3eUV1STJBekVjd3VNYkFGX2RCSEJNYnc4aWZXMHBjUFI0d3ZYT2JSOW1IcmZLSVBUV0x4R1VLTjlVT2NaVEVLcHZEaDhxSEdrdzgwOHB4eVFGOVhaNVFsTGRyc2ViNzhkWVdnelB3blF1SWFkM1BMRWNOblpZdWc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migräne"
-        }
-      ]
-    },
-    {
       "id": "2434219bd4b3",
       "title": "Wetter Mals: 14-Tage-Trend & Regenradar",
       "published": "2026-12-20T09:26:37+00:00",
@@ -1241,25 +1580,6 @@
           "type": "indication",
           "name": "celiac trunk compression syndrome",
           "keyword": "MALS"
-        }
-      ]
-    },
-    {
-      "id": "9e68d89e8ca6",
-      "title": "Migräne: App-Nutzer erkennen Kopfschmerztage und Medikamentengebrauch besser",
-      "published": "2026-12-19T02:10:00+00:00",
-      "summary": "Migräne: App-Nutzer erkennen Kopfschmerztage und Medikamentengebrauch besser&nbsp;&nbsp;EU-Schwerbehinderung",
-      "sources": [
-        {
-          "name": "EU-Schwerbehinderung",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUViOUt6Q0hWdUJYUC1yUWlpZ1ZfMTdUT3ZvUHpTaHh3c2VaYkRiZWZRTTQ0c0ZFcml0SXcwVTJwV3o0c0pUMXFyQkoyc3Jual9FVVdaRjNzZnNJalVUdG9ZYW9DLUZ5YmNKV2RpampZZDZQTGVZbzBTdUpwSVZTeGVJS3VoUGphT2Z1dHJySGRPZ1B2SUtaZ3NUZXhZWjZOZ244eG5YaWM2ZGpoWEd2bVRBQkVnS1RTdUEtXy1rVXMxTVhUcXZMOFZHbFU3dkFqQjhXVHdVcGU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migräne"
         }
       ]
     },
@@ -1677,25 +1997,6 @@
         {
           "name": "PTA IN LOVE",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc2wwSVE4VE5Pa0U3Ul9ISzRjcy1sTzJmTHRDbFdZN0RTZkNzSi1Pc3lucDFpd0JxSFpwR1lRWXpDaTFaVFF4TWR0S1RHaUtUMzBPNFZMY1ZNeTNUdmtRaHFqNHg3bV83T051NEV3Y3o5TUpDaVRMLTlSR250YUIxaHN3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "urinary bladder carcinoma",
-          "keyword": "Blasenkrebs"
-        }
-      ]
-    },
-    {
-      "id": "202cd91c7168",
-      "title": "mRNA-Impfstoffe: Weitere Hoffnung bei der Verhinderung des Wiederauftretens von Blasenkrebs.",
-      "published": "2026-12-23T02:43:51+00:00",
-      "summary": "mRNA-Impfstoffe: Weitere Hoffnung bei der Verhinderung des Wiederauftretens von Blasenkrebs.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWEyTHdXLWlMREx6ZWVqUldEanQ5Tm1JdXg2Vmx1bDhieUZTTm5LNW16NHpreXE2UmtqQkpsa3UxNEM4TzNKbzkxTlJaOFdBYUVCR1VOWlJ6VGFHTWFqQmVmZWFQaG1KMHVEelN5eDRKYWRwME9aV2tCcVhGYWw0WWF1S2JhdVNGVjN6dA?oc=5"
         }
       ],
       "matched_keywords": [
@@ -2627,25 +2928,6 @@
       ]
     },
     {
-      "id": "027a0700c62f",
-      "title": "Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis",
-      "published": "2026-12-21T19:13:57+00:00",
-      "summary": "Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis&nbsp;&nbsp;Anwalt.de",
-      "sources": [
-        {
-          "name": "Anwalt.de",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "Multiple Sklerose"
-        }
-      ]
-    },
-    {
       "id": "254c525754be",
       "title": "Biocytogen Pharmaceuticals (Beijing) Co., Ltd.: Biocytogen schließt mit PharmaEssentia eine weltweite Exklusivlizenzvereinbarung über einen vollständig humanen VHH-Antikörper ab, um die Entwicklung innovativer Medikamente in der Onkologie zu fördern",
       "published": "2026-12-21T17:54:29+00:00",
@@ -2669,25 +2951,6 @@
       ]
     },
     {
-      "id": "aaf9e8f5df9e",
-      "title": "Nicht allein mit Multipler Sklerose: Weihnachtsgrüße vom DMSG-Bundesverband - Deutsche Multiple Sklerose Gesellschaft",
-      "published": "2026-12-21T17:27:59+00:00",
-      "summary": "Nicht allein mit Multipler Sklerose: Weihnachtsgrüße vom DMSG-Bundesverband&nbsp;&nbsp;Deutsche Multiple Sklerose Gesellschaft",
-      "sources": [
-        {
-          "name": "Deutsche Multiple Sklerose Gesellschaft",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3hSX0IxdnZIejJzSEcwMllabGRqU3d0ZWV2V3NmOUVBbmJpMUVKOGJWVS1fVXVjdHhtaHpGcWJCZUI0dkJOTjZYT0RnODdGTTJ1ZWFEOFVGSHp5blB6LWl5bXFEVnZSeFlNcDlqSzY4cy1HMEt1LXdXeWtqS1NnQ19rRHVBYkZUZlFzMzY3NzIyWWNsWi1BOUVWUVZ6NlFTak9rVFY3M3hzLU1lc2dSak9pSVl0dw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "Multiple Sklerose"
-        }
-      ]
-    },
-    {
       "id": "90c2576664ff",
       "title": "Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse",
       "published": "2026-12-21T17:00:00+00:00",
@@ -2707,25 +2970,6 @@
       ]
     },
     {
-      "id": "e1fa6e31fa59",
-      "title": "Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.",
-      "published": "2026-12-21T03:37:12+00:00",
-      "summary": "Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "Nierenkrebs"
-        }
-      ]
-    },
-    {
       "id": "666f2cf8721c",
       "title": "Computer bewertet Operationsindikation bei portaler Hypertension - Deutsches Ärzteblatt",
       "published": "2026-12-20T18:15:24+00:00",
@@ -2741,25 +2985,6 @@
           "type": "indication",
           "name": "hypertension",
           "keyword": "hypertension"
-        }
-      ]
-    },
-    {
-      "id": "aa6550c875c5",
-      "title": "Moderna Aktie: Barclays spielt den Nierenkrebs durch - Börse Express",
-      "published": "2026-12-19T05:16:09+00:00",
-      "summary": "Moderna Aktie: Barclays spielt den Nierenkrebs durch&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnZVMGg1TGxrWFJJaGM3dlJ3c0FSMTd6OFZCTWdiUkdtSEhkczhqRDBhVmQ5QW1zckUwVmF2UE84aUhHWHg3Nk5PaWtiN2Z3eXI3R1RjaFUyZWVrd2NILS1PUm5yZDdpOWd1WXg0Vi1HREFWQXc5dnB6QjJHSlRUX3pZM1J6MlMwVFZDT21IYTI3aGtlQ01KaTB6eTh0ODYyWGNRZ2l3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "Nierenkrebs"
         }
       ]
     },

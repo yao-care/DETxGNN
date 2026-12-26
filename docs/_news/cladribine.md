@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cladribine. 7 vorhergesagte Indikationen."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Cladribine
@@ -43,7 +43,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cladribine mit den
 
 ### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
 
-2026-12-21 <span class="news-indication-tag">Multiple Sklerose</span>
+2026-12-22 <span class="news-indication-tag">Multiple Sklerose</span>
 
 <span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
 
