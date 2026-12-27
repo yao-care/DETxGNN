@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2026-12-27T13:56:14.124560+00:00",
+  "fetched_at": "2026-12-27T19:07:28.398762+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
     {
-      "id": "4181885c6824",
-      "title": "Gesundheitsversorgung: Arzneimittelengpässe und Ärztemangel bereiten Sorgen - EU-Schwerbehinderung",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNjZzSzF3Vm8yTUZwaC1Yb1RyVlFyWjRvdERBeDJYekg5SlZENmxUUWJIWk9ORmRvOUZfaXd4cWdVckFqZU9FOWtUcVVmU1ZORW0tQWZWcEZpZUN4dFZ5SVd2Q2JWNjB5dnRNcXM1eWpHSjhORlBpWm9CLUtpSXByUVh6N3JMYThPZEMzamJ5alNRN0xKRDJXY1p1VkxreGU4MzJiQl83Sy1pbEF1clYyVFVIS3VzbEp4dUZiSUdVazJ6dzRUd0JUTWxZNHJLRTdtaEJfQS1jT3I?oc=5",
-      "published": "2026-12-27T03:00:00+00:00",
+      "id": "fc6d4c2392e6",
+      "title": "Millionen vom Staat, Medikamente aus eigener Tasche: Weltbank zeigt Mängel im Gesundheitswesen auf - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3FPZVdJdHMzb1g0QUx1cU9kR19odS0zdWo3aXZ0dDI5VlJSd0xmWkppcFEtWW5ocmtGeDAyanBkSnJ5NHRNeEhWR1g0ZUU4LS1SV3YxcktiMm5WSmZOVHl3ZlVoMXQyblFjZ0xBVlpoZUQ2Q2tPRklOT0VpR2p5YjNPTC1XTDA1dUxPbmJhUHN3TGJW?oc=5",
+      "published": "2026-12-27T15:32:39+00:00",
       "source": {
-        "name": "EU-Schwerbehinderung",
-        "url": "https://www.eu-schwerbehinderung.eu"
+        "name": "Nacionale",
+        "url": "https://www.nacionale.com"
       }
     },
     {
@@ -24,6 +24,16 @@
       }
     },
     {
+      "id": "4181885c6824",
+      "title": "Gesundheitsversorgung: Arzneimittelengpässe und Ärztemangel bereiten Sorgen - EU-Schwerbehinderung",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNjZzSzF3Vm8yTUZwaC1Yb1RyVlFyWjRvdERBeDJYekg5SlZENmxUUWJIWk9ORmRvOUZfaXd4cWdVckFqZU9FOWtUcVVmU1ZORW0tQWZWcEZpZUN4dFZ5SVd2Q2JWNjB5dnRNcXM1eWpHSjhORlBpWm9CLUtpSXByUVh6N3JMYThPZEMzamJ5alNRN0xKRDJXY1p1VkxreGU4MzJiQl83Sy1pbEF1clYyVFVIS3VzbEp4dUZiSUdVazJ6dzRUd0JUTWxZNHJLRTdtaEJfQS1jT3I?oc=5",
+      "published": "2026-12-27T03:00:00+00:00",
+      "source": {
+        "name": "EU-Schwerbehinderung",
+        "url": "https://www.eu-schwerbehinderung.eu"
+      }
+    },
+    {
       "id": "ac7099a82e1e",
       "title": "Weihnachten & Silvester: Gerlach informiert über den Apothekennotdienst - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUkzVkVuUUpsSWh6YjBWOU5EbTRwWUxsd3hoVWV5ZHV1MkMzMTM1emNPUDZudlphbzdjMS1jTG1scHpCaC1VaW16NzhnaDFpbm5UanVQYTRZdU5abHRGNlFCRm1fRGphZFJpblFBTWxzWmxlanJxQ0hFVm9nWUZnOHR1Q19SeDBrNUxXMEV0NGlSNGRYLWFJQUhn?oc=5",
@@ -34,16 +44,6 @@
       }
     },
     {
-      "id": "0bd32bdfd233",
-      "title": "Hybride Angriffe: CDU-Politiker Streeck rät jedem Haushalt zu Medikamentenvorrat - Apotheken Umschau",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeE5QRVBlaWJXWGRYb1kwZGRwTi11Z2FmOFdpODZ6RExjZGdDWkVZQ0FNSjlFbWVSVk5SQ05PcGlVd3JXZHk2UTRmSEhDNmxlaFFPaTh5aWNfVnIzbHFyRlB6OEU0NHIxUm56SllmYUEzSWc4Y3Boc21ZaUxLcnJ1RUNmaFNtZWFXc2hMWTBjd3B6eWNRWGd1ZnZ0X3V6TmYyMFlSTS1xRW43cjA5cU43TUJVd3V4TzBsN1R4OHBkdUJRdDRrVVlCU0dMNA?oc=5",
-      "published": "2026-12-23T10:10:28+00:00",
-      "source": {
-        "name": "Apotheken Umschau",
-        "url": "https://www.apotheken-umschau.de"
-      }
-    },
-    {
       "id": "c17eefd70dd9",
       "title": "German Health Report 2026: Deutsche sehen sichere Arzneimittelversorgung als zentrale Zukunftsaufgabe - Sandoz",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW5Zc3F2X2VVd2t1U0xjWFdZOVY3X1d0YXI1cVN3VzV1dGxmVVZ4am9xenZyZjlqX2x0WE1MWUR6OWUweGNjQTlCMFFfNnNZZTJTSmpUcGpZaVNmR0Q5N2FoVnA2OEpaX2hOU3ktcW5lcXRRdUpDQUJXdEZMWk1ac1VWeU9UbmktZ3NTOHpiWHJWc19aaW1JT2s4WE9SM0UxZExBWmR0SFhmNG1KcHc3Q0J6b3o?oc=5",
@@ -51,6 +51,16 @@
       "source": {
         "name": "Sandoz",
         "url": "https://www.sandoz.com"
+      }
+    },
+    {
+      "id": "0bd32bdfd233",
+      "title": "Hybride Angriffe: CDU-Politiker Streeck rät jedem Haushalt zu Medikamentenvorrat - Apotheken Umschau",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeE5QRVBlaWJXWGRYb1kwZGRwTi11Z2FmOFdpODZ6RExjZGdDWkVZQ0FNSjlFbWVSVk5SQ05PcGlVd3JXZHk2UTRmSEhDNmxlaFFPaTh5aWNfVnIzbHFyRlB6OEU0NHIxUm56SllmYUEzSWc4Y3Boc21ZaUxLcnJ1RUNmaFNtZWFXc2hMWTBjd3B6eWNRWGd1ZnZ0X3V6TmYyMFlSTS1xRW43cjA5cU43TUJVd3V4TzBsN1R4OHBkdUJRdDRrVVlCU0dMNA?oc=5",
+      "published": "2026-12-23T10:10:28+00:00",
+      "source": {
+        "name": "Apotheken Umschau",
+        "url": "https://www.apotheken-umschau.de"
       }
     },
     {
@@ -134,20 +144,20 @@
       }
     },
     {
-      "id": "075a40db361f",
-      "title": "Medikamente auf Reisen: Das darf ins Handgepäck - ADAC",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmdDVl81RGdjdDZRNXNXSlRFTVhOSVpSQUlwUTlUelB6bnNFcVFRV09lQ2czNTdja0RsNHJVck00Y2hFVHZUM3kyaTRWOVZXWHQ0M182TVJrcGNGcUxtS1pFaU8wczRRRFRycTVmZnFmWE1lQ2g1eVVNekNQd3pSWWFHMnc1anVBY3plbTNB?oc=5",
-      "published": "2026-10-09T07:00:00+00:00",
+      "id": "6f9858354705",
+      "title": "Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus - aktien.news",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5",
+      "published": "2026-12-27T16:42:41+00:00",
       "source": {
-        "name": "ADAC",
-        "url": "https://www.adac.de"
+        "name": "aktien.news",
+        "url": "https://www.aktien.news"
       }
     },
     {
-      "id": "1c852d275a41",
-      "title": "Kritische Infrastruktur: Streeck fordert »nationalen Resilienztag« mit Apotheken - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhDTVRESFo2VTBGVDMtbFR0Uy1fUDltLWZ1MFpnZ1VZWHIzRXoxMGxYMGtyWU9sWFlvTkRKVHFmVl9MbjJxbFhONHNqblFhY3hOY2NHODV5QzlTSmttYW4ycEtsNkVsaU1ocUFCd0xaY3U1Zzlma2RSSkJhTEtWMGFDajFIOEZuUmVZNDEzN3pGUm00aFhNdUJSNkZzMngzMVE?oc=5",
-      "published": "2026-12-23T07:00:00+00:00",
+      "id": "aa6ba7bc2e7c",
+      "title": "BMG-Abteilungsleiter Müller: Weitere Einsparungen bei Arzneimitteln möglich - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmNQaURqS2pETWxhb2dpRHRQMFBXRGE4b3dNOTRoVUktSGFHNVlvSnU2eXRkdVpqNzFLalN2amdQYk1MM1dZaS1NcGFqaGNCeHdldFZWRXdScVppN3NlZXoyZjZwdmZ2MTZxOTNjY0hROVZMNDdEcUNkdlQwb2tvMWMwdWkxNksxLTZPU1JDUTlCM19ZN0pENVNB?oc=5",
+      "published": "2026-11-05T08:00:00+00:00",
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
@@ -174,16 +184,6 @@
       }
     },
     {
-      "id": "aa6ba7bc2e7c",
-      "title": "BMG-Abteilungsleiter Müller: Weitere Einsparungen bei Arzneimitteln möglich - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmNQaURqS2pETWxhb2dpRHRQMFBXRGE4b3dNOTRoVUktSGFHNVlvSnU2eXRkdVpqNzFLalN2amdQYk1MM1dZaS1NcGFqaGNCeHdldFZWRXdScVppN3NlZXoyZjZwdmZ2MTZxOTNjY0hROVZMNDdEcUNkdlQwb2tvMWMwdWkxNksxLTZPU1JDUTlCM19ZN0pENVNB?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "20456fe5bcbc",
       "title": "AMNOG schnell erklärt - vfa. Die forschenden Pharma-Unternehmen",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNklFV2cxUklEaEtmT1R4dGkwT3Q4aEh3RGgtdjZQcHNBUXVHSzFhc29vYXpuRThFYWktOUNiM0JVeG5HZmhIdVBidzlIWUhCSDIyUW0ybkFJRU9JdFUxQ3VBQnhVTzltX19ORDFKZk14V1IyaUlNUTlOd2FNb0MybFFqaHZHU2VrbHFLSHZZNXNQcG01?oc=5",
@@ -204,13 +204,13 @@
       }
     },
     {
-      "id": "b36243aafe23",
-      "title": "Alkohol, Tabak, Medikamente: Was wird 2027 alles teurer? - FAZ",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT002QWdWTVdXeU83N3JXamdsNjJHczd1ZktrWmtmZzEzMEx3LTZxM3RGTjRSY1lhWVFrVTZvWkJXQlhqSTEyTWg4VFJHalM2QzBPZHJYSFlBMHpkS3lMOFBKTGVuNDgwMEdFaVBCRl9SeUhOaUMxeGlrV0RBWVhlUm9Dd1pNOFVhX3k4ZHJ0Rkc1XzQ5LTM2M0J4TDJZeEtTTEZLU0NtTldFczEtQndUaw?oc=5",
-      "published": "2026-12-22T07:02:58+00:00",
+      "id": "075a40db361f",
+      "title": "Medikamente auf Reisen: Das darf ins Handgepäck - ADAC",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmdDVl81RGdjdDZRNXNXSlRFTVhOSVpSQUlwUTlUelB6bnNFcVFRV09lQ2czNTdja0RsNHJVck00Y2hFVHZUM3kyaTRWOVZXWHQ0M182TVJrcGNGcUxtS1pFaU8wczRRRFRycTVmZnFmWE1lQ2g1eVVNekNQd3pSWWFHMnc1anVBY3plbTNB?oc=5",
+      "published": "2026-10-09T07:00:00+00:00",
       "source": {
-        "name": "FAZ",
-        "url": "https://www.faz.net"
+        "name": "ADAC",
+        "url": "https://www.adac.de"
       }
     },
     {
@@ -234,6 +234,16 @@
       }
     },
     {
+      "id": "b36243aafe23",
+      "title": "Alkohol, Tabak, Medikamente: Was wird 2027 alles teurer? - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT002QWdWTVdXeU83N3JXamdsNjJHczd1ZktrWmtmZzEzMEx3LTZxM3RGTjRSY1lhWVFrVTZvWkJXQlhqSTEyTWg4VFJHalM2QzBPZHJYSFlBMHpkS3lMOFBKTGVuNDgwMEdFaVBCRl9SeUhOaUMxeGlrV0RBWVhlUm9Dd1pNOFVhX3k4ZHJ0Rkc1XzQ5LTM2M0J4TDJZeEtTTEZLU0NtTldFczEtQndUaw?oc=5",
+      "published": "2026-12-22T07:02:58+00:00",
+      "source": {
+        "name": "FAZ",
+        "url": "https://www.faz.net"
+      }
+    },
+    {
       "id": "269935f6abd3",
       "title": "Gesundheit 2027: Was für Patienten teurer wird und was sich ändert - Echo Online",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDJHellnQlEtVmEwU09vLXlIR2stSXoyX2x5Sm1YdVllNTgyblZxRzRaRzFKYzNsSWFyVU5pMWgwOThqbllTeDQzeThQeUVNWmp3NkMtLXFWUXN4aXBaYVpuSnpMcG9RYUt3bE5rQUlKUUcybFE0c0JMbU5Jb3JzbkJWOUxsSG5ieGtJMFNmQW9HeFlF?oc=5",
@@ -251,6 +261,16 @@
       "source": {
         "name": "SZ.de",
         "url": "https://www.sueddeutsche.de"
+      }
+    },
+    {
+      "id": "9ff0fae11100",
+      "title": "Grünes Rezept: Kosten und Erstattung durch die Krankenkasse - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGtnLXczSmZ5Wk4xMHJST3RzRTU3ZjQ5SHdYMWd3VU85RjNyVFhnam11QUxoM0o3OU80SUpvbmRBNzF5enpmbzI0MU0zazRlZkR4RUh1a1M5LS0wV0VGMTFYNHZIU09ybjB5VGhYOTUtSEo0VjBrM2w4aDluanJESFF1clM?oc=5",
+      "published": "2026-12-11T08:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -334,16 +354,6 @@
       }
     },
     {
-      "id": "3f053337dcbe",
-      "title": "Macron greift in Streit um Zugang zu neuem Pankreaskrebs-Medikament Rasonque ein - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGhzdjc4OHBSMFplNm1aSnJzOWcxaXBXUC1FSUNGMFd3dXZ4VFVCRXZLWkpBYmxBTmJuS3JQWWx4bWZETzJadXNpVFMwX2g3aGY1ZkhlaTFUZzY2MVNmRkVNSGxENXdTZXNuTDBHaGY1N3ZnT1VBZmVXczNVaEpkNDIwV3ZtOWctTGViVnpWUERBYUdPNExRWmNoX0hhUmEwVXpFOC0zbkluWEpKT2c1UGlLOEVxdw?oc=5",
-      "published": "2026-12-24T17:33:06+00:00",
-      "source": {
-        "name": "Euronews.com",
-        "url": "https://de.euronews.com"
-      }
-    },
-    {
       "id": "618b6961c8c8",
       "title": "Darum können Patienten nun bei der Sparkasse Gelsenkirchen ihre Rezepte einlösen - WAZ",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmF6ZTJPVmdXZDMxS1hDN25ZMnJvMWhUOTJYX0FHNmtzd0tJXzZIdjlYaC1QV01WVm1IX013LWFWc1l4c2xILXQ4MlJzYkhzOC1SS3dpMFJGRndmNmQ3N092NVgyUTdhVk9KTUdMczBIZU8wRlFNZjgzdDNtbDNQYW01RzRockV3SF9zcFlNS1NTVFpPRUY2ejBtTkIwUEZfTnczVkJjeEIzREhjVXhKa2dLMGMyTVoxbE1OMlZMUjU4UncwTGtsUGtvUmZMR0FpQjlIWmszdXY5bTZiNEE?oc=5",
@@ -361,6 +371,16 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
+      }
+    },
+    {
+      "id": "3f053337dcbe",
+      "title": "Macron greift in Streit um Zugang zu neuem Pankreaskrebs-Medikament Rasonque ein - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGhzdjc4OHBSMFplNm1aSnJzOWcxaXBXUC1FSUNGMFd3dXZ4VFVCRXZLWkpBYmxBTmJuS3JQWWx4bWZETzJadXNpVFMwX2g3aGY1ZkhlaTFUZzY2MVNmRkVNSGxENXdTZXNuTDBHaGY1N3ZnT1VBZmVXczNVaEpkNDIwV3ZtOWctTGViVnpWUERBYUdPNExRWmNoX0hhUmEwVXpFOC0zbkluWEpKT2c1UGlLOEVxdw?oc=5",
+      "published": "2026-12-24T17:33:06+00:00",
+      "source": {
+        "name": "Euronews.com",
+        "url": "https://de.euronews.com"
       }
     },
     {
@@ -384,16 +404,6 @@
       }
     },
     {
-      "id": "38b8b0aa9188",
-      "title": "Vom Wissen zum Handeln: Verbesserung der Bezahlbarkeit von Arzneimitteln in den Ländern des Westbalkans - World Health Organization (WHO)",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZlNmcEdYcXZxdDBYazhiVjRCWHVtbms0ZG5JUWlXb0lJWXVFYjV1ak1MR05oZW5FbHFMTGpyNjJxS1ZuQWk4Nl9Wc2NHdHE3YnhrQzc1VHJNbm1QRFdMVF9WVGw2NHdVeDBHajRYX1hfZkFEMTU2Z09kcU04T1c1V3dKZ09nUUlMc3dnLVdvQ3RTYUZqSDA3d1djVXpxbU9fSFUtSGlHbHNOdFJRb29RQlpTRHEzd2pCQzd5Y3VRNmcza2dzTVVlYUp5Y1U5b01kMGpQUzZvNGctWE0tSmJRSEk5TQ?oc=5",
-      "published": "2026-03-30T07:00:00+00:00",
-      "source": {
-        "name": "World Health Organization (WHO)",
-        "url": "https://www.who.int"
-      }
-    },
-    {
       "id": "98f6dc3ba26f",
       "title": "Medikamente werden 2027 teurer: Zuzahlung steigt um 50 Prozent - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUlEQl9GcEJsZW1zUlNuNkFna1dIRVlJWDhjbXdlWWZJUXJzRFVLSDlRRk1lZXhPM3VpMWhfZUhRWUg5SUFRbjctTVJlTHVESVJKeHU3V2Z2ZnczZXVMYk1EUVBiX3BJbHVuQWliNWtiNl9WV0hFQ244cFAydnM5WGhPdElfMkNNVUZ6Q1BiQjJjamZqRFhuU2JORE55UQ?oc=5",
@@ -401,6 +411,16 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "38b8b0aa9188",
+      "title": "Vom Wissen zum Handeln: Verbesserung der Bezahlbarkeit von Arzneimitteln in den Ländern des Westbalkans - World Health Organization (WHO)",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZlNmcEdYcXZxdDBYazhiVjRCWHVtbms0ZG5JUWlXb0lJWXVFYjV1ak1MR05oZW5FbHFMTGpyNjJxS1ZuQWk4Nl9Wc2NHdHE3YnhrQzc1VHJNbm1QRFdMVF9WVGw2NHdVeDBHajRYX1hfZkFEMTU2Z09kcU04T1c1V3dKZ09nUUlMc3dnLVdvQ3RTYUZqSDA3d1djVXpxbU9fSFUtSGlHbHNOdFJRb29RQlpTRHEzd2pCQzd5Y3VRNmcza2dzTVVlYUp5Y1U5b01kMGpQUzZvNGctWE0tSmJRSEk5TQ?oc=5",
+      "published": "2026-03-30T07:00:00+00:00",
+      "source": {
+        "name": "World Health Organization (WHO)",
+        "url": "https://www.who.int"
       }
     },
     {
@@ -424,16 +444,6 @@
       }
     },
     {
-      "id": "a4bce7cf6bd1",
-      "title": "Abnehmspritze: „Die schlimmsten drei Wochen meines Lebens“ – die Folgen nach dem Absetzen - WELT",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVFhkSC1LMWtHRUxLaWx0R2pqYndlU29KamN2MVJJeU44dFpmTlQ3X1A3S1pSVFo2RHQ1elZOQmpiU3NPNk9DYnE3YzhUSnFfalViM21OS1lRclhjVENlMUxoOEJXNG8taktKUnpzOFB2VUdoSmpDQ2plMy05azZZWHdiTlh1VzJyd1V3Q29jZDEwckxqbFU5bF9wazFFUFMwVk5jNnNnYUYyNHZkUUNLN1hqbGQ4dmI4RFR3SUJyd2tINFBibFNiOVdIN2R5bEhvamw4eDZ2R3puR2lZakwyenFzWElHODNMMFE?oc=5",
-      "published": "2026-12-24T08:00:00+00:00",
-      "source": {
-        "name": "WELT",
-        "url": "https://www.welt.de"
-      }
-    },
-    {
       "id": "97e4a4b71f12",
       "title": "Women's Health: Nutzenbewertung und Erstattung von Arzneimitteln - CMS.law",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlFITnpHbVprd18zOTNhUS00YnptTTJZZFEzZGdpMUttLVRWcHJlbjdnTWdPOTFETTlkaXBtejhWci05aFBnTE91bGQ5cm5EU2lhZTRNZF9QNUlrZnNEandhZWdwNVRaY3ZialZkeUFrR25UR2Jpa2Y3X05WeWotUFdEb2d4VUdPZnI2akcxV1hRTUZaajRnMEt0X1hKbDZvR0E?oc=5",
@@ -444,13 +454,13 @@
       }
     },
     {
-      "id": "20e66d1165d1",
-      "title": "Leberschäden stark gestiegen: Paracetamol besonders häufig beteiligt - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc01Jc3lndldQZGN6YW1pelRYRU5vQ1BiMW9MdExZOU5EQmFRYWk4ZUh1UHRON2tqTU1KQWV0TUNza01zWEhsczV3aFdyVHgzMTBVZnhBdzZxY2RCRUJXSk9tQWF4aDRqVXhwdmRHRFQ0OTlPcHlfMGJSY1JIR0tjbGhLMExoLUVKYjQ0OFh0Sk5RYU9mWHFnd2lTQkVJazJsdUIzWnlzT0w?oc=5",
-      "published": "2026-09-23T07:00:00+00:00",
+      "id": "a4bce7cf6bd1",
+      "title": "Abnehmspritze: „Die schlimmsten drei Wochen meines Lebens“ – die Folgen nach dem Absetzen - WELT",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVFhkSC1LMWtHRUxLaWx0R2pqYndlU29KamN2MVJJeU44dFpmTlQ3X1A3S1pSVFo2RHQ1elZOQmpiU3NPNk9DYnE3YzhUSnFfalViM21OS1lRclhjVENlMUxoOEJXNG8taktKUnpzOFB2VUdoSmpDQ2plMy05azZZWHdiTlh1VzJyd1V3Q29jZDEwckxqbFU5bF9wazFFUFMwVk5jNnNnYUYyNHZkUUNLN1hqbGQ4dmI4RFR3SUJyd2tINFBibFNiOVdIN2R5bEhvamw4eDZ2R3puR2lZakwyenFzWElHODNMMFE?oc=5",
+      "published": "2026-12-24T08:00:00+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "WELT",
+        "url": "https://www.welt.de"
       }
     },
     {
@@ -504,16 +514,6 @@
       }
     },
     {
-      "id": "8de264ed306a",
-      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - WEB.DE",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWViSzZCYktGT0E0REJaVHhSNHJGNXBUc2dyR2tUenRTeE4xVjB5VWwtcFlBRm1udnFsaFpQTGxDSWM1MG1kUTNIOGtQdTUxLXhUMVlWR3lCVm9qWGZFenVpd1pZMDViWTFmc3RQc2ZJczNHUnlSeVMyWF9ldEJkUXA0UXowT0xaRTdRWkVrVm90eUhDYnNN?oc=5",
-      "published": "2026-12-21T14:18:42+00:00",
-      "source": {
-        "name": "WEB.DE",
-        "url": "https://web.de"
-      }
-    },
-    {
       "id": "26f8608f424a",
       "title": "Gesundheit! - Chronopharmakologie: Wann wirken Medikamente? - hier anschauen - ARD Mediathek",
       "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNGVRSUNpWEptQmNkUmpUUVBrUFF0TFEwQkRidlN1eEQzMUNGZFdpTDZYOUF3ZkFXYzNuX0cxRllZS3pZMWlJT1hlVGw2R3AtUkdoQjdnUDd4T252d0JUb0xHRjhfbmRHQ0tieEh2U3lCWjF4eU4zaER1b0RuMmFCYW1jS2R1V1NNcjFYUUNWWDlzRGw4bExpczQ3clRMNUJsTkt6MFVFWDVYQ1hYUFNXb1ZSOFBLZ19TcEgxRmotcGZJM0RDSjJ4eTFqQ0RtLW4zWFdmMWt1cmVjVll6Q0xlTHpSXzEzZXdWYXItR3l3Z0EzdXV5bjhjbUFrZXE5S0ZpcFp2WkFUS0Z2c0lTUXROc2FPamhybF9TVFJZVWhBSTA5MC1iaUNkb0FmZw?oc=5",
@@ -564,6 +564,16 @@
       }
     },
     {
+      "id": "8de264ed306a",
+      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - WEB.DE",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWViSzZCYktGT0E0REJaVHhSNHJGNXBUc2dyR2tUenRTeE4xVjB5VWwtcFlBRm1udnFsaFpQTGxDSWM1MG1kUTNIOGtQdTUxLXhUMVlWR3lCVm9qWGZFenVpd1pZMDViWTFmc3RQc2ZJczNHUnlSeVMyWF9ldEJkUXA0UXowT0xaRTdRWkVrVm90eUhDYnNN?oc=5",
+      "published": "2026-12-21T14:18:42+00:00",
+      "source": {
+        "name": "WEB.DE",
+        "url": "https://web.de"
+      }
+    },
+    {
       "id": "00b128a4f365",
       "title": "Revolutionäres Krebsmedikament bald in Europa verfügbar - Gesundheit - SZ.de - SZ.de",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNSU1BNSU55UFpTMy12ZmhUVFo4S3JoZTA1WmNrRXJMdlFhMzFrZ0dkMDZBS3pib05aOEpIamxlSUZvMlhDdVphNGdGRGk4dUU5SnlZV3hjQVZfOUotSV9YN1g1OFJOQjE4WjBKTFRqVVUtalJDbmhFamlWVXRLdGhURHg3ZnRlbmpqMmtMcXp0VDZ5UXU4aUZrN0U3SVJGQk1TY3FBV3JxNzhXSWJLdjBxUWdLdw?oc=5",
@@ -574,13 +584,13 @@
       }
     },
     {
-      "id": "7b131e300ece",
-      "title": "Die Kontrolle über den Arzneimittelmarkt muss verschärft und gefälschte Produkte verhindert werden. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVJtaHdJLUtCUFFnaWZ2Mk11TEZoM0hybWZPYkl5N3BXZlRCc2dCTEZPQWllcURZOXZ0SDBtS1ZIMW1zcDNxd2FnM1FyMThjRVdQMlJaRkM3T1BBR2xpdFpNNzBRWVgzRzY1bVdORUoxbzNDdlM4amhYSFpLWnFDMkJvd0M?oc=5",
-      "published": "2026-12-24T11:47:39+00:00",
+      "id": "3ebb0c2080d6",
+      "title": "Betriebsfähigkeit: Lageso mahnt Apotheken zu Temperaturkontrollen - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEM4X295eTdhRHlSR0k5S0MwMm1pSnZhamI1OWFaMGJnaURSLU5fdnB4aVJBNHRVd1RmMzdkM3ZUTk84ekFWUDhtT1pURUVMeFlnV3pRNTFfb0N2eFd6MHpPX1pQa0x4RnRneURZenNEQ0k0NDQxVWdEcW9XdkcwVTdFX3dvcU1zWEZCaFVsbjQ0V2cwVjRUbg?oc=5",
+      "published": "2026-07-02T07:00:00+00:00",
       "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -594,13 +604,13 @@
       }
     },
     {
-      "id": "3ebb0c2080d6",
-      "title": "Betriebsfähigkeit: Lageso mahnt Apotheken zu Temperaturkontrollen - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEM4X295eTdhRHlSR0k5S0MwMm1pSnZhamI1OWFaMGJnaURSLU5fdnB4aVJBNHRVd1RmMzdkM3ZUTk84ekFWUDhtT1pURUVMeFlnV3pRNTFfb0N2eFd6MHpPX1pQa0x4RnRneURZenNEQ0k0NDQxVWdEcW9XdkcwVTdFX3dvcU1zWEZCaFVsbjQ0V2cwVjRUbg?oc=5",
-      "published": "2026-07-02T07:00:00+00:00",
+      "id": "7b131e300ece",
+      "title": "Die Kontrolle über den Arzneimittelmarkt muss verschärft und gefälschte Produkte verhindert werden. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVJtaHdJLUtCUFFnaWZ2Mk11TEZoM0hybWZPYkl5N3BXZlRCc2dCTEZPQWllcURZOXZ0SDBtS1ZIMW1zcDNxd2FnM1FyMThjRVdQMlJaRkM3T1BBR2xpdFpNNzBRWVgzRzY1bVdORUoxbzNDdlM4amhYSFpLWnFDMkJvd0M?oc=5",
+      "published": "2026-12-24T11:47:39+00:00",
       "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -684,6 +694,16 @@
       }
     },
     {
+      "id": "509cdaf5e738",
+      "title": "Pharma-Brief 7/2026: Autismus-Medikament, Ebola und Arzneimittelzugang - BUKO Pharma-Kampagne",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNU5SREpfZFVPZFQyZDV2VVFxMFpadDhlNDVKakE0OVJPLURtQmJlcnJabTBaNzQ4Um9kUWd2UzZwWHIxQWp4OFlYNnhJaU1OdTFpSy1mMkV5alpfSk0zTEUyM0pVNUp5aXFXM3ZLNEs4VFBhaEEyRXd0c0JzXzNYUElvUlF1MVlDaVpmOUw1Z1pGWU9FeFhkTXlpZGZ0WVpnWGlUcXl3?oc=5",
+      "published": "2026-10-26T07:44:31+00:00",
+      "source": {
+        "name": "BUKO Pharma-Kampagne",
+        "url": "https://bukopharma.de"
+      }
+    },
+    {
       "id": "c5e8dfb6e8ee",
       "title": "Gesundheitswirtschaft: Sparplan ist für Warken »kurzfristige Operation am Herzen« - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2ZHWEhpckd3UktDNnQwSDMtZ09XX21zQk16ckN2dG12bWFSWGNDdXNfc0xpNlJqS3ZfajRSMFRzTlRPYVNxVHNlZlJnWjI4VGcwYjhnOGhwZG9md3k2eDVHUGJfazhIU1NGVUQ1MjFYLUF1VmpVQlUyQjJnUjdqSUNZUTdGWnd4Yi1LZnpWaG1iaW5GZHBTM3p1bk1yZHNnSFJKQmpUOA?oc=5",
@@ -701,16 +721,6 @@
       "source": {
         "name": "AktienCheck.de",
         "url": "https://aktiencheck.de"
-      }
-    },
-    {
-      "id": "509cdaf5e738",
-      "title": "Pharma-Brief 7/2026: Autismus-Medikament, Ebola und Arzneimittelzugang - BUKO Pharma-Kampagne",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNU5SREpfZFVPZFQyZDV2VVFxMFpadDhlNDVKakE0OVJPLURtQmJlcnJabTBaNzQ4Um9kUWd2UzZwWHIxQWp4OFlYNnhJaU1OdTFpSy1mMkV5alpfSk0zTEUyM0pVNUp5aXFXM3ZLNEs4VFBhaEEyRXd0c0JzXzNYUElvUlF1MVlDaVpmOUw1Z1pGWU9FeFhkTXlpZGZ0WVpnWGlUcXl3?oc=5",
-      "published": "2026-10-26T07:44:31+00:00",
-      "source": {
-        "name": "BUKO Pharma-Kampagne",
-        "url": "https://bukopharma.de"
       }
     },
     {
@@ -784,16 +794,6 @@
       }
     },
     {
-      "id": "705974bba917",
-      "title": "Amazon dominiert den Markt mit Gesundheitsprodukten - Deutsche Apotheker Zeitung, DAZ",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHlZQTZWYmlGbVU5cjNqYjFlak5yVlpqT2xSenpLbFN2bDBBbE5wbTVpNDNtTmVFeUNfVlpqaHJBbUNIVVVxcVl4WThULXJaTEp3YjVQbmRfZkc5MEdCXzRKMV92aGc3UGQ4dWNVa05BM1lqcUVKZ1Z6X25rdGRNcUpha0V2a2p0N3A4LXZEdVpHTURXTVVhU1FkTkt2dUVKcWdkOTRRX25pN0JLbTQ5UXVMUjBlRmhH?oc=5",
-      "published": "2026-05-11T07:00:00+00:00",
-      "source": {
-        "name": "Deutsche Apotheker Zeitung, DAZ",
-        "url": "https://www.deutsche-apotheker-zeitung.de"
-      }
-    },
-    {
       "id": "198b0da65ee5",
       "title": "HIV-Schutz mit Tabletten: Wie sicher ist PrEP im Alltag? - NDR.de",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTWhsNWk1Tkc5MzNycUQ5RzhaaXhPTGlCcHJ1Yl9wajZ0VkV3akIxR255SUd6clB5aU5fZmNlUGZIcTVNanZlTmctSDJqUFB5Zk5XempaWnhrbDBlVWZuOE9xWDRSREhKRm5sa0lrbGVnVjl0TE5NNWtTY25CUzRmdG5jQlBZc1pFakFyT0hITHU5NmpfaUE?oc=5",
@@ -801,6 +801,16 @@
       "source": {
         "name": "NDR.de",
         "url": "https://www.ndr.de"
+      }
+    },
+    {
+      "id": "705974bba917",
+      "title": "Amazon dominiert den Markt mit Gesundheitsprodukten - Deutsche Apotheker Zeitung, DAZ",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHlZQTZWYmlGbVU5cjNqYjFlak5yVlpqT2xSenpLbFN2bDBBbE5wbTVpNDNtTmVFeUNfVlpqaHJBbUNIVVVxcVl4WThULXJaTEp3YjVQbmRfZkc5MEdCXzRKMV92aGc3UGQ4dWNVa05BM1lqcUVKZ1Z6X25rdGRNcUpha0V2a2p0N3A4LXZEdVpHTURXTVVhU1FkTkt2dUVKcWdkOTRRX25pN0JLbTQ5UXVMUjBlRmhH?oc=5",
+      "published": "2026-05-11T07:00:00+00:00",
+      "source": {
+        "name": "Deutsche Apotheker Zeitung, DAZ",
+        "url": "https://www.deutsche-apotheker-zeitung.de"
       }
     },
     {
@@ -864,12 +874,12 @@
       }
     },
     {
-      "id": "b6f8a06fd285",
-      "title": "Hitzewelle: Medikamente wie die Pille verlieren ihre Wirkung - GEO.de",
+      "id": "7a99adaec5c0",
+      "title": "Hitzewelle: Medikamente wie die Pille verlieren ihre Wirkung - Geo.de",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlBGMHYwcEltMnpsU3BxSjY5LTdwcEVsQ2pSeDJNd3pwTS1OZ3JCWmpMYmVnaTg4R01KS2FGeWN3QmJwYzg2dEphb24yVlRKbnFKUGtlN2tMdkswbXRnQ1VqRUItTUtzaWhGNjgtNDE0YjlBTENHeG9acmFaRk84Q0hnamZXU2JRbkxLYmtnN1NWeVZjVFkxS09uRWFzVEI3WUtxbm5BbTdPLW1pcVdjYw?oc=5",
       "published": "2026-06-19T07:00:00+00:00",
       "source": {
-        "name": "GEO.de",
+        "name": "Geo.de",
         "url": "https://www.geo.de"
       }
     },
@@ -914,16 +924,6 @@
       }
     },
     {
-      "id": "31f941c898ac",
-      "title": "Zoll: 3,9 Millionen gefälschte Arzneimittel im Umlauf - Rechtsdepesche | Für das Gesundheitswesen",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpa0dEb3VsQ1BBQUJ5UXlRQkxGLWE1aDBabTA1Q2pGc2s1RUQ1bUNXbGlvUGpuVEZEcklpb2lRWjZxekkyQlpET2hvMmRJaElTdDlMbkliN0xpb1JWR3J0MmRFOFRPeTVGMGplOWFfMnlkSGw2V0t4YTE2MDRXZw?oc=5",
-      "published": "2026-02-17T08:00:00+00:00",
-      "source": {
-        "name": "Rechtsdepesche | Für das Gesundheitswesen",
-        "url": "https://www.rechtsdepesche.de"
-      }
-    },
-    {
       "id": "9d83d0e91268",
       "title": "Gutachten: PFAS in Arzneimitteln sind oft ersetzbar - oekotest.de",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmFwTWtsWWNqb3BaNFc3UFNBT0VDcmRFbC1falEyOVlfNGlwT0FTVklPc2lKRWpFeTRVbmVrT2FkbW95SHFNeGZxdHQ1RzdicGxuNmQzTDNXb2FETWlVd3lIbU43Z2tFdThxYVJEb3RKdXJqT3NSYXQ5ZzRuNlZVRUw2RlNEZkRhRlVfLUpBWGx5cnBPRkJXNThjTk5wcjIyUFJqR0o0NFBRcEkwWUE1RQ?oc=5",
@@ -931,6 +931,16 @@
       "source": {
         "name": "oekotest.de",
         "url": "https://www.oekotest.de"
+      }
+    },
+    {
+      "id": "31f941c898ac",
+      "title": "Zoll: 3,9 Millionen gefälschte Arzneimittel im Umlauf - Rechtsdepesche | Für das Gesundheitswesen",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpa0dEb3VsQ1BBQUJ5UXlRQkxGLWE1aDBabTA1Q2pGc2s1RUQ1bUNXbGlvUGpuVEZEcklpb2lRWjZxekkyQlpET2hvMmRJaElTdDlMbkliN0xpb1JWR3J0MmRFOFRPeTVGMGplOWFfMnlkSGw2V0t4YTE2MDRXZw?oc=5",
+      "published": "2026-02-17T08:00:00+00:00",
+      "source": {
+        "name": "Rechtsdepesche | Für das Gesundheitswesen",
+        "url": "https://www.rechtsdepesche.de"
       }
     },
     {
@@ -991,16 +1001,6 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
-      "id": "d04f77528724",
-      "title": "Arzneimittel: Apothekerverband registriert deutlich gestiegene Ausgaben für Arzneien - DIE ZEIT",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnNYX0ZIOXRaeWxnUDA2UTMwRG5DVmhTUmNKWlNTRTJQLVNWbDAzaXpIY2FEQ0dzaTRFYzNPSE9zUEVfU2F1WkZoZmt3NWhMMkI2VkhwbU9maWFPdnBnRXdKOU8taHRHakljeUstTHlNRUxGbVNQQ3dQckcwSlhIZnZYLVFmblBWeVhVWC1NTmE3ZjhaY0x5Z092VC1Rd2tZa20wUlBxU2tpMlRrWkpnNFJYb3Jpdw?oc=5",
-      "published": "2026-02-05T08:00:00+00:00",
-      "source": {
-        "name": "DIE ZEIT",
-        "url": "https://www.zeit.de"
       }
     }
   ]

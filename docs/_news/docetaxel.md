@@ -41,6 +41,96 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Docetaxel mit den 
 
 ## Verwandte Nachrichten (50)
 
+### [Gottschalk meldet sich aus der Reha nach dem Krebs: „Großer Optimismus“](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMkREdV9wT2RaSWRmLWpDSjFXVVlsTUpYTndYLWtHbFp6MTVBY0tvclVaR2YzMzdUc21zQlNWYmlUcnNReUJLQmZIY0M5SkM3eDN5SXQ1S292d3VSVnR0V1laaUdrdnFYM1hjQ09IS3BGbFVFWmUzR3I3WkRrOXNYUklZNnRIdzRlYjQzUUNNNG8xaTM3SXlfTzlQR0w0UXF6Wm5PaEV3RXRnaGM4OENyYm5PSWpEZGVib3VGTXZkQUlySnJEcUlWSVQyNGFKSWM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMkREdV9wT2RaSWRmLWpDSjFXVVlsTUpYTndYLWtHbFp6MTVBY0tvclVaR2YzMzdUc21zQlNWYmlUcnNReUJLQmZIY0M5SkM3eDN5SXQ1S292d3VSVnR0V1laaUdrdnFYM1hjQ09IS3BGbFVFWmUzR3I3WkRrOXNYUklZNnRIdzRlYjQzUUNNNG8xaTM3SXlfTzlQR0w0UXF6Wm5PaEV3RXRnaGM4OENyYm5PSWpEZGVib3VGTXZkQUlySnJEcUlWSVQyNGFKSWM?oc=5)
+
+---
+
+### [„Vorher hat der Krebs alles bestimmt" - RP Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1hvYUNlRDN3bmRraFUyRW9jSGkyejAwZ1RtTS1wWUxsLW9FWnJFclRONmc2WDJuNy1fQnJ1ZkNqMk1DaUtCYi0zNFhfQ3JPSG1CSG8zVy1iSDFmeU5wbE5RN0t6N3BnOU9sSTg5R3FtQXRNWTdQejRteDFSRFEyZ2w0VzVrZWsyaldMM3c4Nk5yNlpfalFuUWtENVI2WjlHSVJVT1RqdDBwUlhtM1FDdHVGSmRvcUc1?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [RP Online](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1hvYUNlRDN3bmRraFUyRW9jSGkyejAwZ1RtTS1wWUxsLW9FWnJFclRONmc2WDJuNy1fQnJ1ZkNqMk1DaUtCYi0zNFhfQ3JPSG1CSG8zVy1iSDFmeU5wbE5RN0t6N3BnOU9sSTg5R3FtQXRNWTdQejRteDFSRFEyZ2w0VzVrZWsyaldMM3c4Nk5yNlpfalFuUWtENVI2WjlHSVJVT1RqdDBwUlhtM1FDdHVGSmRvcUc1?oc=5)
+
+---
+
+### [SpVgg Pirk trennt sich von Trainer Stefan Krebs](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU81UlJmYVgxczE2dVhHSFYtcFBYLUJ6WE5OMFUyZFFwTkpvd3BtY0dPTXZrYUowT2h4R3FtZ291bXc5Sngzb1FTSHowNXRHbUVreGxseWVpODlJQXJoREJyaHYtUGxWSUVZV0JDNXAzM3ZDaG1vdXg2ci1sa2hZTGV3d0x3S04tcTBHaWFR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Onetz](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU81UlJmYVgxczE2dVhHSFYtcFBYLUJ6WE5OMFUyZFFwTkpvd3BtY0dPTXZrYUowT2h4R3FtZ291bXc5Sngzb1FTSHowNXRHbUVreGxseWVpODlJQXJoREJyaHYtUGxWSUVZV0JDNXAzM3ZDaG1vdXg2ci1sa2hZTGV3d0x3S04tcTBHaWFR?oc=5)
+
+---
+
+### [Patrice Aminati bei MAY WAY: Krebs, Gehirn-OP und Trennung](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGQwVVBHTDJqQ0xWMlJTQXJKUlM0c0ZhdGV0by1uRzA1alB0aTZKeFYzUzRZY05mNDdiR3RlMXJvUk5mVlR0Y1ZuOWxLcnJ4SWREYktyZ3ptX0hXT24tUHlLTFI1U2ZkTWVkUUtuTkVIWGNZRlV2NTNzMHpEQ0x1RXZBY0s4UUFoVWY5YS1vSWRQU3hJVTd5bVFsUi1DUTVvenJPdE1MR2h4Y2JLa2VLMEFpOTM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGQwVVBHTDJqQ0xWMlJTQXJKUlM0c0ZhdGV0by1uRzA1alB0aTZKeFYzUzRZY05mNDdiR3RlMXJvUk5mVlR0Y1ZuOWxLcnJ4SWREYktyZ3ptX0hXT24tUHlLTFI1U2ZkTWVkUUtuTkVIWGNZRlV2NTNzMHpEQ0x1RXZBY0s4UUFoVWY5YS1vSWRQU3hJVTd5bVFsUi1DUTVvenJPdE1MR2h4Y2JLa2VLMEFpOTM?oc=5)
+
+---
+
+### [Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5) · [WirtschaftsWoche](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWG9HRTJtUXNWZEMwUWdON3dOallKMkZhWWdUdWhZSmViMUIyWnQ0eGxiUndhS1QyczdFZ25QVmdGdWF4dGhmYm95SjF4Y3VpSWcyVXVkQ0c5QTN4clZ0QUpGSlBQSGU2YU5Vb081XzRKNzhHY0xIUWdZeG5qT1RjMllZYlRMejdneEJRZzhNbGUzWUk0b3ZhLXNvblZsTGUzczdqUUVVcEVoLWhaVXJGRnJoRFFMdw?oc=5)
+
+---
+
+### [Krebs: Star-Koch Johann Lafer will Kindern „keine Schulden hinterlassen“](https://news.google.com/rss/articles/CBMihgFBVV95cUxNZzJNcmVJdFFaeEJfSXROSU1EZ1p3a3FlQmU5NmJUdnJmU2d3Wi0zei1wbFVlQzVsRUZyektCWGxwMzVZLVlsMzFYa0ZOYUFCQzNkTmhMS1UtdlB3cDNGdFNGTGlUSEtpZUdmVm5QUkRjNWd5aXk5b0R4MWlLZFQzaFpUem04UQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Kurier](https://news.google.com/rss/articles/CBMihgFBVV95cUxNZzJNcmVJdFFaeEJfSXROSU1EZ1p3a3FlQmU5NmJUdnJmU2d3Wi0zei1wbFVlQzVsRUZyektCWGxwMzVZLVlsMzFYa0ZOYUFCQzNkTmhMS1UtdlB3cDNGdFNGTGlUSEtpZUdmVm5QUkRjNWd5aXk5b0R4MWlLZFQzaFpUem04UQ?oc=5)
+
+---
+
+### [Fränkischer Medizintechnikhersteller erreicht Meilenstein im Kampf gegen Krebs](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVRsWFJpdlprdnl5U2NzQlRiVWR3cDdtVUhUZWl0aEFOODhfYndsZHhtaldjUE5PU1pMTzBFWEdvejFseXZCY0N2UndibHprSkQxQ1ZldTBlWjRkNWhDVi1jOGJyVkJrVjFXcXpSNUszQ2lOdldwY0lxdkQyN0pWcVFnVkpTRTFFMnBJUWhtRGxNQVBGX0xaaEMxUnR3NzgxS2xRZ0t0RnNkUFFhY0VoNUhZY0FuYUFZWGlpelFRQlFpXzBZQk1CaHNLR2wzQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [inFranken.de](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVRsWFJpdlprdnl5U2NzQlRiVWR3cDdtVUhUZWl0aEFOODhfYndsZHhtaldjUE5PU1pMTzBFWEdvejFseXZCY0N2UndibHprSkQxQ1ZldTBlWjRkNWhDVi1jOGJyVkJrVjFXcXpSNUszQ2lOdldwY0lxdkQyN0pWcVFnVkpTRTFFMnBJUWhtRGxNQVBGX0xaaEMxUnR3NzgxS2xRZ0t0RnNkUFFhY0VoNUhZY0FuYUFZWGlpelFRQlFpXzBZQk1CaHNLR2wzQQ?oc=5)
+
+---
+
+### [Johann Lafer: Trotz Krebs will er Kindern keine Schulden vererben](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV0tCSVdDMlp2NGI1T0M0RndLbGhFRElvejZVZGNIbnh1aWxOd1JULVpZSEFDd0MtZHVlRkhJZ2dBTG5GOENrSndfNHZpNTU4bERDLVhMR2JYV2NFRFkwVVpuOXZET0FLdHpqYUlZMDZMcXIycFFocEpxa0YzdDV4cnNOQTVOZDNCZl9vVjVVNElZQ2pWWlFhVDhMWWRXVC1GT2JJZ2dLazNXajVIRUkwVnMxYU1Zakc2aVF4OF82Qjk2Y05UdDlSRTNzekQ3ME9fTVR2Mw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV0tCSVdDMlp2NGI1T0M0RndLbGhFRElvejZVZGNIbnh1aWxOd1JULVpZSEFDd0MtZHVlRkhJZ2dBTG5GOENrSndfNHZpNTU4bERDLVhMR2JYV2NFRFkwVVpuOXZET0FLdHpqYUlZMDZMcXIycFFocEpxa0YzdDV4cnNOQTVOZDNCZl9vVjVVNElZQ2pWWlFhVDhMWWRXVC1GT2JJZ2dLazNXajVIRUkwVnMxYU1Zakc2aVF4OF82Qjk2Y05UdDlSRTNzekQ3ME9fTVR2Mw?oc=5)
+
+---
+
+### [Krebs in Vetschau: So geht eine Frau mit der Krankheit um - Lausitzer Rundschau](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTZFRnlYbDFZT0NFczlXczNkUHg5RVlYR1R4Rk8zNVJSNVVrcnpZT2xPMnJxemoxdE5ZOTdmTGQwYlM0amloSG1wU1dnYjYxU1R1NndBUGF4VHl3OEhOdGNHS1JaekxER0R2Y0M0MWcwU1c3U1QxRHRPMUFoWDBqd1RhZlF1LWJ3LVA3b3lSU05BWmlLSmF2eFN6dEpvT21nREN6cnczUUl3ZzIwRE80VU5pMUU3UQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Lausitzer Rundschau](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTZFRnlYbDFZT0NFczlXczNkUHg5RVlYR1R4Rk8zNVJSNVVrcnpZT2xPMnJxemoxdE5ZOTdmTGQwYlM0amloSG1wU1dnYjYxU1R1NndBUGF4VHl3OEhOdGNHS1JaekxER0R2Y0M0MWcwU1c3U1QxRHRPMUFoWDBqd1RhZlF1LWJ3LVA3b3lSU05BWmlLSmF2eFN6dEpvT21nREN6cnczUUl3ZzIwRE80VU5pMUU3UQ?oc=5)
+
+---
+
 ### [Mann entdeckt Krebs anhand eines schwarzen Flecks an seinem Zeh](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5)
 
 2026-12-26 <span class="news-indication-tag">Krebs</span>
@@ -448,96 +538,6 @@ Quelle: [Blick](https://news.google.com/rss/articles/CBMihAFBVV95cUxObzhidjNDajN
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [RTL.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLUJoT1ZRTWxlYkozTHBYZGNHTVQ3aVh2TVpIaEQtV1lUdU5jSU5rcThtcVJJR0Q0ZHQ3QW03dm81U1JkYm53LThPUEtYV0VQQ0U3Rk9sVFN1N2dMYVFDREVrZER2RFNuS212REpfVHFpUmZpckpkbjIySDVMTEtqZmRobkNvX3lVdl92cUN3aGw4ZGdKYjNmaUx6bEVPLTl4YnI?oc=5)
-
----
-
-### [Johann Lafer „nur bedingt heilbar“: Star-Koch gibt Gesundheitsupdate – „Mit dem Krebs sterben“](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
-
-2026-12-19 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
-
----
-
-### [Auf einmal war da ein Tumor: Diese Frau lebt mit einer extrem seltenen Krebserkrankung - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
-
-2026-12-19 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa3pEN1VFejVGVTRDYkk5em82UUJtTnhFQ3VYOUNOeVRaOEFTWFBQTnFqOG5aZDRXd2NxVmdtdURvbTljRGN0VnpNU2J6NjhXSG8xdENqV09Qb0xMaW9PRm8zaFlKdi1OaDgwQi1KU3NVYkg3blFFU1phazkya2VJMUxfSVdpaXd6LUZLMnhVbGEwS29hQ2xVakIxYXpyZzhvWkptUXFvTmRKSU9Va3dkV213YnBOQU9yMUZFcVVzOE9wbDVvaURtR0JGMUNNcWVidHBv?oc=5)
-
----
-
-### [Etavopivat - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
-
----
-
-### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
-
----
-
-### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1FaZlZsUW5OTHBIZXEyR3hZeHotWHBVWVNYUDQ1Sm9LR0FzeVJ0TTVqbTgtOHpYbzNlbVhCbDRHWVZuRzdFelQ2XzVSUXExWG9oUUNlbG5RUW5CWDQ2Vzc3Z2hJVW8ydUN0QUk2akJfWXRSWU9aYVVjLUU1cmhpWkh3T3ZYMzF3cnk0dml4eGw3cTN1TVJtQjZGZk9rbEJHOWpCWmpuTERuRGwxRmMtY1pOZFdoZmxuQjRxOF9H?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [TAG24](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1FaZlZsUW5OTHBIZXEyR3hZeHotWHBVWVNYUDQ1Sm9LR0FzeVJ0TTVqbTgtOHpYbzNlbVhCbDRHWVZuRzdFelQ2XzVSUXExWG9oUUNlbG5RUW5CWDQ2Vzc3Z2hJVW8ydUN0QUk2akJfWXRSWU9aYVVjLUU1cmhpWkh3T3ZYMzF3cnk0dml4eGw3cTN1TVJtQjZGZk9rbEJHOWpCWmpuTERuRGwxRmMtY1pOZFdoZmxuQjRxOF9H?oc=5)
-
----
-
-### [Sarah Engels sagt Auftritt ab: Angst vor Tumor - Sängerin plötzlich im Krankenhaus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON0prRXdGV1hWWHNjbDN0VEJHQWVQbjhjWm1KRzBRVlJob1VTMms2Sm1mdnFCODI0anE3aEt2TzBHWEdUcWQ5bTZNWWFnT2ticEE3cURMeGY4ZmpiRkJuU0NqWks0NG5MLVhVUjRYSXZfNmN0M0Q5Q2lKR2gyQ1BYR0xhMjAwemYwRjZqMi0ySi1rd2ZQMFB3X2k0WDdWUEJrX1dFTUowVGctMkVTTTVIbF9Na0JjUV9ORl9tTHhVZm5RRE1iNmJHVk5lVXNfRm9BLUJIUzB5VjVfRFc0Y3VSRk9oSENhY01tZjJrRlJnNEhhd3hxWXN3S2xVMWEtcm8?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [News.de](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON0prRXdGV1hWWHNjbDN0VEJHQWVQbjhjWm1KRzBRVlJob1VTMms2Sm1mdnFCODI0anE3aEt2TzBHWEdUcWQ5bTZNWWFnT2ticEE3cURMeGY4ZmpiRkJuU0NqWks0NG5MLVhVUjRYSXZfNmN0M0Q5Q2lKR2gyQ1BYR0xhMjAwemYwRjZqMi0ySi1rd2ZQMFB3X2k0WDdWUEJrX1dFTUowVGctMkVTTTVIbF9Na0JjUV9ORl9tTHhVZm5RRE1iNmJHVk5lVXNfRm9BLUJIUzB5VjVfRFc0Y3VSRk9oSENhY01tZjJrRlJnNEhhd3hxWXN3S2xVMWEtcm8?oc=5)
-
----
-
-### [Torsten Sträter über Krebserkrankung: "Deine Wünsche werden kleiner, wenn du schlimm Krebs hast"](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEFNVHY3MVFEQmpOWDliN1VoRWRLemhIdmxXdU14dDNxNEowZmVLLXBVeHdueFRZMEQwODdzS3pXMVBsWEpPNEZtMjZXUW9SdWhaSUFwdjlnbTRwZnZZazhmaHV2M0FYZC1OX1RUSGppLS1aVFZCX0JjeUZBV2tDMnc2TGh5Zm50LWNOc1hmNlJJYUVyNXBXell4bFIzZTB4VWRzdkEtRW1WbnBJajJyeWJRWXpDUGMzVlE?oc=5)
-
----
-
-### [Aplastische Anämie bei CAYAs: alloSCT vs. Immunsuppression - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1lnMG1KSE53Ylp5ZnNkTnV4TVpxRWVvUnBFYWtYRFVieElJOXpaNVF5VkZIeUZNMEVRVTJpNG9LQXB3cXJVUjBLajlPcURWQS1ZUFlHcnVQVUVFcDNWbEh0N2ZtSXZyU3ljTnlaSENLa2hOVXZjT3JsZExuN1MyVERCRHczOFpPMXF2ODZxM1JDYUpudklHcDFvOGZhMHAwUkxBTWx6d21VN3REcHFwRFR6cHNvaGR3d3RIaC1XOHVZN1diMGpkbA?oc=5)
-
----
-
-### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
 
 ---
 

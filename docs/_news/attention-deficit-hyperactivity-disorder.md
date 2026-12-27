@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 50 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 49 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>49 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (50)
+## Verwandte Nachrichten (49)
 
 ### [Ihr Sohn hat Asperger und ADHS: Wie eine Mutter aus Pankow für ihr Kind kämpft - Berliner Morgenpost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDJtVHhjRnBvUUdWUl9xa0dNM0diMkhZU1pyMHNVaGhOQkp4OGhoWGoxaEtBNnRBUGs1RC1rSGJVX3gzUjY2ZzI4SmIzSkVHWXJiSVVtVHNLV0c3UWwzRWtQRW90X19wd0pZYjRkRVVYS0dfWDVNOWh6YkNISFFsR2NyTEhBblZNRkUxaVozNzhNUVF3d1Q5cmpVTU95SWR1VFJTcFNIUm5LYUx1MGF2MmFXTGNGQm5uVWQ5ZmNfT3JFbkJFQmVnLQ?oc=5)
 
@@ -426,14 +426,6 @@ Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSk
 2026-11-28
 
 Quelle: [WP | Westfalenpost](https://news.google.com/rss/articles/CBMizwFBVV95cUxQRjcxNUg3QVFJckJraUdVMzhBUnRaMXR2N2FmbFBlOTZ4Y0ttYUxnaVEyT1RELW9SOUt1ZmNmWE5DcmtsMmJEMVNteExzR0ZzS0xPakFtUGd4ZDd5MENuS3FjdlZpMlNRMEtWVTRscVNvanZOcnJnd05RTkd0NnJ5ZkkxMEI5MmJiUWFrRUEzbF9TNTVEazFzNmtwNmJnYW5QSWk1eG5IWC14ZXRfc3JOQUQ3dF9iYlZiLW0wUTRfenlpYndmVWtVMVJROUhnckE?oc=5)
-
----
-
-### [Bundesrat will bessere ADHS-Versorgung – reichen die Vorschläge?](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHdzbFhlcGtnTFJsMWtiS09mUVZPYVZCSTB5a3ZXaF9aVklSUkRPbXB2ZGxMTFRkWGVlYUxkTWR5Z0hTOTdKbUF0b2VjaXBDb29KNzNtdkZMcGVTM2tyY3lXQ2QwdExUYXhVNEdTay16aW1mM0R5ZlRwVWdfUzFQTFd3eGF3MFN5cXB2OGppbVBoNDI1eXpvbTJVdzVZMFJxSEUxcU44Sl9mTVdBVDVwQmh5aUpfWmxjRHpreVBn?oc=5)
-
-2026-11-27
-
-Quelle: [SRF](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHdzbFhlcGtnTFJsMWtiS09mUVZPYVZCSTB5a3ZXaF9aVklSUkRPbXB2ZGxMTFRkWGVlYUxkTWR5Z0hTOTdKbUF0b2VjaXBDb29KNzNtdkZMcGVTM2tyY3lXQ2QwdExUYXhVNEdTay16aW1mM0R5ZlRwVWdfUzFQTFd3eGF3MFN5cXB2OGppbVBoNDI1eXpvbTJVdzVZMFJxSEUxcU44Sl9mTVdBVDVwQmh5aUpfWmxjRHpreVBn?oc=5)
 
 ---
 
