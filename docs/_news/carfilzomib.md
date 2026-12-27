@@ -49,6 +49,26 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0
 
 ---
 
+### [Neuer Krebs-Rückschlag bei Patrice Aminati (31)](https://news.google.com/rss/articles/CBMiowFBVV95cUxNajhmbHp3S3NBY3JCU1ZzX2ZUOEZkZkE4NnBjWFpCMmFPMFB2c2Zpb3hDRlN2MHFWSHkxWHUyZlU1eXlFVTh6ZDY1Z2dFa0YyZkRpTUNFUWhDTXZOc3pHbjkwVDd0S1RpaWdrLS16Ml9fZHJKemVVZmFPb244dVMtNG1qQV9QeDNWR0tHT2pBTXBCNkllNkp4QUxmUjl0eVBhWG9z?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Blick](https://news.google.com/rss/articles/CBMiowFBVV95cUxNajhmbHp3S3NBY3JCU1ZzX2ZUOEZkZkE4NnBjWFpCMmFPMFB2c2Zpb3hDRlN2MHFWSHkxWHUyZlU1eXlFVTh6ZDY1Z2dFa0YyZkRpTUNFUWhDTXZOc3pHbjkwVDd0S1RpaWdrLS16Ml9fZHJKemVVZmFPb244dVMtNG1qQV9QeDNWR0tHT2pBTXBCNkllNkp4QUxmUjl0eVBhWG9z?oc=5)
+
+---
+
+### ["Wenige Asse im Ärmel": Dresdnerin Patrice Aminati muss neuen Krebs-Rückschlag verkraften - t-online](https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tmaHV2bU5PZ2gzWDNlRGJiY29kMDRHbFF6SDM3anM0cV9TMzI3ZnJKN2kxajJ3Sll5SzdMR0tUcnJMZG5UMmZfWmpKeEQxdm05LTlKdTlrazZGNGJQMDRwbXE1S0poRkQzU2VtMC1KWEpCcnJ2MlNRY1N2ZmhJanRkMlpxREZ5NGNKU0xoOVpZMEQ5NXdtU0V0WlBUN0ZEZnVYdUt2MmhYQnowX3kxTUM2akplUG1VWktLTm5vaUZ1QmI1Q1E2dzJSNUw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [t-online – Dresden](https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tmaHV2bU5PZ2gzWDNlRGJiY29kMDRHbFF6SDM3anM0cV9TMzI3ZnJKN2kxajJ3Sll5SzdMR0tUcnJMZG5UMmZfWmpKeEQxdm05LTlKdTlrazZGNGJQMDRwbXE1S0poRkQzU2VtMC1KWEpCcnJ2MlNRY1N2ZmhJanRkMlpxREZ5NGNKU0xoOVpZMEQ5NXdtU0V0WlBUN0ZEZnVYdUt2MmhYQnowX3kxTUM2akplUG1VWktLTm5vaUZ1QmI1Q1E2dzJSNUw?oc=5)
+
+---
+
 ### [FDA gewährt personalisiertem Melanom-Impfstoff Prioritätsprüfung - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhGby1QajdhdU02STZLSGRidzVRYngwcEdNZEpYZG9pSjRsd1pGOUhuelVORkg1M1JvaW1jUHJwZTVmcmlCRXNxQXhQUE9jMVNmWmtTYXFoQWJvb2t6LUc2WHFHdTVQeHVVTjk5WWRXcWt5R05TenBDbEZvUnhqR2pYY1NuTDZVR25qQVhDVU1EUEF3cmFHZkJiSWZqalQ3VGRBbTNzcGdnVlR2TXBoWmVxTGZKU043?oc=5)
 
 2026-12-24 <span class="news-indication-tag">melanoma</span>
@@ -516,26 +536,6 @@ Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi0wFBVV9
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qbW96cDZFYkdZTGNWRFZCaVNnVVVlSVdhOTQ4R3h5YkFrM2lLdlpOT0ZRMllfcG1QOGZHeG9BM1RTRk1VcXFCd2lBZG94Zw?oc=5)
-
----
-
-### [Neue Hoffnung für Patienten? Krebsimpfstoff wirkt laut Studie offenbar auch jenseits von Melanom - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Melanom</span>
-
-<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFZ4bVRvc3lESFI5YUg3RXhUMUhGM3I5UE9JZkEtXzl6WUhCNElhTzVPaWZZa1ZDRnZQT0dNSjVIYkZqZEZ3V21KV2ctZWZ0bzhXdnhDeDFyVVJIa1ByemprNnR1MnV4SlVSSjVxUk1fajBtbXZpWHhlaHlLNWkxWGNQYW9SN2I5OVNWQ0ZJOFEzT0dUOHhVb3U5M09OQV84VFR3TURBQzJPUTZMa2c?oc=5)
-
----
-
-### [„Wurde oft verbrannt“ - Vonn nach Krebs-OP: Warum sie ein Comeback anpeilt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
 
 ---
 

@@ -49,6 +49,26 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0
 
 ---
 
+### [Neuer Krebs-Rückschlag bei Patrice Aminati (31)](https://news.google.com/rss/articles/CBMiowFBVV95cUxNajhmbHp3S3NBY3JCU1ZzX2ZUOEZkZkE4NnBjWFpCMmFPMFB2c2Zpb3hDRlN2MHFWSHkxWHUyZlU1eXlFVTh6ZDY1Z2dFa0YyZkRpTUNFUWhDTXZOc3pHbjkwVDd0S1RpaWdrLS16Ml9fZHJKemVVZmFPb244dVMtNG1qQV9QeDNWR0tHT2pBTXBCNkllNkp4QUxmUjl0eVBhWG9z?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Blick](https://news.google.com/rss/articles/CBMiowFBVV95cUxNajhmbHp3S3NBY3JCU1ZzX2ZUOEZkZkE4NnBjWFpCMmFPMFB2c2Zpb3hDRlN2MHFWSHkxWHUyZlU1eXlFVTh6ZDY1Z2dFa0YyZkRpTUNFUWhDTXZOc3pHbjkwVDd0S1RpaWdrLS16Ml9fZHJKemVVZmFPb244dVMtNG1qQV9QeDNWR0tHT2pBTXBCNkllNkp4QUxmUjl0eVBhWG9z?oc=5)
+
+---
+
+### ["Wenige Asse im Ärmel": Dresdnerin Patrice Aminati muss neuen Krebs-Rückschlag verkraften - t-online](https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tmaHV2bU5PZ2gzWDNlRGJiY29kMDRHbFF6SDM3anM0cV9TMzI3ZnJKN2kxajJ3Sll5SzdMR0tUcnJMZG5UMmZfWmpKeEQxdm05LTlKdTlrazZGNGJQMDRwbXE1S0poRkQzU2VtMC1KWEpCcnJ2MlNRY1N2ZmhJanRkMlpxREZ5NGNKU0xoOVpZMEQ5NXdtU0V0WlBUN0ZEZnVYdUt2MmhYQnowX3kxTUM2akplUG1VWktLTm5vaUZ1QmI1Q1E2dzJSNUw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [t-online – Dresden](https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tmaHV2bU5PZ2gzWDNlRGJiY29kMDRHbFF6SDM3anM0cV9TMzI3ZnJKN2kxajJ3Sll5SzdMR0tUcnJMZG5UMmZfWmpKeEQxdm05LTlKdTlrazZGNGJQMDRwbXE1S0poRkQzU2VtMC1KWEpCcnJ2MlNRY1N2ZmhJanRkMlpxREZ5NGNKU0xoOVpZMEQ5NXdtU0V0WlBUN0ZEZnVYdUt2MmhYQnowX3kxTUM2akplUG1VWktLTm5vaUZ1QmI1Q1E2dzJSNUw?oc=5)
+
+---
+
 ### [Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">Krebs</span>
@@ -516,26 +536,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiyAFBVV95cUx
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
-
----
-
-### [Nanobiotix aktualisiert Zeitpläne für Onkologie-Studien zu JNJ-1900 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEJZS1YzQmJiSUg2QVdaN1FHb245SDF4SzdmbEZvZk5aeEV1eDFmMlEzOUsyaDN1TnJUXzZsdXpuYnU3RVNMejBOZFliaW5BNTVwZG5PQ0tiQVA5dzBYd19JNVFrZmtoY3U1TXFrWnBqUlJjc3FjejF0QU8zUTN1X1ZqMjNwdzZ0eGppdmN4TllaV2xTeW44Y0phOF9KZTk5MV9BRnNhXzJHMnJkMTFhNU01dTJOempzRy16OEtB?oc=5)
-
----
-
-### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [HNA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
 
 ---
 
