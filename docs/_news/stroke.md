@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schlaganfall (stroke)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schlaganfall (stroke). 41 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schlaganfall (stroke). 43 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/stroke/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Schlaganfall (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schlaganfall (stroke)?">
-<strong>Schlaganfall (stroke)</strong> hat derzeit <strong>41 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Schlaganfall (stroke)</strong> hat derzeit <strong>43 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schlaganfall“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (41)
+## Verwandte Nachrichten (43)
+
+### [Wissenschaftlicher Workshop „Das Land der blühenden Steine“ zur Diagnose und Behandlung von zerebrovaskulären Erkrankungen und Schlaganfall.](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaXdNSzB0bm85VkxTVGF6b05HWHdRR2dyajhPdmZjay1ObnRTX0I1aHVRVlAzbXNsbHpWQmp1clhXTjhtMzFEMGpxbTdXMTdxaEVnLTJoRU56bVdHZllfbXA5MjFHdVBocHAyNVU1VjF0dnNzVTY5aTVSdE1lVkpjRzFOUi1mblBoejRTYlZSNmo1S3B6ZjdjNkthZzhPNkFZT3hnQlBJSGljRkk5ejVYdnVn?oc=5)
+
+2026-12-26
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaXdNSzB0bm85VkxTVGF6b05HWHdRR2dyajhPdmZjay1ObnRTX0I1aHVRVlAzbXNsbHpWQmp1clhXTjhtMzFEMGpxbTdXMTdxaEVnLTJoRU56bVdHZllfbXA5MjFHdVBocHAyNVU1VjF0dnNzVTY5aTVSdE1lVkpjRzFOUi1mblBoejRTYlZSNmo1S3B6ZjdjNkthZzhPNkFZT3hnQlBJSGljRkk5ejVYdnVn?oc=5)
+
+---
+
+### [Gesichtslähmung bei Kälte: Ein Symptom, das leicht mit einem Schlaganfall verwechselt werden kann.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnUydFM2Z0RtaG0zTHB2SFdZR0lNWXhEOGc4UHdZOGxXdmYwZWFWN3FFazZtLXUzMmdmTUVlSENONWZ6ZDBwNENReGNCdWJEU2Z3VnpGVi0yMlpTbEZnMWhZRjZkVENmNTBscTFIYVRDNU00NjdKY2VYSGRZX3J2SkgySm1iczFz?oc=5)
+
+2026-12-25
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnUydFM2Z0RtaG0zTHB2SFdZR0lNWXhEOGc4UHdZOGxXdmYwZWFWN3FFazZtLXUzMmdmTUVlSENONWZ6ZDBwNENReGNCdWJEU2Z3VnpGVi0yMlpTbEZnMWhZRjZkVENmNTBscTFIYVRDNU00NjdKY2VYSGRZX3J2SkgySm1iczFz?oc=5)
+
+---
 
 ### [Schlaganfall bei Geburt: Was Vonn von ihrer Mutter lernte](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDV5eUNONFdwdUdUMWZHWTJkeEQwT0x0TlE0SDV6NDlWUWlHeU5zWXFuWF9LS3hKZlk0LV9RczJNVTQ3WGFXWldGV2hUNjNjMG8waE1iZm1LcHd2ZldWcXEwNWtVdmpFX2NNRTFmMUhydFVHZG1FbWlyMU9lVm12a25sTWx4cHl1STJmU0F2UVNWdS1qc3F3OVhIeDJvaTVyUDRWRmV1cDQzYmFXQm1HRQ?oc=5)
 

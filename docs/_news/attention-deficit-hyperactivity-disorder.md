@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 46 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 50 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>46 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,45 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (46)
+## Verwandte Nachrichten (50)
+
+### [Ihr Sohn hat Asperger und ADHS: Wie eine Mutter aus Pankow für ihr Kind kämpft - Berliner Morgenpost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDJtVHhjRnBvUUdWUl9xa0dNM0diMkhZU1pyMHNVaGhOQkp4OGhoWGoxaEtBNnRBUGs1RC1rSGJVX3gzUjY2ZzI4SmIzSkVHWXJiSVVtVHNLV0c3UWwzRWtQRW90X19wd0pZYjRkRVVYS0dfWDVNOWh6YkNISFFsR2NyTEhBblZNRkUxaVozNzhNUVF3d1Q5cmpVTU95SWR1VFJTcFNIUm5LYUx1MGF2MmFXTGNGQm5uVWQ5ZmNfT3JFbkJFQmVnLQ?oc=5)
+
+2026-12-26
+
+Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDJtVHhjRnBvUUdWUl9xa0dNM0diMkhZU1pyMHNVaGhOQkp4OGhoWGoxaEtBNnRBUGs1RC1rSGJVX3gzUjY2ZzI4SmIzSkVHWXJiSVVtVHNLV0c3UWwzRWtQRW90X19wd0pZYjRkRVVYS0dfWDVNOWh6YkNISFFsR2NyTEhBblZNRkUxaVozNzhNUVF3d1Q5cmpVTU95SWR1VFJTcFNIUm5LYUx1MGF2MmFXTGNGQm5uVWQ5ZmNfT3JFbkJFQmVnLQ?oc=5)
+
+---
+
+### [Eva Istas erfuhr erst als Erwachsene, dass sie Autistin ist und ADHS hat - Aachener Zeitung](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbkdnWTlnd1UzY21vY0dBcEttV1ZPLVVWT3d4bkp6RkVKTE5LWU4zWi1lYUhKMTZaMVB3TzhJY3FjVF9NWVlDWE9EZVFPR3FfekFZVGdEQy1FSDBOdzdEcHduOXdXYmFuYVRaZENSYzB4ZnZpa2R6NnFZUlR5RDJoRThTamxKVldBd19SUEFURlhNZ0p3a3ZyOHNfb2RVcmtWM1VNdnhjd1NwYXE5dEQxNmQzXzhXX09yNEd2Z2RvNEV6R2JYZkZCN0RtMU9QMEpJanExUlhzcVR4TjdYakphdVJB?oc=5)
+
+2026-12-26
+
+Quelle: [Aachener Zeitung](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbkdnWTlnd1UzY21vY0dBcEttV1ZPLVVWT3d4bkp6RkVKTE5LWU4zWi1lYUhKMTZaMVB3TzhJY3FjVF9NWVlDWE9EZVFPR3FfekFZVGdEQy1FSDBOdzdEcHduOXdXYmFuYVRaZENSYzB4ZnZpa2R6NnFZUlR5RDJoRThTamxKVldBd19SUEFURlhNZ0p3a3ZyOHNfb2RVcmtWM1VNdnhjd1NwYXE5dEQxNmQzXzhXX09yNEd2Z2RvNEV6R2JYZkZCN0RtMU9QMEpJanExUlhzcVR4TjdYakphdVJB?oc=5)
+
+---
 
 ### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
 
 2026-12-25
 
 Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
+
+---
+
+### [Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5)
+
+2026-12-25
+
+Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5)
+
+---
+
+### [Warum Menschen mit ADHS anders lieben](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5)
+
+2026-12-24
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5)
 
 ---
 

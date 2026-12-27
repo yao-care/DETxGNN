@@ -1,382 +1,486 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-26T20:25:00.725394+00:00",
-  "count": 24,
+  "fetched_at": "2026-12-26T23:59:44.137226+00:00",
+  "count": 32,
   "queries": [
-    "Varikose",
-    "Varizen",
-    "Varizenblutung",
-    "Venookklusive Lebererkrankung",
-    "Ventrikelseptumaneurysma",
-    "Ventrikelseptumdefekt",
-    "Vibrio-Infektion",
-    "Vibrionen-Infektion",
-    "Villöses Adenom des Zäkums",
-    "Viszerale Kalziphylaxie",
-    "Vitamin-D-Defizit",
-    "Vitamin-D-Mangel",
-    "Vitamin-D-Unterversorgung",
-    "Vitamin-K-Mangelblutung",
-    "Vitaminmangel",
-    "Vitaminüberdosierung",
-    "Vulvovaginale Candidose",
-    "Vulväre invertierte follikuläre Keratose",
-    "WHIM-Syndrom",
-    "Wangenbrand",
-    "Weichteilrheuma",
-    "Weitwinkelglaukom",
-    "Weißfingerkrankheit",
-    "Wernicke-Korsakow-Syndrom",
-    "Wiesengräserdermatitis",
-    "Wildervanck-Syndrom",
-    "Willis-Ekbom-Krankheit",
-    "Winkelblockglaukom",
-    "Wurmfortsatzentzündung",
-    "X-chromosomal rezessive Ichthyose",
-    "X-chromosomale Ichthyose ohne Steroidsulfatase-Mangel",
-    "Zoster ophthalmicus",
-    "Zungenbrennen",
-    "Zwangserkrankung",
-    "Zwangsstörung",
-    "Zyklische Hämatopoese",
-    "Zystinose",
-    "Zystische Neoplasie",
-    "Zystitis",
-    "Zytomegalie",
-    "Zäkum-Zottenadenom",
-    "acne",
-    "adenosquamösem Gallenblasenkarzinom",
-    "akute hepatische Porphyrie",
-    "akute monozytäre Leukämie",
-    "allergischer Schock",
-    "amyloidosis",
-    "anaphylaktischer Schock",
-    "angeborenes Ektropium",
-    "angeborenes Entropium",
-    "aregenerative Anämie",
-    "atopische Keratokonjunktivitis",
-    "atopischem Ekzem",
-    "autoimmuner Oophoritis",
-    "axiale Spondyloarthritis",
-    "axiale spondylometaphysäre Dysplasie",
-    "bakterielle Meningitis",
-    "berufsbedingtes Ekzem",
-    "bilaterale parasagittale parieto-okzipitale Polymikrogyrie",
-    "biphasisches Pleuramesotheliom"
+    "trockene Augen",
+    "umschriebene Entwicklungsstörung",
+    "unklassifiziertem myelodysplastischem Syndrom",
+    "urinary tract infection",
+    "urogenitale Schistosomiasis",
+    "vasospastische Angina",
+    "venöse Thromboembolie",
+    "virale Meningitis",
+    "vulvar melanoma",
+    "xanthogranulomatöse Pyelonephritis",
+    "xanthomatosis",
+    "zentronukleäre Myopathie",
+    "zerebrales Aneurysma",
+    "zerebrovaskuläre Erkrankung",
+    "zirrhotische Kardiomyopathie",
+    "zyklische Neutropenie",
+    "zystische Echinokokkose",
+    "Ösophagus-Candidose",
+    "Ösophaguserkrankung",
+    "Ösophagusulkus",
+    "Ösophagusvarizen mit Blutung",
+    "Ösophagusvarizenblutung",
+    "Übergangszellkarzinom",
+    "β-Ketothiolase-Mangel",
+    "16p11.2-Deletion",
+    "16p11.2-Mikrodeletionssyndrom",
+    "ADA-Mangel",
+    "ADA-SCID",
+    "ADHS",
+    "AL-Amyloidose",
+    "ALCAPA",
+    "Aarskog-Scott-Syndrom",
+    "Aarskog-Syndrom",
+    "Abdominalschwangerschaft",
+    "Acne keloidalis nuchae",
+    "Acne vulgaris",
+    "Adenokarzinom des Dickdarms",
+    "Adenoma malignum",
+    "Adenomatoider Tumor der Pleura",
+    "Adenosarkom",
+    "Adulte Polyglucosan-Körper-Krankheit",
+    "Aggressive systemische Mastozytose",
+    "Agoraphobie",
+    "Akne",
+    "Aknekeloid",
+    "Akromesomele Dysplasie Typ Campailla-Martinelli",
+    "Akute intermittierende Porphyrie",
+    "Akute lymphatische Leukämie",
+    "Akute weibliche Beckenperitonitis",
+    "Akutes Cor pulmonale",
+    "Alkoholentzugsdelir",
+    "Allergische Urtikaria",
+    "Allergisches Asthma",
+    "Alopezie",
+    "Altersstar",
+    "Alterswarze",
+    "Alterswarzen",
+    "Ambras-Syndrom",
+    "Amenorrhoe",
+    "Amyotrophe Lateralsklerose"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "e26345f22e43",
-      "title": "Ich bin Vitamin-D-Experte – das braucht ihr täglich - Business Insider Deutschland",
-      "published": "2026-12-25T08:58:35+00:00",
-      "summary": "Ich bin Vitamin-D-Experte – das braucht ihr täglich&nbsp;&nbsp;Business Insider Deutschland",
+      "id": "79537c38bdd4",
+      "title": "Ärzte warnen vor einer Krankheit, die zu plötzlichen Gesichtsverformungen führt. - Vietnam.vn",
+      "published": "2026-12-26T00:23:02+00:00",
+      "summary": "Ärzte warnen vor einer Krankheit, die zu plötzlichen Gesichtsverformungen führt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Business Insider Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmdCUV9Mb1hsMVo2Y1VydWNlRmt2UHRWc1VKN054Y3JtSzRmVnNYRWVvcDZ5VVQxcjVuZ2pGOGhPQ3JNakx4V3VFc3doc1Q1cWxXZHVoN1RreDBsdWdYX0J6aTA4N0xQRmRYTWNvS2hsQ0ZJQWpwZ19xOEhfRUVENWZGbmRVV3VwMm9hRWJUOUVvR1dZU2hER05BeDdNODlDZVFBN1Y5SWl3blVBcng3akdsbXQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNTBZLTNfR3BsMnNwLTlZRnJVTDBFOU5ndzEyRzktZmxXSjlqanM3NENiZXh2YmRoY21vZWNUNEhlaDk2UnJuZUZkMERBTW91a0JuUERZNnEyR1NMWm5fSjRkYjZOYjI4QWlpRE9oQXJNV3o5YklXMVNubUx5cFIzdUY1emhZUQ?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "trockene Augen"
     },
     {
-      "id": "432e28c758c6",
-      "title": "Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind - SWR",
+      "id": "24b8981a3717",
+      "title": "Gesichtslähmung bei Kälte: Ein Symptom, das leicht mit einem Schlaganfall verwechselt werden kann. - Vietnam.vn",
+      "published": "2026-12-25T05:32:07+00:00",
+      "summary": "Gesichtslähmung bei Kälte: Ein Symptom, das leicht mit einem Schlaganfall verwechselt werden kann.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnUydFM2Z0RtaG0zTHB2SFdZR0lNWXhEOGc4UHdZOGxXdmYwZWFWN3FFazZtLXUzMmdmTUVlSENONWZ6ZDBwNENReGNCdWJEU2Z3VnpGVi0yMlpTbEZnMWhZRjZkVENmNTBscTFIYVRDNU00NjdKY2VYSGRZX3J2SkgySm1iczFz?oc=5"
+        }
+      ],
+      "query": "trockene Augen"
+    },
+    {
+      "id": "1a0052765287",
+      "title": "Nadella warnt: KI treibt Kosten für Cyberschutz in die Höhe - Reporteri.net",
+      "published": "2026-12-21T14:09:37+00:00",
+      "summary": "Nadella warnt: KI treibt Kosten für Cyberschutz in die Höhe&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeklwZWhfRFRmdXFxVy1NM0k5ZEdtbkFpZUI2azIwQUpRLTRzcmtMQ3VlbG5PUzJVNVFyLWZPQldmV0tSVm91TEJlaTNBMEJWX2xWRFVUTkIxdm84enlWZWxYdWdacy1heTlPVUlwbTRYUUwtRFQ3cjd6azJORjROQ0lPaw?oc=5"
+        }
+      ],
+      "query": "trockene Augen"
+    },
+    {
+      "id": "61c6f582e18b",
+      "title": "Prescribed relative loads influence performance and acute responses during a 5-min clean and jerk “As Much Load as Possible” workout in trained CrossFit athletes - Universität der Bundeswehr München",
+      "published": "2026-12-22T07:50:02+00:00",
+      "summary": "Prescribed relative loads influence performance and acute responses during a 5-min clean and jerk “As Much Load as Possible” workout in trained CrossFit athletes&nbsp;&nbsp;Universität der Bundeswehr München",
+      "sources": [
+        {
+          "name": "Universität der Bundeswehr München",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOWjhyQ0pKTFNiN09TM3dLYnNsb2NuS0dwbm04aVI5eXp2TVpid29TbXBPLVlHaGJ0dFpfb3AyY2NKOVkzNFlfNXhNcWZPYUY0NTJuanEwNWFPVHJacGI0R0NXQUMxbWR0SmNyd0tBbVlleGZydXVVcUpCaVRHR3BLUkR1aGdVX0l3Y2JPOWI3WWlCUE5QYzJNczBIUVRPeEtmbm1Mb25iTzV5dUpnSjRKamZjamIwU2pra2lhMzNIUUhnUEctOG9kbC1DbEo1bzNNQ3JNOHI2ZlFsZUp4UW42WHFZR2RKQl9GQ19ZQ1pneGJhUXpHZDBteTRFRkFFbW9FMktRdnpDY0RlbFJXeTl5NUNDdnFBcWRrWk1aU25QNzd2Y1BpU0tHY1BkVVBQV25IOHVwa0ZMN0NSdGVfU1BpcFNfT0o2a1UyRy0yYkNvX0U?oc=5"
+        }
+      ],
+      "query": "umschriebene Entwicklungsstörung"
+    },
+    {
+      "id": "ae6fabef55ff",
+      "title": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen - Augsburger Allgemeine",
+      "published": "2026-12-23T17:00:51+00:00",
+      "summary": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSTV6TXdOcWR0YW9RTVYxNDZCRlhTVm1VYURsTEJfVkxnYjFtWjdBY001NkVXeHc1TEJBNVVCNlphVVVCUHpPMDNPRTFNX2NlZHNIY2ktdlE0R2p3ZzdCWG5MZlBrSEQyazgwbkJaUVVla2RwdjZFdjltc0xzSVdNVWpoZ21HVHpaNm5FOEU2b05SYmZvd3BrWG51WHNvYThIUk9rc3JseWs5bExZRmdWLUtuZXN3bDBXRnh5Wm5KMlB6anlueHExYUZjZVRQWjdkSlVR?oc=5"
+        }
+      ],
+      "query": "venöse Thromboembolie"
+    },
+    {
+      "id": "bd937e4404e1",
+      "title": "Wissenschaftlicher Workshop „Das Land der blühenden Steine“ zur Diagnose und Behandlung von zerebrovaskulären Erkrankungen und Schlaganfall. - Vietnam.vn",
+      "published": "2026-12-26T12:43:39+00:00",
+      "summary": "Wissenschaftlicher Workshop „Das Land der blühenden Steine“ zur Diagnose und Behandlung von zerebrovaskulären Erkrankungen und Schlaganfall.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaXdNSzB0bm85VkxTVGF6b05HWHdRR2dyajhPdmZjay1ObnRTX0I1aHVRVlAzbXNsbHpWQmp1clhXTjhtMzFEMGpxbTdXMTdxaEVnLTJoRU56bVdHZllfbXA5MjFHdVBocHAyNVU1VjF0dnNzVTY5aTVSdE1lVkpjRzFOUi1mblBoejRTYlZSNmo1S3B6ZjdjNkthZzhPNkFZT3hnQlBJSGljRkk5ejVYdnVn?oc=5"
+        }
+      ],
+      "query": "zerebrovaskuläre Erkrankung"
+    },
+    {
+      "id": "bebfe44e6248",
+      "title": "Samstagskaffee mit ADHSSpektrum – Wenn das Funktionieren aufhört - Steady",
+      "published": "2026-12-26T16:47:25+00:00",
+      "summary": "Samstagskaffee mit ADHSSpektrum – Wenn das Funktionieren aufhört&nbsp;&nbsp;Steady",
+      "sources": [
+        {
+          "name": "Steady",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRTRJeGVndmdEbHZSMVhYNmh1a2hQTWs1eHVXV1ZLZzhGVUNrQmhiQ2RvR0dweVFmdy10M2hEYXljaVhRODlvT0swb2tEbUh2OXBzamZRTFZXUExzcWFKd3psNTBwM2IxTHZWUzdyQ2kxc1QtV0hkWjNKWE4tUmN3TU8tWXY?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "af90fa6749cf",
+      "title": "Ihr Sohn hat Asperger und ADHS: Wie eine Mutter aus Pankow für ihr Kind kämpft - Berliner Morgenpost",
+      "published": "2026-12-26T16:32:47+00:00",
+      "summary": "Ihr Sohn hat Asperger und ADHS: Wie eine Mutter aus Pankow für ihr Kind kämpft&nbsp;&nbsp;Berliner Morgenpost",
+      "sources": [
+        {
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDJtVHhjRnBvUUdWUl9xa0dNM0diMkhZU1pyMHNVaGhOQkp4OGhoWGoxaEtBNnRBUGs1RC1rSGJVX3gzUjY2ZzI4SmIzSkVHWXJiSVVtVHNLV0c3UWwzRWtQRW90X19wd0pZYjRkRVVYS0dfWDVNOWh6YkNISFFsR2NyTEhBblZNRkUxaVozNzhNUVF3d1Q5cmpVTU95SWR1VFJTcFNIUm5LYUx1MGF2MmFXTGNGQm5uVWQ5ZmNfT3JFbkJFQmVnLQ?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "1d1db2ac061e",
+      "title": "Eva Istas erfuhr erst als Erwachsene, dass sie Autistin ist und ADHS hat - Aachener Zeitung",
+      "published": "2026-12-26T14:00:00+00:00",
+      "summary": "Eva Istas erfuhr erst als Erwachsene, dass sie Autistin ist und ADHS hat&nbsp;&nbsp;Aachener Zeitung",
+      "sources": [
+        {
+          "name": "Aachener Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbkdnWTlnd1UzY21vY0dBcEttV1ZPLVVWT3d4bkp6RkVKTE5LWU4zWi1lYUhKMTZaMVB3TzhJY3FjVF9NWVlDWE9EZVFPR3FfekFZVGdEQy1FSDBOdzdEcHduOXdXYmFuYVRaZENSYzB4ZnZpa2R6NnFZUlR5RDJoRThTamxKVldBd19SUEFURlhNZ0p3a3ZyOHNfb2RVcmtWM1VNdnhjd1NwYXE5dEQxNmQzXzhXX09yNEd2Z2RvNEV6R2JYZkZCN0RtMU9QMEpJanExUlhzcVR4TjdYakphdVJB?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "e7f8eb230889",
+      "title": "Eine Diagnose, die alles verändert: Erst als Erwachsener muss er sich nicht mehr verstellen - Augsburger Allgemeine",
+      "published": "2026-12-26T05:15:13+00:00",
+      "summary": "Eine Diagnose, die alles verändert: Erst als Erwachsener muss er sich nicht mehr verstellen&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS0hpUG02QjdUWlJMNjVReEdQQ3lheGt3TDkxUlN3MU5zTS1IYXBEVWZ4am1WTHdGN1p3cTdHZTd4YjhXdjljeUhyU1B0UXFRUlhxTkNvU2Vvd3d5ZkwwdjNYOHlLNjlmeWNuRFZCRzhENDJBQ2pBYm96TWFDazM3bmlpbmlUdHpqdnk2eWU4ZU83ZXNha1VZbEJVWTROZm54eW84RFR4dC1HYndncmlMS2YzajRaaWZEUlVpUzJfdzQ4QjBORW84Rl9JeU1fZVBTd1JLa3dfRzM1UzdFR2gxVTVfbGU?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "b9388852e964",
+      "title": "Zwischen Reizüberflutung und Einsamkeit: Junge Bielefelderin fürchtet den Absturz - Neue Westfälische",
+      "published": "2026-12-26T04:00:00+00:00",
+      "summary": "Zwischen Reizüberflutung und Einsamkeit: Junge Bielefelderin fürchtet den Absturz&nbsp;&nbsp;Neue Westfälische",
+      "sources": [
+        {
+          "name": "Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXdUY0lVSFppNDBfY3hsUnF4c2NOaTdQWDBQeWdlWm5sSVF0Qi1DRl96T015enpwUm1yOWNoakphblNyRkdqbTVrTjdIaXBOT3VLdmpkc1R4ZDVrUHJ6OU1uZDY0TVBIS2Nzcy1qMHAweW0wZDhHTUo0MmMwamtMaXlrVVNlVG5iQm1oWGtGV2M5NXlDZjZDZGhlMzBJaU1aejJrZmlMOXljZHl2bXl5Q3BwQ2p4OVFfZVRZY0dYdk4tT1hvNDgxYklvWnNyVHVjOVE?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "6adb8602df1d",
+      "title": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“ - STERN.de",
+      "published": "2026-12-25T07:53:00+00:00",
+      "summary": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "2e2f35edb5c7",
+      "title": "Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen - EU-Schwerbehinderung",
+      "published": "2026-12-25T02:40:00+00:00",
+      "summary": "Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen&nbsp;&nbsp;EU-Schwerbehinderung",
+      "sources": [
+        {
+          "name": "EU-Schwerbehinderung",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "685068f5e289",
+      "title": "ADS: Warum Vergesslichkeit bei Erwachsenen kein böser Wille ist – und was ihr tun könnt - SWR",
       "published": "2026-12-24T23:00:00+00:00",
-      "summary": "Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind&nbsp;&nbsp;SWR",
+      "summary": "ADS: Warum Vergesslichkeit bei Erwachsenen kein böser Wille ist – und was ihr tun könnt&nbsp;&nbsp;SWR",
       "sources": [
         {
           "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0RKTUItdW1pMmt6cGRQMHFYX25TWTExZUdaRmVBbEJka1dtRnQ3M3c1ekFZS0Y2ZzBrb2tfY0NtRzJVbjVwSExPSVYzZ3FlZjdrbzVtckdfMXR0MmxjY1Y5TG9oRWpIdDZwcTFQSjMyS3dWbUxwZ0NBWFk4SkxLeVRaWWhFdWw2SmNaRG04RmsxUGxkMjBtZW9EUUJITGphdTctd3hfTmp5UE0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeUpkc2hMZndOLXBOZGptcVRRRTJqeG9BN2hVUzc5MkNCakpkU0dubmw4eU5odXBOajRGUEFOOEF0RXpCT0I1cG9BWmNZblRRM0NPWFhuaGFJbWd0MGM5aEppT0RMZU5qeEtpQXJvcnB1b1lISktXMUhRTDkxVmI1YlZ3YWpHRFVUWk5yTTlRSC0yQkViU3JsTUxjaTN4UjJzYjJ5bHFYbllkT3BqZl9CRnR4UXlCZE9SajhrMkJDZ3FXdEpVUkhUNWt0UXg1YkhUNHFRUk5FeV9GUXhX?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "ADHS"
     },
     {
-      "id": "7b217138f454",
-      "title": "In welchem ​​Zusammenhang steht Vitamin D mit der Überlebensrate von Krebspatienten? - Vietnam.vn",
-      "published": "2026-12-24T12:04:29+00:00",
-      "summary": "In welchem ​​Zusammenhang steht Vitamin D mit der Überlebensrate von Krebspatienten?&nbsp;&nbsp;Vietnam.vn",
+      "id": "2b722745320e",
+      "title": "Warum Menschen mit ADHS anders lieben - STERN.de",
+      "published": "2026-12-24T08:33:00+00:00",
+      "summary": "Warum Menschen mit ADHS anders lieben&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "3f7c947d4655",
+      "title": "Oldenburg: Extrem erniedrigende Taten – Vergewaltiger zu 13 Jahren Haft verurteilt - Spiegel",
+      "published": "2026-12-23T15:43:00+00:00",
+      "summary": "Oldenburg: Extrem erniedrigende Taten – Vergewaltiger zu 13 Jahren Haft verurteilt&nbsp;&nbsp;Spiegel",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNFZKb3JpY1RwWVMtM3BiYk9NMjk0aHRHcmxlVURSbkszMmx4VkFLMVJuU0hacUx1eVdkSkdtOGtqRHM0WkwyTnVpaF9vYWt5d1VnV09xNFdUNU1KQi1uNnk0V3pIaGxNUHBlQ3lOWHJUdTV2WlhzWk1iVlFmWnVjSkJMMGE5SHI0V25YclJabDhSM1hzYy15bEhqeE1MZE9qNU45b3BuZDRJZFZfclhjNVNld1gtU1Z4dkhPSmUtcXpqemFmRUFzOFNoNkVZWXFSVEg0UGpDWWlJckVxbFEwSk9XY24xQlFnb0dheVhR?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "7af3d2cacfb6",
+      "title": "Inkretinmimetika: Fachleute warnen vor Mangelernährung – News - Deutsches Ärzteblatt",
+      "published": "2026-12-22T11:23:03+00:00",
+      "summary": "Inkretinmimetika: Fachleute warnen vor Mangelernährung – News&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnVFNW5IMHJMN3lGX0JrZlN5Tk9zeFFDV2hDYk04cW95S2QxUDRGZHhPUkd4aG56Q1BqeDZ1enZhOHI1MnpvN2R0ek9YeXBNS1JyaXJPRTV4d0NJUnNqTldsYTlaUFJnMWUzUHVqNjdocnJWVlZtVkx0TDZVbWhMWXBlLVRsMk5lUk91NE51bjZaLVc3eFZlTTd1RS1ud3ByMVBvb1VTVUFpWm8xYldJZFNySDZsWVFrcjNaZ3RUSTh0dkdtV1R2TjlUVG0wcFRUWTRFb1Vn?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "878c96e138f2",
+      "title": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027! - soundchecker.koeln",
+      "published": "2026-12-21T18:13:23+00:00",
+      "summary": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!&nbsp;&nbsp;soundchecker.koeln",
+      "sources": [
+        {
+          "name": "soundchecker.koeln",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "e21d12f1a31b",
+      "title": "Test: Der beste Porenreiniger - FAZ",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Test: Der beste Porenreiniger&nbsp;&nbsp;FAZ",
+      "sources": [
+        {
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QdlJvaUNqWnJaVWNDUk5NUnlGVDRqcnI5ME5OeENJRnd6czRLc3VkYmZDaTJ2SDlxcHMxd1JCUjhieEhEcV9nRnhYZURZU254R2tCZ1lPOHVOUlhvdmVta19IZ2FrdmhXNWI0dU1R?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "9f6b2db5de1b",
+      "title": "Beste LED-Maske 2027: 5 Testsieger im Vergleich - Harper’s BAZAAR",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Beste LED-Maske 2027: 5 Testsieger im Vergleich&nbsp;&nbsp;Harper’s BAZAAR",
+      "sources": [
+        {
+          "name": "Harper’s BAZAAR",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UaUJZN05VVlR2UExSbnhYMmM0cURmWEFMU19aWFMyQjl4VGhxN08xX1pxUHhLajRoX0tselhpMklsSUgwWW1sNHJ6QU1GTHdKYkN2ZkdiMHpXWjlKX2ZmRGEtcnFwNWc?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "bc4898662564",
+      "title": "Ab 40: Japanerinnen schwören auf diese Pflegeprodukte für schöne Haut – ich habe sie getestet - CHIP",
+      "published": "2026-12-21T05:10:00+00:00",
+      "summary": "Ab 40: Japanerinnen schwören auf diese Pflegeprodukte für schöne Haut – ich habe sie getestet&nbsp;&nbsp;CHIP",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQa2NocTU3ZmRBMHEzekVicGI2OGljSFg3SWdwcExZWFh3cXZzVHJEVVU4eGE4NUFmM2p2WW1XQUo4NHVSY1ZNbUt5QjMzRUwzMXlWa1lDWkNNWENhS1ZkdzFSeHlyWVJsdER5ZXAyRFl6X3Exa3pLRkVZS01xSGVrclMxOHRWSXlOcUVTeF9wS1hJWWFNdERLVnoxWFVmd1F5LXc0eFE1MTNUbFRid2JmYWUwcXRzQ19aTXNzekttZl9ZdFF2S3h2RTBMNTJSVUpEanVONzg2X0tRSEdRTnFleE0xXzBSaFozb1MyTjNfd1lFcnlobzJpazZkV2Q1R0RKMEU1QUwwX185Zw?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "76b05815ee06",
+      "title": "Unbegründete Spekulationen über Hau Hoangs Krankheit, Dan Thy - Vietnam.vn",
+      "published": "2026-12-26T11:41:13+00:00",
+      "summary": "Unbegründete Spekulationen über Hau Hoangs Krankheit, Dan Thy&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGlKajhLZ0d1SUNMdmEzZWJGbGZFeGlUREdFU3hSVk04bEYzQnhxYm1sTlNRQ3VrR2R6dERjMFFKdEFlcGRwb2VBaFg5Y2Fvd1J2ckhfY2U4X2lySjZpcUJFSW8xY3ZTMGk3MVAzYXpZUW5STWR3M0FoclJoMG5fdVlKNjkyT3NqOUR3Vk5rYmxiYncxZmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeHd4dk9uVUlPNXQ3Y01JRm1UZjYzcGF3Ny1SZ3VsOW10cDNvSmhFYkhZaVA0VWdQbTc1RTBvVDJxN0MydXkyb2ppdG82czFodEMzSlRfZEJtNXcxVVdiX1dtVmpXeVlZVkVsZ1ZMZjU5VlRZWllwR0RKZDBVRzZOTDNBN0E?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Akute lymphatische Leukämie"
     },
     {
-      "id": "d7c8cca8bde0",
-      "title": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind - aponet.de",
-      "published": "2026-12-24T05:15:08+00:00",
-      "summary": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind&nbsp;&nbsp;aponet.de",
+      "id": "eae2b8878333",
+      "title": "Schockdiagnose in der Schwangerschaft: Chemotherapie mit Baby im Bauch - Kleine Zeitung",
+      "published": "2026-12-24T21:30:00+00:00",
+      "summary": "Schockdiagnose in der Schwangerschaft: Chemotherapie mit Baby im Bauch&nbsp;&nbsp;Kleine Zeitung",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVJUM3JCTFVUSWhFemZNOHJGcTl0TlpVRW9zejFQVkpFcV93RFRhYnZSQmN0TGVMNHhvd3pEQjFmUnFXMTdvc1hnblprTFdaRGFaaWhkZTZfd2tQdk1QNklNWTlKSW8tTUF0VEhnRkdYemlvanp4a2ZFY19wV2w4VFpYT2dNYldzeVZEV1YwZy1RemtCbnNxNzU3eW1HN0t2LVg1dTlGYw?oc=5"
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOVoyX3RQTFc1SVloMDUyazZWUDJzd1VKUFZiekpnR3BEX2NRcG9OS3IxV0dIc3lVbzVyMVQzeW9hRF9wTklwTzU5cEQzc2piUVZ5NVRlcG4xYzViLWRlQ2xSRkJSb2toWm82aTZqaGJOY2trTkliUWVwSDE4UGRGY1plaUM3Zlh0QnZEaXdEQmJ0dzhqTmU4RmpIa3pxa0ZTclV4anNqVW9IaldjUEhHbjV5ZFl4dw?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Akute lymphatische Leukämie"
     },
     {
-      "id": "eb5ec827bd9b",
-      "title": "Vitamin D und Calcium kombinieren? Mediziner rät dringend davon ab - Hamburger Abendblatt",
-      "published": "2026-12-22T07:24:00+00:00",
-      "summary": "Vitamin D und Calcium kombinieren? Mediziner rät dringend davon ab&nbsp;&nbsp;Hamburger Abendblatt",
+      "id": "b1669f298515",
+      "title": "Lilly (7) aus Dortmund kämpft sich zurück ins Leben: Auch die BVB-Profis helfen mit - Ruhr Nachrichten",
+      "published": "2026-12-23T23:37:52+00:00",
+      "summary": "Lilly (7) aus Dortmund kämpft sich zurück ins Leben: Auch die BVB-Profis helfen mit&nbsp;&nbsp;Ruhr Nachrichten",
       "sources": [
         {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHkxMV9faDhWWktvVXZHNmo1ODRtWXNEZnpjXzNFcXFZOHdQVnhaa3g1M0JWRlJIMFZQZjdvQ1IzMERFSXdWR2dVSkdGcnVIWllfeVFXNU9WMU5zVjRCRG9UbnQ5MXFtdHZKMzAwdEx1dU5YN3FwcmJCb3gwQ1c1cDc2dy1FbkExZGIzUFgtSmdJY0xMOUliNlhxSmJDUGprVlYyVzJPSTV1eGFuNnBMbWJrdWstTnBr?oc=5"
+          "name": "Ruhr Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVdwRU1XM0ZOckNFYlhzTHExUDZ5M2NCT2t0czYxSEUydEd2VzRqMm8wUXRsSUIwYnQ0d29icTZ4Tl84ZU8xY3d1cEtlckVYaDd6YnhzRDhqSVFjMEd3YVBZOE9ReE95NGQ3ZXhEUEprQ1lrTHZwODhjQWQzVlBiR2hGNmpXbWlDZHlLcnR4UGpGQTZCbTdyamkwWFJpb0d3ei1WakNyUkpzMHhWNlN2azNLUm9fbjBBN0VtZXBB?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Akute lymphatische Leukämie"
     },
     {
-      "id": "884720918dcc",
-      "title": "Vitamin-D-Tropfen bei Öko-Test: Zwei fallen durch – Das ist der Testsieger - Hamburger Abendblatt",
-      "published": "2026-12-21T08:12:00+00:00",
-      "summary": "Vitamin-D-Tropfen bei Öko-Test: Zwei fallen durch – Das ist der Testsieger&nbsp;&nbsp;Hamburger Abendblatt",
+      "id": "c4cd2b4a5530",
+      "title": "Allergien: Vorsicht bei unbewiesenen Methoden - PTA IN LOVE",
+      "published": "2026-12-25T12:04:39+00:00",
+      "summary": "Allergien: Vorsicht bei unbewiesenen Methoden&nbsp;&nbsp;PTA IN LOVE",
       "sources": [
         {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONGttekRkaDFZbkx6dE5DUUpiSm4tdzVkMzNjejlpWmtfR1hzaG94QWZJc25pc2hHNllhXy1BUmxpaElaRXdOUGlzT0dzZV9wN0J0Q0FQcDM4cUc0OGJBYnVodnR6VkpITFdma3VuRjZFQWtUaklYMjJjaXdrRmNaR1pYWVlvbEgzYTdrTEpMQUUwbGs?oc=5"
+          "name": "PTA IN LOVE",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGeFpmMElSVlMzN2R4Mm9QaE5FWmIxbG4wWkxhdDlTM0FxUTZwVGc4Z1NpZy10cXFOTTFlUFJjcWFlNDZWOURjY3F0TG03N1dMOGtKRjVoajFVcUFIOWFwSmw1YXpEd0thSTFXVzVqS2U3Sm9MX1hFWnFKMDE?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Allergisches Asthma"
     },
     {
-      "id": "32f16e0729f1",
-      "title": "Nährstoffe im Alter: Diese drei Präparate braucht laut Ärztin jeder ab 60 - Hamburger Abendblatt",
-      "published": "2026-12-21T07:27:00+00:00",
-      "summary": "Nährstoffe im Alter: Diese drei Präparate braucht laut Ärztin jeder ab 60&nbsp;&nbsp;Hamburger Abendblatt",
+      "id": "494762d0d69f",
+      "title": "Rückrufaktion bei Fressnapf: Vogelfutter kann allergische Reaktionen auslösen - Nordbayern",
+      "published": "2026-12-22T13:16:41+00:00",
+      "summary": "Rückrufaktion bei Fressnapf: Vogelfutter kann allergische Reaktionen auslösen&nbsp;&nbsp;Nordbayern",
       "sources": [
         {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV01IcGE2TXRRRVRQTFdJX2ZYSTF4ZE5FVVpWaXFNcjBVa1pkcl9zVnpkN3NuT3pkSjNZWTRhZkpCa2hUYjkwRHkyRWFQNDk0aXJUeUs4R1Zza09kVDF1MEFNWDdYSEc1clpidlh2dFY1OW9KWVBwSWg4dGFCMUNmci16QjQ4dkRBcjBNNFIyOS1LNGQtVmNYZjdiQzJteTMyVDZPb1N4QVh6RG1Ia3pQaDdPM0VzMWdzR3dYaVV4OHV2eXhFN19VNFdoQ1ZJNENFcHhvRjhB?oc=5"
+          "name": "Nordbayern",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFBkSEViQWsya2t2Q00yWnZTYlFNRDhhbU1sTkdsNnpBd205N3lsWEtaTW5HaGU1Q3JXZDgxMDNRajBCOGNaSGJyZ01kcWFUTUk3X0JoMWFKSlZkNXE1Q2tkZ1JWcFhNN0xRc0pKME9tbUVNRUJxb1p3cUljNjFnNkpaeTRyZ2R0cWh2aTV4Nm81ZjFOZzF2VjJocGp3YW9oRnN1eG9wVUxkRjlGbnRiV3JmeVV2Zw?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Allergisches Asthma"
     },
     {
-      "id": "aff4c84614af",
-      "title": "Vitamin D und Magnesium: So wirken sie zusammen - Augsburger Allgemeine",
-      "published": "2026-12-21T05:33:31+00:00",
-      "summary": "Vitamin D und Magnesium: So wirken sie zusammen&nbsp;&nbsp;Augsburger Allgemeine",
+      "id": "4c3034d91a92",
+      "title": "20 000 Euro Konzerterlös für ASB-Wünschewagen und ALS-Stiftung - HNA",
+      "published": "2026-12-26T11:00:00+00:00",
+      "summary": "20 000 Euro Konzerterlös für ASB-Wünschewagen und ALS-Stiftung&nbsp;&nbsp;HNA",
       "sources": [
         {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTlJVy1USmZ4bnJXd1BFTFVXbDF3b2xjY0t6WnMxNlEwMVQtM3BXdUxpRXliNUdGTkdNTjlHdlQtZDF2TVh3b2dzaVZoRk9EQXM1ZUJUdHYtcFFpM1FITVd4V1Jfc1ZDZU9wbnBMUWIzcV93WXZaSGFGY2pXdEUweDdYWEFDMkw0TktETGxmRE9YUGNqZ3BuN0RoQmFaUFZVcGIyZ256cS1rdjA?oc=5"
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMjI2MkNET3d4NFpfenEtVldNTkdpcEh4X01JVGNiWjc4NnJYMWI1eTM2dm1oV2JZSFpzVG9pOENwejBkQ2llZkRWeEZyWTUyVGVXNUI5aXFRRjBlamh2SnExVUw5TExWVWhCOEdYRkxaaWFvb0QtWU5rZjdORE4tMDlqSlUxdEZHMjlZSWRGUzRnTXVFWDN1MldqMmRPNjI5ck5MWm96ZTlZNm12cVNRQlF5eEVDRi1WV3pyZ1BiUjh5M1ZKdG82SVBwWTdWY3lzcEt1b1VB?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Amyotrophe Lateralsklerose"
     },
     {
-      "id": "fd6df68c1eb1",
-      "title": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann - DerWesten",
-      "published": "2026-12-20T21:45:15+00:00",
-      "summary": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann&nbsp;&nbsp;DerWesten",
+      "id": "34dbd60fd0b7",
+      "title": "Neuralink setzt erstem Patienten Hirnimplantat in zulassungsrelevanter ALS-Studie ein - CEO Economy",
+      "published": "2026-12-25T16:04:08+00:00",
+      "summary": "Neuralink setzt erstem Patienten Hirnimplantat in zulassungsrelevanter ALS-Studie ein&nbsp;&nbsp;CEO Economy",
       "sources": [
         {
-          "name": "DerWesten",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXlXUk1GVEpReVE1NDZKemNoTmE3QUtheGc0eTRHMWV4TWhqYmhKWHZqM0lfbU9ITDE3S01kOFJEajhVM20zZDRfZHdTWVpmZnBVb19JeXhINGJpcVlZYjZqSE0wdXRmMXpBNE5jUGd6ZHRPdXFNWV9seDkyQU90NUh6TXBQdmhmRFVweGNaazVZWnN4d0NyZDFFZUFzWFptSTJRVmt0bHZrU3lwMW1DY2N3?oc=5"
+          "name": "CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFFHR3UxWndWSXhGLVhtaENSODRkdGVSVmRwdlpRcFdlVWNaMHg2Nkg5LWgxSUhmb3VuSkl2bHZVMVV4UVBhNmttZmktTFhJLVpCOWdNV0xleUVnNDdIQ1lhV2l5OWNQNFY5bXNsNVh3MllaSFJ4dzF4LWpianBHWDN3Ujg3RDIzQ2VvWkM3NmpvTTFZa29xOFdWblpHVHplb0ItU1FtTQ?oc=5"
         }
       ],
-      "query": "Vitamin-D-Mangel"
+      "query": "Amyotrophe Lateralsklerose"
     },
     {
-      "id": "20b46d0b36f5",
-      "title": "Vitamin D: Nur 10 bis 20 Prozent unseres Bedarfs decken wir über die Ernährung - Joyn",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "Vitamin D: Nur 10 bis 20 Prozent unseres Bedarfs decken wir über die Ernährung&nbsp;&nbsp;Joyn",
-      "sources": [
-        {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazlkV3ozQ1RkNHh6NzRaX1EyMkhIMXlIeXdNVU53NkZIdkNaTHJDeWJoLTZ5SzhWUmhHTk5FQ0RQTWJRVkhvSW9IUnFKOXJaUFBybUVCMGp3TDJVc01CSUY3OW1oZHdfU0dOeUVJNHF3eE0tcTdsNTVodHhuaG1vbGVqYlpaN0w0SnJ4M0FUM1ZndThkQWxiZUxKVm42eEpjSTV4S0NPN0tES0hl?oc=5"
-        }
-      ],
-      "query": "Vitamin-D-Mangel"
-    },
-    {
-      "id": "7743c912ae4b",
-      "title": "Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine",
-      "published": "2026-12-26T04:46:12+00:00",
-      "summary": "Ständig müde? Dieser Vitaminmangel kann dahinterstecken&nbsp;&nbsp;Augsburger Allgemeine",
-      "sources": [
-        {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUNWNVZMOE4taUdXbTJfcE1ZLVAwbHRZXy1CVE15TWMwUzl2MG1BRk85RzdCSThCU05lbmVyOTJrMHNhbkxhUGt5Vy1yRlIzX2x1cHM4SHpvRnVVaGkzWjhPSXhFbHdNaURMR3R0RDltSUp0QUc0UGtmYjEtZTdOZzZiRXhFQlBYVFAwcThUYw?oc=5"
-        }
-      ],
-      "query": "Vitaminmangel"
-    },
-    {
-      "id": "ddd35f07d325",
-      "title": "Welches Vitamin fehlt bei Heißhunger auf Süßes? - Augsburger Allgemeine",
-      "published": "2026-12-26T04:01:10+00:00",
-      "summary": "Welches Vitamin fehlt bei Heißhunger auf Süßes?&nbsp;&nbsp;Augsburger Allgemeine",
-      "sources": [
-        {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWNUNWVNZHpxWTVyMldCa1lzcndoM1pRbnFaRjVqV1BnYWF1cGhEbnJOTkJOTFpqMEFHTHBvRDVmU3U5LVJTYTZyWEVWb0pDYmo4QldKNUIwNVpzYjR0bWlFUjEwT0M4bXlYakhoZ3M2X2ZnWmduQWVZd2JFSktLbC1xNC11NlZjLVE5UUxKRHZqTUlsbHMzeGxDTDBENmtxZG9peUpEbGtmRlpKN2pr?oc=5"
-        }
-      ],
-      "query": "Vitaminmangel"
-    },
-    {
-      "id": "24587627f883",
-      "title": "BBC-Reporter liess sich beide Augen entfernen - Nau.ch",
-      "published": "2026-12-22T03:10:58+00:00",
-      "summary": "BBC-Reporter liess sich beide Augen entfernen&nbsp;&nbsp;Nau.ch",
-      "sources": [
-        {
-          "name": "Nau.ch",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3FFSlFJZTFkWTZna19Bb1REOWxfeXV0cnlTUkJMRVB6cnZKSWVHOTZGTkkzdnJYdDlxaWl1aVFnckIwUF9hMVRoTVlteG13SEY2Y04yLXhqN0VBTjFNZk45Z0l3TzZyTWxERjI2LWJzUzcwd2MteEl4TXl4N0dBRFl3eFpVUmtmQ0tJTnl3?oc=5"
-        }
-      ],
-      "query": "Winkelblockglaukom"
-    },
-    {
-      "id": "e2ba9a52ae89",
-      "title": "Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung - SWR",
-      "published": "2026-12-26T07:04:00+00:00",
-      "summary": "Sängerin im Interview: Soffie über ihren Hit, Hass und eine verschwiegene Zwangsstörung&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhRjdjRnd5UzlxaVh6Zk50ZzFxZS0xejJjT1YzRlk4TWswdnJ0Sm96X3FIQ0REMUw1SGE1T0dDODBodTV5a2Y3MWdJQUdaa3V0bjE4OV9qSkRxMm9xcDFpeTBfM3lpcGNKVVkxZjlrVE90WUEyTTV4a0lfTDRrdw?oc=5"
-        }
-      ],
-      "query": "Zwangsstörung"
-    },
-    {
-      "id": "47c3eed6de74",
-      "title": "Nach Finns Tod: Amanda Seyfried adoptiert Hündin Belinda - Promiflash",
-      "published": "2026-12-22T08:48:00+00:00",
-      "summary": "Nach Finns Tod: Amanda Seyfried adoptiert Hündin Belinda&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXMxeEhIYnJjWm1pWWNEb0hvQmJMd2EwMlRUWm80VXBXb0V6ZjFvdW55ZWh6cDV3RGl2T21hLXZjLTBRbEs2T3pfZUxqXzMzR1pXSS1BeTJJTEJTbFYyNDI5R3VHaGVPc1hSR0xLVWUwX2NOLUcxSHczUkhiX2o4VWF5T0ZaTmRKRGVTX2l4anlJTEN1UTVZdlNEYkJYU3FsMWhiSTV3?oc=5"
-        }
-      ],
-      "query": "Zwangsstörung"
-    },
-    {
-      "id": "49239a761f46",
-      "title": "Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2017 - Paris - FashionNetwork Deutschland",
-      "published": "2026-12-25T08:34:09+00:00",
-      "summary": "Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2017 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
-      "sources": [
-        {
-          "name": "FashionNetwork Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JUGpUZ1NiSjhOcGw0TUMtYW4zbjZId3FDZVZaSjhxQXo4bkdlODhFUnVobnpEbnE4czZ2T19ING15TWlXbHlIMjFtbVIzWExXXzNtUER5YnZILUt1d25zV042REd0cXhzUEtsZ3ZNRFk1SGhQckxzQg?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "3dd8c35a55c9",
-      "title": "Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris - FashionNetwork Deutschland",
-      "published": "2026-12-24T17:55:27+00:00",
-      "summary": "Acne Studios - Fashion Week - atmosphere - Womenswear - Frühjahr/Sommer 2017 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
-      "sources": [
-        {
-          "name": "FashionNetwork Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcktlNlJSYWU4Sllpb01xczJwTVJFZHZET0xqanZtRkFpeFNKcmQ3U19NX0NvT1ZkNXVQSFNFOU5Qa3NMRGQyNlJYWmxXVUhIMTZESUE1Y1ZIX1BnTjJTdzQ2SEdNTklKRzVOLS1IeUxhMVRFWWtpdw?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "2fa687f5d8a3",
-      "title": "Schuhtrends 2027: Das sind die absoluten Must-haves - ELLE",
-      "published": "2026-12-23T08:00:00+00:00",
-      "summary": "Schuhtrends 2027: Das sind die absoluten Must-haves&nbsp;&nbsp;ELLE",
-      "sources": [
-        {
-          "name": "ELLE",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EVkEwcHhPdHN2NkN3bHhmQW9jMGhqM3ZBMm84bWQ2NVZIX3lKX3BlNFFFN2hQQjFaQWZ4NHJaZnBVSWxfM0VCRDdVb0o3TnltVHRscWppTQ?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "77c5fd43dffe",
-      "title": "Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris - FashionNetwork Deutschland",
-      "published": "2026-12-22T00:09:19+00:00",
-      "summary": "Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris&nbsp;&nbsp;FashionNetwork Deutschland",
-      "sources": [
-        {
-          "name": "FashionNetwork Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBXzJHeVdMRV9UaHRmTW1ZX0xPU1VXMy1JN3dWOXpVcU5mM3FLRFBPalNkb3JOSmV0RU5BVGZTZWVMb2o2dDcwR3JHalJpeFJXZXd4WjRDb3N5RFM2TnZtMVRabVpFWWU3MFFsNlNtVU9MUjRoY2UzeA?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "66ae768d2412",
-      "title": "Zulassung: Secukinumab für Jugendliche mit Acne inversa - Journalmed.de",
-      "published": "2026-12-21T13:18:18+00:00",
-      "summary": "Zulassung: Secukinumab für Jugendliche mit Acne inversa&nbsp;&nbsp;Journalmed.de",
-      "sources": [
-        {
-          "name": "Journalmed.de",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "f593a8d4ab68",
-      "title": "Das sind die größten Taschen-Trends für Herbst und Winter - GRAZIA Deutschland",
-      "published": "2026-12-20T07:00:04+00:00",
-      "summary": "Das sind die größten Taschen-Trends für Herbst und Winter&nbsp;&nbsp;GRAZIA Deutschland",
-      "sources": [
-        {
-          "name": "GRAZIA Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa25OOTNhaGV2aG5ndVRwbHhCZzRSTno3eGxSRmYxaTkwQklkaTJTSjZTb1hRRFdPclNZNUczcGtyQ0tBNnplQmpkS1c0OW5DVkpuVG0zUFNBSlY1cE1SMmFhZHFGRXQwa2VwQkZKU2FZOGxKUEMxbm41UWJ2UWUyU3ZvS0ZnTkVTeGkzN1pJdmI?oc=5"
-        }
-      ],
-      "query": "acne"
-    },
-    {
-      "id": "f401f73de0b6",
-      "title": "Die Feiertage sollen besinnlich und frei von Sorgen sein, klar. Aber speichert euch trotzdem diese Notfallnummern ab - für alle Fälle. Die 112 ist nur für dringende Notfälle: Brände, schwere Verletzungen und lebensbedrohliche Situationen. - Instagram",
-      "published": "2026-12-24T08:34:04+00:00",
-      "summary": "Die Feiertage sollen besinnlich und frei von Sorgen sein, klar. Aber speichert euch trotzdem diese Notfallnummern ab - für alle Fälle. Die 112 ist nur für dringende Notfälle: Brände, schwere Verletzungen und lebensbedrohliche Situationen.&nbsp;&nbsp;Instagram",
-      "sources": [
-        {
-          "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HSHBqMTljQ1ZwaEpBZV9Mcm03MnhXUXkzbEhaZVllRjRTQzEwVldTWU9UYS00S3RsTjg0ZFNUcldaZmZvemxOSGtPbFh2MmlWekE?oc=5"
-        }
-      ],
-      "query": "allergischer Schock"
-    },
-    {
-      "id": "b26915cac4c4",
-      "title": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken. - Vietnam.vn",
-      "published": "2026-12-21T02:50:13+00:00",
-      "summary": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken.&nbsp;&nbsp;Vietnam.vn",
+      "id": "854519283518",
+      "title": "Der Schauspieler Bruce Willis verliert nach und nach seine Fähigkeit zu sprechen. - Vietnam.vn",
+      "published": "2026-12-25T02:12:58+00:00",
+      "summary": "Der Schauspieler Bruce Willis verliert nach und nach seine Fähigkeit zu sprechen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTA4LXdVYzJDVllsVEZaSUw0NllVeHRiaXhPRngtQWhMdUV3dE5Cc2dGTldHRHIyZHlScmVySWY5TGkwV1Qyc0pSa3J0d0pGNE9fQXVJZUtJTnBVZFVIY19jc1BGRlpRNkZOMDdhMnhtWFp3U2FqaHA3LTlZdTZfOWNuRS1BdTZVNG9LTTRhU24?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ubHMxV3R6Z0VnWHRXU01sbGRWMXlMTnV6YlpTeFJoSkI3dzM2X29sOVNDbzhPMEtZRWIwMEJXMHJ0Ujc4VnRKVVFFcDU0aVF2M3VhQWN6VmF6aldXQUU3TURsS2M4VTVOczl6WEtQMW0ycTZy?oc=5"
         }
       ],
-      "query": "anaphylaktischer Schock"
+      "query": "Amyotrophe Lateralsklerose"
     },
     {
-      "id": "edccf5075966",
-      "title": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen? - Berliner Zeitung",
-      "published": "2026-12-23T20:26:42+00:00",
-      "summary": "Klage gegen Elon Musks SpaceX: Mitarbeiter stirbt mit 24 – 80-Stunden-Wochen?&nbsp;&nbsp;Berliner Zeitung",
+      "id": "5115b50846c5",
+      "title": "Ski alpin: Leiden ihrer Mutter prägte Skistar Vonn - sport.ORF.at",
+      "published": "2026-12-22T12:44:50+00:00",
+      "summary": "Ski alpin: Leiden ihrer Mutter prägte Skistar Vonn&nbsp;&nbsp;sport.ORF.at",
       "sources": [
         {
-          "name": "Berliner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1p1MXU2ZnpDQ1lhUFZlWmNlWU9iM1ZrejBoWDZWcEJNRW5aTXR5RkFLdzVKa2g0WGd4d01hUHh3Q0I5bjlGSkZqQ3BtYVd5SGVMQjhndUNtRGxfOXBRVnRKcl9oZDdqSmxSOXpxQTg3a1lBWVE2aUVXX3VTUlM5UDJ0X1JlTDNyQlFvenJqUmpRYzBadEQ1MkVoQ0FqbWFKMGE4WkpfNmtQQQ?oc=5"
+          "name": "sport.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80cGl0TmswN0lzRk54SmJKZE9TRy1BWGhJcTdYOHJWT2Ryd1ZPNGpVV1JSamJONldCWVh1OHAwanlsQXUxajdzcmpNX09Ndw?oc=5"
         }
       ],
-      "query": "axiale Spondyloarthritis"
+      "query": "Amyotrophe Lateralsklerose"
+    },
+    {
+      "id": "81d6e0588e28",
+      "title": "ALS: Protein KCC2 könnte neue Ansätze für Diagnose und Therapie eröffnen - Biermann Medizin",
+      "published": "2026-12-22T10:02:59+00:00",
+      "summary": "ALS: Protein KCC2 könnte neue Ansätze für Diagnose und Therapie eröffnen&nbsp;&nbsp;Biermann Medizin",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkRZa2lUTFVlNUtKMjUtWWhPY2I1MG9zbVpBcnJ3SHhzOVppVmFGSGFXNzFWNFpRVTg1MWphZnBUd2NZM2FkUXhXek5yY1JqZUtya1FBMXdCSFBLRzBscTYtc1I2ZHBWTnZzVlJTYkJ4SXZoRk9ZdmlKeFdQeUY5aFZna0dyVzVnb0pFbDdyN0dlVTU0QlU3X2xwMEJON1BUM3gtTmhZcw?oc=5"
+        }
+      ],
+      "query": "Amyotrophe Lateralsklerose"
+    },
+    {
+      "id": "24c95a866589",
+      "title": "Lebensfroh trotz unheilbarer Krankheit: So will ein ALS-Patient andere inspirieren - NDR.de",
+      "published": "2026-12-21T13:22:00+00:00",
+      "summary": "Lebensfroh trotz unheilbarer Krankheit: So will ein ALS-Patient andere inspirieren&nbsp;&nbsp;NDR.de",
+      "sources": [
+        {
+          "name": "NDR.de",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQb0tld2FHbUFmX3RvVXZUeWczdE9aZ2JmX1BGLXY3UE1YNzBXbTVxd2ZWQWtjbVRrLWZmbzdqRkpPSURHRXdHRDE3ek1xTzRJTzdyQkp2czROVktXN0xOUVBBUDlxWkRjUkhka0NPVldQeDlqZVFyemp0RTlja24takNQWHhEQllUWjA3SnVZaVo5dHpNeHllUlFxampPTGJLT0dJaFV1TGRLZGc5YV9GRFBTbFB2Mjl2aVctTmhNVnYxUkEtZTk3c1ZLUF81ZFcwX1YtUFo0U0JaamtXM2pMSXZ5OGVpVloyeXZiYkpQX2MyQ0RPN2lxSmNJcEFJZjdEU010Rg?oc=5"
+        }
+      ],
+      "query": "Amyotrophe Lateralsklerose"
     }
   ]
 }

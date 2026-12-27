@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Teprotumumab. 10 vorhergesagte Indikationen."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Teprotumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Teprotumumab?">
-<strong>Teprotumumab</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Teprotumumab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Teprotumumab mit d
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (2)
 
 ### [Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5)
 
@@ -61,16 +61,6 @@ Quelle: [AMEOS Gruppe](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21F
 <span class="news-basis">Bezug: “Krampfadern” → vorhergesagte Indikation „varicose disease“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJsVWZuRm1xZ1pSbzFFVm9DUGltSGpSWm5xaTl4bXdaYTZlc1FkZmFabTNPd09CZi1Gb05SNFpEMjllS3BZWkpWY0ZHc1p6RU1fUVltQlRFWEFUdTJseGpzUzNOdmx5OVd5ZlpxMUJvUloxZUNtMXFoMlU0em4xaThRRnRrbHdUS052aUpEYlJOck1W?oc=5)
-
----
-
-### [Novo Nordisk Aktie: FDA winkt Sogroya bei Turner-Syndrom durch](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHlhTFJoVFhVZmM5Slo4SGtQU2Z2XzU5eVdyek1nZS03TFRUNnJlSkdVeFQydDI0Ry1KMjRLckNwd3VLLUJqWTBIdkJkU3hTRHoyNFBPZTJGRkVWY2hlQUhrbk9aR3pDS1FXa1pka2h5WHY3aHJBMzdTSWpDc0Q4MUxUa3ZWbTRGZjdxOFVQSEIwSlgwUThpUnBkSQ?oc=5)
-
-2026-11-26 <span class="news-indication-tag">Turner-Syndrom</span>
-
-<span class="news-basis">Bezug: “Turner-Syndrom” → vorhergesagte Indikation „Monosomie X (monosomy X)“ (L5)</span>
-
-Quelle: [Finanztrends](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHlhTFJoVFhVZmM5Slo4SGtQU2Z2XzU5eVdyek1nZS03TFRUNnJlSkdVeFQydDI0Ry1KMjRLckNwd3VLLUJqWTBIdkJkU3hTRHoyNFBPZTJGRkVWY2hlQUhrbk9aR3pDS1FXa1pka2h5WHY3aHJBMzdTSWpDc0Q4MUxUa3ZWbTRGZjdxOFVQSEIwSlgwUThpUnBkSQ?oc=5)
 
 ---
 

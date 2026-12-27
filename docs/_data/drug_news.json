@@ -315,7 +315,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/obesity/",
@@ -349,18 +349,6 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    }
-  ],
-  "/drugs/canakinumab/": [
-    {
-      "url": "/news/canakinumab/",
-      "title": "Nachrichten zu Canakinumab",
-      "count": 1
-    },
-    {
-      "url": "/news/monosomy-x/",
-      "title": "Nachrichten zu Turner-Syndrom (monosomy x)",
       "count": 1
     }
   ],
@@ -462,7 +450,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -667,12 +655,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nachrichten zu Dronedarone",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/stroke/",
       "title": "Nachrichten zu Schlaganfall (stroke)",
-      "count": 41
+      "count": 43
     }
   ],
   "/drugs/duloxetine/": [
@@ -1597,18 +1585,6 @@
       "count": 1
     }
   ],
-  "/drugs/mecasermin/": [
-    {
-      "url": "/news/mecasermin/",
-      "title": "Nachrichten zu Mecasermin",
-      "count": 1
-    },
-    {
-      "url": "/news/monosomy-x/",
-      "title": "Nachrichten zu Turner-Syndrom (monosomy x)",
-      "count": 1
-    }
-  ],
   "/drugs/meloxicam/": [
     {
       "url": "/news/meloxicam/",
@@ -2101,7 +2077,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/insomnia/",
@@ -2367,7 +2343,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/schizophrenia/",
@@ -2389,7 +2365,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/schizophrenia/",
@@ -2535,7 +2511,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/insomnia/",
@@ -2646,17 +2622,12 @@
     {
       "url": "/news/teprotumumab/",
       "title": "Nachrichten zu Teprotumumab",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/varicose-disease/",
       "title": "Nachrichten zu Krampfadern (varicose disease)",
       "count": 2
-    },
-    {
-      "url": "/news/monosomy-x/",
-      "title": "Nachrichten zu Turner-Syndrom (monosomy x)",
-      "count": 1
     }
   ],
   "/drugs/tezacaftor/": [
