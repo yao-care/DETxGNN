@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dasatinib. 9 vorhergesagte Indikationen."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Dasatinib
@@ -42,6 +42,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dasatinib mit den 
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Mann entdeckt Krebs anhand eines schwarzen Flecks an seinem Zeh](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5)
+
+---
 
 ### [Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5)
 
@@ -530,16 +540,6 @@ Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMivgFBVV9
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [HNA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
-
----
-
-### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2); “Ewing-Sarkom” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
 
 ---
 

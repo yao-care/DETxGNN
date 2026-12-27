@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Carfilzomib
@@ -38,6 +38,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carfilzomib mit de
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Mann entdeckt Krebs anhand eines schwarzen Flecks an seinem Zeh](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5)
+
+---
 
 ### [FDA gewährt personalisiertem Melanom-Impfstoff Prioritätsprüfung - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhGby1QajdhdU02STZLSGRidzVRYngwcEdNZEpYZG9pSjRsd1pGOUhuelVORkg1M1JvaW1jUHJwZTVmcmlCRXNxQXhQUE9jMVNmWmtTYXFoQWJvb2t6LUc2WHFHdTVQeHVVTjk5WWRXcWt5R05TenBDbEZvUnhqR2pYY1NuTDZVR25qQVhDVU1EUEF3cmFHZkJiSWZqalQ3VGRBbTNzcGdnVlR2TXBoWmVxTGZKU043?oc=5)
 
@@ -526,16 +536,6 @@ Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMirgFBVV9
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tS0tWUW04aThrTW9EUWktSHU5d3BjMTBteWJfRktnb2xLZm1DOWhLSEhxUG01QWxET0RKaUEwUURxZw?oc=5)
-
----
-
-### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1FaZlZsUW5OTHBIZXEyR3hZeHotWHBVWVNYUDQ1Sm9LR0FzeVJ0TTVqbTgtOHpYbzNlbVhCbDRHWVZuRzdFelQ2XzVSUXExWG9oUUNlbG5RUW5CWDQ2Vzc3Z2hJVW8ydUN0QUk2akJfWXRSWU9aYVVjLUU1cmhpWkh3T3ZYMzF3cnk0dml4eGw3cTN1TVJtQjZGZk9rbEJHOWpCWmpuTERuRGwxRmMtY1pOZFdoZmxuQjRxOF9H?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [TAG24](https://news.google.com/rss/articles/CBMixAFBVV95cUxQN294bDlUV1FaZlZsUW5OTHBIZXEyR3hZeHotWHBVWVNYUDQ1Sm9LR0FzeVJ0TTVqbTgtOHpYbzNlbVhCbDRHWVZuRzdFelQ2XzVSUXExWG9oUUNlbG5RUW5CWDQ2Vzc3Z2hJVW8ydUN0QUk2akJfWXRSWU9aYVVjLUU1cmhpWkh3T3ZYMzF3cnk0dml4eGw3cTN1TVJtQjZGZk9rbEJHOWpCWmpuTERuRGwxRmMtY1pOZFdoZmxuQjRxOF9H?oc=5)
 
 ---
 
