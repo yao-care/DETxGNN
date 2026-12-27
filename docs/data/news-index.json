@@ -1,19 +1,15 @@
 {
-  "generated": "2026-12-27T19:09:05.233405+00:00",
-  "count": 535,
+  "generated": "2026-12-27T23:16:17.053614+00:00",
+  "count": 541,
   "news": [
     {
       "id": "6f9858354705",
       "title": "Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus",
-      "published": "2026-12-27T13:03:32+00:00",
+      "published": "2026-12-27T16:42:41+00:00",
       "sources": [
         {
           "name": "aktien.news",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5"
-        },
-        {
-          "name": "WirtschaftsWoche",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWG9HRTJtUXNWZEMwUWdON3dOallKMkZhWWdUdWhZSmViMUIyWnQ0eGxiUndhS1QyczdFZ25QVmdGdWF4dGhmYm95SjF4Y3VpSWcyVXVkQ0c5QTN4clZ0QUpGSlBQSGU2YU5Vb081XzRKNzhHY0xIUWdZeG5qT1RjMllZYlRMejdneEJRZzhNbGUzWUk0b3ZhLXNvblZsTGUzczdqUUVVcEVoLWhaVXJGRnJoRFFMdw?oc=5"
         }
       ],
       "keywords": [
@@ -121,6 +117,285 @@
               "slug": "venetoclax",
               "name": "Venetoclax",
               "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec859b71cd6a",
+      "title": "Gerüche schlechter unterscheiden: Hinweise auf Schizophrenie im Gehirn?",
+      "published": "2026-12-26T15:11:25+00:00",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFpKSkY2dXFWdGpvVkN4LXNxMVZ5cW1CNG9xMkZ3eG5iUGluLW9feDJBeEdncUNDclBKVEtBeDkwb2lTWHVYalNvZG5MdVItcy0zZVBhSGpfVHdyczhkT2JFRWZRZEFURGZNZXBoZkhrZ1FyclZidm5YcmVsTlc4bWR0ODJUeG9oQ0pvMWd0RkFzR3huYmpHQ2lnQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "476cf2b3cdf8",
+      "title": "Nach besorgniserregenden Posts: Ex-Frau von früherem NBA-Star macht dessen Schizophrenie öffentlich",
+      "published": "2026-12-25T11:04:58+00:00",
+      "sources": [
+        {
+          "name": "n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWI4UERDYm1SV25WaGlqdGllc0lIa3hqQzlicVo2cUpEYjAxdy1tZ0NLZVdpcURkMlZENG02WHFmTWZyUjEwZkM2UXNsMXRFYUZmMzVYUnpITWhoZExxQlItSTNZa3F2dmU3UVAxcDB0QTRadGhzMi1HTW9Kd0lfeW9UQXJUV0RVZy10cDFRWVUtU2JvWHM2OUR3el9OT3N2OS10NDVDeXM3YmRWYzJaUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a81fdfc4c50d",
+      "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.",
+      "published": "2026-12-25T02:16:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "raynaud disease",
+          "keyword": "Raynaud-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5574620ed6d",
+      "title": "Eine kalte Dusche kann bei Menschen mit Kälteurtikaria eine anaphylaktische Reaktion auslösen.",
+      "published": "2026-12-25T00:16:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWdqbVdBdUd0bS1URGF1V1NDUk1JOE5jTjIyYlV6b3p3cVdwUFB1cjZJUXpsOFFTR1NleUREcFhuVFZVcUtiRmNWVEMtY1F6VUZVM19uRXZGMWc1MlYwcGhjc1Z3YnV1Y3FsNDMybU0wZTdVSXJqVkVlQlhSaXFkWWJObU9GSFBnSnZIRXpXb3JSYlVoWVRN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cold urticaria",
+          "keyword": "Kälteurtikaria",
+          "related_drugs": [
+            {
+              "slug": "degarelix",
+              "name": "Degarelix",
+              "url": "/drugs/degarelix/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "427c62bdb086",
+      "title": "223 Millionen und Salmonellose: Was läuft schief bei der Ausschreibung für Schulmahlzeiten in Kiew?",
+      "published": "2026-12-24T10:30:21+00:00",
+      "sources": [
+        {
+          "name": "Kyiv1",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdk1BSFl6Tkh3SVRLVnpBUDU2aXQ4dUhqUEtOLUxnRlZJOFFtSTZPLVE3MVNYSENWc1ZlclA1cU83Nmhqck9TdEI0V2VFRUhPcWFlMFBMQ1NzRE9LR2psbjJHV2lwZWxMZ3l2cndwODJYLThDMWRDaWVDU3VXQjdtdVZFZHA3cUozdEpGamZkVG1NYmVMWVJKNmJPRlhZRmNPUG9lSjJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "Salmonellose",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5aede3816221",
+      "title": "Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem \"laufen\", selbst wenn sie Ruhe bräuchten.",
+      "published": "2026-12-23T02:41:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless-Legs-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b7f28d26ff6",
+      "title": "Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen",
+      "published": "2026-12-22T06:14:56+00:00",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXVoQlVqZWlBcDcwbGg5c0xsNFc4Q1hocGRJUjdHbUVhYldoNmVxcl9nRXo0bDB0cmkzSGlXeHp4bHlCSUJOS0dSeGdkbi1qTm5WVlBGOU02T3R5QkVpN1dRUVBDaE9ULVFvVC1YeWtrVm1mLWF4dW9zd0VJNWljajI3dnRhSzBLS2drMTYyaTJfUGktZWNEeDJ1Y1lyUjZyVlVtV0lSSzBtNkJ3MFRJM082cUhXc1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "preeclampsia",
+          "keyword": "Präeklampsie",
+          "related_drugs": [
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abfb94587118",
+      "title": "Rheumatische Arthritis: Rituximab erweitert die Therapiechancen - Deutsches Ärzteblatt",
+      "published": "2026-12-21T01:27:52+00:00",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX01nVU01VEtEUUhBZWJYb05ONUtvTndCandyeThUaWwtX1dlZmtRMnNVVFpLeHp0MFZ1ckpTaVZRRzhmWm04WFZOb05mMGk4Y1A3OVRsUnBQcVNkcm9TdWVjU0lVQ1JoLTJ6SWhvZHNNZF9CZ243S1l3cVFnRWdOenBfZkJsYUVvXy16LUZ0b1M2aGhsUXFYYnl5M1JsbnVOVVBHc0lXRTFTX3ZKUmFsVVNVbmhZVVpud1FacXM3eXZNRmQzUm5yVVQzcF9EZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "arthritis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -1106,56 +1381,6 @@
               "slug": "fenbendazole",
               "name": "Fenbendazole",
               "url": "/drugs/fenbendazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -2897,61 +3122,6 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a81fdfc4c50d",
-      "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.",
-      "published": "2026-12-25T02:16:35+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "raynaud disease",
-          "keyword": "Raynaud-Syndrom",
-          "related_drugs": [
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d5574620ed6d",
-      "title": "Eine kalte Dusche kann bei Menschen mit Kälteurtikaria eine anaphylaktische Reaktion auslösen.",
-      "published": "2026-12-25T00:16:46+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWdqbVdBdUd0bS1URGF1V1NDUk1JOE5jTjIyYlV6b3p3cVdwUFB1cjZJUXpsOFFTR1NleUREcFhuVFZVcUtiRmNWVEMtY1F6VUZVM19uRXZGMWc1MlYwcGhjc1Z3YnV1Y3FsNDMybU0wZTdVSXJqVkVlQlhSaXFkWWJObU9GSFBnSnZIRXpXb3JSYlVoWVRN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cold urticaria",
-          "keyword": "Kälteurtikaria",
-          "related_drugs": [
-            {
-              "slug": "degarelix",
-              "name": "Degarelix",
-              "url": "/drugs/degarelix/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
             }
           ]
         }

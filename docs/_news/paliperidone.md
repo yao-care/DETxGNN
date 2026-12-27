@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Paliperidone. 9 vorhergesagte Indikationen."
 permalink: /news/paliperidone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Paliperidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Paliperidone?">
-<strong>Paliperidone</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Paliperidone</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Paliperidone mit d
 <p><a href="{{ '/drugs/paliperidone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (9)
+
+### [Gerüche schlechter unterscheiden: Hinweise auf Schizophrenie im Gehirn?](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFpKSkY2dXFWdGpvVkN4LXNxMVZ5cW1CNG9xMkZ3eG5iUGluLW9feDJBeEdncUNDclBKVEtBeDkwb2lTWHVYalNvZG5MdVItcy0zZVBhSGpfVHdyczhkT2JFRWZRZEFURGZNZXBoZkhrZ1FyclZidm5YcmVsTlc4bWR0ODJUeG9oQ0pvMWd0RkFzR3huYmpHQ2lnQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → ursprüngliche Indikation</span>
+
+Quelle: [Periskopi](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFpKSkY2dXFWdGpvVkN4LXNxMVZ5cW1CNG9xMkZ3eG5iUGluLW9feDJBeEdncUNDclBKVEtBeDkwb2lTWHVYalNvZG5MdVItcy0zZVBhSGpfVHdyczhkT2JFRWZRZEFURGZNZXBoZkhrZ1FyclZidm5YcmVsTlc4bWR0ODJUeG9oQ0pvMWd0RkFzR3huYmpHQ2lnQQ?oc=5)
+
+---
+
+### [Nach besorgniserregenden Posts: Ex-Frau von früherem NBA-Star macht dessen Schizophrenie öffentlich](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWI4UERDYm1SV25WaGlqdGllc0lIa3hqQzlicVo2cUpEYjAxdy1tZ0NLZVdpcURkMlZENG02WHFmTWZyUjEwZkM2UXNsMXRFYUZmMzVYUnpITWhoZExxQlItSTNZa3F2dmU3UVAxcDB0QTRadGhzMi1HTW9Kd0lfeW9UQXJUV0RVZy10cDFRWVUtU2JvWHM2OUR3el9OT3N2OS10NDVDeXM3YmRWYzJaUg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → ursprüngliche Indikation</span>
+
+Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWI4UERDYm1SV25WaGlqdGllc0lIa3hqQzlicVo2cUpEYjAxdy1tZ0NLZVdpcURkMlZENG02WHFmTWZyUjEwZkM2UXNsMXRFYUZmMzVYUnpITWhoZExxQlItSTNZa3F2dmU3UVAxcDB0QTRadGhzMi1HTW9Kd0lfeW9UQXJUV0RVZy10cDFRWVUtU2JvWHM2OUR3el9OT3N2OS10NDVDeXM3YmRWYzJaUg?oc=5)
+
+---
 
 ### [Theaterstück zu Schizophrenie im Vinzenz von Paul Hospital Rottweil](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3ZnRURfMUcyTWxtRlJzdXYtY2Vvc0YwWW5YMndyMjRWbnpHSWhqSTU4WFpiRzNOMk5WR0JPbFBnVTNIUy1pSU4wZkkwS3hQQmVDR1BFZGc3V0Q2M2dvQU9Hc2V1UzBxTkJtWnYtXzlTbFR1aFJ4RG1BRmN2d1Qyam1vY1NadFpfeTlJbXRic1JkejhtRXE4RmVISHhjREJfdWE1UUhoSEhSbzJoNE10NUMtZ1Y3UQ?oc=5)
 

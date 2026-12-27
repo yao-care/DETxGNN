@@ -1,330 +1,447 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-27T19:07:31.204014+00:00",
-  "count": 20,
+  "fetched_at": "2026-12-27T23:14:20.388871+00:00",
+  "count": 29,
   "queries": [
-    "Hypoalphalipoproteinämie",
-    "Hypokaliämie",
-    "Hypotrichosis simplex der Kopfhaut",
-    "Hämangioendotheliom",
-    "Hämoglobinopathie",
-    "Hämoglobinopathien",
-    "Hämophilie",
-    "Hämophilie C",
-    "Hämosiderose",
-    "Ileus",
-    "Iminoglycinurie",
-    "Immunthrombozytopenische Purpura",
-    "Impetigo contagiosa",
-    "Infektion mit dem Simianen Immundefizienzvirus",
-    "Infektiöse Anämie der Einhufer",
-    "Infektiöse Bovine Rhinotracheitis",
-    "Inhalationsbotulismus",
-    "Innenschielen",
-    "Intrakranielle Arteriosklerose",
-    "Kaliummangel",
-    "Kaliummangelerkrankung",
-    "Kalkablagerung in der Schulter",
-    "Kalkschulter",
-    "Kammerscheidewanddefekt",
-    "Kaposi's sarcoma",
-    "Karzinom",
-    "Katzen-Aids",
-    "Kaudasyndrom",
-    "Kehldeckelentzündung",
-    "Kehlkopfentzündung",
-    "Keratitis e lagophthalmo",
-    "Keratoconjunctivitis epidemica",
-    "Keratoconjunctivitis punctata",
-    "Keratoconjunctivitis sicca",
-    "Kernkatarakt",
-    "Kieferzyste",
-    "Kinderdemenz",
-    "King-Denborough-Syndrom",
-    "Klebsiella-Infektion",
-    "Klebsiellen-Infektion",
-    "Knochenauswuchs",
-    "Kohlschütter-Tönz-Syndrom",
-    "Koinfektion",
-    "Kokzygodynie",
-    "Kolobomatöse Mikrophthalmie-rhizomele-Dysplasie-Syndrom",
-    "Kolonadenokarzinom",
-    "Konjunktivitis",
-    "Kontaktdermatitis",
-    "Kontaktekzem",
-    "Kopfschmerzerkrankung",
-    "Koronaranomalie",
-    "Koronarstenose",
-    "Korsakow-Syndrom",
-    "Kortison-Osteoporose",
-    "Kostmann-Syndrom",
-    "Krabbe-Krankheit",
-    "Krampfadern",
-    "Krebs",
-    "Kryptokokken-Meningitis",
-    "Kryptokokkenmeningitis"
+    "Proximales 16p11.2-Mikrodeletionssyndrom",
+    "Präeklampsie",
+    "Präkanzerose",
+    "Prämalignes Neoplasma",
+    "Pseudo-von-Willebrand-Krankheit",
+    "Pseudo-von-Willebrand-Syndrom",
+    "Pseudoachondroplasie",
+    "Pseudoallergie",
+    "Pseudokrupp",
+    "Pulmonale Hypertonie",
+    "Pulmonale arteriovenöse Malformation",
+    "Pulmonales Blastom",
+    "Pulmonalklappenerkrankung",
+    "Punktförmige epitheliale Keratokonjunktivitis",
+    "Pyruvatkinasemangel",
+    "Quincke-Ödem",
+    "RRMS",
+    "Rasmussen-Enzephalitis",
+    "Raynaud-Syndrom",
+    "Reaktive Thrombozytose",
+    "Refraktäre Zytopenie des Kindesalters",
+    "Reizdarm",
+    "Reizdarmsyndrom",
+    "Reizdarmsyndroms",
+    "Reizleitungsstörung",
+    "Renale Hypourikämie",
+    "Renale Osteodystrophie",
+    "Renale tubuläre Azidose",
+    "Respiratorische Fehlbildung",
+    "Restless Legs",
+    "Restless-Legs-Syndrom",
+    "Retikuläre Dysgenesie",
+    "Retinadystrophie mit oder ohne extraokulare Anomalien",
+    "Retroperitonealtumor",
+    "Rhabdoid-Tumor-Prädispositionssyndrom",
+    "Rhabdoider Tumor",
+    "Rhabdoidtumor",
+    "Richter-Syndrom",
+    "Richter-Transformation",
+    "Riesenpapillenkonjunktivitis",
+    "Rippenfellkrebs",
+    "Rosazea-Konjunktivitis",
+    "Rückenmarksentzündung",
+    "SCAD",
+    "SCLC",
+    "SIV-Infektion",
+    "SSSS",
+    "Salmonelleninfektion",
+    "Salmonellenvergiftung",
+    "Salmonellose",
+    "Sanfilippo-Syndrom",
+    "Sarkoglykanopathie",
+    "Scheidenpilz",
+    "Scheie-Syndrom",
+    "Schilddrüsenhormonresistenz",
+    "Schilddrüsenüberfunktion",
+    "Schizoide Persönlichkeitsstörung",
+    "Schizophrenie",
+    "Schizotype Persönlichkeitsstörung",
+    "Schizotypische Persönlichkeitsstörung"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "4eee2a68783d",
-      "title": "Prostatakrebs: Jede Art von Therapie stört die Sexualfunktion - Aerztezeitung",
-      "published": "2026-12-23T03:20:00+00:00",
-      "summary": "Prostatakrebs: Jede Art von Therapie stört die Sexualfunktion&nbsp;&nbsp;Aerztezeitung",
+      "id": "6b7f28d26ff6",
+      "title": "Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen - Euronews.com",
+      "published": "2026-12-22T06:14:56+00:00",
+      "summary": "Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen&nbsp;&nbsp;Euronews.com",
       "sources": [
         {
-          "name": "Aerztezeitung",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWm11eEZURXNTSE01SjdvaXJ3el9wQkxMX1Z0TllJb3pMTTRRUzNUcEtGajFOaHlLejBNamdOMjdET0RCa2tVVU1KQ0I3bm1Gbm01UFdONmtMM2RRVC1rRjhPNmxNNUJGbXRYY09EM2NEbmoxQXZBbE5Eb3E0UE9WYXMxY1ducjByV0Fnc0dqSWVQMEgxMkZxekFqaDVYaktZSWdIX2hKcEZiMUxteW9z?oc=5"
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXVoQlVqZWlBcDcwbGg5c0xsNFc4Q1hocGRJUjdHbUVhYldoNmVxcl9nRXo0bDB0cmkzSGlXeHp4bHlCSUJOS0dSeGdkbi1qTm5WVlBGOU02T3R5QkVpN1dRUVBDaE9ULVFvVC1YeWtrVm1mLWF4dW9zd0VJNWljajI3dnRhSzBLS2drMTYyaTJfUGktZWNEeDJ1Y1lyUjZyVlVtV0lSSzBtNkJ3MFRJM082cUhXc1k?oc=5"
         }
       ],
-      "query": "Karzinom"
+      "query": "Präeklampsie"
     },
     {
-      "id": "9c37a5276a6a",
-      "title": "Beeinflusst die Körpermasse das Blasenkrebs-Risiko? - Ärzte Zeitung",
-      "published": "2026-12-22T09:12:00+00:00",
-      "summary": "Beeinflusst die Körpermasse das Blasenkrebs-Risiko?&nbsp;&nbsp;Ärzte Zeitung",
+      "id": "809514fc4be9",
+      "title": "Routine-Bluttest könnte helfen, Risiko für schwere Schwangerschaftserkrankung frühzeitig einzuschätzen - Semmelweis University",
+      "published": "2026-12-21T05:00:20+00:00",
+      "summary": "Routine-Bluttest könnte helfen, Risiko für schwere Schwangerschaftserkrankung frühzeitig einzuschätzen&nbsp;&nbsp;Semmelweis University",
       "sources": [
         {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzhuUXRiTVRSNkV3aFlCQUtLTHQtdkVfLVcwV2pCT25RZVA2ODRJQ3NvVGlwMkx0eUEyYVo2Wk9mR0RVN0FMdTFJVXdaVFVrY3lLSEYyUmJ3b2tnVmYzdnNRMm01QjdMTXVQa0kzSmVxbTBpQWhXN0hsRW4zU2pPZWlzTzZWaVhZLVFwaDk2YzAzd2lzWnNUTEJxbEw1NXdn?oc=5"
+          "name": "Semmelweis University",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX0ZIcUlkQXFWa2RwZExjZ2N5dUQ0R1M4aC1iUlVkeEZQOXNfRkRiN2hIUW5rTGhqQ1dzdzY0TXVHMjIxRVRTSUhLMHJFYkxJQlAzOHR2S1p5N2Vuc1NSVUtIOUg5SHRHdFUxNUQ5eWhqZ2NXdTh0ekdJYUlCOGxaRjhHYTRHbUFTeHEtaTVTSVFfcTVXRF9MQUIzS1N6bU90WDZQOVRlZlRKcmt6ZDQzU05GNjdXSHMwWl9heEh2MHQ5U2tOYUJXWDVqTVM1SzlvWFNxeFdCb3FIcmZUYTVMSA?oc=5"
         }
       ],
-      "query": "Karzinom"
+      "query": "Präeklampsie"
     },
     {
-      "id": "9b373fe31595",
-      "title": "Coburger Radiomoderator: Wie Thomas Apfel sein Jahr mit Lungenkrebs meisterte - Neue Presse Coburg",
-      "published": "2026-12-21T08:00:00+00:00",
-      "summary": "Coburger Radiomoderator: Wie Thomas Apfel sein Jahr mit Lungenkrebs meisterte&nbsp;&nbsp;Neue Presse Coburg",
+      "id": "b6b33dbfb681",
+      "title": "Studie in OÖ: Warum Kinder verhaltensauffällig werden - TV1 - Oberösterreich",
+      "published": "2026-12-27T14:42:42+00:00",
+      "summary": "Studie in OÖ: Warum Kinder verhaltensauffällig werden&nbsp;&nbsp;TV1 - Oberösterreich",
       "sources": [
         {
-          "name": "Neue Presse Coburg",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQajVpWmhpVVZhVU1kaUIxYWdJak13NHltMUhfMFVyZVJLdFFwZmVwbTZ6N3hUaFFiaERxNFI3d2JLV0V6SFh2Y3VOLVVRNS1jdmpLVl9OREdpcWRTMllOUG42dDdIRHZ2VnhSV3BkUTg0Q042aUhEYkRRVm4xakdMR2dxN2VWdWtfT3V4NFB1Qll2RXBaWVdaZ1FZN1pub1VQMGxKTV9GVDRfTUF1RTZVbzZ6UEdPU3poV2lveVVvZ3d1R0FxZWtkcFVRcFQ0U2w0Z2NGYlBzeTlJaHlBNUEtOFh1NF8?oc=5"
+          "name": "TV1 - Oberösterreich",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmRJMTF0OW1kT0drcGkzYVhqeWxxN2h3aVBqRWJYTi1wSzNHdjRKUXlub2Y0QW9vRFZodkZBY2l3aGR6SXZsMmZ1eGNzRzl6emg4MWZtSU8wa1hadXdDZ0lKSzBPRE5LOVFRcUlOS1ZjUFQwT1pPdHl1VElmZzZwX0JMOGZzRzM1R0xGVG1GR0NLWkFuRFFBbXRjNW82dTFIcjJHUVlRLUQ0QkFyRld3OG91SGpObUxiWE84cGpHX011ZmY1c28ydmxFQ29HVE1QSEdn?oc=5"
         }
       ],
-      "query": "Karzinom"
+      "query": "Pseudokrupp"
     },
     {
-      "id": "820b3a1f7a7f",
-      "title": "Katze aus dem Tierheim: Vernachlässigter Kater Garfield findet sein Happy End - MOZ.de",
-      "published": "2026-12-23T10:00:00+00:00",
-      "summary": "Katze aus dem Tierheim: Vernachlässigter Kater Garfield findet sein Happy End&nbsp;&nbsp;MOZ.de",
+      "id": "c648522c711e",
+      "title": "Die Verabreichung von Surfactant und die Infusion in die Nabelvene retten Frühgeborene mit schwerer Atemnot. - Vietnam.vn",
+      "published": "2026-12-22T13:45:36+00:00",
+      "summary": "Die Verabreichung von Surfactant und die Infusion in die Nabelvene retten Frühgeborene mit schwerer Atemnot.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "MOZ.de",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPblp4N3R4LWlDNFN6UGMwcEV5a2NydVRUUGlTVWxMVmwzc09rYmtFa0R0V0FZWGI3cUlGR1ZDdkIzMEhvMFgyTW1FNmV2TkdfYmtrdS1EZHAtXzdSQ0FKU3FoMlEyNDdKSlZ6Sm04blJVRWhDU05pX1I0cWk2RVcyUGJETGktRTRuN1V4Y0k5YlBFZWExdmIzbDl5ZDN6UXJyUnNacjluNHBNUGdRLXljNUhRcEhzQUgyMFp1dWtPUE5hS19DX1FN?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGpNaDI5RGxrT2R0Q2U0ZFFXS1RxRThSNGd2M0dnR3hBOWNQdDF0ZHZvVnhFTXVrbFd4bmFkUXV3NGlxS0Z5TUV0MHotWXg0dFhVM3NPSjU4NmZ5ZFdaQklJUkZuREVOZjJycWJUeXVwVnpuU293WWlJZ05ncWhDQkFQSFFDVGdFRThmUzdfZEFwWHFreWpMZGM3c1lwdGc?oc=5"
         }
       ],
-      "query": "Katzen-Aids"
+      "query": "Pulmonale Hypertonie"
     },
     {
-      "id": "8e3a80c6a2b7",
-      "title": "Good News des Jahres 2026: Diese 13 Themen in Mülheim machten Hoffnung und Freude - WAZ",
-      "published": "2026-12-26T04:00:00+00:00",
-      "summary": "Good News des Jahres 2026: Diese 13 Themen in Mülheim machten Hoffnung und Freude&nbsp;&nbsp;WAZ",
+      "id": "ec3e59bd016c",
+      "title": "Gossamer Bio-Aktie: 125 Millionen US-Dollar aus Finanzierung - AD HOC NEWS",
+      "published": "2026-12-22T05:08:21+00:00",
+      "summary": "Gossamer Bio-Aktie: 125 Millionen US-Dollar aus Finanzierung&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUWxkN0MtbFA5cFJxdF8xbDMtS203bnNVajYzdlBqQ1ZubTFUVGlkVnRyeFlyblNYZ053SE9fZVFIRGVkbXlwNEpWV2VIaGpvLUF2aVFiSzU0ekF4RXRianFaRXNXWE05Tjl2cHBtQjZ3emFtNWltald3RkgxcGlhd3V0SDlnMF9OZlQtMnRWWmFreUpwZ1RCM0g3cWxQdE50UGVXYnFRR1VXd3BhTFVneU1jSkx0N2lkWDhKbVRnbmdzb0lHbm92bWU0OC1wNWpkcHJZUzlB?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRC1vV2pCNkNjcDgtLWNLaWthMENiTkFMcDhmdUlyOWhrQjVmdzYxWXpEVmlmbEJXcUFTNHVFOVl4c2k1YTA2Wkt2eGd5anVZNzBMWnVZdkhjSXlTeVoxb2VrWXRwLWJuSko5Qi01d2JFb2lDUThBRWtwV0lQM0NRN01HR0xZMU1DdmdrdlEwdkc0RVhtS2RJMUFPVFhoWVlmSndjdXFMMVJ6TzRMY1NqR3dJeU1nWUxTVlE?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "Pulmonale Hypertonie"
     },
     {
-      "id": "f70a2d1bac49",
-      "title": "Südostschweiz Standpunkte - tele.at",
-      "published": "2026-12-24T22:46:55+00:00",
-      "summary": "Südostschweiz Standpunkte&nbsp;&nbsp;tele.at",
+      "id": "ec7a7c7ff7c9",
+      "title": "Vorsicht ist geboten bei Autoimmunerkrankungen, einschließlich des Raynaud-Syndroms, die bei starker Kälte zu Gangrän führen können. - Vietnam.vn",
+      "published": "2026-12-25T02:25:54+00:00",
+      "summary": "Vorsicht ist geboten bei Autoimmunerkrankungen, einschließlich des Raynaud-Syndroms, die bei starker Kälte zu Gangrän führen können.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGJldTVoMkFUUXlpc1QzRFNOOE8tODgyUDdlc29IU2RKSTFYdDJaaTNNWGRQc0lxZnR0SjFGXzlJeDdMM01KWk5zQlB6cVVRSUthdEplTVlqajhwcjBzNXEtRll1UUs3VUtXelRSSDhwQ0IwVS1HOE04TXlXUnVWSVlaaXFHY2hEbDlyc2JudkxEbkZLY0VUTXpfUWV2ZnZhMW42N1RjcC00S2VpanBWVklsRzNjbHphcXZETVJ1N1JWOWM3S2c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnV6d1JiWVRHdjFzSF9sOGZfVnotTlg3NTN2V3NYSmNTWEtKOEZ1T2hmR0t6NkFMVUhsLUl5blFQOFQzbWVVNG5iN1NRYTgyZ2VJUjhnbTg1bXpDSDdTdl9oTjRaYThmTUQ2WmZ1NDVnQzdyeEp4aFUzZl9mVEZsY3ZZOUYwQklTeXVYTnhuRkVMUUNqOHZKR2t3Zw?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "Raynaud-Syndrom"
     },
     {
-      "id": "5387b5dd9bd3",
-      "title": "Rührende Aktion dahinter: Roter VW Käfer geht in Bamberg viral - Fränkischer Tag",
-      "published": "2026-12-24T12:05:00+00:00",
-      "summary": "Rührende Aktion dahinter: Roter VW Käfer geht in Bamberg viral&nbsp;&nbsp;Fränkischer Tag",
+      "id": "a81fdfc4c50d",
+      "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann. - Vietnam.vn",
+      "published": "2026-12-25T02:16:35+00:00",
+      "summary": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Fränkischer Tag",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVJtdlM3UWR1WmozaUNUbllmU09XbEsxRUpFeklJOWk2S3gtamYzQ29Uc3RwcndmVkF6RGxYN1BCZWh4c3FyY3FJX2JIckZ3NURfNkJ2V3J0dGY5bU1WOGJpYzdWckdhb1djLVlNMlpnTWJsdl8zcnhnZGd6QW1tcFJuX1VlOU0yTUZpckwta3psVDVXeWRtMVAzX3hXNDhRZGk4OXZKLUd5cUZrZUxTM2JxYzdxQ01oLWpYWnV3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "Raynaud-Syndrom"
     },
     {
-      "id": "b688f1bb9cb4",
-      "title": "Stiften statt Spenden: Stiftungen sind nicht nur für Reiche - WAZ",
-      "published": "2026-12-22T18:13:16+00:00",
-      "summary": "Stiften statt Spenden: Stiftungen sind nicht nur für Reiche&nbsp;&nbsp;WAZ",
+      "id": "d5574620ed6d",
+      "title": "Eine kalte Dusche kann bei Menschen mit Kälteurtikaria eine anaphylaktische Reaktion auslösen. - Vietnam.vn",
+      "published": "2026-12-25T00:16:46+00:00",
+      "summary": "Eine kalte Dusche kann bei Menschen mit Kälteurtikaria eine anaphylaktische Reaktion auslösen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUm9SQ2RYXzNhQlhSRlg5eHVjYzBicnA2VXNUNVdVTUl3dDRTS0RMYTItQTZrbFdIM3IxU3FvTHpXaWZiemhGZHFva0RLUGFiekc3VGdfV0dQVXFVLTBLQnVsTjUwelR1UG5RVTdFalJtR3RSeTh3NUhGSkFEUVNzc042eE1DbXZuR1V1M21Ea3dOZVR0YnJHNXJLaDQ2OWpsVWgwSGI2U1pESDdSTkEyS0Y4Rl9QUGwyZWh6bzRYdl9IaWdHUlc3SmkyZjc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWdqbVdBdUd0bS1URGF1V1NDUk1JOE5jTjIyYlV6b3p3cVdwUFB1cjZJUXpsOFFTR1NleUREcFhuVFZVcUtiRmNWVEMtY1F6VUZVM19uRXZGMWc1MlYwcGhjc1Z3YnV1Y3FsNDMybU0wZTdVSXJqVkVlQlhSaXFkWWJObU9GSFBnSnZIRXpXb3JSYlVoWVRN?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "Raynaud-Syndrom"
     },
     {
-      "id": "cd03a9f9d775",
-      "title": "Corona, Grippe und RSV auf einmal? Ein Virologe erklärt, wie selten Dreifachinfektionen sind - Merkur.de",
-      "published": "2026-12-24T10:40:00+00:00",
-      "summary": "Corona, Grippe und RSV auf einmal? Ein Virologe erklärt, wie selten Dreifachinfektionen sind&nbsp;&nbsp;Merkur.de",
+      "id": "ce78f0a53791",
+      "title": "Extreme Kälte kann bei Menschen mit Autoimmunerkrankungen zu Akronekrose der Extremitäten und anaphylaktischem Schock führen. - Vietnam.vn",
+      "published": "2026-12-23T13:20:27+00:00",
+      "summary": "Extreme Kälte kann bei Menschen mit Autoimmunerkrankungen zu Akronekrose der Extremitäten und anaphylaktischem Schock führen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnpRT0hPdkhaSVFSa2VzUk9pZ0Q0eEpOS3BEWHJfU0dVRXZRTERiQS02MjY4WVdXUXdINjVmRUZZYW5pekZjWXlBdmt6ODhDbkxQZXptYUlOalFxNF9XeWIwVVhBUmRTZk1DREM3cG1PbGJZMGxMLTVSSzdJU2ppaHZSWUtPSlg3cks1LTNzN2wzcmd3YzNhTEYxNWhINlZkR3c0Z1VSU3g2NGFMVFVMVzB2cw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0FTd19UWlJVM1F2Ry1oLXBvOHJ6S3NtUEZyYjNGUGRuVkFMUGo3blYtbXI2OGkxN0RoSjNHQlNGYTlUSGJVU2dSaWw1UDZPOWJrcndVY09QSjcwdF9MUFFxQm1LMXNwbTFlaF92dW83RTJTbE04V2hjaTg0bHp5MEFBa3RJbVJoRHM5UkF2RUF5THdpNlhtWlBTNlQ4dw?oc=5"
         }
       ],
-      "query": "Koinfektion"
+      "query": "Raynaud-Syndrom"
     },
     {
-      "id": "7cf3f4a32877",
-      "title": "Der Gast-Autor - PressReader",
-      "published": "2026-12-24T10:59:33+00:00",
-      "summary": "Der Gast-Autor&nbsp;&nbsp;PressReader",
+      "id": "827390d240cb",
+      "title": "Warum habe ich ständig kalte Hände und Füße? - GEO.de",
+      "published": "2026-12-22T11:02:00+00:00",
+      "summary": "Warum habe ich ständig kalte Hände und Füße?&nbsp;&nbsp;GEO.de",
       "sources": [
         {
-          "name": "PressReader",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb2FQTnM5eWh3X2ZnNmE2UmVZY2szLXVCVGdtM0w2d0loSEFmbEN1Y20xekp1UTN6a01EMWJaMHo2VjJCNE5aVG5pYkJSUEk3RGMyMEptdTFDV3NlOTRYMl9UeVBLNjlBZmkxVU94TUhlY0h1YUFxSHAycE5rNm9JblBfcE0yaFVYQnVLcS04UUk3eGdVeVZtZHMyV3ZRSklLQWtr?oc=5"
+          "name": "GEO.de",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3VSdzgtZTItWl9xRGNEcWNxZmxLa2diMFNCMEhFT3c2ejFRMEcwZW9fTWEwTG9ZMTdxUkFOeDRaa3V4R3dPV0RxM2dlVnBVU3RuZVVoZW5qTVpvS0FrVThFRGZiU1JjU1VzU3FBX0VZWTl0bmlwaFFZRWFMU20tem1FLTU4Y0YyZEF2RWh1UUtONGxXT2c2WFNxUDdUX0RM?oc=5"
         }
       ],
-      "query": "Krampfadern"
+      "query": "Raynaud-Syndrom"
     },
     {
-      "id": "1047e13321ba",
-      "title": "Gottschalk meldet sich aus der Reha nach dem Krebs: „Großer Optimismus“ - BILD",
-      "published": "2026-12-27T15:10:19+00:00",
-      "summary": "Gottschalk meldet sich aus der Reha nach dem Krebs: „Großer Optimismus“&nbsp;&nbsp;BILD",
+      "id": "502eed899e9a",
+      "title": "Äpfel für die Darmgesundheit: Neue Studie zeigt, wie sich Ballaststoffe beim Kochen verändern - Frankfurter Rundschau",
+      "published": "2026-12-23T11:13:00+00:00",
+      "summary": "Äpfel für die Darmgesundheit: Neue Studie zeigt, wie sich Ballaststoffe beim Kochen verändern&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMkREdV9wT2RaSWRmLWpDSjFXVVlsTUpYTndYLWtHbFp6MTVBY0tvclVaR2YzMzdUc21zQlNWYmlUcnNReUJLQmZIY0M5SkM3eDN5SXQ1S292d3VSVnR0V1laaUdrdnFYM1hjQ09IS3BGbFVFWmUzR3I3WkRrOXNYUklZNnRIdzRlYjQzUUNNNG8xaTM3SXlfTzlQR0w0UXF6Wm5PaEV3RXRnaGM4OENyYm5PSWpEZGVib3VGTXZkQUlySnJEcUlWSVQyNGFKSWM?oc=5"
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa2dKWjBKRTNmX0N3S1Q1dlpNMWQ2RWNjdkFOeUJ5amRUcWZSSnRid1kxLXhNcFhxMjBxNFhkUnJIdEU4ck1uaHhXRnlKY2FiZG5uLU5VVGxRV1RZZm1oZ2lLakdTdlJpRzl2Y05TV0p4ckNRaWNPUHZSWmlTSmNWZGkyLWd0UnllQlQ5ZlVGNENZVm9maE91b21vcWRMX0gtQmhvalJCUE5vZw?oc=5"
         }
       ],
-      "query": "Krebs"
+      "query": "Reizdarm"
     },
     {
-      "id": "b29ce98c708f",
-      "title": "„Vorher hat der Krebs alles bestimmt\" - RP Online",
-      "published": "2026-12-27T13:42:00+00:00",
-      "summary": "„Vorher hat der Krebs alles bestimmt\"&nbsp;&nbsp;RP Online",
+      "id": "de7a8b064ecd",
+      "title": "Magenschleimhautentzündung: Diese Lebensmittel sollten Sie (nicht) essen - Hamburger Abendblatt",
+      "published": "2026-12-21T07:38:00+00:00",
+      "summary": "Magenschleimhautentzündung: Diese Lebensmittel sollten Sie (nicht) essen&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd3lDc3FUczNlV0pTS3IxMHJHejF6UEVhOHhSc3k5b2ZCOUJhbFdsWkFXRUdmMlF4VmxMbkVCM21rbHBncnk4U2JJOUVrV2NDM2VlbUszVmZVcF9vLWd4TEpYRDcwZVJvQ0hUWG5vQXhDNGVpNFBTdVNJV1BIbUhTM19VMlJwb2N3cnpTSU1QbU5YOXNBNVEtd0Y4dGxRX0FIUU1ZZXF6VWdiMG5SOW1BcXlPOTRNREk?oc=5"
+        }
+      ],
+      "query": "Reizdarm"
+    },
+    {
+      "id": "5aede3816221",
+      "title": "Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem \"laufen\", selbst wenn sie Ruhe bräuchten. - Vietnam.vn",
+      "published": "2026-12-23T02:41:59+00:00",
+      "summary": "Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem \"laufen\", selbst wenn sie Ruhe bräuchten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5"
+        }
+      ],
+      "query": "Restless Legs"
+    },
+    {
+      "id": "abfb94587118",
+      "title": "Rheumatische Arthritis: Rituximab erweitert die Therapiechancen - Deutsches Ärzteblatt",
+      "published": "2026-12-21T01:27:52+00:00",
+      "summary": "Rheumatische Arthritis: Rituximab erweitert die Therapiechancen&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX01nVU01VEtEUUhBZWJYb05ONUtvTndCandyeThUaWwtX1dlZmtRMnNVVFpLeHp0MFZ1ckpTaVZRRzhmWm04WFZOb05mMGk4Y1A3OVRsUnBQcVNkcm9TdWVjU0lVQ1JoLTJ6SWhvZHNNZF9CZ243S1l3cVFnRWdOenBfZkJsYUVvXy16LUZ0b1M2aGhsUXFYYnl5M1JsbnVOVVBHc0lXRTFTX3ZKUmFsVVNVbmhZVVpud1FacXM3eXZNRmQzUm5yVVQzcF9EZw?oc=5"
+        }
+      ],
+      "query": "Restless Legs"
+    },
+    {
+      "id": "678120ad8a8c",
+      "title": "Buchs SG: Salmonellen-Verdacht bei Bio-Eiern - Unfallmeldungen.ch",
+      "published": "2026-12-24T07:15:00+00:00",
+      "summary": "Buchs SG: Salmonellen-Verdacht bei Bio-Eiern&nbsp;&nbsp;Unfallmeldungen.ch",
+      "sources": [
+        {
+          "name": "Unfallmeldungen.ch",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTHRHcmdiVDkwZEg0ZVMzcGo5ekpmRlhQMmFNSHJqRW80VTZvSUx1bnZDM1YtR2xoUVZqdVZ4emZBQzlGaENPcUVXY3l0M2hMNU9kMS1OR2tvNm1IUzdZTkJiUlVFdGVGQk5NZzNFYUxxN2tRU2ctQlV1bnlpWGdEc1c0QThfbkdicmfSAZIBQVVfeXFMTmpyR0k5ODVVcXlZNi1NOHJ0NlVqZjJJU2FxU3lNSVBhRGpadGxhUEhQVmd3azNQVHdZNlRvVVcxejRicVNGN19Zc1N3WVdJeHBFdE9RUEZYajljRl9OVVdVaWI5QXc2aGlfMTkwSGJQR2ZNVl9DMGpnOFVGQTMxSENGVEI4QjUzZEZEMC1PcG1XS3c?oc=5"
+        }
+      ],
+      "query": "Salmonelleninfektion"
+    },
+    {
+      "id": "dd5fba32b6b2",
+      "title": "Salmonellen in Hähnchenfleisch von Lidl in Prag: Warnung der SZPI - Around Prague",
+      "published": "2026-12-26T13:14:37+00:00",
+      "summary": "Salmonellen in Hähnchenfleisch von Lidl in Prag: Warnung der SZPI&nbsp;&nbsp;Around Prague",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUDRicEpEU1gzT0Fxc2xIbktORTVtRkZxRXF3c0ctc2h6UlUtY1l5NHVrRjk0WTNWOTZDN3k4Y1dmSmZHY1hSQlA1dmxwM25iNkpJWTVjRnNpeDY1NUtsWnFlOURvUjd6bEprcVRUUlFaQURJZ0hjdWYyM0o0QmNjNV9hYlAxRVlzLTVzNVNmaEJrMjBKZThCYmNMbkY3Zw?oc=5"
+        }
+      ],
+      "query": "Salmonellose"
+    },
+    {
+      "id": "dd0642332f1d",
+      "title": "Kaufland Tschechien: Rückruf von Ente, Hähnchenschenkeln und - Around Prague",
+      "published": "2026-12-26T03:59:05+00:00",
+      "summary": "Kaufland Tschechien: Rückruf von Ente, Hähnchenschenkeln und&nbsp;&nbsp;Around Prague",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQek1PNHg5cDhob3dGLU9TR2NUempsYW9leFAwRlI5d3pkMFBiVmlPMEFzcHBaMFVRdjEwSGMzUjhpcmM2dzhxWmd3aVdsY0syY0RrNHkzaVVCaGMxME5KaHV2T1p0NElKRllUNDVkbXM0Zm93Qk41QTk2S2h5aFUxREI5N2JGb3l3ZG05Ykp4T1M1ZDRjbUE1bTc2bUYwUQ?oc=5"
+        }
+      ],
+      "query": "Salmonellose"
+    },
+    {
+      "id": "427c62bdb086",
+      "title": "223 Millionen und Salmonellose: Was läuft schief bei der Ausschreibung für Schulmahlzeiten in Kiew? - Kyiv1",
+      "published": "2026-12-24T10:30:21+00:00",
+      "summary": "223 Millionen und Salmonellose: Was läuft schief bei der Ausschreibung für Schulmahlzeiten in Kiew?&nbsp;&nbsp;Kyiv1",
+      "sources": [
+        {
+          "name": "Kyiv1",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdk1BSFl6Tkh3SVRLVnpBUDU2aXQ4dUhqUEtOLUxnRlZJOFFtSTZPLVE3MVNYSENWc1ZlclA1cU83Nmhqck9TdEI0V2VFRUhPcWFlMFBMQ1NzRE9LR2psbjJHV2lwZWxMZ3l2cndwODJYLThDMWRDaWVDU3VXQjdtdVZFZHA3cUozdEpGamZkVG1NYmVMWVJKNmJPRlhZRmNPUG9lSjJn?oc=5"
+        }
+      ],
+      "query": "Salmonellose"
+    },
+    {
+      "id": "102353d8a017",
+      "title": "Dexamethason: BfArM ergänzt Sicherheitshinweise um zwei seltene Risiken - AD HOC NEWS",
+      "published": "2026-12-21T07:48:11+00:00",
+      "summary": "Dexamethason: BfArM ergänzt Sicherheitshinweise um zwei seltene Risiken&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUxyQ2Y1LVYyYmI4T2c5aVZURU50YzB5VEx0V09JMk43NjN6OEZGUUhQaTRaQ3RXNUZqaGZGZzZRazlXUDA0UVJ2b1JxdWcxdjhWZ0ZyOC1hVjFxRXE1UTBJOHVYT2lYZzQ2MVZJRU1OZmtRZVZtMk1wRDRZbTRVRnVHQXRZOU16bW5zNDYzRlB3Q19qWUFxOFFWaHlHMjExT1JPQXloNnQ1NWFKOVNreGFLWkZGemducXVjVg?oc=5"
+        }
+      ],
+      "query": "Schilddrüsenüberfunktion"
+    },
+    {
+      "id": "ec859b71cd6a",
+      "title": "Gerüche schlechter unterscheiden: Hinweise auf Schizophrenie im Gehirn? - Periskopi",
+      "published": "2026-12-26T15:11:25+00:00",
+      "summary": "Gerüche schlechter unterscheiden: Hinweise auf Schizophrenie im Gehirn?&nbsp;&nbsp;Periskopi",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFpKSkY2dXFWdGpvVkN4LXNxMVZ5cW1CNG9xMkZ3eG5iUGluLW9feDJBeEdncUNDclBKVEtBeDkwb2lTWHVYalNvZG5MdVItcy0zZVBhSGpfVHdyczhkT2JFRWZRZEFURGZNZXBoZkhrZ1FyclZidm5YcmVsTlc4bWR0ODJUeG9oQ0pvMWd0RkFzR3huYmpHQ2lnQQ?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "77fadb9270f6",
+      "title": "Hamburger greift im Wahn seinen Nachbarn an – der Terror begann schon Monate vorher - Hamburger Abendblatt",
+      "published": "2026-12-26T05:35:00+00:00",
+      "summary": "Hamburger greift im Wahn seinen Nachbarn an – der Terror begann schon Monate vorher&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdW9CYXVoaVREb18xallGREdFRjQ1ZUZfWi1qendDQ01VcF9hZEVDNHU5Tkw1VndqQmZ3dmVZcFpRUE44dzRCSUNGanRseE5BdlpKQnZxS0U5dUdvVWVpYzlOT0NmNm1YOHNhTUdyOFQtSk44Y3pXRXVSRVV2RWJfSnBOSURBdVdVY1BXTHFkWG9hWmZEemVyQmVmMUlOaW9zc09uLXpBekhMOW8tS19SVUVnY1cwTkhIV0M1VDF0bF9CUnZsNGtYOXk5T2xhMnNXUUczUFZENU0tX1FK?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "b06456480b18",
+      "title": "Ex-NBA-Profi Shannon Brown: Familie bittet nach Warnpostings um Hilfe - Dosya Haber",
+      "published": "2026-12-25T21:54:00+00:00",
+      "summary": "Ex-NBA-Profi Shannon Brown: Familie bittet nach Warnpostings um Hilfe&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcUdBWXhEbjJQR0R5aE5VMVlBdlI1Q2RwWWVoX2ZHV3laT3duYzNsRThLemFOR0RxZDljUFpOM3RkckR6MW1iTUJPb2FkYXh2cFZxMTQzdXBwd2tJeWJWeS1fZ3R0bkRCd1Iwd3FubjYtcGZJdTdNMll0ck5MaGR3a0FFTUUyQk44Y3lrRFFYcWJmb1BmUDVUZ2dockhTMVFhMklHLWZLVU9nbTAyWU1jSQ?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "8da3c5c78df7",
+      "title": "Robert Downey jr.: Vom Problembär zum Hollywood-Star - Kleine Zeitung",
+      "published": "2026-12-25T14:30:00+00:00",
+      "summary": "Robert Downey jr.: Vom Problembär zum Hollywood-Star&nbsp;&nbsp;Kleine Zeitung",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWdLLTBXUjE0blpwckdxNWlVQnBlZzBDTTA1TlF5M2NISzQ2V0g1Y2NZQnpia2gxUWx4eEFHSzFiTmg0NEhjd01sb3NmeFMtMFB0NkNaek9pOENBcjgycjZQNjJkNV82Zks4dXEyYzRGWWNaSXlycVFxbzlsaVpqNms1RmdWNXk2ZHY4S19PWURhSDF3ZmlfdEVOOWVsd28?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "1f18e240c1d2",
+      "title": "Prozess um Angriff auf AfD-Politiker in Mannheim: Mann muss in Psychiatrie - SWR",
+      "published": "2026-12-25T14:00:00+00:00",
+      "summary": "Prozess um Angriff auf AfD-Politiker in Mannheim: Mann muss in Psychiatrie&nbsp;&nbsp;SWR",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdF81cFZocFlMRkVOaUlHbjVvWHBla21VSklWQll0QndhcXdVUkNGMjVoQkpIYVFuYVpsVTBfUzRLVFpSNnA1bE5QMklranluYzJ6SlU1bHRDc0pOTzRsSlg5N3d0MndtVFBOSC1ES0FJN0NLTW14dmYwdENmcFhFakJXTGRCWFJkaEdXRXlObW9EdGt1Vy1HWHRJTUZycE1kSnRNTTd3WGwxQ0JLRzVMOGdET1E3RUdDUUFwaE5ETEFaekJhV3JfMFJwWWlIZmJ4ZWd4R2wxVUg?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "476cf2b3cdf8",
+      "title": "Nach besorgniserregenden Posts: Ex-Frau von früherem NBA-Star macht dessen Schizophrenie öffentlich - n-tv.de",
+      "published": "2026-12-25T11:04:58+00:00",
+      "summary": "Nach besorgniserregenden Posts: Ex-Frau von früherem NBA-Star macht dessen Schizophrenie öffentlich&nbsp;&nbsp;n-tv.de",
+      "sources": [
+        {
+          "name": "n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWI4UERDYm1SV25WaGlqdGllc0lIa3hqQzlicVo2cUpEYjAxdy1tZ0NLZVdpcURkMlZENG02WHFmTWZyUjEwZkM2UXNsMXRFYUZmMzVYUnpITWhoZExxQlItSTNZa3F2dmU3UVAxcDB0QTRadGhzMi1HTW9Kd0lfeW9UQXJUV0RVZy10cDFRWVUtU2JvWHM2OUR3el9OT3N2OS10NDVDeXM3YmRWYzJaUg?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "164a73600380",
+      "title": "Die \"verrückte Familie\" Galvin und die Suche nach dem Wahnsinns-Gen - Geo.de",
+      "published": "2026-12-25T07:30:00+00:00",
+      "summary": "Die \"verrückte Familie\" Galvin und die Suche nach dem Wahnsinns-Gen&nbsp;&nbsp;Geo.de",
+      "sources": [
+        {
+          "name": "Geo.de",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdENwcmdkR0FsVDVBalFPUGZ0SGpLVU1Kb2FrY21EdzBaMzJsbXdWcnlRc0hLZGwxaDVUMlVSdmxlZHVrdHZFVjNrdnBkdEZNeVNoM1cxZFo5dmw5U1VxODVnOFY3X1E2Y3N2U003WXNMRUxfbkVqRWdNQmRkbmYzS1VoOGRTSjR6Y01jeTNJZFlVZUhrQURYQU81bTJqNGV4MDZWQkNRYk1Jelpk?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "93e19e46762f",
+      "title": "Mutter stellte sich mit Kind auf Bahngleise, um überfahren zu werden: Warum sie freigesprochen wurde - SWR",
+      "published": "2026-12-24T23:00:00+00:00",
+      "summary": "Mutter stellte sich mit Kind auf Bahngleise, um überfahren zu werden: Warum sie freigesprochen wurde&nbsp;&nbsp;SWR",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZmFJci05bi1vT2xrZVhmNWdiTGRjV0djaHlyczNuUnAxMFFwT3dMMGRvVUdVRmxndXgzbGJ4ZXduRnBqakdzUHFyN1ZkZEFNdzdpZ0hjWUEyZE9jX0pOS3pRUVBSWC04R05iQUpTVnJ0QlZBUVVDMlFObjBwYm44SlA2VXN2M1YwSmFNOGs3TWJTZ3VfeFVaYmlaVUVUWGRkbzRUR1Z0RkpaUkVtU2VaaVVMaW0zNGhiVWFPWlJ0enZpT1F4MndEbGFYeEJBWHhrclBKYWs5S0Y?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "0eeae99ebec5",
+      "title": "Nach Taxi-Diebstahl – 24-Jähriger darf mit Vater nach Rumänien heimreisen - RP Online",
+      "published": "2026-12-22T16:25:00+00:00",
+      "summary": "Nach Taxi-Diebstahl – 24-Jähriger darf mit Vater nach Rumänien heimreisen&nbsp;&nbsp;RP Online",
       "sources": [
         {
           "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1hvYUNlRDN3bmRraFUyRW9jSGkyejAwZ1RtTS1wWUxsLW9FWnJFclRONmc2WDJuNy1fQnJ1ZkNqMk1DaUtCYi0zNFhfQ3JPSG1CSG8zVy1iSDFmeU5wbE5RN0t6N3BnOU9sSTg5R3FtQXRNWTdQejRteDFSRFEyZ2w0VzVrZWsyaldMM3c4Nk5yNlpfalFuUWtENVI2WjlHSVJVT1RqdDBwUlhtM1FDdHVGSmRvcUc1?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTDhPNFVEZ3cwb0tqOTNraUlpUV9zZHNLc0pUN0F0aU85dVNrQWMxLXpmUFhpYmh3YnVaZFkyUFhHMEVrYUdOeUMyajdQdHRmc2N5WWcwTWw1YzdMSEJGdjJfT2xHcGtpTjNLQ09KZnVzbmVZZUdPMl9rc1JoU2Q4V3Jfc3FXcmY1aG4taWJmZ21qNTJBbjlsN1VQejVGdE8wdGJ2czZ4Vll3RWhydEpYR0dnaEoySlNHc2c?oc=5"
         }
       ],
-      "query": "Krebs"
+      "query": "Schizophrenie"
     },
     {
-      "id": "9ac9ad11062c",
-      "title": "SpVgg Pirk trennt sich von Trainer Stefan Krebs - Onetz",
-      "published": "2026-12-27T13:39:47+00:00",
-      "summary": "SpVgg Pirk trennt sich von Trainer Stefan Krebs&nbsp;&nbsp;Onetz",
-      "sources": [
-        {
-          "name": "Onetz",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU81UlJmYVgxczE2dVhHSFYtcFBYLUJ6WE5OMFUyZFFwTkpvd3BtY0dPTXZrYUowT2h4R3FtZ291bXc5Sngzb1FTSHowNXRHbUVreGxseWVpODlJQXJoREJyaHYtUGxWSUVZV0JDNXAzM3ZDaG1vdXg2ci1sa2hZTGV3d0x3S04tcTBHaWFR?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "aa4e877db2dc",
-      "title": "Patrice Aminati bei MAY WAY: Krebs, Gehirn-OP und Trennung - BILD",
-      "published": "2026-12-27T13:04:21+00:00",
-      "summary": "Patrice Aminati bei MAY WAY: Krebs, Gehirn-OP und Trennung&nbsp;&nbsp;BILD",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGQwVVBHTDJqQ0xWMlJTQXJKUlM0c0ZhdGV0by1uRzA1alB0aTZKeFYzUzRZY05mNDdiR3RlMXJvUk5mVlR0Y1ZuOWxLcnJ4SWREYktyZ3ptX0hXT24tUHlLTFI1U2ZkTWVkUUtuTkVIWGNZRlV2NTNzMHpEQ0x1RXZBY0s4UUFoVWY5YS1vSWRQU3hJVTd5bVFsUi1DUTVvenJPdE1MR2h4Y2JLa2VLMEFpOTM?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "a1e5d46f19f5",
-      "title": "Neue Medikamente 2027: Hoffnung bei Krebs, Abnehmen und Herz - WirtschaftsWoche",
-      "published": "2026-12-27T13:03:32+00:00",
-      "summary": "Neue Medikamente 2027: Hoffnung bei Krebs, Abnehmen und Herz&nbsp;&nbsp;WirtschaftsWoche",
-      "sources": [
-        {
-          "name": "WirtschaftsWoche",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWG9HRTJtUXNWZEMwUWdON3dOallKMkZhWWdUdWhZSmViMUIyWnQ0eGxiUndhS1QyczdFZ25QVmdGdWF4dGhmYm95SjF4Y3VpSWcyVXVkQ0c5QTN4clZ0QUpGSlBQSGU2YU5Vb081XzRKNzhHY0xIUWdZeG5qT1RjMllZYlRMejdneEJRZzhNbGUzWUk0b3ZhLXNvblZsTGUzczdqUUVVcEVoLWhaVXJGRnJoRFFMdw?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "6d26b9148db2",
-      "title": "Isabell begleitet Tochter Liah (12) durch Krebserkrankung „Hätte ihr mehr Kindheit gewünscht“ - Ruhr Nachrichten",
-      "published": "2026-12-27T13:00:00+00:00",
-      "summary": "Isabell begleitet Tochter Liah (12) durch Krebserkrankung „Hätte ihr mehr Kindheit gewünscht“&nbsp;&nbsp;Ruhr Nachrichten",
-      "sources": [
-        {
-          "name": "Ruhr Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0k3TjFRSzBxdWxwcEd6UUlBamM0amRVT3B3TlhrU3pOemFSVmh3RFdGcW1FNEVaeHFMZUFNRzdDU0VRcWZlM0ZJVGpqT2x4N1hZNm9FWC0zTl9DR3ktZ0VaVTZMTlM1ZDJfeWF1TE5ydkpCZkJqV1Z3dlNtVzlMQldsRGpkRGV1YUpfQU8xam1PSHEwS3U2Qnd4NE1BMzNqSEtIdlF1eDJ0cnFGNGJpWEs1TW9aMDVjc3lJSjJONWt4c3cwWW9lX1lUQ0J2Z3ZTcEE?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "fdd6a817bb41",
-      "title": "Krebs: Star-Koch Johann Lafer will Kindern „keine Schulden hinterlassen“ - Kurier",
-      "published": "2026-12-27T12:15:00+00:00",
-      "summary": "Krebs: Star-Koch Johann Lafer will Kindern „keine Schulden hinterlassen“&nbsp;&nbsp;Kurier",
-      "sources": [
-        {
-          "name": "Kurier",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZzJNcmVJdFFaeEJfSXROSU1EZ1p3a3FlQmU5NmJUdnJmU2d3Wi0zei1wbFVlQzVsRUZyektCWGxwMzVZLVlsMzFYa0ZOYUFCQzNkTmhMS1UtdlB3cDNGdFNGTGlUSEtpZUdmVm5QUkRjNWd5aXk5b0R4MWlLZFQzaFpUem04UQ?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "56cb9a0d6b9e",
-      "title": "Fränkischer Medizintechnikhersteller erreicht Meilenstein im Kampf gegen Krebs - inFranken.de",
-      "published": "2026-12-27T11:31:00+00:00",
-      "summary": "Fränkischer Medizintechnikhersteller erreicht Meilenstein im Kampf gegen Krebs&nbsp;&nbsp;inFranken.de",
-      "sources": [
-        {
-          "name": "inFranken.de",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSVRsWFJpdlprdnl5U2NzQlRiVWR3cDdtVUhUZWl0aEFOODhfYndsZHhtaldjUE5PU1pMTzBFWEdvejFseXZCY0N2UndibHprSkQxQ1ZldTBlWjRkNWhDVi1jOGJyVkJrVjFXcXpSNUszQ2lOdldwY0lxdkQyN0pWcVFnVkpTRTFFMnBJUWhtRGxNQVBGX0xaaEMxUnR3NzgxS2xRZ0t0RnNkUFFhY0VoNUhZY0FuYUFZWGlpelFRQlFpXzBZQk1CaHNLR2wzQQ?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "568cbf4fc697",
-      "title": "Johann Lafer: Trotz Krebs will er Kindern keine Schulden vererben - BILD",
-      "published": "2026-12-27T09:32:05+00:00",
-      "summary": "Johann Lafer: Trotz Krebs will er Kindern keine Schulden vererben&nbsp;&nbsp;BILD",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV0tCSVdDMlp2NGI1T0M0RndLbGhFRElvejZVZGNIbnh1aWxOd1JULVpZSEFDd0MtZHVlRkhJZ2dBTG5GOENrSndfNHZpNTU4bERDLVhMR2JYV2NFRFkwVVpuOXZET0FLdHpqYUlZMDZMcXIycFFocEpxa0YzdDV4cnNOQTVOZDNCZl9vVjVVNElZQ2pWWlFhVDhMWWRXVC1GT2JJZ2dLazNXajVIRUkwVnMxYU1Zakc2aVF4OF82Qjk2Y05UdDlSRTNzekQ3ME9fTVR2Mw?oc=5"
-        }
-      ],
-      "query": "Krebs"
-    },
-    {
-      "id": "746cfec2deca",
-      "title": "Krebs in Vetschau: So geht eine Frau mit der Krankheit um - Lausitzer Rundschau",
-      "published": "2026-12-27T06:41:00+00:00",
-      "summary": "Krebs in Vetschau: So geht eine Frau mit der Krankheit um&nbsp;&nbsp;Lausitzer Rundschau",
+      "id": "32b0a148bc86",
+      "title": "Bombendrohung, Messer, Erpressung: Warum der Beschuldigte als freier Mann das Gericht in Cottbus verlässt - Lausitzer Rundschau",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "Bombendrohung, Messer, Erpressung: Warum der Beschuldigte als freier Mann das Gericht in Cottbus verlässt&nbsp;&nbsp;Lausitzer Rundschau",
       "sources": [
         {
           "name": "Lausitzer Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTZFRnlYbDFZT0NFczlXczNkUHg5RVlYR1R4Rk8zNVJSNVVrcnpZT2xPMnJxemoxdE5ZOTdmTGQwYlM0amloSG1wU1dnYjYxU1R1NndBUGF4VHl3OEhOdGNHS1JaekxER0R2Y0M0MWcwU1c3U1QxRHRPMUFoWDBqd1RhZlF1LWJ3LVA3b3lSU05BWmlLSmF2eFN6dEpvT21nREN6cnczUUl3ZzIwRE80VU5pMUU3UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOczJkWkpEOXRUZVBPR1pIYng3dlNBRkdKaV9fSHV0MHE3dzlwWDhZMHRMWmJQTDBoaC1CRXRSWW0xWWlKTmVEd1VpT0RKQmNQZHRINFFMMElXU2NIakg3azYteTRrQnpabkQ0Z0RJOEpQUlRMOF96SWhmalU3YTRhYVhZOHQzYzg5MFNoRWczT2xmSTM2c29VYkR6Q3Jid25tRUJBcHpyR3A4R2QzMzA5aF8wSnlzVzl6Tnoxemd6b2M0d09BMl9hTU1DYnRHRkI5QjluWmtteGZEY0VWUjl1djBHY0VhZVBhOURPQ0tFWjYxQTg0VmE3NGVB?oc=5"
         }
       ],
-      "query": "Krebs"
+      "query": "Schizophrenie"
     }
   ]
 }

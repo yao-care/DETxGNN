@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cilastatin. 9 vorhergesagte Indikationen."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cilastatin?">
-<strong>Cilastatin</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Cilastatin</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cilastatin mit den
 <li>Paratyphus (paratyphoid fever)</li>
 <li>bronchitis</li>
 <li>Diffuse Sklerodermie (diffuse scleroderma)</li>
-<li>salmonellosis</li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 Salmonellose</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [223 Millionen und Salmonellose: Was läuft schief bei der Ausschreibung für Schulmahlzeiten in Kiew?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdk1BSFl6Tkh3SVRLVnpBUDU2aXQ4dUhqUEtOLUxnRlZJOFFtSTZPLVE3MVNYSENWc1ZlclA1cU83Nmhqck9TdEI0V2VFRUhPcWFlMFBMQ1NzRE9LR2psbjJHV2lwZWxMZ3l2cndwODJYLThDMWRDaWVDU3VXQjdtdVZFZHA3cUozdEpGamZkVG1NYmVMWVJKNmJPRlhZRmNPUG9lSjJn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Salmonellose</span>
+
+<span class="news-basis">Bezug: “Salmonellose” → vorhergesagte Indikation „salmonellosis“ (L5)</span>
+
+Quelle: [Kyiv1](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdk1BSFl6Tkh3SVRLVnpBUDU2aXQ4dUhqUEtOLUxnRlZJOFFtSTZPLVE3MVNYSENWc1ZlclA1cU83Nmhqck9TdEI0V2VFRUhPcWFlMFBMQ1NzRE9LR2psbjJHV2lwZWxMZ3l2cndwODJYLThDMWRDaWVDU3VXQjdtdVZFZHA3cUozdEpGamZkVG1NYmVMWVJKNmJPRlhZRmNPUG9lSjJn?oc=5)
+
+---
 
 ### [Nebenhöhlenentzündung: «Es werden viel zu schnell Antibiotika verschrieben»](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZKVzZFc2RDUjRUUXlKZGRxdi1EamhPc3FJR0NYaTF2WmZDM1RuVTU4NDA2TFpsRFBlVEFuZ3F2aThaMzBVdFZwSHI3Ny1QSFVBWHdzWHdtYlY3SloxSzl2UldPMVdRRG5WUG92enlnbnRtb2EtYmphSE9DWUlvdEM4SW5xRDdnNFBDYWg0dG9iNmQyWm9HR3B2NUEwRS04QzdOemVta3VpOGZoZ29fTVJDbWtoZw?oc=5)
 

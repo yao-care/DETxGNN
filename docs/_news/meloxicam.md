@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Meloxicam. 8 vorhergesagte Indikationen."
 permalink: /news/meloxicam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Meloxicam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Meloxicam?">
-<strong>Meloxicam</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Meloxicam</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Meloxicam mit den 
 <p><a href="{{ '/drugs/meloxicam/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Rheumatische Arthritis: Rituximab erweitert die Therapiechancen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX01nVU01VEtEUUhBZWJYb05ONUtvTndCandyeThUaWwtX1dlZmtRMnNVVFpLeHp0MFZ1ckpTaVZRRzhmWm04WFZOb05mMGk4Y1A3OVRsUnBQcVNkcm9TdWVjU0lVQ1JoLTJ6SWhvZHNNZF9CZ243S1l3cVFnRWdOenBfZkJsYUVvXy16LUZ0b1M2aGhsUXFYYnl5M1JsbnVOVVBHc0lXRTFTX3ZKUmFsVVNVbmhZVVpud1FacXM3eXZNRmQzUm5yVVQzcF9EZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX01nVU01VEtEUUhBZWJYb05ONUtvTndCandyeThUaWwtX1dlZmtRMnNVVFpLeHp0MFZ1ckpTaVZRRzhmWm04WFZOb05mMGk4Y1A3OVRsUnBQcVNkcm9TdWVjU0lVQ1JoLTJ6SWhvZHNNZF9CZ243S1l3cVFnRWdOenBfZkJsYUVvXy16LUZ0b1M2aGhsUXFYYnl5M1JsbnVOVVBHc0lXRTFTX3ZKUmFsVVNVbmhZVVpud1FacXM3eXZNRmQzUm5yVVQzcF9EZw?oc=5)
+
+---
 
 ### [Tabakerhitzer und rheumatoide Arthritis: Risiko?](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdWtDR2M3bXV3R0hXME9mVndiMkZnakQ4NmtvR2E0eDBtMDAtMklNMlBKOGJ2cXNHZ0M2WjBqcEdjdHhRMWR2WEhJZ3Y3STZOMzRhS2dVSVlBYkRxWl9DS2hzZTEyRFRTY1h2RXd1LVFkS2JmWVlMbmRaQ3Z2WWl5WExIV1NUZnhmTFJ6LUFEa3ZmUlNIcTVlb2VPTlFDWFdGOTc5YTUzUzltMGZFeGNZUUN4MXE3SHAyZzFRa1U1R3NON0ZSbUFYV3J0U3JaWWRMb0d3?oc=5)
 

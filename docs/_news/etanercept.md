@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Etanercept. 3 vorhergesagte Indikationen."
 permalink: /news/etanercept/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Etanercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Etanercept?">
-<strong>Etanercept</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Etanercept</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Etanercept mit den
 <p><a href="{{ '/drugs/etanercept/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (12)
+
+### [Rheumatische Arthritis: Rituximab erweitert die Therapiechancen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX01nVU01VEtEUUhBZWJYb05ONUtvTndCandyeThUaWwtX1dlZmtRMnNVVFpLeHp0MFZ1ckpTaVZRRzhmWm04WFZOb05mMGk4Y1A3OVRsUnBQcVNkcm9TdWVjU0lVQ1JoLTJ6SWhvZHNNZF9CZ243S1l3cVFnRWdOenBfZkJsYUVvXy16LUZ0b1M2aGhsUXFYYnl5M1JsbnVOVVBHc0lXRTFTX3ZKUmFsVVNVbmhZVVpud1FacXM3eXZNRmQzUm5yVVQzcF9EZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX01nVU01VEtEUUhBZWJYb05ONUtvTndCandyeThUaWwtX1dlZmtRMnNVVFpLeHp0MFZ1ckpTaVZRRzhmWm04WFZOb05mMGk4Y1A3OVRsUnBQcVNkcm9TdWVjU0lVQ1JoLTJ6SWhvZHNNZF9CZ243S1l3cVFnRWdOenBfZkJsYUVvXy16LUZ0b1M2aGhsUXFYYnl5M1JsbnVOVVBHc0lXRTFTX3ZKUmFsVVNVbmhZVVpud1FacXM3eXZNRmQzUm5yVVQzcF9EZw?oc=5)
+
+---
 
 ### [Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
 

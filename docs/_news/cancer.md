@@ -51,6 +51,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 
 ## Verwandte Nachrichten (50)
 
+### [Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
+
+2026-12-27
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
+
+---
+
 ### [Gottschalk meldet sich aus der Reha nach dem Krebs: „Großer Optimismus“](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMkREdV9wT2RaSWRmLWpDSjFXVVlsTUpYTndYLWtHbFp6MTVBY0tvclVaR2YzMzdUc21zQlNWYmlUcnNReUJLQmZIY0M5SkM3eDN5SXQ1S292d3VSVnR0V1laaUdrdnFYM1hjQ09IS3BGbFVFWmUzR3I3WkRrOXNYUklZNnRIdzRlYjQzUUNNNG8xaTM3SXlfTzlQR0w0UXF6Wm5PaEV3RXRnaGM4OENyYm5PSWpEZGVib3VGTXZkQUlySnJEcUlWSVQyNGFKSWM?oc=5)
 
 2026-12-27
@@ -80,14 +88,6 @@ Quelle: [Onetz](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUU81UlJmYVg
 2026-12-27
 
 Quelle: [BILD](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGQwVVBHTDJqQ0xWMlJTQXJKUlM0c0ZhdGV0by1uRzA1alB0aTZKeFYzUzRZY05mNDdiR3RlMXJvUk5mVlR0Y1ZuOWxLcnJ4SWREYktyZ3ptX0hXT24tUHlLTFI1U2ZkTWVkUUtuTkVIWGNZRlV2NTNzMHpEQ0x1RXZBY0s4UUFoVWY5YS1vSWRQU3hJVTd5bVFsUi1DUTVvenJPdE1MR2h4Y2JLa2VLMEFpOTM?oc=5)
-
----
-
-### [Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
-
-2026-12-27
-
-Quelle: [aktien.news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5) · [WirtschaftsWoche](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWG9HRTJtUXNWZEMwUWdON3dOallKMkZhWWdUdWhZSmViMUIyWnQ0eGxiUndhS1QyczdFZ25QVmdGdWF4dGhmYm95SjF4Y3VpSWcyVXVkQ0c5QTN4clZ0QUpGSlBQSGU2YU5Vb081XzRKNzhHY0xIUWdZeG5qT1RjMllZYlRMejdneEJRZzhNbGUzWUk0b3ZhLXNvblZsTGUzczdqUUVVcEVoLWhaVXJGRnJoRFFMdw?oc=5)
 
 ---
 

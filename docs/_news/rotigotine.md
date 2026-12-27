@@ -54,6 +54,16 @@ Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMiyAFBVV95c
 
 ---
 
+### [Gerüche schlechter unterscheiden: Hinweise auf Schizophrenie im Gehirn?](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFpKSkY2dXFWdGpvVkN4LXNxMVZ5cW1CNG9xMkZ3eG5iUGluLW9feDJBeEdncUNDclBKVEtBeDkwb2lTWHVYalNvZG5MdVItcy0zZVBhSGpfVHdyczhkT2JFRWZRZEFURGZNZXBoZkhrZ1FyclZidm5YcmVsTlc4bWR0ODJUeG9oQ0pvMWd0RkFzR3huYmpHQ2lnQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [Periskopi](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFpKSkY2dXFWdGpvVkN4LXNxMVZ5cW1CNG9xMkZ3eG5iUGluLW9feDJBeEdncUNDclBKVEtBeDkwb2lTWHVYalNvZG5MdVItcy0zZVBhSGpfVHdyczhkT2JFRWZRZEFURGZNZXBoZkhrZ1FyclZidm5YcmVsTlc4bWR0ODJUeG9oQ0pvMWd0RkFzR3huYmpHQ2lnQQ?oc=5)
+
+---
+
 ### [Eva Istas erfuhr erst als Erwachsene, dass sie Autistin ist und ADHS hat - Aachener Zeitung](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbkdnWTlnd1UzY21vY0dBcEttV1ZPLVVWT3d4bkp6RkVKTE5LWU4zWi1lYUhKMTZaMVB3TzhJY3FjVF9NWVlDWE9EZVFPR3FfekFZVGdEQy1FSDBOdzdEcHduOXdXYmFuYVRaZENSYzB4ZnZpa2R6NnFZUlR5RDJoRThTamxKVldBd19SUEFURlhNZ0p3a3ZyOHNfb2RVcmtWM1VNdnhjd1NwYXE5dEQxNmQzXzhXX09yNEd2Z2RvNEV6R2JYZkZCN0RtMU9QMEpJanExUlhzcVR4TjdYakphdVJB?oc=5)
 
 2026-12-26 <span class="news-indication-tag">ADHS</span>
@@ -61,6 +71,16 @@ Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMiyAFBVV95c
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [Aachener Zeitung](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbkdnWTlnd1UzY21vY0dBcEttV1ZPLVVWT3d4bkp6RkVKTE5LWU4zWi1lYUhKMTZaMVB3TzhJY3FjVF9NWVlDWE9EZVFPR3FfekFZVGdEQy1FSDBOdzdEcHduOXdXYmFuYVRaZENSYzB4ZnZpa2R6NnFZUlR5RDJoRThTamxKVldBd19SUEFURlhNZ0p3a3ZyOHNfb2RVcmtWM1VNdnhjd1NwYXE5dEQxNmQzXzhXX09yNEd2Z2RvNEV6R2JYZkZCN0RtMU9QMEpJanExUlhzcVR4TjdYakphdVJB?oc=5)
+
+---
+
+### [Nach besorgniserregenden Posts: Ex-Frau von früherem NBA-Star macht dessen Schizophrenie öffentlich](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWI4UERDYm1SV25WaGlqdGllc0lIa3hqQzlicVo2cUpEYjAxdy1tZ0NLZVdpcURkMlZENG02WHFmTWZyUjEwZkM2UXNsMXRFYUZmMzVYUnpITWhoZExxQlItSTNZa3F2dmU3UVAxcDB0QTRadGhzMi1HTW9Kd0lfeW9UQXJUV0RVZy10cDFRWVUtU2JvWHM2OUR3el9OT3N2OS10NDVDeXM3YmRWYzJaUg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWI4UERDYm1SV25WaGlqdGllc0lIa3hqQzlicVo2cUpEYjAxdy1tZ0NLZVdpcURkMlZENG02WHFmTWZyUjEwZkM2UXNsMXRFYUZmMzVYUnpITWhoZExxQlItSTNZa3F2dmU3UVAxcDB0QTRadGhzMi1HTW9Kd0lfeW9UQXJUV0RVZy10cDFRWVUtU2JvWHM2OUR3el9OT3N2OS10NDVDeXM3YmRWYzJaUg?oc=5)
 
 ---
 
@@ -91,6 +111,16 @@ Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMiuwFBVV95
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5)
+
+---
+
+### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [WAZ](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
-
----
-
-### ["No Stigma": Initiative tritt Schizophrenie-Klischees entgegen](https://news.google.com/rss/articles/CBMiP0FVX3lxTE85MnJESXBkMEp6R1JEYm5xZDNhbmJTc0JmYVU0bkwzOGtucy1NVXRhTmFsclljeHk4YlV3QXJoVQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Schizophrenie</span>
-
-<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
-
-Quelle: [DWDL](https://news.google.com/rss/articles/CBMiP0FVX3lxTE85MnJESXBkMEp6R1JEYm5xZDNhbmJTc0JmYVU0bkwzOGtucy1NVXRhTmFsclljeHk4YlV3QXJoVQ?oc=5)
-
----
-
-### [zuviel Vermarktung, zu wenig echte Hilfe beim Thema ADHS](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [NDR.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
-
----
-
-### [ADHS-Nachteilsausgleich bringt Kindern laut Studie nichts - Schweiz heute](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [Schweiz heute](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5)
 
 ---
 
