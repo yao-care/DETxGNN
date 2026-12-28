@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Threonine. 1 vorhergesagte Indikationen."
 permalink: /news/threonine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Threonine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Threonine?">
-<strong>Threonine</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Threonine</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Threonine mit den 
 <p><a href="{{ '/drugs/threonine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Vogenx reicht Antrag für klinische Phase-2-Studie mit Mizagliflozin bei Gastroparese-Patienten ein - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZjdpTWNGR1ZRWjRwdFJxeWQ0eXdoSjg2RlNmcElQRWpBbzFBdmJmV1RIbi1fRzRjM09vNGhMZGpjZnVLZkoybm9sc0I5SEg3T1RVbjRBT3hsak96WnFXV2lKOVVYMEpYU1dNeFdST25ObU5wZ0dEMy00aHVVTDQwTF9FUlFpdFRoUjBvSlphR2NubzU5WGhidEp3blBiYmYwNm1DTGNPR05LX212bjhIeGJVOXFadTVoU1FKb0stRDhmSkRlXzhQRllENmRIV3gtMzJrNWhVY1pScWxrd3c4YUdodDJ1TlI1SUgzWnhPLTB2TUhpM1htMw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Gastroparese</span>
+
+<span class="news-basis">Bezug: “Gastroparese” → vorhergesagte Indikation „Gastroparese (gastroparesis (disease))“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZjdpTWNGR1ZRWjRwdFJxeWQ0eXdoSjg2RlNmcElQRWpBbzFBdmJmV1RIbi1fRzRjM09vNGhMZGpjZnVLZkoybm9sc0I5SEg3T1RVbjRBT3hsak96WnFXV2lKOVVYMEpYU1dNeFdST25ObU5wZ0dEMy00aHVVTDQwTF9FUlFpdFRoUjBvSlphR2NubzU5WGhidEp3blBiYmYwNm1DTGNPR05LX212bjhIeGJVOXFadTVoU1FKb0stRDhmSkRlXzhQRllENmRIV3gtMzJrNWhVY1pScWxrd3c4YUdodDJ1TlI1SUgzWnhPLTB2TUhpM1htMw?oc=5)
+
+---
 
 ### [Vogenx reicht IND-Antrag für Phase-2-Studie mit Mizagliflozin bei Gastroparese ein - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMENyNmRRbHJZeWN6WHU2VDZLSXl3ZG5nVFFKdGU2V1lSeEt6TDBmTF9PMzFKSDNDUTJkLTN1aWhLRzA4T1dvMU1ZbFVtZ1o0N0lNNHBEb01PSjVROXhyTGdBYkVEYlc4VDE4X1JyX2R4aWtNOHNxeU5qNEZDRVYtWktyVkRJcl9hWGlzeC1rdXMtN3FBcjAzYlY0M2E5YjdEOGFpVDlaSzFwTnBJOWNEcmlPS1QwWUxiSkVkSUNpblFHMUFXSDFmMVJPcUZCNnVZ?oc=5)
 

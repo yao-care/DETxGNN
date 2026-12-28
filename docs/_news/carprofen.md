@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Carprofen?">
-<strong>Carprofen</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Carprofen</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carprofen mit den 
 <p><a href="{{ '/drugs/carprofen/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Der Mann dachte, seine Gicht sei zurückgekehrt, und war schockiert, als er erfuhr, dass er an Leukämie erkrankt war.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VJTDRaanU5MmlpMXRQdnV6eGJtQWxob2xNUjZCUTBUeGN3RDBsRDhNSUJsdmN1eEdHby0yS2M2SHRxYlJwN0tHb1RYV01IUVVBcVI4UmswNmtwZ3dnM3lFTWVPaXJsRE9EZERTTmJrWDdSeEVjdklxQjFFS2FYcnJsLWE4X1A3SU9iMl9WaFFVWXF2eXBoOTFPYnJiY2s?oc=5)
 
@@ -50,6 +50,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carprofen mit den 
 <span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VJTDRaanU5MmlpMXRQdnV6eGJtQWxob2xNUjZCUTBUeGN3RDBsRDhNSUJsdmN1eEdHby0yS2M2SHRxYlJwN0tHb1RYV01IUVVBcVI4UmswNmtwZ3dnM3lFTWVPaXJsRE9EZERTTmJrWDdSeEVjdklxQjFFS2FYcnJsLWE4X1A3SU9iMl9WaFFVWXF2eXBoOTFPYnJiY2s?oc=5)
+
+---
+
+### [Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt](https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNVlKbTF6R1gyTFhWd1Eyd29jSDl1ZU9ZTWFQdDhzSFZQTm5ic1RNWHBqeDN2OGFldVozdDZ4NU9VZ1ZyNjNQbnh5QVJjb1RucmxsZFNwbHk0eGQ4YmdBN2dYb3ZCb3JUeDVUTE5OLWtGdmRlRE1QaFhzdF80Zw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNVlKbTF6R1gyTFhWd1Eyd29jSDl1ZU9ZTWFQdDhzSFZQTm5ic1RNWHBqeDN2OGFldVozdDZ4NU9VZ1ZyNjNQbnh5QVJjb1RucmxsZFNwbHk0eGQ4YmdBN2dYb3ZCb3JUeDVUTE5OLWtGdmRlRE1QaFhzdF80Zw?oc=5)
 
 ---
 
