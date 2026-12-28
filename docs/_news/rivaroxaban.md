@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivaroxaban. 4 vorhergesagte Indikationen."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivaroxaban?">
-<strong>Rivaroxaban</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Rivaroxaban</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivaroxaban mit de
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Der Mann dachte, seine Gicht sei zurückgekehrt, und war schockiert, als er erfuhr, dass er an Leukämie erkrankt war.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VJTDRaanU5MmlpMXRQdnV6eGJtQWxob2xNUjZCUTBUeGN3RDBsRDhNSUJsdmN1eEdHby0yS2M2SHRxYlJwN0tHb1RYV01IUVVBcVI4UmswNmtwZ3dnM3lFTWVPaXJsRE9EZERTTmJrWDdSeEVjdklxQjFFS2FYcnJsLWE4X1A3SU9iMl9WaFFVWXF2eXBoOTFPYnJiY2s?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VJTDRaanU5MmlpMXRQdnV6eGJtQWxob2xNUjZCUTBUeGN3RDBsRDhNSUJsdmN1eEdHby0yS2M2SHRxYlJwN0tHb1RYV01IUVVBcVI4UmswNmtwZ3dnM3lFTWVPaXJsRE9EZERTTmJrWDdSeEVjdklxQjFFS2FYcnJsLWE4X1A3SU9iMl9WaFFVWXF2eXBoOTFPYnJiY2s?oc=5)
+
+---
 
 ### [Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
 

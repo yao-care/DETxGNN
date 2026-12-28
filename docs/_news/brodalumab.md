@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Brodalumab. 10 vorhergesagte Indikationen."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Brodalumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Brodalumab?">
-<strong>Brodalumab</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Brodalumab</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Brodalumab mit den
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (13)
 
 ### [Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUNWNVZMOE4taUdXbTJfcE1ZLVAwbHRZXy1CVE15TWMwUzl2MG1BRk85RzdCSThCU05lbmVyOTJrMHNhbkxhUGt5Vy1yRlIzX2x1cHM4SHpvRnVVaGkzWjhPSXhFbHdNaURMR3R0RDltSUp0QUc0UGtmYjEtZTdOZzZiRXhFQlBYVFAwcThUYw?oc=5)
 
@@ -171,26 +171,6 @@ Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi1gFBVV9
 <span class="news-basis">Bezug: “Augenkrankheit” → vorhergesagte Indikation „Augenerkrankung (eye disease)“ (L5)</span>
 
 Quelle: [Good News Magazin](https://news.google.com/rss/articles/CBMifkFVX3lxTE9IalBJd0d0WXpkSUhiT0JjcGotX3U5N1FuWGVOSmZycmEyTnc4d2JDdzlvaFJyVWg5VGgxekJwUXlZaGU2TGFTa0dxaTB3VzZERWFGYkt0RU1YYlgzNzB2YUNleW1McUxmOHh1TGktTks5SzZXdkFkQWtzVHpndw?oc=5)
-
----
-
-### [Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3ZRT0NURlJPcGhnZ1JYaG1sNUQ0eVpua1J4NFBrd0l0ZjRkVjV1Ylhfc0tnTFZDeXNXMGQ4dDF5NTVXQWpIUXF1TUpiLUw0SU1qXzdtVkwxSDNhazd2dkZzd3BIcV9XWkRza0pQTW0xb19LN0c2M0E1OTlXWEVFM1FFNDFVVlEyWnVGbXFvOA?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Vitaminmangel</span>
-
-<span class="news-basis">Bezug: “Vitaminmangel” → vorhergesagte Indikation „vitamin deficiency disorder“ (L5)</span>
-
-Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3ZRT0NURlJPcGhnZ1JYaG1sNUQ0eVpua1J4NFBrd0l0ZjRkVjV1Ylhfc0tnTFZDeXNXMGQ4dDF5NTVXQWpIUXF1TUpiLUw0SU1qXzdtVkwxSDNhazd2dkZzd3BIcV9XWkRza0pQTW0xb19LN0c2M0E1OTlXWEVFM1FFNDFVVlEyWnVGbXFvOA?oc=5)
-
----
-
-### [Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDZSYnhKbFRIaDJZZWNSeExoc2k3dFZJT3o4ODFmM1NtbEhyZ2ZGREl4VS13cVR5Q1IydWhrajRNMHljY3g3V1puTmFDbTBHdkg2dWhtNm9OUVp1R3pIdFd1RGxIbkl6blA2LUtQSndIdGZ6SW1XclR0dkJ4QV9nenQwSk53SlpieTVYRldiTHBkdjQtd0tPZEdyWl83dVJIT2NfeGJza1FBZVNwTnpxQjZteTNsTzB5QWJnTm9hTGcwenprNkxWVUUwMkU4M3BnZ08xS3Rn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Vitaminmangel</span>
-
-<span class="news-basis">Bezug: “Vitaminmangel” → vorhergesagte Indikation „vitamin deficiency disorder“ (L5)</span>
-
-Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDZSYnhKbFRIaDJZZWNSeExoc2k3dFZJT3o4ODFmM1NtbEhyZ2ZGREl4VS13cVR5Q1IydWhrajRNMHljY3g3V1puTmFDbTBHdkg2dWhtNm9OUVp1R3pIdFd1RGxIbkl6blA2LUtQSndIdGZ6SW1XclR0dkJ4QV9nenQwSk53SlpieTVYRldiTHBkdjQtd0tPZEdyWl83dVJIT2NfeGJza1FBZVNwTnpxQjZteTNsTzB5QWJnTm9hTGcwenprNkxWVUUwMkU4M3BnZ08xS3Rn?oc=5)
 
 ---
 

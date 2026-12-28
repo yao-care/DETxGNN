@@ -266,17 +266,17 @@
     {
       "url": "/news/bosentan/",
       "title": "Nachrichten zu Bosentan",
-      "count": 10
+      "count": 11
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 5
-    },
-    {
-      "url": "/news/gout/",
-      "title": "Nachrichten zu Gicht (gout)",
-      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -288,7 +288,7 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 15
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
@@ -296,14 +296,14 @@
       "count": 8
     },
     {
-      "url": "/news/vitamin-deficiency-disorder/",
-      "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
-      "count": 4
-    },
-    {
       "url": "/news/eye-disease/",
       "title": "Nachrichten zu Augenerkrankung (eye disease)",
       "count": 3
+    },
+    {
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
+      "count": 2
     }
   ],
   "/drugs/buprenorphine/": [
@@ -327,7 +327,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/obesity/",
@@ -397,12 +397,12 @@
     {
       "url": "/news/carprofen/",
       "title": "Nachrichten zu Carprofen",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/ciclosporin/": [
@@ -421,12 +421,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nachrichten zu Cilastatin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/sinusitis/",
       "title": "Nachrichten zu Nebenhöhlenentzündung (sinusitis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/salmonellosis/",
@@ -438,12 +438,12 @@
     {
       "url": "/news/cladribine/",
       "title": "Nachrichten zu Cladribine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/clofarabine/": [
@@ -467,7 +467,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -532,12 +532,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "Nachrichten zu Daptomycin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/darolutamide/": [
@@ -960,12 +960,12 @@
     {
       "url": "/news/febuxostat/",
       "title": "Nachrichten zu Febuxostat",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/fenbendazole/": [
@@ -1289,12 +1289,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nachrichten zu Imipenem",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/sinusitis/",
       "title": "Nachrichten zu Nebenhöhlenentzündung (sinusitis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/salmonellosis/",
@@ -1364,12 +1364,12 @@
     {
       "url": "/news/iron/",
       "title": "Nachrichten zu Iron",
-      "count": 4
+      "count": 2
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
-      "count": 4
+      "count": 2
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1674,12 +1674,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Nachrichten zu Meropenem",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/lyme-disease/",
       "title": "Nachrichten zu Borreliose (lyme disease)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/metformin/": [
@@ -1809,17 +1809,17 @@
     {
       "url": "/news/natalizumab/",
       "title": "Nachrichten zu Natalizumab",
-      "count": 15
+      "count": 16
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
+      "count": 8
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
       "count": 8
-    },
-    {
-      "url": "/news/multiple-sclerosis/",
-      "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 7
     }
   ],
   "/drugs/nepafenac/": [
@@ -1850,12 +1850,12 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "Nachrichten zu Ocrelizumab",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ofatumumab/": [
@@ -1872,7 +1872,7 @@
     {
       "url": "/news/multiple-sclerosis/",
       "title": "Nachrichten zu Multiple Sklerose (multiple sclerosis)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/olanzapine/": [
@@ -2099,7 +2099,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/insomnia/",
@@ -2326,12 +2326,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Nachrichten zu Rivaroxaban",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2365,7 +2365,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/schizophrenia/",
@@ -2387,7 +2387,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/schizophrenia/",
@@ -2533,7 +2533,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/insomnia/",

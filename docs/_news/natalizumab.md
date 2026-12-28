@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Natalizumab. 5 vorhergesagte Indikationen."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Natalizumab?">
-<strong>Natalizumab</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Natalizumab</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumab mit de
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (16)
+
+### [Multiple Sklerose: Gesprächsabend der DMSG-Kontaktgruppe - Kreiszeitung Wochenblatt](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdDJXWUhIOV9tZmRsZlRCSEFrQWJxRzVYUUxPaG1heWlWMjVIYUlMT1FzdUJJdzg1YjU2bFZreE5weTdTWXp4TzFxc3pnTm5mTGpjQnRwZW1Pd3p2RE9YbmNybmRsMlF3WXpBMVMwMXRTSlpMUER2M0dZV1VsY1ZaVjVrRXUtRVdwT25wZnlZeTl2R01icF9oRFpHZlR0WWtnUDNRYzNB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Multiple Sklerose</span>
+
+<span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
+
+Quelle: [Kreiszeitung Wochenblatt](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdDJXWUhIOV9tZmRsZlRCSEFrQWJxRzVYUUxPaG1heWlWMjVIYUlMT1FzdUJJdzg1YjU2bFZreE5weTdTWXp4TzFxc3pnTm5mTGpjQnRwZW1Pd3p2RE9YbmNybmRsMlF3WXpBMVMwMXRTSlpMUER2M0dZV1VsY1ZaVjVrRXUtRVdwT25wZnlZeTl2R01icF9oRFpHZlR0WWtnUDNRYzNB?oc=5)
+
+---
 
 ### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
 

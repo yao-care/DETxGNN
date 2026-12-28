@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Multiple Sklerose (multiple sclerosis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Multiple Sklerose (multiple sclerosis). 7 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Multiple Sklerose (multiple sclerosis). 8 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Multiple Sklerose (multiple sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Multiple Sklerose (multiple sclerosis)?">
-<strong>Multiple Sklerose (multiple sclerosis)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Multiple Sklerose (multiple sclerosis)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Multiple Sklerose
 </ul>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [Multiple Sklerose: Gesprächsabend der DMSG-Kontaktgruppe - Kreiszeitung Wochenblatt](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdDJXWUhIOV9tZmRsZlRCSEFrQWJxRzVYUUxPaG1heWlWMjVIYUlMT1FzdUJJdzg1YjU2bFZreE5weTdTWXp4TzFxc3pnTm5mTGpjQnRwZW1Pd3p2RE9YbmNybmRsMlF3WXpBMVMwMXRTSlpMUER2M0dZV1VsY1ZaVjVrRXUtRVdwT25wZnlZeTl2R01icF9oRFpHZlR0WWtnUDNRYzNB?oc=5)
+
+2026-12-28
+
+Quelle: [Kreiszeitung Wochenblatt](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdDJXWUhIOV9tZmRsZlRCSEFrQWJxRzVYUUxPaG1heWlWMjVIYUlMT1FzdUJJdzg1YjU2bFZreE5weTdTWXp4TzFxc3pnTm5mTGpjQnRwZW1Pd3p2RE9YbmNybmRsMlF3WXpBMVMwMXRTSlpMUER2M0dZV1VsY1ZaVjVrRXUtRVdwT25wZnlZeTl2R01icF9oRFpHZlR0WWtnUDNRYzNB?oc=5)
+
+---
 
 ### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
 

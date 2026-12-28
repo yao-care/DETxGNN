@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cilastatin. 9 vorhergesagte Indikationen."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cilastatin?">
-<strong>Cilastatin</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Cilastatin</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cilastatin mit den
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
 
 ### [223 Millionen und Salmonellose: Was läuft schief bei der Ausschreibung für Schulmahlzeiten in Kiew?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdk1BSFl6Tkh3SVRLVnpBUDU2aXQ4dUhqUEtOLUxnRlZJOFFtSTZPLVE3MVNYSENWc1ZlclA1cU83Nmhqck9TdEI0V2VFRUhPcWFlMFBMQ1NzRE9LR2psbjJHV2lwZWxMZ3l2cndwODJYLThDMWRDaWVDU3VXQjdtdVZFZHA3cUozdEpGamZkVG1NYmVMWVJKNmJPRlhZRmNPUG9lSjJn?oc=5)
 
@@ -50,6 +50,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cilastatin mit den
 <span class="news-basis">Bezug: “Salmonellose” → vorhergesagte Indikation „salmonellosis“ (L5)</span>
 
 Quelle: [Kyiv1](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdk1BSFl6Tkh3SVRLVnpBUDU2aXQ4dUhqUEtOLUxnRlZJOFFtSTZPLVE3MVNYSENWc1ZlclA1cU83Nmhqck9TdEI0V2VFRUhPcWFlMFBMQ1NzRE9LR2psbjJHV2lwZWxMZ3l2cndwODJYLThDMWRDaWVDU3VXQjdtdVZFZHA3cUozdEpGamZkVG1NYmVMWVJKNmJPRlhZRmNPUG9lSjJn?oc=5)
+
+---
+
+### [Anhaltende Sinusitis, die nicht auf die Behandlung anspricht: Wann ist eine Operation notwendig?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFpzeWU2T29FM2NtYmNuLWNycGpmS2RyRnZwUk5LZndxNTVpd0MzOTNZMGpYWWxhUEhhM2RyVl9JMmZHTmFwVWpwTGpSWVh4Rm1kUWlwcTJfZTFxZkdVd3RydzlZaHAzZ1RBTndFWDlGVzFSc3M5Uk5xa2VQUzRZa2tXcWxidURGY0xqTTlwbTNGUEE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Bezug: “sinusitis” → vorhergesagte Indikation „sinusitis“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFpzeWU2T29FM2NtYmNuLWNycGpmS2RyRnZwUk5LZndxNTVpd0MzOTNZMGpYWWxhUEhhM2RyVl9JMmZHTmFwVWpwTGpSWVh4Rm1kUWlwcTJfZTFxZkdVd3RydzlZaHAzZ1RBTndFWDlGVzFSc3M5Uk5xa2VQUzRZa2tXcWxidURGY0xqTTlwbTNGUEE?oc=5)
 
 ---
 

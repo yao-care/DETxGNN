@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Iron. 5 vorhergesagte Indikationen."
 permalink: /news/iron/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Iron
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Iron?">
-<strong>Iron</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Iron</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Iron mit den neues
 <p><a href="{{ '/drugs/iron/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (2)
 
 ### [Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUNWNVZMOE4taUdXbTJfcE1ZLVAwbHRZXy1CVE15TWMwUzl2MG1BRk85RzdCSThCU05lbmVyOTJrMHNhbkxhUGt5Vy1yRlIzX2x1cHM4SHpvRnVVaGkzWjhPSXhFbHdNaURMR3R0RDltSUp0QUc0UGtmYjEtZTdOZzZiRXhFQlBYVFAwcThUYw?oc=5)
 
@@ -56,26 +56,6 @@ Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV9
 <span class="news-basis">Bezug: “Vitaminmangel” → vorhergesagte Indikation „vitamin deficiency disorder“ (L5)</span>
 
 Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZWJNVkZfbHNJc3JkVHZKSVcxTDR5RXkwRTF4b3QydDh4b0xaREpMYnZ3M2x4elJQaUt3cGZ5NDZMR3Y0R203UzlMY3lZeWN0T1h2QS0xQnFXSnFFcnhTUlc5VDZOYU9hQWRjQ2dUR2NQdXNhTzBhSnZiakpnS183UlhOMEl0RmlRY29DMHJpQ04tRE9VWHQtak9TcXVaQzdPRVJwSU04dGN6V3BNLWdTLWs1LXFCeENOTFY1aEpneFlKeXAwUzlmVzNZMWJQb1NXbVZFOTVR?oc=5)
-
----
-
-### [Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3ZRT0NURlJPcGhnZ1JYaG1sNUQ0eVpua1J4NFBrd0l0ZjRkVjV1Ylhfc0tnTFZDeXNXMGQ4dDF5NTVXQWpIUXF1TUpiLUw0SU1qXzdtVkwxSDNhazd2dkZzd3BIcV9XWkRza0pQTW0xb19LN0c2M0E1OTlXWEVFM1FFNDFVVlEyWnVGbXFvOA?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Vitaminmangel</span>
-
-<span class="news-basis">Bezug: “Vitaminmangel” → vorhergesagte Indikation „vitamin deficiency disorder“ (L5)</span>
-
-Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3ZRT0NURlJPcGhnZ1JYaG1sNUQ0eVpua1J4NFBrd0l0ZjRkVjV1Ylhfc0tnTFZDeXNXMGQ4dDF5NTVXQWpIUXF1TUpiLUw0SU1qXzdtVkwxSDNhazd2dkZzd3BIcV9XWkRza0pQTW0xb19LN0c2M0E1OTlXWEVFM1FFNDFVVlEyWnVGbXFvOA?oc=5)
-
----
-
-### [Vitaminmangel: Unterversorgung mit diesem Nährstoff kann Demenzrisiko erhöhen - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDZSYnhKbFRIaDJZZWNSeExoc2k3dFZJT3o4ODFmM1NtbEhyZ2ZGREl4VS13cVR5Q1IydWhrajRNMHljY3g3V1puTmFDbTBHdkg2dWhtNm9OUVp1R3pIdFd1RGxIbkl6blA2LUtQSndIdGZ6SW1XclR0dkJ4QV9nenQwSk53SlpieTVYRldiTHBkdjQtd0tPZEdyWl83dVJIT2NfeGJza1FBZVNwTnpxQjZteTNsTzB5QWJnTm9hTGcwenprNkxWVUUwMkU4M3BnZ08xS3Rn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Vitaminmangel</span>
-
-<span class="news-basis">Bezug: “Vitaminmangel” → vorhergesagte Indikation „vitamin deficiency disorder“ (L5)</span>
-
-Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTDZSYnhKbFRIaDJZZWNSeExoc2k3dFZJT3o4ODFmM1NtbEhyZ2ZGREl4VS13cVR5Q1IydWhrajRNMHljY3g3V1puTmFDbTBHdkg2dWhtNm9OUVp1R3pIdFd1RGxIbkl6blA2LUtQSndIdGZ6SW1XclR0dkJ4QV9nenQwSk53SlpieTVYRldiTHBkdjQtd0tPZEdyWl83dVJIT2NfeGJza1FBZVNwTnpxQjZteTNsTzB5QWJnTm9hTGcwenprNkxWVUUwMkU4M3BnZ08xS3Rn?oc=5)
 
 ---
 
