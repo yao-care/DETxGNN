@@ -54,6 +54,16 @@ Quelle: [MeinBezirk.at](https://news.google.com/rss/articles/CBMiywFBVV95cUxQS01
 
 ---
 
+### [Eine Frau kauft Aknecreme im Friseursalon, woraufhin ihr Gesicht mit Akne übersät ist.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdDcmx4T3JQaThSU0pncnpTczJrZzJYY1hDeUNqUWFJT2xBRmExbDJJcnAzQnE1MmQ5OVZuVXRnX2h6ODRQTDRXZVRMa09Sajl3clM4MzI5TlVfT1BkQzU0NE5SbkppZldtT0E4SmhHWDFNZ1d2dWJnVy1YUnUzTTlRbHF1NlU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdDcmx4T3JQaThSU0pncnpTczJrZzJYY1hDeUNqUWFJT2xBRmExbDJJcnAzQnE1MmQ5OVZuVXRnX2h6ODRQTDRXZVRMa09Sajl3clM4MzI5TlVfT1BkQzU0NE5SbkppZldtT0E4SmhHWDFNZ1d2dWJnVy1YUnUzTTlRbHF1NlU?oc=5)
+
+---
+
 ### [Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
 
 2026-12-27 <span class="news-indication-tag">Krebs</span>
@@ -531,16 +541,6 @@ Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi-gFBVV9
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
 
 Quelle: [Neue Westfälische](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNlg4cXljOFdyVzNaNEthd2NqcHg3cUZWWDFyZXF6andEXzNQMDFGZ09YQmFTMXg3dmZlVndQemhfblJDekhYcGN0c1IzOEJIdV9oSTNKS25mbFlkTEMwc2lPc1drMEwxd2h4RmctQXBwZE1YNndHY0xGMDZkby1pdlYzLVJxejlIckZUZXFPVmt3Vm15emVEVUlaa1FKM0llSmJ5SHhubVd3T1Jab3lVcE84Tm8wMWVsc2Y5RTZyOHM4SkIxa3AzSThCU3k3blRIeTJ0c2JQQnhpZWYtU0Jna1FnWWRaM05nd2pKdm9rNTJ3OWR3QkNYSjNVOHNYQQ?oc=5)
-
----
-
-### [Krebs hat sein Leben verändert: Was Johann Lafer dieses Weihnachten anders macht - Abendzeitung München](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDk2MllqLU4wTEJPXzJZU0paZTlYNmhHNEJDcXA0VEx6dmtOTDJGMFlvdjROZ3liYjhaSXlLNElreFVQNkdiQ0pjV1ZHVkdVdHRoSG0wSUdmZWpIU0ZmX3ZMaExBQ1JGS0NUVWxWTEEyTUJNQlJwZmJmdTVFcUN4cjhfVUp6THZGbUxITFpIZmlVNmxMUDhKelBnV2t4QzFRLWRuamJFREY1ZXRTUm1KdnFSdGhXYmE3Nkx5Y0h6c1B6MmxBREctSE9hellSTHZqYXc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „HER2-positives Mammakarzinom (HER2 positive breast carcinoma)“ (L4)</span>
-
-Quelle: [Abendzeitung München](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDk2MllqLU4wTEJPXzJZU0paZTlYNmhHNEJDcXA0VEx6dmtOTDJGMFlvdjROZ3liYjhaSXlLNElreFVQNkdiQ0pjV1ZHVkdVdHRoSG0wSUdmZWpIU0ZmX3ZMaExBQ1JGS0NUVWxWTEEyTUJNQlJwZmJmdTVFcUN4cjhfVUp6THZGbUxITFpIZmlVNmxMUDhKelBnV2t4QzFRLWRuamJFREY1ZXRTUm1KdnFSdGhXYmE3Nkx5Y0h6c1B6MmxBREctSE9hellSTHZqYXc?oc=5)
 
 ---
 

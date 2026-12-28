@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 48 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 50 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>48 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,39 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (48)
+## Verwandte Nachrichten (50)
+
+### [ADHS-Beratung: Warum manche Familien jahrelang Hilfe brauchen](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcEFVSHVUQnNoaDRBcjRnT2x1YnljcU9aZzFiYUVKVXBkT2R3elJzRHVZWTNEZVd5N1dVVTZFVW1uczFPREhiUk9hNy1LcVBKSDlZVk1LbXA3OGRSU29Zb2tDVWNDTGVnS2pBc1BoWjZsNHMtcndGbWp0RTFnbmtGTVRDMS13QzEtOXF1RWRoSENnSHFjNERkd3N1cEFRUm9XSklwdjNDcHZyRWtCWDlfSGh0Y3ZnRmEtajFubVlQM1hwQUFhMVAwRzlNdnNVbTh5dTNqc0pXQ3E?oc=5)
+
+2026-12-28
+
+Quelle: [inSüdthüringen](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcEFVSHVUQnNoaDRBcjRnT2x1YnljcU9aZzFiYUVKVXBkT2R3elJzRHVZWTNEZVd5N1dVVTZFVW1uczFPREhiUk9hNy1LcVBKSDlZVk1LbXA3OGRSU29Zb2tDVWNDTGVnS2pBc1BoWjZsNHMtcndGbWp0RTFnbmtGTVRDMS13QzEtOXF1RWRoSENnSHFjNERkd3N1cEFRUm9XSklwdjNDcHZyRWtCWDlfSGh0Y3ZnRmEtajFubVlQM1hwQUFhMVAwRzlNdnNVbTh5dTNqc0pXQ3E?oc=5)
+
+---
+
+### [Verordnungen in NRW: Ärzte verschreiben mehr als doppelt so viele ADHS-Medikamente - RP Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5)
+
+2026-12-28
+
+Quelle: [RP Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5)
+
+---
+
+### [Martin Schindler: ADHS-Verdacht, Harry-Potter-Fan – wie der Neundarter-Held tickt](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWHFJMG4yaTZ1NDB0aXlpUjhUNmR4TjhMTWFvYnVtZmxKNnpHT2w4Z1lqdzktbkhkOEE0SGhRUnJuVWxqUTlLbFhhWGswbXg1bDZMOTJwcHJBeVNQbDZYcWs1eEFtNXA4UDFzSWszOEcyUlNwUHk0WDNfV0UycWhQNkVqZ3BPMHdlV0poQVN0VVdHN0puOTZpQ1ZSNUxZSnVZMTVYR1lXdjVIeDBOOWJjSXYxejNpTUpnSFUyQkg2Vk15U09CMGtiZERZVThnN3ZxRGtONUdR?oc=5)
+
+2026-12-28
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWHFJMG4yaTZ1NDB0aXlpUjhUNmR4TjhMTWFvYnVtZmxKNnpHT2w4Z1lqdzktbkhkOEE0SGhRUnJuVWxqUTlLbFhhWGswbXg1bDZMOTJwcHJBeVNQbDZYcWs1eEFtNXA4UDFzSWszOEcyUlNwUHk0WDNfV0UycWhQNkVqZ3BPMHdlV0poQVN0VVdHN0puOTZpQ1ZSNUxZSnVZMTVYR1lXdjVIeDBOOWJjSXYxejNpTUpnSFUyQkg2Vk15U09CMGtiZERZVThnN3ZxRGtONUdR?oc=5)
+
+---
+
+### [ADHS: Wie Lehrkräfte Kinder mit ADHS in der Schule unterstützen können - Deutsches Schulportal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTM3RVl1a2dBUERIQU9rUFNnOHhmTDN2bmp4bG5BbUhsV2hmbGVlSFpzX1RyQnpFY2lmTjh0Y3ZueW9YM2pFa3g1Y0RKVnF5R0JNeldUWHlJNzZxRk5Ga2t3LUpWNFZtVW56SVV1dTMxMVRLb0ExVTBXYjQwdzdvZ3pzLUdyN2VCRkowOWpnNGo3U0I3dTRxNTQ4VF94S0xMeTZtTVVYRGw1RlNsVlV0MU82R3FVOFBh?oc=5)
+
+2026-12-28
+
+Quelle: [Deutsches Schulportal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTM3RVl1a2dBUERIQU9rUFNnOHhmTDN2bmp4bG5BbUhsV2hmbGVlSFpzX1RyQnpFY2lmTjh0Y3ZueW9YM2pFa3g1Y0RKVnF5R0JNeldUWHlJNzZxRk5Ga2t3LUpWNFZtVW56SVV1dTMxMVRLb0ExVTBXYjQwdzdvZ3pzLUdyN2VCRkowOWpnNGo3U0I3dTRxNTQ4VF94S0xMeTZtTVVYRGw1RlNsVlV0MU82R3FVOFBh?oc=5)
+
+---
 
 ### [Ihr Sohn hat Asperger und ADHS: Wie eine Mutter aus Pankow für ihr Kind kämpft - Berliner Morgenpost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDJtVHhjRnBvUUdWUl9xa0dNM0diMkhZU1pyMHNVaGhOQkp4OGhoWGoxaEtBNnRBUGs1RC1rSGJVX3gzUjY2ZzI4SmIzSkVHWXJiSVVtVHNLV0c3UWwzRWtQRW90X19wd0pZYjRkRVVYS0dfWDVNOWh6YkNISFFsR2NyTEhBblZNRkUxaVozNzhNUVF3d1Q5cmpVTU95SWR1VFJTcFNIUm5LYUx1MGF2MmFXTGNGQm5uVWQ5ZmNfT3JFbkJFQmVnLQ?oc=5)
 
@@ -402,22 +434,6 @@ Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR
 2026-12-02
 
 Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
-
----
-
-### [Infotag in Höhr-Grenzhausen: ADHS verstehen und Kinder stärken](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXRhWXIxRmlLQ0tueFVnU3ZMWnVvS0lkYmpQMGVtNU9naGV0T1lwdGx6bzVEQ052clk5WE9oSVlYeVJzMkpsYVM1UERwakZxU3Q2UXhqOUlrQ3lyb0Vkc3BXd1VVNEQxcWRfdlBOSmRvTjRseXVzenh3UEFDdmFaZndadzRHME1FaU5SdFY0M1U1QmtqVVF4ZUZ1NWl2UnluMm82U282MA?oc=5)
-
-2026-11-30
-
-Quelle: [WW-Kurier](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXRhWXIxRmlLQ0tueFVnU3ZMWnVvS0lkYmpQMGVtNU9naGV0T1lwdGx6bzVEQ052clk5WE9oSVlYeVJzMkpsYVM1UERwakZxU3Q2UXhqOUlrQ3lyb0Vkc3BXd1VVNEQxcWRfdlBOSmRvTjRseXVzenh3UEFDdmFaZndadzRHME1FaU5SdFY0M1U1QmtqVVF4ZUZ1NWl2UnluMm82U282MA?oc=5)
-
----
-
-### [Extrazeit und Pausen bringen ADHS-Betroffenen nichts](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSko5Nm45QUl0X01WWDVicnBSblAwT1plQzYzazR2VjN4cElBMHp0aHA2QkNlbFVyUmppMzh1NW9nei1mX0RTYWV2Szh4TFNXbmNXaHc3eFRnTnlnU1JwdmF6NDA0eFpCRktNT1NaUVlCR3JkLVYtVzBTWmtHY2t3bVdRWE5EMnlCQWZxSmpZcnBzX3lxQWZHd2tVcw?oc=5)
-
-2026-11-29
-
-Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSko5Nm45QUl0X01WWDVicnBSblAwT1plQzYzazR2VjN4cElBMHp0aHA2QkNlbFVyUmppMzh1NW9nei1mX0RTYWV2Szh4TFNXbmNXaHc3eFRnTnlnU1JwdmF6NDA0eFpCRktNT1NaUVlCR3JkLVYtVzBTWmtHY2t3bVdRWE5EMnlCQWZxSmpZcnBzX3lxQWZHd2tVcw?oc=5)
 
 ---
 
