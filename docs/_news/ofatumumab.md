@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumab. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Ofatumumab
@@ -38,6 +38,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ofatumumab mit den
 
 ## Verwandte Nachrichten (50)
 
+### [Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5)
+
+---
+
 ### [Multiple Sklerose: Gesprächsabend der DMSG-Kontaktgruppe - Kreiszeitung Wochenblatt](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdDJXWUhIOV9tZmRsZlRCSEFrQWJxRzVYUUxPaG1heWlWMjVIYUlMT1FzdUJJdzg1YjU2bFZreE5weTdTWXp4TzFxc3pnTm5mTGpjQnRwZW1Pd3p2RE9YbmNybmRsMlF3WXpBMVMwMXRTSlpMUER2M0dZV1VsY1ZaVjVrRXUtRVdwT25wZnlZeTl2R01icF9oRFpHZlR0WWtnUDNRYzNB?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Multiple Sklerose</span>
@@ -55,6 +65,16 @@ Quelle: [Kreiszeitung Wochenblatt](https://news.google.com/rss/articles/CBMipgFB
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [MeinBezirk.at](https://news.google.com/rss/articles/CBMiywFBVV95cUxQS01yUm5melY3NzBtYzItbW9QTDQyeXRUcjhFdEZsRFdVaTNNNjFfbjVudGlIeXo3azZLM0hWQVcydlZZVWlIMFNNZGxITTRCR0lid1E3dE9CeHRkb0F4RWxCU2NOQWhxbW5HZ1NrOE84SzIxWXVWRkRQU2E5WmVwaDBPZU1OS3hUR2lYamFBMEVpczlQRVItRlRydHNFd2R5eWxBNE9wOHEydVVuRVZtU281OWppRHF0ZHluSmpLYUpDLXJZTDNLX1BJTQ?oc=5)
+
+---
+
+### [Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlg4YW53YkRhMG9hRzRBOGpsQWJ1T1ZpWExScXZHQWtObFBkRTkyU1ZiS1A1bUJlMkdxTDVkR0xybWdLOHdldFJSR2dCZFBBV2JnRzYzQmVfaTV3djNuRTFHVkZHelZRZVRtYUdfQVJfbEFMNDZMaGlhaTBBbkVaX2t5SXlLX1lsdlhTV0xBTkNTUm5scWxQaGRJWWhaeFNNcDdEdmVTb3NqNDdWVnR2cA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlg4YW53YkRhMG9hRzRBOGpsQWJ1T1ZpWExScXZHQWtObFBkRTkyU1ZiS1A1bUJlMkdxTDVkR0xybWdLOHdldFJSR2dCZFBBV2JnRzYzQmVfaTV3djNuRTFHVkZHelZRZVRtYUdfQVJfbEFMNDZMaGlhaTBBbkVaX2t5SXlLX1lsdlhTV0xBTkNTUm5scWxQaGRJWWhaeFNNcDdEdmVTb3NqNDdWVnR2cA?oc=5)
 
 ---
 
@@ -418,6 +438,16 @@ Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSU
 
 ---
 
+### [Fortgeschrittenes SCAC: Chemoimmuntherapie verlängert Überleben - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUNWV1JFaVp6WnVudFlZeDRJUDZTZ21mcWJ0N3pheDhQaU9EMk1EX25LQ2ZQUWlrclRzTGh5dnhMUUlhbVExalVCRVR4T25YVDh6Zm9RSzV4YUlkOWlYTEhCVGc1Q2w2cHB2RlpmWHJLal8zQlJvbGxVQjJReHVMaXV6TFdZb0tYVkZoSjNQVGczQ2lKWmltRlZMMm9PN0dmcnlzZW1Jb284TDJmR2EtT3JFc2N5U2lPSUFLQ2ZsQTk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUNWV1JFaVp6WnVudFlZeDRJUDZTZ21mcWJ0N3pheDhQaU9EMk1EX25LQ2ZQUWlrclRzTGh5dnhMUUlhbVExalVCRVR4T25YVDh6Zm9RSzV4YUlkOWlYTEhCVGc1Q2w2cHB2RlpmWHJLal8zQlJvbGxVQjJReHVMaXV6TFdZb0tYVkZoSjNQVGczQ2lKWmltRlZMMm9PN0dmcnlzZW1Jb284TDJmR2EtT3JFc2N5U2lPSUFLQ2ZsQTk?oc=5)
+
+---
+
 ### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Multiple Sklerose</span>
@@ -505,36 +535,6 @@ Quelle: [RiffReporter](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhs
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Onetz](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU9memVMbG5ZYUs5Y1ZXMVRseWk1Wm1uRUR3NDRldG1tRVg0RjI0MUs4YmowNkwtVTlGQmxjSmZ0VUJnVG1ySFJ0QXBheS1PRGdXVGpwb0pVOUJBRDEwd1RjaWoxd0pXMEM2ZEQxcFpncFdNMHNBOC1HTlY1Mk95TnJSOVFySklOMWxvQ1lzNTZRWEtySzE3NGZJU0FCQWxFVkVQVTg1TEcxYnBwZDNZaVFuRWI2MUFXM1dvMw?oc=5)
-
----
-
-### [Kabarett in Kronach: Wolfgang Krebs lässt Merkel auf Bairisch schimpfen - Neue Presse Coburg](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHFjM2RIdnlCaTdKTUJLRWtMcUFBUmw3cDBPWXpfQ1RpdFNGNnJ6WHlmSXJpOEo1ZXVReEsxcXc5MlowYXl5TTdPblBRZjk0clp2dEpsUTN6S21hSmZPeWo0RGU3bllpSTBzSGowR3Y2QnZuRFROLTNrRkh1X0FVaXRueEJveDh3QkY4YVpnWjZmTk1JZklWTXZZU3l3dVRsTmhfTDcxRW1vdzhiOE5oR1ZTWkZaZ184dFdOeUhhbjU5QUQ4Wkpwc1JuVC1xUENPeUlKMHFBUlZFUkNrWEE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Neue Presse Coburg](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHFjM2RIdnlCaTdKTUJLRWtMcUFBUmw3cDBPWXpfQ1RpdFNGNnJ6WHlmSXJpOEo1ZXVReEsxcXc5MlowYXl5TTdPblBRZjk0clp2dEpsUTN6S21hSmZPeWo0RGU3bllpSTBzSGowR3Y2QnZuRFROLTNrRkh1X0FVaXRueEJveDh3QkY4YVpnWjZmTk1JZklWTXZZU3l3dVRsTmhfTDcxRW1vdzhiOE5oR1ZTWkZaZ184dFdOeUhhbjU5QUQ4Wkpwc1JuVC1xUENPeUlKMHFBUlZFUkNrWEE?oc=5)
-
----
-
-### [Markus Krebs und weitere Comedy-Stars bringen Ischgl zum Lachen](https://news.google.com/rss/articles/CBMingFBVV95cUxOSzlBZWpQbXZkamE0ckVFS2JMRl84TlJEMDVPd05yWVhyczJlVW1Ba2t6ZDBrWEs1QjktZ2J0dFIzMjNWTTNlWUtSZHlYU2F1RDl3NU9TSDZFZzZtbEJkemFlVVg3bjhVZndXb3hvb1pNQ0pJYzV1UVVhbWloakoyYks5VllFODZlaWNXeXRsTmpHWl9YSFd5bU15d3VhUQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [LokalKlick](https://news.google.com/rss/articles/CBMingFBVV95cUxOSzlBZWpQbXZkamE0ckVFS2JMRl84TlJEMDVPd05yWVhyczJlVW1Ba2t6ZDBrWEs1QjktZ2J0dFIzMjNWTTNlWUtSZHlYU2F1RDl3NU9TSDZFZzZtbEJkemFlVVg3bjhVZndXb3hvb1pNQ0pJYzV1UVVhbWloakoyYks5VllFODZlaWNXeXRsTmpHWl9YSFd5bU15d3VhUQ?oc=5)
-
----
-
-### [Mit der üblichen Taktik kommen Sie nicht weiter: Das erwartet das Sternzeichen Krebs im Jahr 2027 - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5)
 
 ---
 

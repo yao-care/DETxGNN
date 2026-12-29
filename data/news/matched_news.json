@@ -1,8 +1,53 @@
 {
-  "last_updated": "2026-12-28T22:59:42.732140+00:00",
-  "total_count": 590,
-  "matched_count": 548,
+  "last_updated": "2026-12-29T04:57:19.566622+00:00",
+  "total_count": 604,
+  "matched_count": 552,
   "news": [
+    {
+      "id": "68dac19e4f8d",
+      "title": "Warum Sie diese 3 österreichischen Wissenschafterinnen kennen sollten",
+      "published": "2026-12-29T04:30:00+00:00",
+      "summary": "Warum Sie diese 3 österreichischen Wissenschafterinnen kennen sollten&nbsp;&nbsp;Kurier",
+      "sources": [
+        {
+          "name": "Kurier",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYVZBRFpzbHFhZi00VTd3dEMtR1dLLW5CYnpsODVWay1RWjJiVEdkSklrcHFyY0FMQzRuRDN1YzdMNW5RbzFHNUU4M01PRVkxT1lSdkxuNS1FSTZpTkdkWFlOZkU3Q0x0bzhHcWZ0LWFqMEtkQURRNGhNell0M1FUTlVIN29LMXV5ZWZ4bEpGbGNzOEU0dmdF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c9e957dbc865",
+      "title": "Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert - JOURNAL ONKOLOGIE",
+      "published": "2026-12-29T00:08:57+00:00",
+      "summary": "Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert&nbsp;&nbsp;JOURNAL ONKOLOGIE",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie"
+        }
+      ]
+    },
+    {
+      "id": "98c23fd89a07",
+      "title": "Geheimnisse einer Seele im TV Programm: 30.12. - 01:00 - Arte",
+      "published": "2026-12-28T23:37:27+00:00",
+      "summary": "Geheimnisse einer Seele im TV Programm: 30.12. - 01:00 - Arte&nbsp;&nbsp;HÖRZU",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGaHU1clA3QVY0M01mV2ROeDB1QjNCMUd5ODh5dzcwYXBkcGhsSDlHZmR2bXpkWEhFU1FyRno3Y1hBY3hiWWFaRDZiVGM5OXB2REpOeXZJc0J3ck5WNjJiRXNsM2FrcmNldkZncnJIeG5qWDZ3NGZIaTE3QzI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "15169f70c7f2",
       "title": "Gesundheitsministerium Dong Thap: Verbesserung der Qualität der pharmazeutischen Dienstleistungen und Optimierung der Behandlung.",
@@ -30,27 +75,27 @@
       "matched_keywords": []
     },
     {
-      "id": "50d9c7fa9f5d",
-      "title": "Hallo, KI, ist das wirklich ein Herzinfarkt? Bei Nachfragen knicken Sprachmodelle schnell ein",
-      "published": "2026-12-28T13:08:00+00:00",
-      "summary": "Hallo, KI, ist das wirklich ein Herzinfarkt? Bei Nachfragen knicken Sprachmodelle schnell ein&nbsp;&nbsp;Spiegel",
+      "id": "3af6091c3176",
+      "title": "Wedbush startet Coverage für Alaunos Therapeutics mit „Outperform“ – PAH-Pipeline im Fokus - Investing.com Deutsch",
+      "published": "2026-12-28T12:04:00+00:00",
+      "summary": "Wedbush startet Coverage für Alaunos Therapeutics mit „Outperform“ – PAH-Pipeline im Fokus&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
-          "name": "Spiegel",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNelNRM3RoTnBSV0M3S2RtS2pFa0czcWNPV0sybDR1d3ZLZ2Y4Rm1BU0JONUFObmNhQ016bWhkMkVaTVowOUpwdDBYMFFlamEwbGxGSER0N0FzN1FUWkM4VkVkOHVZSmsyeEFlN0oxMDNqcjVyaC13anl0SDB3Q2xCb3dnQnN2RkF2RVdKbjBpOTlPVmhoWFpxMWxTY0haWFMyQm9ZYzNkejctNnNWa3Nsc1lHVWdYTzIza0M1Nzc2ZnVPeFRrTEJROXEtZjV0clJhanItN1ZNNTJ3N1JhUUVRTGlTVXdYYnl1RWNFSmE1MlBCUGZ3QUJUOS1pNWpDSnhFM2RkRkFtb1V0dTZ0Ulo1TQ?oc=5"
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9CYmEtR2RlRUg2N2lxVEZtZXJnMXZ3UXNRekRrbWtWVEtqQVFRMVdOWXM0dEdrajdCY3FuQW02aUt3bGc2eXp4Z2hlSEw0RzE0c1NJYm43d3c3T3JNNFZXWDVjbDBRVTVBTnlkYnFNYTVVdDBaeXJBUFRCeXc0VTQ4dTkwRkFTWmJ3LWhzTkxtTjVtUWdjNDJoNWN2ZjRqeEJnYTcwdWRBUXVUTll0T0IwUFlIZ0h5M09uU3RwMkY5eVNsem4wcU9HMDFrbzFSNVUtNnpOOGt5UkhfMmc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6d390baa8b29",
-      "title": "Tonix weitet Erstattungsabdeckung für TONMYA auf 71 % der US-Versicherten aus - Investing.com Deutsch",
-      "published": "2026-12-28T12:06:00+00:00",
-      "summary": "Tonix weitet Erstattungsabdeckung für TONMYA auf 71 % der US-Versicherten aus&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "207ba26e15a7",
+      "title": "Warnzeichen für Peniskrebs durch kleine, anhaltende Läsionen.",
+      "published": "2026-12-28T12:02:30+00:00",
+      "summary": "Warnzeichen für Peniskrebs durch kleine, anhaltende Läsionen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbW10UHZGeDZHS09IMFBzQzJsYlBFSXFpdUJhdTVUX2VnQlhwcVVvQjNiTEE5NUNxOGEtUnIyZTFFRzlUWGpXdG5ZY08tQjNjSFl0VncyUFY4Ym52LUhyQjkwWG13ZVZSVWdPdG55Tk4xbXJyNG5IRl96NExFX09BcHRTeGVXSFRwenBHVHlnc0RTbWhDR2RaRG5kOTdCOG1aaFppVXpKc0hoU3FQbkVHekFyUV9ENnJESzJydjRyUWxuSy1wN2dtYkxaWQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVm9zamc5UlJjUWwyWWhyWkF0RVVIM1FhU0E0THllcWxzb2FsZ3ZEZkhNVk04NmxWUlVuTXZvdWdHOG5KOVF6VHl0VWQxTnN1S0ZyYVhZWjJHQVE0cldhQXBTZTFRSnRyRkJudWJWZ1JtdUxKNUx4LWNvLXVmeXJvVDZIVks?oc=5"
         }
       ],
       "matched_keywords": []
@@ -108,14 +153,59 @@
       "matched_keywords": []
     },
     {
-      "id": "281ab87acb94",
-      "title": "Schweden - „Nicht lange stehen, nicht zu lange sitzen“: Anna bekommt trotz chronischer Schmerzen keine Erwerbsminderungsrente - Yahoo Nachrichten",
-      "published": "2026-12-28T06:30:00+00:00",
-      "summary": "Schweden - „Nicht lange stehen, nicht zu lange sitzen“: Anna bekommt trotz chronischer Schmerzen keine Erwerbsminderungsrente&nbsp;&nbsp;Yahoo Nachrichten",
+      "id": "3442229ea3a1",
+      "title": "Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte.",
+      "published": "2026-12-28T05:16:25+00:00",
+      "summary": "Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Yahoo Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFN2OV9HWkJrc3RVUjlUWldBVjBiUjdoUFBRRXpjNmx2cWJwUUIxNWwtOHIyWGhDMjdDMF84cjFzcTRWNHFKeVpJcG5uSzhCVDkxMzJyd1o5UlZ1dXVOajRxTVBSNlVZZGZITVBnNEpTTndlUGczVFJHdE9uWlUzSDVySnRZa281R1E?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlg4YW53YkRhMG9hRzRBOGpsQWJ1T1ZpWExScXZHQWtObFBkRTkyU1ZiS1A1bUJlMkdxTDVkR0xybWdLOHdldFJSR2dCZFBBV2JnRzYzQmVfaTV3djNuRTFHVkZHelZRZVRtYUdfQVJfbEFMNDZMaGlhaTBBbkVaX2t5SXlLX1lsdlhTV0xBTkNTUm5scWxQaGRJWWhaeFNNcDdEdmVTb3NqNDdWVnR2cA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "1e472a455899",
+      "title": "Sicherheitsinspektor wider Wille oder die Angst vor der streikenden Türklinke - Schwäbische Post",
+      "published": "2026-12-28T04:00:00+00:00",
+      "summary": "Sicherheitsinspektor wider Wille oder die Angst vor der streikenden Türklinke&nbsp;&nbsp;Schwäbische Post",
+      "sources": [
+        {
+          "name": "Schwäbische Post",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWNfQUlJRE9XeG8yMWhlTV9kRmZyazlNYjhuLVVEMml5Uk1iTFJtWnpfZXB6VDZEeWRtYkZUZXJSTmxIclFRdzdRZFVnLVZ2eUoxUGNUeDJoSmdkZmYyejQ3VzU0aFo5Tm4wellFZm1sUlFKMVdtRmpkZVdJa25oRDU5VWQ4QzROOGN4bEs0TG56V0VDUW1BOGUzWXc4bWw2djhPMk9kckVLZ19WekpBQWxRZWV2c2YzcGJmLXFTWTJIU2s?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c5bce5edd85e",
+      "title": "Geruchsverlust: Ursachen und wann Sie zum Arzt sollten",
+      "published": "2026-12-27T22:15:45+00:00",
+      "summary": "Geruchsverlust: Ursachen und wann Sie zum Arzt sollten&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RY2JDMl9Kb2xabHZyclA0djNoNnpzdlRYTzNKT1g0U1NjZGZVbnpUTF84OGpEYWJnNEFhY1YwSWVZaW93V0VabzRLWHloeFZQcTRfM3pRMTg4bnB5aFNfNUVYY1BWcDlLWG1mSE5xSmRVcVctVm1lbXJwQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f16965e1f6e4",
+      "title": "Warum hängt ein Wassertropfen am Wasserhahn?",
+      "published": "2026-12-27T19:30:52+00:00",
+      "summary": "Warum hängt ein Wassertropfen am Wasserhahn?&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3Z6UERTMzE0YUVYWVA4cUxxVjlFam9jc3VBd2ZaaXZUUFFmNjBjNFlyd3hvSW9yZ0tJRVliN2N5VnFjQ2VYcnM5SUZvZlNTMWdwdDRYZll6UWtrRE02UmRoWWx3VWtmbE5ZX2FGamtCVGN5QTl6al9aVzY5QTIwRmJnU3dua1M5LW1OcEM3UQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -140,25 +230,6 @@
       ]
     },
     {
-      "id": "85dc2a6b8be8",
-      "title": "Der Mann dachte, seine Gicht sei zurückgekehrt, und war schockiert, als er erfuhr, dass er an Leukämie erkrankt war.",
-      "published": "2026-12-27T15:44:54+00:00",
-      "summary": "Der Mann dachte, seine Gicht sei zurückgekehrt, und war schockiert, als er erfuhr, dass er an Leukämie erkrankt war.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VJTDRaanU5MmlpMXRQdnV6eGJtQWxob2xNUjZCUTBUeGN3RDBsRDhNSUJsdmN1eEdHby0yS2M2SHRxYlJwN0tHb1RYV01IUVVBcVI4UmswNmtwZ3dnM3lFTWVPaXJsRE9EZERTTmJrWDdSeEVjdklxQjFFS2FYcnJsLWE4X1A3SU9iMl9WaFFVWXF2eXBoOTFPYnJiY2s?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gicht"
-        }
-      ]
-    },
-    {
       "id": "fc6d4c2392e6",
       "title": "Millionen vom Staat, Medikamente aus eigener Tasche: Weltbank zeigt Mängel im Gesundheitswesen auf",
       "published": "2026-12-27T15:32:39+00:00",
@@ -172,27 +243,92 @@
       "matched_keywords": []
     },
     {
-      "id": "e6c5e504ed2f",
-      "title": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten - AD HOC NEWS",
-      "published": "2026-12-27T10:09:15+00:00",
-      "summary": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten&nbsp;&nbsp;AD HOC NEWS",
+      "id": "384f657968ac",
+      "title": "Warum Handschuhe die Hände wärmen, obwohl sie keine Wärme erzeugen",
+      "published": "2026-12-27T15:30:00+00:00",
+      "summary": "Warum Handschuhe die Hände wärmen, obwohl sie keine Wärme erzeugen&nbsp;&nbsp;Reporteri.net",
       "sources": [
         {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZKcHR3VHd0QnlNaUhXdjdhVFUtdHByZjVtZmVNYmpBWE9kWEdvZWxTY294cE1HY0t5d29IY043dWVWanVsLWkwcTZWdlNZX0ZkNElGc0s3QU1TLUVRN1VKczZaRExBT1pCbnJTT3hqdWwzY1pNSE1ZdVVnR3JOMG9wU2xGdk01ZVNnY1B2cTByMUsyRWNMN0JCZEZpNWN3dldBSEczM2ota1ZVQmhBaXo1NS1PWnFWNkw3RA?oc=5"
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWTkdrTkxuZkQ4WENVWlpVVDUydS1qczBhSWZxNUpIZDJ5RGU5UE5wNVpuY1hxWVhFY25OTzRTZ3ZueWVwVTBWNkZ1YjZFazhYdnlIanpoSXBZblFjUDZSYVBYQ2ZyWDBRdHFEaGp0cjRhUmp5Vl9j?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e516a1077ce1",
-      "title": "Kniearthrose: Neue Abnehmspritze halbiert die Schmerzen",
-      "published": "2026-12-26T13:05:00+00:00",
-      "summary": "Kniearthrose: Neue Abnehmspritze halbiert die Schmerzen&nbsp;&nbsp;Merkur.de",
+      "id": "b6b33dbfb681",
+      "title": "Studie in OÖ: Warum Kinder verhaltensauffällig werden - TV1",
+      "published": "2026-12-27T14:42:42+00:00",
+      "summary": "Studie in OÖ: Warum Kinder verhaltensauffällig werden&nbsp;&nbsp;TV1 - Oberösterreich",
       "sources": [
         {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUWpNdEE5WmpRRlpaTEFKNnZqVmVTLTNpRjJpT2U5OGxmQ1Y4SDkwZjYzcDVIWndmU28zaHBLQWdDNXZvQzdydFg3X2tJODA2cTAtVDdXRHkybEQ4VWllNy15Skdka1JuejJQNlI1Mk9WNnBRZDFmNzdISnAtYjJ0dW8yc3pYcW50VnZHX3BkNTljSU1FbHloSm53a3FIbjg?oc=5"
+          "name": "TV1 - Oberösterreich",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmRJMTF0OW1kT0drcGkzYVhqeWxxN2h3aVBqRWJYTi1wSzNHdjRKUXlub2Y0QW9vRFZodkZBY2l3aGR6SXZsMmZ1eGNzRzl6emg4MWZtSU8wa1hadXdDZ0lKSzBPRE5LOVFRcUlOS1ZjUFQwT1pPdHl1VElmZzZwX0JMOGZzRzM1R0xGVG1GR0NLWkFuRFFBbXRjNW82dTFIcjJHUVlRLUQ0QkFyRld3OG91SGpObUxiWE84cGpHX011ZmY1c28ydmxFQ29HVE1QSEdn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "652bd59d0465",
+      "title": "Österreich: Impfen in Apotheken ab 2027 – welche Impfstoffe und für wen?",
+      "published": "2026-12-27T14:00:14+00:00",
+      "summary": "Österreich: Impfen in Apotheken ab 2027 – welche Impfstoffe und für wen?&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwaWtBcndjUkdQNFNFclp4T0ZzZ3FuZWxTWnMzQjMyNHByYVF3S0dINC1FSkxEUGI3U1pWcEdWNV9NOHRpMGhhSGtwTjM4QzAweVV2U3k5OE9mV2YtNXFESmRvZzJ4WDNDVWVsLUlDMldQeEFpUUNuRGtR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cce74ee889ab",
+      "title": "Schwarze Punkte vor den Augen: Wann Sie handeln sollten",
+      "published": "2026-12-27T11:00:11+00:00",
+      "summary": "Schwarze Punkte vor den Augen: Wann Sie handeln sollten&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCbERXMmdpT2JpX080WDFaVm1iUkhLZXJSRHMyeVZEMVliaUVveHRNSGk3Mno0SkZKeU5DZlJJU0lGQ19Wc3FtNDZZRTl2QUoxTEpCX2VWMlp2NFl6ODNZR1IxaTFTeENUWDB0MTlaaHlzZE1NWmx5ajVjR3E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ebd4410aa48e",
+      "title": "Warum ein stiller See wie ein Spiegel wirkt und Wellen das Bild auflösen",
+      "published": "2026-12-27T07:30:35+00:00",
+      "summary": "Warum ein stiller See wie ein Spiegel wirkt und Wellen das Bild auflösen&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01b0w1YWdRWGtlTDRDU2kzNHRvOXJuU1JLMlhkWDdCTVBkdEZyZFQwSlJaMHIza2xqWlRjaFNjb0Q4amVIXzZ6aTNUUUp2ckRMekhWUHRudTByTENYa08tQVZEQ1lia1FfWVNfOU5wV1dfbVB3Sy1CdGN6Y0Y?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "78806a2af087",
+      "title": "Erhöhter LDH-Wert: Was er über Gewebeschäden verrät",
+      "published": "2026-12-27T07:15:42+00:00",
+      "summary": "Erhöhter LDH-Wert: Was er über Gewebeschäden verrät&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zVEk5LTFYZzFuYk50UGE4cGpWR0pGWURvYXZKZmJCUTAySy03ZzNreTdGbnpvYmRVNlhNWGNZZHhfeWxQWk5TZU5SUl9EZUxsbTc2OUc5UklMaUlFc3ZrY0dQZGFFU2pIcXdrNVRMdlFXQlRYUVpZajd3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8fa60b53f5b6",
+      "title": "Muskelkrämpfe beim Laufen und nachts: Ursachen und Hilfe",
+      "published": "2026-12-27T06:15:51+00:00",
+      "summary": "Muskelkrämpfe beim Laufen und nachts: Ursachen und Hilfe&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PdWNidUh5TzlJd3NNdkdtd3pJc2lTSkV0U1dMSnFIQlhkZFZoMnR5WWkwRDcyYXBXVGxJQlk5bmpfNURxaTNxUmd4ZUFhajZySWVrajZJb3o5bHNPY3JaMlAwTDI3T0dFVzNEWERtME1vckl0WnFFMWtn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -237,101 +373,62 @@
       "matched_keywords": []
     },
     {
-      "id": "c9ed1c7183b9",
-      "title": "Sanofi setzt auf seltene Krankheiten - was NurExones Orphan-Drug-Status tatsächlich bringt",
-      "published": "2026-12-26T06:57:00+00:00",
-      "summary": "Sanofi setzt auf seltene Krankheiten - was NurExones Orphan-Drug-Status tatsächlich bringt&nbsp;&nbsp;FinanzNachrichten.de",
+      "id": "09f2fa009eae",
+      "title": "Geheimnisse einer Seele (Stummfilm): Mittwoch, 30.12., 01:00, ARTE",
+      "published": "2026-12-26T05:09:04+00:00",
+      "summary": "Geheimnisse einer Seele (Stummfilm): Mittwoch, 30.12., 01:00, ARTE&nbsp;&nbsp;tele.at",
       "sources": [
         {
-          "name": "FinanzNachrichten.de",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMmYwM3VzdEY1b0Nud0VTc2MwaEF1QlRDTnlVaWpTdS1GM1hTeFI1X0hvQk5hTUxkM1Z6X1dpTlZwOUxNVnc0UFRjM2wtWWRfN3ozM0xSMEZjQXJzOW1zWHh5REc0ajI2ZkFJTDdKWGJpNTJkbnBOc0h0YmpOTU9MUWxjbkE5VzVJYXl2c2V1ZEx3TmFLWmNKb25KWHVDQTEya2IzY3M3dGwtbHEwWENxNnFmMVZ3Z0d2U3Q1cl9lN2JTb3c3ZHpVeGZzRHZNb1JjVzNjSXVsMC1lSU8wRjhyUlF0MGRxLW5JNkJMMHpiMzM?oc=5"
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DOHktNEVZa3JuY05RbUNsa183bzJXRFlhdS16eG05THYzZzF4OVRWaGM2MVVKbHhYM2c3THBuTUR2dkJzUUtmUzlsd0EtbURyWnhodS1lSnhORUgxanJhS2pUUF9BT2laN2I1cTd1X0YxaWFGTHdpZldjVHY?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "14dc0d3a7e26",
-      "title": "Die Trinkgelage führte bei dem 40-jährigen Mann zu einem akuten Gichtanfall und einer Beeinträchtigung der Nierenfunktion.",
-      "published": "2026-12-25T23:31:18+00:00",
-      "summary": "Die Trinkgelage führte bei dem 40-jährigen Mann zu einem akuten Gichtanfall und einer Beeinträchtigung der Nierenfunktion.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4db1669df1d9",
+      "title": "Zürcher (62): «Mein Schlafplatz befand sich in der Natur»",
+      "published": "2026-12-25T18:00:05+00:00",
+      "summary": "Zürcher (62): «Mein Schlafplatz befand sich in der Natur»&nbsp;&nbsp;Nau.ch",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUdlS25MN1Q5eGJCczFBbm5oTXNuQkpFdGhKd0ZpT05HUWxtSkN1a2g0UnljX1pEdXdqdmJqVTczNUVvdVowVU9SLXhHNVl3cDdlZ3VRN1FYQVNKeHJfVmViOUxJREhlUUx2dU5fUlZNQW5LbDlZbFhIMnI2eU1NQmJFdEl2VWlydEtlRldkRXRhTE5ZNER5RjB4SW1uNEE?oc=5"
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVRpcmN3Q0o4dWJwbGxzODJuMDN5TzhSaFkwSTVBVEhYcFdUek5TMjhfdmxKdl8tM0R0dzZRUkVzUjdTWV8yNW1WZFkyTWhTaVcxYXNOd0dPTGEzQVk4Ukc3MXJSRnBwT1BQSXFqamY4Wm9jVGR1c1F2U1EzcWJlajJIMkhVemE4OEdpZkFWMnpxZTdTZFo1TQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4ef26463d73a",
-      "title": "Chronische Schmerzen – was tun? Tipps für ein schmerzfreieres Leben von Prof- Dietrich Grönemeyer",
-      "published": "2026-12-25T23:03:00+00:00",
-      "summary": "Chronische Schmerzen – was tun? Tipps für ein schmerzfreieres Leben von Prof- Dietrich Grönemeyer&nbsp;&nbsp;SWR",
+      "id": "f74dfb43553d",
+      "title": "Ein Weihnachtswunder namens Bastian - Kleine Zeitung",
+      "published": "2026-12-24T21:30:00+00:00",
+      "summary": "Ein Weihnachtswunder namens Bastian&nbsp;&nbsp;Kleine Zeitung",
       "sources": [
         {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGhuaHZKUjBqTVFLdERNNTBjN2kxeGQ3a05EbnB2SXIxWkJBbjdqV0w4R0tvd2xnYVp4bU1id1VKYTRsRTJ1anBrcU96MWktaW00OGpaYmRaYXdUbXYyN2Izb3IxUUtweDNYdmNDWmhiMW9PUE1YVHp5ZnNJLVVmNHZsdnhfSFZEMzJheDcwdWY3Y3c4ck5pZ200MA?oc=5"
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc29xRjl1bkhKckhCUHFjd21MM2QzclQyc1lRMVo0cFNCNkJBTk96blk3bXZ5LVJmVGlMdnY0UDNfT0xEalNGRmYwWWhnV3NibHRMSGdQU0EtMDVPNzlISmk2QWpaOE9SZlBwNWdvQURzZ0pqRnN3TU1qRnhtaFBHRzJ1WDByODJK?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6bda80eca04c",
-      "title": "Feuerwehr Pillichsdorf will letzten Traum von Kameraden erfüllen - NÖN.at - Niederösterreichische Nachrichten",
-      "published": "2026-12-25T21:00:00+00:00",
-      "summary": "Feuerwehr Pillichsdorf will letzten Traum von Kameraden erfüllen&nbsp;&nbsp;NÖN.at - Niederösterreichische Nachrichten",
+      "id": "990bae50fd1e",
+      "title": "DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie - MarketScreener Schweiz",
+      "published": "2026-12-24T18:00:00+00:00",
+      "summary": "DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie&nbsp;&nbsp;MarketScreener Schweiz",
       "sources": [
         {
-          "name": "NÖN.at - Niederösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcEVlY1RraWU4Njg4X2tWbkk1SUZ0MnByNE12Q2ZyckFXNjVmVm9MeTdyT1V3TVRTcUlDNkVOdXFjU0hNNEdnakdaRTZQREc1Mnh6NEtUanFWeVRWSkd1WFRCRm5XbXlGbllRVmlDLTVUdzNKd3JOVXdWVU5VUTBSVmNPek9rOTVEWWNfV2hEazRCaGpZdjVpeXQ1SFVNeVhjRkJQYU83VXFILWxPelR3VGljRUFZa0w4SDlv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6ec739c1c963",
-      "title": "Blutdruck 250/120: Ärzte öffnen blockierte Nierenarterie eines 21-Jährigen in Dubai",
-      "published": "2026-12-25T13:47:15+00:00",
-      "summary": "Blutdruck 250/120: Ärzte öffnen blockierte Nierenarterie eines 21-Jährigen in Dubai&nbsp;&nbsp;Periskopi",
-      "sources": [
-        {
-          "name": "Periskopi",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1hBald0ekNENWxOVEkwbmpPcWViWndtUXlUUXFMNnA0NFNfLXFiTjV1YXBlRGhyajJMQ1NZaERMSUVtZlc2cDlkbExBcTdQX2xCYlNoN2RhWVM0V3dZTklOUXJZaF96VjlpTVF1alFaaEY2bUdQdlhZaVZUcFA0UVNJYklvMDhmRUZLNFVBcXFzZ1hEYnpsWjZXQ2VwdHNVd0s2ZVNoOTY4dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1bd0c08ec5e0",
-      "title": "Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt",
-      "published": "2026-12-25T12:15:45+00:00",
-      "summary": "Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt&nbsp;&nbsp;Reporteri.net",
-      "sources": [
-        {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNVlKbTF6R1gyTFhWd1Eyd29jSDl1ZU9ZTWFQdDhzSFZQTm5ic1RNWHBqeDN2OGFldVozdDZ4NU9VZ1ZyNjNQbnh5QVJjb1RucmxsZFNwbHk0eGQ4YmdBN2dYb3ZCb3JUeDVUTE5OLWtGdmRlRE1QaFhzdF80Zw?oc=5"
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUmFibDdZdEI3bDBjQ0xISm8ybFlCdWdCdkxaSXZLcE9QdG9OeTNwaGhzblFEMlZ3Uk9adDdFakw2bFh4eG5rZVZ5Wm1mcDhUV0FtYzB1YS1Vb2xxLXotcEYtYjk3ZGRIMFFjWlI5cld6NHVsS1cweS03TlZBNTZaMmhwc28ySFlaT0xSampDeXJ2U3RhNG0ydXFWZGxBSnc2VFZMWEk3X0IwMFp1NTBpT3dvR2NwblU1dUpPUkh3X19Dc0tlbExUNzVFdmVURWhrYlMwczhtbk9NQV9uZ0JfU0pWQXNTZ21FUC1USnk0MGZJVlFNdURHUnZRN3Y?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "gout",
-          "keyword": "Gicht"
+          "name": "preeclampsia",
+          "keyword": "Präeklampsie"
         }
       ]
-    },
-    {
-      "id": "b228c361ee58",
-      "title": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein",
-      "published": "2026-12-25T04:31:42+00:00",
-      "summary": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein&nbsp;&nbsp;fnp.de",
-      "sources": [
-        {
-          "name": "fnp.de",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRHRpaE5idE9SN1RmOVdDd184Q2Q5UGZOeHZ3ZmVVYUVRLXdVU0p1bFg1TlhqUi1IOVlHQzNrSlEzWmhuTVN3bXIyQ2JpODhkX2lwV25EYURKeVZMLUNxR1ZmVHlWM0JGSUVtOHVEN2pvRDFWZkRjNm1ndWpjLWdVdGpWRHFDTWhrUnJaMU96VW96clh2VHJlTFJWSmZpV1A0?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "3f053337dcbe",
@@ -347,42 +444,30 @@
       "matched_keywords": []
     },
     {
-      "id": "c6cdaca620ed",
-      "title": "Vogenx reicht Antrag für klinische Phase-2-Studie mit Mizagliflozin bei Gastroparese-Patienten ein - MarketScreener Deutschland",
-      "published": "2026-12-24T14:57:12+00:00",
-      "summary": "Vogenx reicht Antrag für klinische Phase-2-Studie mit Mizagliflozin bei Gastroparese-Patienten ein&nbsp;&nbsp;MarketScreener Deutschland",
+      "id": "2ab4a4cc0543",
+      "title": "Bernauer Punkrock League lässt Arena beben – 30 Jahre OXO 86 - Bernau LIVE",
+      "published": "2026-12-24T10:46:33+00:00",
+      "summary": "Bernauer Punkrock League lässt Arena beben – 30 Jahre OXO 86&nbsp;&nbsp;Bernau LIVE",
       "sources": [
         {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZjdpTWNGR1ZRWjRwdFJxeWQ0eXdoSjg2RlNmcElQRWpBbzFBdmJmV1RIbi1fRzRjM09vNGhMZGpjZnVLZkoybm9sc0I5SEg3T1RVbjRBT3hsak96WnFXV2lKOVVYMEpYU1dNeFdST25ObU5wZ0dEMy00aHVVTDQwTF9FUlFpdFRoUjBvSlphR2NubzU5WGhidEp3blBiYmYwNm1DTGNPR05LX212bjhIeGJVOXFadTVoU1FKb0stRDhmSkRlXzhQRllENmRIV3gtMzJrNWhVY1pScWxrd3c4YUdodDJ1TlI1SUgzWnhPLTB2TUhpM1htMw?oc=5"
+          "name": "Bernau LIVE",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3BvUW1RWTV2b2ZZNHZDYThhU1lxWWpfRWpFYWp5LUZ0RTZvZFkxYkZsanNaaDIzQ0NQX3FwV3ZDR3VaS1JFTHo0VkVvQTNkemxrOE5QT2k0N1czbEpwOFZrTk80ZUNiQVljM2lxTGdMU0xEQmJZSTRRekQ5WkdGU0otM1ByMENtZ3lkeV9rNktFQm5X?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "gastroparesis",
-          "keyword": "Gastroparese"
-        }
-      ]
+      "matched_keywords": []
     },
     {
-      "id": "7e0e8e492852",
-      "title": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe",
-      "published": "2026-12-24T07:07:19+00:00",
-      "summary": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe&nbsp;&nbsp;Gabot.de",
+      "id": "e1828d893bb1",
+      "title": "Stromausfälle an Heiligabend treffen Haushalte im Großraum Kopenhagen",
+      "published": "2026-12-24T10:02:51+00:00",
+      "summary": "Stromausfälle an Heiligabend treffen Haushalte im Großraum Kopenhagen&nbsp;&nbsp;Nordisch.info",
       "sources": [
         {
-          "name": "Gabot.de",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5"
+          "name": "Nordisch.info",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlNRM2x6OWZWajV0VmRUVUllNHFsUWJwSmhua0VLclR0bkRTX1Q1UW1zZ3VaSDZjdnRHcVFZUk9uYkx1NG53ajdRZEZjWjRrSHRWVldIUUl3bjJ3SUxfdk9KemVOWUFtMEttY0VVbXY0aFgzQlBDSUcweW9UdDY0TjVVZnBIalRFWkFYWXRZeGVrUzVJTXpUZ3lqMTNxdzVEUDRfWWlRZmNZMjA?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hordeolum",
-          "keyword": "Gerstenkorn"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "d7c8cca8bde0",
@@ -398,27 +483,14 @@
       "matched_keywords": []
     },
     {
-      "id": "187fe69172c8",
-      "title": "Vater bricht beim Spielen zusammen, rettet fünf Menschenleben und spendet Haut",
-      "published": "2026-12-24T02:45:17+00:00",
-      "summary": "Vater bricht beim Spielen zusammen, rettet fünf Menschenleben und spendet Haut&nbsp;&nbsp;재경일보",
+      "id": "342ff094eafe",
+      "title": "Altman fordert Grenzen für die Intelligenz von KI",
+      "published": "2026-12-23T22:21:35+00:00",
+      "summary": "Altman fordert Grenzen für die Intelligenz von KI&nbsp;&nbsp;Reporteri.net",
       "sources": [
         {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjZ25kSS1qLU95VVFtMmowZW1ONWFMVHY2WFdmMEFwYWJtMVpLdXMzVnVVckRsMEtQT1ZqRHBNbUpMRFFzeFppa3I4ejhoeVBJMDFHQ1AzczExeWt5dXBnVA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a7ec4c7f059c",
-      "title": "Pedro Cueto fährt trotz Beinamputation weiter im Gokart und träumt von Formel 1 - AD HOC NEWS",
-      "published": "2026-12-23T13:15:09+00:00",
-      "summary": "Pedro Cueto fährt trotz Beinamputation weiter im Gokart und träumt von Formel 1&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ0NZVk41LWhKeEhBUVYtZjJiSDdCa2tWeTVDakZGX2ZrUldrNUV1MHVDdUlQblQtYlhXaHlUcjJ3dTg1bUlON0RjWE5zcmlfdkhLTUlBb3NnSTNSeFZXU3lOOUNQVHdlcUZicDJTdXRlOTFUZmYtUHFYNmNRNWl2Q0h6aUFid1JkUUJqWjZINm92Q3B2cUM4WXJfTFJBYlJ0aXd0YU9ZbkQ5Z2hMQXBHNXM4MC1tMENMbmk3VGVaOGhOekptTU9KOWJfNy12NTA?oc=5"
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0RGdjZmdWdSV05FaV9xZ1QwaUdBRlhxLTlZbW5QUlFlZ1NIc19GN1BTNnRVWm1sSURNdDhBRVNyYmZhdURVTl9jaEpCcmhOVkxZa0RidGxoMFFncTJHTXA2NHNEVzJDZkxWOENVYk5XOEpydThwVDNOSkJWOEtMa0c1WlNaN21iQzR5RA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -432,19 +504,6 @@
         {
           "name": "Apotheken Umschau",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeE5QRVBlaWJXWGRYb1kwZGRwTi11Z2FmOFdpODZ6RExjZGdDWkVZQ0FNSjlFbWVSVk5SQ05PcGlVd3JXZHk2UTRmSEhDNmxlaFFPaTh5aWNfVnIzbHFyRlB6OEU0NHIxUm56SllmYUEzSWc4Y3Boc21ZaUxLcnJ1RUNmaFNtZWFXc2hMWTBjd3B6eWNRWGd1ZnZ0X3V6TmYyMFlSTS1xRW43cjA5cU43TUJVd3V4TzBsN1R4OHBkdUJRdDRrVVlCU0dMNA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f1034900e3bc",
-      "title": "Zwei Polizisten aus der Gemeinde Si Ma Cai spendeten umgehend Blut, um einen schwerkranken Patienten zu retten.",
-      "published": "2026-12-23T09:33:39+00:00",
-      "summary": "Zwei Polizisten aus der Gemeinde Si Ma Cai spendeten umgehend Blut, um einen schwerkranken Patienten zu retten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVFQZVRSVGo5SkhPQzBpVTBsMG5iZmlKV01ya0RtbXl6ZE9UelgxWGN0X2s5REwtVnhIQWdJcHQxbnliTi1WQjZ6UlRydk1tRG5zS0tIa002cHYwaDAxcWtSdGdKQTZvRUVIU0NPMlY5T0VYVkRxVWNMMDAyOFFGSXVwRzZRUXJiXzNRblF2bHQ4N0dvVWJwNWt1SDd3RHJh?oc=5"
         }
       ],
       "matched_keywords": []
@@ -476,40 +535,85 @@
       "matched_keywords": []
     },
     {
-      "id": "227317b1807d",
-      "title": "Zwei Polizisten spenden Blut, um einen schwerkranken Patienten zu retten.",
-      "published": "2026-12-23T08:51:54+00:00",
-      "summary": "Zwei Polizisten spenden Blut, um einen schwerkranken Patienten zu retten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5aede3816221",
+      "title": "Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem \"laufen\", selbst wenn sie Ruhe bräuchten.",
+      "published": "2026-12-23T02:41:59+00:00",
+      "summary": "Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem \"laufen\", selbst wenn sie Ruhe bräuchten.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0w2NDNSUGwxQWJvS1EzVVhYYlN2alZ6aklKek5KU0IyNmcycmZwZFMwV3NWem9IM2JMTEJHZy1uc1FOX3p4VkdSZ0RJeThmNFg1OElpeExoZFRzNHRRU2xobUtuSzBzZWpEd3Q4SFQ1VklUTnRTMkxWUms3WmtjWFcwMmwzalU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless-Legs-Syndrom"
+        }
+      ]
+    },
+    {
+      "id": "a3864079eced",
+      "title": "Italienische Medien: Inter-Team bucht nach 2:1-Niederlage gegen Lazio gesamten VIP-Bereich eines Mailänder Clubs",
+      "published": "2026-12-23T00:56:00+00:00",
+      "summary": "Italienische Medien: Inter-Team bucht nach 2:1-Niederlage gegen Lazio gesamten VIP-Bereich eines Mailänder Clubs&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLSVlWdVdhWGhjazdzVlVlRDQ5dnNQOUdmUWlqVjJmSm02c1BFeERKZlpqSHI1WnVKTGhVWl9NYll5VUV0QUJKcDZacmhhbTktRG1HMThrOA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "66e20429deed",
-      "title": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt",
-      "published": "2026-12-23T08:46:00+00:00",
-      "summary": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt&nbsp;&nbsp;Berchtesgadener-Anzeiger.de",
+      "id": "a049bfb11ebf",
+      "title": "Serie A: Lotito enthüllt „Hai“-Witz nach Lazios 2:1 gegen Inter im Supercoppa-Finale",
+      "published": "2026-12-22T23:46:00+00:00",
+      "summary": "Serie A: Lotito enthüllt „Hai“-Witz nach Lazios 2:1 gegen Inter im Supercoppa-Finale&nbsp;&nbsp;懂球帝",
       "sources": [
         {
-          "name": "Berchtesgadener-Anzeiger.de",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLVh4N0VvejctOENNakNha29ZazYtelRJQXIzQ0FyMG5OdU1nT25JTHhFcEk5T0dIVkNFMzNlNS1qSWluVmNrTlFVWl93UjhWMnRjbklrUFdkb2pJcXJpOVBoWHRxZzI3THl3MzBSdE5NQk5XZG1wNUdPQ3phejk3LV9vNFhIWjg5YXpPV0JqTnFnZDRiUXRTUGJSOC14U1AyRURHY1RZRWItMTZmQVRWRXMxVWVWc3BmNWI3UjVyS2diMVZ0TnM3YUx0S0VvMXEzVmc?oc=5"
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qQ0wxQjVDUmZGcTJzNnJRTEY2Q29vNHcxSDNXUVRJTFNfV2tqOUNGbE9DZE16eWJwcjJXbzhmNGFJTmpqRjlJSDN0N3BYcG42S2RnbXpxSQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1c852d275a41",
-      "title": "Kritische Infrastruktur: Streeck fordert »nationalen Resilienztag« mit Apotheken - Pharmazeutische Zeitung",
-      "published": "2026-12-23T07:00:00+00:00",
-      "summary": "",
+      "id": "0db04d0817f6",
+      "title": "Serie A: Mandas glänzt für Lazio mit einer Reihe wichtiger Paraden beim Supercoppa-Italiana-Sieg gegen Inter",
+      "published": "2026-12-22T22:15:00+00:00",
+      "summary": "Serie A: Mandas glänzt für Lazio mit einer Reihe wichtiger Paraden beim Supercoppa-Italiana-Sieg gegen Inter&nbsp;&nbsp;懂球帝",
       "sources": [
         {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhDTVRESFo2VTBGVDMtbFR0Uy1fUDltLWZ1MFpnZ1VZWHIzRXoxMGxYMGtyWU9sWFlvTkRKVHFmVl9MbjJxbFhONHNqblFhY3hOY2NHODV5QzlTSmttYW4ycEtsNkVsaU1ocUFCd0xaY3U1Zzlma2RSSkJhTEtWMGFDajFIOEZuUmVZNDEzN3pGUm00aFhNdUJSNkZzMngzMVE?oc=5"
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Wdkk4blN3YzNyTW1ldHVwU09seS1nWFFiSzRzOGppd0lON29ZY2xBU3lhNFpGai15NWw5TzYyU3JQcWRhc3pDb2daWVlWLThXRk5Renk2Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d791b30f7a62",
+      "title": "Serie A: Schira: Lecce sucht weiter neuen Trainer, Stanković im Gespräch",
+      "published": "2026-12-22T19:46:00+00:00",
+      "summary": "Serie A: Schira: Lecce sucht weiter neuen Trainer, Stanković im Gespräch&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNMm9tZGhHQ0ticW1iSTlFaHNrTHd2MlNHX0FEYkFraVNzSTVnVFZmamJmQ2pUdXd4bVd6N2p1cS1CT2IweGI2Vm1CUjAtcE9oajRORF95MA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "20020763c558",
+      "title": "Serie A: Inter gegen Lazio: Provedel trifft auf seinen Ex-Klub, Lautaro neben Thuram",
+      "published": "2026-12-22T18:56:00+00:00",
+      "summary": "Serie A: Inter gegen Lazio: Provedel trifft auf seinen Ex-Klub, Lautaro neben Thuram&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82bUFCTnBscEdSZzBjU3NENE8yN3hxUUZWbXgyeEpwMXdhNzY5UjRua2dQTWtUclY3ZzN4b3otdUh5TDNXX3RTdHFZWXNKS3RtUFBuOVNIZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -528,14 +632,78 @@
       "matched_keywords": []
     },
     {
-      "id": "222fd49b7343",
-      "title": "Medikation unter der Lupe: Rückblick auf das Webinarjahr 2026 - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-22T02:00:00+00:00",
-      "summary": "Medikation unter der Lupe: Rückblick auf das Webinarjahr 2026&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
+      "id": "5c2fbff2f297",
+      "title": "Serie A: Italienischer Kommentator zweifelt an Luis Henrique: Er hat als Spieler viele Einschränkungen",
+      "published": "2026-12-22T14:29:00+00:00",
+      "summary": "Serie A: Italienischer Kommentator zweifelt an Luis Henrique: Er hat als Spieler viele Einschränkungen&nbsp;&nbsp;懂球帝",
       "sources": [
         {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1JoTTVDejZORFZHWldlSXZPZXdXVGRvX2I5bGJMVkw1VFJUTHhSRlJ3VUxubUpMakM2LXNlQzN4Wi1QODZhVm5leXlaRVhtd2hWbnk2ZGFnMmo5Z0dsMHVQaUZZTEk5QjM0bWdldEljbmNYM2JrU1h0Sjg5UC10YUZJNjlKMUdYT3laNU9udWlOLWV2c2tOYXhhRkxKSXdlVl9Hd2U3bw?oc=5"
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qTjdjaTRrX1BxT0VrR3ZQcV90U1hFX1pjTnExNXR5OGhzNGEzR2REZy0yWENfZmN1bm42MmVNRExXNjFaSGZ5NDRaQTJIcGRqMzQyQzduSQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c648522c711e",
+      "title": "Die Verabreichung von Surfactant und die Infusion in die Nabelvene retten Frühgeborene mit schwerer Atemnot.",
+      "published": "2026-12-22T13:45:36+00:00",
+      "summary": "Die Verabreichung von Surfactant und die Infusion in die Nabelvene retten Frühgeborene mit schwerer Atemnot.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGpNaDI5RGxrT2R0Q2U0ZFFXS1RxRThSNGd2M0dnR3hBOWNQdDF0ZHZvVnhFTXVrbFd4bmFkUXV3NGlxS0Z5TUV0MHotWXg0dFhVM3NPSjU4NmZ5ZFdaQklJUkZuREVOZjJycWJUeXVwVnpuU293WWlJZ05ncWhDQkFQSFFDVGdFRThmUzdfZEFwWHFreWpMZGM3c1lwdGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4a52271dba06",
+      "title": "Fortgeschrittenes SCAC: Chemoimmuntherapie verlängert Überleben - JOURNAL ONKOLOGIE",
+      "published": "2026-12-22T10:05:57+00:00",
+      "summary": "Fortgeschrittenes SCAC: Chemoimmuntherapie verlängert Überleben&nbsp;&nbsp;JOURNAL ONKOLOGIE",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUNWV1JFaVp6WnVudFlZeDRJUDZTZ21mcWJ0N3pheDhQaU9EMk1EX25LQ2ZQUWlrclRzTGh5dnhMUUlhbVExalVCRVR4T25YVDh6Zm9RSzV4YUlkOWlYTEhCVGc1Q2w2cHB2RlpmWHJLal8zQlJvbGxVQjJReHVMaXV6TFdZb0tYVkZoSjNQVGczQ2lKWmltRlZMMm9PN0dmcnlzZW1Jb284TDJmR2EtT3JFc2N5U2lPSUFLQ2ZsQTk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie"
+        }
+      ]
+    },
+    {
+      "id": "6b7f28d26ff6",
+      "title": "Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen",
+      "published": "2026-12-22T06:14:56+00:00",
+      "summary": "Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen&nbsp;&nbsp;Euronews.com",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXVoQlVqZWlBcDcwbGg5c0xsNFc4Q1hocGRJUjdHbUVhYldoNmVxcl9nRXo0bDB0cmkzSGlXeHp4bHlCSUJOS0dSeGdkbi1qTm5WVlBGOU02T3R5QkVpN1dRUVBDaE9ULVFvVC1YeWtrVm1mLWF4dW9zd0VJNWljajI3dnRhSzBLS2drMTYyaTJfUGktZWNEeDJ1Y1lyUjZyVlVtV0lSSzBtNkJ3MFRJM082cUhXc1k?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "preeclampsia",
+          "keyword": "Präeklampsie"
+        }
+      ]
+    },
+    {
+      "id": "ec3e59bd016c",
+      "title": "Gossamer Bio-Aktie: 125 Millionen US-Dollar aus Finanzierung - AD HOC NEWS",
+      "published": "2026-12-22T05:08:21+00:00",
+      "summary": "Gossamer Bio-Aktie: 125 Millionen US-Dollar aus Finanzierung&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRC1vV2pCNkNjcDgtLWNLaWthMENiTkFMcDhmdUlyOWhrQjVmdzYxWXpEVmlmbEJXcUFTNHVFOVl4c2k1YTA2Wkt2eGd5anVZNzBMWnVZdkhjSXlTeVoxb2VrWXRwLWJuSko5Qi01d2JFb2lDUThBRWtwV0lQM0NRN01HR0xZMU1DdmdrdlEwdkc0RVhtS2RJMUFPVFhoWVlmSndjdXFMMVJ6TzRMY1NqR3dJeU1nWUxTVlE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -543,7 +711,7 @@
     {
       "id": "0488b2ecfe3d",
       "title": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
-      "published": "2026-12-20T02:00:07+00:00",
+      "published": "2026-12-20T08:00:00+00:00",
       "summary": "",
       "sources": [
         {
@@ -662,6 +830,82 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "85dc2a6b8be8",
+      "title": "Der Mann dachte, seine Gicht sei zurückgekehrt, und war schockiert, als er erfuhr, dass er an Leukämie erkrankt war.",
+      "published": "2026-12-27T15:44:54+00:00",
+      "summary": "Der Mann dachte, seine Gicht sei zurückgekehrt, und war schockiert, als er erfuhr, dass er an Leukämie erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VJTDRaanU5MmlpMXRQdnV6eGJtQWxob2xNUjZCUTBUeGN3RDBsRDhNSUJsdmN1eEdHby0yS2M2SHRxYlJwN0tHb1RYV01IUVVBcVI4UmswNmtwZ3dnM3lFTWVPaXJsRE9EZERTTmJrWDdSeEVjdklxQjFFS2FYcnJsLWE4X1A3SU9iMl9WaFFVWXF2eXBoOTFPYnJiY2s?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht"
+        }
+      ]
+    },
+    {
+      "id": "1bd0c08ec5e0",
+      "title": "Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt",
+      "published": "2026-12-25T12:15:45+00:00",
+      "summary": "Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNVlKbTF6R1gyTFhWd1Eyd29jSDl1ZU9ZTWFQdDhzSFZQTm5ic1RNWHBqeDN2OGFldVozdDZ4NU9VZ1ZyNjNQbnh5QVJjb1RucmxsZFNwbHk0eGQ4YmdBN2dYb3ZCb3JUeDVUTE5OLWtGdmRlRE1QaFhzdF80Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht"
+        }
+      ]
+    },
+    {
+      "id": "c6cdaca620ed",
+      "title": "Vogenx reicht Antrag für klinische Phase-2-Studie mit Mizagliflozin bei Gastroparese-Patienten ein - MarketScreener Deutschland",
+      "published": "2026-12-24T14:57:12+00:00",
+      "summary": "Vogenx reicht Antrag für klinische Phase-2-Studie mit Mizagliflozin bei Gastroparese-Patienten ein&nbsp;&nbsp;MarketScreener Deutschland",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZjdpTWNGR1ZRWjRwdFJxeWQ0eXdoSjg2RlNmcElQRWpBbzFBdmJmV1RIbi1fRzRjM09vNGhMZGpjZnVLZkoybm9sc0I5SEg3T1RVbjRBT3hsak96WnFXV2lKOVVYMEpYU1dNeFdST25ObU5wZ0dEMy00aHVVTDQwTF9FUlFpdFRoUjBvSlphR2NubzU5WGhidEp3blBiYmYwNm1DTGNPR05LX212bjhIeGJVOXFadTVoU1FKb0stRDhmSkRlXzhQRllENmRIV3gtMzJrNWhVY1pScWxrd3c4YUdodDJ1TlI1SUgzWnhPLTB2TUhpM1htMw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gastroparesis",
+          "keyword": "Gastroparese"
+        }
+      ]
+    },
+    {
+      "id": "7e0e8e492852",
+      "title": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe",
+      "published": "2026-12-24T07:07:19+00:00",
+      "summary": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe&nbsp;&nbsp;Gabot.de",
+      "sources": [
+        {
+          "name": "Gabot.de",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hordeolum",
+          "keyword": "Gerstenkorn"
+        }
+      ]
     },
     {
       "id": "88fc2df80261",
@@ -1026,44 +1270,6 @@
           "type": "indication",
           "name": "salmonellosis",
           "keyword": "Salmonellose"
-        }
-      ]
-    },
-    {
-      "id": "5aede3816221",
-      "title": "Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem \"laufen\", selbst wenn sie Ruhe bräuchten.",
-      "published": "2026-12-23T02:41:59+00:00",
-      "summary": "Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem \"laufen\", selbst wenn sie Ruhe bräuchten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Restless-Legs-Syndrom"
-        }
-      ]
-    },
-    {
-      "id": "6b7f28d26ff6",
-      "title": "Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen",
-      "published": "2026-12-22T06:14:56+00:00",
-      "summary": "Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen&nbsp;&nbsp;Euronews.com",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXVoQlVqZWlBcDcwbGg5c0xsNFc4Q1hocGRJUjdHbUVhYldoNmVxcl9nRXo0bDB0cmkzSGlXeHp4bHlCSUJOS0dSeGdkbi1qTm5WVlBGOU02T3R5QkVpN1dRUVBDaE9ULVFvVC1YeWtrVm1mLWF4dW9zd0VJNWljajI3dnRhSzBLS2drMTYyaTJfUGktZWNEeDJ1Y1lyUjZyVlVtV0lSSzBtNkJ3MFRJM082cUhXc1k?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "preeclampsia",
-          "keyword": "Präeklampsie"
         }
       ]
     },

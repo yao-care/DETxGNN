@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ziconotide. 9 vorhergesagte Indikationen."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Ziconotide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ziconotide?">
-<strong>Ziconotide</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Ziconotide</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ziconotide mit den
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
+
+### [DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUmFibDdZdEI3bDBjQ0xISm8ybFlCdWdCdkxaSXZLcE9QdG9OeTNwaGhzblFEMlZ3Uk9adDdFakw2bFh4eG5rZVZ5Wm1mcDhUV0FtYzB1YS1Vb2xxLXotcEYtYjk3ZGRIMFFjWlI5cld6NHVsS1cweS03TlZBNTZaMmhwc28ySFlaT0xSampDeXJ2U3RhNG0ydXFWZGxBSnc2VFZMWEk3X0IwMFp1NTBpT3dvR2NwblU1dUpPUkh3X19Dc0tlbExUNzVFdmVURWhrYlMwczhtbk9NQV9uZ0JfU0pWQXNTZ21FUC1USnk0MGZJVlFNdURHUnZRN3Y?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Präeklampsie</span>
+
+<span class="news-basis">Bezug: “Präeklampsie” → vorhergesagte Indikation „preeclampsia“ (L5)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUmFibDdZdEI3bDBjQ0xISm8ybFlCdWdCdkxaSXZLcE9QdG9OeTNwaGhzblFEMlZ3Uk9adDdFakw2bFh4eG5rZVZ5Wm1mcDhUV0FtYzB1YS1Vb2xxLXotcEYtYjk3ZGRIMFFjWlI5cld6NHVsS1cweS03TlZBNTZaMmhwc28ySFlaT0xSampDeXJ2U3RhNG0ydXFWZGxBSnc2VFZMWEk3X0IwMFp1NTBpT3dvR2NwblU1dUpPUkh3X19Dc0tlbExUNzVFdmVURWhrYlMwczhtbk9NQV9uZ0JfU0pWQXNTZ21FUC1USnk0MGZJVlFNdURHUnZRN3Y?oc=5)
+
+---
 
 ### [Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXVoQlVqZWlBcDcwbGg5c0xsNFc4Q1hocGRJUjdHbUVhYldoNmVxcl9nRXo0bDB0cmkzSGlXeHp4bHlCSUJOS0dSeGdkbi1qTm5WVlBGOU02T3R5QkVpN1dRUVBDaE9ULVFvVC1YeWtrVm1mLWF4dW9zd0VJNWljajI3dnRhSzBLS2drMTYyaTJfUGktZWNEeDJ1Y1lyUjZyVlVtV0lSSzBtNkJ3MFRJM082cUhXc1k?oc=5)
 
