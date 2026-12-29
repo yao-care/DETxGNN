@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pitolisant. 3 vorhergesagte Indikationen."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Pitolisant
@@ -36,6 +36,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisant mit den
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
 
 ### [ADHS-Beratung: Warum manche Familien jahrelang Hilfe brauchen](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcEFVSHVUQnNoaDRBcjRnT2x1YnljcU9aZzFiYUVKVXBkT2R3elJzRHVZWTNEZVd5N1dVVTZFVW1uczFPREhiUk9hNy1LcVBKSDlZVk1LbXA3OGRSU29Zb2tDVWNDTGVnS2pBc1BoWjZsNHMtcndGbWp0RTFnbmtGTVRDMS13QzEtOXF1RWRoSENnSHFjNERkd3N1cEFRUm9XSklwdjNDcHZyRWtCWDlfSGh0Y3ZnRmEtajFubVlQM1hwQUFhMVAwRzlNdnNVbTh5dTNqc0pXQ3E?oc=5)
 
@@ -524,16 +534,6 @@ Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
-
----
-
-### [Studierende bringen jungen Menschen das Wissen über ADHS näher.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1ZwbVBacEw0bzJTR2pIUzRSajNEZk96WnZlTDdhQlJmWlNtLUhfWHhrdXVqUG1BbllIRjN6RnZRMnZBd1JhN0FCX1FkMHoyRldXeV9VRnhEb2Q2amE3aGZEeWNYamZUMjE3bEZ2YlJWcmpNcHB6Nl9wQS1jUg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1ZwbVBacEw0bzJTR2pIUzRSajNEZk96WnZlTDdhQlJmWlNtLUhfWHhrdXVqUG1BbllIRjN6RnZRMnZBd1JhN0FCX1FkMHoyRldXeV9VRnhEb2Q2amE3aGZEeWNYamZUMjE3bEZ2YlJWcmpNcHB6Nl9wQS1jUg?oc=5)
 
 ---
 
