@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T13:57:32.588948+00:00",
-  "count": 550,
+  "generated": "2026-12-29T21:34:13.254274+00:00",
+  "count": 553,
   "news": [
     {
       "id": "873a39a13892",
@@ -47,6 +47,156 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b870d6cb0fec",
+      "title": "Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine",
+      "published": "2026-12-29T05:16:02+00:00",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSW5sMk5JR0p3ZDQ1WDI3TGY4aGhpekxUUW9kX0t2SG1OQUM0NEFvRzZmTGFxUGhmSFNrNHBxWXhjd25hcDhBUXNVU19yQTcwR052WWRoNFlrVURvRnRTMWp5YnBWSW1LaE1LOVBZblBUUFFjTHZ1RUFBWHVmd2k2MFhicWptRTRCNEdzbVdpWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "Vitaminmangel",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "iron",
+              "name": "Iron",
+              "url": "/drugs/iron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d659257a8108",
+      "title": "Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau",
+      "published": "2026-12-28T13:20:00+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
             }
           ]
         }
@@ -167,6 +317,175 @@
               "slug": "venetoclax",
               "name": "Venetoclax",
               "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59b0dff46b4c",
+      "title": "„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten",
+      "published": "2026-12-27T15:30:00+00:00",
+      "sources": [
+        {
+          "name": "Ruhr Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eadefdc796b9",
+      "title": "Mannheimer Pianistin Umiko Vettermann: nichtbinär, Tourette - Mannheimer Morgen",
+      "published": "2026-12-25T23:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mannheimer Morgen",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3hHdTlSbi1PLWEtYW9DVWtOMF9CdXMwQm9WMmFUcEVaMmpab21zQTFqMWk2Q241NnBXSHpYUUxHWmUtMzRadUZleUVIbUllVXFQQ0pjeUQ4M0NZRndyR0g2eV96eVJKYTJpVFVYYlpkRXpyWjlNQ2NITlp5Z0hyVENiYjhsUVpnZ1ktcUtMVXJocG8wbDI3V25Rc29vaFhJMmc3NnlvWVVzQVRQM3lGOXIwbjFXNnJwYkZFRGNxVmUyaHlHaFAxLVRod25FZkZ6cVN5ZWJPSXduYTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette",
+          "related_drugs": [
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe9720e8f5f7",
+      "title": "THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten",
+      "published": "2026-12-23T05:19:00+00:00",
+      "sources": [
+        {
+          "name": "FinanzNachrichten.de",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -312,56 +631,6 @@
               "slug": "tecovirimat",
               "name": "Tecovirimat",
               "url": "/drugs/tecovirimat/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -5019,25 +5288,6 @@
               "url": "/drugs/rivastigmine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fe9720e8f5f7",
-      "title": "THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten",
-      "published": "2026-12-23T05:19:00+00:00",
-      "sources": [
-        {
-          "name": "FinanzNachrichten.de",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
         }
       ]
     },
@@ -27432,61 +27682,6 @@
               "slug": "valsartan",
               "name": "Valsartan",
               "url": "/drugs/valsartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "50d64d0c30d4",
-      "title": "Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online",
-      "published": "2026-11-29T14:50:00+00:00",
-      "sources": [
-        {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hodgkins lymphoma",
-          "keyword": "Hodgkin-Lymphom",
-          "related_drugs": [
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "duvelisib",
-              "name": "Duvelisib",
-              "url": "/drugs/duvelisib/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
             }
           ]
         }

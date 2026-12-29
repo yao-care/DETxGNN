@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Duvelisib. 7 vorhergesagte Indikationen."
 permalink: /news/duvelisib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Duvelisib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Duvelisib?">
-<strong>Duvelisib</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Duvelisib</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Duvelisib mit den 
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (8)
 
 ### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
 
@@ -118,16 +118,6 @@ Quelle: [aktien.news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYb
 <span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L5)</span>
 
 Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
-
----
-
-### [Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Hodgkin-Lymphom</span>
-
-<span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L5)</span>
-
-Quelle: [RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
 
 ---
 

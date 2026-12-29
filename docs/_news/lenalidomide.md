@@ -48,6 +48,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 
 ---
 
+### [Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+---
+
 ### [St. Pölten: Klinik setzt mit CAR-T-Zelltherapie neue Maßstäbe im Kampf gegen Krebs](https://news.google.com/rss/articles/CBMiywFBVV95cUxQS01yUm5melY3NzBtYzItbW9QTDQyeXRUcjhFdEZsRFdVaTNNNjFfbjVudGlIeXo3azZLM0hWQVcydlZZVWlIMFNNZGxITTRCR0lid1E3dE9CeHRkb0F4RWxCU2NOQWhxbW5HZ1NrOE84SzIxWXVWRkRQU2E5WmVwaDBPZU1OS3hUR2lYamFBMEVpczlQRVItRlRydHNFd2R5eWxBNE9wOHEydVVuRVZtU281OWppRHF0ZHluSmpLYUpDLXJZTDNLX1BJTQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Krebs</span>
@@ -525,16 +535,6 @@ Quelle: [Neue Presse Coburg](https://news.google.com/rss/articles/CBMi3gFBVV95cU
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
 
 Quelle: [LokalKlick](https://news.google.com/rss/articles/CBMingFBVV95cUxOSzlBZWpQbXZkamE0ckVFS2JMRl84TlJEMDVPd05yWVhyczJlVW1Ba2t6ZDBrWEs1QjktZ2J0dFIzMjNWTTNlWUtSZHlYU2F1RDl3NU9TSDZFZzZtbEJkemFlVVg3bjhVZndXb3hvb1pNQ0pJYzV1UVVhbWloakoyYks5VllFODZlaWNXeXRsTmpHWl9YSFd5bU15d3VhUQ?oc=5)
-
----
-
-### [Mit der üblichen Taktik kommen Sie nicht weiter: Das erwartet das Sternzeichen Krebs im Jahr 2027 - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5)
 
 ---
 

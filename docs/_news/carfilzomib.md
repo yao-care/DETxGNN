@@ -49,6 +49,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 
 ---
 
+### [Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+---
+
 ### [St. Pölten: Klinik setzt mit CAR-T-Zelltherapie neue Maßstäbe im Kampf gegen Krebs](https://news.google.com/rss/articles/CBMiywFBVV95cUxQS01yUm5melY3NzBtYzItbW9QTDQyeXRUcjhFdEZsRFdVaTNNNjFfbjVudGlIeXo3azZLM0hWQVcydlZZVWlIMFNNZGxITTRCR0lid1E3dE9CeHRkb0F4RWxCU2NOQWhxbW5HZ1NrOE84SzIxWXVWRkRQU2E5WmVwaDBPZU1OS3hUR2lYamFBMEVpczlQRVItRlRydHNFd2R5eWxBNE9wOHEydVVuRVZtU281OWppRHF0ZHluSmpLYUpDLXJZTDNLX1BJTQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Krebs</span>
@@ -526,16 +536,6 @@ Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV9
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5) · [News-Press NOW](https://news.google.com/rss/articles/CBMiywJBVV95cUxQa19BaUVkdmVWQzFzVHdTN1Nack1XclJPNU5iOW1iTzljRUlyRF9qVy1SaGRGeDdDdHM2eGdHWG5HQnljcmV2VDl1cU1veVJmc3FVS3F4MDhHVnloMXRwbzBtZnlZVDllTFhnSUw0MmlxYzVlT01JWnBmOHFpYm81bklZTEFnVUlXMDh3cGEtZFlNMlNEbERDYmNzbzFsWjN2d3UtRVZBZ0V4LVJkOTRhaUtYcHVzMmxoT2FuM19jM1pibm5Bc0NSRzlCNHF0cWlTN0tXUG1FUWJCbExQZjkzLUdscnFjUGo3TzF4ZlVhNDNMTlB6MlZZZmZreUJrT0c4VU5VRUlWNWJ5SFdIcEZET1BtLUE2MktCYndFY1NBa3kwdkl5cTBzR3JwaU9HR2tIX0UyMkU0SFNoSEQ1cnE5dzYwbHJmUnlocHlF?oc=5)
-
----
-
-### [Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
 
 ---
 

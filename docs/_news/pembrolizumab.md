@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pembrolizumab. 9 vorhergesagte Indikationen."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Pembrolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pembrolizumab?">
-<strong>Pembrolizumab</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Pembrolizumab</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pembrolizumab mit 
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (12)
 
 ### [FDA gewährt personalisiertem Melanom-Impfstoff Prioritätsprüfung - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhGby1QajdhdU02STZLSGRidzVRYngwcEdNZEpYZG9pSjRsd1pGOUhuelVORkg1M1JvaW1jUHJwZTVmcmlCRXNxQXhQUE9jMVNmWmtTYXFoQWJvb2t6LUc2WHFHdTVQeHVVTjk5WWRXcWt5R05TenBDbEZvUnhqR2pYY1NuTDZVR25qQVhDVU1EUEF3cmFHZkJiSWZqalQ3VGRBbTNzcGdnVlR2TXBoWmVxTGZKU043?oc=5)
 
@@ -160,16 +160,6 @@ Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxObk
 <span class="news-basis">Bezug: “Hodgkin-Lymphom” → ursprüngliche Indikation</span>
 
 Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
-
----
-
-### [Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Hodgkin-Lymphom</span>
-
-<span class="news-basis">Bezug: “Hodgkin-Lymphom” → ursprüngliche Indikation</span>
-
-Quelle: [RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
 
 ---
 

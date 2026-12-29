@@ -52,6 +52,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 
 ---
 
+### [Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2), vorhergesagte Indikation „dermatofibrosarcoma protuberans“ (L4), vorhergesagte Indikation „prostate embryonal rhabdomyosarcoma“ (L2)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+---
+
 ### [St. Pölten: Klinik setzt mit CAR-T-Zelltherapie neue Maßstäbe im Kampf gegen Krebs](https://news.google.com/rss/articles/CBMiywFBVV95cUxQS01yUm5melY3NzBtYzItbW9QTDQyeXRUcjhFdEZsRFdVaTNNNjFfbjVudGlIeXo3azZLM0hWQVcydlZZVWlIMFNNZGxITTRCR0lid1E3dE9CeHRkb0F4RWxCU2NOQWhxbW5HZ1NrOE84SzIxWXVWRkRQU2E5WmVwaDBPZU1OS3hUR2lYamFBMEVpczlQRVItRlRydHNFd2R5eWxBNE9wOHEydVVuRVZtU281OWppRHF0ZHluSmpLYUpDLXJZTDNLX1BJTQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Krebs</span>
@@ -529,16 +539,6 @@ Quelle: [TAG24](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVV
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2), vorhergesagte Indikation „dermatofibrosarcoma protuberans“ (L4), vorhergesagte Indikation „prostate embryonal rhabdomyosarcoma“ (L2)</span>
 
 Quelle: [RiffReporter](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
-
----
-
-### [Wolfgang Krebs bringt mit „Weihnachten in der Staatskanzlei“ Gäste zum Lachen](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU9memVMbG5ZYUs5Y1ZXMVRseWk1Wm1uRUR3NDRldG1tRVg0RjI0MUs4YmowNkwtVTlGQmxjSmZ0VUJnVG1ySFJ0QXBheS1PRGdXVGpwb0pVOUJBRDEwd1RjaWoxd0pXMEM2ZEQxcFpncFdNMHNBOC1HTlY1Mk95TnJSOVFySklOMWxvQ1lzNTZRWEtySzE3NGZJU0FCQWxFVkVQVTg1TEcxYnBwZDNZaVFuRWI2MUFXM1dvMw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2), vorhergesagte Indikation „dermatofibrosarcoma protuberans“ (L4), vorhergesagte Indikation „prostate embryonal rhabdomyosarcoma“ (L2)</span>
-
-Quelle: [Onetz](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU9memVMbG5ZYUs5Y1ZXMVRseWk1Wm1uRUR3NDRldG1tRVg0RjI0MUs4YmowNkwtVTlGQmxjSmZ0VUJnVG1ySFJ0QXBheS1PRGdXVGpwb0pVOUJBRDEwd1RjaWoxd0pXMEM2ZEQxcFpncFdNMHNBOC1HTlY1Mk95TnJSOVFySklOMWxvQ1lzNTZRWEtySzE3NGZJU0FCQWxFVkVQVTg1TEcxYnBwZDNZaVFuRWI2MUFXM1dvMw?oc=5)
 
 ---
 

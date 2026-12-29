@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Zonisamide. 9 vorhergesagte Indikationen."
 permalink: /news/zonisamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Zonisamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Zonisamide?">
-<strong>Zonisamide</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Zonisamide</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Zonisamide mit den
 <p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (12)
+
+### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Tourette-Syndrom</span>
+
+<span class="news-basis">Bezug: “Tourette-Syndrom” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
+
+Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
+
+---
+
+### [Mannheimer Pianistin Umiko Vettermann: nichtbinär, Tourette - Mannheimer Morgen](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3hHdTlSbi1PLWEtYW9DVWtOMF9CdXMwQm9WMmFUcEVaMmpab21zQTFqMWk2Q241NnBXSHpYUUxHWmUtMzRadUZleUVIbUllVXFQQ0pjeUQ4M0NZRndyR0g2eV96eVJKYTJpVFVYYlpkRXpyWjlNQ2NITlp5Z0hyVENiYjhsUVpnZ1ktcUtMVXJocG8wbDI3V25Rc29vaFhJMmc3NnlvWVVzQVRQM3lGOXIwbjFXNnJwYkZFRGNxVmUyaHlHaFAxLVRod25FZkZ6cVN5ZWJPSXduYTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
+
+Quelle: [Mannheimer Morgen](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3hHdTlSbi1PLWEtYW9DVWtOMF9CdXMwQm9WMmFUcEVaMmpab21zQTFqMWk2Q241NnBXSHpYUUxHWmUtMzRadUZleUVIbUllVXFQQ0pjeUQ4M0NZRndyR0g2eV96eVJKYTJpVFVYYlpkRXpyWjlNQ2NITlp5Z0hyVENiYjhsUVpnZ1ktcUtMVXJocG8wbDI3V25Rc29vaFhJMmc3NnlvWVVzQVRQM3lGOXIwbjFXNnJwYkZFRGNxVmUyaHlHaFAxLVRod25FZkZ6cVN5ZWJPSXduYTQ?oc=5)
+
+---
 
 ### [Fibromyalgie: MRT-Analyse zeigt bei 66 Frauen veränderte Hirnnetzwerke - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmd5VTh5R1p6SnA1V1RfOE1JRDlIRXZuYVRGbUQycFhCWlJnanhOQlZzTXEzNmpIUkNqWVp3TmhpRHd0RjlKeExRQjVYNG1RWFpUYmpNSlRVWlI0bTJrRDVrY1ctdksxdHFlSHg0dVFXQ2xSYUkzV1VLTm41Wm1wU19JaUNnS0JqVWsyWjFRbGUxTmUyVzNlbEhkdmtPM1A1eGlGd3lmQkpSMGgtZk5lZDdEVWpCMm9wV1B3?oc=5)
 

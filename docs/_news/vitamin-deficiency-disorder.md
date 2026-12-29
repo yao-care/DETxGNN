@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Vitaminmangel (vitamin deficiency disorder). 2 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Vitaminmangel (vitamin deficiency disorder). 3 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/vitamin-deficiency-disorder/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Vitaminmangel (vitamin deficiency disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vitaminmangel (vitamin deficiency disorder)?">
-<strong>Vitaminmangel (vitamin deficiency disorder)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Vitaminmangel (vitamin deficiency disorder)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Vitaminmangel“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSW5sMk5JR0p3ZDQ1WDI3TGY4aGhpekxUUW9kX0t2SG1OQUM0NEFvRzZmTGFxUGhmSFNrNHBxWXhjd25hcDhBUXNVU19yQTcwR052WWRoNFlrVURvRnRTMWp5YnBWSW1LaE1LOVBZblBUUFFjTHZ1RUFBWHVmd2k2MFhicWptRTRCNEdzbVdpWQ?oc=5)
+
+2026-12-29
+
+Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSW5sMk5JR0p3ZDQ1WDI3TGY4aGhpekxUUW9kX0t2SG1OQUM0NEFvRzZmTGFxUGhmSFNrNHBxWXhjd25hcDhBUXNVU19yQTcwR052WWRoNFlrVURvRnRTMWp5YnBWSW1LaE1LOVBZblBUUFFjTHZ1RUFBWHVmd2k2MFhicWptRTRCNEdzbVdpWQ?oc=5)
+
+---
 
 ### [Ständig müde? Dieser Vitaminmangel kann dahinterstecken - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUNWNVZMOE4taUdXbTJfcE1ZLVAwbHRZXy1CVE15TWMwUzl2MG1BRk85RzdCSThCU05lbmVyOTJrMHNhbkxhUGt5Vy1yRlIzX2x1cHM4SHpvRnVVaGkzWjhPSXhFbHdNaURMR3R0RDltSUp0QUc0UGtmYjEtZTdOZzZiRXhFQlBYVFAwcThUYw?oc=5)
 

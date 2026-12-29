@@ -288,7 +288,7 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/psoriasis/",
@@ -296,14 +296,14 @@
       "count": 8
     },
     {
-      "url": "/news/eye-disease/",
-      "title": "Nachrichten zu Augenerkrankung (eye disease)",
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
       "count": 3
     },
     {
-      "url": "/news/vitamin-deficiency-disorder/",
-      "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
-      "count": 2
+      "url": "/news/eye-disease/",
+      "title": "Nachrichten zu Augenerkrankung (eye disease)",
+      "count": 3
     }
   ],
   "/drugs/buprenorphine/": [
@@ -583,7 +583,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/deferasirox/": [
@@ -720,7 +720,7 @@
     {
       "url": "/news/duvelisib/",
       "title": "Nachrichten zu Duvelisib",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -730,7 +730,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/ewing-sarcoma/",
@@ -984,12 +984,12 @@
     {
       "url": "/news/fentanyl/",
       "title": "Nachrichten zu Fentanyl",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Nachrichten zu Tourette (tourette syndrome)",
-      "count": 2
+      "title": "Nachrichten zu Tourette-Syndrom (tourette syndrome)",
+      "count": 4
     }
   ],
   "/drugs/fidaxomicin/": [
@@ -1129,12 +1129,12 @@
     {
       "url": "/news/granisetron/",
       "title": "Nachrichten zu Granisetron",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Nachrichten zu Tourette (tourette syndrome)",
-      "count": 2
+      "title": "Nachrichten zu Tourette-Syndrom (tourette syndrome)",
+      "count": 4
     },
     {
       "url": "/news/cold-urticaria/",
@@ -1178,7 +1178,7 @@
     {
       "url": "/news/guanfacine/",
       "title": "Nachrichten zu Guanfacine",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1187,8 +1187,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Nachrichten zu Tourette (tourette syndrome)",
-      "count": 2
+      "title": "Nachrichten zu Tourette-Syndrom (tourette syndrome)",
+      "count": 4
     }
   ],
   "/drugs/histidine/": [
@@ -1229,7 +1229,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/iloperidone/": [
@@ -1364,12 +1364,12 @@
     {
       "url": "/news/iron/",
       "title": "Nachrichten zu Iron",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nachrichten zu Vitaminmangel (vitamin deficiency disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1388,7 +1388,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nachrichten zu Lacosamide",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1402,8 +1402,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Nachrichten zu Tourette (tourette syndrome)",
-      "count": 2
+      "title": "Nachrichten zu Tourette-Syndrom (tourette syndrome)",
+      "count": 4
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
@@ -1667,7 +1667,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/meropenem/": [
@@ -1710,7 +1710,7 @@
     {
       "url": "/news/methotrexate/",
       "title": "Nachrichten zu Methotrexate",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/psoriasis/",
@@ -1725,7 +1725,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/metreleptin/": [
@@ -2014,19 +2014,19 @@
     {
       "url": "/news/pegaspargase/",
       "title": "Nachrichten zu Pegaspargase",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/pembrolizumab/": [
     {
       "url": "/news/pembrolizumab/",
       "title": "Nachrichten zu Pembrolizumab",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/melanoma/",
@@ -2036,7 +2036,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/pemigatinib/": [
@@ -2450,7 +2450,7 @@
     {
       "url": "/news/sevoflurane/",
       "title": "Nachrichten zu Sevoflurane",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2464,8 +2464,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Nachrichten zu Tourette (tourette syndrome)",
-      "count": 2
+      "title": "Nachrichten zu Tourette-Syndrom (tourette syndrome)",
+      "count": 4
     }
   ],
   "/drugs/siltuximab/": [
@@ -2972,7 +2972,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/ewing-sarcoma/",
@@ -3093,7 +3093,7 @@
     {
       "url": "/news/zonisamide/",
       "title": "Nachrichten zu Zonisamide",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/fibromyalgia/",
@@ -3102,8 +3102,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Nachrichten zu Tourette (tourette syndrome)",
-      "count": 2
+      "title": "Nachrichten zu Tourette-Syndrom (tourette syndrome)",
+      "count": 4
     }
   ]
 }
