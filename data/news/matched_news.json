@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-29T13:05:46.337574+00:00",
-  "total_count": 593,
+  "last_updated": "2026-12-29T13:57:32.437787+00:00",
+  "total_count": 591,
   "matched_count": 550,
   "news": [
+    {
+      "id": "e5cd3fed7447",
+      "title": "KI ist in der Medizin aktuell (noch) kein zuverlässiger Ratgeber - Caschys Blog",
+      "published": "2026-12-29T13:45:44+00:00",
+      "summary": "KI ist in der Medizin aktuell (noch) kein zuverlässiger Ratgeber&nbsp;&nbsp;Caschys Blog",
+      "sources": [
+        {
+          "name": "Caschys Blog",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObjJ0ekhkbTRNWjBPODBuUGkyLUMtbW40SzV0bEsyYlJ5T0ZXZ1FzbWZkRHVPMkVSYUtZV05yUDd5OWZqckxoYjFEZzdPRzBjdEo2eVdyZ1NNY2czVVUzTWVsSDRiNGRTYWg0QVd0RFhkNkFPV2FncENIMTBOZGZkM2o1YkJLZ3VPUGRzOXRTVlVrTDU3b0J5Ng?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c270effc1bc3",
+      "title": "„Die Falten in der Netzhaut lassen sich nicht mit einer Brille korrigieren“",
+      "published": "2026-12-29T13:19:12+00:00",
+      "summary": "„Die Falten in der Netzhaut lassen sich nicht mit einer Brille korrigieren“&nbsp;&nbsp;WELT",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORmpRemEzdDF4R044MUZaa3VyWWhEQ3pycDRWWGRWUWMtTXR3ZGpzVDBaSkRCUDlsQ3FtdVVLR3l0R0tpbjI0a3ZJM2Z0WGdLRWtwdkx1VkNJSkRyY0dlRkdqejJNNHRNWVFUZmlQQ1F2czk2U0hnajdKVzNVWTZRYTFjNzFIN0FNN1NGa3JTd09Fbk1YM24zb1IwdFBDN3pTdjNISjVXNlJ6WGlHd2daSElDSF9vRVFPVTE5d1NfLXc1VGJWMUNmcEF2Y2l0Tl9vTjlwcHBnc3lhbVpTMlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8fd7057dfde7",
+      "title": "Teuer erkaufte Gesundheit: Wo Kassenpatienten ab Januar 2027 mehr zahlen",
+      "published": "2026-12-29T13:07:25+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Nordsee-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQklOUHJoUV9LdHdtalpHZ0l0c2d6aVk0cU00X1lrVS1UYUV5dHctZW4yZ1VxY0YtZUE0b0JUYk02dDF1VGdFVktFQ19UcUhYUndTYlZvOVhhMTVGSkkzdFRFZFFJc3BpSGVHMGc0aFZ1cDBLTkIycHl0Nnd3NmRKcmVKZ3VENDlwTUFRZTVoTk9ndTJzbzM3Nmh5dmZTaG83cEtES3Q0YVVzZ0tpM0xaOWdPUG91dkd1clF2c0xjdWpwRTd2SzlpOWxlQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "67aa71f11765",
       "title": "Fieber senken oder lieber aushalten? Wann Medikamente sinnvoll sind",
@@ -17,19 +56,6 @@
       "matched_keywords": []
     },
     {
-      "id": "e42f4cfc59f6",
-      "title": "Akupunktur bei Schmerzen: 30 Reviews zeigen Nutzen bei drei Beschwerden - AD HOC NEWS",
-      "published": "2026-12-29T10:48:13+00:00",
-      "summary": "Akupunktur bei Schmerzen: 30 Reviews zeigen Nutzen bei drei Beschwerden&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOanR3aUVTSGdkVk1QQTZTWUtDSWFuVzVmZnFwSFFYWVp2dVJUcFVObzFBOEJCMGp1SVpVYkJXZlF6eGhOVVpFUUJFSnRNVFNuYTZXa19valJFNXpha0JLXzFtYU9Ic3lmOF9QYnQzdWJGRmFRMkV6MWZlQmsxTldLaDIzRmNKRmJPXzdxUS00SFo5WFhsWE5fUXJoaUxycmQzcHhJd29ubk44TEVnQjhsSXo3WThzTlR3cVo4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "60e4bc057cd2",
       "title": "Movember: Männertee mit Bohnenkraut",
       "published": "2026-12-29T10:36:59+00:00",
@@ -38,32 +64,6 @@
         {
           "name": "salzburg.ORF.at",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QR3dYVld0MmozUHhaTUlNXzh6RHdZbllMeVhWX2hJMExMRHNXTXE4am9QT3BfY1NrdHZGUUVyakx1SUlkWUkzaTlkaVpsTkRLWEdRbXp3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0be92cce1559",
-      "title": "„Ich habe null Euro Einkommen“: Schwerkranke Tina (61) bekommt weder Rente noch Grundsicherung",
-      "published": "2026-12-29T10:30:16+00:00",
-      "summary": "„Ich habe null Euro Einkommen“: Schwerkranke Tina (61) bekommt weder Rente noch Grundsicherung&nbsp;&nbsp;HNA",
-      "sources": [
-        {
-          "name": "HNA",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWldIdzhTZXJVMW9iUDQwSHpBRTRuMXNDN0djaXJhdE1TWjVJeEFpa0ZYdjlwanB5N1ROYU9ENk4zWnBzblhKNC1CdWZFOVhmdFNnRDhOYWk3bmFHdVo0cGh1SHZvNWhySEdxSDFtVTFEekRIUU92cFJUZ1oyTHA3LUhTTnBRX3NHbkw4MENDc0IxTjl2c1o5bWFoWkJ1TWdvUXNUVXVB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c270effc1bc3",
-      "title": "„Die Falten in der Netzhaut lassen sich nicht mit einer Brille korrigieren“",
-      "published": "2026-12-29T10:18:03+00:00",
-      "summary": "„Die Falten in der Netzhaut lassen sich nicht mit einer Brille korrigieren“&nbsp;&nbsp;WELT",
-      "sources": [
-        {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORmpRemEzdDF4R044MUZaa3VyWWhEQ3pycDRWWGRWUWMtTXR3ZGpzVDBaSkRCUDlsQ3FtdVVLR3l0R0tpbjI0a3ZJM2Z0WGdLRWtwdkx1VkNJSkRyY0dlRkdqejJNNHRNWVFUZmlQQ1F2czk2U0hnajdKVzNVWTZRYTFjNzFIN0FNN1NGa3JTd09Fbk1YM24zb1IwdFBDN3pTdjNISjVXNlJ6WGlHd2daSElDSF9vRVFPVTE5d1NfLXc1VGJWMUNmcEF2Y2l0Tl9vTjlwcHBnc3lhbVpTMlE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -99,6 +99,19 @@
           "keyword": "ADHS"
         }
       ]
+    },
+    {
+      "id": "066462e1e8f4",
+      "title": "Medizinisches Cannabis in Frankreich – was ein Entwurf im Januar offenließe",
+      "published": "2026-12-29T09:04:04+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Nachrichten.fr",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaldqWU16Mko2dWJfVGtEODNHR3FMMGNXREJvb1d2TV8tSFdCY1o3b24ydzBjYVRDdjBLeFNqQ3B5VFFFdGNvTjFXNnpuUnFtVF9JOWpBZF83bFJwTFlKMGFpUmhFcWJsck8wSHVNejdLckJvc2cxX0tnbEZCUkNSQUpNQldRanRvV25lQ1BSbWdUUnl6WnJucHU2b0RlMEU?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "43e6251f1f9d",
@@ -148,19 +161,6 @@
         {
           "name": "Spiegel",
           "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNelNRM3RoTnBSV0M3S2RtS2pFa0czcWNPV0sybDR1d3ZLZ2Y4Rm1BU0JONUFObmNhQ016bWhkMkVaTVowOUpwdDBYMFFlamEwbGxGSER0N0FzN1FUWkM4VkVkOHVZSmsyeEFlN0oxMDNqcjVyaC13anl0SDB3Q2xCb3dnQnN2RkF2RVdKbjBpOTlPVmhoWFpxMWxTY0haWFMyQm9ZYzNkejctNnNWa3Nsc1lHVWdYTzIza0M1Nzc2ZnVPeFRrTEJROXEtZjV0clJhanItN1ZNNTJ3N1JhUUVRTGlTVXdYYnl1RWNFSmE1MlBCUGZ3QUJUOS1pNWpDSnhFM2RkRkFtb1V0dTZ0Ulo1TQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6d390baa8b29",
-      "title": "Tonix weitet Erstattungsabdeckung für TONMYA auf 71 % der US-Versicherten aus - Investing.com Deutsch",
-      "published": "2026-12-28T12:06:00+00:00",
-      "summary": "Tonix weitet Erstattungsabdeckung für TONMYA auf 71 % der US-Versicherten aus&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbW10UHZGeDZHS09IMFBzQzJsYlBFSXFpdUJhdTVUX2VnQlhwcVVvQjNiTEE5NUNxOGEtUnIyZTFFRzlUWGpXdG5ZY08tQjNjSFl0VncyUFY4Ym52LUhyQjkwWG13ZVZSVWdPdG55Tk4xbXJyNG5IRl96NExFX09BcHRTeGVXSFRwenBHVHlnc0RTbWhDR2RaRG5kOTdCOG1aaFppVXpKc0hoU3FQbkVHekFyUV9ENnJESzJydjRyUWxuSy1wN2dtYkxaWQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -218,19 +218,6 @@
       "matched_keywords": []
     },
     {
-      "id": "281ab87acb94",
-      "title": "Schweden - „Nicht lange stehen, nicht zu lange sitzen“: Anna bekommt trotz chronischer Schmerzen keine Erwerbsminderungsrente - Yahoo Nachrichten",
-      "published": "2026-12-28T06:30:00+00:00",
-      "summary": "Schweden - „Nicht lange stehen, nicht zu lange sitzen“: Anna bekommt trotz chronischer Schmerzen keine Erwerbsminderungsrente&nbsp;&nbsp;Yahoo Nachrichten",
-      "sources": [
-        {
-          "name": "Yahoo Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFN2OV9HWkJrc3RVUjlUWldBVjBiUjdoUFBRRXpjNmx2cWJwUUIxNWwtOHIyWGhDMjdDMF84cjFzcTRWNHFKeVpJcG5uSzhCVDkxMzJyd1o5UlZ1dXVOajRxTVBSNlVZZGZITVBnNEpTTndlUGczVFJHdE9uWlUzSDVySnRZa281R1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "6f9858354705",
       "title": "Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus",
       "published": "2026-12-27T16:42:41+00:00",
@@ -267,19 +254,6 @@
           "keyword": "Gicht"
         }
       ]
-    },
-    {
-      "id": "e6c5e504ed2f",
-      "title": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten - AD HOC NEWS",
-      "published": "2026-12-27T10:09:15+00:00",
-      "summary": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZKcHR3VHd0QnlNaUhXdjdhVFUtdHByZjVtZmVNYmpBWE9kWEdvZWxTY294cE1HY0t5d29IY043dWVWanVsLWkwcTZWdlNZX0ZkNElGc0s3QU1TLUVRN1VKczZaRExBT1pCbnJTT3hqdWwzY1pNSE1ZdVVnR3JOMG9wU2xGdk01ZVNnY1B2cTByMUsyRWNMN0JCZEZpNWN3dldBSEczM2ota1ZVQmhBaXo1NS1PWnFWNkw3RA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "e516a1077ce1",
@@ -368,19 +342,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUdlS25MN1Q5eGJCczFBbm5oTXNuQkpFdGhKd0ZpT05HUWxtSkN1a2g0UnljX1pEdXdqdmJqVTczNUVvdVowVU9SLXhHNVl3cDdlZ3VRN1FYQVNKeHJfVmViOUxJREhlUUx2dU5fUlZNQW5LbDlZbFhIMnI2eU1NQmJFdEl2VWlydEtlRldkRXRhTE5ZNER5RjB4SW1uNEE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4ef26463d73a",
-      "title": "Chronische Schmerzen – was tun? Tipps für ein schmerzfreieres Leben von Prof- Dietrich Grönemeyer",
-      "published": "2026-12-25T23:03:00+00:00",
-      "summary": "Chronische Schmerzen – was tun? Tipps für ein schmerzfreieres Leben von Prof- Dietrich Grönemeyer&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGhuaHZKUjBqTVFLdERNNTBjN2kxeGQ3a05EbnB2SXIxWkJBbjdqV0w4R0tvd2xnYVp4bU1id1VKYTRsRTJ1anBrcU96MWktaW00OGpaYmRaYXdUbXYyN2Izb3IxUUtweDNYdmNDWmhiMW9PUE1YVHp5ZnNJLVVmNHZsdnhfSFZEMzJheDcwdWY3Y3c4ck5pZ200MA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -639,6 +600,19 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGtnLXczSmZ5Wk4xMHJST3RzRTU3ZjQ5SHdYMWd3VU85RjNyVFhnam11QUxoM0o3OU80SUpvbmRBNzF5enpmbzI0MU0zazRlZkR4RUh1a1M5LS0wV0VGMTFYNHZIU09ybjB5VGhYOTUtSEo0VjBrM2w4aDluanJESFF1clM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "36e0e7f86c92",
+      "title": "Rezeptgebühr 2027 sparen: Jetzt Zuzahlungsbefreiung beantragen",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUxLUU5OamVFUXM0OFg0RGNFQVFnZkljMHRBMUNxclR3X3JDZWlWUzUxZTF3SV9ja25CNFQtYmZ5Q3FvNzZySllmVHlwdHl6RDhEa0VLTnlUUlg3MWJQcGp6RDlua1JPY0stUzI2MzRVRmlsZHVGWFB6Mm85eE0zYkloU2lDTzNZNmlUQ2FCekNndGotWUN5NndmVjk5bFk?oc=5"
         }
       ],
       "matched_keywords": []

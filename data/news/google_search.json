@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T13:03:37.009057+00:00",
-  "count": 25,
+  "fetched_at": "2026-12-29T13:56:00.910676+00:00",
+  "count": 20,
   "queries": [
     "Faciodigitogenitales Syndrom",
     "Faktor-V-Mangel",
@@ -64,86 +64,8 @@
     "Grüner Star",
     "Gürtelrose am Auge"
   ],
-  "failed": 1,
+  "failed": 3,
   "news": [
-    {
-      "id": "e42f4cfc59f6",
-      "title": "Akupunktur bei Schmerzen: 30 Reviews zeigen Nutzen bei drei Beschwerden - AD HOC NEWS",
-      "published": "2026-12-29T10:48:13+00:00",
-      "summary": "Akupunktur bei Schmerzen: 30 Reviews zeigen Nutzen bei drei Beschwerden&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOanR3aUVTSGdkVk1QQTZTWUtDSWFuVzVmZnFwSFFYWVp2dVJUcFVObzFBOEJCMGp1SVpVYkJXZlF6eGhOVVpFUUJFSnRNVFNuYTZXa19valJFNXpha0JLXzFtYU9Ic3lmOF9QYnQzdWJGRmFRMkV6MWZlQmsxTldLaDIzRmNKRmJPXzdxUS00SFo5WFhsWE5fUXJoaUxycmQzcHhJd29ubk44TEVnQjhsSXo3WThzTlR3cVo4?oc=5"
-        }
-      ],
-      "query": "Fibromyalgie"
-    },
-    {
-      "id": "0be92cce1559",
-      "title": "„Ich habe null Euro Einkommen“: Schwerkranke Tina (61) bekommt weder Rente noch Grundsicherung - HNA",
-      "published": "2026-12-29T10:30:16+00:00",
-      "summary": "„Ich habe null Euro Einkommen“: Schwerkranke Tina (61) bekommt weder Rente noch Grundsicherung&nbsp;&nbsp;HNA",
-      "sources": [
-        {
-          "name": "HNA",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWldIdzhTZXJVMW9iUDQwSHpBRTRuMXNDN0djaXJhdE1TWjVJeEFpa0ZYdjlwanB5N1ROYU9ENk4zWnBzblhKNC1CdWZFOVhmdFNnRDhOYWk3bmFHdVo0cGh1SHZvNWhySEdxSDFtVTFEekRIUU92cFJUZ1oyTHA3LUhTTnBRX3NHbkw4MENDc0IxTjl2c1o5bWFoWkJ1TWdvUXNUVXVB?oc=5"
-        }
-      ],
-      "query": "Fibromyalgie"
-    },
-    {
-      "id": "6d390baa8b29",
-      "title": "Tonix weitet Erstattungsabdeckung für TONMYA auf 71 % der US-Versicherten aus - Investing.com Deutsch",
-      "published": "2026-12-28T12:06:00+00:00",
-      "summary": "Tonix weitet Erstattungsabdeckung für TONMYA auf 71 % der US-Versicherten aus&nbsp;&nbsp;Investing.com Deutsch",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbW10UHZGeDZHS09IMFBzQzJsYlBFSXFpdUJhdTVUX2VnQlhwcVVvQjNiTEE5NUNxOGEtUnIyZTFFRzlUWGpXdG5ZY08tQjNjSFl0VncyUFY4Ym52LUhyQjkwWG13ZVZSVWdPdG55Tk4xbXJyNG5IRl96NExFX09BcHRTeGVXSFRwenBHVHlnc0RTbWhDR2RaRG5kOTdCOG1aaFppVXpKc0hoU3FQbkVHekFyUV9ENnJESzJydjRyUWxuSy1wN2dtYkxaWQ?oc=5"
-        }
-      ],
-      "query": "Fibromyalgie"
-    },
-    {
-      "id": "281ab87acb94",
-      "title": "Schweden - „Nicht lange stehen, nicht zu lange sitzen“: Anna bekommt trotz chronischer Schmerzen keine Erwerbsminderungsrente - Yahoo Nachrichten",
-      "published": "2026-12-28T06:30:00+00:00",
-      "summary": "Schweden - „Nicht lange stehen, nicht zu lange sitzen“: Anna bekommt trotz chronischer Schmerzen keine Erwerbsminderungsrente&nbsp;&nbsp;Yahoo Nachrichten",
-      "sources": [
-        {
-          "name": "Yahoo Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFN2OV9HWkJrc3RVUjlUWldBVjBiUjdoUFBRRXpjNmx2cWJwUUIxNWwtOHIyWGhDMjdDMF84cjFzcTRWNHFKeVpJcG5uSzhCVDkxMzJyd1o5UlZ1dXVOajRxTVBSNlVZZGZITVBnNEpTTndlUGczVFJHdE9uWlUzSDVySnRZa281R1E?oc=5"
-        }
-      ],
-      "query": "Fibromyalgie"
-    },
-    {
-      "id": "e6c5e504ed2f",
-      "title": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten - AD HOC NEWS",
-      "published": "2026-12-27T10:09:15+00:00",
-      "summary": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZKcHR3VHd0QnlNaUhXdjdhVFUtdHByZjVtZmVNYmpBWE9kWEdvZWxTY294cE1HY0t5d29IY043dWVWanVsLWkwcTZWdlNZX0ZkNElGc0s3QU1TLUVRN1VKczZaRExBT1pCbnJTT3hqdWwzY1pNSE1ZdVVnR3JOMG9wU2xGdk01ZVNnY1B2cTByMUsyRWNMN0JCZEZpNWN3dldBSEczM2ota1ZVQmhBaXo1NS1PWnFWNkw3RA?oc=5"
-        }
-      ],
-      "query": "Fibromyalgie"
-    },
-    {
-      "id": "4ef26463d73a",
-      "title": "Chronische Schmerzen – was tun? Tipps für ein schmerzfreieres Leben von Prof- Dietrich Grönemeyer - SWR",
-      "published": "2026-12-25T23:03:00+00:00",
-      "summary": "Chronische Schmerzen – was tun? Tipps für ein schmerzfreieres Leben von Prof- Dietrich Grönemeyer&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGhuaHZKUjBqTVFLdERNNTBjN2kxeGQ3a05EbnB2SXIxWkJBbjdqV0w4R0tvd2xnYVp4bU1id1VKYTRsRTJ1anBrcU96MWktaW00OGpaYmRaYXdUbXYyN2Izb3IxUUtweDNYdmNDWmhiMW9PUE1YVHp5ZnNJLVVmNHZsdnhfSFZEMzJheDcwdWY3Y3c4ck5pZ200MA?oc=5"
-        }
-      ],
-      "query": "Fibromyalgie"
-    },
     {
       "id": "c6cdaca620ed",
       "title": "Vogenx reicht Antrag für klinische Phase-2-Studie mit Mizagliflozin bei Gastroparese-Patienten ein - MarketScreener Deutschland",
@@ -169,6 +91,19 @@
         }
       ],
       "query": "Gaucher-Krankheit"
+    },
+    {
+      "id": "e5cd3fed7447",
+      "title": "KI ist in der Medizin aktuell (noch) kein zuverlässiger Ratgeber - Caschys Blog",
+      "published": "2026-12-29T13:45:44+00:00",
+      "summary": "KI ist in der Medizin aktuell (noch) kein zuverlässiger Ratgeber&nbsp;&nbsp;Caschys Blog",
+      "sources": [
+        {
+          "name": "Caschys Blog",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObjJ0ekhkbTRNWjBPODBuUGkyLUMtbW40SzV0bEsyYlJ5T0ZXZ1FzbWZkRHVPMkVSYUtZV05yUDd5OWZqckxoYjFEZzdPRzBjdEo2eVdyZ1NNY2czVVUzTWVsSDRiNGRTYWg0QVd0RFhkNkFPV2FncENIMTBOZGZkM2o1YkJLZ3VPUGRzOXRTVlVrTDU3b0J5Ng?oc=5"
+        }
+      ],
+      "query": "Gehirnblutung"
     },
     {
       "id": "50d9c7fa9f5d",
@@ -355,7 +290,7 @@
     {
       "id": "c270effc1bc3",
       "title": "„Die Falten in der Netzhaut lassen sich nicht mit einer Brille korrigieren“ - WELT",
-      "published": "2026-12-29T10:18:03+00:00",
+      "published": "2026-12-29T13:19:12+00:00",
       "summary": "„Die Falten in der Netzhaut lassen sich nicht mit einer Brille korrigieren“&nbsp;&nbsp;WELT",
       "sources": [
         {
