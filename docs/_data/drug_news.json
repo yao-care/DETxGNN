@@ -409,6 +409,11 @@
     {
       "url": "/news/ciclosporin/",
       "title": "Nachrichten zu Ciclosporin",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nachrichten zu Bindehautentzündung (conjunctivitis)",
       "count": 1
     },
     {
@@ -508,6 +513,11 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Nachrichten zu Cyclosporine",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nachrichten zu Bindehautentzündung (conjunctivitis)",
       "count": 1
     },
     {
@@ -972,12 +982,12 @@
     {
       "url": "/news/fenbendazole/",
       "title": "Nachrichten zu Fenbendazole",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/fentanyl/": [
@@ -1129,12 +1139,17 @@
     {
       "url": "/news/granisetron/",
       "title": "Nachrichten zu Granisetron",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Nachrichten zu Tourette-Syndrom (tourette syndrome)",
       "count": 4
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nachrichten zu Bindehautentzündung (conjunctivitis)",
+      "count": 1
     },
     {
       "url": "/news/cold-urticaria/",
@@ -1889,6 +1904,18 @@
     {
       "url": "/news/agoraphobia/",
       "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
+    }
+  ],
+  "/drugs/olopatadine/": [
+    {
+      "url": "/news/olopatadine/",
+      "title": "Nachrichten zu Olopatadine",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nachrichten zu Bindehautentzündung (conjunctivitis)",
       "count": 1
     }
   ],
@@ -3093,7 +3120,7 @@
     {
       "url": "/news/zonisamide/",
       "title": "Nachrichten zu Zonisamide",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/fibromyalgia/",
@@ -3104,6 +3131,11 @@
       "url": "/news/tourette-syndrome/",
       "title": "Nachrichten zu Tourette-Syndrom (tourette syndrome)",
       "count": 4
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Nachrichten zu Bindehautentzündung (conjunctivitis)",
+      "count": 1
     }
   ]
 }

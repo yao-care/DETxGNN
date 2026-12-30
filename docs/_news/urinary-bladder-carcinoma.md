@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 29 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 30 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Blasenkrebs (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (29)
+## Verwandte Nachrichten (30)
+
+### [Blasenkrebs: Wenn nach der Operation Komplikationen folgen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdks0U1NLbFZIVFU4ZWZxRXdra3pHQ0dJTHhSMmdSbE9qZXVWR0QwejJCZXo2TklCWlctRTQzVGxLLTVfV1EyaEJ2d3NCTk9KbjhCOVlMMHRvQ3J2RVJwc1V3bVVUcFRhM2JVbDRMQ2xzQTB3VW8teUZYM1UxRE83cmIyTVBJM3VpZWo1TksxV0JOODJQQ25aUTFzQ1YyOXhBdERyd1Jwcm1rTFZoUGw1YjBndGdtZl9v?oc=5)
+
+2026-12-28
+
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdks0U1NLbFZIVFU4ZWZxRXdra3pHQ0dJTHhSMmdSbE9qZXVWR0QwejJCZXo2TklCWlctRTQzVGxLLTVfV1EyaEJ2d3NCTk9KbjhCOVlMMHRvQ3J2RVJwc1V3bVVUcFRhM2JVbDRMQ2xzQTB3VW8teUZYM1UxRE83cmIyTVBJM3VpZWo1TksxV0JOODJQQ25aUTFzQ1YyOXhBdERyd1Jwcm1rTFZoUGw1YjBndGdtZl9v?oc=5)
+
+---
 
 ### [Relmada Therapeutics reicht IND-Antrag für Blasenkrebs-Kandidaten ein – Aktie legt nachbörslich zu - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHM0TXdRYzZwNTFaSXNHQ1B0S250Q1hjbjBQeHFjVWFBUFNTRUpFZmk3N1RxaDdDYTZWb0Z5VHcyaEhqdGdPMC0xaGFWWGRreXMtMzVaM1A4QThLdFVRTE1ZSWJXTFlsUVhudlBtLWdnVVFqSC1XZy1FeTJadk5VamJSS0g0Rkgzd3ljM01USWRkVi04d3VGLVZuay1KSlpSaTkxT3o3SndIaGVpRlI2MjN6RU8tbmQySDJMYjNtOUJ0TjJrNDA4eERwRnNNUkZQNER5c0M1MmxkTEc0M3Z6dW1ISS01UQ?oc=5)
 
