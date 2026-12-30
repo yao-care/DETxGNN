@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cytarabine mit den
 
 ## Verwandte Nachrichten (50)
 
+### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „kleinzelligem Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
+
+Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+---
+
 ### [Ist Pfizer (PFE) nach seinen jüngsten Maßnahmen im Bereich der Onkologie bereits voll bewertet? - Simply Wall St](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGh0MlQ3eUt4ZUVtSm5VOHNqRGlqSHdfaFp0Zi1GTE5VeFlpY0ZhcjNfbmZrb0pHbjBpUnNKMlpBQkd2bFJHcExiSXRQREVmYVdyZk8yYTQ3dTlidlB3c0JyNXF2QmZmdkdNbU43bnNvczNrc0MyN25XdXFCQ2VTT2xNdnFmeTRCSE51U2QyTktlc25ZcmxROTlTTmlZLUdBcTFXekp5aGdjYmNFUnFZSlg5aG5ZVjZIWFd6c3hnRVJYLU5PWG5pYWIwaEQ3d1c2ekJQZW4wZ9IB3AFBVV95cUxQR2hMZ3V4cVNXREpaa0xyT1VDWVh3dkpnLWFQejlIem5iN2hVWlVsdmtjR0JWRFN2NkZCaTNRWUxSdjFxZVNnc2FRMTJqcGgzQl9PUmYtWkd2Wl9UanRlME1WbGlrQjJ4bXJGQUxhajV5SVVaTzZ1MHRSQ1VEdUZvelF5NXZOU1ZnMzh6ZGVvazhacF93REFiM2NIejhWZUVpME5qOGlfUkdoVkIySldSanVpdXVCRzZldzRIV1JRUFJyQVBPSmxNTEU5a3NuSE1oa3VMOW1oaEFGLVBq?oc=5)
 
 2026-12-29 <span class="news-indication-tag">Onkologie</span>
@@ -530,16 +540,6 @@ Quelle: [TAG24](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVV
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „kleinzelligem Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
 
 Quelle: [RiffReporter](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
-
----
-
-### [Wolfgang Krebs bringt mit „Weihnachten in der Staatskanzlei“ Gäste zum Lachen](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU9memVMbG5ZYUs5Y1ZXMVRseWk1Wm1uRUR3NDRldG1tRVg0RjI0MUs4YmowNkwtVTlGQmxjSmZ0VUJnVG1ySFJ0QXBheS1PRGdXVGpwb0pVOUJBRDEwd1RjaWoxd0pXMEM2ZEQxcFpncFdNMHNBOC1HTlY1Mk95TnJSOVFySklOMWxvQ1lzNTZRWEtySzE3NGZJU0FCQWxFVkVQVTg1TEcxYnBwZDNZaVFuRWI2MUFXM1dvMw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „kleinzelligem Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
-
-Quelle: [Onetz](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU9memVMbG5ZYUs5Y1ZXMVRseWk1Wm1uRUR3NDRldG1tRVg0RjI0MUs4YmowNkwtVTlGQmxjSmZ0VUJnVG1ySFJ0QXBheS1PRGdXVGpwb0pVOUJBRDEwd1RjaWoxd0pXMEM2ZEQxcFpncFdNMHNBOC1HTlY1Mk95TnJSOVFySklOMWxvQ1lzNTZRWEtySzE3NGZJU0FCQWxFVkVQVTg1TEcxYnBwZDNZaVFuRWI2MUFXM1dvMw?oc=5)
 
 ---
 

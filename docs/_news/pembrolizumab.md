@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pembrolizumab. 9 vorhergesagte Indikationen."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Pembrolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pembrolizumab?">
-<strong>Pembrolizumab</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Pembrolizumab</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pembrolizumab mit 
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
+
+### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Bezug: “melanoma” → ursprüngliche Indikation</span>
+
+Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+---
 
 ### [FDA gewährt personalisiertem Melanom-Impfstoff Prioritätsprüfung - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhGby1QajdhdU02STZLSGRidzVRYngwcEdNZEpYZG9pSjRsd1pGOUhuelVORkg1M1JvaW1jUHJwZTVmcmlCRXNxQXhQUE9jMVNmWmtTYXFoQWJvb2t6LUc2WHFHdTVQeHVVTjk5WWRXcWt5R05TenBDbEZvUnhqR2pYY1NuTDZVR25qQVhDVU1EUEF3cmFHZkJiSWZqalQ3VGRBbTNzcGdnVlR2TXBoWmVxTGZKU043?oc=5)
 

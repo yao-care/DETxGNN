@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Valsartan. 6 vorhergesagte Indikationen."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Valsartan?">
-<strong>Valsartan</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Valsartan</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Valsartan mit den 
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (21)
 
 ### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
 
@@ -247,16 +247,6 @@ Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV9
 <span class="news-basis">Bezug: “Herzschwäche” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
 
 Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWpUZGZFREhiS190RVVlOFZ6RUNSS1JfTjMzZW9xRXdKRjhKalBYTnlOUG9sOWZubF9QeEs3OVpnLWRaQ3JjMzBENkRYOGo5S3JzU2RhWWlkR3J1UWJVUUZMWmFEcnd6M3JCX1MxbG0yTW13MVg0cU10RG1icDlNQkwzVDlRNmlqNlEyRjA2RURMenB6Tzk2TjRYY0t4VGtMcWtaTXE2QnhyOW55SzJqZG53?oc=5)
-
----
-
-### [Vortrag "Koronare Herzkrankheit und Herzinfarkt" am 20.01.2027](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXIxS1lqVjRVemRvdXkyUWM0alJ6MndIQ3Rqc2VDMGZVWHQ1dGtaMnk5ajhkNVNWcjJFaGREUVJoRm5GYkpmSC1Zb2dNaGk5X1dXVDBKamRUaGZfdGtwQkx6ZGU0WkM3ZkktRmFuN1U3S3JOTVM2LTNKVUNpWHhUNFhreE1PX0Z1QTZlQ2I4RXhFR25iWXF4OWRlYmI2N1B2MlZfMUNqd3N4VEU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Herzkrankheit</span>
-
-<span class="news-basis">Bezug: “Herzkrankheit” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
-
-Quelle: [NUSSBAUM.de](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXIxS1lqVjRVemRvdXkyUWM0alJ6MndIQ3Rqc2VDMGZVWHQ1dGtaMnk5ajhkNVNWcjJFaGREUVJoRm5GYkpmSC1Zb2dNaGk5X1dXVDBKamRUaGZfdGtwQkx6ZGU0WkM3ZkktRmFuN1U3S3JOTVM2LTNKVUNpWHhUNFhreE1PX0Z1QTZlQ2I4RXhFR25iWXF4OWRlYmI2N1B2MlZfMUNqd3N4VEU?oc=5)
 
 ---
 

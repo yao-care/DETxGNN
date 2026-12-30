@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Orbifloxacin. 10 vorhergesagte Indikationen."
 permalink: /news/orbifloxacin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Orbifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Orbifloxacin?">
-<strong>Orbifloxacin</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Orbifloxacin</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orbifloxacin mit d
 <ul>
 <li><strong>Evidenzniveau</strong>: L5</li>
 <li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 Herzkrankheit</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 Herzschwäche</span></li>
 <li>Laubry-Pezzi-Syndrom (Laubry-Pezzi syndrome)</li>
 <li>Pierre Robin syndrome associated with a chromosomal anomaly</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orbifloxacin mit d
 <p><a href="{{ '/drugs/orbifloxacin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (16)
 
 ### [Häufigste Form der Herzschwäche lässt sich umkehren](https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBzLUFjY19fUFR5NkszTmFjbVo1cWRSeUdXcEVxajBtSkV5SzEtb3ZqejdRMGhRMDVBbkM2Uk5aNEs5ZF9sc2hteUNXQ183RmIxX1U3Vlo3eXl0X0tQRklMOFV2ZkJOM0QyQVl4bHlkSkx5VGw1MTN5QXVXb3dLVkx2ckd6WVowZ0NLSlBVN21oNU92M0E?oc=5)
 
@@ -201,16 +201,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVzbn
 <span class="news-basis">Bezug: “Herzschwäche” → vorhergesagte Indikation „heart disease“ (L5)</span>
 
 Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWpUZGZFREhiS190RVVlOFZ6RUNSS1JfTjMzZW9xRXdKRjhKalBYTnlOUG9sOWZubF9QeEs3OVpnLWRaQ3JjMzBENkRYOGo5S3JzU2RhWWlkR3J1UWJVUUZMWmFEcnd6M3JCX1MxbG0yTW13MVg0cU10RG1icDlNQkwzVDlRNmlqNlEyRjA2RURMenB6Tzk2TjRYY0t4VGtMcWtaTXE2QnhyOW55SzJqZG53?oc=5)
-
----
-
-### [Vortrag "Koronare Herzkrankheit und Herzinfarkt" am 20.01.2027](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXIxS1lqVjRVemRvdXkyUWM0alJ6MndIQ3Rqc2VDMGZVWHQ1dGtaMnk5ajhkNVNWcjJFaGREUVJoRm5GYkpmSC1Zb2dNaGk5X1dXVDBKamRUaGZfdGtwQkx6ZGU0WkM3ZkktRmFuN1U3S3JOTVM2LTNKVUNpWHhUNFhreE1PX0Z1QTZlQ2I4RXhFR25iWXF4OWRlYmI2N1B2MlZfMUNqd3N4VEU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Herzkrankheit</span>
-
-<span class="news-basis">Bezug: “Herzkrankheit” → vorhergesagte Indikation „heart disease“ (L5)</span>
-
-Quelle: [NUSSBAUM.de](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXIxS1lqVjRVemRvdXkyUWM0alJ6MndIQ3Rqc2VDMGZVWHQ1dGtaMnk5ajhkNVNWcjJFaGREUVJoRm5GYkpmSC1Zb2dNaGk5X1dXVDBKamRUaGZfdGtwQkx6ZGU0WkM3ZkktRmFuN1U3S3JOTVM2LTNKVUNpWHhUNFhreE1PX0Z1QTZlQ2I4RXhFR25iWXF4OWRlYmI2N1B2MlZfMUNqd3N4VEU?oc=5)
 
 ---
 
