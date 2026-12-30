@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Carfilzomib
@@ -38,6 +38,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carfilzomib mit de
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Ist Pfizer (PFE) nach seinen jüngsten Maßnahmen im Bereich der Onkologie bereits voll bewertet? - Simply Wall St](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGh0MlQ3eUt4ZUVtSm5VOHNqRGlqSHdfaFp0Zi1GTE5VeFlpY0ZhcjNfbmZrb0pHbjBpUnNKMlpBQkd2bFJHcExiSXRQREVmYVdyZk8yYTQ3dTlidlB3c0JyNXF2QmZmdkdNbU43bnNvczNrc0MyN25XdXFCQ2VTT2xNdnFmeTRCSE51U2QyTktlc25ZcmxROTlTTmlZLUdBcTFXekp5aGdjYmNFUnFZSlg5aG5ZVjZIWFd6c3hnRVJYLU5PWG5pYWIwaEQ3d1c2ekJQZW4wZ9IB3AFBVV95cUxQR2hMZ3V4cVNXREpaa0xyT1VDWVh3dkpnLWFQejlIem5iN2hVWlVsdmtjR0JWRFN2NkZCaTNRWUxSdjFxZVNnc2FRMTJqcGgzQl9PUmYtWkd2Wl9UanRlME1WbGlrQjJ4bXJGQUxhajV5SVVaTzZ1MHRSQ1VEdUZvelF5NXZOU1ZnMzh6ZGVvazhacF93REFiM2NIejhWZUVpME5qOGlfUkdoVkIySldSanVpdXVCRzZldzRIV1JRUFJyQVBPSmxNTEU5a3NuSE1oa3VMOW1oaEFGLVBq?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Simply Wall St](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGh0MlQ3eUt4ZUVtSm5VOHNqRGlqSHdfaFp0Zi1GTE5VeFlpY0ZhcjNfbmZrb0pHbjBpUnNKMlpBQkd2bFJHcExiSXRQREVmYVdyZk8yYTQ3dTlidlB3c0JyNXF2QmZmdkdNbU43bnNvczNrc0MyN25XdXFCQ2VTT2xNdnFmeTRCSE51U2QyTktlc25ZcmxROTlTTmlZLUdBcTFXekp5aGdjYmNFUnFZSlg5aG5ZVjZIWFd6c3hnRVJYLU5PWG5pYWIwaEQ3d1c2ekJQZW4wZ9IB3AFBVV95cUxQR2hMZ3V4cVNXREpaa0xyT1VDWVh3dkpnLWFQejlIem5iN2hVWlVsdmtjR0JWRFN2NkZCaTNRWUxSdjFxZVNnc2FRMTJqcGgzQl9PUmYtWkd2Wl9UanRlME1WbGlrQjJ4bXJGQUxhajV5SVVaTzZ1MHRSQ1VEdUZvelF5NXZOU1ZnMzh6ZGVvazhacF93REFiM2NIejhWZUVpME5qOGlfUkdoVkIySldSanVpdXVCRzZldzRIV1JRUFJyQVBPSmxNTEU5a3NuSE1oa3VMOW1oaEFGLVBq?oc=5)
+
+---
+
+### [Khanh Hoa Onkologie-Krankenhaus: Krebsvorsorgeuntersuchungen für die Bevölkerung.](https://news.google.com/rss/articles/CBMikwFBVV95cUxObVRFUDkzMW1YN1ZDOW53MnVRSVZZQnMxY1BrMGgxWXc2WTU5aGphRjZHMnB1N2lJd0xocHJHb093a1d5TXROVTNtZlB5NElCaVgxaGdOUThiSTRsNjZqY2xvcDBJeGM1N3F1S2VzMktJOFA1dmRMYURHal9BdFBrRGRIb1U5NVZ3LV9TMkk2cGZ2SDQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxObVRFUDkzMW1YN1ZDOW53MnVRSVZZQnMxY1BrMGgxWXc2WTU5aGphRjZHMnB1N2lJd0xocHJHb093a1d5TXROVTNtZlB5NElCaVgxaGdOUThiSTRsNjZqY2xvcDBJeGM1N3F1S2VzMktJOFA1dmRMYURHal9BdFBrRGRIb1U5NVZ3LV9TMkk2cGZ2SDQ?oc=5)
+
+---
 
 ### [Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5)
 
@@ -516,26 +536,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiwAFBVV95cUx
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
-
----
-
-### [Ovarial-Karzinom: Taxol-Platin gilt nun als Standardtherapie - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3Y4Z014YVRLYnlJYkRrQldoRVcyWG5ENlpJNF9VWGVPZEdpUThDeXl3ZUotdGUwSXV3RkxvV2ZGYjlMVFZSQllNNWhFY2w1S2lqWXN1Y3hIeWlieHRSSEV6WlcxcFhEenU5V0dxZjJVYVBWTDdpbm53Z1VSOWhuT09obTd2VmR2OHNCSUpQODNCUTRxYllIVGFrcTY4T0dHckpFMm9QMzFoOG1LY3hQakZTbm0wVVVJYV9XWWUxel9wYnRfMzlFc3Z3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Karzinom</span>
-
-<span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3Y4Z014YVRLYnlJYkRrQldoRVcyWG5ENlpJNF9VWGVPZEdpUThDeXl3ZUotdGUwSXV3RkxvV2ZGYjlMVFZSQllNNWhFY2w1S2lqWXN1Y3hIeWlieHRSSEV6WlcxcFhEenU5V0dxZjJVYVBWTDdpbm53Z1VSOWhuT09obTd2VmR2OHNCSUpQODNCUTRxYllIVGFrcTY4T0dHckpFMm9QMzFoOG1LY3hQakZTbm0wVVVJYV9XWWUxel9wYnRfMzlFc3Z3?oc=5)
-
----
-
-### [Biocytogen Pharmaceuticals (Beijing) Co., Ltd.: Biocytogen schließt mit PharmaEssentia eine weltweite Exklusivlizenzvereinbarung über einen vollständig humanen VHH-Antikörper ab, um die Entwicklung innovativer Medikamente in der Onkologie zu fördern](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5) · [News-Press NOW](https://news.google.com/rss/articles/CBMiywJBVV95cUxQa19BaUVkdmVWQzFzVHdTN1Nack1XclJPNU5iOW1iTzljRUlyRF9qVy1SaGRGeDdDdHM2eGdHWG5HQnljcmV2VDl1cU1veVJmc3FVS3F4MDhHVnloMXRwbzBtZnlZVDllTFhnSUw0MmlxYzVlT01JWnBmOHFpYm81bklZTEFnVUlXMDh3cGEtZFlNMlNEbERDYmNzbzFsWjN2d3UtRVZBZ0V4LVJkOTRhaUtYcHVzMmxoT2FuM19jM1pibm5Bc0NSRzlCNHF0cWlTN0tXUG1FUWJCbExQZjkzLUdscnFjUGo3TzF4ZlVhNDNMTlB6MlZZZmZreUJrT0c4VU5VRUlWNWJ5SFdIcEZET1BtLUE2MktCYndFY1NBa3kwdkl5cTBzR3JwaU9HR2tIX0UyMkU0SFNoSEQ1cnE5dzYwbHJmUnlocHlF?oc=5)
 
 ---
 

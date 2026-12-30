@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Fentanyl. 2 vorhergesagte Indikationen."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Fentanyl
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fentanyl?">
-<strong>Fentanyl</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Fentanyl</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fentanyl mit den n
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (3)
 
 ### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
 
@@ -63,16 +63,6 @@ Quelle: [Mannheimer Morgen](https://news.google.com/rss/articles/CBMi2wFBVV95cUx
 <span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
 
 Quelle: [Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
-
----
-
-### [South Park Staffel 11 Folge 8: Ein bisschen Tourette](https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Tourette</span>
-
-<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5)
 
 ---
 

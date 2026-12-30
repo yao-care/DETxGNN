@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sevoflurane. 10 vorhergesagte Indikationen."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sevoflurane?">
-<strong>Sevoflurane</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sevoflurane</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sevoflurane mit de
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (22)
 
 ### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
 
@@ -261,16 +261,6 @@ Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkNBb
 <span class="news-basis">Bezug: “Fibromyalgie” → vorhergesagte Indikation „fibromyalgia“ (L5)</span>
 
 Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2RHWGg2ci1CLXlYZ0lmeGNVVUZOTWNyWi01QlUxcDNHb0tQQXV0bDQ0LUVuQzhJTUhnNWYxSHFqemoyaXlPREtxUDdyUlUxVlJabWVMd3NwUXpnMmoxdEdZblJueHlkVnVTY0s5TFBEMkl0ZTBQeTVWeWJwU3hMZTB5Nkdwek1LTGVObk9RR2k5ejlWZUh1WkNIMWF6b1g5MC1FcW55YURqM0E3ekxPUlZWX2FnQQ?oc=5)
-
----
-
-### [South Park Staffel 11 Folge 8: Ein bisschen Tourette](https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Tourette</span>
-
-<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Tourette-Syndrom (tourette syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Tourette-Syndrom (tourette syndrome). 4 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Tourette-Syndrom (tourette syndrome). 3 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Tourette-Syndrom (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tourette-Syndrom (tourette syndrome)?">
-<strong>Tourette-Syndrom (tourette syndrome)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Tourette-Syndrom (tourette syndrome)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Tourette-Syndrom�
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (3)
 
 ### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
 
@@ -58,14 +58,6 @@ Quelle: [Mannheimer Morgen](https://news.google.com/rss/articles/CBMi2wFBVV95cUx
 2026-12-15
 
 Quelle: [Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
-
----
-
-### [South Park Staffel 11 Folge 8: Ein bisschen Tourette](https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5)
-
-2026-11-30
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5)
 
 ---
 

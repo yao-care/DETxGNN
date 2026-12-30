@@ -1,7 +1,506 @@
 {
-  "generated": "2026-12-30T02:14:15.577935+00:00",
-  "count": 555,
+  "generated": "2026-12-30T09:53:16.927836+00:00",
+  "count": 563,
   "news": [
+    {
+      "id": "298e6a3c7b41",
+      "title": "Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf",
+      "published": "2026-12-30T09:17:09+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "350e59d33a26",
+      "title": "ArcelorMittal Aktie: Familie Mittal verkauft nach Plan",
+      "published": "2026-12-30T09:10:21+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWZLV2VkRHZIanJrTVNjN3FJRHQzdUk5QzhMZXNXNG9SUDJOeWNZLWlZN19QbWxnbUJtSXgzN2FwcHRiVlhpVHE4cDNVcGVZYktULWZaTlpSUHNJUUxaNHJKNVNVZUNQbVlqYmY4ZWNXdU5HSXBLVzJsbEZ5cW10b3VKNkt0SjBqUlpzcnpuOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13284f06cf0f",
+      "title": "Südkorea genehmigt Frontier-KI-Plan für ein privat geführtes Unternehmen",
+      "published": "2026-12-30T09:02:04+00:00",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGg1QkltUW1pdlAwSlVHZDNFa3ZwQ0FxbEZ4dXZWQnNkTHBCVmFqTTZQQVBoTDZZNU5MSHpOTVlhOWRMOFRYU0NGSzdlUXZIckpsbTh5VEJFSkp3c19SaFBVQUJmRzV6TUVIM1JkZVpYLU0zOUROaGI2Q3VmQkk5TjVuUGFfbHhDTnRQa2tNdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "752ff0afbea1",
+      "title": "Planlos geht der Plan los",
+      "published": "2026-12-30T06:47:01+00:00",
+      "sources": [
+        {
+          "name": "Qultur",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GcElxdXVxRHdCSnN6aFNnd3VVVHZQNDJxcnJLNWRXMnFySnFfWElZOXNGeWxUZ0xKb0VNNkNfX1F0ck5aOWxnbmVaVThfajhOckxiUnlJV19GX3BFdnFKbVBVdUhSdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fc3fdd4514f",
+      "title": "FC Schalke 04 hält an Muslic-Plan fest | S04 - Fussball Transfers",
+      "published": "2026-12-30T06:18:59+00:00",
+      "sources": [
+        {
+          "name": "Fussball Transfers",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmNDWWh3c0xRREhLNWZPRHpfUDNWLS1uUGhZOTc0N2pEa1ExUFBNRmFEZ0V6TUQzYXAyaUV0M2I3a05WT25GdUlia3Q1R2lIemJLdFVNMU1ueGRwa29QVUliR0l3QmZzRnRSVFRHT2JWRWpfejRfdWl0UWxPZ010QkRhRzJTWk13TFotTXRNRWJodw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ae4c5daea51",
+      "title": "Safe Hearts Plan: AFNET fordert zweckgebundene EU-Mittel für Gesundheit - mgo medizin",
+      "published": "2026-12-30T05:15:00+00:00",
+      "sources": [
+        {
+          "name": "mgo medizin",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEJKSFMwcTRINUlsTjFCRU02dGoxNmFSRG1jTE5OY1ljSEFvOGU2d2JkOUpjRnhPd0pLSkVtaGx3TTdFTGhaVHNFU0NIM1I2RTF1N1R1RmdqeURmR2Q1OXByNlZIVzIyS2p2YWhMX1U3VGExME1nVU1hb2ZhOGY3RmRSdzZKSXNpLWFHY0xjZ040TzJYdDd2RmJkSGZnMU1MeUhENWF5ODBVOFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48a90a1dc999",
+      "title": "Jahresrückblick: Das hat uns 2026 bewegt - Plan International Deutschland",
+      "published": "2026-12-30T01:18:54+00:00",
+      "sources": [
+        {
+          "name": "Plan International Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmJVUzZXUDhNS2xHYjJGX09ka1lhYkpOU3VnSUwzMTRoSWJEeFJHRVlzUHVrVDVNWm5fcnJYVnphOHp5cFFHdXhnZkZMUlpzT2JNZlhNVHBvSkJGVE1xTWJ2RUVGTjNGV2IwZTVkaEVNMHNBQm0tbl93VHNfMk1HNnhlWXlIQ3ly?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a715fccd0f0",
+      "title": "Donald Trump: Experte lüftet wahren Trump-Plan nach Kuba-Angriff",
+      "published": "2026-12-29T23:15:00+00:00",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcTBlV1gxeWZIR0xHRUJwbHBndTdBeTE5ZENzVkQ3bzVHeHh5UzRxdy1sREJfRHM1RkZTSWYwanZUc2FrN290TDBBVlluY2NvRjE1Z1Jtb1c3R01vcEJzNldkR2drbDEzZjk3ZGlTZUZBenI2bVEtbmttVVpjQVc2WDBNbGxVckZwYVQ3TEI3bGZqdXQ5Z202cnI4LTBTeGhoazBnU18xb0ZaR2NhWWlzRHE0WHJlLTY3c2pwbTJlS01VXzd5dUN6MG9LZmphazNlUTU0UUdzM2h0el81YmFPTzByblE3ekRsYmJIUjZKMTdYRjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6245ba3006b1",
+      "title": "Ist Pfizer (PFE) nach seinen jüngsten Maßnahmen im Bereich der Onkologie bereits voll bewertet? - Simply Wall St",
+      "published": "2026-12-29T21:11:23+00:00",
+      "sources": [
+        {
+          "name": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGh0MlQ3eUt4ZUVtSm5VOHNqRGlqSHdfaFp0Zi1GTE5VeFlpY0ZhcjNfbmZrb0pHbjBpUnNKMlpBQkd2bFJHcExiSXRQREVmYVdyZk8yYTQ3dTlidlB3c0JyNXF2QmZmdkdNbU43bnNvczNrc0MyN25XdXFCQ2VTT2xNdnFmeTRCSE51U2QyTktlc25ZcmxROTlTTmlZLUdBcTFXekp5aGdjYmNFUnFZSlg5aG5ZVjZIWFd6c3hnRVJYLU5PWG5pYWIwaEQ3d1c2ekJQZW4wZ9IB3AFBVV95cUxQR2hMZ3V4cVNXREpaa0xyT1VDWVh3dkpnLWFQejlIem5iN2hVWlVsdmtjR0JWRFN2NkZCaTNRWUxSdjFxZVNnc2FRMTJqcGgzQl9PUmYtWkd2Wl9UanRlME1WbGlrQjJ4bXJGQUxhajV5SVVaTzZ1MHRSQ1VEdUZvelF5NXZOU1ZnMzh6ZGVvazhacF93REFiM2NIejhWZUVpME5qOGlfUkdoVkIySldSanVpdXVCRzZldzRIV1JRUFJyQVBPSmxNTEU5a3NuSE1oa3VMOW1oaEFGLVBq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4382c32388dd",
+      "title": "Richter prüft Hyperliquids Amerika-Plan, jedoch gibt es einen überraschenden Vorteil",
+      "published": "2026-12-29T18:28:00+00:00",
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpOWlqUmZNVF9Nd0ljZG5JZm9XejA5QndpQVJNSHJ4cVFfOVc4Z0dMdjFyb0VHX3U0OTdlRXBxOG1Tbkl0dUhkeDhnSWtkVVIwa09fRHlWMTNqUm5CNjZlUFF3bk9hX18xR080VkZQaWJ5cVR1Y3Zz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9204f7c4e3a6",
+      "title": "Stellantis Aktie: Rom verlangt einen neuen Italien-Plan",
+      "published": "2026-12-29T17:14:36+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjeTFROE5yMVVoN3duZDZpd05DTG9jOFdldEh3MkNlWHVSRlk0Z1NqWEIzV2NjektmYXJRcmxXdzd6QVU5WWl2S201bXFIakI5djRFa19YVGlsRnZMUjY0T2V4ci1qS2NMVHhSeFowWHcwOXVyanJOMW5B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "873a39a13892",
       "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse",
@@ -10,6 +509,561 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baa2dbc2f788",
+      "title": "Khanh Hoa Onkologie-Krankenhaus: Krebsvorsorgeuntersuchungen für die Bevölkerung.",
+      "published": "2026-12-29T02:43:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVRFUDkzMW1YN1ZDOW53MnVRSVZZQnMxY1BrMGgxWXc2WTU5aGphRjZHMnB1N2lJd0xocHJHb093a1d5TXROVTNtZlB5NElCaVgxaGdOUThiSTRsNjZqY2xvcDBJeGM1N3F1S2VzMktJOFA1dmRMYURHal9BdFBrRGRIb1U5NVZ3LV9TMkk2cGZ2SDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9e957dbc865",
+      "title": "Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert - JOURNAL ONKOLOGIE",
+      "published": "2026-12-29T00:08:46+00:00",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3442229ea3a1",
+      "title": "Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte.",
+      "published": "2026-12-28T05:16:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlg4YW53YkRhMG9hRzRBOGpsQWJ1T1ZpWExScXZHQWtObFBkRTkyU1ZiS1A1bUJlMkdxTDVkR0xybWdLOHdldFJSR2dCZFBBV2JnRzYzQmVfaTV3djNuRTFHVkZHelZRZVRtYUdfQVJfbEFMNDZMaGlhaTBBbkVaX2t5SXlLX1lsdlhTV0xBTkNTUm5scWxQaGRJWWhaeFNNcDdEdmVTb3NqNDdWVnR2cA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f9858354705",
+      "title": "Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus",
+      "published": "2026-12-27T16:42:41+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "990bae50fd1e",
+      "title": "DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie - MarketScreener Schweiz",
+      "published": "2026-12-24T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUmFibDdZdEI3bDBjQ0xISm8ybFlCdWdCdkxaSXZLcE9QdG9OeTNwaGhzblFEMlZ3Uk9adDdFakw2bFh4eG5rZVZ5Wm1mcDhUV0FtYzB1YS1Vb2xxLXotcEYtYjk3ZGRIMFFjWlI5cld6NHVsS1cweS03TlZBNTZaMmhwc28ySFlaT0xSampDeXJ2U3RhNG0ydXFWZGxBSnc2VFZMWEk3X0IwMFp1NTBpT3dvR2NwblU1dUpPUkh3X19Dc0tlbExUNzVFdmVURWhrYlMwczhtbk9NQV9uZ0JfU0pWQXNTZ21FUC1USnk0MGZJVlFNdURHUnZRN3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "preeclampsia",
+          "keyword": "Präeklampsie",
+          "related_drugs": [
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
         }
       ],
       "keywords": [
@@ -198,126 +1252,6 @@
       ]
     },
     {
-      "id": "6f9858354705",
-      "title": "Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus",
-      "published": "2026-12-27T16:42:41+00:00",
-      "sources": [
-        {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "902f88d122dd",
       "title": "Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.",
       "published": "2026-12-27T00:53:49+00:00",
@@ -367,56 +1301,6 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -711,271 +1595,6 @@
               "slug": "tecovirimat",
               "name": "Tecovirimat",
               "url": "/drugs/tecovirimat/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c9e957dbc865",
-      "title": "Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert - JOURNAL ONKOLOGIE",
-      "published": "2026-12-29T00:08:57+00:00",
-      "sources": [
-        {
-          "name": "JOURNAL ONKOLOGIE",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Onkologie",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3442229ea3a1",
-      "title": "Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte.",
-      "published": "2026-12-28T05:16:25+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlg4YW53YkRhMG9hRzRBOGpsQWJ1T1ZpWExScXZHQWtObFBkRTkyU1ZiS1A1bUJlMkdxTDVkR0xybWdLOHdldFJSR2dCZFBBV2JnRzYzQmVfaTV3djNuRTFHVkZHelZRZVRtYUdfQVJfbEFMNDZMaGlhaTBBbkVaX2t5SXlLX1lsdlhTV0xBTkNTUm5scWxQaGRJWWhaeFNNcDdEdmVTb3NqNDdWVnR2cA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "990bae50fd1e",
-      "title": "DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie - MarketScreener Schweiz",
-      "published": "2026-12-24T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Schweiz",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUmFibDdZdEI3bDBjQ0xISm8ybFlCdWdCdkxaSXZLcE9QdG9OeTNwaGhzblFEMlZ3Uk9adDdFakw2bFh4eG5rZVZ5Wm1mcDhUV0FtYzB1YS1Vb2xxLXotcEYtYjk3ZGRIMFFjWlI5cld6NHVsS1cweS03TlZBNTZaMmhwc28ySFlaT0xSampDeXJ2U3RhNG0ydXFWZGxBSnc2VFZMWEk3X0IwMFp1NTBpT3dvR2NwblU1dUpPUkh3X19Dc0tlbExUNzVFdmVURWhrYlMwczhtbk9NQV9uZ0JfU0pWQXNTZ21FUC1USnk0MGZJVlFNdURHUnZRN3Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "preeclampsia",
-          "keyword": "Präeklampsie",
-          "related_drugs": [
-            {
-              "slug": "ziconotide",
-              "name": "Ziconotide",
-              "url": "/drugs/ziconotide/"
             }
           ]
         }
@@ -26703,56 +27322,6 @@
       ]
     },
     {
-      "id": "c3520c4bdfa4",
-      "title": "South Park Staffel 11 Folge 8: Ein bisschen Tourette",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1eTh5OGYwZFlQaEVINExUMWNDNWpGaGJ6ZHdKQTJaWjl6WFZzbGNONDRqMWpfS1dYeXBKd0x6bjJJTW5laXNVS2FMVUlyT3pobGxqVWtvRWltNEVMMFVueFduUHZnWWJJa1V6NVBjMFpGdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette",
-          "related_drugs": [
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "granisetron",
-              "name": "Granisetron",
-              "url": "/drugs/granisetron/"
-            },
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "zonisamide",
-              "name": "Zonisamide",
-              "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fa3bed6d7a94",
       "title": "Ski-Star Sarrazin – Hirnblutung, Koma – jetzt ging Comeback völlig daneben",
       "published": "2026-12-05T12:40:00+00:00",
@@ -28448,66 +29017,6 @@
       ]
     },
     {
-      "id": "673f5ea3f917",
-      "title": "Orexo startet zulassungsrelevante Studie zu nasalem Anaphylaxie-Medikament - MarketScreener Schweiz",
-      "published": "2026-11-30T09:06:26+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Schweiz",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVTF6RndrWGI1SWJIV1NkSHI2VGlUVGVGMWRQYXlBRERaQ1lUbGZkbGNiZFFEazhvcHM2NUowUnM0T0tBaDNmWjZkbUhrbGt4dzFPNkpFVXViUW80b0lSVXduYWJpN1dhNVU2dkwxaE5teWNfVERvZlB1Ynpva2d6MWdtbHZVcDRsSjN1aWZiWkRYYU8taFpvaGdrTzdaOTlFRFVWSzhzaUUtbWd0SmtwZ194VFFYRVNvN1pGOUpybm9jdzBGLTh3XzM4OVJwWWx4empheEpQdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "Anaphylaxie",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a50f079e52ce",
-      "title": "Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet - MarketScreener Deutschland",
-      "published": "2026-11-30T08:06:17+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "Anaphylaxie",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "042ffb47f814",
       "title": "Nach Schlaganfall: Zwei Männer sind jetzt beste Freunde",
       "published": "2026-12-04T04:05:01+00:00",
@@ -29035,31 +29544,6 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3de6fbaf275b",
-      "title": "Valneva Aktie: Borreliose-Impfstoff wird in Europa geprüft - Börse Express",
-      "published": "2026-11-30T05:16:08+00:00",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkFBeVFudlJDOVAxblFxM2NTbmJ3YjFhdHR2MEVQbVhBN3BWOXdEMWF3TVFWUnlpV0F3QkY2RTNYRkxuZElQNUxYQ1NnTnlhWUctcGNFR1dJM2toZl9SSmtHRlp6OGpwMWh6YzhaZTBBLVlBbDZTU3I3SzBRUVJpOWZaT3N5Vm5WSXF5UWg4dEM4SWdTM3dFdE9yVVphd0tjWGxiVkhycTFYeUMweHd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose",
-          "related_drugs": [
-            {
-              "slug": "meropenem",
-              "name": "Meropenem",
-              "url": "/drugs/meropenem/"
             }
           ]
         }

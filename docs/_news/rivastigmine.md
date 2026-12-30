@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigmine. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigmine?">
-<strong>Rivastigmine</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigmine</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (21)
+## Verwandte Nachrichten (22)
+
+### [Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Alzheimer</span>
+
+<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
+
+---
 
 ### [THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
 

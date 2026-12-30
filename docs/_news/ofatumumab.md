@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumab. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Ofatumumab
@@ -37,6 +37,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ofatumumab mit den
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Ist Pfizer (PFE) nach seinen jüngsten Maßnahmen im Bereich der Onkologie bereits voll bewertet? - Simply Wall St](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGh0MlQ3eUt4ZUVtSm5VOHNqRGlqSHdfaFp0Zi1GTE5VeFlpY0ZhcjNfbmZrb0pHbjBpUnNKMlpBQkd2bFJHcExiSXRQREVmYVdyZk8yYTQ3dTlidlB3c0JyNXF2QmZmdkdNbU43bnNvczNrc0MyN25XdXFCQ2VTT2xNdnFmeTRCSE51U2QyTktlc25ZcmxROTlTTmlZLUdBcTFXekp5aGdjYmNFUnFZSlg5aG5ZVjZIWFd6c3hnRVJYLU5PWG5pYWIwaEQ3d1c2ekJQZW4wZ9IB3AFBVV95cUxQR2hMZ3V4cVNXREpaa0xyT1VDWVh3dkpnLWFQejlIem5iN2hVWlVsdmtjR0JWRFN2NkZCaTNRWUxSdjFxZVNnc2FRMTJqcGgzQl9PUmYtWkd2Wl9UanRlME1WbGlrQjJ4bXJGQUxhajV5SVVaTzZ1MHRSQ1VEdUZvelF5NXZOU1ZnMzh6ZGVvazhacF93REFiM2NIejhWZUVpME5qOGlfUkdoVkIySldSanVpdXVCRzZldzRIV1JRUFJyQVBPSmxNTEU5a3NuSE1oa3VMOW1oaEFGLVBq?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Simply Wall St](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGh0MlQ3eUt4ZUVtSm5VOHNqRGlqSHdfaFp0Zi1GTE5VeFlpY0ZhcjNfbmZrb0pHbjBpUnNKMlpBQkd2bFJHcExiSXRQREVmYVdyZk8yYTQ3dTlidlB3c0JyNXF2QmZmdkdNbU43bnNvczNrc0MyN25XdXFCQ2VTT2xNdnFmeTRCSE51U2QyTktlc25ZcmxROTlTTmlZLUdBcTFXekp5aGdjYmNFUnFZSlg5aG5ZVjZIWFd6c3hnRVJYLU5PWG5pYWIwaEQ3d1c2ekJQZW4wZ9IB3AFBVV95cUxQR2hMZ3V4cVNXREpaa0xyT1VDWVh3dkpnLWFQejlIem5iN2hVWlVsdmtjR0JWRFN2NkZCaTNRWUxSdjFxZVNnc2FRMTJqcGgzQl9PUmYtWkd2Wl9UanRlME1WbGlrQjJ4bXJGQUxhajV5SVVaTzZ1MHRSQ1VEdUZvelF5NXZOU1ZnMzh6ZGVvazhacF93REFiM2NIejhWZUVpME5qOGlfUkdoVkIySldSanVpdXVCRzZldzRIV1JRUFJyQVBPSmxNTEU5a3NuSE1oa3VMOW1oaEFGLVBq?oc=5)
+
+---
+
+### [Khanh Hoa Onkologie-Krankenhaus: Krebsvorsorgeuntersuchungen für die Bevölkerung.](https://news.google.com/rss/articles/CBMikwFBVV95cUxObVRFUDkzMW1YN1ZDOW53MnVRSVZZQnMxY1BrMGgxWXc2WTU5aGphRjZHMnB1N2lJd0xocHJHb093a1d5TXROVTNtZlB5NElCaVgxaGdOUThiSTRsNjZqY2xvcDBJeGM1N3F1S2VzMktJOFA1dmRMYURHal9BdFBrRGRIb1U5NVZ3LV9TMkk2cGZ2SDQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxObVRFUDkzMW1YN1ZDOW53MnVRSVZZQnMxY1BrMGgxWXc2WTU5aGphRjZHMnB1N2lJd0xocHJHb093a1d5TXROVTNtZlB5NElCaVgxaGdOUThiSTRsNjZqY2xvcDBJeGM1N3F1S2VzMktJOFA1dmRMYURHal9BdFBrRGRIb1U5NVZ3LV9TMkk2cGZ2SDQ?oc=5)
+
+---
 
 ### [Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5)
 
@@ -515,26 +535,6 @@ Quelle: [Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/ar
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
-
----
-
-### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [TAG24](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
-
----
-
-### [Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [RiffReporter](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
 
 ---
 

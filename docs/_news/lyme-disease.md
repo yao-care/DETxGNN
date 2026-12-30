@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Borreliose (lyme disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Borreliose (lyme disease). 4 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Borreliose (lyme disease). 3 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Borreliose (lyme disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Borreliose (lyme disease)?">
-<strong>Borreliose (lyme disease)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Borreliose (lyme disease)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Borreliose“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (3)
 
 ### [Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten](https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5)
 
@@ -53,14 +53,6 @@ Quelle: [Börse Express](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTH
 2026-12-02
 
 Quelle: [4investors.de](https://news.google.com/rss/articles/CBMifEFVX3lxTE9OQmE4NEFyalpxa3BMcS1obWxiZzEtT1huQzNHUGoxWXhpWnlTN2pjb0gtTzF0SUhMUVlYemplWmRVckVSNVNQNEZxOUZHRjN6Q3Q5ZHp4eDBfb3FWamZwUk9oc0dOeGFVTkRpTG9KRkltVzNObDdNekMwSVA?oc=5)
-
----
-
-### [Valneva Aktie: Borreliose-Impfstoff wird in Europa geprüft - Börse Express](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkFBeVFudlJDOVAxblFxM2NTbmJ3YjFhdHR2MEVQbVhBN3BWOXdEMWF3TVFWUnlpV0F3QkY2RTNYRkxuZElQNUxYQ1NnTnlhWUctcGNFR1dJM2toZl9SSmtHRlp6OGpwMWh6YzhaZTBBLVlBbDZTU3I3SzBRUVJpOWZaT3N5Vm5WSXF5UWg4dEM4SWdTM3dFdE9yVVphd0tjWGxiVkhycTFYeUMweHd3?oc=5)
-
-2026-11-30
-
-Quelle: [Börse Express](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkFBeVFudlJDOVAxblFxM2NTbmJ3YjFhdHR2MEVQbVhBN3BWOXdEMWF3TVFWUnlpV0F3QkY2RTNYRkxuZElQNUxYQ1NnTnlhWUctcGNFR1dJM2toZl9SSmtHRlp6OGpwMWh6YzhaZTBBLVlBbDZTU3I3SzBRUVJpOWZaT3N5Vm5WSXF5UWg4dEM4SWdTM3dFdE9yVVphd0tjWGxiVkhycTFYeUMweHd3?oc=5)
 
 ---
 

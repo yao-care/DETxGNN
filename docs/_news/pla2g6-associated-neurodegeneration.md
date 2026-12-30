@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu PLAN (pla2g6-associated neurodegeneration). 10 Beiträge, 4 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu PLAN (pla2g6-associated neurodegeneration). 19 Beiträge, 4 verwandte Arzneimittel."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,79 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „PLAN“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (19)
+
+### [ArcelorMittal Aktie: Familie Mittal verkauft nach Plan](https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWZLV2VkRHZIanJrTVNjN3FJRHQzdUk5QzhMZXNXNG9SUDJOeWNZLWlZN19QbWxnbUJtSXgzN2FwcHRiVlhpVHE4cDNVcGVZYktULWZaTlpSUHNJUUxaNHJKNVNVZUNQbVlqYmY4ZWNXdU5HSXBLVzJsbEZ5cW10b3VKNkt0SjBqUlpzcnpuOA?oc=5)
+
+2026-12-30
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWZLV2VkRHZIanJrTVNjN3FJRHQzdUk5QzhMZXNXNG9SUDJOeWNZLWlZN19QbWxnbUJtSXgzN2FwcHRiVlhpVHE4cDNVcGVZYktULWZaTlpSUHNJUUxaNHJKNVNVZUNQbVlqYmY4ZWNXdU5HSXBLVzJsbEZ5cW10b3VKNkt0SjBqUlpzcnpuOA?oc=5)
+
+---
+
+### [Südkorea genehmigt Frontier-KI-Plan für ein privat geführtes Unternehmen](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGg1QkltUW1pdlAwSlVHZDNFa3ZwQ0FxbEZ4dXZWQnNkTHBCVmFqTTZQQVBoTDZZNU5MSHpOTVlhOWRMOFRYU0NGSzdlUXZIckpsbTh5VEJFSkp3c19SaFBVQUJmRzV6TUVIM1JkZVpYLU0zOUROaGI2Q3VmQkk5TjVuUGFfbHhDTnRQa2tNdw?oc=5)
+
+2026-12-30
+
+Quelle: [Unite.AI](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGg1QkltUW1pdlAwSlVHZDNFa3ZwQ0FxbEZ4dXZWQnNkTHBCVmFqTTZQQVBoTDZZNU5MSHpOTVlhOWRMOFRYU0NGSzdlUXZIckpsbTh5VEJFSkp3c19SaFBVQUJmRzV6TUVIM1JkZVpYLU0zOUROaGI2Q3VmQkk5TjVuUGFfbHhDTnRQa2tNdw?oc=5)
+
+---
+
+### [Planlos geht der Plan los](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GcElxdXVxRHdCSnN6aFNnd3VVVHZQNDJxcnJLNWRXMnFySnFfWElZOXNGeWxUZ0xKb0VNNkNfX1F0ck5aOWxnbmVaVThfajhOckxiUnlJV19GX3BFdnFKbVBVdUhSdw?oc=5)
+
+2026-12-30
+
+Quelle: [Qultur](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GcElxdXVxRHdCSnN6aFNnd3VVVHZQNDJxcnJLNWRXMnFySnFfWElZOXNGeWxUZ0xKb0VNNkNfX1F0ck5aOWxnbmVaVThfajhOckxiUnlJV19GX3BFdnFKbVBVdUhSdw?oc=5)
+
+---
+
+### [FC Schalke 04 hält an Muslic-Plan fest | S04 - Fussball Transfers](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmNDWWh3c0xRREhLNWZPRHpfUDNWLS1uUGhZOTc0N2pEa1ExUFBNRmFEZ0V6TUQzYXAyaUV0M2I3a05WT25GdUlia3Q1R2lIemJLdFVNMU1ueGRwa29QVUliR0l3QmZzRnRSVFRHT2JWRWpfejRfdWl0UWxPZ010QkRhRzJTWk13TFotTXRNRWJodw?oc=5)
+
+2026-12-30
+
+Quelle: [Fussball Transfers](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmNDWWh3c0xRREhLNWZPRHpfUDNWLS1uUGhZOTc0N2pEa1ExUFBNRmFEZ0V6TUQzYXAyaUV0M2I3a05WT25GdUlia3Q1R2lIemJLdFVNMU1ueGRwa29QVUliR0l3QmZzRnRSVFRHT2JWRWpfejRfdWl0UWxPZ010QkRhRzJTWk13TFotTXRNRWJodw?oc=5)
+
+---
+
+### [Safe Hearts Plan: AFNET fordert zweckgebundene EU-Mittel für Gesundheit - mgo medizin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEJKSFMwcTRINUlsTjFCRU02dGoxNmFSRG1jTE5OY1ljSEFvOGU2d2JkOUpjRnhPd0pLSkVtaGx3TTdFTGhaVHNFU0NIM1I2RTF1N1R1RmdqeURmR2Q1OXByNlZIVzIyS2p2YWhMX1U3VGExME1nVU1hb2ZhOGY3RmRSdzZKSXNpLWFHY0xjZ040TzJYdDd2RmJkSGZnMU1MeUhENWF5ODBVOFk?oc=5)
+
+2026-12-30
+
+Quelle: [mgo medizin](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEJKSFMwcTRINUlsTjFCRU02dGoxNmFSRG1jTE5OY1ljSEFvOGU2d2JkOUpjRnhPd0pLSkVtaGx3TTdFTGhaVHNFU0NIM1I2RTF1N1R1RmdqeURmR2Q1OXByNlZIVzIyS2p2YWhMX1U3VGExME1nVU1hb2ZhOGY3RmRSdzZKSXNpLWFHY0xjZ040TzJYdDd2RmJkSGZnMU1MeUhENWF5ODBVOFk?oc=5)
+
+---
+
+### [Jahresrückblick: Das hat uns 2026 bewegt - Plan International Deutschland](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmJVUzZXUDhNS2xHYjJGX09ka1lhYkpOU3VnSUwzMTRoSWJEeFJHRVlzUHVrVDVNWm5fcnJYVnphOHp5cFFHdXhnZkZMUlpzT2JNZlhNVHBvSkJGVE1xTWJ2RUVGTjNGV2IwZTVkaEVNMHNBQm0tbl93VHNfMk1HNnhlWXlIQ3ly?oc=5)
+
+2026-12-30
+
+Quelle: [Plan International Deutschland](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmJVUzZXUDhNS2xHYjJGX09ka1lhYkpOU3VnSUwzMTRoSWJEeFJHRVlzUHVrVDVNWm5fcnJYVnphOHp5cFFHdXhnZkZMUlpzT2JNZlhNVHBvSkJGVE1xTWJ2RUVGTjNGV2IwZTVkaEVNMHNBQm0tbl93VHNfMk1HNnhlWXlIQ3ly?oc=5)
+
+---
+
+### [Donald Trump: Experte lüftet wahren Trump-Plan nach Kuba-Angriff](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcTBlV1gxeWZIR0xHRUJwbHBndTdBeTE5ZENzVkQ3bzVHeHh5UzRxdy1sREJfRHM1RkZTSWYwanZUc2FrN290TDBBVlluY2NvRjE1Z1Jtb1c3R01vcEJzNldkR2drbDEzZjk3ZGlTZUZBenI2bVEtbmttVVpjQVc2WDBNbGxVckZwYVQ3TEI3bGZqdXQ5Z202cnI4LTBTeGhoazBnU18xb0ZaR2NhWWlzRHE0WHJlLTY3c2pwbTJlS01VXzd5dUN6MG9LZmphazNlUTU0UUdzM2h0el81YmFPTzByblE3ekRsYmJIUjZKMTdYRjQ?oc=5)
+
+2026-12-29
+
+Quelle: [News.de](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcTBlV1gxeWZIR0xHRUJwbHBndTdBeTE5ZENzVkQ3bzVHeHh5UzRxdy1sREJfRHM1RkZTSWYwanZUc2FrN290TDBBVlluY2NvRjE1Z1Jtb1c3R01vcEJzNldkR2drbDEzZjk3ZGlTZUZBenI2bVEtbmttVVpjQVc2WDBNbGxVckZwYVQ3TEI3bGZqdXQ5Z202cnI4LTBTeGhoazBnU18xb0ZaR2NhWWlzRHE0WHJlLTY3c2pwbTJlS01VXzd5dUN6MG9LZmphazNlUTU0UUdzM2h0el81YmFPTzByblE3ekRsYmJIUjZKMTdYRjQ?oc=5)
+
+---
+
+### [Richter prüft Hyperliquids Amerika-Plan, jedoch gibt es einen überraschenden Vorteil](https://news.google.com/rss/articles/CBMid0FVX3lxTFBpOWlqUmZNVF9Nd0ljZG5JZm9XejA5QndpQVJNSHJ4cVFfOVc4Z0dMdjFyb0VHX3U0OTdlRXBxOG1Tbkl0dUhkeDhnSWtkVVIwa09fRHlWMTNqUm5CNjZlUFF3bk9hX18xR080VkZQaWJ5cVR1Y3Zz?oc=5)
+
+2026-12-29
+
+Quelle: [BeInCrypto](https://news.google.com/rss/articles/CBMid0FVX3lxTFBpOWlqUmZNVF9Nd0ljZG5JZm9XejA5QndpQVJNSHJ4cVFfOVc4Z0dMdjFyb0VHX3U0OTdlRXBxOG1Tbkl0dUhkeDhnSWtkVVIwa09fRHlWMTNqUm5CNjZlUFF3bk9hX18xR080VkZQaWJ5cVR1Y3Zz?oc=5)
+
+---
+
+### [Stellantis Aktie: Rom verlangt einen neuen Italien-Plan](https://news.google.com/rss/articles/CBMiekFVX3lxTFBjeTFROE5yMVVoN3duZDZpd05DTG9jOFdldEh3MkNlWHVSRlk0Z1NqWEIzV2NjektmYXJRcmxXdzd6QVU5WWl2S201bXFIakI5djRFa19YVGlsRnZMUjY0T2V4ci1qS2NMVHhSeFowWHcwOXVyanJOMW5B?oc=5)
+
+2026-12-29
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMiekFVX3lxTFBjeTFROE5yMVVoN3duZDZpd05DTG9jOFdldEh3MkNlWHVSRlk0Z1NqWEIzV2NjektmYXJRcmxXdzd6QVU5WWl2S201bXFIakI5djRFa19YVGlsRnZMUjY0T2V4ci1qS2NMVHhSeFowWHcwOXVyanJOMW5B?oc=5)
+
+---
 
 ### [K+S: Ein neuer Plan - Der Aktionär](https://news.google.com/rss/articles/CBMif0FVX3lxTE90czFGdVBob2cxMk9waGNpdlRQVnVCMXVIeTJfMzJCOERqelpleGl6VWxidGJsb210WHdValA2bjlRMExvYlc1akZBZjJ2ZzU5cGhJallmMHJHeHdINWZ1UFRKeWYzRWh5cUw1N2htMWxpNEZVYTdtdXljX3JlOVE?oc=5)
 

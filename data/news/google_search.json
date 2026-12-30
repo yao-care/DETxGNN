@@ -1,447 +1,616 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-30T02:12:34.813989+00:00",
-  "count": 29,
+  "fetched_at": "2026-12-30T09:51:33.344113+00:00",
+  "count": 42,
   "queries": [
-    "Badeotitis",
-    "Bakterielle Arthritis",
-    "Basilarismigräne",
-    "Bauchfellentzündung",
-    "Bauchfellmesotheliom",
-    "Bauchhöhlenschwangerschaft",
-    "Bauchspeicheldrüsenentzündung",
-    "Bauchtyphus",
-    "Beckenvarizen",
-    "Beckenvenensporn",
-    "Beckenvenensyndrom",
-    "Benigne paroxysmale Tortikollis des Säuglingsalters",
-    "Benigner paroxysmaler Torticollis des Säuglingsalters",
-    "Berufsdermatose",
-    "Beta-Ketothiolase-Mangel",
-    "Bewegungsstörung",
-    "Bindehautentzündung",
-    "Bland-White-Garland-Syndrom",
-    "Blasenbilharziose",
-    "Blasenkarzinom",
-    "Blasenkrebs",
-    "Blasentumor",
-    "Blastenkrise",
-    "Blastenschub",
-    "Blau-Syndrom",
-    "Blinddarmentzündung",
-    "Blue-Toe-Syndrom",
-    "Bluterkrankheit",
-    "Blutgruppeninkompatibilität",
-    "Blutgruppenunverträglichkeit",
-    "Borkenflechte",
-    "Borreliose",
-    "Bovines Herpesvirus 1",
-    "Brachydaktylie-Syndaktylie-Syndrom",
-    "Brachyolmie",
-    "Brenner-Tumor",
-    "Bulbäre Poliomyelitis",
-    "Bösartiges Katarrhalfieber",
-    "C1-Inhibitor-Mangel",
-    "CETP-Mangel",
-    "CMV-Infektion",
-    "CRION",
-    "Candida-Infektion",
-    "Candida-Ösophagitis",
-    "Candidose",
-    "Cataracta matura",
-    "Cauda-equina-Syndrom",
-    "Central-Core-Krankheit",
-    "Central-Core-Myopathie",
-    "Chagas-Kardiomyopathie",
-    "Cholesterinester-Speicherkrankheit",
-    "Cholesterinester-Transferprotein-Mangel",
-    "Chondroides Hamartom",
-    "Chondrom",
-    "Chondromyxoidfibrom",
-    "Choroideremie",
-    "Chronische Hepatitis-C-Virusinfektion",
-    "Chronische Polyarthritis",
-    "Conjunctivitis lignosa",
-    "Cystinose"
+    "Onkologie",
+    "Opsismodysplasie",
+    "Orbitaphlegmone",
+    "Osteodystrophia deformans",
+    "PK-Mangel",
+    "PLA2G6-assoziierte Neurodegeneration",
+    "PLAN",
+    "POTS",
+    "Paget-Krankheit",
+    "Paget-von-Schroetter-Syndrom",
+    "Pancoast-Tumor",
+    "Pankreasagenesie",
+    "Pankreatitis",
+    "Papillitis",
+    "Parameningeales embryonales Rhabdomyosarkom",
+    "Paratyphus",
+    "Paroxysmale nächtliche Hämoglobinurie",
+    "Pelveoperitonitis",
+    "Perikardtumor",
+    "Peritonealmesotheliom",
+    "Perivaskulärer epitheloidzelliger Tumor des Uteruskorpus",
+    "Pfeiffer-Drüsenfieber",
+    "Pfeiffersches Drüsenfieber",
+    "Pferdeanämie",
+    "Pfortaderthrombose",
+    "Phelan-McDermid-Syndrom",
+    "Philadelphia-positive CML",
+    "Phobie",
+    "Pityriasis lichenoides et varioliformis acuta",
+    "Plattenepithelkarzinom",
+    "Platzangst",
+    "Pleurakarzinom",
+    "Pleuramesotheliom",
+    "Pleuropulmonales Blastom",
+    "Pneumocystis-Pneumonie",
+    "Pneumocystose",
+    "Postmenopausale Osteoporose",
+    "Priapismus",
+    "Primäre Pfortaderthrombose",
+    "Primäre Thrombozytenfreisetzungsstörung",
+    "Primäres hereditäres Glaukom",
+    "Primäres kutanes B-Zell-Lymphom",
+    "Primäres kutanes T-Zell-Lymphom",
+    "Prinzmetal-Angina",
+    "Progesteronrezeptor-negativer Brustkrebs",
+    "Progesteronrezeptor-positiver Brustkrebs",
+    "Prostata-Leiomyom",
+    "Prothrombinmangel",
+    "Proximales 16p11.2-Mikrodeletionssyndrom",
+    "Präeklampsie",
+    "Präkanzerose",
+    "Prämalignes Neoplasma",
+    "Pseudo-von-Willebrand-Krankheit",
+    "Pseudo-von-Willebrand-Syndrom",
+    "Pseudoachondroplasie",
+    "Pseudoallergie",
+    "Pseudokrupp",
+    "Pulmonale Hypertonie",
+    "Pulmonale arteriovenöse Malformation",
+    "Pulmonales Blastom"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "f2b2e099030e",
-      "title": "Bei dem Sturz erlitt die 39-jährige Frau Verletzungen, da ein scharfer Gegenstand drei ihrer inneren Organe durchdrang. - Vietnam.vn",
-      "published": "2026-12-29T03:55:20+00:00",
-      "summary": "Bei dem Sturz erlitt die 39-jährige Frau Verletzungen, da ein scharfer Gegenstand drei ihrer inneren Organe durchdrang.&nbsp;&nbsp;Vietnam.vn",
+      "id": "98717ca911f8",
+      "title": "Der Leiter der Onkologieabteilung des Bach-Mai-Krankenhauses warnt davor, dass Schilddrüsenkrebs zunehmend auch jüngere Menschen betrifft. - Vietnam.vn",
+      "published": "2026-12-29T23:26:40+00:00",
+      "summary": "Der Leiter der Onkologieabteilung des Bach-Mai-Krankenhauses warnt davor, dass Schilddrüsenkrebs zunehmend auch jüngere Menschen betrifft.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1VpcWZiaDBZU2VIZThVTkNCbFZKQlFUelFvSUxVUEJKaTZ3XzlRb3poOTBIa3p1ZVRkMlFNSmFPWVpfQ29vTTVqMXVDb3FHU1J6N0tySmRHQWNUME1pV19SaTB3bzhYYVFqWHYzSlNxazh4Q3FvV0NmTko0YlRzWm5aMjU5SlNoeGh5MGlCbTBuZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclNQcVJOSElPcUVvV3NfRXp5akY4R184Zy0xTmI5NGFWendlUnRJdEx1UUN6VTlfR3BfYlFreG5fbWVWUTN4UlBObm1IMjcwOTJEQXpES2lXTlp6VDFJOVB4M1h6anMzNkRONThqZjZDWTBHTXE5VnFNanRHaVVxSVg1bmNrbFprQTZWdm5Wd1ZDck9HZmlJcDFxSmQ4WkkxWElN?oc=5"
         }
       ],
-      "query": "Bauchfellentzündung"
+      "query": "Onkologie"
     },
     {
-      "id": "b6bb351fc2a7",
-      "title": "Ein Student geriet im Vorfeld seiner Prüfungen unter enormen Stress und musste mit einem Magendurchbruch ins Krankenhaus eingeliefert werden. - Vietnam.vn",
-      "published": "2026-12-29T02:50:44+00:00",
-      "summary": "Ein Student geriet im Vorfeld seiner Prüfungen unter enormen Stress und musste mit einem Magendurchbruch ins Krankenhaus eingeliefert werden.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6245ba3006b1",
+      "title": "Ist Pfizer (PFE) nach seinen jüngsten Maßnahmen im Bereich der Onkologie bereits voll bewertet? - Simply Wall St",
+      "published": "2026-12-29T21:11:23+00:00",
+      "summary": "Ist Pfizer (PFE) nach seinen jüngsten Maßnahmen im Bereich der Onkologie bereits voll bewertet?&nbsp;&nbsp;Simply Wall St",
+      "sources": [
+        {
+          "name": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGh0MlQ3eUt4ZUVtSm5VOHNqRGlqSHdfaFp0Zi1GTE5VeFlpY0ZhcjNfbmZrb0pHbjBpUnNKMlpBQkd2bFJHcExiSXRQREVmYVdyZk8yYTQ3dTlidlB3c0JyNXF2QmZmdkdNbU43bnNvczNrc0MyN25XdXFCQ2VTT2xNdnFmeTRCSE51U2QyTktlc25ZcmxROTlTTmlZLUdBcTFXekp5aGdjYmNFUnFZSlg5aG5ZVjZIWFd6c3hnRVJYLU5PWG5pYWIwaEQ3d1c2ekJQZW4wZ9IB3AFBVV95cUxQR2hMZ3V4cVNXREpaa0xyT1VDWVh3dkpnLWFQejlIem5iN2hVWlVsdmtjR0JWRFN2NkZCaTNRWUxSdjFxZVNnc2FRMTJqcGgzQl9PUmYtWkd2Wl9UanRlME1WbGlrQjJ4bXJGQUxhajV5SVVaTzZ1MHRSQ1VEdUZvelF5NXZOU1ZnMzh6ZGVvazhacF93REFiM2NIejhWZUVpME5qOGlfUkdoVkIySldSanVpdXVCRzZldzRIV1JRUFJyQVBPSmxNTEU5a3NuSE1oa3VMOW1oaEFGLVBq?oc=5"
+        }
+      ],
+      "query": "Onkologie"
+    },
+    {
+      "id": "2cdfe82f8956",
+      "title": "Top 10 Pharma-Bigseller: Umsatzstärkste Arzneimittel legen 2027 deutlich zu - Pharmazeutische Zeitung",
+      "published": "2026-12-29T17:00:00+00:00",
+      "summary": "Top 10 Pharma-Bigseller: Umsatzstärkste Arzneimittel legen 2027 deutlich zu&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOUR5Wl85SHNsdkNHSVo4Mk1tZ1FiYjRwbF9OdWkwUjcyVmN6Rm01UnRZMEt4OVBsUXdoaUd6YUJhbkt5bjdFVHN2TG9mQmxBVzI3THJnSXl3ZTY0RmRmZF9NVGtJRGxkX2ZqVVQ4ZTA0WTdmdlg5R3hqZjFLRGx5S2xHN0dNNjBxdWpkeU1rTV9SUlhHdEl5dVdTdmJoU01kSjhwc1RrajlFTFRfMjBYNzFrOTZZNWRkQlRoSWRlS0Y5NjFiSFF5WTdvWDBqTFJJZTJtNEpGWGRUSXFXdmc?oc=5"
+        }
+      ],
+      "query": "Onkologie"
+    },
+    {
+      "id": "2c18976ea739",
+      "title": "Kliniken Ostalb erhalten Leistungsgruppen – Schwerpunkte in Aalen und Mutlangen - Rems-Zeitung",
+      "published": "2026-12-29T15:30:00+00:00",
+      "summary": "Kliniken Ostalb erhalten Leistungsgruppen – Schwerpunkte in Aalen und Mutlangen&nbsp;&nbsp;Rems-Zeitung",
+      "sources": [
+        {
+          "name": "Rems-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWlFpNW1NQVlTSUgzQTFiaGxneGhTU2VEMVd5emZQT05MNGZ0MnRHencxMnBnbTQzdDFuRUtERl9XSWNLZXNIMFlEQ0x2Ui01emhPY1NXeE1idFVReWljMjlNVUJVRXZqS2FyaXhfRVltbWJmNXNVRG9QY1BhV1NydlN0Nkt2QlIwakJCckF4LVVIOFV5Q3J0aFNOMS15TDRJTnBETXJEWk13bnZOYmFrSzF5Z0RncEh0QzZKNkJnWlJaNmpCTW40aWNoYWw3YXRrc3dzT3ViTHk5TEpJQmFFTGFxUVJEMV85XzdjdUE0ZVpJWUcyME1ja1EzTl9FZXNmdFRzZlB30gGiAkFVX3lxTFBCRGpWdmJMbmtERFlXeFJvYVV4LWszNzJEWXVpUHo5RnJkdGdFVjM5V05mZmZibTU5Zlk1Q1dVUFdVb1p3YS1WYWMtX3JDemMyOFZTdFVhT1FVbGN4aTE5UVRGczlGMFozRUloandkWkJEaVVmSWVhRmhxbWVuQTY2M1R2bmdNS3gyQ1BYWi1xYjhvNHVKVHdkV0N4SmxlMTlUY1htdGhRSnpJbFZFX3ZZc0hyR1l0c1JBdlM3UVlZZDlBQkFUQnNYd1I0UlpBQ2NJUThnSzhpRGhFN2dEYXU3Z0JEdnA4cldhN2taUTA3U0pQT1BZS2RpYllnNUQ4ejRoNzlCeXR1cV94eVlpVkVmdWxjSTR1bi1DaUh5bHQ5cS1B?oc=5"
+        }
+      ],
+      "query": "Onkologie"
+    },
+    {
+      "id": "53447f62f449",
+      "title": "Mitten in der Chemo: Katy Karrenbauer bleibt zuversichtlich - Promiflash",
+      "published": "2026-12-29T15:06:00+00:00",
+      "summary": "Mitten in der Chemo: Katy Karrenbauer bleibt zuversichtlich&nbsp;&nbsp;Promiflash",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSFVDckhWTzN6S3NRUzJJNXByNEtJNndWUGw5UkdVUmxCTDk4YzFGeTZrT1VZN3dzZER6OUpMcFJBTXFJZkV4UGRlNXd5TWlnNm8zaU1UNnVpUHd1Smp3OWhac3hBdS1aZlJOdF92Y3k0TExmOG0yMkVGWVNBQUV4Qmo3MXVhcUc3OWRIYWlpTHZMOFFoSi1lblFHal9mSEk5cjhsc1VtZzk?oc=5"
+        }
+      ],
+      "query": "Onkologie"
+    },
+    {
+      "id": "c7a8f6675c40",
+      "title": "Siegen: Warum dieselbe Brustkrebsdiagnose nicht zur selben Therapie führt - AK-Kurier",
+      "published": "2026-12-29T11:33:34+00:00",
+      "summary": "Siegen: Warum dieselbe Brustkrebsdiagnose nicht zur selben Therapie führt&nbsp;&nbsp;AK-Kurier",
+      "sources": [
+        {
+          "name": "AK-Kurier",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWGkzaVZ4TTJwZ1RObHBWYWFsN1laVWZFLUtsaFFVQWx4bi1WODItSmhvQVZORC0yaC1ZWGxGNXI1Rl9GVkd5TUJZa05OMFlLeEZfVlVkQktjcGttODBXbjI3OGJwUW1QOWZpY0xYNzk0S25hbzVKZzE3cDYzcjB1N1VzNV9JVFZQc1FIcWl6MkdneUVBc0U2XzM3ai1FZXpoS0FTMVVaNDNYLUxhcGFxUW93SmJLUGUtbVhDRA?oc=5"
+        }
+      ],
+      "query": "Onkologie"
+    },
+    {
+      "id": "8174db11dc5c",
+      "title": "Katy Karrenbauer will sich ihre Haare abschneiden lassen - STERN.de",
+      "published": "2026-12-29T09:28:00+00:00",
+      "summary": "Katy Karrenbauer will sich ihre Haare abschneiden lassen&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWlqV3Z5QVkxWjBxdU95UERoVG4yclgteE9kVVN0YjZYLVhmVTk0WXc2cWRKQ2F5akIzbUFOQmo0X3MxbzkwanRmd1dlbU9JZEpJV2VMb1BlVF9INHZ3UE10SEdjazRXOElRWDJLLVBfXzB5UDI5TWZ0SFJmX2pmNG00X05LMVpEbXQ3elpjSFlFdlBkVnEtODgza01yMGIxNHdwd251Zk9ybjNGMzcxNnR3?oc=5"
+        }
+      ],
+      "query": "Onkologie"
+    },
+    {
+      "id": "6a38310bb217",
+      "title": "Pyxis Oncology-Aktie: MICVO zeigt frühe Wirkung in HNSCC-Studie - AD HOC NEWS",
+      "published": "2026-12-29T05:52:02+00:00",
+      "summary": "Pyxis Oncology-Aktie: MICVO zeigt frühe Wirkung in HNSCC-Studie&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQzlFSktVU1dfcDkxdFRFWVNfbHZOUnhYVkRhT0NvWXBQTlFjcHRqWDRxNDlocnloaFBrUUg1MFZqZ1lTbkZoQjl3cndfbE9XVzQ1TU41Tm1PS29CWVFYYXZnalhIX182dVFrYUNvSHJFTUc2QzBIcVQwcXBIZFFEaHJpYWUxaFhXS01kNWh0NmljaUh1cFVhZUNCQl9IZVR0Sm5wV3hwNklwRVJQRGlLUVMzQ05NX1VtS1A4V2tBVQ?oc=5"
+        }
+      ],
+      "query": "Onkologie"
+    },
+    {
+      "id": "8bb697d09b96",
+      "title": "Pharmacity kooperiert mit der wissenschaftlichen Konferenz über Lebermetastasen bei Darmkrebs. - Vietnam.vn",
+      "published": "2026-12-29T04:57:57+00:00",
+      "summary": "Pharmacity kooperiert mit der wissenschaftlichen Konferenz über Lebermetastasen bei Darmkrebs.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmd2T2xORmJaZzBkR2ZkZkk0ZG05S012WWREN0hLWmJib1pmQWNiMlpxYUFMSlljQXRIUlFnSzdMTTQ0Q1dDUGtuMFV4OUUzUGpLRm1abXVXSEIxT3FJWTdSNEpUS1YwbDRkcGhaNWh2T3pNSnYxTVFKNzY3WU5JOXhmekpMZVVCemxlaS1n?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb083bFMyUGpOTVF6N2QwUHBPNG1BMjFKc1QxZ0JmQlQ0YmM4RHk2UDlKNldtWTNrX0hOTTRjOHVma1BHTVpxRW1TYjVhR1dwcEhTYnc2MXplM2c2RUJMY1BuMGN6R3NHZ3RaeFRRcTBSVXhVVTFPMUMway1hR3ltUHo2Vkc2Q2ZyM2ZIdkVHYWR0NHpXTGRvaHJ3b1ZBWGJ5Q01F?oc=5"
         }
       ],
-      "query": "Bauchfellentzündung"
+      "query": "Onkologie"
     },
     {
-      "id": "f6971e69d0d8",
-      "title": "Ein männlicher Student in Ho-Chi-Minh-Stadt ertrug Magenschmerzen beim Lernen für Prüfungen, was zu einem Magendurchbruch führte. - Vietnam.vn",
-      "published": "2026-12-24T06:00:41+00:00",
-      "summary": "Ein männlicher Student in Ho-Chi-Minh-Stadt ertrug Magenschmerzen beim Lernen für Prüfungen, was zu einem Magendurchbruch führte.&nbsp;&nbsp;Vietnam.vn",
+      "id": "baa2dbc2f788",
+      "title": "Khanh Hoa Onkologie-Krankenhaus: Krebsvorsorgeuntersuchungen für die Bevölkerung. - Vietnam.vn",
+      "published": "2026-12-29T02:43:59+00:00",
+      "summary": "Khanh Hoa Onkologie-Krankenhaus: Krebsvorsorgeuntersuchungen für die Bevölkerung.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDF5WURpTDE1MlZfYlhvU2k1b3RxM0lxOWtDZGVpYWhTdnJtU1lhTzJSd2I4QnVhaUppaUJ2NWo4aVRJeTRkSUFrdzJGMTN1NTU3QlJEaDk0cU5yUllGNm1Oc2VmNEgxWVhtaE9TalZ6LXBaaVhoS1NicWl3RDUxQlR5THlfZmxxNmRkc2JNUjI?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVRFUDkzMW1YN1ZDOW53MnVRSVZZQnMxY1BrMGgxWXc2WTU5aGphRjZHMnB1N2lJd0xocHJHb093a1d5TXROVTNtZlB5NElCaVgxaGdOUThiSTRsNjZqY2xvcDBJeGM1N3F1S2VzMktJOFA1dmRMYURHal9BdFBrRGRIb1U5NVZ3LV9TMkk2cGZ2SDQ?oc=5"
         }
       ],
-      "query": "Bauchfellentzündung"
+      "query": "Onkologie"
     },
     {
-      "id": "bea250b7badd",
-      "title": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch. - Vietnam.vn",
-      "published": "2026-12-23T14:59:33+00:00",
-      "summary": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch.&nbsp;&nbsp;Vietnam.vn",
+      "id": "350e59d33a26",
+      "title": "ArcelorMittal Aktie: Familie Mittal verkauft nach Plan - AktienCheck.de",
+      "published": "2026-12-30T09:10:21+00:00",
+      "summary": "ArcelorMittal Aktie: Familie Mittal verkauft nach Plan&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWZLV2VkRHZIanJrTVNjN3FJRHQzdUk5QzhMZXNXNG9SUDJOeWNZLWlZN19QbWxnbUJtSXgzN2FwcHRiVlhpVHE4cDNVcGVZYktULWZaTlpSUHNJUUxaNHJKNVNVZUNQbVlqYmY4ZWNXdU5HSXBLVzJsbEZ5cW10b3VKNkt0SjBqUlpzcnpuOA?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "13284f06cf0f",
+      "title": "Südkorea genehmigt Frontier-KI-Plan für ein privat geführtes Unternehmen - Unite.AI",
+      "published": "2026-12-30T09:02:04+00:00",
+      "summary": "Südkorea genehmigt Frontier-KI-Plan für ein privat geführtes Unternehmen&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGg1QkltUW1pdlAwSlVHZDNFa3ZwQ0FxbEZ4dXZWQnNkTHBCVmFqTTZQQVBoTDZZNU5MSHpOTVlhOWRMOFRYU0NGSzdlUXZIckpsbTh5VEJFSkp3c19SaFBVQUJmRzV6TUVIM1JkZVpYLU0zOUROaGI2Q3VmQkk5TjVuUGFfbHhDTnRQa2tNdw?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "752ff0afbea1",
+      "title": "Planlos geht der Plan los - Qultur",
+      "published": "2026-12-30T06:47:01+00:00",
+      "summary": "Planlos geht der Plan los&nbsp;&nbsp;Qultur",
+      "sources": [
+        {
+          "name": "Qultur",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GcElxdXVxRHdCSnN6aFNnd3VVVHZQNDJxcnJLNWRXMnFySnFfWElZOXNGeWxUZ0xKb0VNNkNfX1F0ck5aOWxnbmVaVThfajhOckxiUnlJV19GX3BFdnFKbVBVdUhSdw?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "3fc3fdd4514f",
+      "title": "FC Schalke 04 hält an Muslic-Plan fest | S04 - Fussball Transfers",
+      "published": "2026-12-30T06:18:59+00:00",
+      "summary": "FC Schalke 04 hält an Muslic-Plan fest | S04&nbsp;&nbsp;Fussball Transfers",
+      "sources": [
+        {
+          "name": "Fussball Transfers",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmNDWWh3c0xRREhLNWZPRHpfUDNWLS1uUGhZOTc0N2pEa1ExUFBNRmFEZ0V6TUQzYXAyaUV0M2I3a05WT25GdUlia3Q1R2lIemJLdFVNMU1ueGRwa29QVUliR0l3QmZzRnRSVFRHT2JWRWpfejRfdWl0UWxPZ010QkRhRzJTWk13TFotTXRNRWJodw?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "5ae4c5daea51",
+      "title": "Safe Hearts Plan: AFNET fordert zweckgebundene EU-Mittel für Gesundheit - mgo medizin",
+      "published": "2026-12-30T05:15:00+00:00",
+      "summary": "Safe Hearts Plan: AFNET fordert zweckgebundene EU-Mittel für Gesundheit&nbsp;&nbsp;mgo medizin",
+      "sources": [
+        {
+          "name": "mgo medizin",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEJKSFMwcTRINUlsTjFCRU02dGoxNmFSRG1jTE5OY1ljSEFvOGU2d2JkOUpjRnhPd0pLSkVtaGx3TTdFTGhaVHNFU0NIM1I2RTF1N1R1RmdqeURmR2Q1OXByNlZIVzIyS2p2YWhMX1U3VGExME1nVU1hb2ZhOGY3RmRSdzZKSXNpLWFHY0xjZ040TzJYdDd2RmJkSGZnMU1MeUhENWF5ODBVOFk?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "48a90a1dc999",
+      "title": "Jahresrückblick: Das hat uns 2026 bewegt - Plan International Deutschland",
+      "published": "2026-12-30T01:18:54+00:00",
+      "summary": "Jahresrückblick: Das hat uns 2026 bewegt&nbsp;&nbsp;Plan International Deutschland",
+      "sources": [
+        {
+          "name": "Plan International Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmJVUzZXUDhNS2xHYjJGX09ka1lhYkpOU3VnSUwzMTRoSWJEeFJHRVlzUHVrVDVNWm5fcnJYVnphOHp5cFFHdXhnZkZMUlpzT2JNZlhNVHBvSkJGVE1xTWJ2RUVGTjNGV2IwZTVkaEVNMHNBQm0tbl93VHNfMk1HNnhlWXlIQ3ly?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "3a715fccd0f0",
+      "title": "Donald Trump: Experte lüftet wahren Trump-Plan nach Kuba-Angriff - News.de",
+      "published": "2026-12-29T23:15:00+00:00",
+      "summary": "Donald Trump: Experte lüftet wahren Trump-Plan nach Kuba-Angriff&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcTBlV1gxeWZIR0xHRUJwbHBndTdBeTE5ZENzVkQ3bzVHeHh5UzRxdy1sREJfRHM1RkZTSWYwanZUc2FrN290TDBBVlluY2NvRjE1Z1Jtb1c3R01vcEJzNldkR2drbDEzZjk3ZGlTZUZBenI2bVEtbmttVVpjQVc2WDBNbGxVckZwYVQ3TEI3bGZqdXQ5Z202cnI4LTBTeGhoazBnU18xb0ZaR2NhWWlzRHE0WHJlLTY3c2pwbTJlS01VXzd5dUN6MG9LZmphazNlUTU0UUdzM2h0el81YmFPTzByblE3ekRsYmJIUjZKMTdYRjQ?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "4cdd9e1fc198",
+      "title": "Mit 54: Kasai jagt weiter seinem größten Traum nach - MOPO",
+      "published": "2026-12-29T18:50:13+00:00",
+      "summary": "Mit 54: Kasai jagt weiter seinem größten Traum nach&nbsp;&nbsp;MOPO",
+      "sources": [
+        {
+          "name": "MOPO",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSVc2OW9jQTdlcGlNaTVRaGlzcHFwTVJ3N2VwN2U4UjBTRE5hNlZmR3lDZGN6bFhmYUF2d1JLcE12cjV2ZkNubzZKSk5EcWhvVklrY3JTbHhGSWNpRVgwdkIxaHdPdVF5MEF3UHNPamtnOFZpOUdsaHhxWXJPanpzUGZacGV4YWhfeXJHLUtFTkpQQ2V1TDJJdGVtVGJhdjBIRVBXZEczM29jaWxXM2RjZWgzN2FKM255Znp3anljV2VwQQ?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "4382c32388dd",
+      "title": "Richter prüft Hyperliquids Amerika-Plan, jedoch gibt es einen überraschenden Vorteil - BeInCrypto",
+      "published": "2026-12-29T18:28:00+00:00",
+      "summary": "Richter prüft Hyperliquids Amerika-Plan, jedoch gibt es einen überraschenden Vorteil&nbsp;&nbsp;BeInCrypto",
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpOWlqUmZNVF9Nd0ljZG5JZm9XejA5QndpQVJNSHJ4cVFfOVc4Z0dMdjFyb0VHX3U0OTdlRXBxOG1Tbkl0dUhkeDhnSWtkVVIwa09fRHlWMTNqUm5CNjZlUFF3bk9hX18xR080VkZQaWJ5cVR1Y3Zz?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "9204f7c4e3a6",
+      "title": "Stellantis Aktie: Rom verlangt einen neuen Italien-Plan - AktienCheck.de",
+      "published": "2026-12-29T17:14:36+00:00",
+      "summary": "Stellantis Aktie: Rom verlangt einen neuen Italien-Plan&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjeTFROE5yMVVoN3duZDZpd05DTG9jOFdldEh3MkNlWHVSRlk0Z1NqWEIzV2NjektmYXJRcmxXdzd6QVU5WWl2S201bXFIakI5djRFa19YVGlsRnZMUjY0T2V4ci1qS2NMVHhSeFowWHcwOXVyanJOMW5B?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "e6c5e504ed2f",
+      "title": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten - AD HOC NEWS",
+      "published": "2026-12-27T10:09:15+00:00",
+      "summary": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZKcHR3VHd0QnlNaUhXdjdhVFUtdHByZjVtZmVNYmpBWE9kWEdvZWxTY294cE1HY0t5d29IY043dWVWanVsLWkwcTZWdlNZX0ZkNElGc0s3QU1TLUVRN1VKczZaRExBT1pCbnJTT3hqdWwzY1pNSE1ZdVVnR3JOMG9wU2xGdk01ZVNnY1B2cTByMUsyRWNMN0JCZEZpNWN3dldBSEczM2ota1ZVQmhBaXo1NS1PWnFWNkw3RA?oc=5"
+        }
+      ],
+      "query": "POTS"
+    },
+    {
+      "id": "1dec68e558de",
+      "title": "Die Rückführung gefallener Soldaten in ihre Heimatstädte fast 50 Jahre nach ihrem Opfer. - Vietnam.vn",
+      "published": "2026-12-26T18:38:39+00:00",
+      "summary": "Die Rückführung gefallener Soldaten in ihre Heimatstädte fast 50 Jahre nach ihrem Opfer.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1TTzN0NXl6eWNfNjBUUjN3VXhGQ2tOb0hFU2g3eXdXQ1QtQS1ueUM5UkNZZGl0c2dyMmZqUmZna201ajhMby02aDZsMl9fWkV5aDdYeWhhYTJlT0xyU3A5RGJsRnB0VTNjY2tKOThiR0FfYnZqUkRCVGZ3eWN6ZzBVUWNfWnA5WWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNdHVvSnpicXpwZXV6RnJFd3A5czV1N3EzaVpBNXdyd2xrNmI1ejJZN1QtMnk3ZWJpWHEyYlhIcGtfUkRkYzRodVRBTGtQWlE0d1Q0TXdrcmZuNzkwcEJTaVlObkZmZV84elJYNjJ3SkE4cnlvNHc?oc=5"
         }
       ],
-      "query": "Bauchfellentzündung"
+      "query": "POTS"
     },
     {
-      "id": "857300c146ae",
-      "title": "Wann üppiges Weihnachtsessen zum Notfall wird: Ärztin klärt auf - 5 Minuten",
-      "published": "2026-12-24T17:02:52+00:00",
-      "summary": "Wann üppiges Weihnachtsessen zum Notfall wird: Ärztin klärt auf&nbsp;&nbsp;5 Minuten",
+      "id": "5f03c62289ea",
+      "title": "LIEBLINGSLIEDER 24.12.2026 bis 12.01.2027 - Kölncampus",
+      "published": "2026-12-24T00:05:11+00:00",
+      "summary": "LIEBLINGSLIEDER 24.12.2026 bis 12.01.2027&nbsp;&nbsp;Kölncampus",
       "sources": [
         {
-          "name": "5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTm9OMWNIT0pMS245UmpWdU15VWJlaXJwN1dkelZnZURYMnFiRURMSXA2MlpMUzQ1Rmh1TTJ3eGo2Tk95WlZlYmZWMUwzV2t3aXdUNG1RLW5nbUl4UE9neUNIZkJnNDd0UTFmbnphV1FXY3VFTlBMNWVPMk9LYk9VLTY1ckRGc2k5aGhyQk8wZkdPVmlIWHc3QVBXQWJZd01JUUdEMldrV2tucXcwM1E?oc=5"
+          "name": "Kölncampus",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2szRDJlNF9Sa2xseVJ1SU8xWk5kVXRDMWtCckttaTVIc2hxbUFvdVE4Z2dxaEx4TXdSRzJVRklLazRlUmRlS3FpX0lyT0plTmg0LU14all6YUhvT0J0eXQxaUYycHc5Tms1cDZhbFNYYUFHa2lTZFVVVUM3TmdCUWxSbm1hYW4tSklpekdLdUxvdlZKN2ZHbA?oc=5"
         }
       ],
-      "query": "Bauchspeicheldrüsenentzündung"
+      "query": "POTS"
     },
     {
-      "id": "04376fcd382e",
-      "title": "Ärzte warnen: Fettes Essen zu Weihnachten als Gefahr für den Körper - Kleine Zeitung",
-      "published": "2026-12-24T16:00:00+00:00",
-      "summary": "Ärzte warnen: Fettes Essen zu Weihnachten als Gefahr für den Körper&nbsp;&nbsp;Kleine Zeitung",
-      "sources": [
-        {
-          "name": "Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMktSVEJsb1hRdy1yZTVIVmVnS1BmbElwd05GN2dualY4X1EzbFFTSlgyNHpKZ3kyOUNYcWFGelpPMjhxZUVNZEVfaFRid3NvVnlKNTFVTS1tT29fWWJLUWNhU25BamJ6cWlsalItZ3RNSGxGZVIzZGtSVGtBdy0yTEhVUmJnNU11WEg4Q3J0eG4xUV9jdVZFU3FpQktjZmZXUFdQX0ZmRmlUQlJabWFjM0Z1SEs2QQ?oc=5"
-        }
-      ],
-      "query": "Bauchspeicheldrüsenentzündung"
-    },
-    {
-      "id": "9e4d94f68f58",
-      "title": "Eine tückische Krankheit ließ einen früheren Darts-Weltmeister tief fallen - SPORT1",
-      "published": "2026-12-27T10:59:00+00:00",
-      "summary": "Eine tückische Krankheit ließ einen früheren Darts-Weltmeister tief fallen&nbsp;&nbsp;SPORT1",
-      "sources": [
-        {
-          "name": "SPORT1",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRndLM1JlZ0tIZnhhcnJxWlk5elBnWnRpaUxOeUlVVUdRcXpOOTJQTEwwUE0wR2NUeXVqQV9UVG1yVm13cUxnMXJ1S1p0d2oxODZYQ1A5NUo0NUN6QVpCMnNWWE40SUhzRXhsQWZaMDNoTnM3cFdpeDNTNTZpOWNvN2dFdmdHU25xSmw1dnpmazNLS3g3NWFwM0tGOWpCMTVJTDN2OW9lYS1uTE5XZndqN2tJYnpZOWg0V2dQaEliVl8?oc=5"
-        }
-      ],
-      "query": "Bewegungsstörung"
-    },
-    {
-      "id": "0380615a56dd",
-      "title": "Seit ihrer Jugend bestimmt Schmerz ihr Leben: Jetzt kämpft Julia um Hilfe - Südtirol News",
-      "published": "2026-12-25T07:01:39+00:00",
-      "summary": "Seit ihrer Jugend bestimmt Schmerz ihr Leben: Jetzt kämpft Julia um Hilfe&nbsp;&nbsp;Südtirol News",
-      "sources": [
-        {
-          "name": "Südtirol News",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSHJTbVJzNHE5MzhTYnFPejcxek5FS0xFVk1PM0ZuNDFDWGs0cFlOWDdfY0pNTUtoc1VYTEM0cU5jVktLdkpQTkUzX2p6UDMyY3BHMU44NVVYVEN6RjNDOU9Kdll0UzFnYzkzRnhnZ3NGNVQxeXprbEZXRGRJdmxLMDdsVF84MDBkN3JZdHB4VF9xNU1MSC1sZmUzTXdPQU1hRW1tVmxIXzlBYnZsV25V?oc=5"
-        }
-      ],
-      "query": "Bewegungsstörung"
-    },
-    {
-      "id": "902f88d122dd",
-      "title": "Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs. - Vietnam.vn",
-      "published": "2026-12-27T00:53:49+00:00",
-      "summary": "Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5"
-        }
-      ],
-      "query": "Bindehautentzündung"
-    },
-    {
-      "id": "7752f0241982",
-      "title": "Moderna Aktie: Analysten uneins über 100-Milliarden-Bewertung - Finanztrends",
-      "published": "2026-12-28T14:59:03+00:00",
-      "summary": "Moderna Aktie: Analysten uneins über 100-Milliarden-Bewertung&nbsp;&nbsp;Finanztrends",
-      "sources": [
-        {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1JXRF9fa3NLRDV5ZUtQZGNMNzRISVhHTndLbmlQQWZ3U1J2Skw1dmltZHpLS1JERlQ4cl94c2FLSUQtYXdybUh5TFdDVmlyVFI0REI1cVNPdjJpRHFUVHV0TF9mN09RUU55UHoxUE9ZckRhbW1XTnpPYlNIaHY5cjRYZ252OWVITTFoSFJwZGRkTTlOTk94SmtlWQ?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "d659257a8108",
-      "title": "Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau",
-      "published": "2026-12-28T13:20:00+00:00",
-      "summary": "Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "acc6ffc5d2a4",
-      "title": "Blasenkrebs: Wenn nach der Operation Komplikationen folgen - WAZ",
-      "published": "2026-12-28T06:45:00+00:00",
-      "summary": "Blasenkrebs: Wenn nach der Operation Komplikationen folgen&nbsp;&nbsp;WAZ",
-      "sources": [
-        {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdks0U1NLbFZIVFU4ZWZxRXdra3pHQ0dJTHhSMmdSbE9qZXVWR0QwejJCZXo2TklCWlctRTQzVGxLLTVfV1EyaEJ2d3NCTk9KbjhCOVlMMHRvQ3J2RVJwc1V3bVVUcFRhM2JVbDRMQ2xzQTB3VW8teUZYM1UxRE83cmIyTVBJM3VpZWo1TksxV0JOODJQQ25aUTFzQ1YyOXhBdERyd1Jwcm1rTFZoUGw1YjBndGdtZl9v?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "d351af5de164",
-      "title": "Heightmaxxing: Wenn Jugendliche Krebsmedikamente nehmen, um größer zu werden - fnp.de",
-      "published": "2026-12-27T14:37:19+00:00",
-      "summary": "Heightmaxxing: Wenn Jugendliche Krebsmedikamente nehmen, um größer zu werden&nbsp;&nbsp;fnp.de",
-      "sources": [
-        {
-          "name": "fnp.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpSblZZeWVUZ3NMdWtIWEJyTmFYd2g3THNXTktiX1FCSDRxSm4xcWYyTEFOMzVMUFZqNW9QN2xoTmZUclVYampiaVJuUFdaM3E4YnljcndlZmRXNmEtU3FiU3dDMERzRXFKNjl3NWF1Zkd5WjdsWTNFN1FSUUdnaFJWSE1oNU1qV2gwcW1aczFicThfM1pMemg5cFJsRkpja1VhVFJB?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "33ee186f9366",
-      "title": "Umstrittener Fall: Forscher melden DNA-Fragment aus mRNA-Impfstoff bei Krebspatientin - Trends der Zukunft",
-      "published": "2026-12-27T09:04:08+00:00",
-      "summary": "Umstrittener Fall: Forscher melden DNA-Fragment aus mRNA-Impfstoff bei Krebspatientin&nbsp;&nbsp;Trends der Zukunft",
-      "sources": [
-        {
-          "name": "Trends der Zukunft",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGJvcFd5aXFLczhZTnFTaXh2V2dZNVFtV3Vlejlub0RvMGk1V1UzQ1VsY1FOWGtZSUFLdFNCU0FPeElsN2xfYWZKaGpFZHRLSzJNZUdOWkpoaWQySEFRQnpFeFJjU0JERE40OEkxX21iZUtGQ1hsQVFmTWpqbFdtRDNYR3J5b05OMjhPWTk4dUNFOTkwTmhLTlowSUdRM0ZLbng0Y1RIdFdTQm55b0d0aU5mbmVrSWZS?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "5f2a4a2b9533",
-      "title": "Forscher melden ersten Einbau eines mRNA-Impfstoffs ins Erbgut - Forschung und Wissen",
-      "published": "2026-12-27T07:30:00+00:00",
-      "summary": "Forscher melden ersten Einbau eines mRNA-Impfstoffs ins Erbgut&nbsp;&nbsp;Forschung und Wissen",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2ZWdG15dGdvV0E1dTU4VF9RQ21ZUU5ZcG8ybHI5cWRoWHFoSU1lMFNLUzQtS1ZLVHRac090VXhqZFR4QUJfTXhqd2dHYzR6RjZiRkt6UTR6ZUVQYk9qWnRFVElhbVlZNmkzdl8xV0wtcWw5bUdJMUhtNmZCLWlBdnhMOUJ1ejlob20tRjVyY2Q4aXlFM1lSeFRWZnVkbWc3YVhSMWItM3k2ejV2UE9PR3ZQVEtxa3JHUHhJdjJGTUV1OHN5MUxj?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "71b698ef2589",
-      "title": "ImmunityBio Aktie: FDA öffnet Anktiva mehr Patienten! - Börse Express",
-      "published": "2026-12-24T05:01:05+00:00",
-      "summary": "ImmunityBio Aktie: FDA öffnet Anktiva mehr Patienten!&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa0ZLUFhkYlAzWTl4SlZFV0xxa05vRURXTXFaZUprS04zbUYyY3NnempHR054dTRoS2F1ZkFSaG1YRWZkOU1CMHN5cUNoN1JwTmhPSzJNRkxnN1B4bDZnR3c3RC12NXFlYUpnRkx1ckhUN1pNdlpQYkVRbnZoNlVzTUhWemJ0QTYtYnJ6WXlZTFQtLVVFWmViTXNqR1JTcGdWTzNQNGc0TQ?oc=5"
-        }
-      ],
-      "query": "Blasenkrebs"
-    },
-    {
-      "id": "393751042ec8",
-      "title": "Aus einer kleinen, schmerzlosen Beule erfuhr der Mann, dass er an Peniskrebs erkrankt war. - Vietnam.vn",
-      "published": "2026-12-29T08:12:19+00:00",
-      "summary": "Aus einer kleinen, schmerzlosen Beule erfuhr der Mann, dass er an Peniskrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcm56QVc0b21ZdG1SSGpKX0E0SjVYRXM0Wl9ZMkYzNUJObTFwVnNWRFEydUZveWF2VHQ0TmV5MXBxOHVLeVFoMmJWREFJbWJpd0ljd3gtQWtNZzRTeS1ubjhzRGVaYUlQbi01NWJuZnBJUVVBZGZ4WWZ6VEo4TDdYcWgzNmRhV1BFZ19heV9KT1JvQUx6S0t3?oc=5"
-        }
-      ],
-      "query": "Blasentumor"
-    },
-    {
-      "id": "ed17fde5414f",
-      "title": "Simone Inzaghi erholt sich nach Notoperation - italien.news",
-      "published": "2026-12-27T06:33:49+00:00",
-      "summary": "Simone Inzaghi erholt sich nach Notoperation&nbsp;&nbsp;italien.news",
-      "sources": [
-        {
-          "name": "italien.news",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEU2aU16aE1JTDVXMlVYVlJOdlpUQlB3VTJLbWZwdjcyRElVS01JZDN1WjVkaTdLZDM0bUFhVDg2VGt2MkJGWHZYbHVyWDFYQVk0dU51NlFrcVMtUGpSYjcwd3U2ck1BR0RzNFFROEhCZVRFSkF6QUhaN2YyUGtiMFNIdXdRNk1XZk1GOWt3?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "47855c3bf9e1",
-      "title": "Das Quan Hoa General Hospital hat seine erste laparoskopische Operation erfolgreich durchgeführt. - Vietnam.vn",
-      "published": "2026-12-27T05:48:45+00:00",
-      "summary": "Das Quan Hoa General Hospital hat seine erste laparoskopische Operation erfolgreich durchgeführt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakp5TXFENE9xbXR5b081SDV2WjNsZmp5OS13b3FZRXhYeHZlcWF5U1dneTFXM203b1F2d0NJSm5McVZ3RTQ0QzR1VDNHaGFfd3R6WnJVRlRHSTUzYWpGOVIwSEhHczJjMlkzSmxaeWRwWldkQ29YdmdLOFBaNlowZDRzWm9vNC02a3FRclNTc0luLVR1VmJTUUY0UGRPTW5VaWxTWl9maw?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "bcc040c7b830",
-      "title": "JAMA-Jahresrückblick: Diese Studien bewegten die Medizin 2026 - aponet.de",
-      "published": "2026-12-26T09:18:00+00:00",
-      "summary": "JAMA-Jahresrückblick: Diese Studien bewegten die Medizin 2026&nbsp;&nbsp;aponet.de",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGxEazhmTmE0R1gxTW80Tk1TcmtLWDJ4WTc2ZFhJa2lYQTQ1UWlDNlJpUXl6S01YUnk3YkZSQWhCQUJ1TUNVSFFxc1d0YkNRNEFRVng1ZmdaMHZfejlQUmpHZnh6UEdZWnkxNGt3TmRQSGNxcUlUbGVaY1VIYVJBOU8wa0Zlb093WjQ0WGpQVWNUNWNjNmNMQW5zekxYdw?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "fae363b7a5a5",
-      "title": "Vorschau: Patrik Pacard • Entscheidung im Fjord - ARD Mediathek",
-      "published": "2026-12-25T08:00:00+00:00",
-      "summary": "Vorschau: Patrik Pacard • Entscheidung im Fjord&nbsp;&nbsp;ARD Mediathek",
-      "sources": [
-        {
-          "name": "ARD Mediathek",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MXzYtVFFOVHI0SGxyUDRWaG5EaUNkRGcwWFpYaTZXWWxsUWVrU3JIREZxaE5rV3d6N1QycHZCMDlCVVpoR0hOcEZmQ2FyVlFuS0U2WjlTb25zQWdfOURaZ0tROVpTcjdvc3FfOUY3LThOdw?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "a039d5585024",
-      "title": "Ahmed Touba (Le Havre) nach Blinddarm-OP: vier Wochen Pause - Tu Futbolero",
-      "published": "2026-12-24T15:24:46+00:00",
-      "summary": "Ahmed Touba (Le Havre) nach Blinddarm-OP: vier Wochen Pause&nbsp;&nbsp;Tu Futbolero",
-      "sources": [
-        {
-          "name": "Tu Futbolero",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeU9RRmNpQlVuRncydDlOb0lvYUJqTVRqdVVKczVldVl0VkVyTHZiZGc3ZC1xbWhlTklNdDlDdlBVYV8zQ3FMU1A5aDFkYWZuUmxrU2lkcnlYME9oc2xYLVQ1cE9pQ2ppY1pvSmpjOVNJTElwVHNDZEFhZm1Ba1FXMzRINHVUeW5rWDRnbVdWZ3p1MVJoOEZ4R2tXWkptS1VHb2o3WFl5a01LUQ?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "5bd429ac001f",
-      "title": "Todesfall in den USA nach Zeckenstich: 23-jähriger Mann erliegt dem seltenen Powassan-Virus - Frankfurter Rundschau",
-      "published": "2026-12-29T11:25:00+00:00",
-      "summary": "Todesfall in den USA nach Zeckenstich: 23-jähriger Mann erliegt dem seltenen Powassan-Virus&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTVXOEQ3TlM3czdwRXlndXpKV1Vaa2RveWszTk82WkZKUVBPZ3RDQVEtT3JPeFBmdzAzaUktcTJHekltUTd6eWdoa3VXWmttM1hzbko2TS1PR1VoalY3bENoU0p0aHJESWVFNm5IaTNST0xOVkllUUNmZlVMdnpVejF4WW9renJqYTd4d0ZJaV9qaUN6MUZsRzMySUdFYkYtRExXX3JKcVdrQQ?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "8de6ab24273c",
-      "title": "„Will meine Grenzen testen“: Ein 18-Jähriger läuft Ultramarathons - Luxemburger Wort",
-      "published": "2026-12-29T10:00:00+00:00",
-      "summary": "„Will meine Grenzen testen“: Ein 18-Jähriger läuft Ultramarathons&nbsp;&nbsp;Luxemburger Wort",
-      "sources": [
-        {
-          "name": "Luxemburger Wort",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUTZFXzZxRjhyZ0VPd1M5QVBTcUl6VERiSDRPTmpkSHIwS3dYZlY2ZUZXU2d2ZDhnYTh0bDU3and3Y2lDdE9qQ0NmRldjZTdYWFhYV3d0ak43T3lwaE9BQkFNY0RUVVFVdnBfWlN6LWRpa0JWYmg3ZjFORzY1NFA3SXNNRFJLX09mWERaY2lWMTdlb2VmWldLTVM5UDdPUEEtcVhKZXQ3b2NfNl9y?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "fa08e5402d08",
-      "title": "Treffen der Gruppen - inFranken.de",
-      "published": "2026-12-28T17:25:49+00:00",
-      "summary": "Treffen der Gruppen&nbsp;&nbsp;inFranken.de",
-      "sources": [
-        {
-          "name": "inFranken.de",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMWdLa0RDRTFvLXU5ZXVrcVNuYUpkYzVfT0szTGhMSGdSeUpFenpfRlNmbnlzazNDY0hUWU94cHZLdkN4VVFCNXF6M3hxc2ZEcjcxYzJaSGRfVVZaY2YzRTdSaU5WTTBuLTY3SWYyUGxzRmZ3Nk9VcTJ4cG9SeFFPZjhR?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "617a7f755ac3",
-      "title": "Neue Arzneimittel 2027: Ausblick des vfa-InnovationsRadars - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-28T06:30:00+00:00",
-      "summary": "Neue Arzneimittel 2027: Ausblick des vfa-InnovationsRadars&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
+      "id": "c6d6c30f8d53",
+      "title": "DAZ: Daten, Aspekte und Zahlen - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-27T19:25:00+00:00",
+      "summary": "DAZ: Daten, Aspekte und Zahlen&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
       "sources": [
         {
           "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ2pNYkQwXzI1b0xBR2s3MVJvMV9JaW5BOVJHZldsQTR5X3JISUVBUnNaRWZTWFRSSGlxSC1ZNHZXbmxuMFpXbkFZOXQwdUlKYkVuN0t0TlBUYjAxLXN5TzVvNlF6WGFEb3JWc2Q2LXRnZkVqRGN2WHE1S3FyMXZrSWR0NU5LSHJBNzduY2NjYkt4Y3FaUG9HYXJSMEc2eG1iQ1EzeFhPVVgtM2hzWHVFRy0za25YdWJyV3ZZMGNSNHhyeGRnNm1sWFh1RQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFdWaC1oSVFqWF9oQUEwdmNWTWxQM0VUaldoS0lpMzNCVW5VaHY3bzkyWXRpZGlodUNqMEFCcU1ncmZfeU5GVTY3WTVnN1NEbUwyTTI2bDdOWnVWZG5iLXB4Q1J1cElTTWdsTDROT25lY1oybERTV2pVUkozdlYtVDZGYklqUDhFOENvQXMxZFZRLVItMmtZOUVB?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Pankreatitis"
     },
     {
-      "id": "ea5c57ee2103",
-      "title": "Valneva Aktie: Bis Pfizer zahlt, zählt der Kalender des Pentagons - Börse Global",
-      "published": "2026-12-27T07:57:18+00:00",
-      "summary": "Valneva Aktie: Bis Pfizer zahlt, zählt der Kalender des Pentagons&nbsp;&nbsp;Börse Global",
+      "id": "23aefcf9df19",
+      "title": "Bei einem 25-jährigen Mann wurde „milchig-weißes Blut“ festgestellt – Ärzte warnen vor einer überraschenden Entwicklung. - Vietnam.vn",
+      "published": "2026-12-25T21:49:53+00:00",
+      "summary": "Bei einem 25-jährigen Mann wurde „milchig-weißes Blut“ festgestellt – Ärzte warnen vor einer überraschenden Entwicklung.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Börse Global",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEt0Sl9iVm5Yd0NUS08zaGNwM2QxX2g0cm96T2lqdUkweks2SzhkUnFINnpUaTlOcnBfMDNWdFNWZGxMMWxpV195bGxMYkFKdFdpdTB4d0k0LW5hRXdCUUhZc3F5TGZQdWpZemlSZ2xCLXdqUlRNRXVjUEdORjRYZEk0Q3RLNlkwME5zbWVaZW5XUkYwMXVaVWpHaGRuZGNfaVE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXR4QzdFMGE3X0RzWmN1eXM4YlVuaU8yQVZCSmJ5bmQ5M25PbjZaLVZrX3F4bHp1VkQ4WFBzdWNRV2VxRjRGbk9iU05zaFhHdnVvQ3ozZk4zTEVkNHBnZVRXeGtKMVdyOW5nWjMyTkx5bzZfc25kZ3dpQjB5RGRmdkpwQ3FTeFhfenNSd2dVbFp4cWpKMzZoZjlHVGQ3bHlVRTJMaA?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Pankreatitis"
     },
     {
-      "id": "aeb1ccb3f35e",
-      "title": "Valneva Aktie: Die IXIARO-Mindestabnahme kann den Finanzierungsdruck senken - Börse Express",
-      "published": "2026-12-26T15:05:06+00:00",
-      "summary": "Valneva Aktie: Die IXIARO-Mindestabnahme kann den Finanzierungsdruck senken&nbsp;&nbsp;Börse Express",
+      "id": "af6dcf2e778e",
+      "title": "Depressionen unter Topathleten: Wo Sport hilft – und wo er zur Gefahr wird - Gießener Allgemeine",
+      "published": "2026-12-30T06:00:00+00:00",
+      "summary": "Depressionen unter Topathleten: Wo Sport hilft – und wo er zur Gefahr wird&nbsp;&nbsp;Gießener Allgemeine",
       "sources": [
         {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDd5VDVCdlJ1QVkyc2VvdTJlcWlaWWxYUVpKMUxhdGYxeW40OU5SYml3ZUVKZTRjcVVnQzZQYl9DSzJzd3o4aHhrR0hrbXVkN1FvMWx4bzEyV3ptMmczTkY4WnlhMjdIWS0wQkpyUzJlcFdSYjdTS1paY0oxbVBpMmVXOTBpaS1RenZwVFdxbkdlVkRNUFZIN21BMk1VR1RVSTBvYUxCdGdnRmZJUEVMbUxxVzllVElLeExvZm1DeW9EZWxy?oc=5"
+          "name": "Gießener Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmYtcFFBSVhwYnFTbHNtU0x2WmJpcnpYUEd2Sl84MVdKSktXcGNJVm5JRnlUbmktNktwa2tZWndtUnRjc2o3Tlc0Qzhmd1FUX2xNdG9fZjNQUHJlMWVlTEZOWF9QMnhpYkdMemhWMlZQMjN6b2hGb040cG1WQ1NRbUI4eUJvYm9DWjlNczdNRktNVGF5c2VWOWctTmYxMHVod0NaQkVHOUotdVA5WmN4VVdSYllldmJtOHRrZGxqcw?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Pfeiffersches Drüsenfieber"
     },
     {
-      "id": "a6cc652381d6",
-      "title": "Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten",
-      "published": "2026-12-25T14:00:00+00:00",
-      "summary": "Kommt 2027 eine Impfung gegen Borreliose?&nbsp;&nbsp;Oberösterreichische Nachrichten",
+      "id": "3e41c053b769",
+      "title": "Hiddenhauser rettet junger Frau das Leben: „Zwei Tage länger und ich wäre wohl gestorben“ - Mindener Tageblatt",
+      "published": "2026-12-26T11:00:00+00:00",
+      "summary": "Hiddenhauser rettet junger Frau das Leben: „Zwei Tage länger und ich wäre wohl gestorben“&nbsp;&nbsp;Mindener Tageblatt",
       "sources": [
         {
-          "name": "Oberösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5"
+          "name": "Mindener Tageblatt",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1RkVG02OWs4LWZ1Skkwd1ZDY3VUTFZWSmU0M1JrLWlkd25FcVNqTmJ4NFBpRkJHaldTbGFtY01nOWY1WjBWOFZWazhiaElQZ0xvc1h1WFhrT0JuUk8yWTZ0VUt0QU9SclllMkQ2MHRtWnU2UlRxbnU3cno3MGNFOEpuQ0JNMkVJZlRGTXQzQ2VIcGR2UG5iUkt5OXgtdndTN2JJVzRXVTJMSG16NF9xdGxBaUdOY3FRLTNQTWM0bWUxc0MxclBaNHhTOA?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Pfeiffersches Drüsenfieber"
+    },
+    {
+      "id": "98c23fd89a07",
+      "title": "Geheimnisse einer Seele im TV Programm: 30.12. - 01:00 - Arte - HÖRZU",
+      "published": "2026-12-28T23:37:27+00:00",
+      "summary": "Geheimnisse einer Seele im TV Programm: 30.12. - 01:00 - Arte&nbsp;&nbsp;HÖRZU",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGaHU1clA3QVY0M01mV2ROeDB1QjNCMUd5ODh5dzcwYXBkcGhsSDlHZmR2bXpkWEhFU1FyRno3Y1hBY3hiWWFaRDZiVGM5OXB2REpOeXZJc0J3ck5WNjJiRXNsM2FrcmNldkZncnJIeG5qWDZ3NGZIaTE3QzI?oc=5"
+        }
+      ],
+      "query": "Phobie"
+    },
+    {
+      "id": "1e472a455899",
+      "title": "Sicherheitsinspektor wider Wille oder die Angst vor der streikenden Türklinke - Schwäbische Post",
+      "published": "2026-12-28T04:00:00+00:00",
+      "summary": "Sicherheitsinspektor wider Wille oder die Angst vor der streikenden Türklinke&nbsp;&nbsp;Schwäbische Post",
+      "sources": [
+        {
+          "name": "Schwäbische Post",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWNfQUlJRE9XeG8yMWhlTV9kRmZyazlNYjhuLVVEMml5Uk1iTFJtWnpfZXB6VDZEeWRtYkZUZXJSTmxIclFRdzdRZFVnLVZ2eUoxUGNUeDJoSmdkZmYyejQ3VzU0aFo5Tm4wellFZm1sUlFKMVdtRmpkZVdJa25oRDU5VWQ4QzROOGN4bEs0TG56V0VDUW1BOGUzWXc4bWw2djhPMk9kckVLZ19WekpBQWxRZWV2c2YzcGJmLXFTWTJIU2s?oc=5"
+        }
+      ],
+      "query": "Phobie"
+    },
+    {
+      "id": "09f2fa009eae",
+      "title": "Geheimnisse einer Seele (Stummfilm): Mittwoch, 30.12., 01:00, ARTE - tele.at",
+      "published": "2026-12-26T05:09:04+00:00",
+      "summary": "Geheimnisse einer Seele (Stummfilm): Mittwoch, 30.12., 01:00, ARTE&nbsp;&nbsp;tele.at",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DOHktNEVZa3JuY05RbUNsa183bzJXRFlhdS16eG05THYzZzF4OVRWaGM2MVVKbHhYM2c3THBuTUR2dkJzUUtmUzlsd0EtbURyWnhodS1lSnhORUgxanJhS2pUUF9BT2laN2I1cTd1X0YxaWFGTHdpZldjVHY?oc=5"
+        }
+      ],
+      "query": "Phobie"
+    },
+    {
+      "id": "4db1669df1d9",
+      "title": "Zürcher (62): «Mein Schlafplatz befand sich in der Natur» - Nau.ch",
+      "published": "2026-12-25T18:00:05+00:00",
+      "summary": "Zürcher (62): «Mein Schlafplatz befand sich in der Natur»&nbsp;&nbsp;Nau.ch",
+      "sources": [
+        {
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUVRpcmN3Q0o4dWJwbGxzODJuMDN5TzhSaFkwSTVBVEhYcFdUek5TMjhfdmxKdl8tM0R0dzZRUkVzUjdTWV8yNW1WZFkyTWhTaVcxYXNOd0dPTGEzQVk4Ukc3MXJSRnBwT1BQSXFqamY4Wm9jVGR1c1F2U1EzcWJlajJIMkhVemE4OEdpZkFWMnpxZTdTZFo1TQ?oc=5"
+        }
+      ],
+      "query": "Phobie"
+    },
+    {
+      "id": "c9e957dbc865",
+      "title": "Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert - JOURNAL ONKOLOGIE",
+      "published": "2026-12-29T00:08:46+00:00",
+      "summary": "Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert&nbsp;&nbsp;JOURNAL ONKOLOGIE",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5"
+        }
+      ],
+      "query": "Plattenepithelkarzinom"
+    },
+    {
+      "id": "207ba26e15a7",
+      "title": "Warnzeichen für Peniskrebs durch kleine, anhaltende Läsionen. - Vietnam.vn",
+      "published": "2026-12-28T12:02:30+00:00",
+      "summary": "Warnzeichen für Peniskrebs durch kleine, anhaltende Läsionen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVm9zamc5UlJjUWwyWWhyWkF0RVVIM1FhU0E0THllcWxzb2FsZ3ZEZkhNVk04NmxWUlVuTXZvdWdHOG5KOVF6VHl0VWQxTnN1S0ZyYVhZWjJHQVE0cldhQXBTZTFRSnRyRkJudWJWZ1JtdUxKNUx4LWNvLXVmeXJvVDZIVks?oc=5"
+        }
+      ],
+      "query": "Plattenepithelkarzinom"
+    },
+    {
+      "id": "3442229ea3a1",
+      "title": "Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte. - Vietnam.vn",
+      "published": "2026-12-28T05:16:25+00:00",
+      "summary": "Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlg4YW53YkRhMG9hRzRBOGpsQWJ1T1ZpWExScXZHQWtObFBkRTkyU1ZiS1A1bUJlMkdxTDVkR0xybWdLOHdldFJSR2dCZFBBV2JnRzYzQmVfaTV3djNuRTFHVkZHelZRZVRtYUdfQVJfbEFMNDZMaGlhaTBBbkVaX2t5SXlLX1lsdlhTV0xBTkNTUm5scWxQaGRJWWhaeFNNcDdEdmVTb3NqNDdWVnR2cA?oc=5"
+        }
+      ],
+      "query": "Plattenepithelkarzinom"
+    },
+    {
+      "id": "2ab4a4cc0543",
+      "title": "Bernauer Punkrock League lässt Arena beben – 30 Jahre OXO 86 - Bernau LIVE",
+      "published": "2026-12-24T10:46:33+00:00",
+      "summary": "Bernauer Punkrock League lässt Arena beben – 30 Jahre OXO 86&nbsp;&nbsp;Bernau LIVE",
+      "sources": [
+        {
+          "name": "Bernau LIVE",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3BvUW1RWTV2b2ZZNHZDYThhU1lxWWpfRWpFYWp5LUZ0RTZvZFkxYkZsanNaaDIzQ0NQX3FwV3ZDR3VaS1JFTHo0VkVvQTNkemxrOE5QT2k0N1czbEpwOFZrTk80ZUNiQVljM2lxTGdMU0xEQmJZSTRRekQ5WkdGU0otM1ByMENtZ3lkeV9rNktFQm5X?oc=5"
+        }
+      ],
+      "query": "Platzangst"
+    },
+    {
+      "id": "e1828d893bb1",
+      "title": "Stromausfälle an Heiligabend treffen Haushalte im Großraum Kopenhagen - Nordisch.info",
+      "published": "2026-12-24T10:02:51+00:00",
+      "summary": "Stromausfälle an Heiligabend treffen Haushalte im Großraum Kopenhagen&nbsp;&nbsp;Nordisch.info",
+      "sources": [
+        {
+          "name": "Nordisch.info",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlNRM2x6OWZWajV0VmRUVUllNHFsUWJwSmhua0VLclR0bkRTX1Q1UW1zZ3VaSDZjdnRHcVFZUk9uYkx1NG53ajdRZEZjWjRrSHRWVldIUUl3bjJ3SUxfdk9KemVOWUFtMEttY0VVbXY0aFgzQlBDSUcweW9UdDY0TjVVZnBIalRFWkFYWXRZeGVrUzVJTXpUZ3lqMTNxdzVEUDRfWWlRZmNZMjA?oc=5"
+        }
+      ],
+      "query": "Platzangst"
+    },
+    {
+      "id": "50f85664f3f8",
+      "title": "PhenikaaMec betreut Risikoschwangerschaften nach Lasereingriffen, was zur Geburt gesunder Zwillinge führt. - Vietnam.vn",
+      "published": "2026-12-29T15:06:53+00:00",
+      "summary": "PhenikaaMec betreut Risikoschwangerschaften nach Lasereingriffen, was zur Geburt gesunder Zwillinge führt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXFoRDRPdGl3QVlUbFRXZlNfSDB6Qlh0anQtdV93cWVzTzFLMTk3NUFtcVM1cTBIVHhrblVjX0g4X2RDaXhZWHprWFJDdVNodHZvMDY5NXJueW56MG1mMnNXS003Y3NSZ0ZKc3VXdE9NN21RNVZMeC1oT3J4OWNDVFlqZzFyR3RtQ2g5UC1rUlpTTmpLSjZucy01QXJhdG1fX24ySm43VjZwb3dxdVNXTHJqM1l0ckRKYkE?oc=5"
+        }
+      ],
+      "query": "Präeklampsie"
+    },
+    {
+      "id": "f74dfb43553d",
+      "title": "Ein Weihnachtswunder namens Bastian - Kleine Zeitung",
+      "published": "2026-12-24T21:30:00+00:00",
+      "summary": "Ein Weihnachtswunder namens Bastian&nbsp;&nbsp;Kleine Zeitung",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc29xRjl1bkhKckhCUHFjd21MM2QzclQyc1lRMVo0cFNCNkJBTk96blk3bXZ5LVJmVGlMdnY0UDNfT0xEalNGRmYwWWhnV3NibHRMSGdQU0EtMDVPNzlISmk2QWpaOE9SZlBwNWdvQURzZ0pqRnN3TU1qRnhtaFBHRzJ1WDByODJK?oc=5"
+        }
+      ],
+      "query": "Präeklampsie"
+    },
+    {
+      "id": "990bae50fd1e",
+      "title": "DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie - MarketScreener Schweiz",
+      "published": "2026-12-24T18:00:00+00:00",
+      "summary": "DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie&nbsp;&nbsp;MarketScreener Schweiz",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUmFibDdZdEI3bDBjQ0xISm8ybFlCdWdCdkxaSXZLcE9QdG9OeTNwaGhzblFEMlZ3Uk9adDdFakw2bFh4eG5rZVZ5Wm1mcDhUV0FtYzB1YS1Vb2xxLXotcEYtYjk3ZGRIMFFjWlI5cld6NHVsS1cweS03TlZBNTZaMmhwc28ySFlaT0xSampDeXJ2U3RhNG0ydXFWZGxBSnc2VFZMWEk3X0IwMFp1NTBpT3dvR2NwblU1dUpPUkh3X19Dc0tlbExUNzVFdmVURWhrYlMwczhtbk9NQV9uZ0JfU0pWQXNTZ21FUC1USnk0MGZJVlFNdURHUnZRN3Y?oc=5"
+        }
+      ],
+      "query": "Präeklampsie"
+    },
+    {
+      "id": "b6b33dbfb681",
+      "title": "Studie in OÖ: Warum Kinder verhaltensauffällig werden - TV1 - Oberösterreich",
+      "published": "2026-12-27T14:42:42+00:00",
+      "summary": "Studie in OÖ: Warum Kinder verhaltensauffällig werden&nbsp;&nbsp;TV1 - Oberösterreich",
+      "sources": [
+        {
+          "name": "TV1 - Oberösterreich",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmRJMTF0OW1kT0drcGkzYVhqeWxxN2h3aVBqRWJYTi1wSzNHdjRKUXlub2Y0QW9vRFZodkZBY2l3aGR6SXZsMmZ1eGNzRzl6emg4MWZtSU8wa1hadXdDZ0lKSzBPRE5LOVFRcUlOS1ZjUFQwT1pPdHl1VElmZzZwX0JMOGZzRzM1R0xGVG1GR0NLWkFuRFFBbXRjNW82dTFIcjJHUVlRLUQ0QkFyRld3OG91SGpObUxiWE84cGpHX011ZmY1c28ydmxFQ29HVE1QSEdn?oc=5"
+        }
+      ],
+      "query": "Pseudokrupp"
+    },
+    {
+      "id": "68dac19e4f8d",
+      "title": "Warum Sie diese 3 österreichischen Wissenschafterinnen kennen sollten - Kurier",
+      "published": "2026-12-29T04:30:00+00:00",
+      "summary": "Warum Sie diese 3 österreichischen Wissenschafterinnen kennen sollten&nbsp;&nbsp;Kurier",
+      "sources": [
+        {
+          "name": "Kurier",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYVZBRFpzbHFhZi00VTd3dEMtR1dLLW5CYnpsODVWay1RWjJiVEdkSklrcHFyY0FMQzRuRDN1YzdMNW5RbzFHNUU4M01PRVkxT1lSdkxuNS1FSTZpTkdkWFlOZkU3Q0x0bzhHcWZ0LWFqMEtkQURRNGhNell0M1FUTlVIN29LMXV5ZWZ4bEpGbGNzOEU0dmdF?oc=5"
+        }
+      ],
+      "query": "Pulmonale Hypertonie"
+    },
+    {
+      "id": "3af6091c3176",
+      "title": "Wedbush startet Coverage für Alaunos Therapeutics mit „Outperform“ – PAH-Pipeline im Fokus - Investing.com Deutsch",
+      "published": "2026-12-28T12:04:00+00:00",
+      "summary": "Wedbush startet Coverage für Alaunos Therapeutics mit „Outperform“ – PAH-Pipeline im Fokus&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYW9CYmEtR2RlRUg2N2lxVEZtZXJnMXZ3UXNRekRrbWtWVEtqQVFRMVdOWXM0dEdrajdCY3FuQW02aUt3bGc2eXp4Z2hlSEw0RzE0c1NJYm43d3c3T3JNNFZXWDVjbDBRVTVBTnlkYnFNYTVVdDBaeXJBUFRCeXc0VTQ4dTkwRkFTWmJ3LWhzTkxtTjVtUWdjNDJoNWN2ZjRqeEJnYTcwdWRBUXVUTll0T0IwUFlIZ0h5M09uU3RwMkY5eVNsem4wcU9HMDFrbzFSNVUtNnpOOGt5UkhfMmc?oc=5"
+        }
+      ],
+      "query": "Pulmonale Hypertonie"
     }
   ]
 }
