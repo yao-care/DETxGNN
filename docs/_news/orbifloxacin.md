@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Orbifloxacin. 10 vorhergesagte Indikationen."
 permalink: /news/orbifloxacin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Orbifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Orbifloxacin?">
-<strong>Orbifloxacin</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Orbifloxacin</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orbifloxacin mit d
 <p><a href="{{ '/drugs/orbifloxacin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (17)
+
+### [Bei Patienten mit Herzinsuffizienz oder Myokardischämie sollten Brustschmerzen und Atemnot beobachtet werden, da diese den Verdacht auf einen kardiogenen Schock aufkommen lassen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmpKa2NyeEFzd3d5MDRIdDRjV2xSbVpiQmlwN2lvVHFXV05aQVBMTE80Z1ExLTVGSmJqZ3BwcTBRUV9PUkhVM01kNVo5bTFwdmVOZmFJRkF0eWw1S05mTnV0NGFWVW9CZmtWOVhlamdVenh1NjZiTUpLNEFqa1U1dlNQcFJYcGtrNWlEcjlLLURGdEt4ajdOVA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Herzinsuffizienz</span> <span class="news-indication-tag">Myokardischämie</span>
+
+<span class="news-basis">Bezug: “Herzinsuffizienz” → vorhergesagte Indikation „heart disease“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmpKa2NyeEFzd3d5MDRIdDRjV2xSbVpiQmlwN2lvVHFXV05aQVBMTE80Z1ExLTVGSmJqZ3BwcTBRUV9PUkhVM01kNVo5bTFwdmVOZmFJRkF0eWw1S05mTnV0NGFWVW9CZmtWOVhlamdVenh1NjZiTUpLNEFqa1U1dlNQcFJYcGtrNWlEcjlLLURGdEt4ajdOVA?oc=5)
+
+---
 
 ### [Häufigste Form der Herzschwäche lässt sich umkehren](https://news.google.com/rss/articles/CBMilgFBVV95cUxPclBzLUFjY19fUFR5NkszTmFjbVo1cWRSeUdXcEVxajBtSkV5SzEtb3ZqejdRMGhRMDVBbkM2Uk5aNEs5ZF9sc2hteUNXQ183RmIxX1U3Vlo3eXl0X0tQRklMOFV2ZkJOM0QyQVl4bHlkSkx5VGw1MTN5QXVXb3dLVkx2ckd6WVowZ0NLSlBVN21oNU92M0E?oc=5)
 

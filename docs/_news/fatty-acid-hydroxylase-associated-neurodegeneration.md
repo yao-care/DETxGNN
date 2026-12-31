@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration). 9 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration). 8 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/fatty-acid-hydroxylase-associated-neurodegeneration/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu FAHN (fatty acid hydroxylase-associated neurodegeneration)?">
-<strong>FAHN (fatty acid hydroxylase-associated neurodegeneration)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>FAHN (fatty acid hydroxylase-associated neurodegeneration)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „FAHN“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (8)
 
 ### [Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5)
 
@@ -93,14 +93,6 @@ Quelle: [TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVf
 2026-12-03
 
 Quelle: [HÖRZU](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5)
-
----
-
-### [Ein Advent voller Begegnungen: Weihnachtszauber mit Marcus Fahn | BR.de](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZWb0oxejhTQ3Q2d1Y5dV9zU3pxeEduampOd3Z1VkFGcHpaRGUyQ2h5eFpLalpZQ1dkSXdSUjE0WjBxaWlOYTcwS3BZV3JsYmlZbmJ0OVRuUXJNd1EtbFowZWljYjllS1ZpMHpFR2t2b2o3end0dHBtREdHWGVob2k0NVZMYnUyY0tZWWx4NFNVOVZ0TTc0TWdjdjZrVERQ?oc=5)
-
-2026-11-30
-
-Quelle: [BR](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnZWb0oxejhTQ3Q2d1Y5dV9zU3pxeEduampOd3Z1VkFGcHpaRGUyQ2h5eFpLalpZQ1dkSXdSUjE0WjBxaWlOYTcwS3BZV3JsYmlZbmJ0OVRuUXJNd1EtbFowZWljYjllS1ZpMHpFR2t2b2o3end0dHBtREdHWGVob2k0NVZMYnUyY0tZWWx4NFNVOVZ0TTc0TWdjdjZrVERQ?oc=5)
 
 ---
 

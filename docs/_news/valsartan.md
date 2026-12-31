@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Valsartan. 6 vorhergesagte Indikationen."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Valsartan?">
-<strong>Valsartan</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Valsartan</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Valsartan mit den 
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (21)
+## Verwandte Nachrichten (22)
+
+### [Bei Patienten mit Herzinsuffizienz oder Myokardischämie sollten Brustschmerzen und Atemnot beobachtet werden, da diese den Verdacht auf einen kardiogenen Schock aufkommen lassen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmpKa2NyeEFzd3d5MDRIdDRjV2xSbVpiQmlwN2lvVHFXV05aQVBMTE80Z1ExLTVGSmJqZ3BwcTBRUV9PUkhVM01kNVo5bTFwdmVOZmFJRkF0eWw1S05mTnV0NGFWVW9CZmtWOVhlamdVenh1NjZiTUpLNEFqa1U1dlNQcFJYcGtrNWlEcjlLLURGdEt4ajdOVA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Herzinsuffizienz</span> <span class="news-indication-tag">Myokardischämie</span>
+
+<span class="news-basis">Bezug: “Herzinsuffizienz” → vorhergesagte Indikation „chronic pulmonary heart disease“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmpKa2NyeEFzd3d5MDRIdDRjV2xSbVpiQmlwN2lvVHFXV05aQVBMTE80Z1ExLTVGSmJqZ3BwcTBRUV9PUkhVM01kNVo5bTFwdmVOZmFJRkF0eWw1S05mTnV0NGFWVW9CZmtWOVhlamdVenh1NjZiTUpLNEFqa1U1dlNQcFJYcGtrNWlEcjlLLURGdEt4ajdOVA?oc=5)
+
+---
 
 ### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
 

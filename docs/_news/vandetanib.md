@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanib. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Vandetanib
@@ -54,6 +54,16 @@ Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIw
 
 ---
 
+### [UBS bekräftigt Einstufung für Moderna trotz Verwirrung um Zeitplan für Nierenkrebs-Studie - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeGhOaXZfNEZxYlBISEdXVkdCOExobm9jdnp2RUM3V1J3UGdaLTZNejEtOFVwTEZZR0VSSnl2YXczNzJWa1JYTnNielJYMGlvdlRFZDBFb2MteXczWlVFeGpSY1dadlpBWWd0SW1rNU05SVJoNEV6MHlyUU1LX3pDei1UTkQwLXQxZnRYaVZzVEEyWk5mQWExRV8zRnczc0R3eWFfUkdMalZWX3RCX2k0VTZJZ1QtTC1KSDNOd1dlX204Z3c3Z1VBSDI2TkdETE5OVllOR1JDeGg2QWNqMGhoaQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Nierenkrebs</span>
+
+<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeGhOaXZfNEZxYlBISEdXVkdCOExobm9jdnp2RUM3V1J3UGdaLTZNejEtOFVwTEZZR0VSSnl2YXczNzJWa1JYTnNielJYMGlvdlRFZDBFb2MteXczWlVFeGpSY1dadlpBWWd0SW1rNU05SVJoNEV6MHlyUU1LX3pDei1UTkQwLXQxZnRYaVZzVEEyWk5mQWExRV8zRnczc0R3eWFfUkdMalZWX3RCX2k0VTZJZ1QtTC1KSDNOd1dlX204Z3c3Z1VBSDI2TkdETE5OVllOR1JDeGg2QWNqMGhoaQ?oc=5)
+
+---
+
 ### [Ist Pfizer (PFE) nach seinen jüngsten Maßnahmen im Bereich der Onkologie bereits voll bewertet? - Simply Wall St](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGh0MlQ3eUt4ZUVtSm5VOHNqRGlqSHdfaFp0Zi1GTE5VeFlpY0ZhcjNfbmZrb0pHbjBpUnNKMlpBQkd2bFJHcExiSXRQREVmYVdyZk8yYTQ3dTlidlB3c0JyNXF2QmZmdkdNbU43bnNvczNrc0MyN25XdXFCQ2VTT2xNdnFmeTRCSE51U2QyTktlc25ZcmxROTlTTmlZLUdBcTFXekp5aGdjYmNFUnFZSlg5aG5ZVjZIWFd6c3hnRVJYLU5PWG5pYWIwaEQ3d1c2ekJQZW4wZ9IB3AFBVV95cUxQR2hMZ3V4cVNXREpaa0xyT1VDWVh3dkpnLWFQejlIem5iN2hVWlVsdmtjR0JWRFN2NkZCaTNRWUxSdjFxZVNnc2FRMTJqcGgzQl9PUmYtWkd2Wl9UanRlME1WbGlrQjJ4bXJGQUxhajV5SVVaTzZ1MHRSQ1VEdUZvelF5NXZOU1ZnMzh6ZGVvazhacF93REFiM2NIejhWZUVpME5qOGlfUkdoVkIySldSanVpdXVCRzZldzRIV1JRUFJyQVBPSmxNTEU5a3NuSE1oa3VMOW1oaEFGLVBq?oc=5)
 
 2026-12-29 <span class="news-indication-tag">Onkologie</span>
@@ -81,6 +91,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxObVRFUD
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5)
+
+---
+
+### [Moderna Aktie: Merck nennt für Nierenkrebs 2028! - Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUVUdVZpeEQzX3FxdzJNWmRTcHgyRElQMk5ZX3p3dFp3NVNJSGZNMjlwa01DbmZ6WGdjc0JPWlRiUjRjcHhPT0xXSEhyZFhtNS1wQ2lyUmUxTUgzYldsazUzUTR0MFcxTkMtWEQ0WU5HM3FPRUVEQ3RNbTBXc2VhOVUtR05SaHhaR1dxS3pqMVVPRUVuRm43WUNza01rWTBl?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Nierenkrebs</span>
+
+<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUVUdVZpeEQzX3FxdzJNWmRTcHgyRElQMk5ZX3p3dFp3NVNJSGZNMjlwa01DbmZ6WGdjc0JPWlRiUjRjcHhPT0xXSEhyZFhtNS1wQ2lyUmUxTUgzYldsazUzUTR0MFcxTkMtWEQ0WU5HM3FPRUVEQ3RNbTBXc2VhOVUtR05SaHhaR1dxS3pqMVVPRUVuRm43WUNza01rWTBl?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV9
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5) · [News-Press NOW](https://news.google.com/rss/articles/CBMiywJBVV95cUxQa19BaUVkdmVWQzFzVHdTN1Nack1XclJPNU5iOW1iTzljRUlyRF9qVy1SaGRGeDdDdHM2eGdHWG5HQnljcmV2VDl1cU1veVJmc3FVS3F4MDhHVnloMXRwbzBtZnlZVDllTFhnSUw0MmlxYzVlT01JWnBmOHFpYm81bklZTEFnVUlXMDh3cGEtZFlNMlNEbERDYmNzbzFsWjN2d3UtRVZBZ0V4LVJkOTRhaUtYcHVzMmxoT2FuM19jM1pibm5Bc0NSRzlCNHF0cWlTN0tXUG1FUWJCbExQZjkzLUdscnFjUGo3TzF4ZlVhNDNMTlB6MlZZZmZreUJrT0c4VU5VRUlWNWJ5SFdIcEZET1BtLUE2MktCYndFY1NBa3kwdkl5cTBzR3JwaU9HR2tIX0UyMkU0SFNoSEQ1cnE5dzYwbHJmUnlocHlF?oc=5)
-
----
-
-### [Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
-
----
-
-### [Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5)
 
 ---
 

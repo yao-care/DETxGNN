@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigmine. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Rivastigmine
@@ -42,6 +42,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigmine mit d
 <span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
+
+---
+
+### [Wie Investoren auf die Markteinführung des Alzheimer-Impfstoffs von Biogen (BIIB) in den USA reagieren - Simply Wall St](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDJ1Zk5FVGg4b1U3V2hNX2plYzFWT3VCOF9GeE5JbVFqR0ZtZ2hSUGVpWnpKZkhjaWNvQ2o0dGw3UFRiU0N4XzhYUUVqdzlhM2tLelZIbXZYN2V5dzJBR3pYUDR3Mm50c0I3U3VHRGpHclg0LU5zVS1hQ3BWYVJxalo3N19nUlV6LWNtR2hWdTY5aXlMcmsycnJybGVFSm91dWl4N2tSQWhLMWh1bnFyem5GY0c2ZDZSNDRMb2UtZGt0c3hUX29BZ0xGT3hqYm1ZSWN4TUg3SUZBLTjSAeABQVVfeXFMTmlma1ljVWF2akV0OWVORjgxdlhzV2QyS0pmZVJIT2JfRW9vT1RFekdkTEo0akNnMmxWeHpvLVJ6cW43MjkxWnF3N3QyM25Rcm9NUW56NGdobUM3S3R4Sl9nS1A2bzNFbUlfMlQtQlU2QmcxVVROMHlkZnhwb084ejhZRFFGN0lGYkVoQWY2YmJLZkRiUmlhcWFSLUNENFg2WWZGMG5aVEJyaWdITGJoNGhTaWM4ZlVaMDRfbDVSNWVwcnJNeGFlZEVqY1pVUWlfMlhNNlFLVWpMM01VMUVUNFk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Alzheimer</span>
+
+<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
+
+Quelle: [Simply Wall St](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDJ1Zk5FVGg4b1U3V2hNX2plYzFWT3VCOF9GeE5JbVFqR0ZtZ2hSUGVpWnpKZkhjaWNvQ2o0dGw3UFRiU0N4XzhYUUVqdzlhM2tLelZIbXZYN2V5dzJBR3pYUDR3Mm50c0I3U3VHRGpHclg0LU5zVS1hQ3BWYVJxalo3N19nUlV6LWNtR2hWdTY5aXlMcmsycnJybGVFSm91dWl4N2tSQWhLMWh1bnFyem5GY0c2ZDZSNDRMb2UtZGt0c3hUX29BZ0xGT3hqYm1ZSWN4TUg3SUZBLTjSAeABQVVfeXFMTmlma1ljVWF2akV0OWVORjgxdlhzV2QyS0pmZVJIT2JfRW9vT1RFekdkTEo0akNnMmxWeHpvLVJ6cW43MjkxWnF3N3QyM25Rcm9NUW56NGdobUM3S3R4Sl9nS1A2bzNFbUlfMlQtQlU2QmcxVVROMHlkZnhwb084ejhZRFFGN0lGYkVoQWY2YmJLZkRiUmlhcWFSLUNENFg2WWZGMG5aVEJyaWdITGJoNGhTaWM4ZlVaMDRfbDVSNWVwcnJNeGFlZEVqY1pVUWlfMlhNNlFLVWpMM01VMUVUNFk?oc=5)
 
 ---
 
@@ -242,16 +252,6 @@ Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMipwFBV
 <span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
-
----
-
-### [Von Depression bis Demenz: Hirnerkrankungen kosten die Schweiz Milliarden](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">Demenz</span>
-
-<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
-
-Quelle: [Medinside](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3doVDlKV2tBNUlTSGZrMXEyeWtYZVR5bVQ1ampMN1VLSVJodmJCdVVsblBsWmhWUTdCWU5EVl81RnFZbHRnRURGeEdSMkVXWW9UaTlPUV9XU1ZxcU1Nc1lTWHpoUDRMQ0w5a1JMdHdfSWRjWE9qTXBudVFJWTB1R1Q2Q3hZWkx1NG1LMUtVYUJwMXQwenM2SHdwNF9pMmhUZDI5Y2VuUzVqNlk5WlE?oc=5)
 
 ---
 

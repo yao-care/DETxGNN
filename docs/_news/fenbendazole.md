@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Fenbendazole. 10 vorhergesagte Indikationen."
 permalink: /news/fenbendazole/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Fenbendazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fenbendazole?">
-<strong>Fenbendazole</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Fenbendazole</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fenbendazole mit d
 <p><a href="{{ '/drugs/fenbendazole/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (30)
+## Verwandte Nachrichten (29)
 
 ### [Blasenkrebs: Wenn nach der Operation Komplikationen folgen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdks0U1NLbFZIVFU4ZWZxRXdra3pHQ0dJTHhSMmdSbE9qZXVWR0QwejJCZXo2TklCWlctRTQzVGxLLTVfV1EyaEJ2d3NCTk9KbjhCOVlMMHRvQ3J2RVJwc1V3bVVUcFRhM2JVbDRMQ2xzQTB3VW8teUZYM1UxRE83cmIyTVBJM3VpZWo1TksxV0JOODJQQ25aUTFzQ1YyOXhBdERyd1Jwcm1rTFZoUGw1YjBndGdtZl9v?oc=5)
 
@@ -331,16 +331,6 @@ Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0wFBVV9
 <span class="news-basis">Bezug: “Blasenkrebs” → vorhergesagte Indikation „Harnblasenkarzinom (urinary bladder carcinoma)“ (L5)</span>
 
 Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZrNC1fSGRMWVhOaDNQSV9vSFlPaUxpLWROU1Q2anNQcFhkVWQ3emQtaWl2Nzc2dkMtQmgzZWowWDFzdzAwTUlSVUlSUGMtelVfS3U0dzBSdDBVZjUzank4MlRVc0FfdFRtTncwbTBLYnhGcTJqSVBMbnk4cE5ZS2Z0dkZaUFlGUnUxZG00R2lLTVFsZ0xGYktEWDc5QjUwb2VkRGwwX0xIc3NSVVlHYl9HazhMMmI2cHB6M1c2aUhHZw?oc=5)
-
----
-
-### [Tyra Biosciences präsentiert Phase-2-Daten zu Blasenkrebs auf SUO-Jahrestagung - Investing.com Deutsch](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbTN0cjdEWXlyOHFSczdpYVRETDRjakZVMVI4U1RwT0JyMDNEbDZZNlpQX0liTHZwai1qbEVtamgtR2xOLWE0WVJnUmpzNk56WVlTZGNpa0tzQ2ZwNDBsdGFBd3VDdkQzaG5USVk5Skpvc1NsMl82T3Z6eHJZRkNpMWZ5SnJ1S2xUUzlfTjljN0hva0FBb01aS2RkbDZiUHF5QzY2d2FjS1FJUkVNMEs1amk2aFgtM2VLY3JOeF85a2dTX29KZklYdmdzRQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Blasenkrebs</span>
-
-<span class="news-basis">Bezug: “Blasenkrebs” → vorhergesagte Indikation „Harnblasenkarzinom (urinary bladder carcinoma)“ (L5)</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbTN0cjdEWXlyOHFSczdpYVRETDRjakZVMVI4U1RwT0JyMDNEbDZZNlpQX0liTHZwai1qbEVtamgtR2xOLWE0WVJnUmpzNk56WVlTZGNpa0tzQ2ZwNDBsdGFBd3VDdkQzaG5USVk5Skpvc1NsMl82T3Z6eHJZRkNpMWZ5SnJ1S2xUUzlfTjljN0hva0FBb01aS2RkbDZiUHF5QzY2d2FjS1FJUkVNMEs1amk2aFgtM2VLY3JOeF85a2dTX29KZklYdmdzRQ?oc=5)
 
 ---
 

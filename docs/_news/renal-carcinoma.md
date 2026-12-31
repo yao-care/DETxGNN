@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Nierenkrebs (renal carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Nierenkrebs (renal carcinoma). 12 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Nierenkrebs (renal carcinoma). 14 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Nierenkrebs (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Nierenkrebs (renal carcinoma)?">
-<strong>Nierenkrebs (renal carcinoma)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Nierenkrebs (renal carcinoma)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Nierenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (14)
+
+### [UBS bekräftigt Einstufung für Moderna trotz Verwirrung um Zeitplan für Nierenkrebs-Studie - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeGhOaXZfNEZxYlBISEdXVkdCOExobm9jdnp2RUM3V1J3UGdaLTZNejEtOFVwTEZZR0VSSnl2YXczNzJWa1JYTnNielJYMGlvdlRFZDBFb2MteXczWlVFeGpSY1dadlpBWWd0SW1rNU05SVJoNEV6MHlyUU1LX3pDei1UTkQwLXQxZnRYaVZzVEEyWk5mQWExRV8zRnczc0R3eWFfUkdMalZWX3RCX2k0VTZJZ1QtTC1KSDNOd1dlX204Z3c3Z1VBSDI2TkdETE5OVllOR1JDeGg2QWNqMGhoaQ?oc=5)
+
+2026-12-30
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeGhOaXZfNEZxYlBISEdXVkdCOExobm9jdnp2RUM3V1J3UGdaLTZNejEtOFVwTEZZR0VSSnl2YXczNzJWa1JYTnNielJYMGlvdlRFZDBFb2MteXczWlVFeGpSY1dadlpBWWd0SW1rNU05SVJoNEV6MHlyUU1LX3pDei1UTkQwLXQxZnRYaVZzVEEyWk5mQWExRV8zRnczc0R3eWFfUkdMalZWX3RCX2k0VTZJZ1QtTC1KSDNOd1dlX204Z3c3Z1VBSDI2TkdETE5OVllOR1JDeGg2QWNqMGhoaQ?oc=5)
+
+---
+
+### [Moderna Aktie: Merck nennt für Nierenkrebs 2028! - Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUVUdVZpeEQzX3FxdzJNWmRTcHgyRElQMk5ZX3p3dFp3NVNJSGZNMjlwa01DbmZ6WGdjc0JPWlRiUjRjcHhPT0xXSEhyZFhtNS1wQ2lyUmUxTUgzYldsazUzUTR0MFcxTkMtWEQ0WU5HM3FPRUVEQ3RNbTBXc2VhOVUtR05SaHhaR1dxS3pqMVVPRUVuRm43WUNza01rWTBl?oc=5)
+
+2026-12-28
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUVUdVZpeEQzX3FxdzJNWmRTcHgyRElQMk5ZX3p3dFp3NVNJSGZNMjlwa01DbmZ6WGdjc0JPWlRiUjRjcHhPT0xXSEhyZFhtNS1wQ2lyUmUxTUgzYldsazUzUTR0MFcxTkMtWEQ0WU5HM3FPRUVEQ3RNbTBXc2VhOVUtR05SaHhaR1dxS3pqMVVPRUVuRm43WUNza01rWTBl?oc=5)
+
+---
 
 ### [Zuckerstrukturen auf Tumorzellen: Neue Einblicke für die Immuntherapie bei Nierenkrebs](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlpLb0VvWUVCSXpOSHlDT2ZXRU11WEpXYlF4ZEI4a19iWjNzUGgtTTRtaG9LLWRHZUtxUFFRUHh0ZVUtd2FUQ0dkUUQycjdxZ0g1NUhla2ptTlhVY2Fpb2J5alo1amY2Z1BLZV9waGt2TWY1QUJEdDc0WklzY3BPUnEyTzJCMEI0eHRZV2JsbjVSMVRRUXZWX0NDN1VJT1ZyeFY4RUt4NHd4bTNJdUVBWnotMVB5MWRRX3VYSk9sZ1h5SWYwTXNkVmttZU5LVTA1dGF6SzFNNXl3elJOUUE4eV9PUF9yQzBKTTFiTE5zSVpUUzI4Rmc?oc=5)
 

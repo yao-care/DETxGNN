@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Safinamide. 3 vorhergesagte Indikationen."
 permalink: /news/safinamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Safinamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Safinamide?">
-<strong>Safinamide</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Safinamide</strong> hat derzeit <strong>28 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,87 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Safinamide mit den
 <p><a href="{{ '/drugs/safinamide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (20)
+## Verwandte Nachrichten (28)
+
+### [Neuer Trainer der Blue Devils Weiden: Das ist Martin Jiraneks Plan für den Klassenerhalt](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnJEdGFqMW84TGpXYVFqcVdXNEVUY1lZcVdpRC1SWElKNGxTRlFGWnhyc0lWYlA1WmdNTXVjMEh3SFBoX1FjZ3k3SUhWNnZ3NXRvYkhxZl9hQ212Q19uWUxFOXVqVFRhQ09KbWxHbFQ1Z2llcHRFSTNkZERJbzQ3bGtrZzgyYnk5T0ZVbGtWWHBPVk12OGk3ZElFaWJ3QXNmMlJPemNCUHNJdjE0enMxbzR2X3ZUb2tFT2N0aFliSkJaXy1URHVRZFNRcw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [Onetz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnJEdGFqMW84TGpXYVFqcVdXNEVUY1lZcVdpRC1SWElKNGxTRlFGWnhyc0lWYlA1WmdNTXVjMEh3SFBoX1FjZ3k3SUhWNnZ3NXRvYkhxZl9hQ212Q19uWUxFOXVqVFRhQ09KbWxHbFQ1Z2llcHRFSTNkZERJbzQ3bGtrZzgyYnk5T0ZVbGtWWHBPVk12OGk3ZElFaWJ3QXNmMlJPemNCUHNJdjE0enMxbzR2X3ZUb2tFT2N0aFliSkJaXy1URHVRZFNRcw?oc=5)
+
+---
+
+### [GSV Moers holt zwei Torjäger: Der einfache Plan mit dem Klassenerhalt - FuPa ⚽️](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFIxMmJJQXRYWTZHaTJfWExoQzBrQ3A3RXNPZzRPRVB4VlNadi14enUwUmJPZnlvdERiVno2Q1d6bzUzeWNhQ08wempGNXhVYWRGbkdTNUw0WEJmbXdhYnNNMk4wd0JOT3hMUnI2Sm9FUTlGVk9WU21nME5HZ2ppZ1VDMmxEcktfa0xBbjVGX3VONXp3Yzc5Q2o0dGVwZWVzdGZJZGhn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [FuPa ⚽️](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFIxMmJJQXRYWTZHaTJfWExoQzBrQ3A3RXNPZzRPRVB4VlNadi14enUwUmJPZnlvdERiVno2Q1d6bzUzeWNhQ08wempGNXhVYWRGbkdTNUw0WEJmbXdhYnNNMk4wd0JOT3hMUnI2Sm9FUTlGVk9WU21nME5HZ2ppZ1VDMmxEcktfa0xBbjVGX3VONXp3Yzc5Q2o0dGVwZWVzdGZJZGhn?oc=5)
+
+---
+
+### [Vierschanzentournee: Sportschau-Experte Hannawald: "Deutsche Skispringer brauchen klaren Plan"](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc0ZkdUtPU3ZIdVB5dHdxd0F1YkpGMXZOQUQ2WkR6RTJlZm55OU41ZDRrcFZqQ0hHSjN5aGpvb2JiQUdHMVdVWEFVM3NLc3J1MFFhaWVLTlJTT3J1c29wbmN4d2hKTjBUNUxMYTlTLVhNMmF3VWhWa0pQem9Vd0VKcXFZUEtjR0lSS2J5YW01Z1BCVE5rUGE5VE4zNXBfRzRDeWZJeFpjc3FwVFVnTUpTWWt0ZjhpRmY4ejdBOF9LY2hRdVN2Mm5aVE5YRW0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [sportschau.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxPc0ZkdUtPU3ZIdVB5dHdxd0F1YkpGMXZOQUQ2WkR6RTJlZm55OU41ZDRrcFZqQ0hHSjN5aGpvb2JiQUdHMVdVWEFVM3NLc3J1MFFhaWVLTlJTT3J1c29wbmN4d2hKTjBUNUxMYTlTLVhNMmF3VWhWa0pQem9Vd0VKcXFZUEtjR0lSS2J5YW01Z1BCVE5rUGE5VE4zNXBfRzRDeWZJeFpjc3FwVFVnTUpTWWt0ZjhpRmY4ejdBOF9LY2hRdVN2Mm5aVE5YRW0?oc=5)
+
+---
+
+### [Meinung: Steph Curry und Davis bei den Warriors! Plan mit einem gefährlichen Haken - Sport Bild](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkFSQ2lmQTUwWWxTam1ZbTVwX2EyaDNMQnN1S0R2S0hvS3prV2hyaG9vMFJFWG5MSGZOdDA1amVvOWs3Zjg4QjFSMWc4emhSRnZLNmoyM1pvdE1SeWlwUkhKcHZ6QmhIRjZaaEI4dTVHcFNKWnR2T0pvczlkNkFSYTBpalQzdHg0aERXbGdkMVFSdTY5ek9IaVFMN2xGZXVKYy1TZUIzOTk3czlYVEFpMmVNVXlxVjIxZEREWEpBVEFzYTJsUm9sWmRiVFBRXzlRX2xzMDFha212VHludDZFV0IzTGQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [Sport Bild](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkFSQ2lmQTUwWWxTam1ZbTVwX2EyaDNMQnN1S0R2S0hvS3prV2hyaG9vMFJFWG5MSGZOdDA1amVvOWs3Zjg4QjFSMWc4emhSRnZLNmoyM1pvdE1SeWlwUkhKcHZ6QmhIRjZaaEI4dTVHcFNKWnR2T0pvczlkNkFSYTBpalQzdHg0aERXbGdkMVFSdTY5ek9IaVFMN2xGZXVKYy1TZUIzOTk3czlYVEFpMmVNVXlxVjIxZEREWEpBVEFzYTJsUm9sWmRiVFBRXzlRX2xzMDFha212VHludDZFV0IzTGQ?oc=5)
+
+---
+
+### [Last-Minute-Tipps zum Jahreswechsel: Noch keinen Plan für Silvester? Hier gibt es in Gardelegen freie Plätze](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOXZMd3VNOU5ObmpoUG5qS3ZUU1I0ZUZIQWxwMlBSR185WGp1NWtSZ1JEVFU1WmZrcFZkU0tRTzc5eGxyYmFWMWdLb0kwOENsOU1ReWhxeWZtOG5kSlZlYlJBcEFHaE12ZjY5djA4UUc5SGhqQmpQVkpYMFBFQ1R3QnhMZjlHbGhoU3NBYVUyQ2JJbG9rU1RZZllQZ2FHTDNpOGZLRVlXV1VlNGJvNnlaOVg1cU9nbmhJNHlSajV6SQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [Volksstimme](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOXZMd3VNOU5ObmpoUG5qS3ZUU1I0ZUZIQWxwMlBSR185WGp1NWtSZ1JEVFU1WmZrcFZkU0tRTzc5eGxyYmFWMWdLb0kwOENsOU1ReWhxeWZtOG5kSlZlYlJBcEFHaE12ZjY5djA4UUc5SGhqQmpQVkpYMFBFQ1R3QnhMZjlHbGhoU3NBYVUyQ2JJbG9rU1RZZllQZ2FHTDNpOGZLRVlXV1VlNGJvNnlaOVg1cU9nbmhJNHlSajV6SQ?oc=5)
+
+---
+
+### [Plan-B Net Zero stoppt Stromlieferung: Schätzungsweise 200.000 Kunden betroffen - upday News](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaExiYTZ3VHlGSzFkM1hmUGxGU3diLU81OEJsbm5LRldnTElVdHhBU0hUaEtwY29xcnB6cWVvZjNIaV9VV1N0U2NaQnZIOTZpRXdYOHg0QkFwemQxdkxmUHRnNGJQOEtHV0MxY3RLa2FIQ3lkRGUxZ2RBOUd4X2ZLN0pXZ0RlV3gtaDQ4T2hnSE53R3h1NXRqMEVUbU5EeTVhZFA5N3FqRUs4bDdWTE5aZWV0b29SQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [upday News](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaExiYTZ3VHlGSzFkM1hmUGxGU3diLU81OEJsbm5LRldnTElVdHhBU0hUaEtwY29xcnB6cWVvZjNIaV9VV1N0U2NaQnZIOTZpRXdYOHg0QkFwemQxdkxmUHRnNGJQOEtHV0MxY3RLa2FIQ3lkRGUxZ2RBOUd4X2ZLN0pXZ0RlV3gtaDQ4T2hnSE53R3h1NXRqMEVUbU5EeTVhZFA5N3FqRUs4bDdWTE5aZWV0b29SQQ?oc=5)
+
+---
+
+### [Eintracht: Gewiefter Transfer-Plan mit Theate? - Fussball Transfers](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHpCM2VLZXE4d3BOM2hJOE9zdE10MDFFRUdMTzd6RlBBSnY0bWFwd3JJLXRZdnozalJpWnVUWnQ1cWU1ZFZ2U3ZDOE44RGZZNzlyOWlTQlFDWnR5VFpjSlJ6clpBOUYxby1WbHpLTnZRNHc1eU1CbDhkb1hRY0haMWhTOTJTWTgtbnhVWXk0el96dWo0a1FrRkN0NGZMLUlf?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [Fussball Transfers](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHpCM2VLZXE4d3BOM2hJOE9zdE10MDFFRUdMTzd6RlBBSnY0bWFwd3JJLXRZdnozalJpWnVUWnQ1cWU1ZFZ2U3ZDOE44RGZZNzlyOWlTQlFDWnR5VFpjSlJ6clpBOUYxby1WbHpLTnZRNHc1eU1CbDhkb1hRY0haMWhTOTJTWTgtbnhVWXk0el96dWo0a1FrRkN0NGZMLUlf?oc=5)
+
+---
+
+### [Nach den Midterms: Dieser Plan gegen das Electoral College könnte 2028 die Präsidentschaftswahl verändern - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV09tTWFQYUNucmtKckNUSkRkT01NeGRyeXN5VnFHWkxhc1FoNkpmd2dzend0LW0ya0MzS25fTlVabElIRU9GMC13eXA4YV9DMHVIVlRLZEVkQXJ6elZnS1JRRUxzUjNjbTUxaDBXUjdwNHc2Q0tCSTBvNU13ZlduUnp1WXRENWZLcVdTRG1tcFRoVnlwYU03QmhBMlBKT1JleDgxLW4waXcybEViWEdnOXpxaw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxQV09tTWFQYUNucmtKckNUSkRkT01NeGRyeXN5VnFHWkxhc1FoNkpmd2dzend0LW0ya0MzS25fTlVabElIRU9GMC13eXA4YV9DMHVIVlRLZEVkQXJ6elZnS1JRRUxzUjNjbTUxaDBXUjdwNHc2Q0tCSTBvNU13ZlduUnp1WXRENWZLcVdTRG1tcFRoVnlwYU03QmhBMlBKT1JleDgxLW4waXcybEViWEdnOXpxaw?oc=5)
+
+---
 
 ### [ArcelorMittal Aktie: Familie Mittal verkauft nach Plan](https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWZLV2VkRHZIanJrTVNjN3FJRHQzdUk5QzhMZXNXNG9SUDJOeWNZLWlZN19QbWxnbUJtSXgzN2FwcHRiVlhpVHE4cDNVcGVZYktULWZaTlpSUHNJUUxaNHJKNVNVZUNQbVlqYmY4ZWNXdU5HSXBLVzJsbEZ5cW10b3VKNkt0SjBqUlpzcnpuOA?oc=5)
 
