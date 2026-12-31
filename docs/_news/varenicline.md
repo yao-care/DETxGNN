@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Varenicline. 10 vorhergesagte Indikationen."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Varenicline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Varenicline?">
-<strong>Varenicline</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Varenicline</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Varenicline mit de
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (21)
 
 ### [Schnell informiert: Migräne-Tablinen ohne Barbiturat - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnpqQ29WbF9fcUpsV0VDOUt5TnNMYjBxZ2ZYOU41b1Q3ZWUzM3dvOG5nSXJ5TDFkWnR0OUlYdjExQTQ4V3lFMUtPeEpzQk1RS0pJWVNzeVdlbE43V0djSkZ5bXIyb0F2MHdlSUpTN0JSVzloZ3l0U29PN0xLQ2w0dk9xaVJIY2N5Z01MMzdxVU96eFF4QWdYVXlOOHZpZmpVQTVoZnAyWDV3NGdFZFNweThxR3RON0RHNHBCcUNWU0E?oc=5)
 
@@ -251,16 +251,6 @@ Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3
 <span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
 Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRExIeDhENWkyWTk4dnp5WWE1U1pleEtfcXpuODE1ZHNMS2k0UjhNcHpXb2xiSVIxUEdWQ3VQUF9ldkhWWFJIWEt6TlZvY19pR3pmSUE4SktmOWdHWHhQNkRCQ3JackZFZnFKcWJZWXZGR1lXNm15bXRPa01iSkcyM1ZoSU5oamlQR0FqdEZLOTk3TnNGODNMU0RyenUwcU9yczhRaV9odks?oc=5)
-
----
-
-### [Absci auf der Evercore ISI HealthCONx: KI-Offensive trifft auf Härtetest bei Haarausfall - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Haarausfall</span>
-
-<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5)
 
 ---
 

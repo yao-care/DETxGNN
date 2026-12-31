@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Daunorubicin. 10 vorhergesagte Indikationen."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Daunorubicin
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Daunorubicin mit d
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Kurteshi: Die meisten Medikamente sind jetzt in der Onkologie vorhanden, im Laufe des Jahres gab es Engpässe](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [Nacionale](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5)
+
+---
 
 ### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
 
@@ -531,16 +541,6 @@ Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
 
 Quelle: [TAG24](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
-
----
-
-### [Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
-
-Quelle: [RiffReporter](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5)
 
 ---
 

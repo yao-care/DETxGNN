@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Fulvestrant. 10 vorhergesagte Indikationen."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Fulvestrant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fulvestrant?">
-<strong>Fulvestrant</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Fulvestrant</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fulvestrant mit de
 <p><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (7)
 
 ### [Eine Frau kauft Aknecreme im Friseursalon, woraufhin ihr Gesicht mit Akne übersät ist.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdDcmx4T3JQaThSU0pncnpTczJrZzJYY1hDeUNqUWFJT2xBRmExbDJJcnAzQnE1MmQ5OVZuVXRnX2h6ODRQTDRXZVRMa09Sajl3clM4MzI5TlVfT1BkQzU0NE5SbkppZldtT0E4SmhHWDFNZ1d2dWJnVy1YUnUzTTlRbHF1NlU?oc=5)
 
@@ -111,16 +111,6 @@ Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMingFBVV95cUxP
 <span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV-Infektion (HIV infectious disease)“ (L4)</span>
 
 Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
-
----
-
-### [Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Akne</span>
-
-<span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
-
-Quelle: [Heute](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
 
 ---
 

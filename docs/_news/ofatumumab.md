@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumab. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Ofatumumab
@@ -37,6 +37,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ofatumumab mit den
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Kurteshi: Die meisten Medikamente sind jetzt in der Onkologie vorhanden, im Laufe des Jahres gab es Engpässe](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Nacionale](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5)
+
+---
 
 ### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
 
@@ -525,16 +535,6 @@ Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV9
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5) · [News-Press NOW](https://news.google.com/rss/articles/CBMiywJBVV95cUxQa19BaUVkdmVWQzFzVHdTN1Nack1XclJPNU5iOW1iTzljRUlyRF9qVy1SaGRGeDdDdHM2eGdHWG5HQnljcmV2VDl1cU1veVJmc3FVS3F4MDhHVnloMXRwbzBtZnlZVDllTFhnSUw0MmlxYzVlT01JWnBmOHFpYm81bklZTEFnVUlXMDh3cGEtZFlNMlNEbERDYmNzbzFsWjN2d3UtRVZBZ0V4LVJkOTRhaUtYcHVzMmxoT2FuM19jM1pibm5Bc0NSRzlCNHF0cWlTN0tXUG1FUWJCbExQZjkzLUdscnFjUGo3TzF4ZlVhNDNMTlB6MlZZZmZreUJrT0c4VU5VRUlWNWJ5SFdIcEZET1BtLUE2MktCYndFY1NBa3kwdkl5cTBzR3JwaU9HR2tIX0UyMkU0SFNoSEQ1cnE5dzYwbHJmUnlocHlF?oc=5)
-
----
-
-### [Nicht allein mit Multipler Sklerose: Weihnachtsgrüße vom DMSG-Bundesverband - Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3hSX0IxdnZIejJzSEcwMllabGRqU3d0ZWV2V3NmOUVBbmJpMUVKOGJWVS1fVXVjdHhtaHpGcWJCZUI0dkJOTjZYT0RnODdGTTJ1ZWFEOFVGSHp5blB6LWl5bXFEVnZSeFlNcDlqSzY4cy1HMEt1LXdXeWtqS1NnQ19rRHVBYkZUZlFzMzY3NzIyWWNsWi1BOUVWUVZ6NlFTak9rVFY3M3hzLU1lc2dSak9pSVl0dw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Multiple Sklerose</span>
-
-<span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
-
-Quelle: [Deutsche Multiple Sklerose Gesellschaft](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3hSX0IxdnZIejJzSEcwMllabGRqU3d0ZWV2V3NmOUVBbmJpMUVKOGJWVS1fVXVjdHhtaHpGcWJCZUI0dkJOTjZYT0RnODdGTTJ1ZWFEOFVGSHp5blB6LWl5bXFEVnZSeFlNcDlqSzY4cy1HMEt1LXdXeWtqS1NnQ19rRHVBYkZUZlFzMzY3NzIyWWNsWi1BOUVWUVZ6NlFTak9rVFY3M3hzLU1lc2dSak9pSVl0dw?oc=5)
 
 ---
 

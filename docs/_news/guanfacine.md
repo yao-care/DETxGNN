@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Guanfacine. 7 vorhergesagte Indikationen."
 permalink: /news/guanfacine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Guanfacine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Guanfacine?">
-<strong>Guanfacine</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Guanfacine</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Guanfacine mit den
 <p><a href="{{ '/drugs/guanfacine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (8)
 
 ### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
 
@@ -118,16 +118,6 @@ Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza
 <span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „Restless-Legs-Syndrom (restless legs syndrome)“ (L5)</span>
 
 Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
-
----
-
-### [Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Restless Legs</span>
-
-<span class="news-basis">Bezug: “Restless Legs” → vorhergesagte Indikation „Restless-Legs-Syndrom (restless legs syndrome)“ (L5)</span>
-
-Quelle: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
 
 ---
 

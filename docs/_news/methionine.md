@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Methionine. 10 vorhergesagte Indikationen."
 permalink: /news/methionine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Methionine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methionine?">
-<strong>Methionine</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Methionine</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methionine mit den
 <p><a href="{{ '/drugs/methionine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (6)
 
 ### [Eine Frau kauft Aknecreme im Friseursalon, woraufhin ihr Gesicht mit Akne übersät ist.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdDcmx4T3JQaThSU0pncnpTczJrZzJYY1hDeUNqUWFJT2xBRmExbDJJcnAzQnE1MmQ5OVZuVXRnX2h6ODRQTDRXZVRMa09Sajl3clM4MzI5TlVfT1BkQzU0NE5SbkppZldtT0E4SmhHWDFNZ1d2dWJnVy1YUnUzTTlRbHF1NlU?oc=5)
 
@@ -101,16 +101,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOT
 <span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
 
 Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5)
-
----
-
-### [Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Akne</span>
-
-<span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
-
-Quelle: [Heute](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
 
 ---
 

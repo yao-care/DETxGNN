@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Orbifloxacin?">
-<strong>Orbifloxacin</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Orbifloxacin</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orbifloxacin mit d
 <ul>
 <li><strong>Evidenzniveau</strong>: L5</li>
 <li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 Herzschwäche</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 Herzkrankheit</span></li>
 <li>Laubry-Pezzi-Syndrom (Laubry-Pezzi syndrome)</li>
 <li>Pierre Robin syndrome associated with a chromosomal anomaly</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orbifloxacin mit d
 <p><a href="{{ '/drugs/orbifloxacin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (16)
 
 ### [Bei Patienten mit Herzinsuffizienz oder Myokardischämie sollten Brustschmerzen und Atemnot beobachtet werden, da diese den Verdacht auf einen kardiogenen Schock aufkommen lassen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmpKa2NyeEFzd3d5MDRIdDRjV2xSbVpiQmlwN2lvVHFXV05aQVBMTE80Z1ExLTVGSmJqZ3BwcTBRUV9PUkhVM01kNVo5bTFwdmVOZmFJRkF0eWw1S05mTnV0NGFWVW9CZmtWOVhlamdVenh1NjZiTUpLNEFqa1U1dlNQcFJYcGtrNWlEcjlLLURGdEt4ajdOVA?oc=5)
 
@@ -201,16 +201,6 @@ Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1
 <span class="news-basis">Bezug: “Herzkrankheit” → vorhergesagte Indikation „heart disease“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVzbnNoWnRFSWxRV2drUElVYlhJLUwxTW9DM2FjdG8ydElqYjJkaHgzRWNWNERtY1VOTGppNVZtLTB6dlNDeHI4ZjZGMTZ0ZUJaY2NVN2pyUHdYdktTaEs1REVKVTFGMmU5N1J5TlNkVkpOajZ3SnIyVTczbUVFdWF0c1BEX2xienVTd2daTlpxOTVDZlpVLS1FSEszMXVpc3c?oc=5)
-
----
-
-### [Herzschwäche: Vericiguat wirkt nur bei 44 Prozent der Patienten](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWpUZGZFREhiS190RVVlOFZ6RUNSS1JfTjMzZW9xRXdKRjhKalBYTnlOUG9sOWZubF9QeEs3OVpnLWRaQ3JjMzBENkRYOGo5S3JzU2RhWWlkR3J1UWJVUUZMWmFEcnd6M3JCX1MxbG0yTW13MVg0cU10RG1icDlNQkwzVDlRNmlqNlEyRjA2RURMenB6Tzk2TjRYY0t4VGtMcWtaTXE2QnhyOW55SzJqZG53?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Herzschwäche</span>
-
-<span class="news-basis">Bezug: “Herzschwäche” → vorhergesagte Indikation „heart disease“ (L5)</span>
-
-Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWpUZGZFREhiS190RVVlOFZ6RUNSS1JfTjMzZW9xRXdKRjhKalBYTnlOUG9sOWZubF9QeEs3OVpnLWRaQ3JjMzBENkRYOGo5S3JzU2RhWWlkR3J1UWJVUUZMWmFEcnd6M3JCX1MxbG0yTW13MVg0cU10RG1icDlNQkwzVDlRNmlqNlEyRjA2RURMenB6Tzk2TjRYY0t4VGtMcWtaTXE2QnhyOW55SzJqZG53?oc=5)
 
 ---
 

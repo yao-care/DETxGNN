@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Fidaxomicin. 9 vorhergesagte Indikationen."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Fidaxomicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fidaxomicin?">
-<strong>Fidaxomicin</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Fidaxomicin</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fidaxomicin mit de
 <ul>
 <li><strong>Evidenzniveau</strong>: L5</li>
 <li><strong>Vorhergesagte Indikationen (9)</strong>:<ul>
-<li>staphylococcal scalded skin syndrome</li>
+<li class="indication-matched">staphylococcal scalded skin syndrome<span class="indication-tag">📰 SSSS</span></li>
 <li>bullous impetigo</li>
 <li>inhalational botulism</li>
 <li>impetigo</li>
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fidaxomicin mit de
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Galileo - Geheime Codes im Flugverkehr: Was bedeutet "SSSS"?](https://news.google.com/rss/articles/CBMiggFBVV95cUxQSUJQUW1JeDRHVmtfQVNBaENCeUxNc0l3dFRhY2RkQ0cwelBFbTNjaEpmaVB3S3RaYUVaYWZZQW5WaFdDbDlZcW9TWFViZjIwZHhMMk9Zd3JnWGZaQWZyQWJMY2tBSC1JQ01CUW9SWHlqcGZjS0duRzk3aTYwYjAwdWdB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">SSSS</span>
+
+<span class="news-basis">Bezug: “SSSS” → vorhergesagte Indikation „staphylococcal scalded skin syndrome“ (L5)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMiggFBVV95cUxQSUJQUW1JeDRHVmtfQVNBaENCeUxNc0l3dFRhY2RkQ0cwelBFbTNjaEpmaVB3S3RaYUVaYWZZQW5WaFdDbDlZcW9TWFViZjIwZHhMMk9Zd3JnWGZaQWZyQWJMY2tBSC1JQ01CUW9SWHlqcGZjS0duRzk3aTYwYjAwdWdB?oc=5)
+
+---
 
 ### [Gerstenkorn Baumschule: Familieninterne Betriebsübergabe](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5)
 

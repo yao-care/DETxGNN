@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Haarausfall (alopecia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Haarausfall (alopecia). 10 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Haarausfall (alopecia). 9 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Haarausfall (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Haarausfall (alopecia)?">
-<strong>Haarausfall (alopecia)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Haarausfall (alopecia)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Haarausfall“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (9)
 
 ### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
 
@@ -103,14 +103,6 @@ Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3
 2026-12-02
 
 Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRExIeDhENWkyWTk4dnp5WWE1U1pleEtfcXpuODE1ZHNMS2k0UjhNcHpXb2xiSVIxUEdWQ3VQUF9ldkhWWFJIWEt6TlZvY19pR3pmSUE4SktmOWdHWHhQNkRCQ3JackZFZnFKcWJZWXZGR1lXNm15bXRPa01iSkcyM1ZoSU5oamlQR0FqdEZLOTk3TnNGODNMU0RyenUwcU9yczhRaV9odks?oc=5)
-
----
-
-### [Absci auf der Evercore ISI HealthCONx: KI-Offensive trifft auf Härtetest bei Haarausfall - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5)
-
-2026-12-01
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5)
 
 ---
 

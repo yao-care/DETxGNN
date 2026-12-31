@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Akne (acne)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Akne (acne). 7 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Akne (acne). 6 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/acne/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Akne (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Akne (acne)?">
-<strong>Akne (acne)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Akne (acne)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Akne“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (6)
 
 ### [Eine Frau kauft Aknecreme im Friseursalon, woraufhin ihr Gesicht mit Akne übersät ist.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdDcmx4T3JQaThSU0pncnpTczJrZzJYY1hDeUNqUWFJT2xBRmExbDJJcnAzQnE1MmQ5OVZuVXRnX2h6ODRQTDRXZVRMa09Sajl3clM4MzI5TlVfT1BkQzU0NE5SbkppZldtT0E4SmhHWDFNZ1d2dWJnVy1YUnUzTTlRbHF1NlU?oc=5)
 
@@ -83,14 +83,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOT
 2026-12-02
 
 Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5)
-
----
-
-### [Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
-
-2026-12-01
-
-Quelle: [Heute](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 29 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 27 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (29)
+## Verwandte Nachrichten (27)
 
 ### [Blasenkrebs: Wenn nach der Operation Komplikationen folgen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdks0U1NLbFZIVFU4ZWZxRXdra3pHQ0dJTHhSMmdSbE9qZXVWR0QwejJCZXo2TklCWlctRTQzVGxLLTVfV1EyaEJ2d3NCTk9KbjhCOVlMMHRvQ3J2RVJwc1V3bVVUcFRhM2JVbDRMQ2xzQTB3VW8teUZYM1UxRE83cmIyTVBJM3VpZWo1TksxV0JOODJQQ25aUTFzQ1YyOXhBdERyd1Jwcm1rTFZoUGw1YjBndGdtZl9v?oc=5)
 
@@ -245,22 +245,6 @@ Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bnJuW
 2026-12-01
 
 Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYXZaeVJjS0QyOXVJMWhiTmhXY2diUVhfYzlNZWFWOWw4dUVuX1BlS1laWjBEckRoX29hOW9wZWtsVERlaklFR3JEQXd3eGkxaWU3YjRnRG1DRVBPWDFOX2kzdWd6Q003RTRuV0w2NWJCTHVRWWFSZzQ3eFZybTY1TXYxYTk1WElmSXdLcHdRMkd4VTJhN2NpUzVDOElIUVRLWW15VS1KWVZfNXZlTUFSOC16MElwaWo0QnVKbWx5R1BDYjlKekR1dDI2cTlMVnJmb3FRV3BydmE1bUVlMXpfcXB3Um9HRWotanRWR1lyWUNPcmRoRVEtcw?oc=5)
-
----
-
-### [Relmada Therapeutics forciert Blasenkrebs-Pipeline – Finanzierung bis 2029 gesichert - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUNRVEhlLVEzMXpWZHNfMFkxVy1ReHYxaU9obm4tcHk1a1duR25hZzdfSVVjNDRMSUI2RVd6ekN0S0xIMFdXUWZMbzZ5bUdjZFg4T0lFY0ZvRnd5QUkzeE5IOGdhZGtlUjdER1h1VGRPSlowY1J2RjNwWHRJeERWNUhhOUZVdHdQd0xWRlRLOHJVdHhweTRDNGVLcFRaWExQazNEMTdTZDNTR1lrdkN3ZVZrZFRzMDhhb3FXM3htZ2FiYWxGd0d0VHdWOHVOZHBJNnhz?oc=5)
-
-2026-12-01
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUNRVEhlLVEzMXpWZHNfMFkxVy1ReHYxaU9obm4tcHk1a1duR25hZzdfSVVjNDRMSUI2RVd6ekN0S0xIMFdXUWZMbzZ5bUdjZFg4T0lFY0ZvRnd5QUkzeE5IOGdhZGtlUjdER1h1VGRPSlowY1J2RjNwWHRJeERWNUhhOUZVdHdQd0xWRlRLOHJVdHhweTRDNGVLcFRaWExQazNEMTdTZDNTR1lrdkN3ZVZrZFRzMDhhb3FXM3htZ2FiYWxGd0d0VHdWOHVOZHBJNnhz?oc=5)
-
----
-
-### [CG Oncology stellt Phase-3-Daten der PIVOT-006-Studie zu Blasenkrebs vor - Investing.com Deutsch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZrNC1fSGRMWVhOaDNQSV9vSFlPaUxpLWROU1Q2anNQcFhkVWQ3emQtaWl2Nzc2dkMtQmgzZWowWDFzdzAwTUlSVUlSUGMtelVfS3U0dzBSdDBVZjUzank4MlRVc0FfdFRtTncwbTBLYnhGcTJqSVBMbnk4cE5ZS2Z0dkZaUFlGUnUxZG00R2lLTVFsZ0xGYktEWDc5QjUwb2VkRGwwX0xIc3NSVVlHYl9HazhMMmI2cHB6M1c2aUhHZw?oc=5)
-
-2026-12-01
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWZrNC1fSGRMWVhOaDNQSV9vSFlPaUxpLWROU1Q2anNQcFhkVWQ3emQtaWl2Nzc2dkMtQmgzZWowWDFzdzAwTUlSVUlSUGMtelVfS3U0dzBSdDBVZjUzank4MlRVc0FfdFRtTncwbTBLYnhGcTJqSVBMbnk4cE5ZS2Z0dkZaUFlGUnUxZG00R2lLTVFsZ0xGYktEWDc5QjUwb2VkRGwwX0xIc3NSVVlHYl9HazhMMmI2cHB6M1c2aUhHZw?oc=5)
 
 ---
 

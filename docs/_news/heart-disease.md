@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Herzinsuffizienz (heart disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 17 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 16 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzinsuffizienz (heart disease)?">
-<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzinsuffizienz�
 </ul>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (16)
 
 ### [Bei Patienten mit Herzinsuffizienz oder Myokardischämie sollten Brustschmerzen und Atemnot beobachtet werden, da diese den Verdacht auf einen kardiogenen Schock aufkommen lassen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmpKa2NyeEFzd3d5MDRIdDRjV2xSbVpiQmlwN2lvVHFXV05aQVBMTE80Z1ExLTVGSmJqZ3BwcTBRUV9PUkhVM01kNVo5bTFwdmVOZmFJRkF0eWw1S05mTnV0NGFWVW9CZmtWOVhlamdVenh1NjZiTUpLNEFqa1U1dlNQcFJYcGtrNWlEcjlLLURGdEt4ajdOVA?oc=5)
 
@@ -158,14 +158,6 @@ Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1
 2026-12-02
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVzbnNoWnRFSWxRV2drUElVYlhJLUwxTW9DM2FjdG8ydElqYjJkaHgzRWNWNERtY1VOTGppNVZtLTB6dlNDeHI4ZjZGMTZ0ZUJaY2NVN2pyUHdYdktTaEs1REVKVTFGMmU5N1J5TlNkVkpOajZ3SnIyVTczbUVFdWF0c1BEX2xienVTd2daTlpxOTVDZlpVLS1FSEszMXVpc3c?oc=5)
-
----
-
-### [Herzschwäche: Vericiguat wirkt nur bei 44 Prozent der Patienten](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWpUZGZFREhiS190RVVlOFZ6RUNSS1JfTjMzZW9xRXdKRjhKalBYTnlOUG9sOWZubF9QeEs3OVpnLWRaQ3JjMzBENkRYOGo5S3JzU2RhWWlkR3J1UWJVUUZMWmFEcnd6M3JCX1MxbG0yTW13MVg0cU10RG1icDlNQkwzVDlRNmlqNlEyRjA2RURMenB6Tzk2TjRYY0t4VGtMcWtaTXE2QnhyOW55SzJqZG53?oc=5)
-
-2026-12-01
-
-Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWpUZGZFREhiS190RVVlOFZ6RUNSS1JfTjMzZW9xRXdKRjhKalBYTnlOUG9sOWZubF9QeEs3OVpnLWRaQ3JjMzBENkRYOGo5S3JzU2RhWWlkR3J1UWJVUUZMWmFEcnd6M3JCX1MxbG0yTW13MVg0cU10RG1icDlNQkwzVDlRNmlqNlEyRjA2RURMenB6Tzk2TjRYY0t4VGtMcWtaTXE2QnhyOW55SzJqZG53?oc=5)
 
 ---
 

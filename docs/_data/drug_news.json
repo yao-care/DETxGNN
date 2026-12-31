@@ -186,12 +186,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Nachrichten zu Atosiban",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 10
+      "count": 9
     }
   ],
   "/drugs/baricitinib/": [
@@ -244,12 +244,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/glaucoma/",
@@ -288,7 +288,7 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
@@ -303,7 +303,7 @@
     {
       "url": "/news/eye-disease/",
       "title": "Nachrichten zu Augenerkrankung (eye disease)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/buprenorphine/": [
@@ -759,12 +759,12 @@
     {
       "url": "/news/elbasvir/",
       "title": "Nachrichten zu Elbasvir",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -844,12 +844,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Nachrichten zu Entecavir",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -982,12 +982,12 @@
     {
       "url": "/news/fenbendazole/",
       "title": "Nachrichten zu Fenbendazole",
-      "count": 29
+      "count": 27
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)",
-      "count": 29
+      "count": 27
     }
   ],
   "/drugs/fentanyl/": [
@@ -1006,12 +1006,17 @@
     {
       "url": "/news/fidaxomicin/",
       "title": "Nachrichten zu Fidaxomicin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hordeolum/",
       "title": "Nachrichten zu Gerstenkorn (hordeolum)",
       "count": 2
+    },
+    {
+      "url": "/news/staphylococcal-scalded-skin-syndrome/",
+      "title": "Nachrichten zu SSSS (staphylococcal scalded skin syndrome)",
+      "count": 1
     }
   ],
   "/drugs/fremanezumab/": [
@@ -1030,12 +1035,12 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Nachrichten zu Fulvestrant",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1066,12 +1071,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1161,12 +1166,12 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Nachrichten zu Grazoprevir",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1193,12 +1198,12 @@
     {
       "url": "/news/guanfacine/",
       "title": "Nachrichten zu Guanfacine",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1391,12 +1396,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Nachrichten zu Ketoconazole",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/lacosamide/": [
@@ -1430,12 +1435,12 @@
     {
       "url": "/news/lamivudine/",
       "title": "Nachrichten zu Lamivudine",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/lanadelumab/": [
@@ -1478,12 +1483,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Nachrichten zu Ledipasvir",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1614,7 +1619,7 @@
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/cytomegalovirus-infection/",
@@ -1713,12 +1718,12 @@
     {
       "url": "/news/methionine/",
       "title": "Nachrichten zu Methionine",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/methotrexate/": [
@@ -1771,12 +1776,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Nachrichten zu Miconazole",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/midazolam/": [
@@ -1841,12 +1846,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nachrichten zu Nepafenac",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/eye-disease/",
       "title": "Nachrichten zu Augenerkrankung (eye disease)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/nitisinone/": [
@@ -1945,12 +1950,12 @@
     {
       "url": "/news/orbifloxacin/",
       "title": "Nachrichten zu Orbifloxacin",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nachrichten zu Herzinsuffizienz (heart disease)",
-      "count": 17
+      "count": 16
     }
   ],
   "/drugs/orlistat/": [
@@ -1969,12 +1974,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Nachrichten zu Oxybutynin",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/palbociclib/": [
@@ -2082,12 +2087,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2213,16 +2218,11 @@
     {
       "url": "/news/prucalopride/",
       "title": "Nachrichten zu Prucalopride",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    },
-    {
-      "url": "/news/primary-amyloidosis/",
-      "title": "Nachrichten zu AL-Amyloidose (primary amyloidosis)",
       "count": 1
     }
   ],
@@ -2341,12 +2341,12 @@
     {
       "url": "/news/risdiplam/",
       "title": "Nachrichten zu Risdiplam",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/risperidone/": [
@@ -2414,7 +2414,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/rotigotine/": [
@@ -2436,7 +2436,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/safinamide/": [
@@ -2535,12 +2535,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Nachrichten zu Sofosbuvir",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2748,12 +2748,12 @@
     {
       "url": "/news/tocofersolan/",
       "title": "Nachrichten zu Tocofersolan",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/tolcapone/": [
@@ -2845,7 +2845,7 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/insomnia/",
@@ -2855,7 +2855,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/tyrosine/": [
@@ -2913,12 +2913,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nachrichten zu Herzinsuffizienz (heart disease)",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/hypertension/",
@@ -2947,7 +2947,7 @@
     {
       "url": "/news/varenicline/",
       "title": "Nachrichten zu Varenicline",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2957,7 +2957,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2969,12 +2969,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -3047,12 +3047,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
