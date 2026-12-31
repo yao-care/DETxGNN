@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rotigotine. 10 vorhergesagte Indikationen."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Rotigotine
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotine mit den
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+---
 
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
@@ -531,16 +541,6 @@ Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ
 <span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5)
-
----
-
-### [Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5)
-
-2026-12-06 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
-
-<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → ursprüngliche Indikation</span>
-
-Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5)
 
 ---
 

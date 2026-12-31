@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bupropion. 10 vorhergesagte Indikationen."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Bupropion
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bupropion mit den 
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+---
 
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
@@ -531,16 +541,6 @@ Quelle: [WAZ](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlS
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [NDR.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
-
----
-
-### [ADHS-Nachteilsausgleich bringt Kindern laut Studie nichts - Schweiz heute](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [Schweiz heute](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5)
 
 ---
 

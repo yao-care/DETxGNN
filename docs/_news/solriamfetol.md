@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Solriamfetol. 10 vorhergesagte Indikationen."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Solriamfetol
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Solriamfetol mit d
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
+
+Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+---
 
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
@@ -531,16 +541,6 @@ Quelle: [Oberpfalzecho](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0d
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
 
 Quelle: [Gelbe Liste](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3BFVGRvQWI3WGlRZGNSVzEyeXNaSG1JZXp1dm5IOXNCcmxaX1lGU05ZaGp3bExtVEE3TF9fY0doNzJPTElmTVV0ZGFMeFNCaXZ1WU1OblNwMGsyaUt1bWdvemliNXVPSzJXLWliUlRfaTR0SzNRLVY5LTFpcHFzbjhkV1FxNDRFTkc3RGg5am1ISHFrWUVSTk5XT3o?oc=5)
-
----
-
-### [ADHS: Extrazeit und Pausen bringen Schulkindern nichts - Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L2)</span>
-
-Quelle: [Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5)
 
 ---
 

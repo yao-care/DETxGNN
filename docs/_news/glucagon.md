@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Glucagon. 1 vorhergesagte Indikationen."
 permalink: /news/glucagon/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Glucagon
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Glucagon?">
-<strong>Glucagon</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Glucagon</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Glucagon mit den n
 <p><a href="{{ '/drugs/glucagon/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (9)
 
 ### [Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
 
@@ -122,16 +122,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0
 <span class="news-basis">Bezug: “Reizdarm” → vorhergesagte Indikation „Reizdarmsyndrom (irritable bowel syndrome)“ (L5)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5)
-
----
-
-### [Antibiotikaeinsatz in der Kindheit mit Reizdarmsyndrom in Verbindung gebracht](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Reizdarmsyndrom</span>
-
-<span class="news-basis">Bezug: “Reizdarmsyndrom” → vorhergesagte Indikation „Reizdarmsyndrom (irritable bowel syndrome)“ (L5)</span>
-
-Quelle: [Kinderaerzte-im-Netz](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5)
 
 ---
 

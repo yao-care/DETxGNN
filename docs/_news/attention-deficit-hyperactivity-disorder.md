@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 50 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -36,6 +36,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+2026-12-30
+
+Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+---
 
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
@@ -426,14 +434,6 @@ Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlowRV
 2026-12-03
 
 Quelle: [Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVnJxdVhxckRoYzJOLVUzYjdFaVhteFVlT0RSanE1cVhpU0RKbk9ndzJRbEFYdWNZVjZLZUw5cy1WUHg2czQ0Xy0td3ZjQjdKa3lJUHdxNF9PSzJBYklWbg?oc=5)
-
----
-
-### [James Acaster über seine Diagnose von ADHS und Autismus](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR2ZBMklBSW1XVnFILWNtN0xYeHlEWVpkUk14MU8xQnJMbUs4ZlJ3VjZydjJzbHhDbXNZSzRaT2xxeFI3aEk0WGt6ME1DdkwzY1gwR1pRUFVXWFVCNEZZVzBGRTViOFEtX3B6a3Y4R2lNNHMwMHN5YWpXMThTdGtITFFGN053ZDREQzFfTzM3bEJ6dmtWVXNtaFBHT2VwSWJvdWVVYkJGOWlRbm9qNE5Lalp3ekZ0SGk5X0hqODg?oc=5)
-
-2026-12-03
-
-Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWRoR2ZBMklBSW1XVnFILWNtN0xYeHlEWVpkUk14MU8xQnJMbUs4ZlJ3VjZydjJzbHhDbXNZSzRaT2xxeFI3aEk0WGt6ME1DdkwzY1gwR1pRUFVXWFVCNEZZVzBGRTViOFEtX3B6a3Y4R2lNNHMwMHN5YWpXMThTdGtITFFGN053ZDREQzFfTzM3bEJ6dmtWVXNtaFBHT2VwSWJvdWVVYkJGOWlRbm9qNE5Lalp3ekZ0SGk5X0hqODg?oc=5)
 
 ---
 

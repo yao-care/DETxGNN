@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Linaclotide. 3 vorhergesagte Indikationen."
 permalink: /news/linaclotide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Linaclotide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Linaclotide?">
-<strong>Linaclotide</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Linaclotide</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Linaclotide mit de
 <p><a href="{{ '/drugs/linaclotide/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (12)
 
 ### [Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
 
@@ -154,16 +154,6 @@ Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLX
 <span class="news-basis">Bezug: “Reizdarm” → ursprüngliche Indikation</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5)
-
----
-
-### [Antibiotikaeinsatz in der Kindheit mit Reizdarmsyndrom in Verbindung gebracht](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Reizdarmsyndrom</span>
-
-<span class="news-basis">Bezug: “Reizdarmsyndrom” → ursprüngliche Indikation</span>
-
-Quelle: [Kinderaerzte-im-Netz](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dronedarone. 9 vorhergesagte Indikationen."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dronedarone?">
-<strong>Dronedarone</strong> hat derzeit <strong>43 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dronedarone</strong> hat derzeit <strong>42 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dronedarone mit de
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (43)
+## Verwandte Nachrichten (42)
 
 ### [Wissenschaftlicher Workshop „Das Land der blühenden Steine“ zur Diagnose und Behandlung von zerebrovaskulären Erkrankungen und Schlaganfall.](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaXdNSzB0bm85VkxTVGF6b05HWHdRR2dyajhPdmZjay1ObnRTX0I1aHVRVlAzbXNsbHpWQmp1clhXTjhtMzFEMGpxbTdXMTdxaEVnLTJoRU56bVdHZllfbXA5MjFHdVBocHAyNVU1VjF0dnNzVTY5aTVSdE1lVkpjRzFOUi1mblBoejRTYlZSNmo1S3B6ZjdjNkthZzhPNkFZT3hnQlBJSGljRkk5ejVYdnVn?oc=5)
 
@@ -460,16 +460,6 @@ Quelle: [Schwarzwälder Bote](https://news.google.com/rss/articles/CBMiwAFBVV95c
 <span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
 
 Quelle: [Il Mattino](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZV91OWVtMF9DZzE3TERKaXZJOGUtS1dLbHUtOC1Cb0tELU1LWmNoeFppYXh4RzJzcjl5YXVXbExPTkZNbnpWRkIyWjNueEtQcWFYaEdNZlQtcGItajJHbFQ4UnRVZmNPTDU4ancxS1BjZUVPZjVOTkxoY2dYUC02V2J2MTdJaVlMTGZ0WGlCcUhOVS01d0dIeWhfclNjckFPZ0ozNjJWX3I0ZGtaZWRNanBtU0FQUXVVVnAzWnQzWFZSbHZZeHZyS2pON3PSAdIBQVVfeXFMTnIzcGtITUstMFN0dFlXbDR1Vm9OSXlkbzlrMEFVNUVFQl9VVzUyTkg3b01OMnFOa25RbVB1Y3l5TWlpeUVvWkVLWjVKNUxDbU5kZjIydElpTUlKYnlnWFJjX1JqZzFfcTlZaXZyNV9LQ2R3NzVjbXh4T2FSNFFEZUZzbUZWTjQ3Q0tvTDR4aEtjLTZTVHB2bDBWU19oa2xmWWM5WkY0VG9DNTN1eDJ2NU1aUUxPV2pkMW13UGZRc0lzYlN0MXg4NndNMmZZUXBqYXJB?oc=5)
-
----
-
-### ["Schlaganfall im Auge" – sind Abnehmspritzen dafür verantwortlich? – Expertise](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDBJYzFtaFpfaEJ1b0h5a2JlTkhTNjh6b0JTOWszbnUzWXU4VC1LalRLemlROUxXbU5nTEx4dktrYkllTmY5VGcxS19vakVkNDdVWjZvZW4zVS01S2dUbnBKaWVxSmJ4c2g0Ny1fakVUc2luMEpFcmpFZllJMXdMaG5VaE9xUWhtUHNodmlCbTdGVm1NNDdXUUVKVDFKeEU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Schlaganfall</span>
-
-<span class="news-basis">Bezug: “Schlaganfall” → vorhergesagte Indikation „Schlaganfall (stroke disorder)“ (L4)</span>
-
-Quelle: [NewsFlix](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeDBJYzFtaFpfaEJ1b0h5a2JlTkhTNjh6b0JTOWszbnUzWXU4VC1LalRLemlROUxXbU5nTEx4dktrYkllTmY5VGcxS19vakVkNDdVWjZvZW4zVS01S2dUbnBKaWVxSmJ4c2g0Ny1fakVUc2luMEpFcmpFZllJMXdMaG5VaE9xUWhtUHNodmlCbTdGVm1NNDdXUUVKVDFKeEU?oc=5)
 
 ---
 
