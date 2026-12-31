@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 27 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenkrebs (urinary bladder carcinoma). 26 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/urinary-bladder-carcinoma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenkrebs (urinary bladder carcinoma)?">
-<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Blasenkrebs (urinary bladder carcinoma)</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (27)
+## Verwandte Nachrichten (26)
 
 ### [Blasenkrebs: Wenn nach der Operation Komplikationen folgen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdks0U1NLbFZIVFU4ZWZxRXdra3pHQ0dJTHhSMmdSbE9qZXVWR0QwejJCZXo2TklCWlctRTQzVGxLLTVfV1EyaEJ2d3NCTk9KbjhCOVlMMHRvQ3J2RVJwc1V3bVVUcFRhM2JVbDRMQ2xzQTB3VW8teUZYM1UxRE83cmIyTVBJM3VpZWo1TksxV0JOODJQQ25aUTFzQ1YyOXhBdERyd1Jwcm1rTFZoUGw1YjBndGdtZl9v?oc=5)
 
@@ -237,14 +237,6 @@ Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi7g
 2026-12-03
 
 Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTFB4bnJuWFRvbVhCdERjc29FYnVhQlZ2OXRpd2RkSjF0MmttYzN1QWRBMXBhdDFzODl0UWxKNWJ1N19saElZc1hYekJDRC1sWWZsYXBmZU9MWVNNUFJhWGdkem43a1VrZkVrODIyUndMZGpJcWtDLWRr?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFAtclNpNUY3QWxrQXhiekU1T09BWnlGMlp5SkVQNnRIUUVmdW1fR3FrenNPTERBWU5mQUxJQ1pWb3lLSi1YVWN1ZWRHYTNzdXlwaFVLTEVvRkJZVk5ZRXEwdFphRlQ2elFSbTZsUm9Tdm9PNkJtMzdpeQ?oc=5)
-
----
-
-### [UroGen Pharma Ltd. meldet eine zwölfmonatige Ansprechdauer in der Phase-3-UTOPIA-Studie mit UGN-103 bei rezidivierendem nicht-muskelinvasivem Blasenkrebs mit niedriggradigem, intermediärem Risiko - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYXZaeVJjS0QyOXVJMWhiTmhXY2diUVhfYzlNZWFWOWw4dUVuX1BlS1laWjBEckRoX29hOW9wZWtsVERlaklFR3JEQXd3eGkxaWU3YjRnRG1DRVBPWDFOX2kzdWd6Q003RTRuV0w2NWJCTHVRWWFSZzQ3eFZybTY1TXYxYTk1WElmSXdLcHdRMkd4VTJhN2NpUzVDOElIUVRLWW15VS1KWVZfNXZlTUFSOC16MElwaWo0QnVKbWx5R1BDYjlKekR1dDI2cTlMVnJmb3FRV3BydmE1bUVlMXpfcXB3Um9HRWotanRWR1lyWUNPcmRoRVEtcw?oc=5)
-
-2026-12-01
-
-Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYXZaeVJjS0QyOXVJMWhiTmhXY2diUVhfYzlNZWFWOWw4dUVuX1BlS1laWjBEckRoX29hOW9wZWtsVERlaklFR3JEQXd3eGkxaWU3YjRnRG1DRVBPWDFOX2kzdWd6Q003RTRuV0w2NWJCTHVRWWFSZzQ3eFZybTY1TXYxYTk1WElmSXdLcHdRMkd4VTJhN2NpUzVDOElIUVRLWW15VS1KWVZfNXZlTUFSOC16MElwaWo0QnVKbWx5R1BDYjlKekR1dDI2cTlMVnJmb3FRV3BydmE1bUVlMXpfcXB3Um9HRWotanRWR1lyWUNPcmRoRVEtcw?oc=5)
 
 ---
 

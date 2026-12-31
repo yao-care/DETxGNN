@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivaroxaban. 4 vorhergesagte Indikationen."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivaroxaban?">
-<strong>Rivaroxaban</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Rivaroxaban</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivaroxaban mit de
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (6)
 
 ### [Der Mann dachte, seine Gicht sei zurückgekehrt, und war schockiert, als er erfuhr, dass er an Leukämie erkrankt war.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VJTDRaanU5MmlpMXRQdnV6eGJtQWxob2xNUjZCUTBUeGN3RDBsRDhNSUJsdmN1eEdHby0yS2M2SHRxYlJwN0tHb1RYV01IUVVBcVI4UmswNmtwZ3dnM3lFTWVPaXJsRE9EZERTTmJrWDdSeEVjdklxQjFFS2FYcnJsLWE4X1A3SU9iMl9WaFFVWXF2eXBoOTFPYnJiY2s?oc=5)
 
@@ -95,16 +95,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1
 <span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMk16T0ZvQ1NYaC0xNWR6WDJtTUwwMWRTNUdTeG9nZmdlZ0VWRkx5ZFlGRHVPTXpfTGdBejBNUG5ZOXIyY01JNEVkSHYwa3h1WEZDX08yOXdqYXF2cVNqM0xDVWRkMHYxQWNYYjVBYzQ0VzMwN0ZfdnphVnZ1eFRBLW1nWEJFZTJ4Q21UeDdJVjQwUTA?oc=5)
-
----
-
-### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV-Infektion</span>
-
-<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV-Infektion (HIV infectious disease)“ (L5)</span>
-
-Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 
 ---
 

@@ -335,32 +335,15 @@
       "count": 6
     }
   ],
-  "/drugs/busulfan/": [
-    {
-      "url": "/news/busulfan/",
-      "title": "Nachrichten zu Busulfan",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    }
-  ],
   "/drugs/cabazitaxel/": [
     {
       "url": "/news/cabazitaxel/",
       "title": "Nachrichten zu Cabazitaxel",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/hyperthyroidism/",
       "title": "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -409,16 +392,11 @@
     {
       "url": "/news/ciclosporin/",
       "title": "Nachrichten zu Ciclosporin",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Nachrichten zu Bindehautentzündung (conjunctivitis)",
-      "count": 1
-    },
-    {
-      "url": "/news/brain-aneurysm/",
-      "title": "Nachrichten zu Hirnaneurysma (brain aneurysm)",
       "count": 1
     }
   ],
@@ -513,16 +491,11 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Nachrichten zu Cyclosporine",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Nachrichten zu Bindehautentzündung (conjunctivitis)",
-      "count": 1
-    },
-    {
-      "url": "/news/brain-aneurysm/",
-      "title": "Nachrichten zu Hirnaneurysma (brain aneurysm)",
       "count": 1
     }
   ],
@@ -548,18 +521,6 @@
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
       "count": 6
-    }
-  ],
-  "/drugs/darolutamide/": [
-    {
-      "url": "/news/darolutamide/",
-      "title": "Nachrichten zu Darolutamide",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
@@ -594,18 +555,6 @@
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
-    }
-  ],
-  "/drugs/deferasirox/": [
-    {
-      "url": "/news/deferasirox/",
-      "title": "Nachrichten zu Deferasirox",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
     }
   ],
   "/drugs/degarelix/": [
@@ -759,7 +708,7 @@
     {
       "url": "/news/elbasvir/",
       "title": "Nachrichten zu Elbasvir",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -774,23 +723,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    }
-  ],
-  "/drugs/eltrombopag/": [
-    {
-      "url": "/news/eltrombopag/",
-      "title": "Nachrichten zu Eltrombopag",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -844,7 +776,7 @@
     {
       "url": "/news/entecavir/",
       "title": "Nachrichten zu Entecavir",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -864,11 +796,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -982,12 +909,12 @@
     {
       "url": "/news/fenbendazole/",
       "title": "Nachrichten zu Fenbendazole",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Nachrichten zu Blasenkrebs (urinary bladder carcinoma)",
-      "count": 27
+      "count": 26
     }
   ],
   "/drugs/fentanyl/": [
@@ -1035,17 +962,12 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Nachrichten zu Fulvestrant",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
       "count": 6
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
     }
   ],
   "/drugs/galcanezumab/": [
@@ -1071,7 +993,7 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -1091,11 +1013,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -1166,7 +1083,7 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Nachrichten zu Grazoprevir",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -1186,11 +1103,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -1483,7 +1395,7 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Nachrichten zu Ledipasvir",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -1503,11 +1415,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -1592,16 +1499,11 @@
     {
       "url": "/news/lurbinectedin/",
       "title": "Nachrichten zu Lurbinectedin",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/cytomegalovirus-infection/",
       "title": "Nachrichten zu CMV-Infektion (cytomegalovirus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -2087,7 +1989,7 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -2102,11 +2004,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -2156,18 +2053,6 @@
       "count": 1
     }
   ],
-  "/drugs/pravastatin/": [
-    {
-      "url": "/news/pravastatin/",
-      "title": "Nachrichten zu Pravastatin",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    }
-  ],
   "/drugs/pregabalin/": [
     {
       "url": "/news/pregabalin/",
@@ -2212,18 +2097,6 @@
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
       "count": 8
-    }
-  ],
-  "/drugs/prucalopride/": [
-    {
-      "url": "/news/prucalopride/",
-      "title": "Nachrichten zu Prucalopride",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
     }
   ],
   "/drugs/pseudoephedrine/": [
@@ -2277,18 +2150,6 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
-    }
-  ],
-  "/drugs/remdesivir/": [
-    {
-      "url": "/news/remdesivir/",
-      "title": "Nachrichten zu Remdesivir",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
     }
   ],
   "/drugs/remimazolam/": [
@@ -2365,17 +2226,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Nachrichten zu Rivaroxaban",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
       "count": 6
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
     }
   ],
   "/drugs/rivastigmine/": [
@@ -2519,23 +2375,11 @@
       "count": 2
     }
   ],
-  "/drugs/simvastatin/": [
-    {
-      "url": "/news/simvastatin/",
-      "title": "Nachrichten zu Simvastatin",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    }
-  ],
   "/drugs/sofosbuvir/": [
     {
       "url": "/news/sofosbuvir/",
       "title": "Nachrichten zu Sofosbuvir",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -2555,11 +2399,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -2691,18 +2530,6 @@
       "count": 2
     }
   ],
-  "/drugs/tezacaftor/": [
-    {
-      "url": "/news/tezacaftor/",
-      "title": "Nachrichten zu Tezacaftor",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
-    }
-  ],
   "/drugs/threonine/": [
     {
       "url": "/news/threonine/",
@@ -2775,18 +2602,6 @@
     {
       "url": "/news/myelitis/",
       "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
-      "count": 1
-    }
-  ],
-  "/drugs/toremifene/": [
-    {
-      "url": "/news/toremifene/",
-      "title": "Nachrichten zu Toremifene",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -2969,7 +2784,7 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -2989,11 +2804,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -3047,7 +2857,7 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -3067,11 +2877,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
     }
   ],
@@ -3114,18 +2919,6 @@
       "url": "/news/preeclampsia/",
       "title": "Nachrichten zu Präeklampsie (preeclampsia)",
       "count": 2
-    }
-  ],
-  "/drugs/zidovudine/": [
-    {
-      "url": "/news/zidovudine/",
-      "title": "Nachrichten zu Zidovudine",
-      "count": 1
-    },
-    {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
-      "count": 1
     }
   ],
   "/drugs/zonisamide/": [

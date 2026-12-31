@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T15:44:30.408615+00:00",
-  "count": 560,
+  "generated": "2026-12-31T22:12:02.305077+00:00",
+  "count": 556,
   "news": [
     {
       "id": "1fb2ca351f2d",
@@ -117,231 +117,6 @@
               "slug": "venetoclax",
               "name": "Venetoclax",
               "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "873a39a13892",
-      "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse",
-      "published": "2026-12-29T09:18:26+00:00",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3ea883e7ba12",
-      "title": "Galileo - Geheime Codes im Flugverkehr: Was bedeutet \"SSSS\"?",
-      "published": "2026-12-28T19:01:43+00:00",
-      "sources": [
-        {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSUJQUW1JeDRHVmtfQVNBaENCeUxNc0l3dFRhY2RkQ0cwelBFbTNjaEpmaVB3S3RaYUVaYWZZQW5WaFdDbDlZcW9TWFViZjIwZHhMMk9Zd3JnWGZaQWZyQWJMY2tBSC1JQ01CUW9SWHlqcGZjS0duRzk3aTYwYjAwdWdB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "staphylococcal scalded skin syndrome",
-          "keyword": "SSSS",
-          "related_drugs": [
-            {
-              "slug": "fidaxomicin",
-              "name": "Fidaxomicin",
-              "url": "/drugs/fidaxomicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a81fdfc4c50d",
-      "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.",
-      "published": "2026-12-25T02:16:35+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "raynaud disease",
-          "keyword": "Raynaud-Syndrom",
-          "related_drugs": [
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "990bae50fd1e",
-      "title": "DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie - MarketScreener Schweiz",
-      "published": "2026-12-24T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Schweiz",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUmFibDdZdEI3bDBjQ0xISm8ybFlCdWdCdkxaSXZLcE9QdG9OeTNwaGhzblFEMlZ3Uk9adDdFakw2bFh4eG5rZVZ5Wm1mcDhUV0FtYzB1YS1Vb2xxLXotcEYtYjk3ZGRIMFFjWlI5cld6NHVsS1cweS03TlZBNTZaMmhwc28ySFlaT0xSampDeXJ2U3RhNG0ydXFWZGxBSnc2VFZMWEk3X0IwMFp1NTBpT3dvR2NwblU1dUpPUkh3X19Dc0tlbExUNzVFdmVURWhrYlMwczhtbk9NQV9uZ0JfU0pWQXNTZ21FUC1USnk0MGZJVlFNdURHUnZRN3Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "preeclampsia",
-          "keyword": "Präeklampsie",
-          "related_drugs": [
-            {
-              "slug": "ziconotide",
-              "name": "Ziconotide",
-              "url": "/drugs/ziconotide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9390980f057b",
-      "title": "«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten",
-      "published": "2026-12-30T17:11:56+00:00",
-      "sources": [
-        {
-          "name": "20 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -480,13 +255,13 @@
       ]
     },
     {
-      "id": "6c5b59af92f5",
-      "title": "Verordnungen in NRW: Ärzte verschreiben mehr als doppelt so viele ADHS-Medikamente - RP Online",
-      "published": "2026-12-28T14:28:00+00:00",
+      "id": "873a39a13892",
+      "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse",
+      "published": "2026-12-29T09:18:26+00:00",
       "sources": [
         {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5"
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5"
         }
       ],
       "keywords": [
@@ -724,6 +499,231 @@
               "slug": "meropenem",
               "name": "Meropenem",
               "url": "/drugs/meropenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ea883e7ba12",
+      "title": "Galileo - Geheime Codes im Flugverkehr: Was bedeutet \"SSSS\"?",
+      "published": "2026-12-28T19:01:43+00:00",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSUJQUW1JeDRHVmtfQVNBaENCeUxNc0l3dFRhY2RkQ0cwelBFbTNjaEpmaVB3S3RaYUVaYWZZQW5WaFdDbDlZcW9TWFViZjIwZHhMMk9Zd3JnWGZaQWZyQWJMY2tBSC1JQ01CUW9SWHlqcGZjS0duRzk3aTYwYjAwdWdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "staphylococcal scalded skin syndrome",
+          "keyword": "SSSS",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicin",
+              "name": "Fidaxomicin",
+              "url": "/drugs/fidaxomicin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a81fdfc4c50d",
+      "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.",
+      "published": "2026-12-25T02:16:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "raynaud disease",
+          "keyword": "Raynaud-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "990bae50fd1e",
+      "title": "DiaMedica Therapeutics Inc erhält Zulassung von Health Canada für Beginn der Phase-2-Studie mit DM199 bei Präeklampsie - MarketScreener Schweiz",
+      "published": "2026-12-24T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUmFibDdZdEI3bDBjQ0xISm8ybFlCdWdCdkxaSXZLcE9QdG9OeTNwaGhzblFEMlZ3Uk9adDdFakw2bFh4eG5rZVZ5Wm1mcDhUV0FtYzB1YS1Vb2xxLXotcEYtYjk3ZGRIMFFjWlI5cld6NHVsS1cweS03TlZBNTZaMmhwc28ySFlaT0xSampDeXJ2U3RhNG0ydXFWZGxBSnc2VFZMWEk3X0IwMFp1NTBpT3dvR2NwblU1dUpPUkh3X19Dc0tlbExUNzVFdmVURWhrYlMwczhtbk9NQV9uZ0JfU0pWQXNTZ21FUC1USnk0MGZJVlFNdURHUnZRN3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "preeclampsia",
+          "keyword": "Präeklampsie",
+          "related_drugs": [
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9390980f057b",
+      "title": "«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten",
+      "published": "2026-12-30T17:11:56+00:00",
+      "sources": [
+        {
+          "name": "20 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c5b59af92f5",
+      "title": "Verordnungen in NRW: Ärzte verschreiben mehr als doppelt so viele ADHS-Medikamente - RP Online",
+      "published": "2026-12-28T14:28:00+00:00",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -26623,36 +26623,6 @@
       ]
     },
     {
-      "id": "8462e72cc69c",
-      "title": "\"Das war völlig surreal\": Penélope Cruz drehte trotz Verdacht auf Hirnaneurysma weiter",
-      "published": "2026-12-01T21:03:05+00:00",
-      "sources": [
-        {
-          "name": "n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYi1xdzAxQlZRQ3lBczhKZ3lYRmRFSlRHRVFnNVZhY2M5REFISlJDZ0FkUlpNMFVQMWhWR3dncHNtMmhoR3VGZ0ZpeUxicHFybXZFTkJzYm15M1dHbkx4SWJZNUlxQXA5UFBFejkwYmpXWHljSHkwVFExVUo1QjI2QTFEcWRsamVaVjY2T1ZLeFR3eThQR0hOTWZSdC0zTzBtXzBJWg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "Hirnaneurysma",
-          "related_drugs": [
-            {
-              "slug": "ciclosporin",
-              "name": "Ciclosporin",
-              "url": "/drugs/ciclosporin/"
-            },
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "85bcd94d85d9",
       "title": "Weihnachtszauber mit Marcus Fahn",
       "published": "2026-12-07T03:22:42+00:00",
@@ -27036,126 +27006,6 @@
           "name": "multiple sclerosis",
           "keyword": "Multiple Sklerose",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ef71c670928d",
-      "title": "\"Glück im Unglück\": Ex-Bayern-Profi Manfred Bender an Krebs erkrankt",
-      "published": "2026-12-01T17:23:10+00:00",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGhRam03NkFXTXg2b1lkZk1fNlhtYi1vUjB6TS11XzZHSWpuQ0s0T2xmU0hwc05nX1BsRi1EeG5wTjE5YWZjY1RWSGoxTnViUl8zVW9KWG41RlNhanNndkdqR084TDFUVWxfb1QyeDBBVUloQzZ1S0VfbjU4SlRBN0FpVEh5R0hNX0JERGJTckJINTZRTW55QzNsaG0wSW81c2RCYksza3hucGRqMXAyVmoxU3RwWUdNQUsteVpHa0pXUDBFb1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
         }
       ]
     },
@@ -28400,141 +28250,6 @@
       ]
     },
     {
-      "id": "846913ddb285",
-      "title": "Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen",
-      "published": "2026-12-01T19:47:00+00:00",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hiv infectious disease",
-          "keyword": "HIV-Infektion",
-          "related_drugs": [
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            },
-            {
-              "slug": "cabazitaxel",
-              "name": "Cabazitaxel",
-              "url": "/drugs/cabazitaxel/"
-            },
-            {
-              "slug": "darolutamide",
-              "name": "Darolutamide",
-              "url": "/drugs/darolutamide/"
-            },
-            {
-              "slug": "deferasirox",
-              "name": "Deferasirox",
-              "url": "/drugs/deferasirox/"
-            },
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "eltrombopag",
-              "name": "Eltrombopag",
-              "url": "/drugs/eltrombopag/"
-            },
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "lurbinectedin",
-              "name": "Lurbinectedin",
-              "url": "/drugs/lurbinectedin/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "pravastatin",
-              "name": "Pravastatin",
-              "url": "/drugs/pravastatin/"
-            },
-            {
-              "slug": "prucalopride",
-              "name": "Prucalopride",
-              "url": "/drugs/prucalopride/"
-            },
-            {
-              "slug": "remdesivir",
-              "name": "Remdesivir",
-              "url": "/drugs/remdesivir/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            },
-            {
-              "slug": "simvastatin",
-              "name": "Simvastatin",
-              "url": "/drugs/simvastatin/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
-            },
-            {
-              "slug": "toremifene",
-              "name": "Toremifene",
-              "url": "/drugs/toremifene/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c67078ce6b1f",
       "title": "Nasolam© Nasenspray: Midazolam jetzt als nasales Fertigarzneimittel verfügbar",
       "published": "2026-12-04T09:57:02+00:00",
@@ -29479,31 +29194,6 @@
           "name": "alzheimer disease",
           "keyword": "Alzheimer",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "2634156b935a",
-      "title": "UroGen Pharma Ltd. meldet eine zwölfmonatige Ansprechdauer in der Phase-3-UTOPIA-Studie mit UGN-103 bei rezidivierendem nicht-muskelinvasivem Blasenkrebs mit niedriggradigem, intermediärem Risiko - MarketScreener Deutschland",
-      "published": "2026-12-01T15:50:53+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYXZaeVJjS0QyOXVJMWhiTmhXY2diUVhfYzlNZWFWOWw4dUVuX1BlS1laWjBEckRoX29hOW9wZWtsVERlaklFR3JEQXd3eGkxaWU3YjRnRG1DRVBPWDFOX2kzdWd6Q003RTRuV0w2NWJCTHVRWWFSZzQ3eFZybTY1TXYxYTk1WElmSXdLcHdRMkd4VTJhN2NpUzVDOElIUVRLWW15VS1KWVZfNXZlTUFSOC16MElwaWo0QnVKbWx5R1BDYjlKekR1dDI2cTlMVnJmb3FRV3BydmE1bUVlMXpfcXB3Um9HRWotanRWR1lyWUNPcmRoRVEtcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary bladder carcinoma",
-          "keyword": "Blasenkrebs",
-          "related_drugs": [
-            {
-              "slug": "fenbendazole",
-              "name": "Fenbendazole",
-              "url": "/drugs/fenbendazole/"
-            }
-          ]
         }
       ]
     }

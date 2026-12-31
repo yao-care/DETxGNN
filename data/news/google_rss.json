@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T15:42:44.282631+00:00",
+  "fetched_at": "2026-12-31T22:10:15.233890+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -7,7 +7,7 @@
       "id": "a8aff121ca75",
       "title": "Höhere Zuzahlungen für Arzneimittel ab morgen – SPD-Gesundheitspolitiker Pantazis: „Halten Zusatzbeitrag stabil“ - Deutschlandfunk",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdURCbWlqWFdiOTE0VWdncTFDZy1nNzA5QmdHaXFmTWdkMC0tOThBR2tOLWgxd3hsbDV0UXpwR2x3ZkFZMjFidVU5T2N0dy1yUjg5NFozVU1JMklCbjBhLVVMRmtqSTFRdTVwOUpXT1ZiNEN2V1dzcGJ0ak4tT3lKTDI3VUNqUm1fY2hjTWxLa1JLcUtmNXdMVjlLTzZ5Qjc2UXpJVmxvVVFaTk1ZXzBoeG9qS1IycDJBcThiVEx3Q1ZXRzVES19MamppSGR6d2VZcU5sa3JRaw?oc=5",
-      "published": "2026-12-31T14:24:03+00:00",
+      "published": "2026-12-31T20:41:15+00:00",
       "source": {
         "name": "Deutschlandfunk",
         "url": "https://www.deutschlandfunk.de"
@@ -44,26 +44,6 @@
       }
     },
     {
-      "id": "1fb2ca351f2d",
-      "title": "Kurteshi: Die meisten Medikamente sind jetzt in der Onkologie vorhanden, im Laufe des Jahres gab es Engpässe - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5",
-      "published": "2026-12-31T07:29:18+00:00",
-      "source": {
-        "name": "Nacionale",
-        "url": "https://www.nacionale.com"
-      }
-    },
-    {
-      "id": "b18a5da986ca",
-      "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Der Tagesspiegel",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzVoamNoOWdUa01NX1ZBbHdvSDgwSVg1aGN5dElibmo2aDZwcXhNMzBHeFZCWnI4LTMwWUcyQnJvajE3U20yczIwZzJkdVZGNUdTeHhkbC1LNzVKSENjT1M5WHlqMkhJNmFOMEE0UUVXWnhYRndGU1A1amxGLXhnMWpIVkg5X201UFBQUXBUNG1sWEMyRmNfVng5emNVZzBHZFZXYklUbTRSNzIxb2p0cjhuN1kzRWNKdm4wNURB?oc=5",
-      "published": "2026-12-31T03:04:39+00:00",
-      "source": {
-        "name": "Der Tagesspiegel",
-        "url": "https://www.tagesspiegel.de"
-      }
-    },
-    {
       "id": "1d1493194e61",
       "title": "Medikamente, Zahnersatz, Pflege: Was sich 2027 für Versicherte ändert - RND.de",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHdHTm51LUZpbUgxc1ZydjRwc1Z6Q2JUWTdTS201WnBLczVnSURZWHNfbmhSVkRkOURLZEpnR3pGbUVoWFlnSDQ5OWN4OEFQZ0NqSGd6STRrUDZTRWJad2tjb0lGUW5uUVo5czBSYWtjX3M5bUFWdFJJSWdITkNvNGlzdkROM3E1dVZxSEM0SVNsY2p1RnRpVWVqcmNLWWhVRmVSVFFZdWIxTjlkWDlVX0NRM2hBV0xaWm5IcjdqcGV3ZG9YZm5wYzln?oc=5",
@@ -71,6 +51,16 @@
       "source": {
         "name": "RND.de",
         "url": "https://www.rnd.de"
+      }
+    },
+    {
+      "id": "1fb2ca351f2d",
+      "title": "Kurteshi: Die meisten Medikamente sind jetzt in der Onkologie vorhanden, im Laufe des Jahres gab es Engpässe - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5",
+      "published": "2026-12-31T07:29:18+00:00",
+      "source": {
+        "name": "Nacionale",
+        "url": "https://www.nacionale.com"
       }
     },
     {
@@ -94,6 +84,16 @@
       }
     },
     {
+      "id": "b18a5da986ca",
+      "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Der Tagesspiegel",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzVoamNoOWdUa01NX1ZBbHdvSDgwSVg1aGN5dElibmo2aDZwcXhNMzBHeFZCWnI4LTMwWUcyQnJvajE3U20yczIwZzJkdVZGNUdTeHhkbC1LNzVKSENjT1M5WHlqMkhJNmFOMEE0UUVXWnhYRndGU1A1amxGLXhnMWpIVkg5X201UFBQUXBUNG1sWEMyRmNfVng5emNVZzBHZFZXYklUbTRSNzIxb2p0cjhuN1kzRWNKdm4wNURB?oc=5",
+      "published": "2026-12-31T03:04:39+00:00",
+      "source": {
+        "name": "Der Tagesspiegel",
+        "url": "https://www.tagesspiegel.de"
+      }
+    },
+    {
       "id": "16265d509562",
       "title": "45 Prozent Zuwachs bei pDL - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5dVlaX2lwNzR1WFg0cFRLeXAwRzd5Q21XQU9ScTJSS0Yzazd0RmNXQTdET0NNR2tzQ1hVXzlRMHQyTFhhSFpxR01XdkZ3ZF93UFM0Zl92blRpT2tyTF9qbXNsSDBMV0FyMldGcFptZmo0QnVFVjZWMGR0Y0MxUQ?oc=5",
@@ -101,16 +101,6 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
-      "id": "f905546f1dbb",
-      "title": "KI-Medikamente 2027: Die erste Zulassung ist umstritten - AktienCheck.de",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93YTBwaDlRSWFJSUNSbmFMa1BtWHlDSExYT3o0d1R4TVNla2NDY0UzZFNVVnBNdlRBam9DZlBFeExSVEJkR3Q2dEdXVldfYlNSVjZDek5sTEY3amRCMTBZY3VTS0laZjNS?oc=5",
-      "published": "2026-12-31T07:37:14+00:00",
-      "source": {
-        "name": "AktienCheck.de",
-        "url": "https://aktiencheck.de"
       }
     },
     {
@@ -124,13 +114,13 @@
       }
     },
     {
-      "id": "63d5bbcdb5e7",
-      "title": "Neue Sparvorgaben ab 1. Januar: Patienten droht längeres Warten auf neue Medikamente - Presseportal",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mY2VHdjJqVTJPUjFkUC1QeDhGRjRXaU1EclFIdHZlYkxEYkZHME1CTU1US1BjczhoOVItV0RsWVc2ZGttN0hQVmRPUmZUSWpTMVpXSjRpR2c?oc=5",
-      "published": "2026-12-29T14:00:21+00:00",
+      "id": "5262361463a3",
+      "title": "Kassen zahlen nicht mehr für Homöopathie: Was Patienten jetzt wissen müssen - Berliner Morgenpost",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEo2aU9Ueko1WnRMdUJ5aFBSUVQ2SzhYY2hfcnpENUx6UG1LTEVCUXBJM2ZVMVNKOW5EeWltNWFwMUZzbjRHbFpxbWFOdFVySFU0OTA0QW80dDZ6MlZTWW1MQXg0dU1nQlRfTWFDSXE3LUNmSXUycy1PdjFoYm04YXNlRU5nRW45WWhkcFRzRjZHdzdMMk1ob2V2RHR2MUdNWERJRG1teEZNck1qbFF6YjMzb253RVBQRTVhMU1EM0MzTlRVU2pVOQ?oc=5",
+      "published": "2026-12-29T14:22:02+00:00",
       "source": {
-        "name": "Presseportal",
-        "url": "https://www.presseportal.de"
+        "name": "Berliner Morgenpost",
+        "url": "https://www.morgenpost.de"
       }
     },
     {
@@ -184,23 +174,13 @@
       }
     },
     {
-      "id": "652ee9f27dba",
-      "title": "Schwangerschaft: Was zusätzliche Vitamine und Mineralstoffe bringen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3BOdGh6U2RLYXJuY2V4UzJMa0J1bkZNc2tmM2tIb2h4aVA3TTFkNzAtZy1PazFKWU5rMThkVlZSa0lIWGs1bW1vZFdBamJnc1k5ZHFwblRYQXNUUHA4STM5clk0UXN2OXNsRHNZbEFrY3M3RFRzSFJ0X0ktYmZMbnZON1YxNEpYazEwWThqLXI3YTJMTDRnZzN2M240RnFQeTE1ZGpn?oc=5",
-      "published": "2026-12-30T10:49:05+00:00",
+      "id": "d3af73966602",
+      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "5262361463a3",
-      "title": "Kassen zahlen nicht mehr für Homöopathie: Was Patienten jetzt wissen müssen - Berliner Morgenpost",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEo2aU9Ueko1WnRMdUJ5aFBSUVQ2SzhYY2hfcnpENUx6UG1LTEVCUXBJM2ZVMVNKOW5EeWltNWFwMUZzbjRHbFpxbWFOdFVySFU0OTA0QW80dDZ6MlZTWW1MQXg0dU1nQlRfTWFDSXE3LUNmSXUycy1PdjFoYm04YXNlRU5nRW45WWhkcFRzRjZHdzdMMk1ob2V2RHR2MUdNWERJRG1teEZNck1qbFF6YjMzb253RVBQRTVhMU1EM0MzTlRVU2pVOQ?oc=5",
-      "published": "2026-12-29T14:22:02+00:00",
-      "source": {
-        "name": "Berliner Morgenpost",
-        "url": "https://www.morgenpost.de"
       }
     },
     {
@@ -214,13 +194,13 @@
       }
     },
     {
-      "id": "d3af73966602",
-      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
-      "published": "2026-12-14T08:00:00+00:00",
+      "id": "f905546f1dbb",
+      "title": "KI-Medikamente 2027: Die erste Zulassung ist umstritten - AktienCheck.de",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93YTBwaDlRSWFJSUNSbmFMa1BtWHlDSExYT3o0d1R4TVNla2NDY0UzZFNVVnBNdlRBam9DZlBFeExSVEJkR3Q2dEdXVldfYlNSVjZDek5sTEY3amRCMTBZY3VTS0laZjNS?oc=5",
+      "published": "2026-12-31T07:37:14+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "AktienCheck.de",
+        "url": "https://aktiencheck.de"
       }
     },
     {
@@ -314,16 +294,6 @@
       }
     },
     {
-      "id": "f81b5357dab7",
-      "title": "Shopee und Tokopedia expandieren in Indonesien in die Bereiche Online-Arztberatung und Online-Apothekenverkauf. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGZ0YURxdVdpeHhnd0tKVTA3b1B4M19ZUTNZQlVDcWkySTIyLUU2Q28zZlNQOGQtQXhwellrY3VqbFJmQ2x3Q1c2VlZ3YTd6aW4yNGlTREdyUGpTRWU4VzJxTnNOakM2N0NWQm4zRkZhUEFoMklVSjlrdDhqX2gxaGJpSzJkaDlvYmxWaV9xdjQ2MHRDNk5nZU1vVEo0SjZEYVIwM0N2Ym1hQVRySjF0NW1FTQ?oc=5",
-      "published": "2026-12-31T14:24:18+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
       "id": "c17eefd70dd9",
       "title": "German Health Report 2026: Deutsche sehen sichere Arzneimittelversorgung als zentrale Zukunftsaufgabe - Sandoz",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW5Zc3F2X2VVd2t1U0xjWFdZOVY3X1d0YXI1cVN3VzV1dGxmVVZ4am9xenZyZjlqX2x0WE1MWUR6OWUweGNjQTlCMFFfNnNZZTJTSmpUcGpZaVNmR0Q5N2FoVnA2OEpaX2hOU3ktcW5lcXRRdUpDQUJXdEZMWk1ac1VWeU9UbmktZ3NTOHpiWHJWc19aaW1JT2s4WE9SM0UxZExBWmR0SFhmNG1KcHc3Q0J6b3o?oc=5",
@@ -374,6 +344,16 @@
       }
     },
     {
+      "id": "f81b5357dab7",
+      "title": "Shopee und Tokopedia expandieren in Indonesien in die Bereiche Online-Arztberatung und Online-Apothekenverkauf. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGZ0YURxdVdpeHhnd0tKVTA3b1B4M19ZUTNZQlVDcWkySTIyLUU2Q28zZlNQOGQtQXhwellrY3VqbFJmQ2x3Q1c2VlZ3YTd6aW4yNGlTREdyUGpTRWU4VzJxTnNOakM2N0NWQm4zRkZhUEFoMklVSjlrdDhqX2gxaGJpSzJkaDlvYmxWaV9xdjQ2MHRDNk5nZU1vVEo0SjZEYVIwM0N2Ym1hQVRySjF0NW1FTQ?oc=5",
+      "published": "2026-12-31T14:24:18+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
       "id": "20456fe5bcbc",
       "title": "AMNOG schnell erklärt - vfa. Die forschenden Pharma-Unternehmen",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNklFV2cxUklEaEtmT1R4dGkwT3Q4aEh3RGgtdjZQcHNBUXVHSzFhc29vYXpuRThFYWktOUNiM0JVeG5HZmhIdVBidzlIWUhCSDIyUW0ybkFJRU9JdFUxQ3VBQnhVTzltX19ORDFKZk14V1IyaUlNUTlOd2FNb0MybFFqaHZHU2VrbHFLSHZZNXNQcG01?oc=5",
@@ -401,16 +381,6 @@
       "source": {
         "name": "ADAC",
         "url": "https://www.adac.de"
-      }
-    },
-    {
-      "id": "8fd7057dfde7",
-      "title": "Teuer erkaufte Gesundheit: Wo Kassenpatienten ab Januar 2027 mehr zahlen - Nordsee-Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQklOUHJoUV9LdHdtalpHZ0l0c2d6aVk0cU00X1lrVS1UYUV5dHctZW4yZ1VxY0YtZUE0b0JUYk02dDF1VGdFVktFQ19UcUhYUndTYlZvOVhhMTVGSkkzdFRFZFFJc3BpSGVHMGc0aFZ1cDBLTkIycHl0Nnd3NmRKcmVKZ3VENDlwTUFRZTVoTk9ndTJzbzM3Nmh5dmZTaG83cEtES3Q0YVVzZ0tpM0xaOWdPUG91dkd1clF2c0xjdWpwRTd2SzlpOWxlQQ?oc=5",
-      "published": "2026-12-29T13:07:25+00:00",
-      "source": {
-        "name": "Nordsee-Zeitung",
-        "url": "https://www.nordsee-zeitung.de"
       }
     },
     {
@@ -804,16 +774,6 @@
       }
     },
     {
-      "id": "618351e249d1",
-      "title": "Haushaltspläne: Mehr Geld für Produktion kritischer Arzneimittel, keine Mittel für Gesundheit und Pflege - Deutsches Ärzteblatt",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNa19XTmtzLWdGTUNhcTkyNVVMZnhDVnlNVkxETGwwVDZ1X3dFVExwZEpDZU0wREhkUk91WEgwV0lJSXEwNTJydG1TbjVRV0FVRy1rUDhwYWtBeVdkYVJuSXo2SmhPUHJ1cWRZYWc3YW5pN21mc18wZUp4Y2FSZG53QnJQZk1RZ2FFeXBxN2VkUDRFYy16ZjgxQkNSc3ppZ1ZPWGdNdG9SanVveHNHc2ZUQU5qV2JDQXpINnVVd2x5eXplUnBDZjJCdGJLRk9QemRtaEpvYlNrTjM0anBWaDRDbHBYY1d2NUtZY1N2Zmx1SWU?oc=5",
-      "published": "2025-11-11T08:00:00+00:00",
-      "source": {
-        "name": "Deutsches Ärzteblatt",
-        "url": "https://www.aerzteblatt.de"
-      }
-    },
-    {
       "id": "694d77df4a76",
       "title": "Medikamente und Hitze: Für wen eine Beratung in der Apotheke wichtig ist - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUHhORjJULWVzYW5ZenJ1S1B3SzdBZTRHbzBwNmhBcmpNYkNoZFM5SUJRQXhhOUhCZFlMUDlTQ2JlQjZ3QXp6LXJMLUxyTGM0SVFhN3BhU2ZWMER4ejhmeGR1LVlyNEpiaGNaa0NucjlLMG5EYWpDRGVvYzg3QWh6OEhhRldwUU9NLUVHMmtITzVfYTc4WW9weQ?oc=5",
@@ -1001,6 +961,46 @@
       "source": {
         "name": "vfa. Die forschenden Pharma-Unternehmen",
         "url": "https://www.vfa.de"
+      }
+    },
+    {
+      "id": "f626825233d2",
+      "title": "Medikamenten-Lieferengpässe: Wo die Ursachen liegen und was Patienten tun können - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0xRSk5YQXRHbVdsaTVXdzc0UlFJS0lLNkMtOHhMUm5qX3kwQ0E2U3VORXY4NXllT2puSkYyWUFRaTF3Z2RLWDd0WXNsaGpMODg2c1h2cXYtdWtOdFdfRjc2R1hUV3NHTUNlZ0RNX3k0cjVlVnUwRUJ3VXhmbUVjQll3UVhtT3B5ZGhjc2QzckpYdTJzM25iMFYyeThnWmJaLXNMRUJzMzU0cXA3ZWtScmYwRjNjQjBM?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "566dd4d9d4e6",
+      "title": "Gesundheit: Medikamente mit Wechselwirkung? Vor diesen Fehlern schützt die ePA - Berliner Morgenpost",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQnJXQjdvZFhaOHdKUjFfTHRXcU9oTF9vc21mN2U2bmNqOXF3M2o3RWIxU2R1bkx5eGRIYWJIWnF5Ty1yM0pMcW1DcG5LR2JiYlRPdFBXbUdFYmhaeVh5enZDdmY2YWlFdkQtNjVRalZKdzV0alNFbGlLWmM1c1BpcTlXcC01blFGM0dMVV83ZlpQN19kVGx3WVVKNTlXS0t0R1U2dmY0R1MwdGNzOC12MUJzcEh2M2lWendsZFphd1JxanR6elNEalAwSlRBSlczTk5jLVpvYjVQN0kyaGd3Ug?oc=5",
+      "published": "2026-04-28T07:00:00+00:00",
+      "source": {
+        "name": "Berliner Morgenpost",
+        "url": "https://www.morgenpost.de"
+      }
+    },
+    {
+      "id": "a598e20130ca",
+      "title": "Long-COVID: Diese vier Medikamente können Ärzte jetzt verordnen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2thN0RySWEzc0xJQjEtOXFJVExqVi1YeWd3M2JheDFINmxZekJSM2Ntb3p5eXdCYjc4THFxLUF1V1NQVGNMWnBrQVc4R0YyVkxPNzdlUldDNndUcEJOeGNzYUNxTUplQ19MSm5mM0RmdnpVcjZrbTdJNHVONWJpX2MxblJraXYzOTNpZTF6cFE5OWpsZVVZS1RjbG82RHVIc0E?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "47afc2884d76",
+      "title": "Hitzewelle: Medikamente wie die Pille verlieren ihre Wirkung - geo.de",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlBGMHYwcEltMnpsU3BxSjY5LTdwcEVsQ2pSeDJNd3pwTS1OZ3JCWmpMYmVnaTg4R01KS2FGeWN3QmJwYzg2dEphb24yVlRKbnFKUGtlN2tMdkswbXRnQ1VqRUItTUtzaWhGNjgtNDE0YjlBTENHeG9acmFaRk84Q0hnamZXU2JRbkxLYmtnN1NWeVZjVFkxS09uRWFzVEI3WUtxbm5BbTdPLW1pcVdjYw?oc=5",
+      "published": "2026-06-19T07:00:00+00:00",
+      "source": {
+        "name": "geo.de",
+        "url": "https://www.geo.de"
       }
     }
   ]
