@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bimatoprost?">
-<strong>Bimatoprost</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bimatoprost</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprost mit de
 <li>Hypotrichosis simplex der Kopfhaut (hypotrichosis simplex of the scalp)</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 Haarausfall</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 Alopezie</span></li>
 <li>genetic alopecia</li>
 <li>Pulmonale arteriovenöse Malformation (pulmonary arteriovenous malformation (disease))</li>
 </ul></li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprost mit de
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (18)
 
 ### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
 
@@ -221,16 +221,6 @@ Quelle: [Bota Sot](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2dhM3dK
 <span class="news-basis">Bezug: “Alopezie” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
 Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5)
-
----
-
-### [Shampoo gegen Haarausfall: Die 5 besten Produkte - GRAZIA Deutschland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRExIeDhENWkyWTk4dnp5WWE1U1pleEtfcXpuODE1ZHNMS2k0UjhNcHpXb2xiSVIxUEdWQ3VQUF9ldkhWWFJIWEt6TlZvY19pR3pmSUE4SktmOWdHWHhQNkRCQ3JackZFZnFKcWJZWXZGR1lXNm15bXRPa01iSkcyM1ZoSU5oamlQR0FqdEZLOTk3TnNGODNMU0RyenUwcU9yczhRaV9odks?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Haarausfall</span>
-
-<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
-
-Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRExIeDhENWkyWTk4dnp5WWE1U1pleEtfcXpuODE1ZHNMS2k0UjhNcHpXb2xiSVIxUEdWQ3VQUF9ldkhWWFJIWEt6TlZvY19pR3pmSUE4SktmOWdHWHhQNkRCQ3JackZFZnFKcWJZWXZGR1lXNm15bXRPa01iSkcyM1ZoSU5oamlQR0FqdEZLOTk3TnNGODNMU0RyenUwcU9yczhRaV9odks?oc=5)
 
 ---
 

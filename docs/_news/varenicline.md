@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Varenicline?">
-<strong>Varenicline</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Varenicline</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Varenicline mit de
 <li>congenital hypotrichosis milia</li>
 <li>Hypotrichosis simplex der Kopfhaut (hypotrichosis simplex of the scalp)</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 Haarausfall</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 Alopezie</span></li>
 <li>Zulassung in Deutschland; zugelassene Indikation: Offenwinkelglaukom (open-angle glaucoma)</li>
 <li>Primäres hereditäres Glaukom (primary hereditary glaucoma)</li>
 <li>Kopfschmerzerkrankung (headache disorder)</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Varenicline mit de
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (21)
 
 ### [Rotwein gegen Lungenhochdruck: Nur ein Mythos oder mehr? - PTA IN LOVE](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVNXZ0JzbTlhZDAtMTJ6bHpzQXBJc2llejdhQ1JzZjJ3Tng2cU9XRlNmajNmTmtzaXJTbjhjYVB2djZuUXllMkhKaldDSUNTT3dxal8yenJVRW1jdjlwNjhxTmR2dEh5R2pYajBjQ2doamNyOEhHWGdKN05JQTNocGtHWGxscVFnSlE?oc=5)
 
@@ -251,16 +251,6 @@ Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMigwJBVV95
 <span class="news-basis">Bezug: “Alopezie” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
 Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5)
-
----
-
-### [Shampoo gegen Haarausfall: Die 5 besten Produkte - GRAZIA Deutschland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRExIeDhENWkyWTk4dnp5WWE1U1pleEtfcXpuODE1ZHNMS2k0UjhNcHpXb2xiSVIxUEdWQ3VQUF9ldkhWWFJIWEt6TlZvY19pR3pmSUE4SktmOWdHWHhQNkRCQ3JackZFZnFKcWJZWXZGR1lXNm15bXRPa01iSkcyM1ZoSU5oamlQR0FqdEZLOTk3TnNGODNMU0RyenUwcU9yczhRaV9odks?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Haarausfall</span>
-
-<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
-
-Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRExIeDhENWkyWTk4dnp5WWE1U1pleEtfcXpuODE1ZHNMS2k0UjhNcHpXb2xiSVIxUEdWQ3VQUF9ldkhWWFJIWEt6TlZvY19pR3pmSUE4SktmOWdHWHhQNkRCQ3JackZFZnFKcWJZWXZGR1lXNm15bXRPa01iSkcyM1ZoSU5oamlQR0FqdEZLOTk3TnNGODNMU0RyenUwcU9yczhRaV9odks?oc=5)
 
 ---
 

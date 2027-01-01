@@ -54,6 +54,16 @@ Quelle: [Nacionale](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlk
 
 ---
 
+### [Ein Mann bemerkte ungewöhnliche Symptome in seinem Genitalbereich und ließ sich untersuchen. Dabei wurde festgestellt, dass er an Krebs erkrankt war.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOY19jZDdRWXVNajVuNGZFczlfMzU0UnZvNUc5VHliZl9uTk1tVlREX1ZNNkZ6aWRpOE15UVI2SzB0SThwSTRhdU5zSGdUa2hBRXAxMG9jbmhOT3N1SFdBN1YtWkUtSzA5alkxa1pHMWJ3SHlKMk01OFIteFdERUlpSU1mZldrMFgtdm56aDhuNUEtczNLVmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOY19jZDdRWXVNajVuNGZFczlfMzU0UnZvNUc5VHliZl9uTk1tVlREX1ZNNkZ6aWRpOE15UVI2SzB0SThwSTRhdU5zSGdUa2hBRXAxMG9jbmhOT3N1SFdBN1YtWkUtSzA5alkxa1pHMWJ3SHlKMk01OFIteFdERUlpSU1mZldrMFgtdm56aDhuNUEtczNLVmc?oc=5)
+
+---
+
 ### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
@@ -531,16 +541,6 @@ Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSU
 <span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
 
 Quelle: [Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDJKS2hqNTdMSlhZY3FhTG1uLVNFOFZxMTVjYUFRNzkzTS1MYV9mV1NUV0tmQmU1YVV6WFBqbk5UUzBnS25VNUU5VTZQUUJXcE9LZTAyckY0M2lzcmV3bzhpNHBIYjl2ckIyQTJpVHlFRkRhUVFCcHJkRFlRQnRjSXVVYnVlSFBRR1FrZU5yTXU0ZVVZTmpPSzJSX2FibV9N?oc=5)
-
----
-
-### [Fortgeschrittenes SCAC: Chemoimmuntherapie verlängert Überleben - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUNWV1JFaVp6WnVudFlZeDRJUDZTZ21mcWJ0N3pheDhQaU9EMk1EX25LQ2ZQUWlrclRzTGh5dnhMUUlhbVExalVCRVR4T25YVDh6Zm9RSzV4YUlkOWlYTEhCVGc1Q2w2cHB2RlpmWHJLal8zQlJvbGxVQjJReHVMaXV6TFdZb0tYVkZoSjNQVGczQ2lKWmltRlZMMm9PN0dmcnlzZW1Jb284TDJmR2EtT3JFc2N5U2lPSUFLQ2ZsQTk?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUNWV1JFaVp6WnVudFlZeDRJUDZTZ21mcWJ0N3pheDhQaU9EMk1EX25LQ2ZQUWlrclRzTGh5dnhMUUlhbVExalVCRVR4T25YVDh6Zm9RSzV4YUlkOWlYTEhCVGc1Q2w2cHB2RlpmWHJLal8zQlJvbGxVQjJReHVMaXV6TFdZb0tYVkZoSjNQVGczQ2lKWmltRlZMMm9PN0dmcnlzZW1Jb284TDJmR2EtT3JFc2N5U2lPSUFLQ2ZsQTk?oc=5)
 
 ---
 

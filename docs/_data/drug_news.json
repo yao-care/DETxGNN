@@ -186,12 +186,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Nachrichten zu Atosiban",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 9
+      "count": 8
     }
   ],
   "/drugs/baricitinib/": [
@@ -239,12 +239,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/glaucoma/",
@@ -283,7 +283,7 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nachrichten zu Brodalumab",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/psoriasis/",
@@ -298,7 +298,7 @@
     {
       "url": "/news/eye-disease/",
       "title": "Nachrichten zu Augenerkrankung (eye disease)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/buprenorphine/": [
@@ -506,6 +506,18 @@
       "count": 50
     }
   ],
+  "/drugs/dalbavancin/": [
+    {
+      "url": "/news/dalbavancin/",
+      "title": "Nachrichten zu Dalbavancin",
+      "count": 1
+    },
+    {
+      "url": "/news/infectious-mononucleosis/",
+      "title": "Nachrichten zu Pfeiffersches Drüsenfieber (infectious mononucleosis)",
+      "count": 1
+    }
+  ],
   "/drugs/daptomycin/": [
     {
       "url": "/news/daptomycin/",
@@ -568,12 +580,12 @@
     {
       "url": "/news/desloratadine/",
       "title": "Nachrichten zu Desloratadine",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/diflunisal/": [
@@ -1591,12 +1603,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Nachrichten zu Meropenem",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/lyme-disease/",
       "title": "Nachrichten zu Borreliose (lyme disease)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/metformin/": [
@@ -1743,12 +1755,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nachrichten zu Nepafenac",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/eye-disease/",
       "title": "Nachrichten zu Augenerkrankung (eye disease)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/nitisinone/": [
@@ -1825,12 +1837,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Nachrichten zu Omalizumab",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/asthma/",
@@ -2081,7 +2093,7 @@
     {
       "url": "/news/prilocaine/",
       "title": "Nachrichten zu Prilocaine",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2091,19 +2103,19 @@
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/pseudoephedrine/": [
     {
       "url": "/news/pseudoephedrine/",
       "title": "Nachrichten zu Pseudoephedrine",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nachrichten zu Schnupfen (rhinitis)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/rasagiline/": [
@@ -2757,7 +2769,7 @@
     {
       "url": "/news/varenicline/",
       "title": "Nachrichten zu Varenicline",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2767,7 +2779,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",

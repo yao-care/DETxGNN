@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Prilocaine. 10 vorhergesagte Indikationen."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Prilocaine?">
-<strong>Prilocaine</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Prilocaine</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prilocaine mit den
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (18)
 
 ### [Eisvogel mit Schnupfen ...](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5)
 
@@ -221,16 +221,6 @@ Quelle: [weekend.at](https://news.google.com/rss/articles/CBMifkFVX3lxTE10N3RfU0
 <span class="news-basis">Bezug: “Schnupfen” → vorhergesagte Indikation „rhinitis“ (L5)</span>
 
 Quelle: [Kleine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxObnNnVE1XLW0xRWxpWmk2Tzc4UktsWTRabmhPaDhJWHRkZDJIX3p2b2Z2YXVDX0JyTXZ3Y3o2OWkzejBOSHRwWFBYaW13V0tlWGp6Ym5aWWVrU0wyNnN1amh6Ql94SmlwMk0zbHdpcW9Bb0p4RF9QaDBGSzEwYkxFUlBrUnIzRHJDTjM2MDJWN3FBOFFjWVhXR2N6RUN5dFNKaS1NZQ?oc=5)
-
----
-
-### [Talk: Richtige Nasenpflege bei Schnupfen - ORF ON](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3lWOFdVRVMtZklReWNGNmtFZ3luZm5YZ3RJX2V1VlVtM3NObTBZZFJDOWV3ZW5DYjgtUzBwV3pYWFotUmpsU1U0TDNBa0UtWkRibG1vYkl1cGljeHpxM0VwT0hINDhDVGdZSlM3eDgwTHBoOVltTnJqQ2NfUWEwNXBTS2h4YVlsNlFiQXFHR09lTmR1cEZlUXpudkIySEFtYUFHSHVn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Schnupfen</span>
-
-<span class="news-basis">Bezug: “Schnupfen” → vorhergesagte Indikation „rhinitis“ (L5)</span>
-
-Quelle: [ORF ON](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3lWOFdVRVMtZklReWNGNmtFZ3luZm5YZ3RJX2V1VlVtM3NObTBZZFJDOWV3ZW5DYjgtUzBwV3pYWFotUmpsU1U0TDNBa0UtWkRibG1vYkl1cGljeHpxM0VwT0hINDhDVGdZSlM3eDgwTHBoOVltTnJqQ2NfUWEwNXBTS2h4YVlsNlFiQXFHR09lTmR1cEZlUXpudkIySEFtYUFHSHVn?oc=5)
 
 ---
 

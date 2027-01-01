@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schnupfen (rhinitis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schnupfen (rhinitis). 8 Beiträge, 5 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schnupfen (rhinitis). 7 Beiträge, 5 verwandte Arzneimittel."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Schnupfen (rhinitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schnupfen (rhinitis)?">
-<strong>Schnupfen (rhinitis)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
+<strong>Schnupfen (rhinitis)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schnupfen“ und 
 </ul>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (7)
 
 ### [Eisvogel mit Schnupfen ...](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbThKVVZuOVVBVU5zRWN3bDE0cjdadG1td2lRMEhaclF3alBfaDFWSF9VX0RXNWUtNW9OWG9ZOUhtM2xtOFRDQlZmdUxHMWE5QXk3LXB2ZWR4QlBuX01ZU0lMVTVhSGFyUDYxV0JoSnBMRGJUNjlrUGlHVmF1M1JjbTNn?oc=5)
 
@@ -95,14 +95,6 @@ Quelle: [weekend.at](https://news.google.com/rss/articles/CBMifkFVX3lxTE10N3RfU0
 2026-12-03
 
 Quelle: [Kleine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxObnNnVE1XLW0xRWxpWmk2Tzc4UktsWTRabmhPaDhJWHRkZDJIX3p2b2Z2YXVDX0JyTXZ3Y3o2OWkzejBOSHRwWFBYaW13V0tlWGp6Ym5aWWVrU0wyNnN1amh6Ql94SmlwMk0zbHdpcW9Bb0p4RF9QaDBGSzEwYkxFUlBrUnIzRHJDTjM2MDJWN3FBOFFjWVhXR2N6RUN5dFNKaS1NZQ?oc=5)
-
----
-
-### [Talk: Richtige Nasenpflege bei Schnupfen - ORF ON](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3lWOFdVRVMtZklReWNGNmtFZ3luZm5YZ3RJX2V1VlVtM3NObTBZZFJDOWV3ZW5DYjgtUzBwV3pYWFotUmpsU1U0TDNBa0UtWkRibG1vYkl1cGljeHpxM0VwT0hINDhDVGdZSlM3eDgwTHBoOVltTnJqQ2NfUWEwNXBTS2h4YVlsNlFiQXFHR09lTmR1cEZlUXpudkIySEFtYUFHSHVn?oc=5)
-
-2026-12-02
-
-Quelle: [ORF ON](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3lWOFdVRVMtZklReWNGNmtFZ3luZm5YZ3RJX2V1VlVtM3NObTBZZFJDOWV3ZW5DYjgtUzBwV3pYWFotUmpsU1U0TDNBa0UtWkRibG1vYkl1cGljeHpxM0VwT0hINDhDVGdZSlM3eDgwTHBoOVltTnJqQ2NfUWEwNXBTS2h4YVlsNlFiQXFHR09lTmR1cEZlUXpudkIySEFtYUFHSHVn?oc=5)
 
 ---
 

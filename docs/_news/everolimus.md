@@ -52,6 +52,16 @@ Quelle: [Nacionale](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlk
 
 ---
 
+### [Ein Mann bemerkte ungewöhnliche Symptome in seinem Genitalbereich und ließ sich untersuchen. Dabei wurde festgestellt, dass er an Krebs erkrankt war.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOY19jZDdRWXVNajVuNGZFczlfMzU0UnZvNUc5VHliZl9uTk1tVlREX1ZNNkZ6aWRpOE15UVI2SzB0SThwSTRhdU5zSGdUa2hBRXAxMG9jbmhOT3N1SFdBN1YtWkUtSzA5alkxa1pHMWJ3SHlKMk01OFIteFdERUlpSU1mZldrMFgtdm56aDhuNUEtczNLVmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2), vorhergesagte Indikation „dermatofibrosarcoma protuberans“ (L4), vorhergesagte Indikation „prostate embryonal rhabdomyosarcoma“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOY19jZDdRWXVNajVuNGZFczlfMzU0UnZvNUc5VHliZl9uTk1tVlREX1ZNNkZ6aWRpOE15UVI2SzB0SThwSTRhdU5zSGdUa2hBRXAxMG9jbmhOT3N1SFdBN1YtWkUtSzA5alkxa1pHMWJ3SHlKMk01OFIteFdERUlpSU1mZldrMFgtdm56aDhuNUEtczNLVmc?oc=5)
+
+---
+
 ### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
@@ -529,16 +539,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiwAFBVV95cUx
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2), vorhergesagte Indikation „dermatofibrosarcoma protuberans“ (L4), vorhergesagte Indikation „prostate embryonal rhabdomyosarcoma“ (L2)</span>
 
 Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
-
----
-
-### [Acne Studios - Fashion Week - Kollektionen - Menswear - Frühjahr/Sommer 2026 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBXzJHeVdMRV9UaHRmTW1ZX0xPU1VXMy1JN3dWOXpVcU5mM3FLRFBPalNkb3JOSmV0RU5BVGZTZWVMb2o2dDcwR3JHalJpeFJXZXd4WjRDb3N5RFM2TnZtMVRabVpFWWU3MFFsNlNtVU9MUjRoY2UzeA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">acne</span>
-
-<span class="news-basis">Bezug: “acne” → vorhergesagte Indikation „rhabdomyosarcoma (disease)“ (L2)</span>
-
-Quelle: [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBXzJHeVdMRV9UaHRmTW1ZX0xPU1VXMy1JN3dWOXpVcU5mM3FLRFBPalNkb3JOSmV0RU5BVGZTZWVMb2o2dDcwR3JHalJpeFJXZXd4WjRDb3N5RFM2TnZtMVRabVpFWWU3MFFsNlNtVU9MUjRoY2UzeA?oc=5)
 
 ---
 

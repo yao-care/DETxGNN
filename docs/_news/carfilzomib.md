@@ -59,6 +59,16 @@ Quelle: [Nacionale](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlk
 
 ---
 
+### [Ein Mann bemerkte ungewöhnliche Symptome in seinem Genitalbereich und ließ sich untersuchen. Dabei wurde festgestellt, dass er an Krebs erkrankt war.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOY19jZDdRWXVNajVuNGZFczlfMzU0UnZvNUc5VHliZl9uTk1tVlREX1ZNNkZ6aWRpOE15UVI2SzB0SThwSTRhdU5zSGdUa2hBRXAxMG9jbmhOT3N1SFdBN1YtWkUtSzA5alkxa1pHMWJ3SHlKMk01OFIteFdERUlpSU1mZldrMFgtdm56aDhuNUEtczNLVmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOY19jZDdRWXVNajVuNGZFczlfMzU0UnZvNUc5VHliZl9uTk1tVlREX1ZNNkZ6aWRpOE15UVI2SzB0SThwSTRhdU5zSGdUa2hBRXAxMG9jbmhOT3N1SFdBN1YtWkUtSzA5alkxa1pHMWJ3SHlKMk01OFIteFdERUlpSU1mZldrMFgtdm56aDhuNUEtczNLVmc?oc=5)
+
+---
+
 ### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
@@ -526,16 +536,6 @@ Quelle: [Finanztrends](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
-
----
-
-### [Merck und Moderna erhalten vorrangige Prüfung im Bereich Melanom - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Melanom</span>
-
-<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5)
 
 ---
 

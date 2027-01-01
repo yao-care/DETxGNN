@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Atosiban. 10 vorhergesagte Indikationen."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Atosiban?">
-<strong>Atosiban</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Atosiban</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Atosiban mit den n
 <li>Primäres hereditäres Glaukom (primary hereditary glaucoma)</li>
 <li>Zulassung in Deutschland; zugelassene Indikation: Offenwinkelglaukom (open-angle glaucoma)</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 Haarausfall</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 Alopezie</span></li>
 <li>Hypotrichosis simplex der Kopfhaut (hypotrichosis simplex of the scalp)</li>
 <li>vascular disease</li>
 <li>diffuse alopecia areata</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Atosiban mit den n
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (8)
 
 ### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
 
@@ -121,16 +121,6 @@ Quelle: [Bota Sot](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2dhM3dK
 <span class="news-basis">Bezug: “Alopezie” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
 Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5)
-
----
-
-### [Shampoo gegen Haarausfall: Die 5 besten Produkte - GRAZIA Deutschland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRExIeDhENWkyWTk4dnp5WWE1U1pleEtfcXpuODE1ZHNMS2k0UjhNcHpXb2xiSVIxUEdWQ3VQUF9ldkhWWFJIWEt6TlZvY19pR3pmSUE4SktmOWdHWHhQNkRCQ3JackZFZnFKcWJZWXZGR1lXNm15bXRPa01iSkcyM1ZoSU5oamlQR0FqdEZLOTk3TnNGODNMU0RyenUwcU9yczhRaV9odks?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Haarausfall</span>
-
-<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
-
-Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRExIeDhENWkyWTk4dnp5WWE1U1pleEtfcXpuODE1ZHNMS2k0UjhNcHpXb2xiSVIxUEdWQ3VQUF9ldkhWWFJIWEt6TlZvY19pR3pmSUE4SktmOWdHWHhQNkRCQ3JackZFZnFKcWJZWXZGR1lXNm15bXRPa01iSkcyM1ZoSU5oamlQR0FqdEZLOTk3TnNGODNMU0RyenUwcU9yczhRaV9odks?oc=5)
 
 ---
 
