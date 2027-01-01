@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Etanercept. 3 vorhergesagte Indikationen."
 permalink: /news/etanercept/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Etanercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Etanercept?">
-<strong>Etanercept</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Etanercept</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Etanercept mit den
 <p><a href="{{ '/drugs/etanercept/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (11)
 
 ### [Rheumatische Arthritis: Rituximab erweitert die Therapiechancen - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX01nVU01VEtEUUhBZWJYb05ONUtvTndCandyeThUaWwtX1dlZmtRMnNVVFpLeHp0MFZ1ckpTaVZRRzhmWm04WFZOb05mMGk4Y1A3OVRsUnBQcVNkcm9TdWVjU0lVQ1JoLTJ6SWhvZHNNZF9CZ243S1l3cVFnRWdOenBfZkJsYUVvXy16LUZ0b1M2aGhsUXFYYnl5M1JsbnVOVVBHc0lXRTFTX3ZKUmFsVVNVbmhZVVpud1FacXM3eXZNRmQzUm5yVVQzcF9EZw?oc=5)
 
@@ -144,16 +144,6 @@ Quelle: [Oberpfalzecho](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0d
 <span class="news-basis">Bezug: “psoriasis” → ursprüngliche Indikation</span>
 
 Quelle: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnl2SXFzTkplYVUyYWJrdGlYWE5ITGdiNk05Z1hIODVrOENrX1R1TktZVEppeEZIbFZGWHk3bUdGeG5WYU5nWXA2RWk1NXFkNGFLbExzSlZDSGg0N2g0aVByUFpldzN2alFyRkNjTlFCekZUQ1ZIMjVQSjZXNXdZOWlQSzdyTW1jbE1DR1d4aEZ0OGE2bDRhdFVqZmJKcW94emJaUHFHOTNBNEZTSTJuR3FoZms5aFkySEVtQXQwcXI?oc=5)
-
----
-
-### [Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Arthrose</span>
-
-<span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
 
 ---
 

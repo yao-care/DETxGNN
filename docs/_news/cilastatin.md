@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cilastatin. 9 vorhergesagte Indikationen."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cilastatin?">
-<strong>Cilastatin</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Cilastatin</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cilastatin mit den
 <li>Staphylococcus-aureus-Infektion (staphylococcus aureus infection)</li>
 <li>chronic rhinosinusitis</li>
 <li>chronic ethmoidal sinusitis</li>
-<li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 Nebenhöhlenentzündung</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>Paratyphus (paratyphoid fever)</li>
 <li>bronchitis</li>
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cilastatin mit den
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (3)
 
 ### [223 Millionen und Salmonellose: Was läuft schief bei der Ausschreibung für Schulmahlzeiten in Kiew?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdk1BSFl6Tkh3SVRLVnpBUDU2aXQ4dUhqUEtOLUxnRlZJOFFtSTZPLVE3MVNYSENWc1ZlclA1cU83Nmhqck9TdEI0V2VFRUhPcWFlMFBMQ1NzRE9LR2psbjJHV2lwZWxMZ3l2cndwODJYLThDMWRDaWVDU3VXQjdtdVZFZHA3cUozdEpGamZkVG1NYmVMWVJKNmJPRlhZRmNPUG9lSjJn?oc=5)
 
@@ -70,16 +70,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFpzeW
 <span class="news-basis">Bezug: “Nebenhöhlenentzündung” → vorhergesagte Indikation „sinusitis“ (L5)</span>
 
 Quelle: [ajour](https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1ZKVzZFc2RDUjRUUXlKZGRxdi1EamhPc3FJR0NYaTF2WmZDM1RuVTU4NDA2TFpsRFBlVEFuZ3F2aThaMzBVdFZwSHI3Ny1QSFVBWHdzWHdtYlY3SloxSzl2UldPMVdRRG5WUG92enlnbnRtb2EtYmphSE9DWUlvdEM4SW5xRDdnNFBDYWg0dG9iNmQyWm9HR3B2NUEwRS04QzdOemVta3VpOGZoZ29fTVJDbWtoZw?oc=5)
-
----
-
-### [Das Risiko der Antibiotikaresistenz aufgrund häufiger Gewohnheiten bei Sinusitis.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVNnOERGYWt0RWRlajFVcDJkVE9qdzNoTjdZcXRoanEyU0NRTWlZLTFMc3dWNFJudTR1MzdZLXlfSERaUFh3eFpXaU9RaDB2ZFQwVzVxLUFrcmV3dmF4RWxzVHczd3dTOU4xeEM2UmhiOFl5ZEs2a2E0M1FfNFhYNFItckZVYzZTNk90empsTFk4cElD?oc=5)
-
-2026-12-02 <span class="news-indication-tag">sinusitis</span>
-
-<span class="news-basis">Bezug: “sinusitis” → vorhergesagte Indikation „sinusitis“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVNnOERGYWt0RWRlajFVcDJkVE9qdzNoTjdZcXRoanEyU0NRTWlZLTFMc3dWNFJudTR1MzdZLXlfSERaUFh3eFpXaU9RaDB2ZFQwVzVxLUFrcmV3dmF4RWxzVHczd3dTOU4xeEM2UmhiOFl5ZEs2a2E0M1FfNFhYNFItckZVYzZTNk90empsTFk4cElD?oc=5)
 
 ---
 

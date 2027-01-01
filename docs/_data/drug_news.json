@@ -3,12 +3,12 @@
     {
       "url": "/news/abatacept/",
       "title": "Nachrichten zu Abatacept",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -20,12 +20,12 @@
     {
       "url": "/news/adalimumab/",
       "title": "Nachrichten zu Adalimumab",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/agomelatine/": [
@@ -56,12 +56,12 @@
     {
       "url": "/news/aliskiren/",
       "title": "Nachrichten zu Aliskiren",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/alpelisib/": [
@@ -80,12 +80,12 @@
     {
       "url": "/news/ambrisentan/",
       "title": "Nachrichten zu Ambrisentan",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -121,7 +121,7 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nachrichten zu Amlodipine",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -131,19 +131,19 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/anakinra/": [
     {
       "url": "/news/anakinra/",
       "title": "Nachrichten zu Anakinra",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/apixaban/": [
@@ -198,12 +198,12 @@
     {
       "url": "/news/baricitinib/",
       "title": "Nachrichten zu Baricitinib",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/benralizumab/": [
@@ -227,24 +227,19 @@
     {
       "url": "/news/bezlotoxumab/",
       "title": "Nachrichten zu Bezlotoxumab",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/celiac-trunk-compression-syndrome/",
       "title": "Nachrichten zu MALS (celiac trunk compression syndrome)",
       "count": 3
-    },
-    {
-      "url": "/news/tubal-pregnancy/",
-      "title": "Nachrichten zu Eileiterschwangerschaft (tubal pregnancy)",
-      "count": 1
     }
   ],
   "/drugs/bimatoprost/": [
     {
       "url": "/news/bimatoprost/",
       "title": "Nachrichten zu Bimatoprost",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
@@ -259,14 +254,14 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Nachrichten zu Bosentan",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/gout/",
@@ -276,7 +271,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -332,7 +327,7 @@
     {
       "url": "/news/obesity/",
       "title": "Nachrichten zu Übergewicht (obesity)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/cabazitaxel/": [
@@ -404,12 +399,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nachrichten zu Cilastatin",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/sinusitis/",
       "title": "Nachrichten zu Nebenhöhlenentzündung (sinusitis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/salmonellosis/",
@@ -844,7 +839,7 @@
     {
       "url": "/news/etanercept/",
       "title": "Nachrichten zu Etanercept",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
@@ -854,7 +849,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -962,12 +957,12 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Nachrichten zu Fulvestrant",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/galcanezumab/": [
@@ -1049,12 +1044,12 @@
     {
       "url": "/news/golimumab/",
       "title": "Nachrichten zu Golimumab",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/granisetron/": [
@@ -1180,12 +1175,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Nachrichten zu Iloprost",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1221,12 +1216,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nachrichten zu Imipenem",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/sinusitis/",
       "title": "Nachrichten zu Nebenhöhlenentzündung (sinusitis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/salmonellosis/",
@@ -1284,12 +1279,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Nachrichten zu Irbesartan",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/iron/": [
@@ -1308,12 +1303,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Nachrichten zu Ketoconazole",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/lacosamide/": [
@@ -1422,12 +1417,12 @@
     {
       "url": "/news/leflunomide/",
       "title": "Nachrichten zu Leflunomide",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/lenalidomide/": [
@@ -1521,7 +1516,7 @@
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/cytomegalovirus-infection/",
@@ -1533,12 +1528,12 @@
     {
       "url": "/news/meloxicam/",
       "title": "Nachrichten zu Meloxicam",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/memantine/": [
@@ -1620,19 +1615,19 @@
     {
       "url": "/news/methionine/",
       "title": "Nachrichten zu Methionine",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/methotrexate/": [
     {
       "url": "/news/methotrexate/",
       "title": "Nachrichten zu Methotrexate",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
@@ -1642,7 +1637,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -1678,12 +1673,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Nachrichten zu Miconazole",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/midazolam/": [
@@ -1852,24 +1847,24 @@
     {
       "url": "/news/orbifloxacin/",
       "title": "Nachrichten zu Orbifloxacin",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nachrichten zu Herzinsuffizienz (heart disease)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/orlistat/": [
     {
       "url": "/news/orlistat/",
       "title": "Nachrichten zu Orlistat",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/obesity/",
       "title": "Nachrichten zu Übergewicht (obesity)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/oxybutynin/": [
@@ -2180,7 +2175,7 @@
     {
       "url": "/news/risankizumab/",
       "title": "Nachrichten zu Risankizumab",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/psoriasis/",
@@ -2190,7 +2185,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -2202,12 +2197,12 @@
     {
       "url": "/news/risdiplam/",
       "title": "Nachrichten zu Risdiplam",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/risperidone/": [
@@ -2428,12 +2423,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Nachrichten zu Sotatercept",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/transitional-cell-carcinoma/",
@@ -2469,12 +2464,12 @@
     {
       "url": "/news/tadalafil/",
       "title": "Nachrichten zu Tadalafil",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/tasimelteon/": [
@@ -2505,7 +2500,7 @@
     {
       "url": "/news/telmisartan/",
       "title": "Nachrichten zu Telmisartan",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -2515,7 +2510,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/teprotumumab/": [
@@ -2558,12 +2553,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Nachrichten zu Tocilizumab",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -2575,12 +2570,12 @@
     {
       "url": "/news/tocofersolan/",
       "title": "Nachrichten zu Tocofersolan",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/tolcapone/": [
@@ -2621,7 +2616,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Nachrichten zu Travoprost",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
@@ -2631,7 +2626,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -2643,12 +2638,12 @@
     {
       "url": "/news/treprostinil/",
       "title": "Nachrichten zu Treprostinil",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2694,19 +2689,19 @@
     {
       "url": "/news/upadacitinib/",
       "title": "Nachrichten zu Upadacitinib",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/ustekinumab/": [
     {
       "url": "/news/ustekinumab/",
       "title": "Nachrichten zu Ustekinumab",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/psoriasis/",
@@ -2716,7 +2711,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -2728,17 +2723,17 @@
     {
       "url": "/news/valsartan/",
       "title": "Nachrichten zu Valsartan",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nachrichten zu Herzinsuffizienz (heart disease)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/vandetanib/": [

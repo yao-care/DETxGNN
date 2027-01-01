@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T03:12:19.087101+00:00",
+  "fetched_at": "2027-01-01T11:47:55.733857+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -17,10 +17,20 @@
       "id": "13cab8514a1a",
       "title": "Ab morgen müssen Sie selbst zahlen – Krankenkassen dürfen diese Leistung nicht mehr übernehmen - CHIP",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaWJLcjNxa2lCUjVBVllzakZnVG04Q3NoQ2xqUGZSenlxTVAyWEhVOWdWZDI4cmFrX1RCbkJvTE55cTNqdm1DWE9UOUxWYjFwTUpRbHE2LVJXM01HbHlZRUZBbWRnMnRaaFNFanNna1Y4SnJROGhCQ3diS3kwZ1c4MV9IQ3N6RktoRHRfN0FyNWt6QlV0RjZDZUFLNHpkQmRVTUxvdF9wbHdNbk92M013WEFkYzJfSldWYmNKVlExN09waGduN0ZBbGF1TXVRbXB5a2JhemRhNXhJaFZHQTNOQVIxMlFQa2p0RHRuX0tqczgySkxXal9DWExHLVd3aWpwMkNRbm9GR3c3YzBFcWc?oc=5",
-      "published": "2026-12-31T12:48:00+00:00",
+      "published": "2027-01-01T07:00:00+00:00",
       "source": {
         "name": "CHIP",
         "url": "https://www.chip.de"
+      }
+    },
+    {
+      "id": "004247f28e3f",
+      "title": "Moderne Arzneimittelversorgung in Deutschland in ernster Gefahr - hamburg040.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlBTY19TS05DNDBaeXNCX3dJaFFiQU1nUUNnRC1NNVVJX3lRaHhuTTV6NEplUDdpY1hab3JOblhhU3BPbWtaME5KV0JnaFVCa3BNN25vNXRvOEpJZG1vS09zUnROOEsyZWU5UXBMQmQ5dVd2WDh2MGtpRE1nckZaVDBOdXBUaDMyajdtUDhtRjdiRzFLTXZYY2RPWXVpWjJxa2pzZFdKUHM5amI1M2hR?oc=5",
+      "published": "2027-01-01T06:59:09+00:00",
+      "source": {
+        "name": "hamburg040.com",
+        "url": "https://www.hamburg040.com"
       }
     },
     {
@@ -31,16 +41,6 @@
       "source": {
         "name": "Deutschlandfunk",
         "url": "https://www.deutschlandfunk.de"
-      }
-    },
-    {
-      "id": "873a39a13892",
-      "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5",
-      "published": "2026-12-29T09:18:26+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
       }
     },
     {
@@ -64,23 +64,13 @@
       }
     },
     {
-      "id": "d8e093a9d782",
-      "title": "Gesundheitsprodukte rund um die Uhr: Neuer Automat der Apotheke „Mitten im Leben“ - seevetal-aktuell.de",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1pvTHZyNWxENFlMOEg4LWZBeWZDZ3k4Xy0wS1pTc2xUdzJLWDBvbld4clJIV3JXTER3RHpvWU5hUVhaY2hTdDctNF9wRzJlSlA0Umx1Nl9CRVRUZkcwMVI3czlpYW5UdUNWVlk3aHN0QlNVYUJyNkhEZlJXTVFBTXlpY3ZLZU1BSnNXTWMtZXRsRVYzZE4zRngtMkdRXzI1ZUV0VC0tWG5leVEzVGE4YnF0MFM1VEhPR2c?oc=5",
-      "published": "2026-12-28T11:45:02+00:00",
+      "id": "7fa81b61e291",
+      "title": "Statine im Alter absetzen: Wie sicher ist das? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUljakVUTlJCelVIdlVuRmRYdkdITnFxa0gzNndrczVlbGo0amdheTBfNVdra3pSQWtqak1mdWk5bjdESW9qWWcyeW5kNWNHTFZodjNKLWNwbUJCTnN1eTI5alN0UGctWF83eERRZ1pzN1hWNzdfb1lITGQtdzZOMERHMXZSR1E?oc=5",
+      "published": "2026-12-30T10:05:01+00:00",
       "source": {
-        "name": "seevetal-aktuell.de",
-        "url": "https://seevetal-aktuell.de"
-      }
-    },
-    {
-      "id": "1fb2ca351f2d",
-      "title": "Kurteshi: Die meisten Medikamente sind jetzt in der Onkologie vorhanden, im Laufe des Jahres gab es Engpässe - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5",
-      "published": "2026-12-31T07:29:18+00:00",
-      "source": {
-        "name": "Nacionale",
-        "url": "https://www.nacionale.com"
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -94,33 +84,13 @@
       }
     },
     {
-      "id": "870641938522",
-      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Vodafone live",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjB1VHJ0ZGdWaDZKUjMzMWxDQ2pFTGNWanFQeWNZLU9hZWVMQ2R3eXNROEZIWXJWdWRHaE42Y0x5V3gtckxXSW9ISlFRRm9KSW8yT1N4VDNYVmlCU0QxUVlxNDJoMm92ajNDVGRBV2V6QnkxcUgzMmpRZ3p5TGpMVEgxd1lkcmJQRTNmT01GWElldUFCV1hIdzB5U3RDMlJEM2lnLW40OWtXdHd2dURB?oc=5",
-      "published": "2026-12-30T03:06:00+00:00",
+      "id": "caca581f90e4",
+      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Onetz",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3pZT0ljbGFZbjZrbUNEckFfTE1aSmJWbmxvaU0zbXdoSlhRQ2lmdDZMOWFqUXVtQ21wLTJ2YlRvenJmMDlIVElyX0ZwX3ViajM2YkIxdzlLclBYeGtmVUpWaFlvaEVTX3NRZDJ3TmxhOTZkZTFHbGtwd1FId2NEQ3RaODZZU1RLUjE3S0JhS2FJUWlkSW1uRGFR?oc=5",
+      "published": "2026-12-31T03:05:44+00:00",
       "source": {
-        "name": "Vodafone live",
-        "url": "https://live.vodafone.de"
-      }
-    },
-    {
-      "id": "5262361463a3",
-      "title": "Kassen zahlen nicht mehr für Homöopathie: Was Patienten jetzt wissen müssen - Berliner Morgenpost",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEo2aU9Ueko1WnRMdUJ5aFBSUVQ2SzhYY2hfcnpENUx6UG1LTEVCUXBJM2ZVMVNKOW5EeWltNWFwMUZzbjRHbFpxbWFOdFVySFU0OTA0QW80dDZ6MlZTWW1MQXg0dU1nQlRfTWFDSXE3LUNmSXUycy1PdjFoYm04YXNlRU5nRW45WWhkcFRzRjZHdzdMMk1ob2V2RHR2MUdNWERJRG1teEZNck1qbFF6YjMzb253RVBQRTVhMU1EM0MzTlRVU2pVOQ?oc=5",
-      "published": "2026-12-29T14:22:02+00:00",
-      "source": {
-        "name": "Berliner Morgenpost",
-        "url": "https://www.morgenpost.de"
-      }
-    },
-    {
-      "id": "aced3b2fe9ea",
-      "title": "Pharma Deutschland: Skepsis gegenüber Arzneimittelversorgung bleibt trotz wachsenden Vertrauens - MedLabPortal",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc2FTZ3E0ZVBQRVlZYkhmV1hZUE1fcU5VcmFpQlgwOWpub1BSTHhQano0SDhvNGRkZUhnSTI0a0Y4bWhTSmpIak1hcF9mTmlzV2UzWFFlQzc4aVBiYmZaTzZfQUxWOWlkN0prRXFvR2dlWHpzU19DMF9EN3lBQTlia01SY29DSldXSG82QTRJN0RtNm1jWXg4MTZuOVJILURkXy1Cd1FxRlJVUDJZNGRTWGtqZHBGOWNJU2plYw?oc=5",
-      "published": "2026-12-28T08:04:39+00:00",
-      "source": {
-        "name": "MedLabPortal",
-        "url": "https://medlabportal.de"
+        "name": "Onetz",
+        "url": "https://www.onetz.de"
       }
     },
     {
@@ -134,6 +104,16 @@
       }
     },
     {
+      "id": "5262361463a3",
+      "title": "Kassen zahlen nicht mehr für Homöopathie: Was Patienten jetzt wissen müssen - Berliner Morgenpost",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEo2aU9Ueko1WnRMdUJ5aFBSUVQ2SzhYY2hfcnpENUx6UG1LTEVCUXBJM2ZVMVNKOW5EeWltNWFwMUZzbjRHbFpxbWFOdFVySFU0OTA0QW80dDZ6MlZTWW1MQXg0dU1nQlRfTWFDSXE3LUNmSXUycy1PdjFoYm04YXNlRU5nRW45WWhkcFRzRjZHdzdMMk1ob2V2RHR2MUdNWERJRG1teEZNck1qbFF6YjMzb253RVBQRTVhMU1EM0MzTlRVU2pVOQ?oc=5",
+      "published": "2026-12-29T14:22:02+00:00",
+      "source": {
+        "name": "Berliner Morgenpost",
+        "url": "https://www.morgenpost.de"
+      }
+    },
+    {
       "id": "2fb76babd75a",
       "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5",
@@ -141,36 +121,6 @@
       "source": {
         "name": "DIE ZEIT",
         "url": "https://www.zeit.de"
-      }
-    },
-    {
-      "id": "67aa71f11765",
-      "title": "Fieber senken oder lieber aushalten? Wann Medikamente sinnvoll sind - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjZWZnZWdGc3ZlFJdjhhYWlQQlNPbUM1N1o2Ri15alZzT3psdjVSbUc0Z2lScGFuQ0t2UHZMRnFXWGxxRS1pcktITm1nWUhjUnpGbUttVlpUbGt1Vloza3ZpZ21PN1pOd3pXOF9rNDFQNVlBaENRLTNmN2JaSjI2YjFKM3pzMTZYajJ0dkk3YlhyNUZNbFN5elhLRkpLZGhLVzJDaA?oc=5",
-      "published": "2026-12-30T11:32:36+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "fc6d4c2392e6",
-      "title": "Millionen vom Staat, Medikamente aus eigener Tasche: Weltbank zeigt Mängel im Gesundheitswesen auf - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3FPZVdJdHMzb1g0QUx1cU9kR19odS0zdWo3aXZ0dDI5VlJSd0xmWkppcFEtWW5ocmtGeDAyanBkSnJ5NHRNeEhWR1g0ZUU4LS1SV3YxcktiMm5WSmZOVHl3ZlVoMXQyblFjZ0xBVlpoZUQ2Q2tPRklOT0VpR2p5YjNPTC1XTDA1dUxPbmJhUHN3TGJW?oc=5",
-      "published": "2026-12-27T15:32:39+00:00",
-      "source": {
-        "name": "Nacionale",
-        "url": "https://www.nacionale.com"
-      }
-    },
-    {
-      "id": "7fa81b61e291",
-      "title": "Statine im Alter absetzen: Wie sicher ist das? - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUljakVUTlJCelVIdlVuRmRYdkdITnFxa0gzNndrczVlbGo0amdheTBfNVdra3pSQWtqak1mdWk5bjdESW9qWWcyeW5kNWNHTFZodjNKLWNwbUJCTnN1eTI5alN0UGctWF83eERRZ1pzN1hWNzdfb1lITGQtdzZOMERHMXZSR1E?oc=5",
-      "published": "2026-12-30T10:05:01+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
       }
     },
     {
@@ -194,6 +144,16 @@
       }
     },
     {
+      "id": "a11370bed06c",
+      "title": "Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein - DIE ZEIT",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEZ6RGxiRzdjSzVaeUFIX0dNd1l6Q3NuREN3YzFvUVBiRm5BNWFMT1lVamk2UTlDeUJ1cUlLcGpjRExSRGhqUVUtY1NZeVB2b2VpQzNSOXZ6Q3JScjZERm1SejVoUnpnU0MwcUtXeWhKc1ZHUXNmc1RnMTlubmtlTTF4NmJabkc5TVVlMHZNUDlDanBRX0FTdVhhYw?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "source": {
+        "name": "DIE ZEIT",
+        "url": "https://www.zeit.de"
+      }
+    },
+    {
       "id": "d3af73966602",
       "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
@@ -201,16 +161,6 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "f905546f1dbb",
-      "title": "KI-Medikamente 2027: Die erste Zulassung ist umstritten - AktienCheck.de",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93YTBwaDlRSWFJSUNSbmFMa1BtWHlDSExYT3o0d1R4TVNla2NDY0UzZFNVVnBNdlRBam9DZlBFeExSVEJkR3Q2dEdXVldfYlNSVjZDek5sTEY3amRCMTBZY3VTS0laZjNS?oc=5",
-      "published": "2026-12-31T07:37:14+00:00",
-      "source": {
-        "name": "AktienCheck.de",
-        "url": "https://aktiencheck.de"
       }
     },
     {
@@ -231,16 +181,6 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "a11370bed06c",
-      "title": "Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein - DIE ZEIT",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEZ6RGxiRzdjSzVaeUFIX0dNd1l6Q3NuREN3YzFvUVBiRm5BNWFMT1lVamk2UTlDeUJ1cUlLcGpjRExSRGhqUVUtY1NZeVB2b2VpQzNSOXZ6Q3JScjZERm1SejVoUnpnU0MwcUtXeWhKc1ZHUXNmc1RnMTlubmtlTTF4NmJabkc5TVVlMHZNUDlDanBRX0FTdVhhYw?oc=5",
-      "published": "2026-12-14T08:00:00+00:00",
-      "source": {
-        "name": "DIE ZEIT",
-        "url": "https://www.zeit.de"
       }
     },
     {
@@ -294,6 +234,16 @@
       }
     },
     {
+      "id": "f905546f1dbb",
+      "title": "KI-Medikamente 2027: Die erste Zulassung ist umstritten - AktienCheck.de",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93YTBwaDlRSWFJSUNSbmFMa1BtWHlDSExYT3o0d1R4TVNla2NDY0UzZFNVVnBNdlRBam9DZlBFeExSVEJkR3Q2dEdXVldfYlNSVjZDek5sTEY3amRCMTBZY3VTS0laZjNS?oc=5",
+      "published": "2026-12-31T07:37:14+00:00",
+      "source": {
+        "name": "AktienCheck.de",
+        "url": "https://aktiencheck.de"
+      }
+    },
+    {
       "id": "36e0e7f86c92",
       "title": "Rezeptgebühr 2027 sparen: Jetzt Zuzahlungsbefreiung beantragen - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUxLUU5OamVFUXM0OFg0RGNFQVFnZkljMHRBMUNxclR3X3JDZWlWUzUxZTF3SV9ja25CNFQtYmZ5Q3FvNzZySllmVHlwdHl6RDhEa0VLTnlUUlg3MWJQcGp6RDlua1JPY0stUzI2MzRVRmlsZHVGWFB6Mm85eE0zYkloU2lDTzNZNmlUQ2FCekNndGotWUN5NndmVjk5bFk?oc=5",
@@ -311,16 +261,6 @@
       "source": {
         "name": "AktienCheck.de",
         "url": "https://aktiencheck.de"
-      }
-    },
-    {
-      "id": "a39a3db54399",
-      "title": "FDA genehmigt 2026 rund 30 Medikamente für seltene Erkrankungen - aktien.news",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWEzYzN3NGI3WmJrWmZ3enREaDhjTFIwTHJUMlRUVmNJT2xZWGRKMmFMX1dPX3FYNm82bWhvZl91cFhHbkNaZzl2RUlaOVZHcWR4MFljdmRZbXBSRXZ4UG1WZDZmTHFqUDBfQVRIbmNzN2RWM3lxcWFYemoxdjdkODQxa3p0YnFWU1ZNNVJIOGY?oc=5",
-      "published": "2026-12-29T08:00:00+00:00",
-      "source": {
-        "name": "aktien.news",
-        "url": "https://www.aktien.news"
       }
     },
     {
@@ -351,16 +291,6 @@
       "source": {
         "name": "ADAC",
         "url": "https://www.adac.de"
-      }
-    },
-    {
-      "id": "f81b5357dab7",
-      "title": "Shopee und Tokopedia expandieren in Indonesien in die Bereiche Online-Arztberatung und Online-Apothekenverkauf. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGZ0YURxdVdpeHhnd0tKVTA3b1B4M19ZUTNZQlVDcWkySTIyLUU2Q28zZlNQOGQtQXhwellrY3VqbFJmQ2x3Q1c2VlZ3YTd6aW4yNGlTREdyUGpTRWU4VzJxTnNOakM2N0NWQm4zRkZhUEFoMklVSjlrdDhqX2gxaGJpSzJkaDlvYmxWaV9xdjQ2MHRDNk5nZU1vVEo0SjZEYVIwM0N2Ym1hQVRySjF0NW1FTQ?oc=5",
-      "published": "2026-12-31T14:24:18+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -421,6 +351,16 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
+      }
+    },
+    {
+      "id": "f81b5357dab7",
+      "title": "Shopee und Tokopedia expandieren in Indonesien in die Bereiche Online-Arztberatung und Online-Apothekenverkauf. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGZ0YURxdVdpeHhnd0tKVTA3b1B4M19ZUTNZQlVDcWkySTIyLUU2Q28zZlNQOGQtQXhwellrY3VqbFJmQ2x3Q1c2VlZ3YTd6aW4yNGlTREdyUGpTRWU4VzJxTnNOakM2N0NWQm4zRkZhUEFoMklVSjlrdDhqX2gxaGJpSzJkaDlvYmxWaV9xdjQ2MHRDNk5nZU1vVEo0SjZEYVIwM0N2Ym1hQVRySjF0NW1FTQ?oc=5",
+      "published": "2026-12-31T14:24:18+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -974,12 +914,12 @@
       }
     },
     {
-      "id": "47afc2884d76",
-      "title": "Hitzewelle: Medikamente wie die Pille verlieren ihre Wirkung - geo.de",
+      "id": "b6f8a06fd285",
+      "title": "Hitzewelle: Medikamente wie die Pille verlieren ihre Wirkung - GEO.de",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlBGMHYwcEltMnpsU3BxSjY5LTdwcEVsQ2pSeDJNd3pwTS1OZ3JCWmpMYmVnaTg4R01KS2FGeWN3QmJwYzg2dEphb24yVlRKbnFKUGtlN2tMdkswbXRnQ1VqRUItTUtzaWhGNjgtNDE0YjlBTENHeG9acmFaRk84Q0hnamZXU2JRbkxLYmtnN1NWeVZjVFkxS09uRWFzVEI3WUtxbm5BbTdPLW1pcVdjYw?oc=5",
       "published": "2026-06-19T07:00:00+00:00",
       "source": {
-        "name": "geo.de",
+        "name": "GEO.de",
         "url": "https://www.geo.de"
       }
     },
@@ -1001,6 +941,66 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "432315fa2251",
+      "title": "Erstmals Medikament gegen Fettleber zugelassen - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnhCQmdtRXhCd0ZKc1FDYzViaTZEblZ5TjJNWDBvZ3ptX2g0OENQemNDUk1sWGh5T1FrOEtvaGtSSDItcXlieVd0cDVfdDF0a2U3clFWSGlvd21wUWtwVzI4UEZIZ1BBUlVJSC16SExXaWFDTlF6YlNjMk96a2pEYnpVRm1rQQ?oc=5",
+      "published": "2025-11-20T08:00:00+00:00",
+      "source": {
+        "name": "tagesschau.de",
+        "url": "https://www.tagesschau.de"
+      }
+    },
+    {
+      "id": "a90711fe17dd",
+      "title": "Arzneimittelpreise: Medikamente in Deutschland günstiger als USA trotz Trump-Deals - Gesundheit - SZ.de - SZ.de",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnBJZGx2V2VkNEJfQy1NTDk2NFJXOE5MY3k2VE1yNmxuZzNiWWNlalNjN0MzTjJzSUwxTDRPRTlJai1XeXVUODNhaGlrRXJhaVpJdVQ0eV9mNHc1QWZkaXhtUTVfdjZNWEU2eWptcVk1WkNUZHJNRUpNQzM2TXduRFpPS0tTbjhtajdRWmtMbTM2N1owQ1I1Y2g1MmJiUzNpdnc?oc=5",
+      "published": "2026-03-18T07:00:00+00:00",
+      "source": {
+        "name": "SZ.de",
+        "url": "https://www.sueddeutsche.de"
+      }
+    },
+    {
+      "id": "b9ca65e5a941",
+      "title": "Marktbericht: dm steigt in den Gesundheitsmarkt ein - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0RWVjQ1MFJ3RDJCdFRnZ3Z1RUU4YThkS1F2bnowNnZBQWk1QlIxdWNtMFN6a19KWWlhTnFyVUNRSGNLanRyR01ZM0lxSG1HRFBqQ3l3QXBMR1F6UU43X29oLTZEODQ1TktKWmhOVVR4YW10YWY1Qm5JZlZoLU8tMlhDYw?oc=5",
+      "published": "2025-12-15T08:00:00+00:00",
+      "source": {
+        "name": "tagesschau.de",
+        "url": "https://www.tagesschau.de"
+      }
+    },
+    {
+      "id": "9d83d0e91268",
+      "title": "Gutachten: PFAS in Arzneimitteln sind oft ersetzbar - oekotest.de",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmFwTWtsWWNqb3BaNFc3UFNBT0VDcmRFbC1falEyOVlfNGlwT0FTVklPc2lKRWpFeTRVbmVrT2FkbW95SHFNeGZxdHQ1RzdicGxuNmQzTDNXb2FETWlVd3lIbU43Z2tFdThxYVJEb3RKdXJqT3NSYXQ5ZzRuNlZVRUw2RlNEZkRhRlVfLUpBWGx5cnBPRkJXNThjTk5wcjIyUFJqR0o0NFBRcEkwWUE1RQ?oc=5",
+      "published": "2026-06-29T07:00:00+00:00",
+      "source": {
+        "name": "oekotest.de",
+        "url": "https://www.oekotest.de"
+      }
+    },
+    {
+      "id": "31f941c898ac",
+      "title": "Zoll: 3,9 Millionen gefälschte Arzneimittel im Umlauf - Rechtsdepesche | Für das Gesundheitswesen",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpa0dEb3VsQ1BBQUJ5UXlRQkxGLWE1aDBabTA1Q2pGc2s1RUQ1bUNXbGlvUGpuVEZEcklpb2lRWjZxekkyQlpET2hvMmRJaElTdDlMbkliN0xpb1JWR3J0MmRFOFRPeTVGMGplOWFfMnlkSGw2V0t4YTE2MDRXZw?oc=5",
+      "published": "2026-02-17T08:00:00+00:00",
+      "source": {
+        "name": "Rechtsdepesche | Für das Gesundheitswesen",
+        "url": "https://www.rechtsdepesche.de"
+      }
+    },
+    {
+      "id": "da21f4fd3179",
+      "title": "Die \"Stille Sucht\" | Medikamentensucht – wie man hineingeraten kann und welche Auswege es gibt - SWR",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWHVqQVhaMlhmYnVnNUNPTkFISXVnMU9sRmp6WjJOTDZYdjBOelBodGtsZzZvcklYc2UwTTZ0RnNsZmlHd0tCTzVYRVdiRlU1Y0lGanFWWmhwLVVjcFNwODdIMFRZWEVSeTZyRS1od2tyejFCeElmVHhreXEtRU9EQ2w5VExsall6WG9OSjd2dzQ2VEpScDNHREJ3X0xpbzk0VGNZbDdHZ3pxZ1lXTzRPVUpPWkRWZWI2RjBlc1owUVBRbHpoc2tFYjlWZktTajlIcnhOZGxYWQ?oc=5",
+      "published": "2026-05-04T16:17:06+00:00",
+      "source": {
+        "name": "SWR",
+        "url": "https://www.swr.de"
       }
     }
   ]

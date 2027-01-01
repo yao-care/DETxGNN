@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Herzinsuffizienz (heart disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 16 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Herzinsuffizienz (heart disease). 15 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Herzinsuffizienz (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Herzinsuffizienz (heart disease)?">
-<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Herzinsuffizienz (heart disease)</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Herzinsuffizienz�
 </ul>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (15)
 
 ### [Bei Patienten mit Herzinsuffizienz oder Myokardischämie sollten Brustschmerzen und Atemnot beobachtet werden, da diese den Verdacht auf einen kardiogenen Schock aufkommen lassen.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSmpKa2NyeEFzd3d5MDRIdDRjV2xSbVpiQmlwN2lvVHFXV05aQVBMTE80Z1ExLTVGSmJqZ3BwcTBRUV9PUkhVM01kNVo5bTFwdmVOZmFJRkF0eWw1S05mTnV0NGFWVW9CZmtWOVhlamdVenh1NjZiTUpLNEFqa1U1dlNQcFJYcGtrNWlEcjlLLURGdEt4ajdOVA?oc=5)
 
@@ -150,14 +150,6 @@ Quelle: [T-Online](https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFI2RE5O
 2026-12-03
 
 Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1gxVjdmTThjNE8wOFc5b3FZeXR3dlQ1b3E0Unc2dkpXZUxwN3czRGxhaXJGSG5xT2tyalJPWUM5dlR4MjJOUHF5WmFBSmpPcG45NENONVBBd25hRVE0XzQyM3F6R1JNei1kWlY3S2NhbjJzdGNBbGdWWDhoUTZ3bHUyZUdlLUFLRkFsMkZkSHRSU2tUUGRUSlRBOEVDelJSZ1A5OWpGN2RKejhianM2V1VIOG80dGNmYmg5eVd5SGwza2Y0UzdjblpabE9FNm9UR29Odw?oc=5)
-
----
-
-### [Ärzte des Herzinstituts in Ho-Chi-Minh-Stadt haben festgestellt, dass viele Menschen ein Risiko für die Entwicklung einer koronaren Herzkrankheit haben.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVzbnNoWnRFSWxRV2drUElVYlhJLUwxTW9DM2FjdG8ydElqYjJkaHgzRWNWNERtY1VOTGppNVZtLTB6dlNDeHI4ZjZGMTZ0ZUJaY2NVN2pyUHdYdktTaEs1REVKVTFGMmU5N1J5TlNkVkpOajZ3SnIyVTczbUVFdWF0c1BEX2xienVTd2daTlpxOTVDZlpVLS1FSEszMXVpc3c?oc=5)
-
-2026-12-02
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFVzbnNoWnRFSWxRV2drUElVYlhJLUwxTW9DM2FjdG8ydElqYjJkaHgzRWNWNERtY1VOTGppNVZtLTB6dlNDeHI4ZjZGMTZ0ZUJaY2NVN2pyUHdYdktTaEs1REVKVTFGMmU5N1J5TlNkVkpOajZ3SnIyVTczbUVFdWF0c1BEX2xienVTd2daTlpxOTVDZlpVLS1FSEszMXVpc3c?oc=5)
 
 ---
 

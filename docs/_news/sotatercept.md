@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sotatercept. 10 vorhergesagte Indikationen."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sotatercept?">
-<strong>Sotatercept</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sotatercept</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sotatercept mit de
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (7)
 
 ### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
 
@@ -111,16 +111,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYTZaT0
 <span class="news-basis">Bezug: “Urothelkarzinom” → vorhergesagte Indikation „transitional cell carcinoma“ (L5)</span>
 
 Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY0ZtTzVsckp4bkNRbXN1cmVGZ2kwNm9BVDhmbGZxMmNqQUF6N2ZZdkN2Q2ZoOFJ6TlRjeEo3RzRkWkVHdFVMUWFTbkxOWVVmWXhMTmRXR0ZRNzUweUx5ODBpd0xSOTFYbkJBUEVUVVVob1JZVmFpUmVubHdaclBEZFNIdzA3S3hZd3lUbDh6dk1uOTV6STFsOVd5cXpsb2h1SUVmX1V1WGxraS1VWlliMl90X2lnNnBZX0JFYXBfejZRazMzbTdscVhRLWl3ZVQ4bHEzYjlwY29fT2J6bUxiY1FRSFVJQTZyOC1xcktxWQ?oc=5)
-
----
-
-### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Hypertonie</span>
-
-<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
 
 ---
 

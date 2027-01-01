@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tocofersolan. 2 vorhergesagte Indikationen."
 permalink: /news/tocofersolan/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Tocofersolan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tocofersolan?">
-<strong>Tocofersolan</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Tocofersolan</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tocofersolan mit d
 <p><a href="{{ '/drugs/tocofersolan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (5)
 
 ### [Eine Frau kauft Aknecreme im Friseursalon, woraufhin ihr Gesicht mit Akne übersät ist.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdDcmx4T3JQaThSU0pncnpTczJrZzJYY1hDeUNqUWFJT2xBRmExbDJJcnAzQnE1MmQ5OVZuVXRnX2h6ODRQTDRXZVRMa09Sajl3clM4MzI5TlVfT1BkQzU0NE5SbkppZldtT0E4SmhHWDFNZ1d2dWJnVy1YUnUzTTlRbHF1NlU?oc=5)
 
@@ -83,16 +83,6 @@ Quelle: [MarktSpiegel](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFo4
 <span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOTVZcllrR0xvTlZCWllTQjNqRWljT2VlM1NOb2RpNVpFX3pDU2lGMzNfYkNkUnVrYUcyU1FqakVBZUNBdGhCUWd6TGoyVTEtaXNWMk5HR3NlUmhfUFcwRVJOZzNmLXNkb3NfSm1wLXlaOWNNczZHV05DdWdHTG1NTW91QnloRzNlOGFpRWFUdw?oc=5)
-
----
-
-### [Akne: Mit Antiandrogenen gegen die Hautläsionen](https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Akne</span>
-
-<span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
-
-Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMingFBVV95cUxPQ054RmVkTExSWWM0dVVSa1VTSUVQZ1Jqem5jWUw1b1BFdzYxNGJoZFIyZ3h2d3NGOW9vcWVBNDgtdC1tZWd2QUxyV21oMmdBMVlCbXlHOElpTmFfU1FrMDJIcDlNSFZTczBBN2czbHZkQnVVMmw5LVJNQjFhblFxTU04VzRlcUF3czM5QnlvaWtYLUhEYXBnUmZJaEFCQQ?oc=5)
 
 ---
 

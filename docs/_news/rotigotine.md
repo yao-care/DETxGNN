@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rotigotine. 10 vorhergesagte Indikationen."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Rotigotine
@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotine mit den
 
 ## Verwandte Nachrichten (50)
 
+### [ADHS-Medikamente: Verordnungsmenge in NRW hat sich mehr als verdoppelt](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeV9YR1dEcVlJWDNWTkNDZHJqQzVBdXhESjljMHc1WHN3bFE2N1FValYzV3ZYZGdFUzR5ZFdRdzRhS1dybERvaFd2d1RNYTF2cUQxUkJVVEVZSzdLUXlwM1dfWXc3Q1B0RmFqRlhJTTBrOHhiRno3LTlvN0J3bUNtYzgzR19TMkloODhWUWNWd01zOHV0bFZLaHl4QnE4c0pkSGFLYk1BZnJwV21DZEJhUVRFSmEyMUV5ajk4TlR2NEpoSGl5SlhjbWZ1TDVreVpaQ0w1WkQ2RU0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeV9YR1dEcVlJWDNWTkNDZHJqQzVBdXhESjljMHc1WHN3bFE2N1FValYzV3ZYZGdFUzR5ZFdRdzRhS1dybERvaFd2d1RNYTF2cUQxUkJVVEVZSzdLUXlwM1dfWXc3Q1B0RmFqRlhJTTBrOHhiRno3LTlvN0J3bUNtYzgzR19TMkloODhWUWNWd01zOHV0bFZLaHl4QnE4c0pkSGFLYk1BZnJwV21DZEJhUVRFSmEyMUV5ajk4TlR2NEpoSGl5SlhjbWZ1TDVreVpaQ0w1WkQ2RU0?oc=5)
+
+---
+
 ### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ADHS</span>
@@ -54,6 +64,46 @@ Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRU
 
 ---
 
+### [Bei TV-Show Ninja Warrior auf RTL mit ADHS und Autismus: Kristin aus Mülheim macht Betroffenen Mut](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVks5MDJ0cm0tclNDd1NzdmE4cE9aWm90bGRGckdxaUV1Z2xfTnlZQ1EtUFQ0RzdKU0hOMUVzNU56bWJKV1Jfa09PTkRpOE9KLTNwR0VFMThLa2V2TUR0cFkweUhGbFJVRnpkWDdvNmxKVmN3ZUpMQlBhcU9vRmdmWlRzNlpnWEdKQmJacFdtWXdPQ0MwaTRHc1hkMGM0YmR0TTJVVlBKU09YWF9sZXE0MjlaZzN4ZVhER3BkOFpKaTRldzV0eWU5eV9ONXpIeTktcFF2UmJueGtTVHZzX0s4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVks5MDJ0cm0tclNDd1NzdmE4cE9aWm90bGRGckdxaUV1Z2xfTnlZQ1EtUFQ0RzdKU0hOMUVzNU56bWJKV1Jfa09PTkRpOE9KLTNwR0VFMThLa2V2TUR0cFkweUhGbFJVRnpkWDdvNmxKVmN3ZUpMQlBhcU9vRmdmWlRzNlpnWEdKQmJacFdtWXdPQ0MwaTRHc1hkMGM0YmR0TTJVVlBKU09YWF9sZXE0MjlaZzN4ZVhER3BkOFpKaTRldzV0eWU5eV9ONXpIeTktcFF2UmJueGtTVHZzX0s4?oc=5)
+
+---
+
+### [Ständig erschöpft im Job? Fünf Strategien für Menschen mit ADHS und Autismus](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUm5Ba3B1bWNhaWV1NFZvams4X2hCek5odnVScWRNVGxUWFY1Rkh2NUZtNlNTdF8zclZzVXd3UTVaX1VCUVlyUkZoSkxfdDBLOXctbGt2Z0RfMmR2N0dUcE9idVRhVnlhSFZreGNHcmJvQjZzMUt2T0ZDM29Bc0VtM3RJQ1ZpcmJRX09PWkE4eTZ5cUZZNXY1TUJLMC10R21RZ3U3OQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUm5Ba3B1bWNhaWV1NFZvams4X2hCek5odnVScWRNVGxUWFY1Rkh2NUZtNlNTdF8zclZzVXd3UTVaX1VCUVlyUkZoSkxfdDBLOXctbGt2Z0RfMmR2N0dUcE9idVRhVnlhSFZreGNHcmJvQjZzMUt2T0ZDM29Bc0VtM3RJQ1ZpcmJRX09PWkE4eTZ5cUZZNXY1TUJLMC10R21RZ3U3OQ?oc=5)
+
+---
+
+### [Judith Holofernes nach ADHS-Diagnose: „Hat bei mir zu sozialen Ängsten geführt“ - Berliner Morgenpost](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzltVkYyQnFTTE4ybXNCNVppbzJJOFZjSG9qaHY3ZlAtSkhiZndnUXl2VXhIcWhIdkRQRi0wYTJoWXBBVWMtb1E4VTJOV2IxZzBaeGtCd0ZCM2hCWGVneGQ5VG5TMUZXcEdGblQ1d2c5MXFFbFR3eUcwVEktVWdqV3FHc1VoOGNhMGxtQk1zQ1N2bGE3SHBhVVc1dzFXU1ZUTndzQ3Jrel9yOGhVMlUwYXFR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzltVkYyQnFTTE4ybXNCNVppbzJJOFZjSG9qaHY3ZlAtSkhiZndnUXl2VXhIcWhIdkRQRi0wYTJoWXBBVWMtb1E4VTJOV2IxZzBaeGtCd0ZCM2hCWGVneGQ5VG5TMUZXcEdGblQ1d2c5MXFFbFR3eUcwVEktVWdqV3FHc1VoOGNhMGxtQk1zQ1N2bGE3SHBhVVc1dzFXU1ZUTndzQ3Jrel9yOGhVMlUwYXFR?oc=5)
+
+---
+
+### [Neulußheim: 2.000 Euro für Autismus- und ADHS-Hilfe gesammelt - Schwetzinger Zeitung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdkYkZTVUFJN2NyRW9WRVJucGVrTWR5Zk1vbjIzaEdxbDlsNGlIYUZGOXJnOWN4OV8tTVJPbmxDalJkM1BsZ2pxdE50dmZmV1g1R1NtS2MyVjlhUWtfclBxUzRNel9uUWJZSGlLWmZxOTNFdkEzTnBLMDJDc0dqamFWMWMyNUt6WUxEQ1I2SEFGdmJOQlNYOVotTWhpSEFjSDcyal9STkNMblFqLWRaN2ZWeFFEdFpIckM1NWRZc3BhRGc3UjBQWW0xcGFobnYzM1gxNmVCeGY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [Schwetzinger Zeitung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdkYkZTVUFJN2NyRW9WRVJucGVrTWR5Zk1vbjIzaEdxbDlsNGlIYUZGOXJnOWN4OV8tTVJPbmxDalJkM1BsZ2pxdE50dmZmV1g1R1NtS2MyVjlhUWtfclBxUzRNel9uUWJZSGlLWmZxOTNFdkEzTnBLMDJDc0dqamFWMWMyNUt6WUxEQ1I2SEFGdmJOQlNYOVotTWhpSEFjSDcyal9STkNMblFqLWRaN2ZWeFFEdFpIckM1NWRZc3BhRGc3UjBQWW0xcGFobnYzM1gxNmVCeGY?oc=5)
+
+---
+
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">ADHS</span>
@@ -61,6 +111,16 @@ Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRU
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
+
+### [Adhs Bei Frauen Als Starke Nutzen](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XZmZ4M2RBV1BmdU9XdGRRTnlwVjBWR2xibmRNOGxoYy1aV2F1SU5xVVpvaHRDMXV6N2pWbkFCTUpVWDZjckUyWEFJWk9TLXlSOFhNYjV5THRxZFJVXzhINWhNOFg1NVQ0blA4VkszZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [RTL+](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XZmZ4M2RBV1BmdU9XdGRRTnlwVjBWR2xibmRNOGxoYy1aV2F1SU5xVVpvaHRDMXV6N2pWbkFCTUpVWDZjckUyWEFJWk9TLXlSOFhNYjV5THRxZFJVXzhINWhNOFg1NVQ0blA4VkszZw?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Quelle: [Allgemeine Zeitung](https://news.google.com/rss/articles/CBMijAFBVV95cU
 <span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
 
 Quelle: [EurekAlert!](https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5)
-
----
-
-### [Schwimmen gegen ADHS: Warum Wasser so beruhigend wirkt](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1YwSTVHMzVFNE42eV96Q29aemtjV042b3pUTnpzMEJHWWxyWksyMExmNWxoYkI2YmF1UGw2U2s1Uk51Wk85TFJBMWFJcmhsUEJvVDlha2NXV3gydmQtNU1iOW1UTWtSeHVxRmZfMUVLUGdxQVVtU2JOYlp0OHczdkMyWXVxWGFaZGJKUmFhWG42bktCN0VHVTBtYjNhNGFhYTVzVHlvQmtUNC1jeHdHSmd0RVdtMWxtQVRKeTUtMDM?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [Spiegel](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1YwSTVHMzVFNE42eV96Q29aemtjV042b3pUTnpzMEJHWWxyWksyMExmNWxoYkI2YmF1UGw2U2s1Uk51Wk85TFJBMWFJcmhsUEJvVDlha2NXV3gydmQtNU1iOW1UTWtSeHVxRmZfMUVLUGdxQVVtU2JOYlp0OHczdkMyWXVxWGFaZGJKUmFhWG42bktCN0VHVTBtYjNhNGFhYTVzVHlvQmtUNC1jeHdHSmd0RVdtMWxtQVRKeTUtMDM?oc=5)
-
----
-
-### [Wir sind Helden: Judith Holofernes über ADHS-Diagnose – „Mit einem Bein im Burnout“ - Berliner Morgenpost](https://news.google.com/rss/articles/CBMizwFBVV95cUxOdnpfX05ETS1CZjRNZF9SSVRueVpmR0lZUHpRaVlnMUswSFI5UVA2QzhnbzhNSHE4QWFkWXhWeGEyMVh6eHA2VEdYdy1ZSW9PRUtDTXkwZjE0TVFDRUoyRkx1UkZXZ0tqWjJOaTJXN25hSTZFdHFzSlZOUl9tem5md05wUDhSN0ZvTDg2d0pvWk9VQ2VaTC1oaGtNLUJNdU5FdThNdWd6MkYzdUNjci1uT1lpMVE1eWxOT2JJNkg2YlZ1N2kzbGUzYXFVSzNFV2M?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMizwFBVV95cUxOdnpfX05ETS1CZjRNZF9SSVRueVpmR0lZUHpRaVlnMUswSFI5UVA2QzhnbzhNSHE4QWFkWXhWeGEyMVh6eHA2VEdYdy1ZSW9PRUtDTXkwZjE0TVFDRUoyRkx1UkZXZ0tqWjJOaTJXN25hSTZFdHFzSlZOUl9tem5md05wUDhSN0ZvTDg2d0pvWk9VQ2VaTC1oaGtNLUJNdU5FdThNdWd6MkYzdUNjci1uT1lpMVE1eWxOT2JJNkg2YlZ1N2kzbGUzYXFVSzNFV2M?oc=5)
-
----
-
-### [Von Arthrose bis ADHS: Ergotherapie Walbrunn in Floß kann viel mehr, als viele wissen](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0dmUWVxOG04NFY0MVpTY3U3cXhlOXBSQ1hZZGxZRTJXTEc2R1NGdXgzLUlzdzU0ZU5xcVN5bUFpVmJpSjR0cTdNUjVFVUxnbDhKNElxR25WQ0ZVWEpHcHQ5UnFaS2pRRmFkbEl1TzdoWm9OREhkNTU5NEE2a1FmRklyaXRHaVBvWHBqVEJramlxOGwzTFA3blpBZnNkZUVfOTFadUhIc1BUQ2MtZkxGU1gyVzd2dU5kclNRMTl4NkljNHhmLVdwSg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">Arthrose</span> <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [Oberpfalzecho](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0dmUWVxOG04NFY0MVpTY3U3cXhlOXBSQ1hZZGxZRTJXTEc2R1NGdXgzLUlzdzU0ZU5xcVN5bUFpVmJpSjR0cTdNUjVFVUxnbDhKNElxR25WQ0ZVWEpHcHQ5UnFaS2pRRmFkbEl1TzdoWm9OREhkNTU5NEE2a1FmRklyaXRHaVBvWHBqVEJramlxOGwzTFA3blpBZnNkZUVfOTFadUhIc1BUQ2MtZkxGU1gyVzd2dU5kclNRMTl4NkljNHhmLVdwSg?oc=5)
-
----
-
-### [Fehlversorgung von Kindern und Jugendlichen mit ADHS? - Gelbe Liste](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3BFVGRvQWI3WGlRZGNSVzEyeXNaSG1JZXp1dm5IOXNCcmxaX1lGU05ZaGp3bExtVEE3TF9fY0doNzJPTElmTVV0ZGFMeFNCaXZ1WU1OblNwMGsyaUt1bWdvemliNXVPSzJXLWliUlRfaTR0SzNRLVY5LTFpcHFzbjhkV1FxNDRFTkc3RGg5am1ISHFrWUVSTk5XT3o?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L5)</span>
-
-Quelle: [Gelbe Liste](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3BFVGRvQWI3WGlRZGNSVzEyeXNaSG1JZXp1dm5IOXNCcmxaX1lGU05ZaGp3bExtVEE3TF9fY0doNzJPTElmTVV0ZGFMeFNCaXZ1WU1OblNwMGsyaUt1bWdvemliNXVPSzJXLWliUlRfaTR0SzNRLVY5LTFpcHFzbjhkV1FxNDRFTkc3RGg5am1ISHFrWUVSTk5XT3o?oc=5)
-
----
-
-### [Neu im Shop: Mini-Buch "Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern"](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">Restless Legs</span>
-
-<span class="news-basis">Bezug: “Restless Legs” → ursprüngliche Indikation</span>
-
-Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5)
-
----
-
-### [Pfizer Schizophrenie-Medikament](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">Schizophrenie</span>
-
-<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
-
-Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5)
 
 ---
 

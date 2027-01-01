@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 50 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -37,6 +37,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 
 ## Verwandte Nachrichten (50)
 
+### [ADHS-Medikamente: Verordnungsmenge in NRW hat sich mehr als verdoppelt](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeV9YR1dEcVlJWDNWTkNDZHJqQzVBdXhESjljMHc1WHN3bFE2N1FValYzV3ZYZGdFUzR5ZFdRdzRhS1dybERvaFd2d1RNYTF2cUQxUkJVVEVZSzdLUXlwM1dfWXc3Q1B0RmFqRlhJTTBrOHhiRno3LTlvN0J3bUNtYzgzR19TMkloODhWUWNWd01zOHV0bFZLaHl4QnE4c0pkSGFLYk1BZnJwV21DZEJhUVRFSmEyMUV5ajk4TlR2NEpoSGl5SlhjbWZ1TDVreVpaQ0w1WkQ2RU0?oc=5)
+
+2026-12-31
+
+Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeV9YR1dEcVlJWDNWTkNDZHJqQzVBdXhESjljMHc1WHN3bFE2N1FValYzV3ZYZGdFUzR5ZFdRdzRhS1dybERvaFd2d1RNYTF2cUQxUkJVVEVZSzdLUXlwM1dfWXc3Q1B0RmFqRlhJTTBrOHhiRno3LTlvN0J3bUNtYzgzR19TMkloODhWUWNWd01zOHV0bFZLaHl4QnE4c0pkSGFLYk1BZnJwV21DZEJhUVRFSmEyMUV5ajk4TlR2NEpoSGl5SlhjbWZ1TDVreVpaQ0w1WkQ2RU0?oc=5)
+
+---
+
 ### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
 
 2026-12-30
@@ -45,11 +53,51 @@ Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRU
 
 ---
 
+### [Bei TV-Show Ninja Warrior auf RTL mit ADHS und Autismus: Kristin aus Mülheim macht Betroffenen Mut](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVks5MDJ0cm0tclNDd1NzdmE4cE9aWm90bGRGckdxaUV1Z2xfTnlZQ1EtUFQ0RzdKU0hOMUVzNU56bWJKV1Jfa09PTkRpOE9KLTNwR0VFMThLa2V2TUR0cFkweUhGbFJVRnpkWDdvNmxKVmN3ZUpMQlBhcU9vRmdmWlRzNlpnWEdKQmJacFdtWXdPQ0MwaTRHc1hkMGM0YmR0TTJVVlBKU09YWF9sZXE0MjlaZzN4ZVhER3BkOFpKaTRldzV0eWU5eV9ONXpIeTktcFF2UmJueGtTVHZzX0s4?oc=5)
+
+2026-12-30
+
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVks5MDJ0cm0tclNDd1NzdmE4cE9aWm90bGRGckdxaUV1Z2xfTnlZQ1EtUFQ0RzdKU0hOMUVzNU56bWJKV1Jfa09PTkRpOE9KLTNwR0VFMThLa2V2TUR0cFkweUhGbFJVRnpkWDdvNmxKVmN3ZUpMQlBhcU9vRmdmWlRzNlpnWEdKQmJacFdtWXdPQ0MwaTRHc1hkMGM0YmR0TTJVVlBKU09YWF9sZXE0MjlaZzN4ZVhER3BkOFpKaTRldzV0eWU5eV9ONXpIeTktcFF2UmJueGtTVHZzX0s4?oc=5)
+
+---
+
+### [Ständig erschöpft im Job? Fünf Strategien für Menschen mit ADHS und Autismus](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUm5Ba3B1bWNhaWV1NFZvams4X2hCek5odnVScWRNVGxUWFY1Rkh2NUZtNlNTdF8zclZzVXd3UTVaX1VCUVlyUkZoSkxfdDBLOXctbGt2Z0RfMmR2N0dUcE9idVRhVnlhSFZreGNHcmJvQjZzMUt2T0ZDM29Bc0VtM3RJQ1ZpcmJRX09PWkE4eTZ5cUZZNXY1TUJLMC10R21RZ3U3OQ?oc=5)
+
+2026-12-30
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUm5Ba3B1bWNhaWV1NFZvams4X2hCek5odnVScWRNVGxUWFY1Rkh2NUZtNlNTdF8zclZzVXd3UTVaX1VCUVlyUkZoSkxfdDBLOXctbGt2Z0RfMmR2N0dUcE9idVRhVnlhSFZreGNHcmJvQjZzMUt2T0ZDM29Bc0VtM3RJQ1ZpcmJRX09PWkE4eTZ5cUZZNXY1TUJLMC10R21RZ3U3OQ?oc=5)
+
+---
+
+### [Judith Holofernes nach ADHS-Diagnose: „Hat bei mir zu sozialen Ängsten geführt“ - Berliner Morgenpost](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzltVkYyQnFTTE4ybXNCNVppbzJJOFZjSG9qaHY3ZlAtSkhiZndnUXl2VXhIcWhIdkRQRi0wYTJoWXBBVWMtb1E4VTJOV2IxZzBaeGtCd0ZCM2hCWGVneGQ5VG5TMUZXcEdGblQ1d2c5MXFFbFR3eUcwVEktVWdqV3FHc1VoOGNhMGxtQk1zQ1N2bGE3SHBhVVc1dzFXU1ZUTndzQ3Jrel9yOGhVMlUwYXFR?oc=5)
+
+2026-12-29
+
+Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzltVkYyQnFTTE4ybXNCNVppbzJJOFZjSG9qaHY3ZlAtSkhiZndnUXl2VXhIcWhIdkRQRi0wYTJoWXBBVWMtb1E4VTJOV2IxZzBaeGtCd0ZCM2hCWGVneGQ5VG5TMUZXcEdGblQ1d2c5MXFFbFR3eUcwVEktVWdqV3FHc1VoOGNhMGxtQk1zQ1N2bGE3SHBhVVc1dzFXU1ZUTndzQ3Jrel9yOGhVMlUwYXFR?oc=5)
+
+---
+
+### [Neulußheim: 2.000 Euro für Autismus- und ADHS-Hilfe gesammelt - Schwetzinger Zeitung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdkYkZTVUFJN2NyRW9WRVJucGVrTWR5Zk1vbjIzaEdxbDlsNGlIYUZGOXJnOWN4OV8tTVJPbmxDalJkM1BsZ2pxdE50dmZmV1g1R1NtS2MyVjlhUWtfclBxUzRNel9uUWJZSGlLWmZxOTNFdkEzTnBLMDJDc0dqamFWMWMyNUt6WUxEQ1I2SEFGdmJOQlNYOVotTWhpSEFjSDcyal9STkNMblFqLWRaN2ZWeFFEdFpIckM1NWRZc3BhRGc3UjBQWW0xcGFobnYzM1gxNmVCeGY?oc=5)
+
+2026-12-29
+
+Quelle: [Schwetzinger Zeitung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdkYkZTVUFJN2NyRW9WRVJucGVrTWR5Zk1vbjIzaEdxbDlsNGlIYUZGOXJnOWN4OV8tTVJPbmxDalJkM1BsZ2pxdE50dmZmV1g1R1NtS2MyVjlhUWtfclBxUzRNel9uUWJZSGlLWmZxOTNFdkEzTnBLMDJDc0dqamFWMWMyNUt6WUxEQ1I2SEFGdmJOQlNYOVotTWhpSEFjSDcyal9STkNMblFqLWRaN2ZWeFFEdFpIckM1NWRZc3BhRGc3UjBQWW0xcGFobnYzM1gxNmVCeGY?oc=5)
+
+---
+
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
 2026-12-29
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
+
+### [Adhs Bei Frauen Als Starke Nutzen](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XZmZ4M2RBV1BmdU9XdGRRTnlwVjBWR2xibmRNOGxoYy1aV2F1SU5xVVpvaHRDMXV6N2pWbkFCTUpVWDZjckUyWEFJWk9TLXlSOFhNYjV5THRxZFJVXzhINWhNOFg1NVQ0blA4VkszZw?oc=5)
+
+2026-12-29
+
+Quelle: [RTL+](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XZmZ4M2RBV1BmdU9XdGRRTnlwVjBWR2xibmRNOGxoYy1aV2F1SU5xVVpvaHRDMXV6N2pWbkFCTUpVWDZjckUyWEFJWk9TLXlSOFhNYjV5THRxZFJVXzhINWhNOFg1NVQ0blA4VkszZw?oc=5)
 
 ---
 
@@ -386,54 +434,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1
 2026-12-04
 
 Quelle: [WAZ](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
-
----
-
-### [zuviel Vermarktung, zu wenig echte Hilfe beim Thema ADHS](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
-
-2026-12-04
-
-Quelle: [NDR.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
-
----
-
-### [ADHS-Nachteilsausgleich bringt Kindern laut Studie nichts - Schweiz heute](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5)
-
-2026-12-04
-
-Quelle: [Schweiz heute](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzhMWElZS0NpWmxQODY3UklJaXR6cERnakx5SENZZ3pVeWxYRmtJNElqWFJNVDVYa2tyNzBxRm5zdExhLTVmNXQxMkVaaHM0T3RsY3hHYlpLU0w4Q0YwWm05X0ZSd1dTbVhGaHZpUzNuTm1zRFB2ZVotdVg1bWFSUFdVWFJhcEpqWkZlUFNqYXdlLXRfQnpuaFZqZzR0MFV3eUw3dA?oc=5)
-
----
-
-### [ADHS: Ernährung, Zink und der Schulalltag - Einsiedler Anzeiger](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFpNTms1ekg3cUNCYWF6VUwzUjZ2eDA5SnpVV1dVdmdGQXdxUXYzc3NsMHZQOVpmeE1KdlYwRHU1a25KT0J2UUdVT1B5eFNKZXlxOC1lVnlsazE3ZTNlaEpwYnFodExkdEctNldzSUhHNmNLMmdUNkgxNUtpSUlhbHJRSjQ3VXRGS0ZvRmV1bw?oc=5)
-
-2026-12-04
-
-Quelle: [Einsiedler Anzeiger](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFpNTms1ekg3cUNCYWF6VUwzUjZ2eDA5SnpVV1dVdmdGQXdxUXYzc3NsMHZQOVpmeE1KdlYwRHU1a25KT0J2UUdVT1B5eFNKZXlxOC1lVnlsazE3ZTNlaEpwYnFodExkdEctNldzSUhHNmNLMmdUNkgxNUtpSUlhbHJRSjQ3VXRGS0ZvRmV1bw?oc=5)
-
----
-
-### [ADHS: An welchem entscheidenden Merkmal Experten erkennen, ob wirklich eine Störung vorliegt](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOWJwYWxHRi1wam0xbHB0UFExVXFaQW11NmtNWW45Z0NxNFEwZk16cFdZZVo2OG9ld2psWnM4ejJSOHJYVkxqWmNSZGZKNy1zbGRXVW5POExmdWpPZFpuUU1SNG5QN2s1VFo3WVFqWUtxMktUOGZjeFhJc1FzY2FaVzhJdjV5dG1aVmUtVXJpcmQ4cXRHOFU0cWd2SXpXOEVlZHdxQWxleU02SFMzeU5pajVBckx2ZndQNlpqRmQwVTMtNzFQZXp6UjFhTFRYSVFzb3MzcXU5SlZ3V0M3TWdjX0F5QlgtSEpqTktLdg?oc=5)
-
-2026-12-03
-
-Quelle: [WELT](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOWJwYWxHRi1wam0xbHB0UFExVXFaQW11NmtNWW45Z0NxNFEwZk16cFdZZVo2OG9ld2psWnM4ejJSOHJYVkxqWmNSZGZKNy1zbGRXVW5POExmdWpPZFpuUU1SNG5QN2s1VFo3WVFqWUtxMktUOGZjeFhJc1FzY2FaVzhJdjV5dG1aVmUtVXJpcmQ4cXRHOFU0cWd2SXpXOEVlZHdxQWxleU02SFMzeU5pajVBckx2ZndQNlpqRmQwVTMtNzFQZXp6UjFhTFRYSVFzb3MzcXU5SlZ3V0M3TWdjX0F5QlgtSEpqTktLdg?oc=5)
-
----
-
-### [Christian Wolf spricht offen über seinen Alltag mit ADHS](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlowRVJETDYteVB0Rk5BU29kNHltdjFLLWROczNRZlVTR19rU1FZUExFM3VIZmZBRUpmeGZuZE5CQUZWTjZsMEtVX3J4MUNCazVXTXJGNUNSbTA4ZzU1ZFVUTWpya0NQS25xODVLNzNBaE9iU0JGczNweU9YLVhISGR0QzFWcGhORjhzWTVFdmlCWGVRTHZaeldBaWFILUtobGgxUEZEQQ?oc=5)
-
-2026-12-03
-
-Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlowRVJETDYteVB0Rk5BU29kNHltdjFLLWROczNRZlVTR19rU1FZUExFM3VIZmZBRUpmeGZuZE5CQUZWTjZsMEtVX3J4MUNCazVXTXJGNUNSbTA4ZzU1ZFVUTWpya0NQS25xODVLNzNBaE9iU0JGczNweU9YLVhISGR0QzFWcGhORjhzWTVFdmlCWGVRTHZaeldBaWFILUtobGgxUEZEQQ?oc=5)
-
----
-
-### [ADHS Diagnose: „Mein Mann meint, die `richtige Erziehung` würde das regeln“ - Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVnJxdVhxckRoYzJOLVUzYjdFaVhteFVlT0RSanE1cVhpU0RKbk9ndzJRbEFYdWNZVjZLZUw5cy1WUHg2czQ0Xy0td3ZjQjdKa3lJUHdxNF9PSzJBYklWbg?oc=5)
-
-2026-12-03
-
-Quelle: [Stadt Land Mama](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVnJxdVhxckRoYzJOLVUzYjdFaVhteFVlT0RSanE1cVhpU0RKbk9ndzJRbEFYdWNZVjZLZUw5cy1WUHg2czQ0Xy0td3ZjQjdKa3lJUHdxNF9PSzJBYklWbg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bupropion. 10 vorhergesagte Indikationen."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Bupropion
@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bupropion mit den 
 
 ## Verwandte Nachrichten (50)
 
+### [ADHS-Medikamente: Verordnungsmenge in NRW hat sich mehr als verdoppelt](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeV9YR1dEcVlJWDNWTkNDZHJqQzVBdXhESjljMHc1WHN3bFE2N1FValYzV3ZYZGdFUzR5ZFdRdzRhS1dybERvaFd2d1RNYTF2cUQxUkJVVEVZSzdLUXlwM1dfWXc3Q1B0RmFqRlhJTTBrOHhiRno3LTlvN0J3bUNtYzgzR19TMkloODhWUWNWd01zOHV0bFZLaHl4QnE4c0pkSGFLYk1BZnJwV21DZEJhUVRFSmEyMUV5ajk4TlR2NEpoSGl5SlhjbWZ1TDVreVpaQ0w1WkQ2RU0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeV9YR1dEcVlJWDNWTkNDZHJqQzVBdXhESjljMHc1WHN3bFE2N1FValYzV3ZYZGdFUzR5ZFdRdzRhS1dybERvaFd2d1RNYTF2cUQxUkJVVEVZSzdLUXlwM1dfWXc3Q1B0RmFqRlhJTTBrOHhiRno3LTlvN0J3bUNtYzgzR19TMkloODhWUWNWd01zOHV0bFZLaHl4QnE4c0pkSGFLYk1BZnJwV21DZEJhUVRFSmEyMUV5ajk4TlR2NEpoSGl5SlhjbWZ1TDVreVpaQ0w1WkQ2RU0?oc=5)
+
+---
+
 ### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ADHS</span>
@@ -54,6 +64,46 @@ Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRU
 
 ---
 
+### [Bei TV-Show Ninja Warrior auf RTL mit ADHS und Autismus: Kristin aus Mülheim macht Betroffenen Mut](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVks5MDJ0cm0tclNDd1NzdmE4cE9aWm90bGRGckdxaUV1Z2xfTnlZQ1EtUFQ0RzdKU0hOMUVzNU56bWJKV1Jfa09PTkRpOE9KLTNwR0VFMThLa2V2TUR0cFkweUhGbFJVRnpkWDdvNmxKVmN3ZUpMQlBhcU9vRmdmWlRzNlpnWEdKQmJacFdtWXdPQ0MwaTRHc1hkMGM0YmR0TTJVVlBKU09YWF9sZXE0MjlaZzN4ZVhER3BkOFpKaTRldzV0eWU5eV9ONXpIeTktcFF2UmJueGtTVHZzX0s4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVks5MDJ0cm0tclNDd1NzdmE4cE9aWm90bGRGckdxaUV1Z2xfTnlZQ1EtUFQ0RzdKU0hOMUVzNU56bWJKV1Jfa09PTkRpOE9KLTNwR0VFMThLa2V2TUR0cFkweUhGbFJVRnpkWDdvNmxKVmN3ZUpMQlBhcU9vRmdmWlRzNlpnWEdKQmJacFdtWXdPQ0MwaTRHc1hkMGM0YmR0TTJVVlBKU09YWF9sZXE0MjlaZzN4ZVhER3BkOFpKaTRldzV0eWU5eV9ONXpIeTktcFF2UmJueGtTVHZzX0s4?oc=5)
+
+---
+
+### [Ständig erschöpft im Job? Fünf Strategien für Menschen mit ADHS und Autismus](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUm5Ba3B1bWNhaWV1NFZvams4X2hCek5odnVScWRNVGxUWFY1Rkh2NUZtNlNTdF8zclZzVXd3UTVaX1VCUVlyUkZoSkxfdDBLOXctbGt2Z0RfMmR2N0dUcE9idVRhVnlhSFZreGNHcmJvQjZzMUt2T0ZDM29Bc0VtM3RJQ1ZpcmJRX09PWkE4eTZ5cUZZNXY1TUJLMC10R21RZ3U3OQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUm5Ba3B1bWNhaWV1NFZvams4X2hCek5odnVScWRNVGxUWFY1Rkh2NUZtNlNTdF8zclZzVXd3UTVaX1VCUVlyUkZoSkxfdDBLOXctbGt2Z0RfMmR2N0dUcE9idVRhVnlhSFZreGNHcmJvQjZzMUt2T0ZDM29Bc0VtM3RJQ1ZpcmJRX09PWkE4eTZ5cUZZNXY1TUJLMC10R21RZ3U3OQ?oc=5)
+
+---
+
+### [Judith Holofernes nach ADHS-Diagnose: „Hat bei mir zu sozialen Ängsten geführt“ - Berliner Morgenpost](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzltVkYyQnFTTE4ybXNCNVppbzJJOFZjSG9qaHY3ZlAtSkhiZndnUXl2VXhIcWhIdkRQRi0wYTJoWXBBVWMtb1E4VTJOV2IxZzBaeGtCd0ZCM2hCWGVneGQ5VG5TMUZXcEdGblQ1d2c5MXFFbFR3eUcwVEktVWdqV3FHc1VoOGNhMGxtQk1zQ1N2bGE3SHBhVVc1dzFXU1ZUTndzQ3Jrel9yOGhVMlUwYXFR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzltVkYyQnFTTE4ybXNCNVppbzJJOFZjSG9qaHY3ZlAtSkhiZndnUXl2VXhIcWhIdkRQRi0wYTJoWXBBVWMtb1E4VTJOV2IxZzBaeGtCd0ZCM2hCWGVneGQ5VG5TMUZXcEdGblQ1d2c5MXFFbFR3eUcwVEktVWdqV3FHc1VoOGNhMGxtQk1zQ1N2bGE3SHBhVVc1dzFXU1ZUTndzQ3Jrel9yOGhVMlUwYXFR?oc=5)
+
+---
+
+### [Neulußheim: 2.000 Euro für Autismus- und ADHS-Hilfe gesammelt - Schwetzinger Zeitung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdkYkZTVUFJN2NyRW9WRVJucGVrTWR5Zk1vbjIzaEdxbDlsNGlIYUZGOXJnOWN4OV8tTVJPbmxDalJkM1BsZ2pxdE50dmZmV1g1R1NtS2MyVjlhUWtfclBxUzRNel9uUWJZSGlLWmZxOTNFdkEzTnBLMDJDc0dqamFWMWMyNUt6WUxEQ1I2SEFGdmJOQlNYOVotTWhpSEFjSDcyal9STkNMblFqLWRaN2ZWeFFEdFpIckM1NWRZc3BhRGc3UjBQWW0xcGFobnYzM1gxNmVCeGY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [Schwetzinger Zeitung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdkYkZTVUFJN2NyRW9WRVJucGVrTWR5Zk1vbjIzaEdxbDlsNGlIYUZGOXJnOWN4OV8tTVJPbmxDalJkM1BsZ2pxdE50dmZmV1g1R1NtS2MyVjlhUWtfclBxUzRNel9uUWJZSGlLWmZxOTNFdkEzTnBLMDJDc0dqamFWMWMyNUt6WUxEQ1I2SEFGdmJOQlNYOVotTWhpSEFjSDcyal9STkNMblFqLWRaN2ZWeFFEdFpIckM1NWRZc3BhRGc3UjBQWW0xcGFobnYzM1gxNmVCeGY?oc=5)
+
+---
+
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">ADHS</span>
@@ -61,6 +111,16 @@ Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRU
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
+
+### [Adhs Bei Frauen Als Starke Nutzen](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XZmZ4M2RBV1BmdU9XdGRRTnlwVjBWR2xibmRNOGxoYy1aV2F1SU5xVVpvaHRDMXV6N2pWbkFCTUpVWDZjckUyWEFJWk9TLXlSOFhNYjV5THRxZFJVXzhINWhNOFg1NVQ0blA4VkszZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [RTL+](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XZmZ4M2RBV1BmdU9XdGRRTnlwVjBWR2xibmRNOGxoYy1aV2F1SU5xVVpvaHRDMXV6N2pWbkFCTUpVWDZjckUyWEFJWk9TLXlSOFhNYjV5THRxZFJVXzhINWhNOFg1NVQ0blA4VkszZw?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Quelle: [Oberpfalzecho](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0d
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [Gelbe Liste](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3BFVGRvQWI3WGlRZGNSVzEyeXNaSG1JZXp1dm5IOXNCcmxaX1lGU05ZaGp3bExtVEE3TF9fY0doNzJPTElmTVV0ZGFMeFNCaXZ1WU1OblNwMGsyaUt1bWdvemliNXVPSzJXLWliUlRfaTR0SzNRLVY5LTFpcHFzbjhkV1FxNDRFTkc3RGg5am1ISHFrWUVSTk5XT3o?oc=5)
-
----
-
-### [ADHS: Extrazeit und Pausen bringen Schulkindern nichts - Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [Der Bund](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFNWEQxcFRYUVJOWWdwbHJKaEVwTlpVYVJKdWRZeGVBQXhieVVVbXFUMXBxTDJYUjUwQjVUVWF1VzNNUXRheFdNN01kdGlhMTE3ejk0cC15SlQwWm9IWFB6Y0FkTkVyUS1OYUFpWnp1eUJNcWU4eE5uaGhFc2NianloNGM4NFpIVjJkdFRVTGNoaVZS?oc=5)
-
----
-
-### [ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
-
----
-
-### [Reizüberflutung: So erging es Marco mit ADHS im "Forsthaus"](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
-
----
-
-### [Studierende bringen jungen Menschen das Wissen über ADHS näher.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1ZwbVBacEw0bzJTR2pIUzRSajNEZk96WnZlTDdhQlJmWlNtLUhfWHhrdXVqUG1BbllIRjN6RnZRMnZBd1JhN0FCX1FkMHoyRldXeV9VRnhEb2Q2amE3aGZEeWNYamZUMjE3bEZ2YlJWcmpNcHB6Nl9wQS1jUg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkMya1ZwbVBacEw0bzJTR2pIUzRSajNEZk96WnZlTDdhQlJmWlNtLUhfWHhrdXVqUG1BbllIRjN6RnZRMnZBd1JhN0FCX1FkMHoyRldXeV9VRnhEb2Q2amE3aGZEeWNYamZUMjE3bEZ2YlJWcmpNcHB6Nl9wQS1jUg?oc=5)
-
----
-
-### [Lehrerin mit ADHS: „Ich bin drei Hamster in einem Trenchcoat“](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [WAZ](https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1FrSTRmelNlSHNrTlk0dVhkcmRTTE9Sa2oyVU1FVmJrR01zTlEzay13bndIaDFrVVBISFRTbFVMQnlHLU9VN0c3R2dKTTFGYmw4MjZORndSckUxYjRsQ0dqTUpHYmJUV1B1THZXXzhYakMzNFZacjBNUzd0OWVCbFdxYWpNSnhoUGJ1c19EMjl1by1Cbjg5RzRIYmZmU09QZEhpQXo3Sm5DMkdnMVZPQ0xpQTlTLW15dl83R2pZYndQWGN6X1E?oc=5)
-
----
-
-### [zuviel Vermarktung, zu wenig echte Hilfe beim Thema ADHS](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [NDR.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEE3SUxrMkdoWmF3V3FOOFFiUEEtY2R4Tjk0WDhqQWFqRlV4Um1LV1dSUXRFZ0hJbVBPYVJiNFE3VGxRMlI3U3JXVEZraHV0X19QaU1vTHphQzJRRmdSYllPUXJvNUlfSllTOTRUSjVOZ0dtWEo1WFBMdVNQakk3VnRfSzlFT1V2WGRWOEg1cVI5NDVIbE45VnR6elVudjdBanc?oc=5)
 
 ---
 
