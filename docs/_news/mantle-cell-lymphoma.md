@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Mantelzell-Lymphom (mantle cell lymphoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Mantelzell-Lymphom (mantle cell lymphoma). 4 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Mantelzell-Lymphom (mantle cell lymphoma). 5 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Mantelzell-Lymphom (mantle cell lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Mantelzell-Lymphom (mantle cell lymphoma)?">
-<strong>Mantelzell-Lymphom (mantle cell lymphoma)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Mantelzell-Lymphom (mantle cell lymphoma)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Mantelzell-Lympho
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [TransThera Sciences verabreicht im Rahmen einer Studie erstmals einem Patienten ein Medikament gegen Mantelzell-Lymphom - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWjd2T3VRUjhpN04wdEszdU8tRmNGZTdoUTczTUdsdDF6cnlPR3pZV2xZRVdrWndRQUJ5VWs3Ty1SZVNTYnRGMmdHenBQN3NOMXdWWHpQRzB1MjZWTjRfX2c0SFBlN2xhNW02MmtaY01NeVNnM2h3VEVkOGt6ajdUVVVaLXFZWEhDb1B0aS1HVGExX1A4VkhCNmJfNU9IcjU2TzhsQ0t1aTE1UnpwQXZUQ3p6WW9HS3A2djdJTmZSdFdQaFlZVlR0ZHFHZ0RrMzVETlc1Rk1tWkRVT2xIb3V3X1VIemlmNkx0WVBfYXFGakhScy1xblBMcDF3?oc=5)
+
+2026-12-28
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWjd2T3VRUjhpN04wdEszdU8tRmNGZTdoUTczTUdsdDF6cnlPR3pZV2xZRVdrWndRQUJ5VWs3Ty1SZVNTYnRGMmdHenBQN3NOMXdWWHpQRzB1MjZWTjRfX2c0SFBlN2xhNW02MmtaY01NeVNnM2h3VEVkOGt6ajdUVVVaLXFZWEhDb1B0aS1HVGExX1A4VkhCNmJfNU9IcjU2TzhsQ0t1aTE1UnpwQXZUQ3p6WW9HS3A2djdJTmZSdFdQaFlZVlR0ZHFHZ0RrMzVETlc1Rk1tWkRVT2xIb3V3X1VIemlmNkx0WVBfYXFGakhScy1xblBMcDF3?oc=5)
+
+---
 
 ### [Sonrotoclax: Neuer Ansatz beim Mantelzell-Lymphom - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmdHRmFtTkU1QnpYbnhfc2I2QW53YnF6UDhBdFBMdjZXZXhTaDRpQzM0LUhGa2JOSkJMN256WXV1LVBGeWU2ZUdSSDE1S1dyQzFkellsZGlJNmhWLUlrRU9rVTJLS19CUlJ0WU5CNFRYV3RvdzNCZ1RkS0E2MnhDcUVWMTRLb2dLb284?oc=5)
 

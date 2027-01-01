@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Treprostinil. 5 vorhergesagte Indikationen."
 permalink: /news/treprostinil/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Treprostinil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Treprostinil?">
-<strong>Treprostinil</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Treprostinil</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Treprostinil mit d
 <p><a href="{{ '/drugs/treprostinil/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Rotwein gegen Lungenhochdruck: Nur ein Mythos oder mehr? - PTA IN LOVE](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVNXZ0JzbTlhZDAtMTJ6bHpzQXBJc2llejdhQ1JzZjJ3Tng2cU9XRlNmajNmTmtzaXJTbjhjYVB2djZuUXllMkhKaldDSUNTT3dxal8yenJVRW1jdjlwNjhxTmR2dEh5R2pYajBjQ2doamNyOEhHWGdKN05JQTNocGtHWGxscVFnSlE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Lungenhochdruck</span>
+
+<span class="news-basis">Bezug: “Lungenhochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [PTA IN LOVE](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVNXZ0JzbTlhZDAtMTJ6bHpzQXBJc2llejdhQ1JzZjJ3Tng2cU9XRlNmajNmTmtzaXJTbjhjYVB2djZuUXllMkhKaldDSUNTT3dxal8yenJVRW1jdjlwNjhxTmR2dEh5R2pYajBjQ2doamNyOEhHWGdKN05JQTNocGtHWGxscVFnSlE?oc=5)
+
+---
 
 ### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Duvelisib. 7 vorhergesagte Indikationen."
 permalink: /news/duvelisib/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Duvelisib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Duvelisib?">
-<strong>Duvelisib</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Duvelisib</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Duvelisib mit den 
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (9)
+
+### [TransThera Sciences verabreicht im Rahmen einer Studie erstmals einem Patienten ein Medikament gegen Mantelzell-Lymphom - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWjd2T3VRUjhpN04wdEszdU8tRmNGZTdoUTczTUdsdDF6cnlPR3pZV2xZRVdrWndRQUJ5VWs3Ty1SZVNTYnRGMmdHenBQN3NOMXdWWHpQRzB1MjZWTjRfX2c0SFBlN2xhNW02MmtaY01NeVNnM2h3VEVkOGt6ajdUVVVaLXFZWEhDb1B0aS1HVGExX1A4VkhCNmJfNU9IcjU2TzhsQ0t1aTE1UnpwQXZUQ3p6WW9HS3A2djdJTmZSdFdQaFlZVlR0ZHFHZ0RrMzVETlc1Rk1tWkRVT2xIb3V3X1VIemlmNkx0WVBfYXFGakhScy1xblBMcDF3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Mantelzell-Lymphom</span>
+
+<span class="news-basis">Bezug: “Mantelzell-Lymphom” → vorhergesagte Indikation „Mantelzell-Lymphom (mantle cell lymphoma)“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWjd2T3VRUjhpN04wdEszdU8tRmNGZTdoUTczTUdsdDF6cnlPR3pZV2xZRVdrWndRQUJ5VWs3Ty1SZVNTYnRGMmdHenBQN3NOMXdWWHpQRzB1MjZWTjRfX2c0SFBlN2xhNW02MmtaY01NeVNnM2h3VEVkOGt6ajdUVVVaLXFZWEhDb1B0aS1HVGExX1A4VkhCNmJfNU9IcjU2TzhsQ0t1aTE1UnpwQXZUQ3p6WW9HS3A2djdJTmZSdFdQaFlZVlR0ZHFHZ0RrMzVETlc1Rk1tWkRVT2xIb3V3X1VIemlmNkx0WVBfYXFGakhScy1xblBMcDF3?oc=5)
+
+---
 
 ### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
 

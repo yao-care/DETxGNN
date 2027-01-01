@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentan. 8 vorhergesagte Indikationen."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bosentan?">
-<strong>Bosentan</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Bosentan</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentan mit den n
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
+
+### [Rotwein gegen Lungenhochdruck: Nur ein Mythos oder mehr? - PTA IN LOVE](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVNXZ0JzbTlhZDAtMTJ6bHpzQXBJc2llejdhQ1JzZjJ3Tng2cU9XRlNmajNmTmtzaXJTbjhjYVB2djZuUXllMkhKaldDSUNTT3dxal8yenJVRW1jdjlwNjhxTmR2dEh5R2pYajBjQ2doamNyOEhHWGdKN05JQTNocGtHWGxscVFnSlE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Lungenhochdruck</span>
+
+<span class="news-basis">Bezug: “Lungenhochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [PTA IN LOVE](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVNXZ0JzbTlhZDAtMTJ6bHpzQXBJc2llejdhQ1JzZjJ3Tng2cU9XRlNmajNmTmtzaXJTbjhjYVB2djZuUXllMkhKaldDSUNTT3dxal8yenJVRW1jdjlwNjhxTmR2dEh5R2pYajBjQ2doamNyOEhHWGdKN05JQTNocGtHWGxscVFnSlE?oc=5)
+
+---
 
 ### [Der Mann dachte, seine Gicht sei zurückgekehrt, und war schockiert, als er erfuhr, dass er an Leukämie erkrankt war.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VJTDRaanU5MmlpMXRQdnV6eGJtQWxob2xNUjZCUTBUeGN3RDBsRDhNSUJsdmN1eEdHby0yS2M2SHRxYlJwN0tHb1RYV01IUVVBcVI4UmswNmtwZ3dnM3lFTWVPaXJsRE9EZERTTmJrWDdSeEVjdklxQjFFS2FYcnJsLWE4X1A3SU9iMl9WaFFVWXF2eXBoOTFPYnJiY2s?oc=5)
 

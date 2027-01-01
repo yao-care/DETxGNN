@@ -1,382 +1,278 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-31T22:10:19.134046+00:00",
-  "count": 30,
+  "fetched_at": "2027-01-01T03:12:21.647698+00:00",
+  "count": 53,
   "queries": [
-    "Aussatz",
-    "Autoimmunoophoritis",
-    "Autosomal-rezessives familiäres Mittelmeerfieber",
-    "Autosomale Thrombozytopenie mit normalen Thrombozyten",
-    "BCR-ABL-positive CML",
-    "Bacteroidaceae-Infektionen",
-    "Badeotitis",
-    "Bakterielle Arthritis",
-    "Basilarismigräne",
-    "Bauchfellentzündung",
-    "Bauchfellmesotheliom",
-    "Bauchhöhlenschwangerschaft",
-    "Bauchspeicheldrüsenentzündung",
-    "Bauchtyphus",
-    "Beckenvarizen",
-    "Beckenvenensporn",
-    "Beckenvenensyndrom",
-    "Benigne paroxysmale Tortikollis des Säuglingsalters",
-    "Benigner paroxysmaler Torticollis des Säuglingsalters",
-    "Berufsdermatose",
-    "Beta-Ketothiolase-Mangel",
-    "Bewegungsstörung",
-    "Bindehautentzündung",
-    "Bland-White-Garland-Syndrom",
-    "Blasenbilharziose",
-    "Blasenkarzinom",
-    "Blasenkrebs",
-    "Blasentumor",
-    "Blastenkrise",
-    "Blastenschub",
-    "Blau-Syndrom",
-    "Blinddarmentzündung",
-    "Blue-Toe-Syndrom",
-    "Bluterkrankheit",
-    "Blutgruppeninkompatibilität",
-    "Blutgruppenunverträglichkeit",
-    "Borkenflechte",
-    "Borreliose",
-    "Bovines Herpesvirus 1",
-    "Brachydaktylie-Syndaktylie-Syndrom",
-    "Brachyolmie",
-    "Brenner-Tumor",
-    "Bulbäre Poliomyelitis",
-    "Bösartiges Katarrhalfieber",
-    "C1-Inhibitor-Mangel",
-    "CETP-Mangel",
-    "CMV-Infektion",
-    "CRION",
-    "Candida-Infektion",
-    "Candida-Ösophagitis",
-    "Candidose",
-    "Cataracta matura",
-    "Cauda-equina-Syndrom",
-    "Central-Core-Krankheit",
-    "Central-Core-Myopathie",
-    "Chagas-Kardiomyopathie",
-    "Cholesterinester-Speicherkrankheit",
-    "Cholesterinester-Transferprotein-Mangel",
-    "Chondroides Hamartom",
-    "Chondrom"
+    "Lagophthalmus",
+    "Langerhans-Zell-Histiozytose",
+    "Langerhanszell-Histiozytose",
+    "Laubry-Pezzi-Syndrom",
+    "Leberangiosarkom",
+    "Leberegelbefall",
+    "Leberinfarkt",
+    "Lebersarkom",
+    "Leichtketten-Amyloidose",
+    "Lepra",
+    "Lesch-Nyhan-Syndrom",
+    "Lewy-Body-Demenz",
+    "Lewy-Körper-Demenz",
+    "Lewy-Körperchen-Demenz",
+    "Liposarkom",
+    "Luftröhrenverengung",
+    "Luminal-A-Brustkrebs",
+    "Luminal-B-Brustkrebs",
+    "Luminaler Brusttumor Typ A oder B",
+    "Lungen-AV-Malformation",
+    "Lungenhamartom",
+    "Lungenhochdruck",
+    "Lyme-Borreliose",
+    "Lyme-Krankheit",
+    "Lymphangiektasie",
+    "Lymphangioleiomyomatose",
+    "Lymphangiomyom",
+    "Lymphosarkom",
+    "Lysosomale Speicherkrankheit mit Skelettbeteiligung",
+    "MALS",
+    "MEN-Syndrom",
+    "MGUS",
+    "MPS I",
+    "Magenadenokarzinom und proximale Polyposis des Magens",
+    "Magengeschwür",
+    "Magenlähmung",
+    "Malan-Syndrom",
+    "Malaria tropica",
+    "Maligne hypertensive Nierenerkrankung",
+    "Mammakarzinom der Frau",
+    "Manische bipolare affektive Störung",
+    "Mantelzell-Lymphom",
+    "Mantelzelllymphom",
+    "Marcothrombozytopenie mit Mitralklappeninsuffizienz",
+    "May-Thurner-Syndrom",
+    "Mediasklerose",
+    "Medikamenteninduzierte Osteoporose",
+    "Medulloblastom mit ausgeprägter Nodularität",
+    "Megaloblastenanämie",
+    "Megaloblastäre Anämie",
+    "Melanom",
+    "Meningokokken",
+    "Meningokokken-Erkrankung",
+    "Meningokokken-Infektion",
+    "Meningokokken-Meningitis",
+    "Meningokokken-Sepsis",
+    "Meningokokkensepsis",
+    "Mesenchymom",
+    "Metachromatische Leukodystrophie",
+    "Methämoglobinreduktase-Mangel"
   ],
-  "failed": 2,
+  "failed": 1,
   "news": [
     {
-      "id": "b1758a32f030",
-      "title": "Vom Papst Silvester I. zum Silvester - Swiss-Cath.ch",
-      "published": "2026-12-31T06:34:22+00:00",
-      "summary": "Vom Papst Silvester I. zum Silvester&nbsp;&nbsp;Swiss-Cath.ch",
-      "sources": [
-        {
-          "name": "Swiss-Cath.ch",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zV0FjQ09kLXNubExtUHBtUTY0cGZmU2ctZFZMakg0ZDl2NmJ3WWI1ZGx6eTc3bjZOeUJJeENFNnpScS1XSnJUZFFDMlJSUDYxZThlblBydnRtdDk2QjNYQ3VhUmZsSFpMOW1FREF6WkhJaE5QdzhrTw?oc=5"
-        }
-      ],
-      "query": "Aussatz"
-    },
-    {
-      "id": "27c29a12900c",
-      "title": "Lassen Sie sich vorsorglich gegen Mumps impfen. - Vietnam.vn",
-      "published": "2026-12-25T02:09:33+00:00",
-      "summary": "Lassen Sie sich vorsorglich gegen Mumps impfen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0dd2f880548e",
+      "title": "Achtjähriges H'Mông-Mädchen, das im K-Krankenhaus eine Krebsbehandlung durchmacht: Sie wäscht ihre eigene Wäsche, spült das Geschirr und fungiert als Dolmetscherin für ihre Mutter. - Vietnam.vn",
+      "published": "2026-12-30T14:54:03+00:00",
+      "summary": "Achtjähriges H'Mông-Mädchen, das im K-Krankenhaus eine Krebsbehandlung durchmacht: Sie wäscht ihre eigene Wäsche, spült das Geschirr und fungiert als Dolmetscherin für ihre Mutter.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XQWNPdE54V0g4NGtqVWJHSno3RVlaMDVQYmJMSWRjNUNTci1RYnNET2h6M2xyTjhSWERsbWhXQmJ4dVQ1VG1nNFFBekp5d1dFelV5a3lUMWhvcGJjNmlRQUMyS295VUNUeUttNUZ2VkdXNnlV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3F4M1Z6czY2ZGk1V2RKQWxDTFhHVjZwM2tzU2t1MWFDWERLYW82QUNhaGJuYWlPdzd5eDRwNXFPbTRrRnN5aG56UGRQaXJsTkRZX3laeUFHbVB6cE9keFV4Vlg2TTZWNlBzMGg2S1pKQ2EydzZ4ZG1jLV9QUnJnLVc4dERhdVlGcHJXRnMxXzFfTjJMSF94c0RRaFpqcjc5cjZCc3hKYWZsOGpzcnZzYjc2R0Y?oc=5"
         }
       ],
-      "query": "Bauchspeicheldrüsenentzündung"
+      "query": "Langerhans-Zell-Histiozytose"
     },
     {
-      "id": "9e4d94f68f58",
-      "title": "Eine tückische Krankheit ließ einen früheren Darts-Weltmeister tief fallen - SPORT1",
-      "published": "2026-12-27T10:59:00+00:00",
-      "summary": "Eine tückische Krankheit ließ einen früheren Darts-Weltmeister tief fallen&nbsp;&nbsp;SPORT1",
-      "sources": [
-        {
-          "name": "SPORT1",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRndLM1JlZ0tIZnhhcnJxWlk5elBnWnRpaUxOeUlVVUdRcXpOOTJQTEwwUE0wR2NUeXVqQV9UVG1yVm13cUxnMXJ1S1p0d2oxODZYQ1A5NUo0NUN6QVpCMnNWWE40SUhzRXhsQWZaMDNoTnM3cFdpeDNTNTZpOWNvN2dFdmdHU25xSmw1dnpmazNLS3g3NWFwM0tGOWpCMTVJTDN2OW9lYS1uTE5XZndqN2tJYnpZOWg0V2dQaEliVl8?oc=5"
-        }
-      ],
-      "query": "Bewegungsstörung"
-    },
-    {
-      "id": "902f88d122dd",
-      "title": "Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs. - Vietnam.vn",
-      "published": "2026-12-27T00:53:49+00:00",
-      "summary": "Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e37cee2bf574",
+      "title": "Das 8-jährige Mädchen, das einen schweren Rucksack trug, kam im K-Krankenhaus an: „Ich wasche meine Wäsche selbst, spüle das Geschirr und dolmetsche sogar für meine Mutter.“ - Vietnam.vn",
+      "published": "2026-12-30T12:05:42+00:00",
+      "summary": "Das 8-jährige Mädchen, das einen schweren Rucksack trug, kam im K-Krankenhaus an: „Ich wasche meine Wäsche selbst, spüle das Geschirr und dolmetsche sogar für meine Mutter.“&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeVktb2Z2WFc1SzFQcl82ejZrSENZc1VMYVUwS0lXWjg3VnlMcUEzd2RnR2w1cUl1bVQ1YzdERHpUTVFIV2RUQTdnRWpvUkdGZHU3TWJ3OGJuTVcxNFF3aHkwdzdPT3NfYUVrLXo1Q0duczhaZzVJWFNRbU5NNkZteHNhMmFYdEpjZDlxOVdNTWZza2dudXdYVUJuUEVxZmFlN3pHdjRVVVB3YUwzbXBvenVqUWF3UjFmaUd3MDFRMUZ6ZzhWMlhNcVR6bw?oc=5"
         }
       ],
-      "query": "Bindehautentzündung"
+      "query": "Langerhans-Zell-Histiozytose"
     },
     {
-      "id": "d45cfb70608d",
-      "title": "Zwillingszoff: Anke Engelkes Silvesterfilm in der ARD - FAZ",
-      "published": "2026-12-31T13:45:00+00:00",
-      "summary": "Zwillingszoff: Anke Engelkes Silvesterfilm in der ARD&nbsp;&nbsp;FAZ",
+      "id": "ce306ec79af9",
+      "title": "Achtjähriges Mädchen im K-Krankenhaus löst einen Sturm der Entrüstung in den sozialen Medien aus: Ihr tapferer Behandlungsweg - Vietnam.vn",
+      "published": "2026-12-30T03:39:55+00:00",
+      "summary": "Achtjähriges Mädchen im K-Krankenhaus löst einen Sturm der Entrüstung in den sozialen Medien aus: Ihr tapferer Behandlungsweg&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "FAZ",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcEJOWldSUU5zWU1JVFdURXBrWW5VdWcwMXBtd1VTb3NyNHJIb3F5QUdxVi1UNW9TQnJ1OFdTX21VdU9veVpreW5NbDU3WE1tcWliLW5jazlkNzFuc0N2SW5qSVlBMVRxX1Z5MnY3RUUydThZbE9sUGJmZXVzVXJvVS1iMk13ZzZkZmlkWDJ3TGxTcm5BbmtUWFlDWXJCeWVPWW9hbm1QZlJpdFdHeGszS25ocmxFS0ZqWVlFWnJsREphNTdaOV9mdmpIQlhKXzg?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1hkM0l3bEZxVmMtTV8xbDU5YWk1M1ZvY3NJRUNZZHFseHB0Y0lfMmtyR0VTcGJPRTdJVVNvS3ZkaFpvLWpzbEp3UnhQX1c3UTdHQnB4RG8yWFFBRUJKdDhJYVhLOHk1bF9iMjFkRFhINGJjay0wYktfYmtPZ3hQYTdaXzF1WGZGZ3ZKS0Z4YkNxZmdwMDlVaXFPZnhHcmYtbEhQYXJUTQ?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Langerhans-Zell-Histiozytose"
     },
     {
-      "id": "999cb9991a32",
-      "title": "Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests? - TIKR.com",
-      "published": "2026-12-30T15:11:40+00:00",
-      "summary": "Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?&nbsp;&nbsp;TIKR.com",
+      "id": "b2d888124812",
+      "title": "Sei freundlich, bevor du Millionen von Klicks bekommst. - Vietnam.vn",
+      "published": "2026-12-30T03:39:52+00:00",
+      "summary": "Sei freundlich, bevor du Millionen von Klicks bekommst.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MdVd0c3A4VV9CYWEzYXZlWnlpa1RGX1QwaURYcE5vSERlYkplOHF2NFNtSTNSVWxQeFhTT1JGc0paSUxiSHdWT0hoYXVWNHBzcmZiZF93eDB4MWpaSFp5WmRIOTNGY2tTY0N2bUVRLXVLZw?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Langerhans-Zell-Histiozytose"
     },
     {
-      "id": "7752f0241982",
-      "title": "Moderna Aktie: Analysten uneins über 100-Milliarden-Bewertung - Finanztrends",
-      "published": "2026-12-28T14:59:03+00:00",
-      "summary": "Moderna Aktie: Analysten uneins über 100-Milliarden-Bewertung&nbsp;&nbsp;Finanztrends",
+      "id": "ffd7f8ab8cb6",
+      "title": "Hinter dem Bild des kleinen Mädchens, das im K-Krankenhaus einen Rucksack trägt, der größer ist als sie selbst. - Vietnam.vn",
+      "published": "2026-12-29T09:12:20+00:00",
+      "summary": "Hinter dem Bild des kleinen Mädchens, das im K-Krankenhaus einen Rucksack trägt, der größer ist als sie selbst.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1JXRF9fa3NLRDV5ZUtQZGNMNzRISVhHTndLbmlQQWZ3U1J2Skw1dmltZHpLS1JERlQ4cl94c2FLSUQtYXdybUh5TFdDVmlyVFI0REI1cVNPdjJpRHFUVHV0TF9mN09RUU55UHoxUE9ZckRhbW1XTnpPYlNIaHY5cjRYZ252OWVITTFoSFJwZGRkTTlOTk94SmtlWQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc202ZFRDNlVESmFZbXBEb1c2UWRTMjJCM3BkeFg3RzhBWF9UNElZY3k1UURubEN0dTRCQjB1S050b1VjZzRNYU1Bck4zcld2Qm5uYTVKSmVtVlRpczg3dF9LV0pTTkFfTmFRTWplN1NNMWVSNWRZR1d2VVdDMHIta0J4dXRaVkJxR1Jrb0VFdGNjdUtJS2MyeQ?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Langerhans-Zell-Histiozytose"
     },
     {
-      "id": "d659257a8108",
-      "title": "Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau",
-      "published": "2026-12-28T13:20:00+00:00",
-      "summary": "Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "98c70de4ca56",
+      "title": "Die berührende Geschichte hinter dem Bild eines kleinen Mädchens mit einem großen Rucksack, das im Hof ​​des K-Krankenhauses rennt. - Vietnam.vn",
+      "published": "2026-12-29T06:02:23+00:00",
+      "summary": "Die berührende Geschichte hinter dem Bild eines kleinen Mädchens mit einem großen Rucksack, das im Hof ​​des K-Krankenhauses rennt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGtXMDFPTllCTjk2VzR1VFVLdkRLM3BVemxSRWoyd0QtUHJnYUpwQklTRWhlYjRLclJ2Y1VXdldsUGNmU04wR0tQRUFaRE1xNFhLLW1KREpyTmpwNHVnc1FOWVJfR21uN0Z3QnJEM0hHek4tOXNObDFrTTZwMzJwVzkxTGpfSzJnay1ULTV5dEROcnFQUUt6dlZEc0V4MmMydXV2TFA5YU96U3NCWUZreA?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Langerhans-Zell-Histiozytose"
     },
     {
-      "id": "acc6ffc5d2a4",
-      "title": "Blasenkrebs: Wenn nach der Operation Komplikationen folgen - WAZ",
-      "published": "2026-12-28T06:45:00+00:00",
-      "summary": "Blasenkrebs: Wenn nach der Operation Komplikationen folgen&nbsp;&nbsp;WAZ",
+      "id": "9a7482c54808",
+      "title": "Ein kleines Mädchen, das einen Rucksack trägt, der größer ist als sie selbst, befindet sich im Innenhof des K-Krankenhauses, wo sie gegen Krebs behandelt wird. - Vietnam.vn",
+      "published": "2026-12-28T11:17:08+00:00",
+      "summary": "Ein kleines Mädchen, das einen Rucksack trägt, der größer ist als sie selbst, befindet sich im Innenhof des K-Krankenhauses, wo sie gegen Krebs behandelt wird.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdks0U1NLbFZIVFU4ZWZxRXdra3pHQ0dJTHhSMmdSbE9qZXVWR0QwejJCZXo2TklCWlctRTQzVGxLLTVfV1EyaEJ2d3NCTk9KbjhCOVlMMHRvQ3J2RVJwc1V3bVVUcFRhM2JVbDRMQ2xzQTB3VW8teUZYM1UxRE83cmIyTVBJM3VpZWo1TksxV0JOODJQQ25aUTFzQ1YyOXhBdERyd1Jwcm1rTFZoUGw1YjBndGdtZl9v?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Langerhans-Zell-Histiozytose"
     },
     {
-      "id": "d351af5de164",
-      "title": "Heightmaxxing: Wenn Jugendliche Krebsmedikamente nehmen, um größer zu werden - fnp.de",
-      "published": "2026-12-27T14:37:19+00:00",
-      "summary": "Heightmaxxing: Wenn Jugendliche Krebsmedikamente nehmen, um größer zu werden&nbsp;&nbsp;fnp.de",
+      "id": "ff36f9702668",
+      "title": "Eine im Ausland lebende Vietnamesin, die vermutlich von einer Zecke gebissen wurde, leidet unter einer seltsamen Krankheit. - Vietnam.vn",
+      "published": "2026-12-30T15:14:31+00:00",
+      "summary": "Eine im Ausland lebende Vietnamesin, die vermutlich von einer Zecke gebissen wurde, leidet unter einer seltsamen Krankheit.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "fnp.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXpSblZZeWVUZ3NMdWtIWEJyTmFYd2g3THNXTktiX1FCSDRxSm4xcWYyTEFOMzVMUFZqNW9QN2xoTmZUclVYampiaVJuUFdaM3E4YnljcndlZmRXNmEtU3FiU3dDMERzRXFKNjl3NWF1Zkd5WjdsWTNFN1FSUUdnaFJWSE1oNU1qV2gwcW1aczFicThfM1pMemg5cFJsRkpja1VhVFJB?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKaUtUTjRjWmwxWUpKUTlyNklPeWFhUW9BdlJoeHVIaU9FTGJ4TjRZNkswTVBWNGFybzJRVDZ2MVdVbmQ4cWl6S1poN3Y3bnVlS2VqOE1wV0Etcl9VNUxSNjhCRFJVV1JnbkJGTkZ0QWtvN2hnVTh0aWx2eENldw?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Lepra"
     },
     {
-      "id": "33ee186f9366",
-      "title": "Umstrittener Fall: Forscher melden DNA-Fragment aus mRNA-Impfstoff bei Krebspatientin - Trends der Zukunft",
-      "published": "2026-12-27T09:04:08+00:00",
-      "summary": "Umstrittener Fall: Forscher melden DNA-Fragment aus mRNA-Impfstoff bei Krebspatientin&nbsp;&nbsp;Trends der Zukunft",
+      "id": "e2e6a1b1aee6",
+      "title": "Nachrichten aus Kassel und der Region: Das waren die meistgelesenen Themen des Tages am 25. Dezember - HNA",
+      "published": "2026-12-25T16:00:00+00:00",
+      "summary": "Nachrichten aus Kassel und der Region: Das waren die meistgelesenen Themen des Tages am 25. Dezember&nbsp;&nbsp;HNA",
       "sources": [
         {
-          "name": "Trends der Zukunft",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGJvcFd5aXFLczhZTnFTaXh2V2dZNVFtV3Vlejlub0RvMGk1V1UzQ1VsY1FOWGtZSUFLdFNCU0FPeElsN2xfYWZKaGpFZHRLSzJNZUdOWkpoaWQySEFRQnpFeFJjU0JERE40OEkxX21iZUtGQ1hsQVFmTWpqbFdtRDNYR3J5b05OMjhPWTk4dUNFOTkwTmhLTlowSUdRM0ZLbng0Y1RIdFdTQm55b0d0aU5mbmVrSWZS?oc=5"
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVZVb0FFTUZPVmUwNGpmeEFLS2k4NWhqbVVUQ0dpbC1pRWkyZUxMalVneVdESkhfWjhEVW1aazNpcC1VeXpKNU5FaTVYbEw3S25pb1dpMW1QSk5obGdoZGZzNXlHNHYzZWFOaTNRelVIZFY1M2NGdFM5eTJSaFhqN3p2YUF1ZFQxVFFVaVFpMUlIYjA3RkNrUjR1SDBnV0s3NUE4?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Lewy-Body-Demenz"
     },
     {
-      "id": "5f2a4a2b9533",
-      "title": "Forscher melden ersten Einbau eines mRNA-Impfstoffs ins Erbgut - Forschung und Wissen",
-      "published": "2026-12-27T07:30:00+00:00",
-      "summary": "Forscher melden ersten Einbau eines mRNA-Impfstoffs ins Erbgut&nbsp;&nbsp;Forschung und Wissen",
+      "id": "51a84c584a3e",
+      "title": "Leben mit Demenz – Wenn Erinnerungen verblassen - Nau.ch",
+      "published": "2026-12-25T09:34:56+00:00",
+      "summary": "Leben mit Demenz – Wenn Erinnerungen verblassen&nbsp;&nbsp;Nau.ch",
+      "sources": [
+        {
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5"
+        }
+      ],
+      "query": "Lewy-Body-Demenz"
+    },
+    {
+      "id": "70598cffd73e",
+      "title": "Leben mit Demenz: Wie ist es, wenn die Ehefrau keine Erinnerung mehr an Weihnachten hat? - HNA",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "Leben mit Demenz: Wie ist es, wenn die Ehefrau keine Erinnerung mehr an Weihnachten hat?&nbsp;&nbsp;HNA",
+      "sources": [
+        {
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0TkkzekJsSmxzMVNKS0RmWmJBTy1CRmZpaUZtRlRHaGVtQkw1ZjhSYUNSbjhmWnJCT1ZSSlJuMnZQTE9GV1oxLUpBZGdHd01CT3pMOVNTZjZpZG1aXzNGU1RDTnR6YlAySF85Q3JtUWVqR0hrNTd3bGtYbXZraW5ETVNmZ09hOGhDOUtfRWV0Z0VEWGhRdlRfS3FWdWFDMThDRjRJaVM4N2JEN1FQdFp3SkFuSlBkb3RIVjliZFU?oc=5"
+        }
+      ],
+      "query": "Lewy-Body-Demenz"
+    },
+    {
+      "id": "ae1931f8dbdb",
+      "title": "Kendyl Aldean überrascht Brittany mit Weihnachtsgeschenk - KarloBag.eu",
+      "published": "2026-12-28T16:20:47+00:00",
+      "summary": "Kendyl Aldean überrascht Brittany mit Weihnachtsgeschenk&nbsp;&nbsp;KarloBag.eu",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLUdVZDdjb1Z4WGF2Z3d6QkR5cHBnd29Va0lLSXJucWptemxDU0JKam9Qel9leHRNZTRnM0l6cTdvQ19lakd6bG1aU0dHbkFFNjd3Y09Pa3RLYkhYbTJ6NlllSGJiWWxlTDNsYTdvSTktRW1GcXRLZXlHekJXR043M1Jnb3F2TlgxYzJ1VTdsMGpza2ZFajVLU01KMm5yT0FCRGFzSmFvUmZLQVdsYW1WSUZzUS1lNXM?oc=5"
+        }
+      ],
+      "query": "Lewy-Körper-Demenz"
+    },
+    {
+      "id": "add74ff6f70f",
+      "title": "Stewart, Neill, Caine und Co.: Diese Sci-Fi-Stars haben uns 2026 verlassen - SciFiScene",
+      "published": "2026-12-31T12:25:24+00:00",
+      "summary": "Stewart, Neill, Caine und Co.: Diese Sci-Fi-Stars haben uns 2026 verlassen&nbsp;&nbsp;SciFiScene",
+      "sources": [
+        {
+          "name": "SciFiScene",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xaHN1NWZMbkFGS21TOHE1R0wwV1pfaHVfQmxkNFJ2WTVDQXBmRWZxWnFtZHdLaEVhMzlSTk8yOUdBSFlTYWNscGpvSUlOOTZBMzFSTlFsZGtxdUh4UHNxZWhXdFh3UG5pRkpSbw?oc=5"
+        }
+      ],
+      "query": "Lewy-Körperchen-Demenz"
+    },
+    {
+      "id": "647b49110074",
+      "title": "Antikörper bremsen die Ausbreitung schädlicher Parkinson-Proteine - Forschung und Wissen",
+      "published": "2026-12-27T08:13:03+00:00",
+      "summary": "Antikörper bremsen die Ausbreitung schädlicher Parkinson-Proteine&nbsp;&nbsp;Forschung und Wissen",
       "sources": [
         {
           "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2ZWdG15dGdvV0E1dTU4VF9RQ21ZUU5ZcG8ybHI5cWRoWHFoSU1lMFNLUzQtS1ZLVHRac090VXhqZFR4QUJfTXhqd2dHYzR6RjZiRkt6UTR6ZUVQYk9qWnRFVElhbVlZNmkzdl8xV0wtcWw5bUdJMUhtNmZCLWlBdnhMOUJ1ejlob20tRjVyY2Q4aXlFM1lSeFRWZnVkbWc3YVhSMWItM3k2ejV2UE9PR3ZQVEtxa3JHUHhJdjJGTUV1OHN5MUxj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVzczam9zLU5ZTXlJNkFteHN5dG5pQWtPZ3plbUw2amVSWmlUWnFqeHFnOWhfV1dlcjhDYkhLSEpXTEU2V2FnTUwwUEo2VVZyZi1wTWhnVUl5Z2RkZ0lQZW5NbjdjSmFUcnV4WnlPc1owZUhWLWlmMndrWVJiX2hhRlZjVDVPS3d4X1htNGNlM0VOZ1VZVTRxY1FmQVVWUDdEbWVxeV9xUG5vUjhqckNmQnM4NTlHaThTUjU4dzNhbGd1Mm8tVEo4Wjg4YlhoZw?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Lewy-Körperchen-Demenz"
     },
     {
-      "id": "83d8b5cd83ed",
-      "title": "ImmunityBio: Weiss verschärft Verkaufsvotum - Börse Express",
-      "published": "2026-12-26T09:13:03+00:00",
-      "summary": "ImmunityBio: Weiss verschärft Verkaufsvotum&nbsp;&nbsp;Börse Express",
+      "id": "8533e87aa223",
+      "title": "Rotwein gegen Lungenhochdruck: Nur ein Mythos oder mehr? - PTA IN LOVE",
+      "published": "2026-12-31T12:00:29+00:00",
+      "summary": "Rotwein gegen Lungenhochdruck: Nur ein Mythos oder mehr?&nbsp;&nbsp;PTA IN LOVE",
       "sources": [
         {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaS02RmpOTlJTVXR5V3Uyb0lEOWdKeWtCS2k0d3JTdDRNMWtSSHZKdlhNSzdCZ1FxbG16cnN2aHI0X29faFMxVGlFV3FoYlBFdFdPNkFscUtOZEpSOXd4cmxaMTRGWG5VTlR0YzNpVVVPaXgxejlGc2swRU1Ud2ZzamprUTlMUjVyOVcxM2FoN1FFbHVfakdfSm1jWQ?oc=5"
+          "name": "PTA IN LOVE",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVNXZ0JzbTlhZDAtMTJ6bHpzQXBJc2llejdhQ1JzZjJ3Tng2cU9XRlNmajNmTmtzaXJTbjhjYVB2djZuUXllMkhKaldDSUNTT3dxal8yenJVRW1jdjlwNjhxTmR2dEh5R2pYajBjQ2doamNyOEhHWGdKN05JQTNocGtHWGxscVFnSlE?oc=5"
         }
       ],
-      "query": "Blasenkrebs"
+      "query": "Lungenhochdruck"
     },
     {
-      "id": "393751042ec8",
-      "title": "Aus einer kleinen, schmerzlosen Beule erfuhr der Mann, dass er an Peniskrebs erkrankt war. - Vietnam.vn",
-      "published": "2026-12-29T08:12:19+00:00",
-      "summary": "Aus einer kleinen, schmerzlosen Beule erfuhr der Mann, dass er an Peniskrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "id": "22b27fa0a0bc",
+      "title": "Bereit für den nächsten Pieks - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-30T04:00:00+00:00",
+      "summary": "Bereit für den nächsten Pieks&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcm56QVc0b21ZdG1SSGpKX0E0SjVYRXM0Wl9ZMkYzNUJObTFwVnNWRFEydUZveWF2VHQ0TmV5MXBxOHVLeVFoMmJWREFJbWJpd0ljd3gtQWtNZzRTeS1ubjhzRGVaYUlQbi01NWJuZnBJUVVBZGZ4WWZ6VEo4TDdYcWgzNmRhV1BFZ19heV9KT1JvQUx6S0t3?oc=5"
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzB2WEUzdFVmVERxYm9WS21CemJzSUtoYWJRVE1FeG5EUk0xWmRSMHUwSkxEVk9aYkFHenUzczNTOGZXTUFnamJsbTFYejBNU2V5dVZnM2duUk10U0h0c0JrOXk4OVAtUENCaUkxaFpfYnFOYVhjZTFKOEpuei10cTBGeWtST0RyblliSUlDMTNzUmJxSi11V0I2OA?oc=5"
         }
       ],
-      "query": "Blasentumor"
-    },
-    {
-      "id": "187957953fbd",
-      "title": "Notaufnahme, Trauer, Big Fish: Smiths unfassbarer Tag - MOPO",
-      "published": "2026-12-31T15:06:13+00:00",
-      "summary": "Notaufnahme, Trauer, Big Fish: Smiths unfassbarer Tag&nbsp;&nbsp;MOPO",
-      "sources": [
-        {
-          "name": "MOPO",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHdwa20tWVFpT2RoNjBrWWdzb2tkODVlV3l4M2Y2TWVYV1YyMmhDS1lUOHpOLWoyV2hxNmIyTnF3SmRsX05BdVc5ZDVHek82VmViOHZ1aEdjYk4wZWd4MEVUa3ZSVnJqX2ZhM25iXzdFRWxjY2hWeDNid2Y0T2V5RENPY2JNd1NyWXQxazRUZFVWQTRpaDJfRFVndzFicUJyd2tOd08ydGw2ei1GTVRwM3IyaVBxdlFRc0htdnRlbV8?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "dfa19581a5ec",
-      "title": "Darts-Star berichtet von belastender Nacht mit seinem Sohn: \"Musste in die Notaufnahme fahren\" - SPORT1",
-      "published": "2026-12-30T23:01:00+00:00",
-      "summary": "Darts-Star berichtet von belastender Nacht mit seinem Sohn: \"Musste in die Notaufnahme fahren\"&nbsp;&nbsp;SPORT1",
-      "sources": [
-        {
-          "name": "SPORT1",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDBGYmt2RDd1ZlBQeHN6QzlOaklLSU84eHgtR0xSTWR6VGFvSmZMaVdFMkVwNVVYS01jYmdjSXJaZTBvVnZHempMb3d6emk2Rmk1MVBybGhnOVNsdTlyRzNTNkt2dTM4QXFBd0s2WThDMlpyOW1TWnhkeWd4eDUtLU80ZWtFRGxCTy1oUGxOZ0VnZFBEUkdGTVV5dnBUZFpUYkVScEN3SzZXSTIzdkNORA?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "6f53da84dd2c",
-      "title": "Nach Nacht in Notaufnahme: Ross Smith siegt 4:2 mit 170er-Finish - upday News",
-      "published": "2026-12-30T22:53:39+00:00",
-      "summary": "Nach Nacht in Notaufnahme: Ross Smith siegt 4:2 mit 170er-Finish&nbsp;&nbsp;upday News",
-      "sources": [
-        {
-          "name": "upday News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHl2WFd5anhFVXFyZ3dIMm9hS3BKNjNCYjh3R1plMmh6eEJNTVJPbkVFTVdSeEFTeFlNNVUwWEdnSDRDZVZZQWs4cG05aWt1YjBnSGhNOUotT1pKS0V1TkpPc1huMWcxX2FIYUpwa0lUS0lUZjBmV1ZtSnVxTEZOUHdoTGhVdlcyQ0RXYkVLU3NfenRmcVpZbmM4RQ?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "b3a3c656da94",
-      "title": "Wettlauf gegen die Zeit, um einen schwerkranken Segler vor der Küste von Nha Trang zu retten. - Vietnam.vn",
-      "published": "2026-12-30T15:07:41+00:00",
-      "summary": "Wettlauf gegen die Zeit, um einen schwerkranken Segler vor der Küste von Nha Trang zu retten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTZkNThDcE5iWmcxTDJINlhTa20xcm1ncTRqWTdJeFJFeWFsbVNoU3NwMFdLUldESEVLejVPdHhvZG5KbnNuMURsWTFoLXB1djNyNkYwd01Eei14LUo0aF95eU9WY3VmNDJ5S3p3a09kSC11czU4UHFiTG9NR3JSLVFxYmlSc0pxQW9BcUljR3h4LTkzM0E?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "ed17fde5414f",
-      "title": "Simone Inzaghi erholt sich nach Notoperation - italien.news",
-      "published": "2026-12-27T06:33:49+00:00",
-      "summary": "Simone Inzaghi erholt sich nach Notoperation&nbsp;&nbsp;italien.news",
-      "sources": [
-        {
-          "name": "italien.news",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEU2aU16aE1JTDVXMlVYVlJOdlpUQlB3VTJLbWZwdjcyRElVS01JZDN1WjVkaTdLZDM0bUFhVDg2VGt2MkJGWHZYbHVyWDFYQVk0dU51NlFrcVMtUGpSYjcwd3U2ck1BR0RzNFFROEhCZVRFSkF6QUhaN2YyUGtiMFNIdXdRNk1XZk1GOWt3?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "47855c3bf9e1",
-      "title": "Das Quan Hoa General Hospital hat seine erste laparoskopische Operation erfolgreich durchgeführt. - Vietnam.vn",
-      "published": "2026-12-27T05:48:45+00:00",
-      "summary": "Das Quan Hoa General Hospital hat seine erste laparoskopische Operation erfolgreich durchgeführt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakp5TXFENE9xbXR5b081SDV2WjNsZmp5OS13b3FZRXhYeHZlcWF5U1dneTFXM203b1F2d0NJSm5McVZ3RTQ0QzR1VDNHaGFfd3R6WnJVRlRHSTUzYWpGOVIwSEhHczJjMlkzSmxaeWRwWldkQ29YdmdLOFBaNlowZDRzWm9vNC02a3FRclNTc0luLVR1VmJTUUY0UGRPTW5VaWxTWl9maw?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "bcc040c7b830",
-      "title": "JAMA-Jahresrückblick: Diese Studien bewegten die Medizin 2026 - aponet.de",
-      "published": "2026-12-26T09:18:00+00:00",
-      "summary": "JAMA-Jahresrückblick: Diese Studien bewegten die Medizin 2026&nbsp;&nbsp;aponet.de",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGxEazhmTmE0R1gxTW80Tk1TcmtLWDJ4WTc2ZFhJa2lYQTQ1UWlDNlJpUXl6S01YUnk3YkZSQWhCQUJ1TUNVSFFxc1d0YkNRNEFRVng1ZmdaMHZfejlQUmpHZnh6UEdZWnkxNGt3TmRQSGNxcUlUbGVaY1VIYVJBOU8wa0Zlb093WjQ0WGpQVWNUNWNjNmNMQW5zekxYdw?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "fae363b7a5a5",
-      "title": "Vorschau: Patrik Pacard • Entscheidung im Fjord - ARD Mediathek",
-      "published": "2026-12-25T08:00:00+00:00",
-      "summary": "Vorschau: Patrik Pacard • Entscheidung im Fjord&nbsp;&nbsp;ARD Mediathek",
-      "sources": [
-        {
-          "name": "ARD Mediathek",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MXzYtVFFOVHI0SGxyUDRWaG5EaUNkRGcwWFpYaTZXWWxsUWVrU3JIREZxaE5rV3d6N1QycHZCMDlCVVpoR0hOcEZmQ2FyVlFuS0U2WjlTb25zQWdfOURaZ0tROVpTcjdvc3FfOUY3LThOdw?oc=5"
-        }
-      ],
-      "query": "Blinddarmentzündung"
-    },
-    {
-      "id": "622394dde86f",
-      "title": "Die Regeln von Floor - tele.at",
-      "published": "2026-12-26T09:22:26+00:00",
-      "summary": "Die Regeln von Floor&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkJFN3h1NTltM3VpS2VqTVVKbVdTZHFrMUtXbWVGSFlhZUh5NldnZGtxNXZ2cEQzSkhyTUNPMnJWdnlpRGZuSnZlUDh4LXRvaWFWejhhOUdTcW05RjVWbUpZU2REOS1Wc05RcDZOU0VkWm00R0Y1UFNrSWxUYXhPSVVudXZ3YmtseEI4?oc=5"
-        }
-      ],
-      "query": "Borkenflechte"
-    },
-    {
-      "id": "4afbbd790302",
-      "title": "Die Regeln von Floor - tele.at",
-      "published": "2026-12-26T02:50:50+00:00",
-      "summary": "Die Regeln von Floor&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS0R2dzVhc1RGNTBOUjlYMVhWU2ozV2l1OUkyQ0VZS3N1eFQ3ek1SNFVzek1LNUh2a0VCSDRoLXRKLS1sdWhFTHhPMXdyZ1ZEZFhZLThxdnBOcjhDbjVPajNIR1VNcmFHeUZYYWtwZnJ5R2RJNF9YZVBiVEVKSGFrYjd0RHc?oc=5"
-        }
-      ],
-      "query": "Borkenflechte"
+      "query": "Lyme-Borreliose"
     },
     {
       "id": "5bd429ac001f",
@@ -389,33 +285,7 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTVXOEQ3TlM3czdwRXlndXpKV1Vaa2RveWszTk82WkZKUVBPZ3RDQVEtT3JPeFBmdzAzaUktcTJHekltUTd6eWdoa3VXWmttM1hzbko2TS1PR1VoalY3bENoU0p0aHJESWVFNm5IaTNST0xOVkllUUNmZlVMdnpVejF4WW9renJqYTd4d0ZJaV9qaUN6MUZsRzMySUdFYkYtRExXX3JKcVdrQQ?oc=5"
         }
       ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "fa08e5402d08",
-      "title": "Treffen der Gruppen - inFranken.de",
-      "published": "2026-12-28T17:25:49+00:00",
-      "summary": "Treffen der Gruppen&nbsp;&nbsp;inFranken.de",
-      "sources": [
-        {
-          "name": "inFranken.de",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMWdLa0RDRTFvLXU5ZXVrcVNuYUpkYzVfT0szTGhMSGdSeUpFenpfRlNmbnlzazNDY0hUWU94cHZLdkN4VVFCNXF6M3hxc2ZEcjcxYzJaSGRfVVZaY2YzRTdSaU5WTTBuLTY3SWYyUGxzRmZ3Nk9VcTJ4cG9SeFFPZjhR?oc=5"
-        }
-      ],
-      "query": "Borreliose"
-    },
-    {
-      "id": "617a7f755ac3",
-      "title": "Neue Arzneimittel 2027: Ausblick des vfa-InnovationsRadars - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-28T06:30:00+00:00",
-      "summary": "Neue Arzneimittel 2027: Ausblick des vfa-InnovationsRadars&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
-      "sources": [
-        {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ2pNYkQwXzI1b0xBR2s3MVJvMV9JaW5BOVJHZldsQTR5X3JISUVBUnNaRWZTWFRSSGlxSC1ZNHZXbmxuMFpXbkFZOXQwdUlKYkVuN0t0TlBUYjAxLXN5TzVvNlF6WGFEb3JWc2Q2LXRnZkVqRGN2WHE1S3FyMXZrSWR0NU5LSHJBNzduY2NjYkt4Y3FaUG9HYXJSMEc2eG1iQ1EzeFhPVVgtM2hzWHVFRy0za25YdWJyV3ZZMGNSNHhyeGRnNm1sWFh1RQ?oc=5"
-        }
-      ],
-      "query": "Borreliose"
+      "query": "Lyme-Borreliose"
     },
     {
       "id": "a528f96e62a5",
@@ -428,20 +298,20 @@
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0dnOHNISjB6cFN1YUxsM0JYT0NJdjVaaU41Y2JiR2hTZ3h6OEZGQ1pGMjhXMUhITEtmR0JuUFRudG9RTlAzUVlwelBoZnUzalZnaGRzTGM1U0FEanFhUGpNM3V1TjlXZWNaZVBOSXFCdjI4M3Q0dTBCb0M1T3NNeExvWFZVTkRxcWpwMHE3NVg0SHVocTlZa3lxa0Y1M3JGM3JibmxvX1lDUEwyZUE?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Lyme-Borreliose"
     },
     {
-      "id": "ea5c57ee2103",
-      "title": "Valneva Aktie: Bis Pfizer zahlt, zählt der Kalender des Pentagons - Börse Global",
-      "published": "2026-12-27T07:57:18+00:00",
-      "summary": "Valneva Aktie: Bis Pfizer zahlt, zählt der Kalender des Pentagons&nbsp;&nbsp;Börse Global",
+      "id": "124c2d2e77ea",
+      "title": "*NSYNC-Reunion: Warum die Stadiontournee scheiterte - KarloBag.eu",
+      "published": "2026-12-25T18:18:00+00:00",
+      "summary": "*NSYNC-Reunion: Warum die Stadiontournee scheiterte&nbsp;&nbsp;KarloBag.eu",
       "sources": [
         {
-          "name": "Börse Global",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEt0Sl9iVm5Yd0NUS08zaGNwM2QxX2g0cm96T2lqdUkweks2SzhkUnFINnpUaTlOcnBfMDNWdFNWZGxMMWxpV195bGxMYkFKdFdpdTB4d0k0LW5hRXdCUUhZc3F5TGZQdWpZemlSZ2xCLXdqUlRNRXVjUEdORjRYZEk0Q3RLNlkwME5zbWVaZW5XUkYwMXVaVWpHaGRuZGNfaVE?oc=5"
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTk90eUdZbk1pdE9QSWZPNU12QVE4OU9wdENVR1FwYkVnMEJVWlYxUlgyemdweU9GaXFhNWdYNTdrLThCS1NUemVVM3hNeG1RLW04Q24wRWpjU3RvdW11eHp3WEFoczhYNXJkanRjVzE5aG9sUHo2WTVJdUxqWlZUMFo0OU5xZWppSFQ2LUEzelJQSjF0d2hMeTJ0V3FNbmxWdWZaSklNQjFGMkJwdm1GMmlHRC1ZZ28?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Lyme-Borreliose"
     },
     {
       "id": "a6cc652381d6",
@@ -454,7 +324,436 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5"
         }
       ],
-      "query": "Borreliose"
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "8b4c899fd73e",
+      "title": "Mit den Öffis über Südtirols Grenzen hinaus - Südtirol News",
+      "published": "2026-12-29T14:57:34+00:00",
+      "summary": "Mit den Öffis über Südtirols Grenzen hinaus&nbsp;&nbsp;Südtirol News",
+      "sources": [
+        {
+          "name": "Südtirol News",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2U4RjV0QkZ4MFNHQ0xnb2dRc2gyckdiS0FBc0FZdE5SVExpRTliekZFV1FITW0zdk9HRzdEZmtuWVRVTGVtNjl6YW5KS0JtakdNZlBuZ0pyeU5nY1h4N25ua3pPdFpCenVjRk90aklsZEdmdkxkdWttb3ZYYzc3cjMxNVpaV2hLUlRwSFhYZw?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "73faef51dd45",
+      "title": "Gollimarkt Mals 2027: jahrhundertealte Tradition im Vinschgau - italien.news",
+      "published": "2026-12-27T01:03:48+00:00",
+      "summary": "Gollimarkt Mals 2027: jahrhundertealte Tradition im Vinschgau&nbsp;&nbsp;italien.news",
+      "sources": [
+        {
+          "name": "italien.news",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "eca64329b939",
+      "title": "Georgimarkt Mals: traditioneller Frühlingsmarkt 2027 - italien.news",
+      "published": "2026-12-27T01:03:44+00:00",
+      "summary": "Georgimarkt Mals: traditioneller Frühlingsmarkt 2027&nbsp;&nbsp;italien.news",
+      "sources": [
+        {
+          "name": "italien.news",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZzBZclpCMF9DM2QwSXRuZFNUUzloX1hsbWJRc3BRRVM0aVlmZE5Vc1FUYXlxZGE0OXliaW5idHV4VDcwMmgtODl0dVp6MGhtVHIxVTFfNml1cVVtbVhr?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "909df5ec415c",
+      "title": "50 Jahre Theatergruppe des SV Kanzach - Schwäbische",
+      "published": "2026-12-30T09:19:00+00:00",
+      "summary": "50 Jahre Theatergruppe des SV Kanzach&nbsp;&nbsp;Schwäbische",
+      "sources": [
+        {
+          "name": "Schwäbische",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcW16RmZqQ0xYYzh2c3k5OTFyeGg4cUJoem84cGZtTlNXZ2lhNTdRTE5pWmxwN2UxY3ZVMjFvUzhCd1lfaC1KcC1FMDF6eHpLeWdnVXJnbEozMlVOaS1hbEozWmRGSDRpNnFpNlcyRDl6MWI4X2wxOUJqV0swT2Q4WVNRWlpTRG9ObUpIVGt6UGc2ZTBMcXlmZUFBR1NlVUk?oc=5"
+        }
+      ],
+      "query": "Magengeschwür"
+    },
+    {
+      "id": "bf8597907bee",
+      "title": "Flughafen-Malaria in Frankfurt: Epidemiologe warnt nach drei Toten vor anhaltender Gefahr - Frankfurter Rundschau",
+      "published": "2026-12-29T17:00:00+00:00",
+      "summary": "Flughafen-Malaria in Frankfurt: Epidemiologe warnt nach drei Toten vor anhaltender Gefahr&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1VNOWdKWFlWZ25ib2lFMm83NjJLU1ZDcmRJS3Z3cjhSWmxSbldSMzRpdEpneDBLWnBmS1BUQkQtbDdIbTNraXB1QnRjNldPZjVZTGktOGlHQW1vbEZlYnhtZ2hkd194SkIzZjNzbW1WaWM3RWlxNjlGVGVObEsyQjV5V2VpVThKQWtONXJycm1SblNrcDZDZnlMQnRwbWh2QXlLcQ?oc=5"
+        }
+      ],
+      "query": "Malaria tropica"
+    },
+    {
+      "id": "fdde56bee18f",
+      "title": "Malaria im Gepäck – Was droht im nächsten Jahr? - Onetz",
+      "published": "2026-12-29T03:05:02+00:00",
+      "summary": "Malaria im Gepäck – Was droht im nächsten Jahr?&nbsp;&nbsp;Onetz",
+      "sources": [
+        {
+          "name": "Onetz",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGNNUmVRVVF1WGYzc0xRQ2lBMlZlWmJNNk9RS2luMHdKU0NFM3lrMm1IWWZGUFlsSEVrYWNjVkdIc2hjaGVQU0VwQXZuT3lZSTBQQzZ2MkVreHNmaVd3bktlQWZvdk5XMUwxYzE2eGI3SERvWGJwTUpnUXJpVkh0NlNTbjlaNGdPSzJLWXYtdm5GbnM?oc=5"
+        }
+      ],
+      "query": "Malaria tropica"
+    },
+    {
+      "id": "63ef2a8ba3e4",
+      "title": "Frankfurt: Drei Menschen sterben an Flughafen-Malaria - AD HOC NEWS",
+      "published": "2026-12-29T03:00:42+00:00",
+      "summary": "Frankfurt: Drei Menschen sterben an Flughafen-Malaria&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlAtblVWZW9DdW8weUtvUDlEYndOVERYTUxSck9TdzM2TG5mSjhSV0d5cWdfaFJmaGZzeUtPcjJyamdZUEJnTzJBUkNuTGRBSHhHQUFya0VzZXE4RHZiNDRKU2x0VXFhUGhnRGVxcmthQ0Rva0NpTXVHb0ViZ29yanpRRElKYzRSd3d1dGdQLWpkOXZETzVjZS1HYVQ3WFNYZ0NV?oc=5"
+        }
+      ],
+      "query": "Malaria tropica"
+    },
+    {
+      "id": "ec5fbbbc5b09",
+      "title": "Wissenschaft: Malaria am Flughafen – Gefahr bleibt bestehen - STERN.de",
+      "published": "2026-12-29T02:59:05+00:00",
+      "summary": "Wissenschaft: Malaria am Flughafen – Gefahr bleibt bestehen&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWJpODhoNTdTZW5qR3REdTFlMjBYSUxvdEN0Q0U1MTNfUlhnczlPSUFoOG9ZUTAzd0kwSS1aZlF6SnZGNmZydlA3VGN4M0prbWhybTMxSDFLVFNRZ2piU3ZkMW1faFBybEwzc0h1WnZJMXd5N3JkZ1lCRk9FUUg2UlFLckMxMXVCV2tqUVk1czk5eF9GRWpXQ0I5M190MDJZWW9tMHhBckJKcExQVm55M2Rsdm02SXlKRkQxaWM1OVU?oc=5"
+        }
+      ],
+      "query": "Malaria tropica"
+    },
+    {
+      "id": "935b274e374a",
+      "title": "TransThera Sciences verabreicht im Rahmen einer Studie erstmals einem Patienten ein Medikament gegen Mantelzell-Lymphom - MarketScreener Deutschland",
+      "published": "2026-12-28T13:16:20+00:00",
+      "summary": "TransThera Sciences verabreicht im Rahmen einer Studie erstmals einem Patienten ein Medikament gegen Mantelzell-Lymphom&nbsp;&nbsp;MarketScreener Deutschland",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWjd2T3VRUjhpN04wdEszdU8tRmNGZTdoUTczTUdsdDF6cnlPR3pZV2xZRVdrWndRQUJ5VWs3Ty1SZVNTYnRGMmdHenBQN3NOMXdWWHpQRzB1MjZWTjRfX2c0SFBlN2xhNW02MmtaY01NeVNnM2h3VEVkOGt6ajdUVVVaLXFZWEhDb1B0aS1HVGExX1A4VkhCNmJfNU9IcjU2TzhsQ0t1aTE1UnpwQXZUQ3p6WW9HS3A2djdJTmZSdFdQaFlZVlR0ZHFHZ0RrMzVETlc1Rk1tWkRVT2xIb3V3X1VIemlmNkx0WVBfYXFGakhScy1xblBMcDF3?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "e73bcce4783b",
+      "title": "B12-Mangel und Knochenbrüche: Studie findet 33 Prozent höheres Frakturrisiko - AD HOC NEWS",
+      "published": "2026-12-27T11:21:49+00:00",
+      "summary": "B12-Mangel und Knochenbrüche: Studie findet 33 Prozent höheres Frakturrisiko&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNanBXenFZaWZnME5HUHRSNlRXTWFCOHZYWU1qZmdHUnJqd1YyNEh2RTJycS1nQ2NuWWdFY1oybDdOdFc4Mk0xUkcxVFVNaV9DOWVoYkpaUklZNWdTRWIwaEt0alhyWUdxR1RRZ2dPYVNEUl9KTTVRc2ZKYmgzYWRPYlQ2MU9MR3NKZ0sxakxqUHNDc3BfcW4ydU1UeXNSdTZNNkRNRWR6amVidVRvQmlPRmFJQm1nekw2elRZZ3Q4b2JMc0dP?oc=5"
+        }
+      ],
+      "query": "Megaloblastäre Anämie"
+    },
+    {
+      "id": "a0699a8897d9",
+      "title": "Moderna-Aktie: Melanom-Studiendaten machen Biotech-Titel zum Jahres-Überflieger im NASDAQ 100 - finanzen.ch",
+      "published": "2026-12-31T21:35:00+00:00",
+      "summary": "Moderna-Aktie: Melanom-Studiendaten machen Biotech-Titel zum Jahres-Überflieger im NASDAQ 100&nbsp;&nbsp;finanzen.ch",
+      "sources": [
+        {
+          "name": "finanzen.ch",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSHpDd1AyYTI0aXJqMGpLaVg4ZHFEUDlLdjBzZk5fbFQwNmlIU2tkeVNLTWlwUVJRTkxxM1dNUi14Z3BhWk8wWXRBMDNQa3ZvVFZmNDZmQkQzSjQtT01ENnQ5c2hKd2lzanZrQkpaMXdVZXJ6N0NIMTRSWkk4eDlNa1BFdFZKTml3ZXRRX1BaemxwMkFqcndoTXlWcEZXYnpmQU50UXZxOUhfV0FPSmhwUDZWeFJRTjdxYXdmVnNreDVzYVp5WEEtajFRMnBEc2NmQ3I2UVlWUm15U1JZMDZ5Qg?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "e6f6c73117ea",
+      "title": "Moderna Aktie: Bestes Jahr seit dem Börsengang - Börse Express",
+      "published": "2026-12-31T14:46:06+00:00",
+      "summary": "Moderna Aktie: Bestes Jahr seit dem Börsengang&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlVwNTRtYXI4ZzMxV0lQQWJjdFotc0U3RjI4bEhaTXJadEpRZmxDblB6QkRHdGxTSDFfU2JmcHZUVGNULTBDbWNLeVhZemhfajhyaWVZWkVsZDRuZWllTE5YTU05Yk1QbWlrNFNIeGVFQW5FU2l6ajVFTHAyckJtaUYtbHVqRTQ3dmVSRUU1UzJ5U2JDdXhYTUlMelVDZlU?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "da2518682e67",
+      "title": "Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe - Pharmazeutische Zeitung",
+      "published": "2026-12-30T17:00:00+00:00",
+      "summary": "Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnphSmZJZmFzT2dOVUxYZ0FHZjFSM213bGJPY2NiYVJaMUJpSlRzOE1TclY3TGRQa1VGS0E3VDYzVmZFM1UtY2tLTmxONi12eHJBZjNRQVFuRUlHYTBlZFVoOWp4UXpQLUYyWjE1Z3VMc2xraS16d3QtWVRWSlFMa1ZQM1lQc0hoN2dLdFVHV2F0Y2hKanB0Z1lIZEVrRFY0?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "999cb9991a32",
+      "title": "Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests? - TIKR.com",
+      "published": "2026-12-30T15:11:40+00:00",
+      "summary": "Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?&nbsp;&nbsp;TIKR.com",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "c01a467c0108",
+      "title": "Moderna Aktie: FDA gibt Melanom-Antrag Vorfahrt! - Börse Global",
+      "published": "2026-12-30T08:18:19+00:00",
+      "summary": "Moderna Aktie: FDA gibt Melanom-Antrag Vorfahrt!&nbsp;&nbsp;Börse Global",
+      "sources": [
+        {
+          "name": "Börse Global",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT09tdWRsMTZjNzJ2VW5OLThsYlpKeVZnTGR0M290dVpxVEpCUF8zVGRFZkFhQ0xjZlZrT0xVTzZUUUZjZnlfVjNIMndNbEF2Q2M0MzVPazlpclF5ZGVDTXpnRDJ4Wm9kU1RITkZnMHE3R2w1WE1JUXdFS1NFZnNiU1JBbWJXclp0cGc?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "d659257a8108",
+      "title": "Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau",
+      "published": "2026-12-28T13:20:00+00:00",
+      "summary": "Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "2d47975f93f9",
+      "title": "Ein Mann, der seit 10 Jahren einen dunklen Fleck an der Zehe hatte, war schockiert, als er erfuhr, dass er an Krebs erkrankt war. - Vietnam.vn",
+      "published": "2026-12-27T06:29:47+00:00",
+      "summary": "Ein Mann, der seit 10 Jahren einen dunklen Fleck an der Zehe hatte, war schockiert, als er erfuhr, dass er an Krebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWDV5dmRTYXJpTy1jTVYwODZLbEZleTJKZkh1MzNXRUZjZUVDOFlpQW5FRmNpVmhNcFZzTlpRY29RZlhDNTNOaFZvU3dYM1ZJb0xBem5Nbm9pUWw5bWtkN2xaQUR4Z2VsS1RTdmVZaUdMbjNZLVNpcVRtZmpqTFprV1R0d0lmTm5nY2YzZ0t1S1FsVGlEaXdMVmpXUkJuUQ?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "f03a506c7023",
+      "title": "Moderna Aktie: Krankenhauseinweisungen um 52 Prozent gesunken - Börse Express",
+      "published": "2026-12-27T02:19:04+00:00",
+      "summary": "Moderna Aktie: Krankenhauseinweisungen um 52 Prozent gesunken&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU3JadkVXaUpTMFJoajBhbS15Zy1jMGEwS3FLWVM0Y0VHd00zS1dBa3JtNGp5T2x0clhNUHZKS3VhN3J5Rm9waklNMVNZQUh0S0lJRnprS1FhdlRtdlBaNGt4NHU5MXVNU29LblpmV1EzY0dJdUdmbVVYUkVRN012YXZfM1N6SUJodWQ0MUdHMktBVkZEMEZvRFBtTWR1UkVrc1JXb0pQdVMxWVFNTjVwWDZB?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "235115bf4e92",
+      "title": "Mann entdeckt Krebs anhand eines schwarzen Flecks an seinem Zeh - Vietnam.vn",
+      "published": "2026-12-26T23:54:15+00:00",
+      "summary": "Mann entdeckt Krebs anhand eines schwarzen Flecks an seinem Zeh&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "1a80ddea4a25",
+      "title": "Moderna Aktie: FDA setzt Zieltermin auf 2027! - Finanztrends",
+      "published": "2026-12-26T17:24:06+00:00",
+      "summary": "Moderna Aktie: FDA setzt Zieltermin auf 2027!&nbsp;&nbsp;Finanztrends",
+      "sources": [
+        {
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVJkRTV6ODJmZ0pHSUJYbV9WdkRscEZWb3pqSkQ0SUVxSXljV1NGX1BtNnpveXJJTGRlY2twNU5RbG4xU2VWdTN1WnNiakFTRURHTUdqU1VsQ2VsN1hhVzBsb01TTkdPclF3TzRiWE1SdlJKUEZ2SGN6S0hFUUkzRDlIUQ?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "5c01a909891c",
+      "title": "Treffen Sie proaktive Maßnahmen, um Krankheiten vorzubeugen und Ihre Gesundheit während der Neujahrsfeiertage 2027 zu schützen. - Vietnam.vn",
+      "published": "2026-12-31T03:30:45+00:00",
+      "summary": "Treffen Sie proaktive Maßnahmen, um Krankheiten vorzubeugen und Ihre Gesundheit während der Neujahrsfeiertage 2027 zu schützen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2hKaU9wblIySXlQN1h1MGhOZ09uRnJjZnlnRDB4Qk1kWEswcWZsTkx2bG5vTllXTmpyaDZIWVgxaUZWY19Lbl9FVGtXMzBpcDFkaFBPMnA4M1N4TEFUMVQ3eVFyakZVYkhHSFVXYkJlSl9GQzlqcWdROXQzVE5xdUd6d1Q4YnJwYU1MOG81T3doZnB5YnFWYTJhOA?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "b5b742d0b875",
+      "title": "Vorbeugung der Meningokokken-Meningitis-Gefahr durch aktive Immunabwehr. - Vietnam.vn",
+      "published": "2026-12-30T09:12:17+00:00",
+      "summary": "Vorbeugung der Meningokokken-Meningitis-Gefahr durch aktive Immunabwehr.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1o3WXo0cmUzMjViUEVXbFY4bnhSOFlpa19yMEI4TjlLWHFQZWZUYnltLUs2TEE5RmxFdDM5UFVOYl9kMHVIeFIyZ0ZwdmZCSnZrZUUxUTFSREloaU5HUGpVdFo1LUdHeEJVb2lKYlc1NTFiejV3bWFuUEU2YU9KM3BBVktzd1JSQVdVeWxReXFldw?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "a1eb36d1f2d1",
+      "title": "Meningokokken bei toter Patientin in Budapester Klinik bestätigt - Pester Lloyd",
+      "published": "2026-12-29T15:42:47+00:00",
+      "summary": "Meningokokken bei toter Patientin in Budapester Klinik bestätigt&nbsp;&nbsp;Pester Lloyd",
+      "sources": [
+        {
+          "name": "Pester Lloyd",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGNDR3dGY3RNQzN3emdLREJZNkxuT3k1bWxBb3ppUy1xaFlBcEszWktYaVR1emJHUlpQVTZvZ3B5bEptb25xc1BycHVBd0JROVVNQnNvUTVMWTVycUNkd3pGaVZuRVp6SkxsYjZfa3FSSUZVdml6QkVjMndYVTQxODlxRUc2cER3QVM0ZTVLbW5ORU9FWm01NGlR?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "70945fddca6f",
+      "title": "Warnung vor gefährlichen Komplikationen durch Pneumokokkenbakterien bei Kleinkindern. - Vietnam.vn",
+      "published": "2026-12-28T11:27:05+00:00",
+      "summary": "Warnung vor gefährlichen Komplikationen durch Pneumokokkenbakterien bei Kleinkindern.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb0NMQ3pWdlZXZDZGTVBvRkZyakVMVEVlM0VwY2VGdk1sRVZDdHlLbmE1OWRULVVHSXNET3lYU1lTdWRHaVlaUHVWYy1rU282dU1iOG5rRGFRZnNCcG1QcHNzV0R5OEZnVk1JLUVCazBhQ0k4RFlWWWlKUkpjRmo3RTFwQWp2dU5ObWc?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "ed8d627a38d4",
+      "title": "Meningokokken-Erkrankung: Vorsicht vor asymptomatischen Infektionsquellen. - Vietnam.vn",
+      "published": "2026-12-28T02:11:02+00:00",
+      "summary": "Meningokokken-Erkrankung: Vorsicht vor asymptomatischen Infektionsquellen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXUxQlRvUG5IVXJNQXBFaDZjbTBGdW4zc1NIbUswNWUtREVhOWNMd2YwR0RTMldaN0I3WXBZVEhudDV5TmxWelFfSmEyN3Q5ZzlKRkpaWFJSR1Zqd2NKZE9BeGVfRjJSWjgyUU9SNHRnZVRoQ2VwaXFPNmFrZFdZSUVwdUZfdw?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "505ff0328752",
+      "title": "Warnung vom Gesundheitsamt: Kind mit Meningokokken-Infektion war in Indoorspielplatz in Ulm - SWR",
+      "published": "2026-12-27T23:00:00+00:00",
+      "summary": "Warnung vom Gesundheitsamt: Kind mit Meningokokken-Infektion war in Indoorspielplatz in Ulm&nbsp;&nbsp;SWR",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUEU3YkFScDVicDU1OW1mX3NqTldMN1BoYy1zZXUtSGtYbXg4aTBhZHlCT19sd0FLXzNwUkNSQ0RoSEhmTWtNVUlza09mMi1tal96ZEVfWnF4QS1xNUxyQXVQa1ZSOFpNYXRlWEtmbFhJNHZXbU1Oc1dNQzlyV0cybGd4WnRZTURpVWpyaVV1RUE3ZFJHUTBJ?oc=5"
+        }
+      ],
+      "query": "Meningokokken"
+    },
+    {
+      "id": "8f6770c321a7",
+      "title": "Überblick über die Epidemielage in Ho-Chi-Minh-Stadt im Jahr 2026 - Vietnam.vn",
+      "published": "2026-12-30T08:35:15+00:00",
+      "summary": "Überblick über die Epidemielage in Ho-Chi-Minh-Stadt im Jahr 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OcUJoanJPMFZtM3ZTR0hKWUpaWnFUQnF0RXprdWpyaURYVW9kRnhKS0s4T1NWd0NFeEVWVV9tMko3MEdoWndUUGlYNTBoNGlEZUItY1pUbXFrNFUyanFYTGJtWkZ6ZTBvd3BONFVybHJmNEk?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Erkrankung"
+    },
+    {
+      "id": "9643bf7047f2",
+      "title": "Im Vorfeld der umsatzstärksten Handelssaison zum Jahresende werden proaktive Maßnahmen zur Seuchenbekämpfung umgesetzt. - Vietnam.vn",
+      "published": "2026-12-28T22:01:08+00:00",
+      "summary": "Im Vorfeld der umsatzstärksten Handelssaison zum Jahresende werden proaktive Maßnahmen zur Seuchenbekämpfung umgesetzt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUlFLWXZZdDRLV2c4WklPOFU2Zkp6MkdacHBHUUN1Rnk3UVlyLXBIS0JxZXZWMWJlN1VpNVVDQjdYWl94R3Fnb3ZWRDJ1b1NTN0xUUjJxbWUwbHNwR3dyQTBEYm1NOVJ2YjNRMUxrNHFOTUs5RXlfcVAtRXJ3VVhITWhCOXloRlVnQkdHcFJ0VHlueUtm?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Erkrankung"
+    },
+    {
+      "id": "8d5b9ba771ad",
+      "title": "Die Überwachung und Fallerkennung in den Gesundheitseinrichtungen sollte entsprechend ihren jeweiligen Stufen verstärkt werden. - Vietnam.vn",
+      "published": "2026-12-28T10:09:24+00:00",
+      "summary": "Die Überwachung und Fallerkennung in den Gesundheitseinrichtungen sollte entsprechend ihren jeweiligen Stufen verstärkt werden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazJuU2RYQ2NKQTZVMktYdXctbHl0QmpXT2o2Qm5hZE9vaVBMRm4yS0VLcXNkOEJxVEd3WDNlUk1vbVNrZndsTUxjWVYxQm95ejN3MnBobnVYMGcwX0J2T0Z6VzJwZWMxYktqX0sydTRDd0tDTDAxZDBVQzhWWS1ZeTJVc1lXdldpaHlYM1VfSUNUalpWRnJmOEluN0c?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Erkrankung"
+    },
+    {
+      "id": "309579223260",
+      "title": "Ärztekammer warnt vor Überlastung ungarischer Notaufnahmen - Pester Lloyd",
+      "published": "2026-12-31T18:02:02+00:00",
+      "summary": "Ärztekammer warnt vor Überlastung ungarischer Notaufnahmen&nbsp;&nbsp;Pester Lloyd",
+      "sources": [
+        {
+          "name": "Pester Lloyd",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeDdqRDRycnBqWUFGbnUyRFczeExHdlU4Y0RDMmJ1ek5sUTJDNUNNUWNPM21ZempnRjFlUFp2RC1VcXc5c2pURVVrR2E5Z0dJclhWczdKMnZhWE9jV3FyX1hFZHl0SmZIWE9LWm9XTDdUdWFtc01BckM5YnBXVDhqRjBWbl8wYW1QdERHTDBncXB3ajg?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Infektion"
+    },
+    {
+      "id": "fe8ae141c36c",
+      "title": "Mutter (47) stirbt in überfüllter Notaufnahme in Budapest: ein tragisches Symptom eines Systems am Rande des Zusammenbruchs - Daily News Hungary",
+      "published": "2026-12-30T20:14:00+00:00",
+      "summary": "Mutter (47) stirbt in überfüllter Notaufnahme in Budapest: ein tragisches Symptom eines Systems am Rande des Zusammenbruchs&nbsp;&nbsp;Daily News Hungary",
+      "sources": [
+        {
+          "name": "Daily News Hungary",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQXzdEY0tHT3hXWnVYeVFES1pTcEM2SlRrVXJuWWxrb25IVHByeUJkVUczczNhLWhiNnpfeHV1V2pRYlF0UFhBcGo5X3ZUa3NRbTU4NUcyY2psMHN6NGlLY2pqcm9YRUZwejYteTZ5MEVUTGFzUHc1a3pyNWllTEpSc3JYcGxUYkQtdEZSMGJHb1AxWmk5LUhmaV9IRFF4aDR4bk9Dak84Y1djUzQ2VXhiczFTRzRfSFdIMUJ5UWRwUjBtYnk1UkZiNm9pYTdENU9aRHoxaF85VWpDYlloN2RsRW1VUVNwN21QQXZN?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Infektion"
+    },
+    {
+      "id": "604f769a4f62",
+      "title": "Ho-Chi-Minh-Stadt verstärkt 220 Schnellreaktionsteams, die für Notfälle im Bereich der öffentlichen Gesundheit bereit sind. - Vietnam.vn",
+      "published": "2026-12-30T05:25:50+00:00",
+      "summary": "Ho-Chi-Minh-Stadt verstärkt 220 Schnellreaktionsteams, die für Notfälle im Bereich der öffentlichen Gesundheit bereit sind.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnhEbUcxSkVYaWNVZVVPOFNScnNxb3d1ZXZORGFmT3E2UGVHLVhsV19ndHhmWW1SUlBORFhibkEweU5pWkwxUnV0ZFFBU1BITFlHYW9aQmZpZDBhd1RaM29iSWJKUm1zNnFJU3ZfSnQxT1Nxc3hqTFhTMURPRk9zRW80dFdRSUtnTGpJSjNDamV6cVBHdWhneGxIZXI1Q0tUamhyTm54TG5QYzM0aU9LalBB?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Meningitis"
+    },
+    {
+      "id": "d46d0c36196f",
+      "title": "Ho-Chi-Minh-Stadt: Meilensteine ​​im Jahr 2026 auf dem Weg zur Gesundheitsversorgung ihrer Bürger. - Vietnam.vn",
+      "published": "2026-12-25T07:52:24+00:00",
+      "summary": "Ho-Chi-Minh-Stadt: Meilensteine ​​im Jahr 2026 auf dem Weg zur Gesundheitsversorgung ihrer Bürger.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUDBJRDAtcVpwdzhzdGNXb2gtYjRVODJxQmh5VThsd1dVd1I4VDZUTGhsVkY3N0FBaDFaM0U4SnpNM2Z3UkREbVplaXlpMEtmZGpyOE1FdFdGUlNwcWNOcFhZdkhVUDNPcXAySlg0Z2swSWMzeGVVNTlxU3QxenhScmZrM2lzZjNuaExDcDRyemRPTjk1eS14eWdrc3FfZw?oc=5"
+        }
+      ],
+      "query": "Meningokokken-Meningitis"
     }
   ]
 }

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Daunorubicin. 10 vorhergesagte Indikationen."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Daunorubicin
@@ -101,6 +101,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+---
+
+### [Ein kleines Mädchen, das einen Rucksack trägt, der größer ist als sie selbst, befindet sich im Innenhof des K-Krankenhauses, wo sie gegen Krebs behandelt wird.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
 
 ---
 
@@ -211,6 +221,16 @@ Quelle: [BILD](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV0tCSVdDMlp2
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
 
 Quelle: [Lausitzer Rundschau](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTZFRnlYbDFZT0NFczlXczNkUHg5RVlYR1R4Rk8zNVJSNVVrcnpZT2xPMnJxemoxdE5ZOTdmTGQwYlM0amloSG1wU1dnYjYxU1R1NndBUGF4VHl3OEhOdGNHS1JaekxER0R2Y0M0MWcwU1c3U1QxRHRPMUFoWDBqd1RhZlF1LWJ3LVA3b3lSU05BWmlLSmF2eFN6dEpvT21nREN6cnczUUl3ZzIwRE80VU5pMUU3UQ?oc=5)
+
+---
+
+### [Ein Mann, der seit 10 Jahren einen dunklen Fleck an der Zehe hatte, war schockiert, als er erfuhr, dass er an Krebs erkrankt war.](https://news.google.com/rss/articles/CBMingFBVV95cUxPWDV5dmRTYXJpTy1jTVYwODZLbEZleTJKZkh1MzNXRUZjZUVDOFlpQW5FRmNpVmhNcFZzTlpRY29RZlhDNTNOaFZvU3dYM1ZJb0xBem5Nbm9pUWw5bWtkN2xaQUR4Z2VsS1RTdmVZaUdMbjNZLVNpcVRtZmpqTFprV1R0d0lmTm5nY2YzZ0t1S1FsVGlEaXdMVmpXUkJuUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPWDV5dmRTYXJpTy1jTVYwODZLbEZleTJKZkh1MzNXRUZjZUVDOFlpQW5FRmNpVmhNcFZzTlpRY29RZlhDNTNOaFZvU3dYM1ZJb0xBem5Nbm9pUWw5bWtkN2xaQUR4Z2VsS1RTdmVZaUdMbjNZLVNpcVRtZmpqTFprV1R0d0lmTm5nY2YzZ0t1S1FsVGlEaXdMVmpXUkJuUQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiygFBVV9
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
 
 Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMivgJBVV95cUxQd25PTnh3VHJoaGR4U3NVdWNySjNXUkkyTXRPNzk3eklrSUZ1Uk1IaG4xNXI1YXU2dTMwOUpFYWNsTGlCTXR3XzRpMG5xdGl0TFJ4c1JiV3dvRUNka0JqTmZDS1l4aFR0WFRQdGRETTFOWDByYi1vVmM1RzcwUmRuRnhBVldxejQ3Z0xhNkdRWmRSQ3ZoRWpyZ1lJb2dkZ3VEUXNVOHd2N244bEVsUXVORE9JU1RUdXN0aGY4Q3NUTmMwQW9mVWVNbUxvRXRhc0hLSndRY0hVdnBMVVV3UGJ2UFNmcU03dHdZaXdEbGtkcTQyblpxN0FPTlBsSVZkYzQ2X0NRSnNhcWVGT3ZDZzJScWJfcVpsTFpqeWpEcEFtc1hyZkFma09JQlJXWXJEemVMRDhKbmo2Sm5CRjNYNnc?oc=5) · [News-Press NOW](https://news.google.com/rss/articles/CBMiywJBVV95cUxQa19BaUVkdmVWQzFzVHdTN1Nack1XclJPNU5iOW1iTzljRUlyRF9qVy1SaGRGeDdDdHM2eGdHWG5HQnljcmV2VDl1cU1veVJmc3FVS3F4MDhHVnloMXRwbzBtZnlZVDllTFhnSUw0MmlxYzVlT01JWnBmOHFpYm81bklZTEFnVUlXMDh3cGEtZFlNMlNEbERDYmNzbzFsWjN2d3UtRVZBZ0V4LVJkOTRhaUtYcHVzMmxoT2FuM19jM1pibm5Bc0NSRzlCNHF0cWlTN0tXUG1FUWJCbExQZjkzLUdscnFjUGo3TzF4ZlVhNDNMTlB6MlZZZmZreUJrT0c4VU5VRUlWNWJ5SFdIcEZET1BtLUE2MktCYndFY1NBa3kwdkl5cTBzR3JwaU9HR2tIX0UyMkU0SFNoSEQ1cnE5dzYwbHJmUnlocHlF?oc=5)
-
----
-
-### [Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
-
-Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
-
----
-
-### [So geht es Torsten Sträter ein Jahr nach Tumor-Schock: "Bin durchtraumatisiert"](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L2)</span>
-
-Quelle: [TAG24](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5)
 
 ---
 

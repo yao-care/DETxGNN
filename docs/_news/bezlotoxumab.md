@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bezlotoxumab. 10 vorhergesagte Indikationen."
 permalink: /news/bezlotoxumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Bezlotoxumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bezlotoxumab</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bezlotoxumab mit d
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (4)
+
+### [Gollimarkt Mals 2027: jahrhundertealte Tradition im Vinschgau](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">MALS</span>
+
+<span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
+
+Quelle: [italien.news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
+
+---
+
+### [Georgimarkt Mals: traditioneller Frühlingsmarkt 2027](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZzBZclpCMF9DM2QwSXRuZFNUUzloX1hsbWJRc3BRRVM0aVlmZE5Vc1FUYXlxZGE0OXliaW5idHV4VDcwMmgtODl0dVp6MGhtVHIxVTFfNml1cVVtbVhr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">MALS</span>
+
+<span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
+
+Quelle: [italien.news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZzBZclpCMF9DM2QwSXRuZFNUUzloX1hsbWJRc3BRRVM0aVlmZE5Vc1FUYXlxZGE0OXliaW5idHV4VDcwMmgtODl0dVp6MGhtVHIxVTFfNml1cVVtbVhr?oc=5)
+
+---
 
 ### [Wetter Mals: 14-Tage-Trend & Regenradar](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5)
 

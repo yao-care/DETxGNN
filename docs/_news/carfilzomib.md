@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Carfilzomib
@@ -39,6 +39,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carfilzomib mit de
 
 ## Verwandte Nachrichten (50)
 
+### [Moderna-Aktie: Melanom-Studiendaten machen Biotech-Titel zum Jahres-Überflieger im NASDAQ 100](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSHpDd1AyYTI0aXJqMGpLaVg4ZHFEUDlLdjBzZk5fbFQwNmlIU2tkeVNLTWlwUVJRTkxxM1dNUi14Z3BhWk8wWXRBMDNQa3ZvVFZmNDZmQkQzSjQtT01ENnQ5c2hKd2lzanZrQkpaMXdVZXJ6N0NIMTRSWkk4eDlNa1BFdFZKTml3ZXRRX1BaemxwMkFqcndoTXlWcEZXYnpmQU50UXZxOUhfV0FPSmhwUDZWeFJRTjdxYXdmVnNreDVzYVp5WEEtajFRMnBEc2NmQ3I2UVlWUm15U1JZMDZ5Qg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [finanzen.ch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSHpDd1AyYTI0aXJqMGpLaVg4ZHFEUDlLdjBzZk5fbFQwNmlIU2tkeVNLTWlwUVJRTkxxM1dNUi14Z3BhWk8wWXRBMDNQa3ZvVFZmNDZmQkQzSjQtT01ENnQ5c2hKd2lzanZrQkpaMXdVZXJ6N0NIMTRSWkk4eDlNa1BFdFZKTml3ZXRRX1BaemxwMkFqcndoTXlWcEZXYnpmQU50UXZxOUhfV0FPSmhwUDZWeFJRTjdxYXdmVnNreDVzYVp5WEEtajFRMnBEc2NmQ3I2UVlWUm15U1JZMDZ5Qg?oc=5)
+
+---
+
 ### [Kurteshi: Die meisten Medikamente sind jetzt in der Onkologie vorhanden, im Laufe des Jahres gab es Engpässe](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5)
 
 2026-12-31 <span class="news-indication-tag">Onkologie</span>
@@ -56,6 +66,16 @@ Quelle: [Nacionale](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlk
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „melanoma“ (L4); “melanoma” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+---
+
+### [Moderna Aktie: FDA gibt Melanom-Antrag Vorfahrt! - Börse Global](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT09tdWRsMTZjNzJ2VW5OLThsYlpKeVZnTGR0M290dVpxVEpCUF8zVGRFZkFhQ0xjZlZrT0xVTzZUUUZjZnlfVjNIMndNbEF2Q2M0MzVPazlpclF5ZGVDTXpnRDJ4Wm9kU1RITkZnMHE3R2w1WE1JUXdFS1NFZnNiU1JBbWJXclp0cGc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Börse Global](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT09tdWRsMTZjNzJ2VW5OLThsYlpKeVZnTGR0M290dVpxVEpCUF8zVGRFZkFhQ0xjZlZrT0xVTzZUUUZjZnlfVjNIMndNbEF2Q2M0MzVPazlpclF5ZGVDTXpnRDJ4Wm9kU1RITkZnMHE3R2w1WE1JUXdFS1NFZnNiU1JBbWJXclp0cGc?oc=5)
 
 ---
 
@@ -96,6 +116,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+---
+
+### [Ein kleines Mädchen, das einen Rucksack trägt, der größer ist als sie selbst, befindet sich im Innenhof des K-Krankenhauses, wo sie gegen Krebs behandelt wird.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
 
 ---
 
@@ -206,6 +236,16 @@ Quelle: [BILD](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV0tCSVdDMlp2
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Lausitzer Rundschau](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTZFRnlYbDFZT0NFczlXczNkUHg5RVlYR1R4Rk8zNVJSNVVrcnpZT2xPMnJxemoxdE5ZOTdmTGQwYlM0amloSG1wU1dnYjYxU1R1NndBUGF4VHl3OEhOdGNHS1JaekxER0R2Y0M0MWcwU1c3U1QxRHRPMUFoWDBqd1RhZlF1LWJ3LVA3b3lSU05BWmlLSmF2eFN6dEpvT21nREN6cnczUUl3ZzIwRE80VU5pMUU3UQ?oc=5)
+
+---
+
+### [Ein Mann, der seit 10 Jahren einen dunklen Fleck an der Zehe hatte, war schockiert, als er erfuhr, dass er an Krebs erkrankt war.](https://news.google.com/rss/articles/CBMingFBVV95cUxPWDV5dmRTYXJpTy1jTVYwODZLbEZleTJKZkh1MzNXRUZjZUVDOFlpQW5FRmNpVmhNcFZzTlpRY29RZlhDNTNOaFZvU3dYM1ZJb0xBem5Nbm9pUWw5bWtkN2xaQUR4Z2VsS1RTdmVZaUdMbjNZLVNpcVRtZmpqTFprV1R0d0lmTm5nY2YzZ0t1S1FsVGlEaXdMVmpXUkJuUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPWDV5dmRTYXJpTy1jTVYwODZLbEZleTJKZkh1MzNXRUZjZUVDOFlpQW5FRmNpVmhNcFZzTlpRY29RZlhDNTNOaFZvU3dYM1ZJb0xBem5Nbm9pUWw5bWtkN2xaQUR4Z2VsS1RTdmVZaUdMbjNZLVNpcVRtZmpqTFprV1R0d0lmTm5nY2YzZ0t1S1FsVGlEaXdMVmpXUkJuUQ?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Quelle: [ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2
 <span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNmd2RWoxRnBDOWRlNEYweFpDSDNEcl9lTWRjbHBWZ2R2bEZuTlRWUEFtS2t2N01ESUtTbFJob0VhNW9vd1ZWc0tXaEN5TmROT1Ryb3hJSG05WkpoUzFUQ1RKTW96aDY3MDEwOTVJLUZ1MUpyMmRUTWt0dnhyTHRkMy1Sbzc2RGRyMm1MTGsxV1k4QnhBeDZhQ3ZLa0kxQXNUaGZhUUxfVmFaUmk5c0VuUXgzTmFDRlhwTHZxZFQzSi1RTjM2SUZjcDRpSQ?oc=5)
-
----
-
-### [Katy Karrenbauer schildert ihren Kampf gegen den Krebs](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [1&1](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
-
----
-
-### [MSD Aktie: FDA beschleunigt Melanom-Prüfung - Börse Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZUaEU5a25aeDdfbG9tQi1jakNLQkhZTDYxMHJoRGdYVG1wSkVSQUEtNHQ4aDFYeDNfaGpmWHNPVTdwYUdlQmY0Z21hLUY3clJqdVpoOUZXSFdKRGc0U0xOZkRKQnZlT0pkanJDOE9ZVkhGY2xsZ3BDbkllWmU2ZHBkNTYtSEZtVkdndTAwaVBybkZ0VUhKcTdxVQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Melanom</span>
-
-<span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Börse Express](https://news.google.com/rss/articles/CBMimwFBVV95cUxPakZUaEU5a25aeDdfbG9tQi1jakNLQkhZTDYxMHJoRGdYVG1wSkVSQUEtNHQ4aDFYeDNfaGpmWHNPVTdwYUdlQmY0Z21hLUY3clJqdVpoOUZXSFdKRGc0U0xOZkRKQnZlT0pkanJDOE9ZVkhGY2xsZ3BDbkllWmU2ZHBkNTYtSEZtVkdndTAwaVBybkZ0VUhKcTdxVQ?oc=5)
-
----
-
-### [Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
-
----
-
-### [Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
 
 ---
 

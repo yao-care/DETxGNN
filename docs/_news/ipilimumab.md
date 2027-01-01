@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ipilimumab. 1 vorhergesagte Indikationen."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Ipilimumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ipilimumab?">
-<strong>Ipilimumab</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Ipilimumab</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ipilimumab mit den
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (13)
+
+### [Moderna-Aktie: Melanom-Studiendaten machen Biotech-Titel zum Jahres-Überflieger im NASDAQ 100](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSHpDd1AyYTI0aXJqMGpLaVg4ZHFEUDlLdjBzZk5fbFQwNmlIU2tkeVNLTWlwUVJRTkxxM1dNUi14Z3BhWk8wWXRBMDNQa3ZvVFZmNDZmQkQzSjQtT01ENnQ5c2hKd2lzanZrQkpaMXdVZXJ6N0NIMTRSWkk4eDlNa1BFdFZKTml3ZXRRX1BaemxwMkFqcndoTXlWcEZXYnpmQU50UXZxOUhfV0FPSmhwUDZWeFJRTjdxYXdmVnNreDVzYVp5WEEtajFRMnBEc2NmQ3I2UVlWUm15U1JZMDZ5Qg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → ursprüngliche Indikation</span>
+
+Quelle: [finanzen.ch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSHpDd1AyYTI0aXJqMGpLaVg4ZHFEUDlLdjBzZk5fbFQwNmlIU2tkeVNLTWlwUVJRTkxxM1dNUi14Z3BhWk8wWXRBMDNQa3ZvVFZmNDZmQkQzSjQtT01ENnQ5c2hKd2lzanZrQkpaMXdVZXJ6N0NIMTRSWkk4eDlNa1BFdFZKTml3ZXRRX1BaemxwMkFqcndoTXlWcEZXYnpmQU50UXZxOUhfV0FPSmhwUDZWeFJRTjdxYXdmVnNreDVzYVp5WEEtajFRMnBEc2NmQ3I2UVlWUm15U1JZMDZ5Qg?oc=5)
+
+---
 
 ### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
 
@@ -42,6 +52,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ipilimumab mit den
 <span class="news-basis">Bezug: “melanoma” → ursprüngliche Indikation</span>
 
 Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+---
+
+### [Moderna Aktie: FDA gibt Melanom-Antrag Vorfahrt! - Börse Global](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT09tdWRsMTZjNzJ2VW5OLThsYlpKeVZnTGR0M290dVpxVEpCUF8zVGRFZkFhQ0xjZlZrT0xVTzZUUUZjZnlfVjNIMndNbEF2Q2M0MzVPazlpclF5ZGVDTXpnRDJ4Wm9kU1RITkZnMHE3R2w1WE1JUXdFS1NFZnNiU1JBbWJXclp0cGc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → ursprüngliche Indikation</span>
+
+Quelle: [Börse Global](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT09tdWRsMTZjNzJ2VW5OLThsYlpKeVZnTGR0M290dVpxVEpCUF8zVGRFZkFhQ0xjZlZrT0xVTzZUUUZjZnlfVjNIMndNbEF2Q2M0MzVPazlpclF5ZGVDTXpnRDJ4Wm9kU1RITkZnMHE3R2w1WE1JUXdFS1NFZnNiU1JBbWJXclp0cGc?oc=5)
 
 ---
 

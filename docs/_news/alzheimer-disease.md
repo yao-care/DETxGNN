@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Alzheimer (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Alzheimer (alzheimer disease). 17 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Alzheimer (alzheimer disease). 19 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Alzheimer (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Alzheimer (alzheimer disease)?">
-<strong>Alzheimer (alzheimer disease)</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Alzheimer (alzheimer disease)</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Alzheimer“ und 
 </ul>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (19)
 
 ### [Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
 
@@ -46,6 +46,22 @@ Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3p
 2026-12-29
 
 Quelle: [Simply Wall St](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDJ1Zk5FVGg4b1U3V2hNX2plYzFWT3VCOF9GeE5JbVFqR0ZtZ2hSUGVpWnpKZkhjaWNvQ2o0dGw3UFRiU0N4XzhYUUVqdzlhM2tLelZIbXZYN2V5dzJBR3pYUDR3Mm50c0I3U3VHRGpHclg0LU5zVS1hQ3BWYVJxalo3N19nUlV6LWNtR2hWdTY5aXlMcmsycnJybGVFSm91dWl4N2tSQWhLMWh1bnFyem5GY0c2ZDZSNDRMb2UtZGt0c3hUX29BZ0xGT3hqYm1ZSWN4TUg3SUZBLTjSAeABQVVfeXFMTmlma1ljVWF2akV0OWVORjgxdlhzV2QyS0pmZVJIT2JfRW9vT1RFekdkTEo0akNnMmxWeHpvLVJ6cW43MjkxWnF3N3QyM25Rcm9NUW56NGdobUM3S3R4Sl9nS1A2bzNFbUlfMlQtQlU2QmcxVVROMHlkZnhwb084ejhZRFFGN0lGYkVoQWY2YmJLZkRiUmlhcWFSLUNENFg2WWZGMG5aVEJyaWdITGJoNGhTaWM4ZlVaMDRfbDVSNWVwcnJNeGFlZEVqY1pVUWlfMlhNNlFLVWpMM01VMUVUNFk?oc=5)
+
+---
+
+### [Leben mit Demenz – Wenn Erinnerungen verblassen](https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5)
+
+2026-12-25
+
+Quelle: [Nau.ch](https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5)
+
+---
+
+### [Leben mit Demenz: Wie ist es, wenn die Ehefrau keine Erinnerung mehr an Weihnachten hat?](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0TkkzekJsSmxzMVNKS0RmWmJBTy1CRmZpaUZtRlRHaGVtQkw1ZjhSYUNSbjhmWnJCT1ZSSlJuMnZQTE9GV1oxLUpBZGdHd01CT3pMOVNTZjZpZG1aXzNGU1RDTnR6YlAySF85Q3JtUWVqR0hrNTd3bGtYbXZraW5ETVNmZ09hOGhDOUtfRWV0Z0VEWGhRdlRfS3FWdWFDMThDRjRJaVM4N2JEN1FQdFp3SkFuSlBkb3RIVjliZFU?oc=5)
+
+2026-12-25
+
+Quelle: [HNA](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0TkkzekJsSmxzMVNKS0RmWmJBTy1CRmZpaUZtRlRHaGVtQkw1ZjhSYUNSbjhmWnJCT1ZSSlJuMnZQTE9GV1oxLUpBZGdHd01CT3pMOVNTZjZpZG1aXzNGU1RDTnR6YlAySF85Q3JtUWVqR0hrNTd3bGtYbXZraW5ETVNmZ09hOGhDOUtfRWV0Z0VEWGhRdlRfS3FWdWFDMThDRjRJaVM4N2JEN1FQdFp3SkFuSlBkb3RIVjliZFU?oc=5)
 
 ---
 
