@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T20:27:32.035000+00:00",
+  "fetched_at": "2027-01-02T01:37:02.575601+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -24,10 +24,10 @@
       }
     },
     {
-      "id": "a8aff121ca75",
-      "title": "Höhere Zuzahlungen für Arzneimittel ab morgen – SPD-Gesundheitspolitiker Pantazis: „Halten Zusatzbeitrag stabil“ - Deutschlandfunk",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdURCbWlqWFdiOTE0VWdncTFDZy1nNzA5QmdHaXFmTWdkMC0tOThBR2tOLWgxd3hsbDV0UXpwR2x3ZkFZMjFidVU5T2N0dy1yUjg5NFozVU1JMklCbjBhLVVMRmtqSTFRdTVwOUpXT1ZiNEN2V1dzcGJ0ak4tT3lKTDI3VUNqUm1fY2hjTWxLa1JLcUtmNXdMVjlLTzZ5Qjc2UXpJVmxvVVFaTk1ZXzBoeG9qS1IycDJBcThiVEx3Q1ZXRzVES19MamppSGR6d2VZcU5sa3JRaw?oc=5",
-      "published": "2026-12-31T20:41:15+00:00",
+      "id": "a5993a3e6b8b",
+      "title": "SPD-Gesundheitspolitiker Pantazis: „Höhere Zuzahlungen für Arzneimittel halten Zusatzbeitrag stabil“ - Deutschlandfunk",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMW8yclljQmEwQ1BYeGlCTkh3MmRyMzczeFJLbUFjR2V0Q1lIT3JNYjhibmI1SUliS29CbXZJVFZrRnJPUm9iMGRaaWVEMU1LSjdvMFpVYlQ3Vm5FRUJOM0prOWV0VE5RRXRDNlE2Ul9vaWx3dVd4d1JkczFCWUNBLVluTmlTWlZaZlpmWXZnYWJ3MGtyRm9HTk9TajRzQjRmQUFJWjlrdWt3NXYxUVBkMTBqYUxJaWlQVTloYzI0NkZGS3c4X3dBcV9FQlp5SjJTT3VMRFVR?oc=5",
+      "published": "2026-12-31T10:00:00+00:00",
       "source": {
         "name": "Deutschlandfunk",
         "url": "https://www.deutschlandfunk.de"
@@ -44,16 +44,6 @@
       }
     },
     {
-      "id": "39733e2c52b0",
-      "title": "Medikamente, Klinik, Pflege: Hier wird Gesundheit 2027 teurer - Freie Presse",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSThOb25SbDN0ZFUxamNrZFVWdkFtTDk5Yy1VTDROYkpFNm9YT1ZCZERmQVFFRzNwcWtwSDN5OE0yaUl3ZS1kcktPV09zelZaMTUzeE1IQ0xZQk1wNEtLTDFkYzZGLTdSUmtDdXYwQWRvMk1VM1R1ZU16Q2FsWGk5amotdE0wQUhNeXFwbE12WTFUTlBxRFdQcVlQeDJzV3dmcXVYclAyZDZBQ0dUOVZNdXNkajdsdXgxZkdGVXVn?oc=5",
-      "published": "2026-12-29T17:00:00+00:00",
-      "source": {
-        "name": "Freie Presse",
-        "url": "https://www.freiepresse.de"
-      }
-    },
-    {
       "id": "7fa81b61e291",
       "title": "Statine im Alter absetzen: Wie sicher ist das? - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUljakVUTlJCelVIdlVuRmRYdkdITnFxa0gzNndrczVlbGo0amdheTBfNVdra3pSQWtqak1mdWk5bjdESW9qWWcyeW5kNWNHTFZodjNKLWNwbUJCTnN1eTI5alN0UGctWF83eERRZ1pzN1hWNzdfb1lITGQtdzZOMERHMXZSR1E?oc=5",
@@ -61,6 +51,16 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "39733e2c52b0",
+      "title": "Medikamente, Klinik, Pflege: Hier wird Gesundheit 2027 teurer - Freie Presse",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSThOb25SbDN0ZFUxamNrZFVWdkFtTDk5Yy1VTDROYkpFNm9YT1ZCZERmQVFFRzNwcWtwSDN5OE0yaUl3ZS1kcktPV09zelZaMTUzeE1IQ0xZQk1wNEtLTDFkYzZGLTdSUmtDdXYwQWRvMk1VM1R1ZU16Q2FsWGk5amotdE0wQUhNeXFwbE12WTFUTlBxRFdQcVlQeDJzV3dmcXVYclAyZDZBQ0dUOVZNdXNkajdsdXgxZkdGVXVn?oc=5",
+      "published": "2026-12-29T17:00:00+00:00",
+      "source": {
+        "name": "Freie Presse",
+        "url": "https://www.freiepresse.de"
       }
     },
     {
@@ -164,16 +164,6 @@
       }
     },
     {
-      "id": "11f60437b4c5",
-      "title": "Cholesterin trotz Medikamenten zu hoch? Neuer Wirkstoff macht Hoffnung - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1E5cFBsT2xVMmc4TFA2XzJ2ZG5HdldHd1c0dGZLMjF0QWZFZll0aXhneWFRUUp2ME15TFE3TTV6OVhRbGZLT0Qxc0JXZFNkdy1JOUZuWnNXdS1zN3NqTU11LWtaTllqaG12V0U3cjRMVTE4YUhTTGRTbGdReU9sQmhIY2kwanIyaHlQVVQ5aVNuLWVWLU0tWGJqRkg1WDVkOUlSaG01SjQ?oc=5",
-      "published": "2026-12-15T08:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "3089f99604d6",
       "title": "Fünf Medikamente oder mehr? Wann die Therapie zum Risiko werden kann - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2h4anRUanRtT01QQ0Q0OXpBRUxIZHNTT2ptYWRRcWVuSlFKYVU4NFR2OHFCNTk1LTVNZkJ0YWFmTEFGUzB0amdWWU9Cb1YxOF9CQmx3TmxYb1ZEQ3I4T1RyaFJ2OVhBczlvWWgzMUFlSkhJNVhXMkVYc2ZVcVY1WGp2dndEekg1Ny1iOEZaS3hubDgxeFlKYTU2Qy01bGRWNE9JTWtn?oc=5",
@@ -214,16 +204,6 @@
       }
     },
     {
-      "id": "80e822fab517",
-      "title": "Gesundheitsreform ab 1. Januar: Zuzahlungen steigen um die Hälfte – was heißt das für die Redcare Pharmacy Aktie? - AktienCheck.de",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0xqUHhBOGRKdVRLb1R4NDM5d2pGaURGV0xpZ1piLXAtamdqVGNWR3BVdUlZSWJ2UlpxMmNDYlZjV1RFM1NBUklZQkZkbnRKa2RBM2RBX2ZmVGlMNDVuT2UyVGlOUy1vLVhsbUhPTlZsYVRJOVd0aVo4RHdnTjluN3JtLW1UT0FGY0FuTXVUZHE1c0Vma1F1dFNhZ2ZVZlQ5NkZXWmZNdFZpOHRwZ21j?oc=5",
-      "published": "2026-12-30T06:11:01+00:00",
-      "source": {
-        "name": "AktienCheck.de",
-        "url": "https://aktiencheck.de"
-      }
-    },
-    {
       "id": "36e0e7f86c92",
       "title": "Rezeptgebühr 2027 sparen: Jetzt Zuzahlungsbefreiung beantragen - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUxLUU5OamVFUXM0OFg0RGNFQVFnZkljMHRBMUNxclR3X3JDZWlWUzUxZTF3SV9ja25CNFQtYmZ5Q3FvNzZySllmVHlwdHl6RDhEa0VLTnlUUlg3MWJQcGp6RDlua1JPY0stUzI2MzRVRmlsZHVGWFB6Mm85eE0zYkloU2lDTzNZNmlUQ2FCekNndGotWUN5NndmVjk5bFk?oc=5",
@@ -231,6 +211,16 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "80e822fab517",
+      "title": "Gesundheitsreform ab 1. Januar: Zuzahlungen steigen um die Hälfte – was heißt das für die Redcare Pharmacy Aktie? - AktienCheck.de",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0xqUHhBOGRKdVRLb1R4NDM5d2pGaURGV0xpZ1piLXAtamdqVGNWR3BVdUlZSWJ2UlpxMmNDYlZjV1RFM1NBUklZQkZkbnRKa2RBM2RBX2ZmVGlMNDVuT2UyVGlOUy1vLVhsbUhPTlZsYVRJOVd0aVo4RHdnTjluN3JtLW1UT0FGY0FuTXVUZHE1c0Vma1F1dFNhZ2ZVZlQ5NkZXWmZNdFZpOHRwZ21j?oc=5",
+      "published": "2026-12-30T06:11:01+00:00",
+      "source": {
+        "name": "AktienCheck.de",
+        "url": "https://aktiencheck.de"
       }
     },
     {
@@ -261,6 +251,16 @@
       "source": {
         "name": "ADAC",
         "url": "https://www.adac.de"
+      }
+    },
+    {
+      "id": "30f9e4dc7f20",
+      "title": "Wie bei Abbvie aus einer vielversprechenden Idee ein Medikament wird - Wochenblatt Reporter",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSUxxa21OWWV5c19DanFfaTRMZW5xZTRWNmxVdDdCQTk3OU5IdE54WHF0TkdmaUNXSnU0am9iUms1MDJHNFFNYWlqQVdGS3ZNaEdqRDZHcGFQZW0wdm0xQm5LVU90VlBQT3h6TURnMHBpRV90TmdPZjNfY3BfQ01LRml6THVZOEp0THozejh4cmxvVnhXbFRPYlRRWkxuOWdVZnZaTFhtbVFkZHNUbjFpbXBvT25NZS1xQ1lLZnZJcDh4eHN1dGVOalFsSXdOcmdH?oc=5",
+      "published": "2026-12-29T09:08:01+00:00",
+      "source": {
+        "name": "Wochenblatt Reporter",
+        "url": "https://www.wochenblatt-reporter.de"
       }
     },
     {
@@ -304,16 +304,6 @@
       }
     },
     {
-      "id": "320584f70e30",
-      "title": "Bericht der Finanzkommission: Frontalangriff auf moderne Arzneimittelversorgung - gesundheit adhoc",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ29CT05QbDdRMU5YUnd6Y2J5aXpweWN4UFhFZHZJNEVqMUc5VmFnOXNuVnhJTkFLVEhGUUp4dmJGc1J5SEIxVVdhZmdPRHVHWUx1R09TcFlWZHF3RHZBTXZRTmtqZmtmWUMyM25rY3BVRXhtdXRwa29fTlc4MzlXazdaN2E5STd2SWQtVU1LdlBsVGZ2UVVXbXRYYzZ0bEc3MDEtMUU0UlM3RTdhNEUxTQ?oc=5",
-      "published": "2026-12-15T12:41:06+00:00",
-      "source": {
-        "name": "gesundheit adhoc",
-        "url": "https://www.gesundheit-adhoc.de"
-      }
-    },
-    {
       "id": "18e43bd86c69",
       "title": "Wahlen Mecklenburg-Vorpommern: Linke will Versandhandel von Medikamenten unterbinden - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmVfS05qQ0xQeGNrajNHX2RLQWtVZlVqVlFPdG9NMmp0U2pyWE1PWTdnLXBDV2loMDJKR2MwZzdEWlY4bnlCMHQxeXp4SlFTN0hiMDhxR0dqYU1ZcDBOZ2Nrczd0ZVVXanBKcmlfRmZxOVpMalRJWlJ1SG5RODU0dFlmYm1vdkJoakVpRU0wcVg1Mk1OYWdleV9Sc1U5VW53a1E?oc=5",
@@ -324,6 +314,16 @@
       }
     },
     {
+      "id": "320584f70e30",
+      "title": "Bericht der Finanzkommission: Frontalangriff auf moderne Arzneimittelversorgung - gesundheit adhoc",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ29CT05QbDdRMU5YUnd6Y2J5aXpweWN4UFhFZHZJNEVqMUc5VmFnOXNuVnhJTkFLVEhGUUp4dmJGc1J5SEIxVVdhZmdPRHVHWUx1R09TcFlWZHF3RHZBTXZRTmtqZmtmWUMyM25rY3BVRXhtdXRwa29fTlc4MzlXazdaN2E5STd2SWQtVU1LdlBsVGZ2UVVXbXRYYzZ0bEc3MDEtMUU0UlM3RTdhNEUxTQ?oc=5",
+      "published": "2026-12-15T12:41:06+00:00",
+      "source": {
+        "name": "gesundheit adhoc",
+        "url": "https://www.gesundheit-adhoc.de"
+      }
+    },
+    {
       "id": "d3c8e33fb113",
       "title": "SPD-Veranstaltung: ABDA kritisiert Missstände bei Arzneimittelzuzahlungen - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3plenZqam5qS1R0MUM0cGtNclY0ZFhGRTFwV2lVNmluLXRqOWp6V1pyVHE0TmRPNHJfbXBiTUh0VEN4Mm9lcG5rOW8zYUFSZHluaHNfZjk5andvSDU0ZUtyNXdQSXNkc2lHVDMtYnhSYTMyRlNZQm5YekR0cklwSHc5N3VrLUxiMlVXejlhVUk5OWpPOUt2ZVdjM3BBb0VCQWZiYQ?oc=5",
@@ -331,6 +331,16 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
+      }
+    },
+    {
+      "id": "fdf915b79703",
+      "title": "Einheimisches Adipositas-Medikament Epe mischt mit: Drei-Parteien-Wettbewerb gegen Wegovy und Mounjaro - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeW95STVsOVBpZy0xakNfLUdQNHlyQ1Q5Sk9OaVJ6czQ1OFM0akkxWk1YUXdRT1hIQVhWdXRZbWdtNTc0eE1PUHRrZG15LWgzdWN1SGJPX1VCRmNwRlVXOQ?oc=5",
+      "published": "2027-01-01T22:55:00+00:00",
+      "source": {
+        "name": "재경일보",
+        "url": "https://news.jkn.co.kr"
       }
     },
     {
@@ -374,16 +384,6 @@
       }
     },
     {
-      "id": "6439a573de86",
-      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "9aca22d00c5f",
       "title": "Aids: US-Behörde genehmigt weiteres Medikament gegen HIV-Infektion - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamZlUVVIQ1FMclhLQ09fVHdhUkItMzJ0TkEwakVvLTBMc3UyTG4wWUZlNFJiUUVfWkFpMlgxVUppX29KY0toZVVQVlVWWlV3M1VHS3R0Mm0yM1EzSlB2Y00yUkF1aUViZnZSeGE5dUZQS3QxMktZdEJZSnZLcmNHM3BwNWpSM3lNUU5rZmxVeDk?oc=5",
@@ -391,6 +391,16 @@
       "source": {
         "name": "DIE ZEIT",
         "url": "https://www.zeit.de"
+      }
+    },
+    {
+      "id": "6439a573de86",
+      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -584,16 +594,6 @@
       }
     },
     {
-      "id": "6e56e1c99277",
-      "title": "Onkologische Arzneimittel: Analyse der Marktsituation - vfa. Die forschenden Pharma-Unternehmen",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMi1WQVZnaGJPSm9GcVAzRWlGSHRDRVg2MXhXMTJUenNuQUpRcElfbjBDZVp3Y3Z1UUNzNm5PSUY0eVdXMWcyQ3J0WkUxSjVSY0xxWFJ5X0lJc3Y1VExsallLS24xQUxyUVMyTDdsWUtnTThIZjc2TWZsdGpWMlMxUDVfXzVmeXZNdlhwZGNWb0VXbFZnVEVYOFVHSmxtUjBFVEU2alRzVlpCMlJ4?oc=5",
-      "published": "2026-03-25T07:00:00+00:00",
-      "source": {
-        "name": "vfa. Die forschenden Pharma-Unternehmen",
-        "url": "https://www.vfa.de"
-      }
-    },
-    {
       "id": "02539b0dad57",
       "title": "Gesundheit: So will die EU Engpässe bei Fiebersaft & Co. verhindern - Der Tagesspiegel",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcDl1WkpGU2VsQWhwUXd1WWxXSUhVN2Y3R2hTdl9GTHNxcDl2NFhUejhMXzhtOVUteVRjYmlZZDVNa0lETm9QSWNsWXB2c09CcTBqV3M2Wk5Fc0FVRlRaaDFzN1lDVTRFdl9IeXZvU2h3VjhJVGFUQ29lNmdqOUFld1dsd3ZNaVF5OFRETVFqckdoWk1udUFSQWdzMVdLQWxJd3A0eXdiVzhJR3pmY1FOeVQ0aUFxZ3BGdlpGazFn?oc=5",
@@ -604,6 +604,16 @@
       }
     },
     {
+      "id": "6e56e1c99277",
+      "title": "Onkologische Arzneimittel: Analyse der Marktsituation - vfa. Die forschenden Pharma-Unternehmen",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMi1WQVZnaGJPSm9GcVAzRWlGSHRDRVg2MXhXMTJUenNuQUpRcElfbjBDZVp3Y3Z1UUNzNm5PSUY0eVdXMWcyQ3J0WkUxSjVSY0xxWFJ5X0lJc3Y1VExsallLS24xQUxyUVMyTDdsWUtnTThIZjc2TWZsdGpWMlMxUDVfXzVmeXZNdlhwZGNWb0VXbFZnVEVYOFVHSmxtUjBFVEU2alRzVlpCMlJ4?oc=5",
+      "published": "2026-03-25T07:00:00+00:00",
+      "source": {
+        "name": "vfa. Die forschenden Pharma-Unternehmen",
+        "url": "https://www.vfa.de"
+      }
+    },
+    {
       "id": "51e8c4b74840",
       "title": "Gesundheitsgefahr durch gefälschte Arzneimittel - Gesundheit.gv.at",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlhNa1drQ3UydVU1Ti1QZWxOelZ2UDNkQTBsczZ4SzVIZGhQS3psTVQ5Zmw2Ujh2RGpDYzZ5TDdIbG5mYkFjRl9CX3JkS0FHQ2dlSGVZMlpRTmpva0xOX3hoTWhTM3VoZlB6bjJYbjRRcGp2NERXZmhoaEtyeGJhUDlSU0k0cURLRzNIc1FR?oc=5",
@@ -611,16 +621,6 @@
       "source": {
         "name": "Gesundheit.gv.at",
         "url": "https://www.gesundheit.gv.at"
-      }
-    },
-    {
-      "id": "26f8608f424a",
-      "title": "Gesundheit! - Chronopharmakologie: Wann wirken Medikamente? - hier anschauen - ARD Mediathek",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNGVRSUNpWEptQmNkUmpUUVBrUFF0TFEwQkRidlN1eEQzMUNGZFdpTDZYOUF3ZkFXYzNuX0cxRllZS3pZMWlJT1hlVGw2R3AtUkdoQjdnUDd4T252d0JUb0xHRjhfbmRHQ0tieEh2U3lCWjF4eU4zaER1b0RuMmFCYW1jS2R1V1NNcjFYUUNWWDlzRGw4bExpczQ3clRMNUJsTkt6MFVFWDVYQ1hYUFNXb1ZSOFBLZ19TcEgxRmotcGZJM0RDSjJ4eTFqQ0RtLW4zWFdmMWt1cmVjVll6Q0xlTHpSXzEzZXdWYXItR3l3Z0EzdXV5bjhjbUFrZXE5S0ZpcFp2WkFUS0Z2c0lTUXROc2FPamhybF9TVFJZVWhBSTA5MC1iaUNkb0FmZw?oc=5",
-      "published": "2026-06-16T07:00:00+00:00",
-      "source": {
-        "name": "ARD Mediathek",
-        "url": "https://www.ardmediathek.de"
       }
     },
     {
@@ -641,6 +641,16 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "26f8608f424a",
+      "title": "Gesundheit! - Chronopharmakologie: Wann wirken Medikamente? - hier anschauen - ARD Mediathek",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNGVRSUNpWEptQmNkUmpUUVBrUFF0TFEwQkRidlN1eEQzMUNGZFdpTDZYOUF3ZkFXYzNuX0cxRllZS3pZMWlJT1hlVGw2R3AtUkdoQjdnUDd4T252d0JUb0xHRjhfbmRHQ0tieEh2U3lCWjF4eU4zaER1b0RuMmFCYW1jS2R1V1NNcjFYUUNWWDlzRGw4bExpczQ3clRMNUJsTkt6MFVFWDVYQ1hYUFNXb1ZSOFBLZ19TcEgxRmotcGZJM0RDSjJ4eTFqQ0RtLW4zWFdmMWt1cmVjVll6Q0xlTHpSXzEzZXdWYXItR3l3Z0EzdXV5bjhjbUFrZXE5S0ZpcFp2WkFUS0Z2c0lTUXROc2FPamhybF9TVFJZVWhBSTA5MC1iaUNkb0FmZw?oc=5",
+      "published": "2026-06-16T07:00:00+00:00",
+      "source": {
+        "name": "ARD Mediathek",
+        "url": "https://www.ardmediathek.de"
       }
     },
     {
@@ -684,16 +694,6 @@
       }
     },
     {
-      "id": "c5e8dfb6e8ee",
-      "title": "Gesundheitswirtschaft: Sparplan ist für Warken »kurzfristige Operation am Herzen« - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2ZHWEhpckd3UktDNnQwSDMtZ09XX21zQk16ckN2dG12bWFSWGNDdXNfc0xpNlJqS3ZfajRSMFRzTlRPYVNxVHNlZlJnWjI4VGcwYjhnOGhwZG9md3k2eDVHUGJfazhIU1NGVUQ1MjFYLUF1VmpVQlUyQjJnUjdqSUNZUTdGWnd4Yi1LZnpWaG1iaW5GZHBTM3p1bk1yZHNnSFJKQmpUOA?oc=5",
-      "published": "2026-05-19T07:00:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "5fd73dc2932c",
       "title": "Menschen und Arzneimittel: Hitze gefährdet alle - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SOVJuZkZFZTdsNFlWTmNONVQxN2ZFbnh0M045WmxqeGV6cHZ4Z1c4Z2xnYjkwUXNUcTJvWkptS0NHUUxocGIwZm04ejc3TFM2ZU5hNmtlZUtjQ2VTMWwtcEtRX0YxSXdCcE5UY252Z2dHWURtVGxn?oc=5",
@@ -711,16 +711,6 @@
       "source": {
         "name": "Pharmazeutische Zeitung",
         "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
-      "id": "436f8c12f301",
-      "title": "DAK-Gesundheit fordert einnahmenorientierte Ausgabenpolitik in der Arzneimittelversorgung - DAK-Gesundheit",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQUZJUmwxT2lJc19RQ1V2Q2poNVlnWUkxQk9NZlJPNl9HcU1MeG53OUFhNkpnU2xQS3BFZ0pITGhvSG9tZ3F1TmxCLXBzbnRieG9uTEVNQzJKNTU4SEc0NlRGS0JxUlN4cVhZZlkyM1J3Z0N4X0hFbV9iaDk4Ml9wYVllb2lDY1Bsa2s3OEVjS08yWk85NnVSaE8wUnlkamhkWmo2MHc2V2I2RnhsT0h3eE5TOGRURlg3cWhVMW5XSEhaWTVQaVJ4cHZlWW15S2lHMWd1bm9LWHA3YXBKOXFJbkdNUzEtd3M?oc=5",
-      "published": "2025-05-13T07:00:00+00:00",
-      "source": {
-        "name": "DAK-Gesundheit",
-        "url": "https://www.dak.de"
       }
     },
     {
@@ -894,6 +884,16 @@
       }
     },
     {
+      "id": "a90711fe17dd",
+      "title": "Arzneimittelpreise: Medikamente in Deutschland günstiger als USA trotz Trump-Deals - Gesundheit - SZ.de - SZ.de",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnBJZGx2V2VkNEJfQy1NTDk2NFJXOE5MY3k2VE1yNmxuZzNiWWNlalNjN0MzTjJzSUwxTDRPRTlJai1XeXVUODNhaGlrRXJhaVpJdVQ0eV9mNHc1QWZkaXhtUTVfdjZNWEU2eWptcVk1WkNUZHJNRUpNQzM2TXduRFpPS0tTbjhtajdRWmtMbTM2N1owQ1I1Y2g1MmJiUzNpdnc?oc=5",
+      "published": "2026-03-18T07:00:00+00:00",
+      "source": {
+        "name": "SZ.de",
+        "url": "https://www.sueddeutsche.de"
+      }
+    },
+    {
       "id": "432315fa2251",
       "title": "Erstmals Medikament gegen Fettleber zugelassen - tagesschau.de",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnhCQmdtRXhCd0ZKc1FDYzViaTZEblZ5TjJNWDBvZ3ptX2g0OENQemNDUk1sWGh5T1FrOEtvaGtSSDItcXlieVd0cDVfdDF0a2U3clFWSGlvd21wUWtwVzI4UEZIZ1BBUlVJSC16SExXaWFDTlF6YlNjMk96a2pEYnpVRm1rQQ?oc=5",
@@ -921,16 +921,6 @@
       "source": {
         "name": "tagesschau.de",
         "url": "https://www.tagesschau.de"
-      }
-    },
-    {
-      "id": "a90711fe17dd",
-      "title": "Arzneimittelpreise: Medikamente in Deutschland günstiger als USA trotz Trump-Deals - Gesundheit - SZ.de - SZ.de",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnBJZGx2V2VkNEJfQy1NTDk2NFJXOE5MY3k2VE1yNmxuZzNiWWNlalNjN0MzTjJzSUwxTDRPRTlJai1XeXVUODNhaGlrRXJhaVpJdVQ0eV9mNHc1QWZkaXhtUTVfdjZNWEU2eWptcVk1WkNUZHJNRUpNQzM2TXduRFpPS0tTbjhtajdRWmtMbTM2N1owQ1I1Y2g1MmJiUzNpdnc?oc=5",
-      "published": "2026-03-18T07:00:00+00:00",
-      "source": {
-        "name": "SZ.de",
-        "url": "https://www.sueddeutsche.de"
       }
     },
     {
@@ -1001,6 +991,16 @@
       "source": {
         "name": "DIE ZEIT",
         "url": "https://www.zeit.de"
+      }
+    },
+    {
+      "id": "e4d2ca7762ae",
+      "title": "Regierungspräsidium Freiburg warnt vor gefälschtem Arzneimittel - Regierungspräsidium Freiburg",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTUoyOEt5WFlqeUxNN2NiN1g3dS0yNjBqTjR1elNQYlV1U3JQVzVSeEFQd0lHQkx5SF84UzVSOGdXUWxjdUQtVGNUSmZLV3dpck04bURGZmNOSEJUUWJkaElpQktaRGF0dXg0MVVoRGJiRGJGSFFEV2JuN1pQbV9idUppNVBUR3JqcWsxWUpadkdvTEx5ejRuLWZhdWVqaEl5Y3pIaWx6cHB6VjZjT01lR0pJcUxqVGxyYjZDMXR5ZXA4YmlGOGZocjJfaW9ranhQMUM1OWNVeTlhQQ?oc=5",
+      "published": "2023-10-05T07:00:00+00:00",
+      "source": {
+        "name": "Regierungspräsidium Freiburg",
+        "url": "https://rpf.baden-wuerttemberg.de"
       }
     }
   ]

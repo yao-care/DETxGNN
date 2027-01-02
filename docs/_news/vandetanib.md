@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanib. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Vandetanib
@@ -294,6 +294,16 @@ Quelle: [t-online – Dresden](https://news.google.com/rss/articles/CBMizAFBVV95
 
 ---
 
+### [Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+---
+
 ### [Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">Krebs</span>
@@ -531,16 +541,6 @@ Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxN
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma) (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
-
----
-
-### [Moderna Aktie: Nächster Test heißt Nierenkrebs! - Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDJKS2hqNTdMSlhZY3FhTG1uLVNFOFZxMTVjYUFRNzkzTS1MYV9mV1NUV0tmQmU1YVV6WFBqbk5UUzBnS25VNUU5VTZQUUJXcE9LZTAyckY0M2lzcmV3bzhpNHBIYjl2ckIyQTJpVHlFRkRhUVFCcHJkRFlRQnRjSXVVYnVlSFBRR1FrZU5yTXU0ZVVZTmpPSzJSX2FibV9N?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDJKS2hqNTdMSlhZY3FhTG1uLVNFOFZxMTVjYUFRNzkzTS1MYV9mV1NUV0tmQmU1YVV6WFBqbk5UUzBnS25VNUU5VTZQUUJXcE9LZTAyckY0M2lzcmV3bzhpNHBIYjl2ckIyQTJpVHlFRkRhUVFCcHJkRFlRQnRjSXVVYnVlSFBRR1FrZU5yTXU0ZVVZTmpPSzJSX2FibV9N?oc=5)
 
 ---
 

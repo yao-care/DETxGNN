@@ -1,486 +1,291 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T20:27:35.120543+00:00",
-  "count": 32,
+  "fetched_at": "2027-01-02T01:37:06.591912+00:00",
+  "count": 17,
   "queries": [
-    "Pankreatitis",
-    "Papillitis",
-    "Parameningeales embryonales Rhabdomyosarkom",
-    "Paratyphus",
-    "Paroxysmale nächtliche Hämoglobinurie",
-    "Pelveoperitonitis",
-    "Perikardtumor",
-    "Peritonealmesotheliom",
-    "Perivaskulärer epitheloidzelliger Tumor des Uteruskorpus",
-    "Pfeiffer-Drüsenfieber",
-    "Pfeiffersches Drüsenfieber",
-    "Pferdeanämie",
-    "Pfortaderthrombose",
-    "Phelan-McDermid-Syndrom",
-    "Philadelphia-positive CML",
-    "Phobie",
-    "Pityriasis lichenoides et varioliformis acuta",
-    "Plattenepithelkarzinom",
-    "Platzangst",
-    "Pleurakarzinom",
-    "Pleuramesotheliom",
-    "Pleuropulmonales Blastom",
-    "Pneumocystis-Pneumonie",
-    "Pneumocystose",
-    "Postmenopausale Osteoporose",
-    "Priapismus",
-    "Primäre Pfortaderthrombose",
-    "Primäre Thrombozytenfreisetzungsstörung",
-    "Primäres hereditäres Glaukom",
-    "Primäres kutanes B-Zell-Lymphom",
-    "Primäres kutanes T-Zell-Lymphom",
-    "Prinzmetal-Angina",
-    "Progesteronrezeptor-negativer Brustkrebs",
-    "Progesteronrezeptor-positiver Brustkrebs",
-    "Prostata-Leiomyom",
-    "Prothrombinmangel",
-    "Proximales 16p11.2-Mikrodeletionssyndrom",
-    "Präeklampsie",
-    "Präkanzerose",
-    "Prämalignes Neoplasma",
-    "Pseudo-von-Willebrand-Krankheit",
-    "Pseudo-von-Willebrand-Syndrom",
-    "Pseudoachondroplasie",
-    "Pseudoallergie",
-    "Pseudokrupp",
-    "Pulmonale Hypertonie",
-    "Pulmonale arteriovenöse Malformation",
-    "Pulmonales Blastom",
-    "Pulmonalklappenerkrankung",
-    "Punktförmige epitheliale Keratokonjunktivitis",
-    "Pyruvatkinasemangel",
-    "Quincke-Ödem",
-    "RRMS",
-    "Rasmussen-Enzephalitis",
-    "Raynaud-Syndrom",
-    "Reaktive Thrombozytose",
-    "Refraktäre Zytopenie des Kindesalters",
-    "Reizdarm",
-    "Reizdarmsyndrom",
-    "Reizdarmsyndroms"
+    "malignes Glaukom",
+    "malignes Melanom",
+    "mediane Halszyste",
+    "megaloblastic anemia",
+    "mitral valve prolapse",
+    "monoklonale Gammopathie",
+    "multifokale Choroiditis",
+    "muskelinvasiver Blasenkrebs",
+    "muskelinvasives Urothelkarzinom",
+    "mutierte CLL",
+    "myofasziales Schmerzsyndrom",
+    "neonatale Hämochromatose",
+    "nephrogenem Syndrom der inadäquaten Antidiurese",
+    "nephrogener Diabetes insipidus",
+    "nephrotisches Syndrom",
+    "neurotrophe Keratopathie",
+    "nicht-muskelinvasiver Blasenkrebs",
+    "niedriggradiges fibromyxoides Sarkom",
+    "oberflächlicher Blasenkrebs",
+    "obsolete hypertelorism",
+    "obsolete hyperuricemia",
+    "obsolete neurogenic bladder",
+    "odontogene Zyste",
+    "orale Candidose",
+    "papilläre Konjunktivitis",
+    "paranasal sinus neoplasm",
+    "paranoide Persönlichkeitsstörung",
+    "peptisches Ulkus",
+    "periodische Lähmung",
+    "persistierende fetale Zirkulation",
+    "persistierende pulmonale Hypertonie des Neugeborenen",
+    "phobische Störung",
+    "phototoxische Dermatitis",
+    "phototoxische Reaktion",
+    "postinfektiöse Vaskulitis",
+    "postinfektiöses Syndrom",
+    "posturales Tachykardiesyndrom",
+    "posturales orthostatisches Tachykardiesyndrom",
+    "primäre Amyloidose",
+    "primäre Hyperoxalurie",
+    "primärem kutanem B-Zell-Lymphom",
+    "primäres pulmonales Lymphom",
+    "pulmonalem Blastom",
+    "reifer Star",
+    "renaler Diabetes insipidus",
+    "rhabdomyosarcoma",
+    "schubförmige MS",
+    "schwangerschaftsassoziierte Osteoporose",
+    "schwarzer Hautkrebs",
+    "scleroderma",
+    "sinusoidales Obstruktionssyndrom",
+    "spontane Koronararteriendissektion",
+    "stiller Hirninfarkt",
+    "subarachnoid hemorrhage",
+    "telogenes Effluvium",
+    "thrombotisch-thrombozytopenische Purpura",
+    "thrombozytopenische Purpura",
+    "thyreotoxische periodische Paralyse",
+    "transient ischemic attack",
+    "trigeminoautonome Kopfschmerzen"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "d6bd122611af",
-      "title": "Fast ein halbes Jahr Kampf um das Leben eines Patienten, der am Rande des Todes stand. - Vietnam.vn",
-      "published": "2026-12-31T17:56:17+00:00",
-      "summary": "Fast ein halbes Jahr Kampf um das Leben eines Patienten, der am Rande des Todes stand.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5b7b376c3edb",
+      "title": "Diese Therapien geben Millionen Menschen neue Hoffnung - WEB.DE",
+      "published": "2026-12-30T10:58:28+00:00",
+      "summary": "Diese Therapien geben Millionen Menschen neue Hoffnung&nbsp;&nbsp;WEB.DE",
+      "sources": [
+        {
+          "name": "WEB.DE",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDFlZzV6QUJ3bnEtSUpIRUxwVUhiVi1ScVlCMkxhTEUteHlzRU1mMlU4STJoRVU0OVlRTmQ1cU1hUVQxRUNSbVdqMGh1bEhIZGt5ZzNZbThzTWpjUnB2YWNxajd5ejVIZFUxUXlmeGlYRmxxcGY5R0VialZCUGhCNVNUMDBNY2ZnWE9LZWlOUkJxM29qSjhaZnJRVFZZY00?oc=5"
+        }
+      ],
+      "query": "malignes Melanom"
+    },
+    {
+      "id": "94922fd20a64",
+      "title": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati - BILD",
+      "published": "2026-12-26T11:04:22+00:00",
+      "summary": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati&nbsp;&nbsp;BILD",
+      "sources": [
+        {
+          "name": "BILD",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5"
+        }
+      ],
+      "query": "malignes Melanom"
+    },
+    {
+      "id": "c884859b523b",
+      "title": "Warnung: Kritische Nebenniereninsuffizienz durch Schönheitsbehandlungen unbekannter Herkunft. - Vietnam.vn",
+      "published": "2026-12-30T10:17:52+00:00",
+      "summary": "Warnung: Kritische Nebenniereninsuffizienz durch Schönheitsbehandlungen unbekannter Herkunft.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDVib013QmdYZHBNS0VQS1lhSVUwSjV0UEZxTXpscnFKYUk2cl9NbDB1Qk5xc3hjWk80a2pNZDZZYUhFZkpMNmFzRTFfMkhfbG1vMW5vcjZwdEUxcEh3LTlhZTBBckRRZUtYY1ZuWlJZQ2hxeDBMTS1UN0ZWa1ZERUh1WGRsN2RvaFp5Z25lSEZyNE5D?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2hhc2kyUTljSVl4ZWExZHBLSkctV0phMk5MRWQwalJPRWdodGFVM0pmdmJ4bEwyOXZDSWVFU243d0ZJVUx1dGl3MEcxQ0dRd3dydkVVSU1OZmZ4dzhrLWJER2JteThtaWpVamtwdkhlWHVLNGRYLW11azl0R0lZdnQ0ZEszbGFmQ0piSm12SjF5YW43Ti1JZ2trYTYwOU9pNnJr?oc=5"
         }
       ],
-      "query": "Pankreatitis"
+      "query": "nephrotisches Syndrom"
     },
     {
-      "id": "23aefcf9df19",
-      "title": "Bei einem 25-jährigen Mann wurde „milchig-weißes Blut“ festgestellt – Ärzte warnen vor einer überraschenden Entwicklung. - Vietnam.vn",
-      "published": "2026-12-25T21:49:53+00:00",
-      "summary": "Bei einem 25-jährigen Mann wurde „milchig-weißes Blut“ festgestellt – Ärzte warnen vor einer überraschenden Entwicklung.&nbsp;&nbsp;Vietnam.vn",
+      "id": "08120e4e9b26",
+      "title": "Nach vierwöchiger Behandlung gegen Spulwürmer bei Hunden und Katzen fielen mir fast alle Haare aus. - Vietnam.vn",
+      "published": "2026-12-30T06:21:50+00:00",
+      "summary": "Nach vierwöchiger Behandlung gegen Spulwürmer bei Hunden und Katzen fielen mir fast alle Haare aus.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXR4QzdFMGE3X0RzWmN1eXM4YlVuaU8yQVZCSmJ5bmQ5M25PbjZaLVZrX3F4bHp1VkQ4WFBzdWNRV2VxRjRGbk9iU05zaFhHdnVvQ3ozZk4zTEVkNHBnZVRXeGtKMVdyOW5nWjMyTkx5bzZfc25kZ3dpQjB5RGRmdkpwQ3FTeFhfenNSd2dVbFp4cWpKMzZoZjlHVGQ3bHlVRTJMaA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnhnYS1hdk9QZmR1cWpndGI2ekE4VGRaQ0hGdjlqdVBnY1lscmQ3NjRmWUtCTXBwUDNLZnRja1VzZ21EeERHdXZwODROX0JwMFQtY3VwVnNwTmczVVJlTHhJdWFwN2s1NndIaG9KR1QtZjYxTmJYQWhIdUVzaklNbzNfaWFhYnQyejZJ?oc=5"
         }
       ],
-      "query": "Pankreatitis"
+      "query": "nephrotisches Syndrom"
     },
     {
-      "id": "60f65ea826b4",
-      "title": "Pfeiffersches Drüsenfieber und MS: Was eine neue Studie fand - Around Prague",
-      "published": "2027-01-01T07:27:35+00:00",
-      "summary": "Pfeiffersches Drüsenfieber und MS: Was eine neue Studie fand&nbsp;&nbsp;Around Prague",
+      "id": "56cf69838f19",
+      "title": "Wizards legen ihren Plan für Draymond Green und Kristaps Porzingis offen - Audimax.de",
+      "published": "2027-01-01T04:48:07+00:00",
+      "summary": "Wizards legen ihren Plan für Draymond Green und Kristaps Porzingis offen&nbsp;&nbsp;Audimax.de",
       "sources": [
         {
-          "name": "Around Prague",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZDNDcDVVRDBkUjJLd1NHUE5YT0hIZE5CYW9sUUNzd19TT0NFaFdYcFk2TGpDV3hqWEJNZ1NmMnBqY0hwT2hvNDV2aTVBRlB6VG9aajFHNjUyZEFHcVJUdVhUVXpsc0JRRU15cmZCa21YU1hoT05QQ3JXYndvYXBIcHRFVDQySWs4cXlwVU9EQjJsRjVaaE1aMk5SWVFDZnBjM0huODdaUG9JOFRnbkE?oc=5"
+          "name": "Audimax.de",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRE5jZzFHWHo4ZFJlUVZIaFl1SGZTZkYxZjRaOVFMaDBQd2NrSWFIX0lOSTdIZ2lBdDBOWmJyYlYteUwza3MxZ1U1anpEQ1Y4MXVOQUljelVTbWljM3pkUjRROUxhbkJ5OTE2QTMtTlUzQ2o0NXVCcWNOMF9RdDNaYTJsT1NKUXpNOUxsS1F6Q01xbTRjYlRGRkpwMU9rUURjaFlzZw?oc=5"
         }
       ],
-      "query": "Pfeiffersches Drüsenfieber"
+      "query": "posturales orthostatisches Tachykardiesyndrom"
     },
     {
-      "id": "182e06a65808",
-      "title": "Bob's Burgers - tele.at",
-      "published": "2026-12-31T03:04:18+00:00",
-      "summary": "Bob's Burgers&nbsp;&nbsp;tele.at",
+      "id": "59741e6c7dfc",
+      "title": "Kristaps Porziņģis soll für Wizards-Buyout fast 20 Millionen Dollar zurückzahlen; Draymond Green bleibt dem Team fern - Audimax.de",
+      "published": "2027-01-01T00:52:20+00:00",
+      "summary": "Kristaps Porziņģis soll für Wizards-Buyout fast 20 Millionen Dollar zurückzahlen; Draymond Green bleibt dem Team fern&nbsp;&nbsp;Audimax.de",
       "sources": [
         {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnp5TDBiN1REXzFqNkZBMzgyVWlPLTVWa3NndFN4SUxmdHFmVDlwTlVWMk9UQlNUYVZwbURXV2RQeGxpTHh3VHYybjlYRTdrYzFta2pLc1VCcWc1Z0hVN3MwdC11dGNEeTFCVDRfanliNkltQTdiNmhPYnlfVmVaZ1N0OA?oc=5"
+          "name": "Audimax.de",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRVhlbjRaMjc4Z0o2Nk41RFMwWUZFMHljRmJXZ3Y2eEZxREpHeUZ0elpVTEF5OW9qOUpmRmk2SllJRVl0Z3gwTlVUTzZPVUZzOXN2Qy10YVJuNUE3M1E4cE4zSEdhcVF4MEgyeFU4cHh1YkhzNkw5S0RfSjlRdkN1M3pTc1FnNm9RcDk4VDNkSW5ITUtvYkVISFpEcFFQWlQ1ZnhNeGI5X3NXUmRUZ2JhQUNxMnlsRWxGT2c3TjlpTEpMcEhoVG03N3FOUkJRaEVYNElmelExSWtqOEd3WllZ?oc=5"
         }
       ],
-      "query": "Pfeiffersches Drüsenfieber"
+      "query": "posturales orthostatisches Tachykardiesyndrom"
     },
     {
-      "id": "eb328d220d9f",
-      "title": "Aus der Oberliga in die Bundesliga: Comeback bei Halle-Neustadt - Handball-World",
-      "published": "2026-12-30T10:22:01+00:00",
-      "summary": "Aus der Oberliga in die Bundesliga: Comeback bei Halle-Neustadt&nbsp;&nbsp;Handball-World",
+      "id": "91933163693a",
+      "title": "Mit 23 Jahren aus dem Leben gerissen Potsdamer mit ME/CFS muss fast den ganzen Tag in einem dunklen Raum liegen - Der Tagesspiegel",
+      "published": "2026-12-31T08:55:12+00:00",
+      "summary": "Mit 23 Jahren aus dem Leben gerissen Potsdamer mit ME/CFS muss fast den ganzen Tag in einem dunklen Raum liegen&nbsp;&nbsp;Der Tagesspiegel",
       "sources": [
         {
-          "name": "Handball-World",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX01zYUdhODFxY1R3YUtKRFJCcXJXRDhkUXZieUp6VDZKZkNSOWlDY2ZhamZNTWc5dlFtbS1HNkttaE81UjBtd244OS03SlVrYm9HTnpmWC1oX2JOMXI2OFBvNmM0SXFDNFBhU3NudXFoSU13Y2tVM0ZiZWtncGt3QkRsNGhpa3NJemloVkRDSGpXbnoyU1lmRVR2VG55OFVkZHplT0dzeld5YlZDTUc0?oc=5"
+          "name": "Der Tagesspiegel",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMXBERV9SZTQyS05wU2lXTzFKTVc4QUlBeEc2ckZ4NFA0eGxjb0d4Z2ZFY05rOWhtdkQyMExzR2dCdVU4VnE0RmdrTkgwYXRMOGUwYnd4bWZheDhIR1k5Qk5yQkdNR05DdEFGUlF4S1VhTmlySUhPc1ktVGtibENIakRjNGFlMV9BakwtcERkWWkwbGFDVXBpa0NZTUM3MEdEZm1kR2FnRVBEZm5mVWlEeDZKVkpYS2d0TEs5SllhOVRmWTJoX29HUEtfTlhpUmZaN2ZqcEVGeVFDTDJ1Mmd3S2NKVWlIeDdyaUdIbEtJRFdqVzFQRVpOeTlGNGFINnB2cGJKVWd1Rlg?oc=5"
         }
       ],
-      "query": "Pfeiffersches Drüsenfieber"
+      "query": "posturales orthostatisches Tachykardiesyndrom"
     },
     {
-      "id": "af6dcf2e778e",
-      "title": "Depressionen unter Topathleten: Wo Sport hilft – und wo er zur Gefahr wird - Gießener Allgemeine",
-      "published": "2026-12-30T06:00:00+00:00",
-      "summary": "Depressionen unter Topathleten: Wo Sport hilft – und wo er zur Gefahr wird&nbsp;&nbsp;Gießener Allgemeine",
+      "id": "ab75ae238f53",
+      "title": "Schwarzen Hautkrebs erkennen: Warnzeichen frühzeitig deuten - top agrar",
+      "published": "2026-12-31T20:48:07+00:00",
+      "summary": "Schwarzen Hautkrebs erkennen: Warnzeichen frühzeitig deuten&nbsp;&nbsp;top agrar",
       "sources": [
         {
-          "name": "Gießener Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmYtcFFBSVhwYnFTbHNtU0x2WmJpcnpYUEd2Sl84MVdKSktXcGNJVm5JRnlUbmktNktwa2tZWndtUnRjc2o3Tlc0Qzhmd1FUX2xNdG9fZjNQUHJlMWVlTEZOWF9QMnhpYkdMemhWMlZQMjN6b2hGb040cG1WQ1NRbUI4eUJvYm9DWjlNczdNRktNVGF5c2VWOWctTmYxMHVod0NaQkVHOUotdVA5WmN4VVdSYllldmJtOHRrZGxqcw?oc=5"
+          "name": "top agrar",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPclRCcWJiRHhJdmpFX29mUnRnSmt5c1hnNDNtSTVzNGRKaHlQcWk4UllwZUtzU25LY3hqOUlqMW9YS1UzUHUyekZUUUFhbzJ4Q3QwWlU4ODE4dFRkLW1VMXEwZzh3NUM0S3JSQmU5Sm5YZHNMQ01TTVI2dkRXdHlvM0F1Z0d4U0xIc0VzbGlSeXo4Y2V5cm90T3NHSGZlWGVfZzZv?oc=5"
         }
       ],
-      "query": "Pfeiffersches Drüsenfieber"
+      "query": "schwarzer Hautkrebs"
     },
     {
-      "id": "1e472a455899",
-      "title": "Sicherheitsinspektor wider Wille oder die Angst vor der streikenden Türklinke - Schwäbische Post",
-      "published": "2026-12-28T04:00:00+00:00",
-      "summary": "Sicherheitsinspektor wider Wille oder die Angst vor der streikenden Türklinke&nbsp;&nbsp;Schwäbische Post",
+      "id": "da2518682e67",
+      "title": "Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe - Pharmazeutische Zeitung",
+      "published": "2026-12-30T17:00:00+00:00",
+      "summary": "Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe&nbsp;&nbsp;Pharmazeutische Zeitung",
       "sources": [
         {
-          "name": "Schwäbische Post",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWNfQUlJRE9XeG8yMWhlTV9kRmZyazlNYjhuLVVEMml5Uk1iTFJtWnpfZXB6VDZEeWRtYkZUZXJSTmxIclFRdzdRZFVnLVZ2eUoxUGNUeDJoSmdkZmYyejQ3VzU0aFo5Tm4wellFZm1sUlFKMVdtRmpkZVdJa25oRDU5VWQ4QzROOGN4bEs0TG56V0VDUW1BOGUzWXc4bWw2djhPMk9kckVLZ19WekpBQWxRZWV2c2YzcGJmLXFTWTJIU2s?oc=5"
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnphSmZJZmFzT2dOVUxYZ0FHZjFSM213bGJPY2NiYVJaMUJpSlRzOE1TclY3TGRQa1VGS0E3VDYzVmZFM1UtY2tLTmxONi12eHJBZjNRQVFuRUlHYTBlZFVoOWp4UXpQLUYyWjE1Z3VMc2xraS16d3QtWVRWSlFMa1ZQM1lQc0hoN2dLdFVHV2F0Y2hKanB0Z1lIZEVrRFY0?oc=5"
         }
       ],
-      "query": "Phobie"
+      "query": "schwarzer Hautkrebs"
     },
     {
-      "id": "b5dd1a1540e6",
-      "title": "1. FC Köln: Boss spricht El Mala-Machtwort - Fussball Transfers",
-      "published": "2026-12-27T13:11:16+00:00",
-      "summary": "1. FC Köln: Boss spricht El Mala-Machtwort&nbsp;&nbsp;Fussball Transfers",
+      "id": "189e52493dae",
+      "title": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein - SWR",
+      "published": "2026-12-29T23:00:00+00:00",
+      "summary": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein&nbsp;&nbsp;SWR",
       "sources": [
         {
-          "name": "Fussball Transfers",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVElTN3NUZEJuRFZEbUNMQWtKbF9EOFpzVWJ3NEJhQTVaTFhuMGR1dGJjZW5jYXpwdEhTYzRqLW0xemRjNW80eHh2ZUpKZXI4dVpfM0UxYWFNTW0ydlNPYnZGMGV4bTVvMnBmRTRSN3kxdzlRal95Wm9uczJXZEtvRWZIcmZjV3Znc2NXTzNSdnI4a3J5?oc=5"
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM21QS1VCU2xsbXFCMjY1cExxbmtsOGFHYWdIeUhlR003RGhndDZoR0dHV2RZTlpnUmlsU2Q2RTV1eWs5VkR5VW4tZW9XS2t0VWlpVS13M1lBQmxldGREU01kRUx2Q0VRMDVQLTFpRWYyN1dXa3JRSDl1SEJETzdiRUhGQWlOVnVOYnozOE96RUo3VVdPNjhOS05waS1ZdFgtMkh5M3RLbmhrR0Y2R3VZcENHVXZhZGo1NXVIdTBkR1JVWG4t?oc=5"
         }
       ],
-      "query": "Phobie"
+      "query": "schwarzer Hautkrebs"
     },
     {
-      "id": "09f2fa009eae",
-      "title": "Geheimnisse einer Seele (Stummfilm): Mittwoch, 30.12., 01:00, ARTE - tele.at",
-      "published": "2026-12-26T05:09:04+00:00",
-      "summary": "Geheimnisse einer Seele (Stummfilm): Mittwoch, 30.12., 01:00, ARTE&nbsp;&nbsp;tele.at",
+      "id": "79b9ce28d70f",
+      "title": "Schauspielerin Karoline Eichhorn über Dreh: „Ich bin an meine Grenzen gestoßen“ - Berliner Morgenpost",
+      "published": "2026-12-28T11:00:00+00:00",
+      "summary": "Schauspielerin Karoline Eichhorn über Dreh: „Ich bin an meine Grenzen gestoßen“&nbsp;&nbsp;Berliner Morgenpost",
       "sources": [
         {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DOHktNEVZa3JuY05RbUNsa183bzJXRFlhdS16eG05THYzZzF4OVRWaGM2MVVKbHhYM2c3THBuTUR2dkJzUUtmUzlsd0EtbURyWnhodS1lSnhORUgxanJhS2pUUF9BT2laN2I1cTd1X0YxaWFGTHdpZldjVHY?oc=5"
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEVJbVFwOThSeDdVNVVGNXFmWkM3V1Z3QjV6bkk5NmR0UEJXS3dMWTlMdGdUWTliZ1p1aUFQVThWbVFhOEtObVAteE9DZkVkYjNLZzhVRm5Cb3pjaHN0a0RiM0hJVEExdWZjcDYteExvR3luVUVvZ1Z2enhnYWZSZGdNU2NVZ3dnTC1BZVFqOUd5TXBZTWFjR093Y3R0QkVNM3JjNnBxalJFMXNsMXJv?oc=5"
         }
       ],
-      "query": "Phobie"
+      "query": "schwarzer Hautkrebs"
     },
     {
-      "id": "100741c7b3a5",
-      "title": "Ein Mann bemerkte ungewöhnliche Symptome in seinem Genitalbereich und ließ sich untersuchen. Dabei wurde festgestellt, dass er an Krebs erkrankt war. - Vietnam.vn",
-      "published": "2026-12-30T16:22:59+00:00",
-      "summary": "Ein Mann bemerkte ungewöhnliche Symptome in seinem Genitalbereich und ließ sich untersuchen. Dabei wurde festgestellt, dass er an Krebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "id": "19fb81a70df4",
+      "title": "Trotz Trennung – Patrice und Daniel Aminati haben Weihnachten gemeinsam verbracht - RP Online",
+      "published": "2026-12-28T09:04:00+00:00",
+      "summary": "Trotz Trennung – Patrice und Daniel Aminati haben Weihnachten gemeinsam verbracht&nbsp;&nbsp;RP Online",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY19jZDdRWXVNajVuNGZFczlfMzU0UnZvNUc5VHliZl9uTk1tVlREX1ZNNkZ6aWRpOE15UVI2SzB0SThwSTRhdU5zSGdUa2hBRXAxMG9jbmhOT3N1SFdBN1YtWkUtSzA5alkxa1pHMWJ3SHlKMk01OFIteFdERUlpSU1mZldrMFgtdm56aDhuNUEtczNLVmc?oc=5"
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjBkZkVWZVJ4SmxSMjYwOUoyV2ZwbUxNZTZtYlptelFLcFhiSUNNQ2hRd3MwTDJvTXc2R0NZUXVBWGNMQmxORDZQckQ5SVdnc3J0SldHQWdSTW40WUpjTmpfTTl3WDhYdDRSbUZmS0xBT1pHVkdaNUJxVzZBaXFjVmNwLS1OSmtqdDE3STF4V0szZHlYZ2w0aUNVNll6Q1NqVlNZck5jLURUa0ppVUcyUFo0dmpqZ2pwNWVna2RKYkJSUHZzbW9wTg?oc=5"
         }
       ],
-      "query": "Plattenepithelkarzinom"
+      "query": "schwarzer Hautkrebs"
     },
     {
-      "id": "c9e957dbc865",
-      "title": "Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert - JOURNAL ONKOLOGIE",
-      "published": "2026-12-29T00:08:46+00:00",
-      "summary": "Tirbanibulin: EU-Zulassung für größere Areale bei aktinischen Keratosen erweitert&nbsp;&nbsp;JOURNAL ONKOLOGIE",
+      "id": "3fef8c138130",
+      "title": "Neuer Krebs-Rückschlag bei Patrice Aminati (31) - Blick",
+      "published": "2026-12-26T13:47:00+00:00",
+      "summary": "Neuer Krebs-Rückschlag bei Patrice Aminati (31)&nbsp;&nbsp;Blick",
       "sources": [
         {
-          "name": "JOURNAL ONKOLOGIE",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDFvNENOZEhyY0JQQ1RnUTJvQ05YeXl3d0pVZHQxTXRaYnJZTXhnRVFLOVlVQm1RTzJQa2c0eDVCaTdxVGYtLUxxOWFWdk1PWEU2LWRMeVZnd3BKU3llMTJ5QXpFVy12ZWl5eGVaTzBsSC02a0xtdV8wbFJ2SHRZSk4wVFZTVlh6WG5ubnYwV3Q3RjFGVkVDUQ?oc=5"
+          "name": "Blick",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNajhmbHp3S3NBY3JCU1ZzX2ZUOEZkZkE4NnBjWFpCMmFPMFB2c2Zpb3hDRlN2MHFWSHkxWHUyZlU1eXlFVTh6ZDY1Z2dFa0YyZkRpTUNFUWhDTXZOc3pHbjkwVDd0S1RpaWdrLS16Ml9fZHJKemVVZmFPb244dVMtNG1qQV9QeDNWR0tHT2pBTXBCNkllNkp4QUxmUjl0eVBhWG9z?oc=5"
         }
       ],
-      "query": "Plattenepithelkarzinom"
+      "query": "schwarzer Hautkrebs"
     },
     {
-      "id": "207ba26e15a7",
-      "title": "Warnzeichen für Peniskrebs durch kleine, anhaltende Läsionen. - Vietnam.vn",
-      "published": "2026-12-28T12:02:30+00:00",
-      "summary": "Warnzeichen für Peniskrebs durch kleine, anhaltende Läsionen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "47dbae8d60f2",
+      "title": "\"Wenige Asse im Ärmel\": Dresdnerin Patrice Aminati muss neuen Krebs-Rückschlag verkraften - t-online – Dresden",
+      "published": "2026-12-26T13:21:28+00:00",
+      "summary": "\"Wenige Asse im Ärmel\": Dresdnerin Patrice Aminati muss neuen Krebs-Rückschlag verkraften&nbsp;&nbsp;t-online – Dresden",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVm9zamc5UlJjUWwyWWhyWkF0RVVIM1FhU0E0THllcWxzb2FsZ3ZEZkhNVk04NmxWUlVuTXZvdWdHOG5KOVF6VHl0VWQxTnN1S0ZyYVhZWjJHQVE0cldhQXBTZTFRSnRyRkJudWJWZ1JtdUxKNUx4LWNvLXVmeXJvVDZIVks?oc=5"
+          "name": "t-online – Dresden",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tmaHV2bU5PZ2gzWDNlRGJiY29kMDRHbFF6SDM3anM0cV9TMzI3ZnJKN2kxajJ3Sll5SzdMR0tUcnJMZG5UMmZfWmpKeEQxdm05LTlKdTlrazZGNGJQMDRwbXE1S0poRkQzU2VtMC1KWEpCcnJ2MlNRY1N2ZmhJanRkMlpxREZ5NGNKU0xoOVpZMEQ5NXdtU0V0WlBUN0ZEZnVYdUt2MmhYQnowX3kxTUM2akplUG1VWktLTm5vaUZ1QmI1Q1E2dzJSNUw?oc=5"
         }
       ],
-      "query": "Plattenepithelkarzinom"
+      "query": "schwarzer Hautkrebs"
     },
     {
-      "id": "3442229ea3a1",
-      "title": "Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte. - Vietnam.vn",
-      "published": "2026-12-28T05:16:25+00:00",
-      "summary": "Nachdem er vier Jahre lang an einer blumenkohlartigen Wucherung gelitten hatte, war der Mann schockiert, als er erfuhr, dass er Krebs im Genitalbereich hatte.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fafb6f6c2281",
+      "title": "Patrice Aminati: Neue Metastasen in Lunge und Gehirn - GALA.de",
+      "published": "2026-12-26T12:13:00+00:00",
+      "summary": "Patrice Aminati: Neue Metastasen in Lunge und Gehirn&nbsp;&nbsp;GALA.de",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlg4YW53YkRhMG9hRzRBOGpsQWJ1T1ZpWExScXZHQWtObFBkRTkyU1ZiS1A1bUJlMkdxTDVkR0xybWdLOHdldFJSR2dCZFBBV2JnRzYzQmVfaTV3djNuRTFHVkZHelZRZVRtYUdfQVJfbEFMNDZMaGlhaTBBbkVaX2t5SXlLX1lsdlhTV0xBTkNTUm5scWxQaGRJWWhaeFNNcDdEdmVTb3NqNDdWVnR2cA?oc=5"
+          "name": "GALA.de",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHpDemZ5TlRXbmRDaXlxdUp3TW5uM2g5UzdENUx1anVwajc5R2s4SHRhYVBjSTFGZ0J6X3ppLVVRRmJBbEJaTmpKWTE0TEFaNmpvVXJCZFUzUW1RMVYtTm1rSTlMdTVTbm9pdzU2R3NqRWtuSnlWZmpwV1V1Q3Q3bl9BbkF1SVhEcmNjaG1jZmMwMzlfSUdWN1lxOERVUQ?oc=5"
         }
       ],
-      "query": "Plattenepithelkarzinom"
+      "query": "schwarzer Hautkrebs"
     },
     {
-      "id": "dcbaa228dda4",
-      "title": "Bergretter im Einsatz - Hund stürzte bei Fuchsjagd in 15 Meter tiefes Loch - Kronen Zeitung",
-      "published": "2027-01-01T08:00:00+00:00",
-      "summary": "Bergretter im Einsatz - Hund stürzte bei Fuchsjagd in 15 Meter tiefes Loch&nbsp;&nbsp;Kronen Zeitung",
-      "sources": [
-        {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiWnBfemZOTXFDZDV0M0RiOFJHZHBOd2lwN2Z0ZzVmb190ZHZ1MmQ0RlFKdG5vRGo0VWVoNmxSU3Rtdw?oc=5"
-        }
-      ],
-      "query": "Platzangst"
-    },
-    {
-      "id": "9d3b7a2a078c",
-      "title": "Fast zwei Stunden im Zug gefangen: Eveline lief nach Sturm Eric über die Bahngleise - 20 Minuten",
-      "published": "2026-12-31T16:33:09+00:00",
-      "summary": "Fast zwei Stunden im Zug gefangen: Eveline lief nach Sturm Eric über die Bahngleise&nbsp;&nbsp;20 Minuten",
-      "sources": [
-        {
-          "name": "20 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVlNjRl9QcmlaNlFCUk4ycDZsekFxVjZJaVNsaVpuVXFqRl8wSHdxV012cGNZUENlZGRoNEpDT2V0ZkZRb3kwYzhldkYyWGl0Y3EyeGlVVmRsWjQyZjhERHd2azNJZlI4enIyNldfQXNnN3ozUFBOdzVpcWpSN3lvYzFUTmdFa3dlU0t0RXdEblQ2Q3hzMXJjYUprU2xZUHdfZlR3V0R0UERqWDJiZTRKWDF3aw?oc=5"
-        }
-      ],
-      "query": "Platzangst"
-    },
-    {
-      "id": "498e83d56557",
-      "title": "Winter zum Jahreswechsel: Schnee- und Eiswarnung in Schottland ausgeweitet - Nordisch.info",
-      "published": "2026-12-30T17:09:25+00:00",
-      "summary": "Winter zum Jahreswechsel: Schnee- und Eiswarnung in Schottland ausgeweitet&nbsp;&nbsp;Nordisch.info",
-      "sources": [
-        {
-          "name": "Nordisch.info",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTlIdFc2ZVNGZE15cmZWOHQ3MWdrdVhaR0U1X0RKY3hqLXlwZHpZc0JqNzRHT3pjSklFSGFjcU1qcERQZlktakw2ZFBnLW10LTFwa0RKS0l2US1aWEVRUmFTUXhPQjNKWFVmZVBuQnIxZ2lDWm9UOFptXzFHU3J1X0Jwb2EyY3RrbU5Ia2dIOWNIVzNpSTBpN1hCcnFzVzhIQlA1Q0h0LXpDdw?oc=5"
-        }
-      ],
-      "query": "Platzangst"
-    },
-    {
-      "id": "bfdcfab8f5c9",
-      "title": "Der gefährliche Kick für den Penis: Was hinter dem Präparat Trimix steckt - Mallorca Magazin",
-      "published": "2027-01-01T16:58:56+00:00",
-      "summary": "Der gefährliche Kick für den Penis: Was hinter dem Präparat Trimix steckt&nbsp;&nbsp;Mallorca Magazin",
-      "sources": [
-        {
-          "name": "Mallorca Magazin",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnNjT0xZN3JQRGgtc2ttQWsyel90ZWVBc1VYS2h3SC1IaWN3Q016VzVhM0MxVWRlc0d3aTMyRUpBdXhudEhvRXpZcDZPQlp6OTR3aWxETElCNVR2dzlpLXB1dWQycjhOXzFwaWlUenNiX2JETFNVdWFmbmxSamNUYmlTSTQxNFVCcnpfcFZ5T1lFOEhWcy15ZVlROWpiZ25aenJTSjZ5alhLbG42MW81clViWEVudEhUZTFGbTNQaGtJY0h0U0diQkk5b3BRaDRWOXkzWV9jNGpCb0hGUWtGa0pjdkFvdDFuZTU0WUhMUk1RQdIB8gFBVV95cUxNMmN6YzJ5ZUFLd3Y4a1hYMWN4UzRlQm1WaXdLb2ZlY3dobHBnRnh5QnM0cXF5UkpVVFpIbFB2Q3I4Vm1UU3BXVXl6NDFWcFpqM0xIN3RFSXB2dk9yNzVIN19RRVptOVFadkt1M3E2Z054SUh4ZlE5bWVMSzJEQTZmRzlkQ2dIM0syZmpTQmxyTXliM21mSHRtRUJtSnRXb2RGS3padmpTVjJ5REp2OU9JekJ4anBxS3ExZDZoLUF6U21sdHNwa0pyOHFLcVk1MS1jc2hWVWNQdUdLblFEMUlPa05uUDQ4Y1F0eDlXUzB0SDl1Zw?oc=5"
-        }
-      ],
-      "query": "Priapismus"
-    },
-    {
-      "id": "50f85664f3f8",
-      "title": "PhenikaaMec betreut Risikoschwangerschaften nach Lasereingriffen, was zur Geburt gesunder Zwillinge führt. - Vietnam.vn",
-      "published": "2026-12-29T15:06:53+00:00",
-      "summary": "PhenikaaMec betreut Risikoschwangerschaften nach Lasereingriffen, was zur Geburt gesunder Zwillinge führt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a99891bc19dd",
+      "title": "Akutes Leberversagen nach 8 Tagen Konsum von Klapperschlangentee anstelle von normalem Wasser. - Vietnam.vn",
+      "published": "2026-12-28T02:59:23+00:00",
+      "summary": "Akutes Leberversagen nach 8 Tagen Konsum von Klapperschlangentee anstelle von normalem Wasser.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXFoRDRPdGl3QVlUbFRXZlNfSDB6Qlh0anQtdV93cWVzTzFLMTk3NUFtcVM1cTBIVHhrblVjX0g4X2RDaXhZWHprWFJDdVNodHZvMDY5NXJueW56MG1mMnNXS003Y3NSZ0ZKc3VXdE9NN21RNVZMeC1oT3J4OWNDVFlqZzFyR3RtQ2g5UC1rUlpTTmpLSjZucy01QXJhdG1fX24ySm43VjZwb3dxdVNXTHJqM1l0ckRKYkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX244Nl8yd2lHVk5jQl9RNV9oVXBxZUFudkthczU2YzY2OWVHUVc3TG5ISlUwd3doVzVESGxzOGRETE8xR2R5b2hOTTlqdGU2dFI2SmowVEk1REU3RHE2VU1kMFJxOE9hbW1YYjEwdTREdGhSOWpDUG9lOVhCVFhTbXY2Wjk4Zw?oc=5"
         }
       ],
-      "query": "Präeklampsie"
+      "query": "sinusoidales Obstruktionssyndrom"
     },
     {
-      "id": "b6b33dbfb681",
-      "title": "Studie in OÖ: Warum Kinder verhaltensauffällig werden - TV1 - Oberösterreich",
-      "published": "2026-12-27T14:42:42+00:00",
-      "summary": "Studie in OÖ: Warum Kinder verhaltensauffällig werden&nbsp;&nbsp;TV1 - Oberösterreich",
+      "id": "203583f5ea7a",
+      "title": "Ein Junge, der zur Behandlung von Nesselsucht Wasser trank, dem Klapperschlangenblätter beigemischt waren, erlitt akutes Leberversagen. - Vietnam.vn",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Ein Junge, der zur Behandlung von Nesselsucht Wasser trank, dem Klapperschlangenblätter beigemischt waren, erlitt akutes Leberversagen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "TV1 - Oberösterreich",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmRJMTF0OW1kT0drcGkzYVhqeWxxN2h3aVBqRWJYTi1wSzNHdjRKUXlub2Y0QW9vRFZodkZBY2l3aGR6SXZsMmZ1eGNzRzl6emg4MWZtSU8wa1hadXdDZ0lKSzBPRE5LOVFRcUlOS1ZjUFQwT1pPdHl1VElmZzZwX0JMOGZzRzM1R0xGVG1GR0NLWkFuRFFBbXRjNW82dTFIcjJHUVlRLUQ0QkFyRld3OG91SGpObUxiWE84cGpHX011ZmY1c28ydmxFQ29HVE1QSEdn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ051RXNHczZ0TDJMTFBYSnoyMFJxYkUwQ1lMaG05S3lKQlM1VUZrSEZYS0ZZeFdUVGNNWWZCUWJiT3RqNGNiNXJad3VVZF9zemR4TFFDbW9NUE1RYVhCR3ptTEMwcmJxRDRXRjZTVEVIeEZvMnREQkhzN3B0dUtqNVlpeEc1dw?oc=5"
         }
       ],
-      "query": "Pseudokrupp"
-    },
-    {
-      "id": "eb33d782c5ba",
-      "title": "Forscherinnen vor den Vorhang: Diese drei Österreicherinnen sollten Sie kennen - Kurier",
-      "published": "2027-01-01T11:36:42+00:00",
-      "summary": "Forscherinnen vor den Vorhang: Diese drei Österreicherinnen sollten Sie kennen&nbsp;&nbsp;Kurier",
-      "sources": [
-        {
-          "name": "Kurier",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYVZBRFpzbHFhZi00VTd3dEMtR1dLLW5CYnpsODVWay1RWjJiVEdkSklrcHFyY0FMQzRuRDN1YzdMNW5RbzFHNUU4M01PRVkxT1lSdkxuNS1FSTZpTkdkWFlOZkU3Q0x0bzhHcWZ0LWFqMEtkQURRNGhNell0M1FUTlVIN29LMXV5ZWZ4bEpGbGNzOEU0dmdF?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    },
-    {
-      "id": "8533e87aa223",
-      "title": "Rotwein gegen Lungenhochdruck: Nur ein Mythos oder mehr? - PTA IN LOVE",
-      "published": "2026-12-31T12:00:29+00:00",
-      "summary": "Rotwein gegen Lungenhochdruck: Nur ein Mythos oder mehr?&nbsp;&nbsp;PTA IN LOVE",
-      "sources": [
-        {
-          "name": "PTA IN LOVE",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaVNXZ0JzbTlhZDAtMTJ6bHpzQXBJc2llejdhQ1JzZjJ3Tng2cU9XRlNmajNmTmtzaXJTbjhjYVB2djZuUXllMkhKaldDSUNTT3dxal8yenJVRW1jdjlwNjhxTmR2dEh5R2pYajBjQ2doamNyOEhHWGdKN05JQTNocGtHWGxscVFnSlE?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    },
-    {
-      "id": "d88ac5e31580",
-      "title": "77 seltene Erkrankungen in die Sonderregelung aufgenommen: Alles, was Sie vor der Antragstellung wissen müssen - 재경일보",
-      "published": "2026-12-31T04:40:14+00:00",
-      "summary": "77 seltene Erkrankungen in die Sonderregelung aufgenommen: Alles, was Sie vor der Antragstellung wissen müssen&nbsp;&nbsp;재경일보",
-      "sources": [
-        {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrYkdjVTV3M3Y5OGxWc0tPNUZ0aHVWc3F6V1gwOHhtWXNOVHpuRmdlVXlkQ3I0cHltR3dqcHNKQk5NZ3FQRXpEU1JUd2lzTDVrYkprRUtQZ1VWclhnd0hRWQ?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    },
-    {
-      "id": "d52ef73300f6",
-      "title": "Frieren Sie? Mit diesen Tipps wird Ihnen im Winter schnell wieder warm - CHIP",
-      "published": "2026-12-29T09:00:00+00:00",
-      "summary": "Frieren Sie? Mit diesen Tipps wird Ihnen im Winter schnell wieder warm&nbsp;&nbsp;CHIP",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUI3QlVubnJrMkE2WWpjQkdSUFRxaWRlb0gxbUlrNGNJRF8tUGFFRzd4RTdHbG9fdWNWaHJQYjFBTFZ1dmo0LVlSbjdxZTBqZF8tSVhST3NTVnItMUZnbWxrRkw5ay0xc2tNWGJFblVpdWtQbDZnTHp6d3dJeExMc3BZLUpSd1VsODV5UEhrZ0NaWGxhWVphQm00RnZHNG5jY2p0SmZyaXgxYkhfUms1U2o4dWZzaGlUS2pPMWlUUjZYUnhYdmQwcXFrZjV2QW5YUmFqSy14WmRGQXdlU0cwT2xHWDNKRENRTTFz?oc=5"
-        }
-      ],
-      "query": "Raynaud-Syndrom"
-    },
-    {
-      "id": "c40fa0a98a65",
-      "title": "Silvester-Böllerverbot in Deutschland: Warum der Streit eskaliert - Dosya Haber",
-      "published": "2026-12-28T21:00:00+00:00",
-      "summary": "Silvester-Böllerverbot in Deutschland: Warum der Streit eskaliert&nbsp;&nbsp;Dosya Haber",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmMzOExYaWZCdGZiaUFMLUtLSTFoMS1XZVVFb21YZHk1VnJHem9xOEFnRzBwXzRkT1V0Ykx6SUtIdi1CRGw2V2hwRkZDemJja3Nqa0ZJbzU3N1FCUnU2WlpVUUx5a29FMGZ0cnFLTmlVeFRDeTQ4RmlBckxwUVpmWVVIWXZGN0w1YkdwbzVlSjIwcGtVM2daODJkRHRhRlQ4WTE0SUJoUVpfM2pL?oc=5"
-        }
-      ],
-      "query": "Raynaud-Syndrom"
-    },
-    {
-      "id": "3aacea357985",
-      "title": "Darts-WM 2027: Niko Springer fordert Alan Soutar im Ally Pally - Dosya Haber",
-      "published": "2026-12-28T21:00:00+00:00",
-      "summary": "Darts-WM 2027: Niko Springer fordert Alan Soutar im Ally Pally&nbsp;&nbsp;Dosya Haber",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEhtY21CZmFjaTNGc2Z3azVnOHlqb0VZTmlkSHZ2aFJKUXU2Y2hZTkhTY3NWOTM4TGFpdlJ5dzR4UUV2V3o3ZFpWVlpQLVQtM2dYWWVMOFVxa1hPYTVVakZQYWpVOG5EUmxKa2xjd2pvMFhGM3R1ODRqem1nemhwbXdGVnNZcXN5LW5QN0dxMjFwd3ZzTEdfYzMtVG8yajkySU9yVEtXVQ?oc=5"
-        }
-      ],
-      "query": "Raynaud-Syndrom"
-    },
-    {
-      "id": "8875d62d02b1",
-      "title": "Unionspolitiker Hardt erwartet keine weiteren US-Angriffe auf Kuba - Dosya Haber",
-      "published": "2026-12-28T21:00:00+00:00",
-      "summary": "Unionspolitiker Hardt erwartet keine weiteren US-Angriffe auf Kuba&nbsp;&nbsp;Dosya Haber",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdTRaV2p2bjFBdjZvWUszUDI5SF91VVdWazhjcHNQNkpUeE12Y1MwWTBBRlhrRnRFMWVBRFhhUkdqRVFFVndaYmdmT2F4TzdiZjlKbHRlTEdSMG42Wk1UckMtQWdpZHlLSDFEVUZIMElDeDk5VkZxamgwZjhMc29ydG9MOFFCcWlKMkVMUEc0OVp4RGdyUVVJel94QlpaZzRwX0NDTXZEMzFoeFJPOEE?oc=5"
-        }
-      ],
-      "query": "Raynaud-Syndrom"
-    },
-    {
-      "id": "88d22714de54",
-      "title": "Ewigkeitschemikalie TFA: EU-Ausschuss stuft Stoff als Risiko ein - Dosya Haber",
-      "published": "2026-12-28T20:52:00+00:00",
-      "summary": "Ewigkeitschemikalie TFA: EU-Ausschuss stuft Stoff als Risiko ein&nbsp;&nbsp;Dosya Haber",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSVN1aXppNkFYaWZqWkFFZ0x4UzI5YkZhT1RlYVN6c2t1ZWppTEdERnViSWh3WTVCVDlIdDVSakhzRGV4anpWYWlITWpIdTJid0ZXekg5N0R2ZV9qS0FBdVZjSEdwYTdNUGhseE51d3FUX0pfVjFuQTdFMU8zYnNOZVpFdzVDSkF2eGVUUUtWdXNUUGFxWHdFQXRkSkVvMmh2YXh2anNjQjAzZw?oc=5"
-        }
-      ],
-      "query": "Raynaud-Syndrom"
-    },
-    {
-      "id": "9d47aab1343c",
-      "title": "Studie warnt: KI-Chatbots bei medizinischen Fragen riskant - Dosya Haber",
-      "published": "2026-12-28T17:18:00+00:00",
-      "summary": "Studie warnt: KI-Chatbots bei medizinischen Fragen riskant&nbsp;&nbsp;Dosya Haber",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdk1Lb0FBWVZKZ0NMZk5TSExSeXBheVNmVHNwcjIwZWM1a1Z5VVpDalFjTUI0clpCZ05ETW52RUNmU1AxaDRSOFVBVWhKYjRsU09fUzBUM0Q3Y0t0QnNPclhnQ0ZXTDVjalBJY1ZaUUZUVGtIWFRYSlB1NUx0YWRjY21fLWtHcndsMVRqVThTaXptQlBNbGVXT0RIZFY5Y282SGc?oc=5"
-        }
-      ],
-      "query": "Raynaud-Syndrom"
-    },
-    {
-      "id": "e3381e2cc4b6",
-      "title": "Mehr als nur frieren: Sind ständig kalte Hände und Füße normal? - n-tv.de",
-      "published": "2026-12-28T07:11:48+00:00",
-      "summary": "Mehr als nur frieren: Sind ständig kalte Hände und Füße normal?&nbsp;&nbsp;n-tv.de",
-      "sources": [
-        {
-          "name": "n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjNkTXM3VTlrVWcwODdzN1NQa0JWZVp4eEpkMmVCalU3ZUxidGZkR2pfNGNOTjlzVUVzVlo1Mk9lRFg5dUFBM2RpcXBkZVctdVVQbm5YdVN0dVFsNDBGWWhJaHhvbWljcFg0OVRQLXRBQ2RYX1Q1c3ZWU1ZXS3EyYnlvbnJaOTJJVTRPOEVCelA?oc=5"
-        }
-      ],
-      "query": "Raynaud-Syndrom"
-    },
-    {
-      "id": "a9069d84a30c",
-      "title": "Wann Gluten dem Darm schadet – und wer auf Weizenmehl verzichten sollte - T-Online",
-      "published": "2026-12-31T06:23:00+00:00",
-      "summary": "Wann Gluten dem Darm schadet – und wer auf Weizenmehl verzichten sollte&nbsp;&nbsp;T-Online",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOXdhNExTcTlUUzRfWFd4ZlZlM3BCQnU0UnhYa2ZkbmNwSWtnU25sX1gzc2RqaXNJcmVDQllxa2FsWTR3WDY4bjFyVTg3YWtaRVN6SmVKVlZJZUFKNGdoWkh4RXdSQ3JXSmtYTldSUkpHQ19GNXNiN2g0N3pxbjg4b2hKYlJtakFJZEZSR1BhR1RMTHA1X0lEVHZfNnNtbjU2UVRCM295MlE5ZkE0U2ZoZ1dtck9yN0c1YWJHVTloRUVSWFh6TDZ5SGZ4ZGdQYlNzUmJlbGRPRS0?oc=5"
-        }
-      ],
-      "query": "Reizdarm"
-    },
-    {
-      "id": "78229fd9fa56",
-      "title": "Ernährung bei Sodbrennen: Ärztin erklärt, was schadet – und was hilft - Hamburger Abendblatt",
-      "published": "2026-12-28T09:57:00+00:00",
-      "summary": "Ernährung bei Sodbrennen: Ärztin erklärt, was schadet – und was hilft&nbsp;&nbsp;Hamburger Abendblatt",
-      "sources": [
-        {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT2ZfOGRTVEI1UklzVWhDNzVjRDRMZmMzVkdsdDVFdlBya1BfX08wbXB4azdadTBkbFRPb09IcTJVXzN1OXdXYS03LVJxQm5GbXlLOU1HWXlvRmZvY09ya0s3SVhqUHpVdVE0Y1pzelV1VDE2bjU3UUJ5X19WTXkyeWx3M3FSaWc3VHUta3hSWVpwZTk1eFVJS2ppSzQtdHhOblh0bGFPV2dIVXRvbzdHV3czYUU0TWgtVDdzQm51aVZKcUFHSm9oUGNlUVc?oc=5"
-        }
-      ],
-      "query": "Reizdarm"
-    },
-    {
-      "id": "ecd04745ef59",
-      "title": "Täglich Walnüsse: Wie sie auf den Darm wirken - Frankfurter Rundschau",
-      "published": "2026-12-30T11:51:59+00:00",
-      "summary": "Täglich Walnüsse: Wie sie auf den Darm wirken&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS01GZEdlYXEtU1J2S2J3Z2t0STRadTRkckFrTlpBVzlBVFgxRF9Sc2trNkE5SV9jVDREaVM1eDUyNTdfMVVNa2haaHdmMTJ4UEl6eW5OUVpYOVJlUjdSWW9hSDMwdm9acE11Qy1xRnBQb2hmSUEzZ2VoTTVwMUY1RExYcXVrdGZOa1lwU2tyY2JrQQ?oc=5"
-        }
-      ],
-      "query": "Reizdarmsyndrom"
+      "query": "sinusoidales Obstruktionssyndrom"
     }
   ]
 }

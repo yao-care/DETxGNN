@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumab. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumab/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Ofatumumab
@@ -278,6 +278,16 @@ Quelle: [t-online – Dresden](https://news.google.com/rss/articles/CBMizAFBVV95
 
 ---
 
+### [Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+---
+
 ### [Bösartiger Krebs wurde anhand ungewöhnlicher Anzeichen am Fuß festgestellt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNExPVmhwSFFIMFhKbG9ZMjhkOVBCX1BMLUtFNmlfYWtfZFo1bmoydS1CQ0dLaklSUmFtSzFPeW9pMXVpaXV5cFVtOEJSYkNLR2RiZldHZkJ3bE1DemhLbEg1d0dxaFJ6bkZzaE9uQkhEYjNveWFMUW9CQnBMdDBTSy1Paw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">Krebs</span>
@@ -525,16 +535,6 @@ Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSU
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUNWV1JFaVp6WnVudFlZeDRJUDZTZ21mcWJ0N3pheDhQaU9EMk1EX25LQ2ZQUWlrclRzTGh5dnhMUUlhbVExalVCRVR4T25YVDh6Zm9RSzV4YUlkOWlYTEhCVGc1Q2w2cHB2RlpmWHJLal8zQlJvbGxVQjJReHVMaXV6TFdZb0tYVkZoSjNQVGczQ2lKWmltRlZMMm9PN0dmcnlzZW1Jb284TDJmR2EtT3JFc2N5U2lPSUFLQ2ZsQTk?oc=5)
-
----
-
-### [Fahrerlaubnisrecht: Multiple Sklerose rechtfertigt nicht automatisch die Entziehung der Fahrerlaubnis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Multiple Sklerose</span>
-
-<span class="news-basis">Bezug: “Multiple Sklerose” → ursprüngliche Indikation</span>
-
-Quelle: [Anwalt.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDlVaVU2WUlJTEpmVFJZUFVfSW5VcjZiQ1JBWmV0ZlhCM2JmVkVqMzlCSU03ZGpNWG9lSmVqVzBRM2Z3X0c2V1R1N2hNQzd3bFI0cFI5WkJrZG1BMlV4cWtNNFNQYUkwQXBlRXUyeUJUdVctMVZBMWEtMkJfQllBaFY4ZDFnYkhFQUJaM29JWUo3VUQ4RGlRbzhxLVVibVIwTlRMOXNQeXVHaDUyb3dta0tfN2ZYWk5QTzJ0aHFVUGNYUC1RMkRHQWlFUlB1ZFlnYWtabkRfemFVLWI4aEVV?oc=5)
 
 ---
 

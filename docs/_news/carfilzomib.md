@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomib. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Carfilzomib
@@ -289,6 +289,16 @@ Quelle: [t-online – Dresden](https://news.google.com/rss/articles/CBMizAFBVV95
 
 ---
 
+### [Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+---
+
 ### [FDA gewährt personalisiertem Melanom-Impfstoff Prioritätsprüfung - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhGby1QajdhdU02STZLSGRidzVRYngwcEdNZEpYZG9pSjRsd1pGOUhuelVORkg1M1JvaW1jUHJwZTVmcmlCRXNxQXhQUE9jMVNmWmtTYXFoQWJvb2t6LUc2WHFHdTVQeHVVTjk5WWRXcWt5R05TenBDbEZvUnhqR2pYY1NuTDZVR25qQVhDVU1EUEF3cmFHZkJiSWZqalQ3VGRBbTNzcGdnVlR2TXBoWmVxTGZKU043?oc=5)
 
 2026-12-24 <span class="news-indication-tag">melanoma</span>
@@ -526,16 +536,6 @@ Quelle: [SRF](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva
 <span class="news-basis">Bezug: “Melanom” → vorhergesagte Indikation „melanoma“ (L4)</span>
 
 Quelle: [Finanztrends](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS201NTVHV0ZiMmY1RG4xVXRvV3gxRmRsaXNqOURmZF8tNHJRcmVudjVSWDE1a0E3YVdqMUhBS0Y4TjVzSWV2eEVtcFZIUEg0YzBLM2g3eGpjcWFaMmxMZVF3Y0ZESmxtWVJVT0x5aENiOWplZDVnWTMzc25uRkZIRTJfcU4?oc=5)
-
----
-
-### [Social Media als Stütze im Kampf gegen Krebs - ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „melanoma“ (L4)</span>
-
-Quelle: [ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
 
 ---
 

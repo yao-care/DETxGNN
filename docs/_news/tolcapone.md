@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tolcapone. 10 vorhergesagte Indikationen."
 permalink: /news/tolcapone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Tolcapone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tolcapone?">
-<strong>Tolcapone</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Tolcapone</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tolcapone mit den 
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (30)
+## Verwandte Nachrichten (31)
+
+### [Wizards legen ihren Plan für Draymond Green und Kristaps Porzingis offen](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRE5jZzFHWHo4ZFJlUVZIaFl1SGZTZkYxZjRaOVFMaDBQd2NrSWFIX0lOSTdIZ2lBdDBOWmJyYlYteUwza3MxZ1U1anpEQ1Y4MXVOQUljelVTbWljM3pkUjRROUxhbkJ5OTE2QTMtTlUzQ2o0NXVCcWNOMF9RdDNaYTJsT1NKUXpNOUxsS1F6Q01xbTRjYlRGRkpwMU9rUURjaFlzZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-assoziierte Neurodegeneration (PLA2G6-associated neurodegeneration)“ (L5)</span>
+
+Quelle: [Audimax.de](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRE5jZzFHWHo4ZFJlUVZIaFl1SGZTZkYxZjRaOVFMaDBQd2NrSWFIX0lOSTdIZ2lBdDBOWmJyYlYteUwza3MxZ1U1anpEQ1Y4MXVOQUljelVTbWljM3pkUjRROUxhbkJ5OTE2QTMtTlUzQ2o0NXVCcWNOMF9RdDNaYTJsT1NKUXpNOUxsS1F6Q01xbTRjYlRGRkpwMU9rUURjaFlzZw?oc=5)
+
+---
 
 ### [Neuer Trainer der Blue Devils Weiden: Das ist Martin Jiraneks Plan für den Klassenerhalt](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnJEdGFqMW84TGpXYVFqcVdXNEVUY1lZcVdpRC1SWElKNGxTRlFGWnhyc0lWYlA1WmdNTXVjMEh3SFBoX1FjZ3k3SUhWNnZ3NXRvYkhxZl9hQ212Q19uWUxFOXVqVFRhQ09KbWxHbFQ1Z2llcHRFSTNkZERJbzQ3bGtrZzgyYnk5T0ZVbGtWWHBPVk12OGk3ZElFaWJ3QXNmMlJPemNCUHNJdjE0enMxbzR2X3ZUb2tFT2N0aFliSkJaXy1URHVRZFNRcw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Orlistat. 1 vorhergesagte Indikationen."
 permalink: /news/orlistat/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Orlistat?">
-<strong>Orlistat</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Orlistat</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Orlistat mit den n
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Einheimisches Adipositas-Medikament Epe mischt mit: Drei-Parteien-Wettbewerb gegen Wegovy und Mounjaro](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeW95STVsOVBpZy0xakNfLUdQNHlyQ1Q5Sk9OaVJ6czQ1OFM0akkxWk1YUXdRT1hIQVhWdXRZbWdtNTc0eE1PUHRrZG15LWgzdWN1SGJPX1VCRmNwRlVXOQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Adipositas</span>
+
+<span class="news-basis">Bezug: “Adipositas” → ursprüngliche Indikation</span>
+
+Quelle: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeW95STVsOVBpZy0xakNfLUdQNHlyQ1Q5Sk9OaVJ6czQ1OFM0akkxWk1YUXdRT1hIQVhWdXRZbWdtNTc0eE1PUHRrZG15LWgzdWN1SGJPX1VCRmNwRlVXOQ?oc=5)
+
+---
 
 ### [Studie: Übergewicht hängt auch mit häufigster Magenkrebsform zusammen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNsNnZ3NlQ2UU10bU9wZ1Ffc1lvRFI1NG1jdTdNbE5PQjNJeTdhblN1Mk82SlNpTmFRYjhuSkZDRU4yWHVwRGdGWkN5T1FVR0hwbU5qOFJKajZkM3U1QWVmdGZhdnpzYnZOTEdvTjhMbTZMZGl2TzRvSjd1b2ZCSXo5a0tiNFJGZ3hEUF9kTnlPdDJNNk1fWG45TmxtZUlXMnAwWDBZN1dDOTZiV1pxT245MA?oc=5)
 

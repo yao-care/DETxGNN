@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bupropion. 10 vorhergesagte Indikationen."
 permalink: /news/bupropion/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Bupropion
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bupropion mit den 
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Einheimisches Adipositas-Medikament Epe mischt mit: Drei-Parteien-Wettbewerb gegen Wegovy und Mounjaro](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeW95STVsOVBpZy0xakNfLUdQNHlyQ1Q5Sk9OaVJ6czQ1OFM0akkxWk1YUXdRT1hIQVhWdXRZbWdtNTc0eE1PUHRrZG15LWgzdWN1SGJPX1VCRmNwRlVXOQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Adipositas</span>
+
+<span class="news-basis">Bezug: “Adipositas” → ursprüngliche Indikation</span>
+
+Quelle: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeW95STVsOVBpZy0xakNfLUdQNHlyQ1Q5Sk9OaVJ6czQ1OFM0akkxWk1YUXdRT1hIQVhWdXRZbWdtNTc0eE1PUHRrZG15LWgzdWN1SGJPX1VCRmNwRlVXOQ?oc=5)
+
+---
 
 ### [ADHS-Medikamente: Verordnungsmenge in NRW hat sich mehr als verdoppelt](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeV9YR1dEcVlJWDNWTkNDZHJqQzVBdXhESjljMHc1WHN3bFE2N1FValYzV3ZYZGdFUzR5ZFdRdzRhS1dybERvaFd2d1RNYTF2cUQxUkJVVEVZSzdLUXlwM1dfWXc3Q1B0RmFqRlhJTTBrOHhiRno3LTlvN0J3bUNtYzgzR19TMkloODhWUWNWd01zOHV0bFZLaHl4QnE4c0pkSGFLYk1BZnJwV21DZEJhUVRFSmEyMUV5ajk4TlR2NEpoSGl5SlhjbWZ1TDVreVpaQ0w1WkQ2RU0?oc=5)
 
@@ -531,16 +541,6 @@ Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMizwFBVV95c
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [Oberpfalzecho](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0dmUWVxOG04NFY0MVpTY3U3cXhlOXBSQ1hZZGxZRTJXTEc2R1NGdXgzLUlzdzU0ZU5xcVN5bUFpVmJpSjR0cTdNUjVFVUxnbDhKNElxR25WQ0ZVWEpHcHQ5UnFaS2pRRmFkbEl1TzdoWm9OREhkNTU5NEE2a1FmRklyaXRHaVBvWHBqVEJramlxOGwzTFA3blpBZnNkZUVfOTFadUhIc1BUQ2MtZkxGU1gyVzd2dU5kclNRMTl4NkljNHhmLVdwSg?oc=5)
-
----
-
-### [Fehlversorgung von Kindern und Jugendlichen mit ADHS? - Gelbe Liste](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3BFVGRvQWI3WGlRZGNSVzEyeXNaSG1JZXp1dm5IOXNCcmxaX1lGU05ZaGp3bExtVEE3TF9fY0doNzJPTElmTVV0ZGFMeFNCaXZ1WU1OblNwMGsyaUt1bWdvemliNXVPSzJXLWliUlRfaTR0SzNRLVY5LTFpcHFzbjhkV1FxNDRFTkc3RGg5am1ISHFrWUVSTk5XT3o?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS) (attention deficit-hyperactivity disorder)“ (L1)</span>
-
-Quelle: [Gelbe Liste](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3BFVGRvQWI3WGlRZGNSVzEyeXNaSG1JZXp1dm5IOXNCcmxaX1lGU05ZaGp3bExtVEE3TF9fY0doNzJPTElmTVV0ZGFMeFNCaXZ1WU1OblNwMGsyaUt1bWdvemliNXVPSzJXLWliUlRfaTR0SzNRLVY5LTFpcHFzbjhkV1FxNDRFTkc3RGg5am1ISHFrWUVSTk5XT3o?oc=5)
 
 ---
 

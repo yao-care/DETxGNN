@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Übergewicht (obesity)"
+title: "Nachrichten zu Adipositas (obesity)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Übergewicht (obesity). 5 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Adipositas (obesity). 6 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/obesity/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# Nachrichten zu Übergewicht (obesity)
+# Nachrichten zu Adipositas (obesity)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Übergewicht (obesity)?">
-<strong>Übergewicht (obesity)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Adipositas (obesity)?">
+<strong>Adipositas (obesity)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Übergewicht“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Adipositas“ und listet getrennt die Arzneimittel aus der DETxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Übergewicht“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Einheimisches Adipositas-Medikament Epe mischt mit: Drei-Parteien-Wettbewerb gegen Wegovy und Mounjaro](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeW95STVsOVBpZy0xakNfLUdQNHlyQ1Q5Sk9OaVJ6czQ1OFM0akkxWk1YUXdRT1hIQVhWdXRZbWdtNTc0eE1PUHRrZG15LWgzdWN1SGJPX1VCRmNwRlVXOQ?oc=5)
+
+2027-01-01
+
+Quelle: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeW95STVsOVBpZy0xakNfLUdQNHlyQ1Q5Sk9OaVJ6czQ1OFM0akkxWk1YUXdRT1hIQVhWdXRZbWdtNTc0eE1PUHRrZG15LWgzdWN1SGJPX1VCRmNwRlVXOQ?oc=5)
+
+---
 
 ### [Studie: Übergewicht hängt auch mit häufigster Magenkrebsform zusammen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNsNnZ3NlQ2UU10bU9wZ1Ffc1lvRFI1NG1jdTdNbE5PQjNJeTdhblN1Mk82SlNpTmFRYjhuSkZDRU4yWHVwRGdGWkN5T1FVR0hwbU5qOFJKajZkM3U1QWVmdGZhdnpzYnZOTEdvTjhMbTZMZGl2TzRvSjd1b2ZCSXo5a0tiNFJGZ3hEUF9kTnlPdDJNNk1fWG45TmxtZUlXMnAwWDBZN1dDOTZiV1pxT245MA?oc=5)
 
