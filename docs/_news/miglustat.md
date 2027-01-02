@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Miglustat. 10 vorhergesagte Indikationen."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Miglustat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Miglustat?">
-<strong>Miglustat</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Miglustat</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Miglustat mit den 
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (7)
 
 ### [Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5)
 
@@ -111,26 +111,6 @@ Quelle: [TV Spielfilm](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3Fo
 <span class="news-basis">Bezug: “FAHN” → vorhergesagte Indikation „fatty acid hydroxylase-associated neurodegeneration“ (L5)</span>
 
 Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlpCUmx1UkZKUE5WOFpqeG1zSGR3RVpnZHpMSWZYWFRZdzB2cEwtdkk2V2QyWDhPcVV6TVFORU9aZVJzR2J2bUY0QU5nZ3psU0NEcmM0TTJhZ29iRHNCeVVQSnRPT2FZNFdkS0VwT3h0TU9QTnI3WlVsTl9oLWlaSEZEcTVwbV94eGpaS3h3?oc=5)
-
----
-
-### ["Weihnachtszauber mit Marcus Fahn" in der Mediathek ansehen - TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5)
-
-2026-12-03 <span class="news-indication-tag">FAHN</span>
-
-<span class="news-basis">Bezug: “FAHN” → vorhergesagte Indikation „fatty acid hydroxylase-associated neurodegeneration“ (L5)</span>
-
-Quelle: [TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5)
-
----
-
-### [Weihnachtszauber mit Marcus Fahn (S1/F5) im TV Programm: 06.12. - 13:15 - BR](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5)
-
-2026-12-03 <span class="news-indication-tag">FAHN</span>
-
-<span class="news-basis">Bezug: “FAHN” → vorhergesagte Indikation „fatty acid hydroxylase-associated neurodegeneration“ (L5)</span>
-
-Quelle: [HÖRZU](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5)
 
 ---
 

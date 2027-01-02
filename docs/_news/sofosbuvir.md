@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sofosbuvir. 8 vorhergesagte Indikationen."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Sofosbuvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sofosbuvir?">
-<strong>Sofosbuvir</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Sofosbuvir</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sofosbuvir mit den
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (11)
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 
@@ -149,16 +149,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdE
 <span class="news-basis">Bezug: “Hepatitis B” → vorhergesagte Indikation „Hepatitis-B-Virusinfektion (hepatitis B virus infection)“ (L3)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
-
----
-
-### [Hepatitis C: Warum Therapiechancen ungenutzt bleiben](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Hepatitis C</span>
-
-<span class="news-basis">Bezug: “Hepatitis C” → ursprüngliche Indikation</span>
-
-Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5)
 
 ---
 

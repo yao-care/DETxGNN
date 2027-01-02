@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hirnblutung (intracerebral hemorrhage)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hirnblutung (intracerebral hemorrhage). 12 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hirnblutung (intracerebral hemorrhage). 11 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Hirnblutung (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hirnblutung (intracerebral hemorrhage)?">
-<strong>Hirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Hirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hirnblutung“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (11)
 
 ### [Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
 
@@ -118,14 +118,6 @@ Quelle: [Heute](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHlPVldtTG4
 2026-12-03
 
 Quelle: [NN.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWo5WGpJSl9tbC1SaTF3b3VKN2xFeldCSDlJNkxsZDF4elMzdUs2bHJZM2tWbWdwN2syQ3JrVW9XdkoxV2Y5cjNwSzJmR0ZuanEtMHM3aVhiRHFnTndVWUhXN1VKVkhDRnNpd1ZoR0REMTdadnFVbjlGMG9MdjM5dl9Ld3RhY3lrVnNfR0FPSUIxSHNSdlhCNnhzaW93ZE1Wd21rX1E1Um05OWpxX0Y5T1Nob0hJXzd4T04zZERHeXhWb2VfbUxB?oc=5)
-
----
-
-### [Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - OZ online](https://news.google.com/rss/articles/CBMingFBVV95cUxNMGptMGVRdy1FbWN4R3pmclB1S1dZQVNPeVZzTTJhSHhHZXNqWC1OOHdiMmhiUG16cjJ6bXc2MmQ4dmxhWkpTblFuYUt0ci1kcll1bXd6c0t1M185YWtONDRuZkliT0tzWkJXcWxQYmFpTlJ1MGh1ZFIySUFkM29qSkRtTlhOdjBoaFBlZGQtRGU5LTFVMS1tTklYblg0QQ?oc=5)
-
-2026-12-03
-
-Quelle: [OZ online](https://news.google.com/rss/articles/CBMingFBVV95cUxNMGptMGVRdy1FbWN4R3pmclB1S1dZQVNPeVZzTTJhSHhHZXNqWC1OOHdiMmhiUG16cjJ6bXc2MmQ4dmxhWkpTblFuYUt0ci1kcll1bXd6c0t1M185YWtONDRuZkliT0tzWkJXcWxQYmFpTlJ1MGh1ZFIySUFkM29qSkRtTlhOdjBoaFBlZGQtRGU5LTFVMS1tTklYblg0QQ?oc=5)
 
 ---
 

@@ -1,291 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-02T01:37:06.591912+00:00",
-  "count": 17,
+  "fetched_at": "2027-01-02T08:30:55.294169+00:00",
+  "count": 0,
   "queries": [
-    "malignes Glaukom",
-    "malignes Melanom",
-    "mediane Halszyste",
-    "megaloblastic anemia",
-    "mitral valve prolapse",
-    "monoklonale Gammopathie",
-    "multifokale Choroiditis",
-    "muskelinvasiver Blasenkrebs",
-    "muskelinvasives Urothelkarzinom",
-    "mutierte CLL",
-    "myofasziales Schmerzsyndrom",
-    "neonatale Hämochromatose",
-    "nephrogenem Syndrom der inadäquaten Antidiurese",
-    "nephrogener Diabetes insipidus",
-    "nephrotisches Syndrom",
-    "neurotrophe Keratopathie",
-    "nicht-muskelinvasiver Blasenkrebs",
-    "niedriggradiges fibromyxoides Sarkom",
-    "oberflächlicher Blasenkrebs",
-    "obsolete hypertelorism",
-    "obsolete hyperuricemia",
-    "obsolete neurogenic bladder",
-    "odontogene Zyste",
-    "orale Candidose",
-    "papilläre Konjunktivitis",
-    "paranasal sinus neoplasm",
-    "paranoide Persönlichkeitsstörung",
-    "peptisches Ulkus",
-    "periodische Lähmung",
-    "persistierende fetale Zirkulation",
-    "persistierende pulmonale Hypertonie des Neugeborenen",
-    "phobische Störung",
-    "phototoxische Dermatitis",
-    "phototoxische Reaktion",
-    "postinfektiöse Vaskulitis",
-    "postinfektiöses Syndrom",
-    "posturales Tachykardiesyndrom",
-    "posturales orthostatisches Tachykardiesyndrom",
-    "primäre Amyloidose",
-    "primäre Hyperoxalurie",
-    "primärem kutanem B-Zell-Lymphom",
-    "primäres pulmonales Lymphom",
-    "pulmonalem Blastom",
-    "reifer Star",
-    "renaler Diabetes insipidus",
-    "rhabdomyosarcoma",
-    "schubförmige MS",
-    "schwangerschaftsassoziierte Osteoporose",
-    "schwarzer Hautkrebs",
-    "scleroderma",
-    "sinusoidales Obstruktionssyndrom",
-    "spontane Koronararteriendissektion",
-    "stiller Hirninfarkt",
-    "subarachnoid hemorrhage",
-    "telogenes Effluvium",
-    "thrombotisch-thrombozytopenische Purpura",
-    "thrombozytopenische Purpura",
-    "thyreotoxische periodische Paralyse",
-    "transient ischemic attack",
-    "trigeminoautonome Kopfschmerzen"
+    "Koinfektion",
+    "Kokzygodynie",
+    "Kolobomatöse Mikrophthalmie-rhizomele-Dysplasie-Syndrom",
+    "Kolonadenokarzinom",
+    "Konjunktivitis",
+    "Kontaktdermatitis",
+    "Kontaktekzem",
+    "Kopfschmerzerkrankung",
+    "Koronaranomalie",
+    "Koronarstenose",
+    "Korsakow-Syndrom",
+    "Kortison-Osteoporose",
+    "Kostmann-Syndrom",
+    "Krabbe-Krankheit",
+    "Krampfadern",
+    "Krebs",
+    "Kryptokokken-Meningitis",
+    "Kryptokokkenmeningitis",
+    "Kusskrankheit",
+    "Kyasanur-Wald-Fieber",
+    "Kyasanur-Waldkrankheit",
+    "Kälteallergie",
+    "Kälteurtikaria",
+    "Kümmell-Krankheit",
+    "Lagophthalmus",
+    "Langerhans-Zell-Histiozytose",
+    "Langerhanszell-Histiozytose",
+    "Laubry-Pezzi-Syndrom",
+    "Leberangiosarkom",
+    "Leberegelbefall",
+    "Leberinfarkt",
+    "Lebersarkom",
+    "Leichtketten-Amyloidose",
+    "Lepra",
+    "Lesch-Nyhan-Syndrom",
+    "Lewy-Body-Demenz",
+    "Lewy-Körper-Demenz",
+    "Lewy-Körperchen-Demenz",
+    "Liposarkom",
+    "Luftröhrenverengung",
+    "Luminal-A-Brustkrebs",
+    "Luminal-B-Brustkrebs",
+    "Luminaler Brusttumor Typ A oder B",
+    "Lungen-AV-Malformation",
+    "Lungenhamartom",
+    "Lungenhochdruck",
+    "Lyme-Borreliose",
+    "Lyme-Krankheit",
+    "Lymphangiektasie",
+    "Lymphangioleiomyomatose",
+    "Lymphangiomyom",
+    "Lymphosarkom",
+    "Lysosomale Speicherkrankheit mit Skelettbeteiligung",
+    "MALS",
+    "MEN-Syndrom",
+    "MGUS",
+    "MPS I",
+    "Magenadenokarzinom und proximale Polyposis des Magens",
+    "Magengeschwür",
+    "Magenlähmung"
   ],
-  "failed": 0,
-  "news": [
-    {
-      "id": "5b7b376c3edb",
-      "title": "Diese Therapien geben Millionen Menschen neue Hoffnung - WEB.DE",
-      "published": "2026-12-30T10:58:28+00:00",
-      "summary": "Diese Therapien geben Millionen Menschen neue Hoffnung&nbsp;&nbsp;WEB.DE",
-      "sources": [
-        {
-          "name": "WEB.DE",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDFlZzV6QUJ3bnEtSUpIRUxwVUhiVi1ScVlCMkxhTEUteHlzRU1mMlU4STJoRVU0OVlRTmQ1cU1hUVQxRUNSbVdqMGh1bEhIZGt5ZzNZbThzTWpjUnB2YWNxajd5ejVIZFUxUXlmeGlYRmxxcGY5R0VialZCUGhCNVNUMDBNY2ZnWE9LZWlOUkJxM29qSjhaZnJRVFZZY00?oc=5"
-        }
-      ],
-      "query": "malignes Melanom"
-    },
-    {
-      "id": "94922fd20a64",
-      "title": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati - BILD",
-      "published": "2026-12-26T11:04:22+00:00",
-      "summary": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati&nbsp;&nbsp;BILD",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5"
-        }
-      ],
-      "query": "malignes Melanom"
-    },
-    {
-      "id": "c884859b523b",
-      "title": "Warnung: Kritische Nebenniereninsuffizienz durch Schönheitsbehandlungen unbekannter Herkunft. - Vietnam.vn",
-      "published": "2026-12-30T10:17:52+00:00",
-      "summary": "Warnung: Kritische Nebenniereninsuffizienz durch Schönheitsbehandlungen unbekannter Herkunft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2hhc2kyUTljSVl4ZWExZHBLSkctV0phMk5MRWQwalJPRWdodGFVM0pmdmJ4bEwyOXZDSWVFU243d0ZJVUx1dGl3MEcxQ0dRd3dydkVVSU1OZmZ4dzhrLWJER2JteThtaWpVamtwdkhlWHVLNGRYLW11azl0R0lZdnQ0ZEszbGFmQ0piSm12SjF5YW43Ti1JZ2trYTYwOU9pNnJr?oc=5"
-        }
-      ],
-      "query": "nephrotisches Syndrom"
-    },
-    {
-      "id": "08120e4e9b26",
-      "title": "Nach vierwöchiger Behandlung gegen Spulwürmer bei Hunden und Katzen fielen mir fast alle Haare aus. - Vietnam.vn",
-      "published": "2026-12-30T06:21:50+00:00",
-      "summary": "Nach vierwöchiger Behandlung gegen Spulwürmer bei Hunden und Katzen fielen mir fast alle Haare aus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnhnYS1hdk9QZmR1cWpndGI2ekE4VGRaQ0hGdjlqdVBnY1lscmQ3NjRmWUtCTXBwUDNLZnRja1VzZ21EeERHdXZwODROX0JwMFQtY3VwVnNwTmczVVJlTHhJdWFwN2s1NndIaG9KR1QtZjYxTmJYQWhIdUVzaklNbzNfaWFhYnQyejZJ?oc=5"
-        }
-      ],
-      "query": "nephrotisches Syndrom"
-    },
-    {
-      "id": "56cf69838f19",
-      "title": "Wizards legen ihren Plan für Draymond Green und Kristaps Porzingis offen - Audimax.de",
-      "published": "2027-01-01T04:48:07+00:00",
-      "summary": "Wizards legen ihren Plan für Draymond Green und Kristaps Porzingis offen&nbsp;&nbsp;Audimax.de",
-      "sources": [
-        {
-          "name": "Audimax.de",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRE5jZzFHWHo4ZFJlUVZIaFl1SGZTZkYxZjRaOVFMaDBQd2NrSWFIX0lOSTdIZ2lBdDBOWmJyYlYteUwza3MxZ1U1anpEQ1Y4MXVOQUljelVTbWljM3pkUjRROUxhbkJ5OTE2QTMtTlUzQ2o0NXVCcWNOMF9RdDNaYTJsT1NKUXpNOUxsS1F6Q01xbTRjYlRGRkpwMU9rUURjaFlzZw?oc=5"
-        }
-      ],
-      "query": "posturales orthostatisches Tachykardiesyndrom"
-    },
-    {
-      "id": "59741e6c7dfc",
-      "title": "Kristaps Porziņģis soll für Wizards-Buyout fast 20 Millionen Dollar zurückzahlen; Draymond Green bleibt dem Team fern - Audimax.de",
-      "published": "2027-01-01T00:52:20+00:00",
-      "summary": "Kristaps Porziņģis soll für Wizards-Buyout fast 20 Millionen Dollar zurückzahlen; Draymond Green bleibt dem Team fern&nbsp;&nbsp;Audimax.de",
-      "sources": [
-        {
-          "name": "Audimax.de",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRVhlbjRaMjc4Z0o2Nk41RFMwWUZFMHljRmJXZ3Y2eEZxREpHeUZ0elpVTEF5OW9qOUpmRmk2SllJRVl0Z3gwTlVUTzZPVUZzOXN2Qy10YVJuNUE3M1E4cE4zSEdhcVF4MEgyeFU4cHh1YkhzNkw5S0RfSjlRdkN1M3pTc1FnNm9RcDk4VDNkSW5ITUtvYkVISFpEcFFQWlQ1ZnhNeGI5X3NXUmRUZ2JhQUNxMnlsRWxGT2c3TjlpTEpMcEhoVG03N3FOUkJRaEVYNElmelExSWtqOEd3WllZ?oc=5"
-        }
-      ],
-      "query": "posturales orthostatisches Tachykardiesyndrom"
-    },
-    {
-      "id": "91933163693a",
-      "title": "Mit 23 Jahren aus dem Leben gerissen Potsdamer mit ME/CFS muss fast den ganzen Tag in einem dunklen Raum liegen - Der Tagesspiegel",
-      "published": "2026-12-31T08:55:12+00:00",
-      "summary": "Mit 23 Jahren aus dem Leben gerissen Potsdamer mit ME/CFS muss fast den ganzen Tag in einem dunklen Raum liegen&nbsp;&nbsp;Der Tagesspiegel",
-      "sources": [
-        {
-          "name": "Der Tagesspiegel",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMXBERV9SZTQyS05wU2lXTzFKTVc4QUlBeEc2ckZ4NFA0eGxjb0d4Z2ZFY05rOWhtdkQyMExzR2dCdVU4VnE0RmdrTkgwYXRMOGUwYnd4bWZheDhIR1k5Qk5yQkdNR05DdEFGUlF4S1VhTmlySUhPc1ktVGtibENIakRjNGFlMV9BakwtcERkWWkwbGFDVXBpa0NZTUM3MEdEZm1kR2FnRVBEZm5mVWlEeDZKVkpYS2d0TEs5SllhOVRmWTJoX29HUEtfTlhpUmZaN2ZqcEVGeVFDTDJ1Mmd3S2NKVWlIeDdyaUdIbEtJRFdqVzFQRVpOeTlGNGFINnB2cGJKVWd1Rlg?oc=5"
-        }
-      ],
-      "query": "posturales orthostatisches Tachykardiesyndrom"
-    },
-    {
-      "id": "ab75ae238f53",
-      "title": "Schwarzen Hautkrebs erkennen: Warnzeichen frühzeitig deuten - top agrar",
-      "published": "2026-12-31T20:48:07+00:00",
-      "summary": "Schwarzen Hautkrebs erkennen: Warnzeichen frühzeitig deuten&nbsp;&nbsp;top agrar",
-      "sources": [
-        {
-          "name": "top agrar",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPclRCcWJiRHhJdmpFX29mUnRnSmt5c1hnNDNtSTVzNGRKaHlQcWk4UllwZUtzU25LY3hqOUlqMW9YS1UzUHUyekZUUUFhbzJ4Q3QwWlU4ODE4dFRkLW1VMXEwZzh3NUM0S3JSQmU5Sm5YZHNMQ01TTVI2dkRXdHlvM0F1Z0d4U0xIc0VzbGlSeXo4Y2V5cm90T3NHSGZlWGVfZzZv?oc=5"
-        }
-      ],
-      "query": "schwarzer Hautkrebs"
-    },
-    {
-      "id": "da2518682e67",
-      "title": "Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe - Pharmazeutische Zeitung",
-      "published": "2026-12-30T17:00:00+00:00",
-      "summary": "Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe&nbsp;&nbsp;Pharmazeutische Zeitung",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnphSmZJZmFzT2dOVUxYZ0FHZjFSM213bGJPY2NiYVJaMUJpSlRzOE1TclY3TGRQa1VGS0E3VDYzVmZFM1UtY2tLTmxONi12eHJBZjNRQVFuRUlHYTBlZFVoOWp4UXpQLUYyWjE1Z3VMc2xraS16d3QtWVRWSlFMa1ZQM1lQc0hoN2dLdFVHV2F0Y2hKanB0Z1lIZEVrRFY0?oc=5"
-        }
-      ],
-      "query": "schwarzer Hautkrebs"
-    },
-    {
-      "id": "189e52493dae",
-      "title": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein - SWR",
-      "published": "2026-12-29T23:00:00+00:00",
-      "summary": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM21QS1VCU2xsbXFCMjY1cExxbmtsOGFHYWdIeUhlR003RGhndDZoR0dHV2RZTlpnUmlsU2Q2RTV1eWs5VkR5VW4tZW9XS2t0VWlpVS13M1lBQmxldGREU01kRUx2Q0VRMDVQLTFpRWYyN1dXa3JRSDl1SEJETzdiRUhGQWlOVnVOYnozOE96RUo3VVdPNjhOS05waS1ZdFgtMkh5M3RLbmhrR0Y2R3VZcENHVXZhZGo1NXVIdTBkR1JVWG4t?oc=5"
-        }
-      ],
-      "query": "schwarzer Hautkrebs"
-    },
-    {
-      "id": "79b9ce28d70f",
-      "title": "Schauspielerin Karoline Eichhorn über Dreh: „Ich bin an meine Grenzen gestoßen“ - Berliner Morgenpost",
-      "published": "2026-12-28T11:00:00+00:00",
-      "summary": "Schauspielerin Karoline Eichhorn über Dreh: „Ich bin an meine Grenzen gestoßen“&nbsp;&nbsp;Berliner Morgenpost",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEVJbVFwOThSeDdVNVVGNXFmWkM3V1Z3QjV6bkk5NmR0UEJXS3dMWTlMdGdUWTliZ1p1aUFQVThWbVFhOEtObVAteE9DZkVkYjNLZzhVRm5Cb3pjaHN0a0RiM0hJVEExdWZjcDYteExvR3luVUVvZ1Z2enhnYWZSZGdNU2NVZ3dnTC1BZVFqOUd5TXBZTWFjR093Y3R0QkVNM3JjNnBxalJFMXNsMXJv?oc=5"
-        }
-      ],
-      "query": "schwarzer Hautkrebs"
-    },
-    {
-      "id": "19fb81a70df4",
-      "title": "Trotz Trennung – Patrice und Daniel Aminati haben Weihnachten gemeinsam verbracht - RP Online",
-      "published": "2026-12-28T09:04:00+00:00",
-      "summary": "Trotz Trennung – Patrice und Daniel Aminati haben Weihnachten gemeinsam verbracht&nbsp;&nbsp;RP Online",
-      "sources": [
-        {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjBkZkVWZVJ4SmxSMjYwOUoyV2ZwbUxNZTZtYlptelFLcFhiSUNNQ2hRd3MwTDJvTXc2R0NZUXVBWGNMQmxORDZQckQ5SVdnc3J0SldHQWdSTW40WUpjTmpfTTl3WDhYdDRSbUZmS0xBT1pHVkdaNUJxVzZBaXFjVmNwLS1OSmtqdDE3STF4V0szZHlYZ2w0aUNVNll6Q1NqVlNZck5jLURUa0ppVUcyUFo0dmpqZ2pwNWVna2RKYkJSUHZzbW9wTg?oc=5"
-        }
-      ],
-      "query": "schwarzer Hautkrebs"
-    },
-    {
-      "id": "3fef8c138130",
-      "title": "Neuer Krebs-Rückschlag bei Patrice Aminati (31) - Blick",
-      "published": "2026-12-26T13:47:00+00:00",
-      "summary": "Neuer Krebs-Rückschlag bei Patrice Aminati (31)&nbsp;&nbsp;Blick",
-      "sources": [
-        {
-          "name": "Blick",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNajhmbHp3S3NBY3JCU1ZzX2ZUOEZkZkE4NnBjWFpCMmFPMFB2c2Zpb3hDRlN2MHFWSHkxWHUyZlU1eXlFVTh6ZDY1Z2dFa0YyZkRpTUNFUWhDTXZOc3pHbjkwVDd0S1RpaWdrLS16Ml9fZHJKemVVZmFPb244dVMtNG1qQV9QeDNWR0tHT2pBTXBCNkllNkp4QUxmUjl0eVBhWG9z?oc=5"
-        }
-      ],
-      "query": "schwarzer Hautkrebs"
-    },
-    {
-      "id": "47dbae8d60f2",
-      "title": "\"Wenige Asse im Ärmel\": Dresdnerin Patrice Aminati muss neuen Krebs-Rückschlag verkraften - t-online – Dresden",
-      "published": "2026-12-26T13:21:28+00:00",
-      "summary": "\"Wenige Asse im Ärmel\": Dresdnerin Patrice Aminati muss neuen Krebs-Rückschlag verkraften&nbsp;&nbsp;t-online – Dresden",
-      "sources": [
-        {
-          "name": "t-online – Dresden",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tmaHV2bU5PZ2gzWDNlRGJiY29kMDRHbFF6SDM3anM0cV9TMzI3ZnJKN2kxajJ3Sll5SzdMR0tUcnJMZG5UMmZfWmpKeEQxdm05LTlKdTlrazZGNGJQMDRwbXE1S0poRkQzU2VtMC1KWEpCcnJ2MlNRY1N2ZmhJanRkMlpxREZ5NGNKU0xoOVpZMEQ5NXdtU0V0WlBUN0ZEZnVYdUt2MmhYQnowX3kxTUM2akplUG1VWktLTm5vaUZ1QmI1Q1E2dzJSNUw?oc=5"
-        }
-      ],
-      "query": "schwarzer Hautkrebs"
-    },
-    {
-      "id": "fafb6f6c2281",
-      "title": "Patrice Aminati: Neue Metastasen in Lunge und Gehirn - GALA.de",
-      "published": "2026-12-26T12:13:00+00:00",
-      "summary": "Patrice Aminati: Neue Metastasen in Lunge und Gehirn&nbsp;&nbsp;GALA.de",
-      "sources": [
-        {
-          "name": "GALA.de",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHpDemZ5TlRXbmRDaXlxdUp3TW5uM2g5UzdENUx1anVwajc5R2s4SHRhYVBjSTFGZ0J6X3ppLVVRRmJBbEJaTmpKWTE0TEFaNmpvVXJCZFUzUW1RMVYtTm1rSTlMdTVTbm9pdzU2R3NqRWtuSnlWZmpwV1V1Q3Q3bl9BbkF1SVhEcmNjaG1jZmMwMzlfSUdWN1lxOERVUQ?oc=5"
-        }
-      ],
-      "query": "schwarzer Hautkrebs"
-    },
-    {
-      "id": "a99891bc19dd",
-      "title": "Akutes Leberversagen nach 8 Tagen Konsum von Klapperschlangentee anstelle von normalem Wasser. - Vietnam.vn",
-      "published": "2026-12-28T02:59:23+00:00",
-      "summary": "Akutes Leberversagen nach 8 Tagen Konsum von Klapperschlangentee anstelle von normalem Wasser.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX244Nl8yd2lHVk5jQl9RNV9oVXBxZUFudkthczU2YzY2OWVHUVc3TG5ISlUwd3doVzVESGxzOGRETE8xR2R5b2hOTTlqdGU2dFI2SmowVEk1REU3RHE2VU1kMFJxOE9hbW1YYjEwdTREdGhSOWpDUG9lOVhCVFhTbXY2Wjk4Zw?oc=5"
-        }
-      ],
-      "query": "sinusoidales Obstruktionssyndrom"
-    },
-    {
-      "id": "203583f5ea7a",
-      "title": "Ein Junge, der zur Behandlung von Nesselsucht Wasser trank, dem Klapperschlangenblätter beigemischt waren, erlitt akutes Leberversagen. - Vietnam.vn",
-      "published": "2026-12-26T08:00:00+00:00",
-      "summary": "Ein Junge, der zur Behandlung von Nesselsucht Wasser trank, dem Klapperschlangenblätter beigemischt waren, erlitt akutes Leberversagen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ051RXNHczZ0TDJMTFBYSnoyMFJxYkUwQ1lMaG05S3lKQlM1VUZrSEZYS0ZZeFdUVGNNWWZCUWJiT3RqNGNiNXJad3VVZF9zemR4TFFDbW9NUE1RYVhCR3ptTEMwcmJxRDRXRjZTVEVIeEZvMnREQkhzN3B0dUtqNVlpeEc1dw?oc=5"
-        }
-      ],
-      "query": "sinusoidales Obstruktionssyndrom"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }

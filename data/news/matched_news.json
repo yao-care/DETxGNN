@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-02T01:38:45.238724+00:00",
-  "total_count": 593,
-  "matched_count": 559,
+  "last_updated": "2027-01-02T08:39:17.979633+00:00",
+  "total_count": 554,
+  "matched_count": 554,
   "news": [
     {
       "id": "fdf915b79703",
@@ -23,19 +23,6 @@
       ]
     },
     {
-      "id": "13cab8514a1a",
-      "title": "Ab morgen müssen Sie selbst zahlen – Krankenkassen dürfen diese Leistung nicht mehr übernehmen",
-      "published": "2027-01-01T07:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaWJLcjNxa2lCUjVBVllzakZnVG04Q3NoQ2xqUGZSenlxTVAyWEhVOWdWZDI4cmFrX1RCbkJvTE55cTNqdm1DWE9UOUxWYjFwTUpRbHE2LVJXM01HbHlZRUZBbWRnMnRaaFNFanNna1Y4SnJROGhCQ3diS3kwZ1c4MV9IQ3N6RktoRHRfN0FyNWt6QlV0RjZDZUFLNHpkQmRVTUxvdF9wbHdNbk92M013WEFkYzJfSldWYmNKVlExN09waGduN0ZBbGF1TXVRbXB5a2JhemRhNXhJaFZHQTNOQVIxMlFQa2p0RHRuX0tqczgySkxXal9DWExHLVd3aWpwMkNRbm9GR3c3YzBFcWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "56cf69838f19",
       "title": "Wizards legen ihren Plan für Draymond Green und Kristaps Porzingis offen",
       "published": "2027-01-01T04:48:07+00:00",
@@ -53,279 +40,6 @@
           "keyword": "PLAN"
         }
       ]
-    },
-    {
-      "id": "59741e6c7dfc",
-      "title": "Kristaps Porziņģis soll für Wizards-Buyout fast 20 Millionen Dollar zurückzahlen; Draymond Green bleibt dem Team fern",
-      "published": "2027-01-01T00:52:20+00:00",
-      "summary": "Kristaps Porziņģis soll für Wizards-Buyout fast 20 Millionen Dollar zurückzahlen; Draymond Green bleibt dem Team fern&nbsp;&nbsp;Audimax.de",
-      "sources": [
-        {
-          "name": "Audimax.de",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRVhlbjRaMjc4Z0o2Nk41RFMwWUZFMHljRmJXZ3Y2eEZxREpHeUZ0elpVTEF5OW9qOUpmRmk2SllJRVl0Z3gwTlVUTzZPVUZzOXN2Qy10YVJuNUE3M1E4cE4zSEdhcVF4MEgyeFU4cHh1YkhzNkw5S0RfSjlRdkN1M3pTc1FnNm9RcDk4VDNkSW5ITUtvYkVISFpEcFFQWlQ1ZnhNeGI5X3NXUmRUZ2JhQUNxMnlsRWxGT2c3TjlpTEpMcEhoVG03N3FOUkJRaEVYNElmelExSWtqOEd3WllZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ab75ae238f53",
-      "title": "Schwarzen Hautkrebs erkennen: Warnzeichen frühzeitig deuten - top agrar",
-      "published": "2026-12-31T20:48:07+00:00",
-      "summary": "Schwarzen Hautkrebs erkennen: Warnzeichen frühzeitig deuten&nbsp;&nbsp;top agrar",
-      "sources": [
-        {
-          "name": "top agrar",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPclRCcWJiRHhJdmpFX29mUnRnSmt5c1hnNDNtSTVzNGRKaHlQcWk4UllwZUtzU25LY3hqOUlqMW9YS1UzUHUyekZUUUFhbzJ4Q3QwWlU4ODE4dFRkLW1VMXEwZzh3NUM0S3JSQmU5Sm5YZHNMQ01TTVI2dkRXdHlvM0F1Z0d4U0xIc0VzbGlSeXo4Y2V5cm90T3NHSGZlWGVfZzZv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a5993a3e6b8b",
-      "title": "SPD-Gesundheitspolitiker Pantazis: „Höhere Zuzahlungen für Arzneimittel halten Zusatzbeitrag stabil“",
-      "published": "2026-12-31T10:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Deutschlandfunk",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMW8yclljQmEwQ1BYeGlCTkh3MmRyMzczeFJLbUFjR2V0Q1lIT3JNYjhibmI1SUliS29CbXZJVFZrRnJPUm9iMGRaaWVEMU1LSjdvMFpVYlQ3Vm5FRUJOM0prOWV0VE5RRXRDNlE2Ul9vaWx3dVd4d1JkczFCWUNBLVluTmlTWlZaZlpmWXZnYWJ3MGtyRm9HTk9TajRzQjRmQUFJWjlrdWt3NXYxUVBkMTBqYUxJaWlQVTloYzI0NkZGS3c4X3dBcV9FQlp5SjJTT3VMRFVR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "91933163693a",
-      "title": "Mit 23 Jahren aus dem Leben gerissen Potsdamer mit ME/CFS muss fast den ganzen Tag in einem dunklen Raum liegen - Der Tagesspiegel",
-      "published": "2026-12-31T08:55:12+00:00",
-      "summary": "Mit 23 Jahren aus dem Leben gerissen Potsdamer mit ME/CFS muss fast den ganzen Tag in einem dunklen Raum liegen&nbsp;&nbsp;Der Tagesspiegel",
-      "sources": [
-        {
-          "name": "Der Tagesspiegel",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMXBERV9SZTQyS05wU2lXTzFKTVc4QUlBeEc2ckZ4NFA0eGxjb0d4Z2ZFY05rOWhtdkQyMExzR2dCdVU4VnE0RmdrTkgwYXRMOGUwYnd4bWZheDhIR1k5Qk5yQkdNR05DdEFGUlF4S1VhTmlySUhPc1ktVGtibENIakRjNGFlMV9BakwtcERkWWkwbGFDVXBpa0NZTUM3MEdEZm1kR2FnRVBEZm5mVWlEeDZKVkpYS2d0TEs5SllhOVRmWTJoX29HUEtfTlhpUmZaN2ZqcEVGeVFDTDJ1Mmd3S2NKVWlIeDdyaUdIbEtJRFdqVzFQRVpOeTlGNGFINnB2cGJKVWd1Rlg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "da2518682e67",
-      "title": "Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe - Pharmazeutische Zeitung",
-      "published": "2026-12-30T17:00:00+00:00",
-      "summary": "Phase-III-Studien: Positive Signale für therapeutische Krebsimpfstoffe&nbsp;&nbsp;Pharmazeutische Zeitung",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnphSmZJZmFzT2dOVUxYZ0FHZjFSM213bGJPY2NiYVJaMUJpSlRzOE1TclY3TGRQa1VGS0E3VDYzVmZFM1UtY2tLTmxONi12eHJBZjNRQVFuRUlHYTBlZFVoOWp4UXpQLUYyWjE1Z3VMc2xraS16d3QtWVRWSlFMa1ZQM1lQc0hoN2dLdFVHV2F0Y2hKanB0Z1lIZEVrRFY0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5b7b376c3edb",
-      "title": "Diese Therapien geben Millionen Menschen neue Hoffnung",
-      "published": "2026-12-30T10:58:28+00:00",
-      "summary": "Diese Therapien geben Millionen Menschen neue Hoffnung&nbsp;&nbsp;WEB.DE",
-      "sources": [
-        {
-          "name": "WEB.DE",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDFlZzV6QUJ3bnEtSUpIRUxwVUhiVi1ScVlCMkxhTEUteHlzRU1mMlU4STJoRVU0OVlRTmQ1cU1hUVQxRUNSbVdqMGh1bEhIZGt5ZzNZbThzTWpjUnB2YWNxajd5ejVIZFUxUXlmeGlYRmxxcGY5R0VialZCUGhCNVNUMDBNY2ZnWE9LZWlOUkJxM29qSjhaZnJRVFZZY00?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c884859b523b",
-      "title": "Warnung: Kritische Nebenniereninsuffizienz durch Schönheitsbehandlungen unbekannter Herkunft.",
-      "published": "2026-12-30T10:17:52+00:00",
-      "summary": "Warnung: Kritische Nebenniereninsuffizienz durch Schönheitsbehandlungen unbekannter Herkunft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2hhc2kyUTljSVl4ZWExZHBLSkctV0phMk5MRWQwalJPRWdodGFVM0pmdmJ4bEwyOXZDSWVFU243d0ZJVUx1dGl3MEcxQ0dRd3dydkVVSU1OZmZ4dzhrLWJER2JteThtaWpVamtwdkhlWHVLNGRYLW11azl0R0lZdnQ0ZEszbGFmQ0piSm12SjF5YW43Ti1JZ2trYTYwOU9pNnJr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7fa81b61e291",
-      "title": "Statine im Alter absetzen: Wie sicher ist das?",
-      "published": "2026-12-30T10:05:01+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUljakVUTlJCelVIdlVuRmRYdkdITnFxa0gzNndrczVlbGo0amdheTBfNVdra3pSQWtqak1mdWk5bjdESW9qWWcyeW5kNWNHTFZodjNKLWNwbUJCTnN1eTI5alN0UGctWF83eERRZ1pzN1hWNzdfb1lITGQtdzZOMERHMXZSR1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "08120e4e9b26",
-      "title": "Nach vierwöchiger Behandlung gegen Spulwürmer bei Hunden und Katzen fielen mir fast alle Haare aus.",
-      "published": "2026-12-30T06:21:50+00:00",
-      "summary": "Nach vierwöchiger Behandlung gegen Spulwürmer bei Hunden und Katzen fielen mir fast alle Haare aus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnhnYS1hdk9QZmR1cWpndGI2ekE4VGRaQ0hGdjlqdVBnY1lscmQ3NjRmWUtCTXBwUDNLZnRja1VzZ21EeERHdXZwODROX0JwMFQtY3VwVnNwTmczVVJlTHhJdWFwN2s1NndIaG9KR1QtZjYxTmJYQWhIdUVzaklNbzNfaWFhYnQyejZJ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "80e822fab517",
-      "title": "Gesundheitsreform ab 1. Januar: Zuzahlungen steigen um die Hälfte – was heißt das für die Redcare Pharmacy Aktie?",
-      "published": "2026-12-30T06:11:01+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0xqUHhBOGRKdVRLb1R4NDM5d2pGaURGV0xpZ1piLXAtamdqVGNWR3BVdUlZSWJ2UlpxMmNDYlZjV1RFM1NBUklZQkZkbnRKa2RBM2RBX2ZmVGlMNDVuT2UyVGlOUy1vLVhsbUhPTlZsYVRJOVd0aVo4RHdnTjluN3JtLW1UT0FGY0FuTXVUZHE1c0Vma1F1dFNhZ2ZVZlQ5NkZXWmZNdFZpOHRwZ21j?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b678ec5d2469",
-      "title": "Verbraucherzentralen kritisieren höhere Zuzahlungen für Arzneimittel und Krankenhausaufenthalte",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Deutschlandfunk",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUHVfTG9xQUhkajhCZW9Nd1hxSWk3MHloZW16UUFRMEI1N0FPTHhqS0tTd0F4bmxvdlhiVnZiaE5aQTU3WTQ0S0NYVEwyVFJ0UDhtNEZqNC10OFFwSmNWWmhnS0UwOWZXanBGMlhsT0dqZ1A0eWR2bHdaTkF3aElDR0RHb1E1dUJBcUxMRzVXSXhPd2V0aHhXdGZRRlk3bTJCTHdpdFEzaVVQblo5RHBUelppNkY5V21uWHh6OVNzNVN2eFJXVTE2MkE4WVdPb3BhaFVn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "870641938522",
-      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Vodafone live",
-      "published": "2026-12-30T03:06:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Vodafone live",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjB1VHJ0ZGdWaDZKUjMzMWxDQ2pFTGNWanFQeWNZLU9hZWVMQ2R3eXNROEZIWXJWdWRHaE42Y0x5V3gtckxXSW9ISlFRRm9KSW8yT1N4VDNYVmlCU0QxUVlxNDJoMm92ajNDVGRBV2V6QnkxcUgzMmpRZ3p5TGpMVEgxd1lkcmJQRTNmT01GWElldUFCV1hIdzB5U3RDMlJEM2lnLW40OWtXdHd2dURB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "189e52493dae",
-      "title": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein",
-      "published": "2026-12-29T23:00:00+00:00",
-      "summary": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM21QS1VCU2xsbXFCMjY1cExxbmtsOGFHYWdIeUhlR003RGhndDZoR0dHV2RZTlpnUmlsU2Q2RTV1eWs5VkR5VW4tZW9XS2t0VWlpVS13M1lBQmxldGREU01kRUx2Q0VRMDVQLTFpRWYyN1dXa3JRSDl1SEJETzdiRUhGQWlOVnVOYnozOE96RUo3VVdPNjhOS05waS1ZdFgtMkh5M3RLbmhrR0Y2R3VZcENHVXZhZGo1NXVIdTBkR1JVWG4t?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a2e7d47650fd",
-      "title": "Welche Zuzahlungen zählen 2027 zur Belastungsgrenze? Was angerechnet wird und was nicht",
-      "published": "2026-12-29T21:36:05+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHVWWXF0MHJmQjlzYjVfTFdPNjhUZFZKVDhnT08ybmZEMFV3NFo3WTBxLUktMHRaOFZfRmxZQUJRTE9hZzhNazFxd3Jsam1UTk5BdnpmRERiZGU0VWQwdTR6aHR0RkswVWNESnNsY20yaWI3UTloaGx2UGdjbUQ0NWVuZS1NOHpSaTBKRmxjR1V5MGwwRkFPbVB0VWhTZ29DR3BkbFNHdEhzYXJrNC1vUFN4UVMxcXpVNGROaWVlVjYwamxRM3c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "39733e2c52b0",
-      "title": "Medikamente, Klinik, Pflege: Hier wird Gesundheit 2027 teurer - Freie Presse",
-      "published": "2026-12-29T17:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Freie Presse",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSThOb25SbDN0ZFUxamNrZFVWdkFtTDk5Yy1VTDROYkpFNm9YT1ZCZERmQVFFRzNwcWtwSDN5OE0yaUl3ZS1kcktPV09zelZaMTUzeE1IQ0xZQk1wNEtLTDFkYzZGLTdSUmtDdXYwQWRvMk1VM1R1ZU16Q2FsWGk5amotdE0wQUhNeXFwbE12WTFUTlBxRFdQcVlQeDJzV3dmcXVYclAyZDZBQ0dUOVZNdXNkajdsdXgxZkdGVXVn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1d1493194e61",
-      "title": "Medikamente, Zahnersatz, Pflege: Was sich 2027 für Versicherte ändert",
-      "published": "2026-12-29T15:44:50+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "RND.de",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHdHTm51LUZpbUgxc1ZydjRwc1Z6Q2JUWTdTS201WnBLczVnSURZWHNfbmhSVkRkOURLZEpnR3pGbUVoWFlnSDQ5OWN4OEFQZ0NqSGd6STRrUDZTRWJad2tjb0lGUW5uUVo5czBSYWtjX3M5bUFWdFJJSWdITkNvNGlzdkROM3E1dVZxSEM0SVNsY2p1RnRpVWVqcmNLWWhVRmVSVFFZdWIxTjlkWDlVX0NRM2hBV0xaWm5IcjdqcGV3ZG9YZm5wYzln?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5262361463a3",
-      "title": "Kassen zahlen nicht mehr für Homöopathie: Was Patienten jetzt wissen müssen - Berliner Morgenpost",
-      "published": "2026-12-29T14:22:02+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEo2aU9Ueko1WnRMdUJ5aFBSUVQ2SzhYY2hfcnpENUx6UG1LTEVCUXBJM2ZVMVNKOW5EeWltNWFwMUZzbjRHbFpxbWFOdFVySFU0OTA0QW80dDZ6MlZTWW1MQXg0dU1nQlRfTWFDSXE3LUNmSXUycy1PdjFoYm04YXNlRU5nRW45WWhkcFRzRjZHdzdMMk1ob2V2RHR2MUdNWERJRG1teEZNck1qbFF6YjMzb253RVBQRTVhMU1EM0MzTlRVU2pVOQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "30f9e4dc7f20",
-      "title": "Wie bei Abbvie aus einer vielversprechenden Idee ein Medikament wird - Wochenblatt Reporter",
-      "published": "2026-12-29T09:08:01+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Wochenblatt Reporter",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSUxxa21OWWV5c19DanFfaTRMZW5xZTRWNmxVdDdCQTk3OU5IdE54WHF0TkdmaUNXSnU0am9iUms1MDJHNFFNYWlqQVdGS3ZNaEdqRDZHcGFQZW0wdm0xQm5LVU90VlBQT3h6TURnMHBpRV90TmdPZjNfY3BfQ01LRml6THVZOEp0THozejh4cmxvVnhXbFRPYlRRWkxuOWdVZnZaTFhtbVFkZHNUbjFpbXBvT25NZS1xQ1lLZnZJcDh4eHN1dGVOalFsSXdOcmdH?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "79b9ce28d70f",
-      "title": "Schauspielerin Karoline Eichhorn über Dreh: „Ich bin an meine Grenzen gestoßen“ - Berliner Morgenpost",
-      "published": "2026-12-28T11:00:00+00:00",
-      "summary": "Schauspielerin Karoline Eichhorn über Dreh: „Ich bin an meine Grenzen gestoßen“&nbsp;&nbsp;Berliner Morgenpost",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEVJbVFwOThSeDdVNVVGNXFmWkM3V1Z3QjV6bkk5NmR0UEJXS3dMWTlMdGdUWTliZ1p1aUFQVThWbVFhOEtObVAteE9DZkVkYjNLZzhVRm5Cb3pjaHN0a0RiM0hJVEExdWZjcDYteExvR3luVUVvZ1Z2enhnYWZSZGdNU2NVZ3dnTC1BZVFqOUd5TXBZTWFjR093Y3R0QkVNM3JjNnBxalJFMXNsMXJv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "19fb81a70df4",
-      "title": "Trotz Trennung – Patrice und Daniel Aminati haben Weihnachten gemeinsam verbracht - RP Online",
-      "published": "2026-12-28T09:04:00+00:00",
-      "summary": "Trotz Trennung – Patrice und Daniel Aminati haben Weihnachten gemeinsam verbracht&nbsp;&nbsp;RP Online",
-      "sources": [
-        {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjBkZkVWZVJ4SmxSMjYwOUoyV2ZwbUxNZTZtYlptelFLcFhiSUNNQ2hRd3MwTDJvTXc2R0NZUXVBWGNMQmxORDZQckQ5SVdnc3J0SldHQWdSTW40WUpjTmpfTTl3WDhYdDRSbUZmS0xBT1pHVkdaNUJxVzZBaXFjVmNwLS1OSmtqdDE3STF4V0szZHlYZ2w0aUNVNll6Q1NqVlNZck5jLURUa0ppVUcyUFo0dmpqZ2pwNWVna2RKYkJSUHZzbW9wTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a99891bc19dd",
-      "title": "Akutes Leberversagen nach 8 Tagen Konsum von Klapperschlangentee anstelle von normalem Wasser.",
-      "published": "2026-12-28T02:59:23+00:00",
-      "summary": "Akutes Leberversagen nach 8 Tagen Konsum von Klapperschlangentee anstelle von normalem Wasser.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX244Nl8yd2lHVk5jQl9RNV9oVXBxZUFudkthczU2YzY2OWVHUVc3TG5ISlUwd3doVzVESGxzOGRETE8xR2R5b2hOTTlqdGU2dFI2SmowVEk1REU3RHE2VU1kMFJxOE9hbW1YYjEwdTREdGhSOWpDUG9lOVhCVFhTbXY2Wjk4Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "3fef8c138130",
@@ -366,19 +80,6 @@
       ]
     },
     {
-      "id": "fafb6f6c2281",
-      "title": "Patrice Aminati: Neue Metastasen in Lunge und Gehirn",
-      "published": "2026-12-26T12:13:00+00:00",
-      "summary": "Patrice Aminati: Neue Metastasen in Lunge und Gehirn&nbsp;&nbsp;GALA.de",
-      "sources": [
-        {
-          "name": "GALA.de",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHpDemZ5TlRXbmRDaXlxdUp3TW5uM2g5UzdENUx1anVwajc5R2s4SHRhYVBjSTFGZ0J6X3ppLVVRRmJBbEJaTmpKWTE0TEFaNmpvVXJCZFUzUW1RMVYtTm1rSTlMdTVTbm9pdzU2R3NqRWtuSnlWZmpwV1V1Q3Q3bl9BbkF1SVhEcmNjaG1jZmMwMzlfSUdWN1lxOERVUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "94922fd20a64",
       "title": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati",
       "published": "2026-12-26T11:04:22+00:00",
@@ -398,97 +99,6 @@
       ]
     },
     {
-      "id": "203583f5ea7a",
-      "title": "Ein Junge, der zur Behandlung von Nesselsucht Wasser trank, dem Klapperschlangenblätter beigemischt waren, erlitt akutes Leberversagen.",
-      "published": "2026-12-26T08:00:00+00:00",
-      "summary": "Ein Junge, der zur Behandlung von Nesselsucht Wasser trank, dem Klapperschlangenblätter beigemischt waren, erlitt akutes Leberversagen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ051RXNHczZ0TDJMTFBYSnoyMFJxYkUwQ1lMaG05S3lKQlM1VUZrSEZYS0ZZeFdUVGNNWWZCUWJiT3RqNGNiNXJad3VVZF9zemR4TFFDbW9NUE1RYVhCR3ptTEMwcmJxRDRXRjZTVEVIeEZvMnREQkhzN3B0dUtqNVlpeEc1dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6d867678bada",
-      "title": "Zuzahlung für Medikamente steigt 2027: So können Patienten sparen",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "WEB.DE",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3I1SFcyWDZpWUVJM1NrVTJuY0J1MzRxVXZtU3phOUxXNENPU0d2akJ0U1BwcTNyMjNWNjJuQTJ5WkhLRThveDVMMlNYWmU5ZUVlR0l2YjQwR0pHUk5ZN2Y1ajJ0QTRLekNmY0xxa3FIbkZXaTNGdTlPOFpEQWhKODBrMWJ6NFFUR0hTS2tjS2s?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0488b2ecfe3d",
-      "title": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFBNWXJxdXZkWFM2T2pUeFNsOHIzV2Z1S05oVHoyTlFVd19sZjNMRC1RbEo3aHZQWUFWNXNidDQ1RUR1aFNzNHdDSThkWkRWVGJSTVBIZ3Z3WFFKS05tSWhOUVluWVFQeU92Ujc0cXNwWnpKNll3cFZfLUhlUkYwN1hLUUJDTXcycmhQb0JEWWZnMkhLa2FnbzlrbGNNSXo2dk1IQU9xZXluU2M5dFQ2a1ViODJXYlN3X2p0LW9URXBUZE1EZmZ5akVjYUEzNzViRWJ0cTRxYw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "db9927b7ec1a",
-      "title": "Lieferengpässe bei versorgungskritischen Arzneimitteln nehmen zu - gesundheit adhoc",
-      "published": "2026-12-16T14:20:24+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "gesundheit adhoc",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUFRcGotRHdONk1zb0JFNk9hSWFwaVNYbkd5TTl6QjAwQ3JKNnBYYUpFZWFSbURTeUo1TFVhQkdDdWtwZENSWUhySTFoWG9DclNzZFdMX3RhV212aHg2RDA0MnJrcDlYV2tPRU1jLV9hSVBwWW5pUi1WSzRud0ZhS05mV2xmd1lVRnV3OVJtNXl4cDM2YllUY0JEdGlBYms?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "320584f70e30",
-      "title": "Bericht der Finanzkommission: Frontalangriff auf moderne Arzneimittelversorgung - gesundheit adhoc",
-      "published": "2026-12-15T12:41:06+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "gesundheit adhoc",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ29CT05QbDdRMU5YUnd6Y2J5aXpweWN4UFhFZHZJNEVqMUc5VmFnOXNuVnhJTkFLVEhGUUp4dmJGc1J5SEIxVVdhZmdPRHVHWUx1R09TcFlWZHF3RHZBTXZRTmtqZmtmWUMyM25rY3BVRXhtdXRwa29fTlc4MzlXazdaN2E5STd2SWQtVU1LdlBsVGZ2UVVXbXRYYzZ0bEc3MDEtMUU0UlM3RTdhNEUxTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d3af73966602",
-      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a11370bed06c",
-      "title": "Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein - DIE ZEIT",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEZ6RGxiRzdjSzVaeUFIX0dNd1l6Q3NuREN3YzFvUVBiRm5BNWFMT1lVamk2UTlDeUJ1cUlLcGpjRExSRGhqUVUtY1NZeVB2b2VpQzNSOXZ6Q3JScjZERm1SejVoUnpnU0MwcUtXeWhKc1ZHUXNmc1RnMTlubmtlTTF4NmJabkc5TVVlMHZNUDlDanBRX0FTdVhhYw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "2fb76babd75a",
       "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
       "published": "2026-12-12T08:00:00+00:00",
@@ -506,58 +116,6 @@
           "keyword": "ADHS"
         }
       ]
-    },
-    {
-      "id": "9ff0fae11100",
-      "title": "Grünes Rezept: Kosten und Erstattung durch die Krankenkasse",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGtnLXczSmZ5Wk4xMHJST3RzRTU3ZjQ5SHdYMWd3VU85RjNyVFhnam11QUxoM0o3OU80SUpvbmRBNzF5enpmbzI0MU0zazRlZkR4RUh1a1M5LS0wV0VGMTFYNHZIU09ybjB5VGhYOTUtSEo0VjBrM2w4aDluanJESFF1clM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "36e0e7f86c92",
-      "title": "Rezeptgebühr 2027 sparen: Jetzt Zuzahlungsbefreiung beantragen",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUxLUU5OamVFUXM0OFg0RGNFQVFnZkljMHRBMUNxclR3X3JDZWlWUzUxZTF3SV9ja25CNFQtYmZ5Q3FvNzZySllmVHlwdHl6RDhEa0VLTnlUUlg3MWJQcGp6RDlua1JPY0stUzI2MzRVRmlsZHVGWFB6Mm85eE0zYkloU2lDTzNZNmlUQ2FCekNndGotWUN5NndmVjk5bFk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3089f99604d6",
-      "title": "Fünf Medikamente oder mehr? Wann die Therapie zum Risiko werden kann",
-      "published": "2026-12-08T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2h4anRUanRtT01QQ0Q0OXpBRUxIZHNTT2ptYWRRcWVuSlFKYVU4NFR2OHFCNTk1LTVNZkJ0YWFmTEFGUzB0amdWWU9Cb1YxOF9CQmx3TmxYb1ZEQ3I4T1RyaFJ2OVhBczlvWWgzMUFlSkhJNVhXMkVYc2ZVcVY1WGp2dndEekg1Ny1iOEZaS3hubDgxeFlKYTU2Qy01bGRWNE9JTWtn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "054c2beef78c",
-      "title": "Marktgröße, Marktanteil für natürliche Gesundheitsmedikamente | Prognose [2034] - Fortune Business Insights",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Fortune Business Insights",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9jWnMyZy1ubkhPQXFmQ1dzUmtCU0V4X0dTMlEzZnpVeEVnVmxNU0VweEJsR2hNakhlN0JxRk9kMVVhVFZFNWhpXzhtR2g3cTdRQVM5d1lON25zT1FXV3hJNlJ1dDY5R2JUUld0UGRadUs4aFM5elJ6Z0RqX3BFS1ZEcERJUUh0MldhbVRybzN6anhOZnRHMw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "60f65ea826b4",
@@ -10172,25 +9730,6 @@
       ]
     },
     {
-      "id": "f549418334e6",
-      "title": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an - Börse Express",
-      "published": "2026-12-03T02:32:11+00:00",
-      "summary": "Valneva Aktie: Borreliose-Impfstoff klopft in Kanada an&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHBQX2FqaGwyS083VTcxRkVxVVNpLWZGTkYzSHJyWF9teXVIc20yWWw1NjZ5enA4LThiMWVDc0JpRG50RFkyV0dXa2RjSTZkX01iWkhzbGluTFNZM3EtNEZ1SmJsYWFwa2g3UjRqSEd4RGpQQ1k4NGN4bjRYWk50S1dOejFTTldxMmFsekx1Mm9wemVtRVdQMEhIN3N2XzRiVFlDeWFrdFZ1UQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose"
-        }
-      ]
-    },
-    {
       "id": "07bb3d770e39",
       "title": "ADHS: Extrazeit und Pausen bringen Schulkindern nichts - Der Bund",
       "published": "2026-12-05T17:31:33+00:00",
@@ -10476,44 +10015,6 @@
           "type": "indication",
           "name": "fibromyalgia",
           "keyword": "Fibromyalgie"
-        }
-      ]
-    },
-    {
-      "id": "b1f87b76ee81",
-      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
-      "published": "2026-12-03T07:04:47+00:00",
-      "summary": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen&nbsp;&nbsp;TV Spielfilm",
-      "sources": [
-        {
-          "name": "TV Spielfilm",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXVfZGtqTTJ0eWV5Qkx4SnBKbGlVZGNIRG5hclAtY1FDcHZ5bHk0TXM1ZzRCRkFVSy1ETWptTnlvdzBTSHp3Z1VvbF81UjlIS2lVSmhzVjJyNHZWOGVRS2kwZENMR21hTURHRjd1VEFyZlNvVmRkZHJuSnpIT1FRVmExVjNUSWtpWV94dlN0U1NlellvMDR4b0xrLTFZc0lz?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fatty acid hydroxylase-associated neurodegeneration",
-          "keyword": "FAHN"
-        }
-      ]
-    },
-    {
-      "id": "24b552024792",
-      "title": "Weihnachtszauber mit Marcus Fahn (S1/F5) im TV Programm: 06.12. - 13:15 - BR",
-      "published": "2026-12-03T06:35:31+00:00",
-      "summary": "Weihnachtszauber mit Marcus Fahn (S1/F5) im TV Programm: 06.12. - 13:15 - BR&nbsp;&nbsp;HÖRZU",
-      "sources": [
-        {
-          "name": "HÖRZU",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHpqbWtfUV9KeWQtOFVTbDlSYUJzRWU5U2czY2dteUEycDNfa0dtMXRoZmVka091dF9BWGRiTFZNZGhqYU5qUGNseXFOMGU4Q25OcnJfUnNEMGJQREY1TTQxak9BSmVsVWotTUlZcm9xbEtEeWZadmdrNV9jODRoU0ZTazdCTXVydDVXVGh0R09ieFRJbU9neGtwOFM2MHpSVnJN?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "fatty acid hydroxylase-associated neurodegeneration",
-          "keyword": "FAHN"
         }
       ]
     },
@@ -10837,44 +10338,6 @@
           "type": "indication",
           "name": "intracerebral hemorrhage",
           "keyword": "Hirnblutung"
-        }
-      ]
-    },
-    {
-      "id": "ee949031e493",
-      "title": "Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde - OZ online",
-      "published": "2026-12-03T06:57:00+00:00",
-      "summary": "Eilsum: Hirnblutung - Jana Schmälzle sucht Hilfe für ihre Pferde&nbsp;&nbsp;OZ online",
-      "sources": [
-        {
-          "name": "OZ online",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGptMGVRdy1FbWN4R3pmclB1S1dZQVNPeVZzTTJhSHhHZXNqWC1OOHdiMmhiUG16cjJ6bXc2MmQ4dmxhWkpTblFuYUt0ci1kcll1bXd6c0t1M185YWtONDRuZkliT0tzWkJXcWxQYmFpTlJ1MGh1ZFIySUFkM29qSkRtTlhOdjBoaFBlZGQtRGU5LTFVMS1tTklYblg0QQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Hirnblutung"
-        }
-      ]
-    },
-    {
-      "id": "e403ef53c88e",
-      "title": "Hepatitis C: Warum Therapiechancen ungenutzt bleiben",
-      "published": "2026-12-03T03:20:00+00:00",
-      "summary": "Hepatitis C: Warum Therapiechancen ungenutzt bleiben&nbsp;&nbsp;AerzteZeitung.de",
-      "sources": [
-        {
-          "name": "AerzteZeitung.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis c virus infection",
-          "keyword": "Hepatitis C"
         }
       ]
     },
